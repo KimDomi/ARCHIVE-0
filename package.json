@@ -1,0 +1,22 @@
+{
+  "name": "archive-0",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "media": "node scripts-media.mjs --clean",
+    "version-assets": "node scripts-versions.mjs",
+    "check": "node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check scripts-media.mjs",
+    "deploy": "node scripts-versions.mjs && wrangler deploy",
+    "android:sync": "node scripts-versions.mjs && cap sync android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.0",
+    "wrangler": "4.157.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.0",
+    "@capacitor/core": "8.6.0"
+  }
+}

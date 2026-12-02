@@ -1,0 +1,8 @@
+{
+  "appId": "com.kimdomi.archive0",
+  "appName": "ARCHIVE 0",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
