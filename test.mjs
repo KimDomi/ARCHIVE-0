@@ -44,7 +44,9 @@ for (const e of READY_ENTRIES) {
   }
 }
 assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary without verified historical illustration must keep blue.image empty');
 
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));

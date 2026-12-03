@@ -147,9 +147,8 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Masayoshi(1788)-Y%C5%8Dkai_chakut%C5%8Dch%C5%8D-fol01b-mikoshinyudo.jpg (Public domain)
-      image: 'media/blue/eoduksini.webp',
-      caption: '비교 민속 도판: 기타오 마사요시 《요괴착도첩》(1788) 〈미코시뉴도〉 목판화 — 시선에 따라 커지는 동아시아 밤 요괴 도상 (Public Domain)',
+      image: null,
+      caption: '',
       sections: [
         {
           title: '개요',
@@ -756,9 +755,8 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Halloween-card-mirror-2.jpg (Public domain US pre-1931)
-      image: 'media/blue/bloody-mary.webp',
-      caption: '20세기 초 할로윈 거울 점술 엽서 〈어두운 방 거울 앞의 의식〉 (Public Domain)',
+      image: null,
+      caption: '',
       sections: [
         {
           title: '개요',

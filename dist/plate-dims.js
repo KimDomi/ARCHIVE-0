@@ -8,14 +8,6 @@ export const PLATE_DIMS = {
     1200,
     820
   ],
-  "media/blue/bloody-mary.webp": [
-    308,
-    500
-  ],
-  "media/blue/eoduksini.webp": [
-    846,
-    1200
-  ],
   "media/blue/fafnir.webp": [
     842,
     1200
@@ -115,14 +107,6 @@ export const PLATE_DIMS = {
   "media/thumbs/banshee-red.webp": [
     480,
     358
-  ],
-  "media/thumbs/bloody-mary-blue.webp": [
-    308,
-    500
-  ],
-  "media/thumbs/eoduksini-blue.webp": [
-    451,
-    640
   ],
   "media/thumbs/eoduksini-red.webp": [
     480,
