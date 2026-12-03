@@ -805,6 +805,7 @@ main#main {
   display: flex;
   flex-direction: column;
   text-align: left;
+  contain: layout style;
 }
 .plate-tile-img-btn {
   display: block;
@@ -812,6 +813,7 @@ main#main {
   aspect-ratio: 4 / 4.4;
   overflow: hidden;
   background: var(--plate-bg);
+  contain: layout paint style;
 }
 .red-hero-img,
 .archival-plate img,
@@ -867,7 +869,7 @@ main#main {
   margin: 2px 0 0;
 }
 
-/* Red Mode Evidence Polaroid Gallery (Photorealistic SX-70 / 600 Darkroom Prints) */
+/* Red Mode Evidence Polaroid Gallery (Lightweight SX-70 / 600 Darkroom Prints) */
 .gallery-grid.is-polaroid-grid {
   gap: 24px 16px;
   padding: 10px 4px 24px;
@@ -876,47 +878,32 @@ main#main {
   position: relative;
   background-color: #d9d3c7;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.075'/%3E%3C/svg%3E"),
-    radial-gradient(ellipse at 22% 16%, rgba(255, 252, 244, 0.42) 0%, transparent 58%),
-    radial-gradient(ellipse at 85% 92%, rgba(92, 78, 58, 0.22) 0%, transparent 54%),
+    radial-gradient(ellipse at 22% 16%, rgba(255, 252, 244, 0.4) 0%, transparent 58%),
+    radial-gradient(ellipse at 85% 92%, rgba(92, 78, 58, 0.2) 0%, transparent 54%),
     linear-gradient(170deg, #e2ddd2 0%, #d4cec1 58%, #c6bfb0 100%);
   border: 1px solid rgba(255, 250, 240, 0.24);
   border-radius: 2px;
   padding: 10px 10px 0;
   overflow: visible;
   box-shadow:
-    0 1px 2px rgba(0, 0, 0, 0.9),
-    0 10px 22px rgba(0, 0, 0, 0.72),
-    0 22px 44px rgba(0, 0, 0, 0.52),
-    inset 0 1px 0 rgba(255, 255, 255, 0.52),
-    inset 0 -2px 3px rgba(48, 40, 30, 0.22),
-    inset 0 0 22px rgba(42, 34, 24, 0.16);
-  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
-}
-.plate-tile.is-polaroid::after {
-  content: "";
-  pointer-events: none;
-  position: absolute;
-  left: 6px;
-  right: 6px;
-  bottom: 5px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(58, 48, 36, 0.13) 20%, rgba(58, 48, 36, 0.13) 80%, transparent);
+    0 6px 14px rgba(0, 0, 0, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.48);
 }
 .plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-1.5deg); }
 .plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(1.15deg); }
 .plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.8deg); }
-.plate-tile.is-polaroid:hover,
-.plate-tile.is-polaroid:focus-within {
-  transform: rotate(0deg) translateY(-4px) scale(1.012);
-  z-index: 3;
-  box-shadow:
-    0 2px 4px rgba(0, 0, 0, 0.92),
-    0 18px 34px rgba(0, 0, 0, 0.84),
-    0 30px 56px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6),
-    inset 0 -2px 3px rgba(48, 40, 30, 0.18),
-    inset 0 0 18px rgba(42, 34, 24, 0.12);
+@media (hover: hover) and (pointer: fine) {
+  .plate-tile.is-polaroid {
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
+  }
+  .plate-tile.is-polaroid:hover,
+  .plate-tile.is-polaroid:focus-visible {
+    transform: rotate(0deg) translateY(-4px) scale(1.012);
+    z-index: 3;
+    box-shadow:
+      0 14px 28px rgba(0, 0, 0, 0.68),
+      inset 0 1px 0 rgba(255, 255, 255, 0.58);
+  }
 }
 .plate-tile.is-polaroid .plate-tile-img-btn {
   position: relative;
@@ -924,20 +911,16 @@ main#main {
   background: #060708;
   border-radius: 1px;
   border: 1px solid rgba(18, 16, 13, 0.55);
-  box-shadow:
-    inset 0 2px 5px rgba(0, 0, 0, 0.9),
-    0 1px 0 rgba(255, 255, 255, 0.45);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.42);
 }
 .plate-tile.is-polaroid .plate-tile-img-btn::after {
   content: "";
   pointer-events: none;
   position: absolute;
   inset: 0;
-  box-shadow:
-    inset 0 0 24px rgba(0, 0, 0, 0.68),
-    inset 0 1px 2px rgba(0, 0, 0, 0.8);
   background:
-    linear-gradient(126deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.03) 26%, transparent 46%, rgba(0, 0, 0, 0.2) 100%);
+    radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.48) 100%),
+    linear-gradient(126deg, rgba(255, 255, 255, 0.11) 0%, transparent 40%, rgba(0, 0, 0, 0.16) 100%);
 }
 .plate-tile.is-polaroid .plate-tile-img-btn img.is-red {
   filter: contrast(1.13) saturate(0.7) brightness(0.88) sepia(0.11);
@@ -954,7 +937,6 @@ main#main {
   font-weight: 700;
   letter-spacing: 0.11em;
   color: rgba(30, 27, 23, 0.88);
-  text-shadow: 0 0 0.6px rgba(30, 27, 23, 0.3);
   text-transform: uppercase;
 }
 .plate-tile.is-polaroid .plate-tile-tag {
@@ -1471,4 +1453,16 @@ dialog#modal.is-lightbox::backdrop {
   .red-body-wrap,
   .blue-wrap { padding: 26px 24px 16px; }
   .gallery-grid { gap: 16px; }
+}
+
+@media (hover: none), (pointer: coarse) {
+  header,
+  .bottom-nav {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .plate-tile-img-btn img.is-red,
+  .plate-tile.is-polaroid .plate-tile-img-btn img.is-red {
+    filter: none;
+  }
 }
