@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=bd7b7447d49e';
+} from './entries.js?v=1b1c5a91e1aa';
 import { PLATE_DIMS } from './plate-dims.js?v=3111c73bf661';
 import { icon } from './icons.js?v=29eb457ab383';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -69,8 +69,8 @@ let wakeLockHandle = null;
 
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
 const app = {
-  activeTab: 'index',         // 'index' | 'gallery' | 'random' | 'library' | 'settings'
-  activeEntryId: INITIAL_ENTRY_ID,
+  activeTab: 'random',        // 'index' | 'gallery' | 'random' | 'library' | 'settings'
+  activeEntryId: null,
   currentId: INITIAL_ENTRY_ID,
   region: 'all',
   tag: 'all',
@@ -79,7 +79,7 @@ const app = {
 };
 
 const tabEntryIds = {
-  index: INITIAL_ENTRY_ID,
+  index: null,
   gallery: null,
   library: null
 };
@@ -140,7 +140,7 @@ function showToast(msg) {
   toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
 }
 
-// Restrained 240ms VHS tracking transition
+// Restrained 180ms VHS tracking transition
 let vhsTimer = null;
 function triggerVhsTransition() {
   if (!settings.animations) return;
@@ -150,7 +150,7 @@ function triggerVhsTransition() {
   void ov.offsetWidth;
   ov.classList.add('active');
   clearTimeout(vhsTimer);
-  vhsTimer = setTimeout(() => ov.classList.remove('active'), 250);
+  vhsTimer = setTimeout(() => ov.classList.remove('active'), 190);
 }
 
 // Smooth theme crossfade & segmented FLIP slide (sibling standard)
@@ -627,7 +627,15 @@ function renderDetailView(main) {
 }
 
 function renderDictionaryResultsHtml(list) {
-  if (!list.length) return '<p class="empty-msg">검색 조건에 맞는 항목이 없습니다.</p>';
+  if (!list.length) {
+    const hasFilter = Boolean(app.query.trim()) || app.region !== 'all' || app.tag !== 'all';
+    return `
+      <div class="empty-state">
+        <p class="empty-msg">일치하는 기록이 없습니다.</p>
+        ${hasFilter ? '<button type="button" class="empty-reset-btn" data-action="clear-filters">필터 초기화</button>' : ''}
+      </div>
+    `;
+  }
   return list.map((e) => `
     <button type="button" class="entry-row" data-action="open-entry" data-entry-id="${escapeHtml(e.id)}">
       <div>
@@ -643,8 +651,20 @@ function renderDictionaryResultsHtml(list) {
   `).join('');
 }
 
+function syncTagChipStates(baseList) {
+  document.querySelectorAll('#index-tag-row [data-action="toggle-tag"]').forEach((btn) => {
+    const tag = btn.dataset.tag;
+    const isActive = app.tag === tag;
+    const count = baseList.filter((e) => (e.tags || []).includes(tag)).length;
+    const isDim = count === 0 && !isActive;
+    btn.classList.toggle('is-dim', isDim);
+    btn.disabled = isDim;
+  });
+}
+
 function updateDictionaryResults() {
-  const list = filterEntries({ region: app.region, tag: app.tag, query: app.query });
+  const baseList = filterEntries({ region: app.region, tag: 'all', query: app.query });
+  const list = app.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(app.tag));
   const resultsEl = document.getElementById('dict-results');
   const countEl = document.getElementById('dict-count');
   const clearBtn = document.querySelector('.search-clear-btn');
@@ -652,6 +672,7 @@ function updateDictionaryResults() {
     resultsEl.innerHTML = renderDictionaryResultsHtml(list);
     if (countEl) countEl.textContent = `${list.length}편`;
     if (clearBtn) clearBtn.classList.toggle('hidden', !app.query);
+    syncTagChipStates(baseList);
   } else {
     renderIndexView(mainEl);
   }
@@ -659,7 +680,8 @@ function updateDictionaryResults() {
 
 function renderIndexView(main) {
   document.title = 'ARCHIVE 0 — 사전 탐색';
-  const list = filterEntries({ region: app.region, tag: app.tag, query: app.query });
+  const baseList = filterEntries({ region: app.region, tag: 'all', query: app.query });
+  const list = app.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(app.tag));
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => ENTRIES.some((e) => (e.tags || []).includes(t)));
   const activeRegions = REGIONS.filter((r) => r.id === 'all' || ENTRIES.some((e) => e.region === r.id));
 
@@ -676,8 +698,13 @@ function renderIndexView(main) {
         </div>
         <span id="dict-count" class="count-label">${list.length}편</span>
       </div>
-      <div class="pill-row" role="group" aria-label="유형·성질 태그 필터">
-        ${usedTags.map((t) => `<button type="button" class="chip-btn ${app.tag === t ? 'active' : ''}" data-action="toggle-tag" data-tag="${escapeHtml(t)}" aria-pressed="${app.tag === t ? 'true' : 'false'}">${escapeHtml(t)}</button>`).join('')}
+      <div id="index-tag-row" class="pill-row" role="group" aria-label="유형·성질 태그 필터">
+        ${usedTags.map((t) => {
+          const isActive = app.tag === t;
+          const count = baseList.filter((e) => (e.tags || []).includes(t)).length;
+          const isDim = count === 0 && !isActive;
+          return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="toggle-tag" data-tag="${escapeHtml(t)}" aria-pressed="${isActive ? 'true' : 'false'}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
+        }).join('')}
       </div>
       <div id="dict-results" class="hairline-list">
         ${renderDictionaryResultsHtml(list)}
@@ -903,6 +930,18 @@ let suppressPillClickUntil = 0;
 })();
 
 // Navigation, History & Random Draw
+function initRandomLanding() {
+  const pool = getRandomFilteredPool();
+  const list = pool.length ? pool : READY_ENTRIES;
+  if (!list.length) return;
+  const picked = list[Math.floor(Math.random() * list.length)];
+  randomHistory = [picked.id];
+  randomHistoryIndex = 0;
+  app.activeTab = 'random';
+  app.activeEntryId = picked.id;
+  app.currentId = picked.id;
+}
+
 function drawNextRandomEntry() {
   const pool = getRandomFilteredPool();
   if (!pool.length) {
@@ -996,6 +1035,7 @@ function switchTab(tab) {
   app.activeEntryId = remembered && ENTRY_MAP.has(remembered) ? remembered : null;
   if (app.activeEntryId) {
     app.currentId = app.activeEntryId;
+    try { history.replaceState({ entryId: app.activeEntryId, tab }, '', `#entry/${app.activeEntryId}`); } catch {}
     render(0);
   } else {
     try { history.replaceState({ tab }, '', `#${tab}`); } catch {}
@@ -1044,6 +1084,7 @@ function applyHashLocation(hashStr) {
   }
   if (h === 'random') {
     app.activeTab = 'random';
+    app.activeEntryId = null;
     return;
   }
   let eid = '';
@@ -1051,6 +1092,7 @@ function applyHashLocation(hashStr) {
   else if (h.startsWith('entry=')) eid = h.slice(6);
   const resolved = LEGACY_ENTRY_ID_MAP[eid] || eid;
   if (resolved && ENTRY_MAP.has(resolved)) {
+    if (app.activeTab === 'random') app.activeTab = 'index';
     app.activeEntryId = resolved;
     app.currentId = resolved;
   }
@@ -1061,6 +1103,10 @@ window.addEventListener('popstate', (event) => {
   if (state?.entryId && ENTRY_MAP.has(state.entryId)) {
     if (state.tab) app.activeTab = state.tab;
     openEntry(state.entryId, false, false);
+  } else if (state?.tab && ['index', 'gallery', 'library', 'settings'].includes(state.tab)) {
+    app.activeTab = state.tab;
+    app.activeEntryId = null;
+    render(tabScrollY[state.tab] || 0);
   } else if (app.activeEntryId) {
     closeEntryPage(true);
   }
@@ -1070,6 +1116,9 @@ window.addEventListener('hashchange', () => {
   const prevTab = app.activeTab;
   const prevEntry = app.activeEntryId;
   applyHashLocation(window.location.hash);
+  if (app.activeTab === 'random' && !app.activeEntryId) {
+    initRandomLanding();
+  }
   if (app.activeTab !== prevTab || app.activeEntryId !== prevEntry) {
     render(0);
   }
@@ -1193,11 +1242,17 @@ document.addEventListener('click', (event) => {
     const input = document.getElementById('index-search');
     if (input) { input.value = ''; input.focus(); }
     updateDictionaryResults();
+  } else if (action === 'clear-filters') {
+    app.query = '';
+    app.region = 'all';
+    app.tag = 'all';
+    renderIndexView(mainEl);
   } else if (action === 'set-region') {
     app.region = actionEl.dataset.region;
     if (app.region === 'all') app.tag = 'all';
     renderIndexView(mainEl);
   } else if (action === 'toggle-tag') {
+    if (actionEl.disabled) return;
     const nextTag = actionEl.dataset.tag;
     app.tag = app.tag === nextTag ? 'all' : nextTag;
     renderIndexView(mainEl);
@@ -1213,13 +1268,22 @@ document.addEventListener('click', (event) => {
   } else if (action === 'set-random-status') {
     randomFilter.readStatus = actionEl.dataset.status;
     modalEl.innerHTML = renderRandomFilterModalContent();
+    const metaEl = document.querySelector('.random-toolbar-meta');
+    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
+    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
   } else if (action === 'set-random-region') {
     randomFilter.region = actionEl.dataset.region;
     modalEl.innerHTML = renderRandomFilterModalContent();
+    const metaEl = document.querySelector('.random-toolbar-meta');
+    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
+    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
   } else if (action === 'reset-random-filter') {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
     modalEl.innerHTML = renderRandomFilterModalContent();
+    const metaEl = document.querySelector('.random-toolbar-meta');
+    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
+    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
   } else if (action === 'set-theme') {
     const nextTheme = actionEl.dataset.themeOpt;
     if (settings.theme === nextTheme) return;
@@ -1420,5 +1484,8 @@ document.addEventListener('keydown', (event) => {
 
 // Boot
 applyHashLocation(window.location.hash);
+if (app.activeTab === 'random' && !app.activeEntryId) {
+  initRandomLanding();
+}
 applySettingsToDocument(settings);
 render(0);

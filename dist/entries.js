@@ -300,7 +300,7 @@ export const ENTRIES = [
     no: 17,
     nameKo: '파주주',
     nameEn: 'PAZUZU',
-    nameOrig: 'Pazuzu / 𒀭𒅆𒁉',
+    nameOrig: 'Pazuzu',
     region: 'middle-east',
     regionLabel: 'MIDDLE EAST',
     tags: ['중동', '악마', '자연'],

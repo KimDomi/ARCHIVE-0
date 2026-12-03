@@ -119,7 +119,7 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
 }
 html[data-pill="red"] .grain-overlay { opacity: 0.45; }
 
-/* Restrained 240ms VHS tracking transition */
+/* Restrained 180ms VHS tracking transition */
 #vhs-overlay {
   pointer-events: none;
   position: fixed;
@@ -127,7 +127,7 @@ html[data-pill="red"] .grain-overlay { opacity: 0.45; }
   z-index: 90;
   opacity: 0;
   overflow: hidden;
-  background: rgba(6, 8, 10, 0.24);
+  background: rgba(6, 8, 10, 0.08);
 }
 #vhs-overlay::after {
   content: "";
@@ -136,10 +136,10 @@ html[data-pill="red"] .grain-overlay { opacity: 0.45; }
   right: 0;
   height: 16%;
   top: -20%;
-  background: linear-gradient(180deg, transparent, rgba(220, 228, 224, 0.13), transparent);
+  background: linear-gradient(180deg, transparent, rgba(220, 228, 224, 0.14), transparent);
 }
-#vhs-overlay.active { animation: vhsFade 240ms ease-out forwards; }
-#vhs-overlay.active::after { animation: vhsBar 240ms linear forwards; }
+#vhs-overlay.active { animation: vhsFade 180ms ease-out forwards; }
+#vhs-overlay.active::after { animation: vhsBar 180ms linear forwards; }
 @keyframes vhsFade {
   0% { opacity: 0; }
   25% { opacity: 1; }
@@ -488,6 +488,11 @@ main#main { flex: 1; padding-bottom: 84px; min-width: 0; }
   transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
 }
 .chip-btn.active { background: var(--surface); color: var(--ink); border-color: var(--ink); }
+.chip-btn.is-dim,
+.chip-btn:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
 .count-label { font-family: var(--font-mono); font-size: 11px; color: var(--muted); flex-shrink: 0; }
 
 /* Horizontal pill rows with drag scroll & edge fades (sibling standard) */
@@ -532,6 +537,29 @@ main#main { flex: 1; padding-bottom: 84px; min-width: 0; }
 .entry-row-summary { margin: 6px 0 0; font-size: 0.78rem; line-height: 1.6; color: var(--body); }
 .entry-row-arrow { font-size: 11px; color: var(--muted); padding-top: 3px; flex-shrink: 0; }
 .empty-msg { padding: 36px 0; text-align: center; font-size: 0.84rem; color: var(--muted); }
+.empty-state {
+  padding: 38px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.empty-state .empty-msg {
+  margin: 0;
+  padding: 0;
+}
+.empty-reset-btn {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+.empty-reset-btn:hover { border-color: var(--ink); }
 
 /* Gallery Grid */
 .gallery-toolbar {

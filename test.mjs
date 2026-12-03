@@ -17,6 +17,7 @@ assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.le
 
 for (const e of READY_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
+  assert.ok(!/[\u{12000}-\u{123FF}]/u.test(e.nameOrig || ''), `Unsupported cuneiform glyph in nameOrig on ${e.id}`);
   assert.ok(Array.isArray(e.tags) && e.tags.length >= 2, `Missing tags on ${e.id}`);
   for (const t of e.tags) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
