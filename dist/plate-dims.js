@@ -4,6 +4,10 @@ export const PLATE_DIMS = {
     1200,
     606
   ],
+  "media/blue/banshee.webp": [
+    1200,
+    820
+  ],
   "media/blue/eoduksini.webp": [
     846,
     1200
@@ -41,6 +45,10 @@ export const PLATE_DIMS = {
     1200
   ],
   "media/red/amaterasu.webp": [
+    960,
+    717
+  ],
+  "media/red/banshee.webp": [
     960,
     717
   ],
@@ -89,6 +97,14 @@ export const PLATE_DIMS = {
     242
   ],
   "media/thumbs/amaterasu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/banshee-blue.webp": [
+    480,
+    328
+  ],
+  "media/thumbs/banshee-red.webp": [
     480,
     358
   ],

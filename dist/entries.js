@@ -626,6 +626,61 @@ export const ENTRIES = [
         { label: 'Reddit r/norsemythology — 크라켄 문헌 기원(왕의 거울·폰토피단)', url: 'https://www.reddit.com/r/norsemythology/comments/1kz4njp/need_help_with_info_on_the_kraken/?tl=ko' }
       ]
     }
+  },
+  {
+    id: 'banshee',
+    no: 23,
+    nameKo: '밴시',
+    nameEn: 'BANSHEE',
+    nameOrig: 'Bean Sí / Ben Síde',
+    region: 'europe',
+    regionLabel: 'IRELAND',
+    tags: ['유럽', '요정', '괴담'],
+    summary: '고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.',
+    relatedIds: ['kraken', 'fafnir'],
+    ready: true,
+    red: {
+      image: 'media/red/banshee.webp',
+      epigraph: '죽음이 임박한 가문의 문턱 아래, 밤안개 속에서 울음소리보다 먼저 기괴한 숨결이 스며든다.',
+      paragraphs: [
+        '아일랜드 남부 옛 성터 인근에서 회수한 1997년 현장 카세트에는 사람의 성대가 낼 수 없는 고주파 비명이 담겨 있었다. 고사목 아래 웅크린 검은 로브의 형체는 손으로 얼굴을 가린 채 흔들렸고, 녹음이 끊긴 사흘 뒤 일가의 마지막 후손이 숨진 채 발견되었다. 그 울음은 부고를 알리는 신호가 아니라 수명을 뜯어내는 포식에 가까웠다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Banshee.jpg (Public domain)
+      image: 'media/blue/banshee.webp',
+      caption: '토머스 크로프턴 크로커 《아일랜드 남부의 요정 전설과 구전》(1825·1834) W. H. 브룩 삽화 〈번워스의 밴시〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '밴시(Banshee)는 아일랜드와 스코틀랜드 게일 문화권에서 가문의 죽음을 통곡으로 예고한다고 전해지는 여성 요정(이스시, Aos Sí)이다. 인간을 직접 해치는 악령이라기보다 특정 혈통에 깃들어 임박한 부고를 알리는 전령의 성격이 강하다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 고대 아일랜드어로 ‘요정 언덕의 여인’을 뜻하는 ‘벤 시데(ben síde)’가 현대 아일랜드어 ‘반 시(bean sí)’를 거쳐 영어화된 것이다. 아일랜드 장례 풍습에서 시신을 앞에 두고 슬픈 곡을 하던 전문 곡비 ‘반 킨터(bean chaointe)’의 전통이 요정 전승과 결합해 형성된 것으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따라 초록 드레스에 회색 망토를 걸친 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리의 여인 등 다양한 모습으로 묘사된다. 주로 밤중에 냇가나 고사목 아래, 성터 부근에 나타나 비통하게 울부짖으며, 여러 명의 밴시가 함께 나타나면 위대한 인물이나 성자의 죽음을 뜻한다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '19세기 낭만주의 민속 수집과 W. B. 예이츠의 저술을 통해 널리 알려진 뒤, 현대 판타지 소설과 RPG에서는 비명으로 적을 무력화하는 언데드형 몬스터로 자주 재해석되었다. 《던전 앤 드래곤》, 《워크래프트》 시리즈의 실바나스 윈드러너, 《페이트》 시리즈 등 수많은 작품에 차용되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 반시 (요정)', url: 'https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)' },
+        { label: '나무위키 — 밴시', url: 'https://namu.wiki/w/%EB%B0%B4%EC%8B%9C' }
+      ]
+    }
   }
 ];
 
