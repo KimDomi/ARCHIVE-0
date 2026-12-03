@@ -57,9 +57,9 @@ html[data-pill="blue"][data-theme="dark"] {
 
 body {
   margin: 0;
-  min-height: 100vh;
+  min-height: 100dvh;
   font-family: var(--font-sans);
-  background: var(--outer-bg);
+  background: var(--bg);
   color: var(--ink);
   transition: background-color 0.28s ease;
 }
@@ -74,26 +74,17 @@ a:hover { text-decoration: underline; }
 
 .app-shell {
   width: 100%;
-  max-width: 430px;
-  min-height: 100vh;
+  max-width: 960px;
+  min-width: 0;
+  min-height: 100dvh;
   margin: 0 auto;
   position: relative;
   background: var(--bg);
   color: var(--ink);
   display: flex;
   flex-direction: column;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.28s ease, color 0.28s ease;
-}
-
-@media (min-width: 520px) {
-  body { padding: 20px 16px 32px; }
-  .app-shell {
-    min-height: 820px;
-    border-radius: 28px;
-    border: 1px solid var(--border);
-    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
-  }
 }
 
 /* Film grain only in Red Pill */
@@ -189,6 +180,7 @@ html[data-pill="red"] .grain-overlay { opacity: 0.45; }
 
 .mode-switch {
   position: relative;
+  cursor: pointer;
   display: inline-grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -292,7 +284,7 @@ html[data-animations="off"] .mode-dot {
 .red-hero-btn { display: block; width: 100%; position: relative; }
 .red-hero-img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
   filter: contrast(1.07) saturate(0.82) brightness(0.95);
@@ -515,10 +507,11 @@ html[data-animations="off"] .mode-dot {
 .bottom-nav {
   position: fixed;
   bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  margin: 0 auto;
   width: 100%;
-  max-width: 430px;
+  max-width: 960px;
   height: 64px;
   z-index: 40;
   display: grid;
@@ -671,6 +664,7 @@ html[data-fontsize="large"] { --body-size: 1.07rem; --body-lh: 2.0; }
   filter: contrast(1.07) saturate(0.82) brightness(0.95);
 }
 .plate-tile-foot {
+  width: 100%;
   padding: 9px 10px;
   display: flex;
   align-items: center;
@@ -851,8 +845,8 @@ html.is-theme-switching .di-action-btn {
 html[data-animations="off"] .di-segmented button.active.is-sliding::before {
   animation: none !important;
 }
-html[data-animations="off"] .setting-switch-track,
-html[data-animations="off"] .setting-switch-thumb {
+html[data-animations="off"] .setting-switch:not(#btn-toggle-anim) .setting-switch-track,
+html[data-animations="off"] .setting-switch:not(#btn-toggle-anim) .setting-switch-thumb {
   transition: none !important;
 }
 
@@ -940,7 +934,7 @@ html[data-animations="off"] .setting-switch-thumb {
 .detail-fab-stack {
   position: fixed;
   bottom: calc(74px + env(safe-area-inset-bottom, 0px));
-  right: max(14px, calc(50% - 201px));
+  right: max(14px, calc(50% - 466px));
   z-index: 45;
   display: flex;
   flex-direction: column;
@@ -973,4 +967,182 @@ html[data-animations="off"] .setting-switch-thumb {
 .detail-scroll-btn.is-edge {
   opacity: 0.3;
   pointer-events: none;
+}
+
+
+/* Responsive PC Layout (Dictionnaire Infernal 960px scale) */
+.red-body-wrap,
+.blue-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.blue-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.archival-plate {
+  max-width: min(100%, 520px);
+  margin: 0 auto;
+}
+
+@media (min-width: 540px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (min-width: 640px) {
+  .red-hero-wrap {
+    max-width: 672px;
+    margin: 24px auto 0;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+  }
+  .red-hero-img {
+    max-height: 70vh;
+  }
+  .lightbox img {
+    max-width: min(92vw, 820px);
+    max-height: 82vh;
+  }
+}
+
+@media (min-width: 680px) {
+  .top-bar {
+    padding: 0 24px;
+  }
+  .page-pad {
+    padding: 20px 24px 48px;
+  }
+  .red-body-wrap,
+  .blue-wrap {
+    padding: 26px 24px 52px;
+  }
+  .gallery-grid {
+    gap: 16px;
+  }
+}
+
+/* Red Mode Evidence Polaroid Gallery (Photorealistic SX-70 / 600 Darkroom Prints) */
+.gallery-grid.is-polaroid-grid {
+  gap: 24px 16px;
+  padding: 10px 4px 24px;
+}
+.plate-tile.is-polaroid {
+  position: relative;
+  background-color: #d9d3c7;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.075'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 22% 16%, rgba(255, 252, 244, 0.42) 0%, transparent 58%),
+    radial-gradient(ellipse at 85% 92%, rgba(92, 78, 58, 0.22) 0%, transparent 54%),
+    linear-gradient(170deg, #e2ddd2 0%, #d4cec1 58%, #c6bfb0 100%);
+  border: 1px solid rgba(255, 250, 240, 0.24);
+  border-radius: 2px;
+  padding: 10px 10px 0;
+  overflow: visible;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.9),
+    0 10px 22px rgba(0, 0, 0, 0.72),
+    0 22px 44px rgba(0, 0, 0, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 3px rgba(48, 40, 30, 0.22),
+    inset 0 0 22px rgba(42, 34, 24, 0.16);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
+}
+/* Subtle bottom chemical-pod crease line on authentic Polaroid cardstock */
+.plate-tile.is-polaroid::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 5px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(58, 48, 36, 0.13) 20%, rgba(58, 48, 36, 0.13) 80%, transparent);
+}
+.plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-1.5deg); }
+.plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(1.15deg); }
+.plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.8deg); }
+.plate-tile.is-polaroid:hover,
+.plate-tile.is-polaroid:focus-within {
+  transform: rotate(0deg) translateY(-4px) scale(1.012);
+  z-index: 3;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.92),
+    0 18px 34px rgba(0, 0, 0, 0.84),
+    0 30px 56px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -2px 3px rgba(48, 40, 30, 0.18),
+    inset 0 0 18px rgba(42, 34, 24, 0.12);
+}
+/* Recessed glossy instant-film emulsion window (strict 1:1) */
+.plate-tile.is-polaroid .plate-tile-img-btn {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #060708;
+  border-radius: 1px;
+  border: 1px solid rgba(18, 16, 13, 0.55);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.9),
+    0 1px 0 rgba(255, 255, 255, 0.45);
+}
+/* Glossy mylar film sheen + darkroom edge vignette */
+.plate-tile.is-polaroid .plate-tile-img-btn::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    inset 0 0 24px rgba(0, 0, 0, 0.68),
+    inset 0 1px 2px rgba(0, 0, 0, 0.8);
+  background:
+    linear-gradient(126deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.03) 26%, transparent 46%, rgba(0, 0, 0, 0.2) 100%);
+}
+.plate-tile.is-polaroid .plate-tile-img-btn img.is-red {
+  filter: contrast(1.13) saturate(0.7) brightness(0.88) sepia(0.11);
+}
+/* Deep authentic Polaroid bottom chin */
+.plate-tile.is-polaroid .plate-tile-foot {
+  min-height: 58px;
+  padding: 14px 4px 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.plate-tile.is-polaroid .plate-tile-name {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: rgba(30, 27, 23, 0.88);
+  text-shadow: 0 0 0.6px rgba(30, 27, 23, 0.3);
+  text-transform: uppercase;
+}
+.plate-tile.is-polaroid .plate-tile-tag {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  color: rgba(74, 67, 57, 0.8);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+.plate-tile.is-polaroid .entry-row-arrow {
+  display: none;
+}
+html[data-animations="off"] .plate-tile.is-polaroid {
+  transition: none;
+}
+@media (min-width: 540px) {
+  .gallery-grid.is-polaroid-grid {
+    gap: 30px 24px;
+    padding: 14px 8px 30px;
+  }
+  .plate-tile.is-polaroid {
+    padding: 12px 12px 0;
+  }
+  .plate-tile.is-polaroid .plate-tile-foot {
+    min-height: 70px;
+    padding: 16px 4px 22px;
+  }
 }

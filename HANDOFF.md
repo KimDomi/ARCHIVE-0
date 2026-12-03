@@ -7,7 +7,7 @@
 ## 1. 프로젝트 개요
 
 - **프로젝트명**: **ARCHIVE 0** (`font-weight: 900` 헤비 고딕 워드마크)
-- **핵심 콘셉트**: 세계 각국의 신화·민속·괴이를 **레드 모드(V/H/S 파운드 푸티지 몰입)**와 **블루 모드(객관 아카이브 도감)** 두 가지 시점으로 교차 열람하는 모바일 우선(430px) 웹앱
+- **핵심 콘셉트**: 세계 각국의 신화·민속·괴이를 **레드 모드(V/H/S 파운드 푸티지 몰입)**와 **블루 모드(객관 아카이브 도감)** 두 가지 시점으로 교차 열람하는 모바일·PC 반응형(최대 960px, 지옥사전 스케일) 웹앱
 - **레퍼런스 아키텍처**: [지옥사전 — Dictionnaire Infernal](https://dictionnaire-infernal-app.pages.dev/)
 - **기술 스택**: 제로 번들러 Vanilla ES Modules (`dist/`), Cloudflare Pages (`wrangler.jsonc`), Capacitor Android (`capacitor.config.json`), WebP 자동 변환(`scripts-media.mjs`), SHA-256 캐시 버스팅(`scripts-versions.mjs`)
 
@@ -16,9 +16,9 @@
 ## 2. 확정된 듀얼 시점 기획 (Red / Blue)
 
 ### 레드 모드 (`data-pill="red"`, 몰입 / V/H/S 아카이브)
-- **비주얼**: 딥 블랙(`#050607`), 은은한 VHS 스캔라인, 채도를 낮춘 현대 목격 사진 스타일 AI 이미지, 절제된 240ms 트래킹 바 전환
-- **익명성(공포감 조성)**: 상세 페이지 상단, 이미지 확대 캡션, 하단 이전/다음 카드, 브라우저 탭 제목 모두 **항목명을 숨기고 `TAPE XX // REGION` 또는 `TAPE XX` 코드만 표시**
-- **서사**: 구전·원전 전승을 현대 목격담·아카이브 기록 톤의 순수 산문으로만 구성
+- **비주얼**: 딥 블랙(`#050607`), 은은한 VHS 스캔라인, 채도를 낮춘 4:3 비율의 1990년대 VHS 파운드 풋티지 목격 사진, 절제된 240ms 트래킹 바 전환
+- **라벨 규칙**: 넘버링 없이 **`CASE // 영문 표제어 // REGION`** 형식을 사용(단일 국가는 `KOREA`·`JAPAN`, 다지역 전승은 `EAST ASIA`·`NORTH AMERICA` 등 광역 표기)
+- **서사**: 구전·원전 전승을 현대 목격담·아카이브 기록 톤의 순수 산문 **최대 2문단(항목명 미노출)**으로 압축 구성
 - **삭제된 기능**: 테이프 노이즈 오디오(Web Audio API) 및 스피커 버튼 삭제 완료
 
 ### 블루 모드 (`data-pill="blue"`, 객관 아카이브 도감)
@@ -48,18 +48,20 @@
 모든 항목의 `tags`는 아래 닫힌 목록에서만 조합합니다.
 
 - **문화권 (`CULTURE_TAGS`, 8종)**: `한국`, `일본`, `중국`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
-- **유형 (`TYPE_TAGS`, 14종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `인물`, `유물`, `장소`
+- **유형 (`TYPE_TAGS`, 13종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물`, `장소`
 - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
 
 ---
 
-## 5. 현재 수록된 샘플 항목 (3종)
+## 5. 현재 수록된 항목 (5종 완성)
 
 | 번호 | ID | 표제어 | 지역 코드 | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
 | 01 | `zeus` | 제우스 | `GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키(제우스)](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키(세멜레)](https://namu.wiki/w/%EC%84%B8%EB%A9%9C%EB%A0%88) |
 | 02 | `gumiho` | 구미호 | `KOREA` | `한국`, `괴수`, `변신`, `괴담` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8), [국립아시아문화전당 아카이브](http://archive.acc.go.kr/infoResManage/infoResManageView.do?ifmrsId=917642) |
 | 03 | `eoduksini` | 어둑시니 | `KOREA` | `한국`, `유령`, `금기`, `괴담` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
+| 15 | `amaterasu` | 아마테라스 | `JAPAN` | `일본`, `신격`, `장소`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B8%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
+| 16 | `wendigo` | 웬디고 | `NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
 
 ---
 

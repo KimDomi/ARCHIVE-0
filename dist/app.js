@@ -1,5 +1,5 @@
-import { REGIONS, TYPE_TAGS, TRAIT_TAGS, ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, filterEntries } from './entries.js?v=1d3cc47c1801';
-import { PLATE_DIMS } from './plate-dims.js?v=ff7be84059fe';
+import { REGIONS, TYPE_TAGS, TRAIT_TAGS, ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, filterEntries } from './entries.js?v=16cf088dccbb';
+import { PLATE_DIMS } from './plate-dims.js?v=3111c73bf661';
 import { icon } from './icons.js?v=29eb457ab383';
 import { exportNativeBackup, installNativeNavigation, requestScreenLock, screenLockAvailable, storageNotice } from './native.js?v=3197cf683a29';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f235df58d92f';
@@ -49,14 +49,28 @@ let settings = loadSettings();
 let userState = loadUserState();
 let wakeLockHandle = null;
 
+const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
 const app = {
-  page: 'detail',
-  currentId: READY_ENTRIES[0]?.id || 'zeus',
+  activeTab: 'index',           // 'index' | 'gallery' | 'random' | 'library' | 'settings'
+  activeEntryId: INITIAL_ENTRY_ID,
+  currentId: INITIAL_ENTRY_ID,
   region: 'all',
   tag: 'all',
   query: '',
-  galleryRegion: 'all',   // 'all' | region.id
-  ambientOn: false
+  galleryRegion: 'all'          // 'all' | region.id
+};
+
+const tabEntryIds = {
+  index: INITIAL_ENTRY_ID,
+  gallery: null,
+  library: null
+};
+
+const tabScrollY = {
+  index: 0,
+  gallery: 0,
+  library: 0,
+  settings: 0
 };
 
 if (location.hash === '#mode=blue') settings = saveSettings({ ...settings, pillMode: 'blue' });
@@ -127,7 +141,7 @@ function attachReadSentinel() {
   if (!sentinel || !('IntersectionObserver' in window)) return;
   readObserver = new IntersectionObserver((entries) => {
     for (const item of entries) {
-      if (item.isIntersecting && app.page === 'detail') {
+      if (item.isIntersecting && app.activeEntryId) {
         markEntryAsRead(app.currentId);
       }
     }
@@ -202,7 +216,7 @@ function openBackupModal() {
 // Header & Bottom Nav Sync
 function syncHeaderAndNav() {
   const brandBtn = document.getElementById('btn-brand');
-  brandBtn.innerHTML = `${icon(app.page === 'detail' ? 'chevron-left' : 'book-open')}<span class="brand-wordmark">ARCHIVE 0</span>`;
+  brandBtn.innerHTML = `${icon(app.activeEntryId ? 'chevron-left' : 'book-open')}<span class="brand-wordmark">ARCHIVE 0</span>`;
 
   const redBtn = document.getElementById('btn-pill-red');
   const blueBtn = document.getElementById('btn-pill-blue');
@@ -211,7 +225,7 @@ function syncHeaderAndNav() {
   redBtn.setAttribute('aria-pressed', String(settings.pillMode === 'red'));
   blueBtn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
 
-  const isDetail = app.page === 'detail';
+  const isDetail = Boolean(app.activeEntryId);
   const readBtn = document.getElementById('btn-read-icon');
   const bmBtn = document.getElementById('btn-bookmark');
   readBtn.classList.toggle('hidden', !isDetail);
@@ -235,32 +249,38 @@ function syncHeaderAndNav() {
   document.querySelectorAll('.nav-tab').forEach((btn) => {
     const t = tabs.find((x) => x.id === btn.dataset.tab);
     if (!t) return;
-    btn.classList.toggle('active', app.page === t.id);
+    btn.classList.toggle('active', app.activeTab === t.id);
     btn.innerHTML = `${icon(t.icon)}<span>${t.label}</span>${t.id === 'library' && anySaved ? '<span class="nav-dot"></span>' : ''}`;
   });
 }
 
 // Views
+function getCaseName(entry) {
+  return String(entry?.nameEn || entry?.id || '').toUpperCase();
+}
+function getCaseCode(entry) {
+  return `CASE // ${getCaseName(entry)} // ${entry.regionLabel}`;
+}
+
 function renderDetailPagerHtml(entryId) {
   const idx = READY_ENTRIES.findIndex((e) => e.id === entryId);
   if (idx < 0 || READY_ENTRIES.length < 2) return '';
   const prev = idx > 0 ? READY_ENTRIES[idx - 1] : null;
   const next = idx < READY_ENTRIES.length - 1 ? READY_ENTRIES[idx + 1] : null;
   const isRed = settings.pillMode === 'red';
-  const fmtNo = (e) => (isRed ? 'TAPE ' : 'NO.') + String(e.no).padStart(2, '0');
   return `
     <div class="detail-footer">
       <nav class="detail-prev-next" aria-label="이전 및 다음 항목 이동">
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-nav-entry="${escapeHtml(prev.id)}">
-              <span class="pn-dir">${isRed ? '← 이전 기록' : `← 이전 항목 (${fmtNo(prev)})`}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? fmtNo(prev) : prev.nameKo)}</strong>
+              <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE // ${getCaseName(prev)}` : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-nav-entry="${escapeHtml(next.id)}">
-              <span class="pn-dir">${isRed ? '다음 기록 →' : `다음 항목 (${fmtNo(next)}) →`}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? fmtNo(next) : next.nameKo)}</strong>
+              <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE // ${getCaseName(next)}` : next.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
@@ -270,8 +290,8 @@ function renderDetailPagerHtml(entryId) {
 
 function renderDetailView(main) {
   const entry = ENTRY_MAP.get(app.currentId) || READY_ENTRIES[0];
-  const noStr = String(entry.no).padStart(2, '0');
-  document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — TAPE ${noStr}` : `ARCHIVE 0 — ${entry.nameKo}`;
+  const caseCode = getCaseCode(entry);
+  document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
   prefetchEntryImages(entry);
 
   if (settings.pillMode === 'red') {
@@ -279,12 +299,12 @@ function renderDetailView(main) {
       <article>
         <div class="red-hero-wrap">
           <button type="button" id="btn-zoom-hero" class="red-hero-btn">
-            <img src="${escapeHtml(entry.red.image)}" alt="TAPE ${noStr}" class="red-hero-img" />
+            <img src="${escapeHtml(entry.red.image)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
             <div class="vhs-scanlines"></div>
             <div class="red-hero-fade"></div>
           </button>
           <div class="red-hero-meta">
-            <h1 class="tape-code">TAPE ${noStr} // ${escapeHtml(entry.regionLabel)}</h1>
+            <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
           </div>
         </div>
         <div class="red-body-wrap">
@@ -299,14 +319,13 @@ function renderDetailView(main) {
     `;
 
     document.getElementById('btn-zoom-hero').addEventListener('click', () => {
-      openLightbox(entry.red.image, `TAPE ${noStr} // ${entry.regionLabel}`);
+      openLightbox(entry.red.image, caseCode);
     });
   } else {
     const related = (entry.relatedIds || []).map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
     main.innerHTML = `
       <article class="blue-wrap">
         <div class="blue-header">
-          <p class="blue-code">NO.${noStr}</p>
           <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
           <p class="blue-tags">${escapeHtml((entry.tags || []).join(' · '))}</p>
         </div>
@@ -374,13 +393,12 @@ function renderIndexView(main) {
       </div>
       <div class="filter-bar">
         <div class="filter-chips">
-          ${REGIONS.map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-region="${r.id}">${r.label}</button>`).join('')}
+          ${REGIONS.filter((r) => r.id === 'all' || ENTRIES.some((e) => e.region === r.id)).map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-region="${r.id}">${r.label}</button>`).join('')}
         </div>
         <span class="count-label">${list.length}편</span>
       </div>
       <div class="pill-row" style="padding-bottom:10px;" role="group" aria-label="유형·성질 태그 필터">
-        <button type="button" class="chip-btn ${app.tag === 'all' ? 'active' : ''}" data-tag="all">전체 태그</button>
-        ${usedTags.map((t) => `<button type="button" class="chip-btn ${app.tag === t ? 'active' : ''}" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}
+        ${usedTags.map((t) => `<button type="button" class="chip-btn ${app.tag === t ? 'active' : ''}" data-tag="${escapeHtml(t)}" aria-pressed="${app.tag === t ? 'true' : 'false'}">${escapeHtml(t)}</button>`).join('')}
       </div>
       <div class="hairline-list">
         ${list.map((e) => `
@@ -410,10 +428,18 @@ function renderIndexView(main) {
     try { next.setSelectionRange(pos, pos); } catch {}
   });
   main.querySelectorAll('[data-region]').forEach((btn) => {
-    btn.addEventListener('click', () => { app.region = btn.dataset.region; renderIndexView(main); });
+    btn.addEventListener('click', () => {
+      app.region = btn.dataset.region;
+      if (app.region === 'all') app.tag = 'all';
+      renderIndexView(main);
+    });
   });
   main.querySelectorAll('[data-tag]').forEach((btn) => {
-    btn.addEventListener('click', () => { app.tag = btn.dataset.tag; renderIndexView(main); });
+    btn.addEventListener('click', () => {
+      const nextTag = btn.dataset.tag;
+      app.tag = app.tag === nextTag ? 'all' : nextTag;
+      renderIndexView(main);
+    });
   });
   main.querySelectorAll('[data-entry-id]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -433,11 +459,10 @@ function renderGalleryView(main) {
   const cards = [];
   for (const e of READY_ENTRIES) {
     if (app.galleryRegion !== 'all' && e.region !== app.galleryRegion) continue;
-    const noStr = String(e.no).padStart(2, '0');
     if (mode === 'red' && e.red?.image) {
-      cards.push({ id: e.id, mode: 'red', name: e.nameKo, tag: `TAPE ${noStr}`, src: getThumbSrc(e, 'red'), full: e.red.image, caption: `${e.nameKo} — TAPE ${noStr}` });
+      cards.push({ id: e.id, mode: 'red', name: `CASE // ${getCaseName(e)}`, tag: e.regionLabel, src: getThumbSrc(e, 'red'), full: e.red.image, caption: getCaseCode(e) });
     } else if (mode === 'blue' && e.blue?.image) {
-      cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: `NO.${noStr}`, src: getThumbSrc(e, 'blue'), full: e.blue.image, caption: `${e.nameKo} — ${e.blue.caption || ''}` });
+      cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: getThumbSrc(e, 'blue'), full: e.blue.image, caption: `${e.nameKo} — ${e.blue.caption || ''}` });
     }
   }
 
@@ -450,20 +475,20 @@ function renderGalleryView(main) {
       </div>
 
       ${cards.length ? `
-        <div class="gallery-grid">
-          ${cards.map((c, i) => `
-            <div class="plate-tile">
-              <button type="button" class="plate-tile-img-btn" data-gal-zoom="${i}">
+        <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}">
+          ${cards.map((c) => `
+            <button type="button" class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}" data-gal-id="${c.id}">
+              <span class="plate-tile-img-btn">
                 <img src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" />
-              </button>
-              <button type="button" class="plate-tile-foot" data-gal-id="${c.id}">
-                <div>
-                  <p class="plate-tile-name">${escapeHtml(c.name)}</p>
-                  <p class="plate-tile-tag">${escapeHtml(c.tag)}</p>
-                </div>
+              </span>
+              <span class="plate-tile-foot">
+                <span>
+                  <span class="plate-tile-name" style="display:block;">${escapeHtml(c.name)}</span>
+                  ${c.tag ? `<span class="plate-tile-tag" style="display:block;">${escapeHtml(c.tag)}</span>` : ''}
+                </span>
                 <span class="entry-row-arrow">→</span>
-              </button>
-            </div>
+              </span>
+            </button>
           `).join('')}
         </div>
       ` : '<p class="empty-msg">조건에 맞는 삽화가 없습니다.</p>'}
@@ -474,13 +499,7 @@ function renderGalleryView(main) {
     btn.addEventListener('click', () => { app.galleryRegion = btn.dataset.gregion; renderGalleryView(main); });
   });
   main.querySelectorAll('[data-gal-id]').forEach((btn) => {
-    btn.addEventListener('click', () => openEntry(btn.dataset.galId, false));
-  });
-  main.querySelectorAll('[data-gal-zoom]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const c = cards[Number(btn.dataset.galZoom)];
-      if (c) openLightbox(c.full, c.caption);
-    });
+    btn.addEventListener('click', () => openEntry(btn.dataset.galId));
   });
 }
 
@@ -593,8 +612,8 @@ function renderSettingsView(main) {
     <section class="page-pad">
       <div class="di-panel">
         <div class="di-setting-row">
-          <span class="di-setting-label">파란 약 테마</span>
-          <div class="di-segmented" data-segmented="theme" role="group" aria-label="파란 약 테마">
+          <span class="di-setting-label">블루 모드 테마</span>
+          <div class="di-segmented" data-segmented="theme" role="group" aria-label="블루 모드 테마">
             <button type="button" class="${settings.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark" aria-label="다크" title="다크">${icon('theme-dark')}</button>
             <button type="button" class="${settings.theme === 'light' ? 'active' : ''}" data-theme-opt="light" aria-label="페이퍼" title="페이퍼">${icon('theme-light')}</button>
             <button type="button" class="${settings.theme === 'system' ? 'active' : ''}" data-theme-opt="system" aria-label="시스템" title="시스템">${icon('theme-system')}</button>
@@ -617,7 +636,7 @@ function renderSettingsView(main) {
         </div>
 
         <div class="di-setting-row">
-          <span class="di-setting-label">VHS 시점 전환 애니메이션</span>
+          <span class="di-setting-label">화면 전환 애니메이션</span>
           <button type="button" role="switch" id="btn-toggle-anim" class="setting-switch ${settings.animations ? 'is-on' : ''}" aria-checked="${settings.animations ? 'true' : 'false'}">
             <span class="setting-switch-track" aria-hidden="true"><span class="setting-switch-thumb"></span></span>
           </button>
@@ -639,8 +658,8 @@ function renderSettingsView(main) {
         <h2>아카이브 및 출처 표기</h2>
         <p class="di-colophon">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편 (전체 목차 ${ENTRIES.length}편)<br />
-          • 빨간 약(TAPE): 현대 목격 콘셉트의 AI 생성 이미지와 구전·원전 전승 서사<br />
-          • 파란 약(도감): 퍼블릭 도메인 고서 삽화 양식 및 객관적 민속·미디어 해설<br />
+          • 레드 모드(CASE): 현대 목격 콘셉트의 AI 생성 이미지와 구전·원전 전승 서사<br />
+          • 블루 모드(도감): 퍼블릭 도메인 고서 삽화 양식 및 객관적 민속·미디어 해설<br />
           • 저장 안내: 열람 기록과 즐겨찾기는 이 기기 브라우저에 로컬 저장됩니다.
         </p>
       </div>
@@ -700,41 +719,120 @@ function renderSettingsView(main) {
   });
 }
 
-function openEntry(id, withTransition = false) {
+function openEntry(id, withTransition = false, pushHistory = true) {
+  if (!ENTRY_MAP.has(id)) return;
+  if (!app.activeEntryId && app.activeTab in tabScrollY) {
+    tabScrollY[app.activeTab] = window.scrollY || 0;
+  }
+  app.activeEntryId = id;
   app.currentId = id;
-  app.page = 'detail';
+  if (app.activeTab in tabEntryIds) {
+    tabEntryIds[app.activeTab] = id;
+  }
+  if (pushHistory && window.history?.pushState) {
+    try { history.pushState({ entryId: id, tab: app.activeTab }, '', `#entry/${id}`); } catch {}
+  }
   if (withTransition) triggerVhsTransition();
-  render();
+  render(0);
+}
+
+function closeEntryPage(fromPopState = false) {
+  if (!app.activeEntryId) return;
+  app.activeEntryId = null;
+  if (app.activeTab in tabEntryIds) {
+    tabEntryIds[app.activeTab] = null;
+  }
+  if (app.activeTab === 'random') {
+    app.activeTab = 'index';
+  }
+  if (!fromPopState && window.history?.replaceState) {
+    try { history.replaceState({ tab: app.activeTab }, '', `#${app.activeTab}`); } catch {}
+  }
+  const restoreY = tabScrollY[app.activeTab] || 0;
+  render(restoreY);
+}
+
+function switchTab(tab) {
+  if (tab === 'random') {
+    if (!app.activeEntryId && app.activeTab in tabScrollY) {
+      tabScrollY[app.activeTab] = window.scrollY || 0;
+    }
+    const others = READY_ENTRIES.filter((e) => e.id !== app.currentId);
+    const next = others.length ? others[Math.floor(Math.random() * others.length)] : READY_ENTRIES[0];
+    app.activeTab = 'random';
+    openEntry(next.id, true, true);
+    return;
+  }
+  if (tab === app.activeTab) {
+    if (app.activeEntryId) {
+      closeEntryPage();
+    } else {
+      window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
+    }
+    return;
+  }
+  if (!app.activeEntryId && app.activeTab in tabScrollY) {
+    tabScrollY[app.activeTab] = window.scrollY || 0;
+  }
+  app.activeTab = tab;
+  const rememberedEntry = tab in tabEntryIds ? tabEntryIds[tab] : null;
+  app.activeEntryId = rememberedEntry && ENTRY_MAP.has(rememberedEntry) ? rememberedEntry : null;
+  if (app.activeEntryId) {
+    app.currentId = app.activeEntryId;
+    render(0);
+  } else {
+    render(tabScrollY[tab] || 0);
+  }
 }
 
 function switchPill(mode) {
   if (settings.pillMode === mode) return;
+  const keepY = window.scrollY || 0;
   settings = saveSettings({ ...settings, pillMode: mode });
   applySettingsToDocument(settings);
-  try { history.replaceState(null, '', '#mode=' + mode); } catch {}
   triggerVhsTransition();
-  render();
+  render(keepY);
 }
 
-function render() {
+function render(scrollTopTarget = 0) {
   const main = document.getElementById('main');
-  if (app.page === 'detail') renderDetailView(main);
-  else if (app.page === 'index') renderIndexView(main);
-  else if (app.page === 'gallery') renderGalleryView(main);
-  else if (app.page === 'library') renderLibraryView(main);
-  else if (app.page === 'settings') renderSettingsView(main);
+  if (app.activeEntryId) renderDetailView(main);
+  else if (app.activeTab === 'index') renderIndexView(main);
+  else if (app.activeTab === 'gallery') renderGalleryView(main);
+  else if (app.activeTab === 'library') renderLibraryView(main);
+  else if (app.activeTab === 'settings') renderSettingsView(main);
   syncHeaderAndNav();
   suppressDetailFabReveal(180);
-  window.scrollTo({ top: 0, behavior: 'auto' });
+  if (scrollTopTarget > 0) {
+    requestAnimationFrame(() => window.scrollTo({ top: scrollTopTarget, behavior: 'auto' }));
+  } else {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
 }
+
+window.addEventListener('popstate', (event) => {
+  const state = event?.state;
+  if (state?.entryId && ENTRY_MAP.has(state.entryId)) {
+    if (state.tab) app.activeTab = state.tab;
+    openEntry(state.entryId, false, false);
+  } else if (app.activeEntryId) {
+    closeEntryPage(true);
+  }
+});
 
 // Global Wire-up
 document.getElementById('btn-brand').addEventListener('click', () => {
-  app.page = app.page === 'index' ? 'detail' : 'index';
-  render();
+  if (app.activeEntryId) {
+    closeEntryPage();
+  } else if (app.activeTab !== 'index') {
+    switchTab('index');
+  } else {
+    window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
+  }
 });
-document.getElementById('btn-pill-red').addEventListener('click', () => switchPill('red'));
-document.getElementById('btn-pill-blue').addEventListener('click', () => switchPill('blue'));
+document.querySelector('.mode-switch')?.addEventListener('click', () => {
+  switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
+});
 
 document.getElementById('btn-read-icon').addEventListener('click', () => {
   const idx = userState.readIds.indexOf(app.currentId);
@@ -755,17 +853,7 @@ document.getElementById('btn-bookmark').addEventListener('click', () => {
 });
 
 document.querySelectorAll('.nav-tab').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const tab = btn.dataset.tab;
-    if (tab === 'random') {
-      const others = READY_ENTRIES.filter((e) => e.id !== app.currentId);
-      const next = others.length ? others[Math.floor(Math.random() * others.length)] : READY_ENTRIES[0];
-      openEntry(next.id, true);
-    } else {
-      app.page = tab;
-      render();
-    }
-  });
+  btn.addEventListener('click', () => switchTab(btn.dataset.tab));
 });
 
 document.getElementById('btn-close-lightbox').innerHTML = icon('x');
@@ -799,7 +887,8 @@ installNativeNavigation(
     if (!document.getElementById('lightbox').classList.contains('hidden')) { closeLightbox(); return true; }
     const bm = document.getElementById('backup-modal');
     if (bm) { bm.remove(); return true; }
-    if (app.page !== 'index') { app.page = 'index'; render(); return true; }
+    if (app.activeEntryId) { closeEntryPage(); return true; }
+    if (app.activeTab !== 'index') { switchTab('index'); return true; }
     return false;
   },
   () => { applySettingsToDocument(settings); syncWakeLock(); }
@@ -833,7 +922,7 @@ function suppressDetailFabReveal(ms = 180) {
 
 function syncDetailScrollButtons() {
   if (!fabStackEl || !btnScrollTop || !btnScrollBottom) return false;
-  if (app.page !== 'detail') {
+  if (!app.activeEntryId) {
     setDetailFabVisible(false);
     return false;
   }
@@ -848,7 +937,7 @@ function syncDetailScrollButtons() {
 }
 
 function revealDetailFabsOnScroll() {
-  if (app.page !== 'detail') return;
+  if (!app.activeEntryId) return;
   if (Date.now() < suppressFabRevealUntil) return;
   if (!syncDetailScrollButtons()) return;
   setDetailFabVisible(true);
@@ -866,8 +955,7 @@ window.addEventListener('scroll', () => {
 
 btnFabList?.addEventListener('click', () => {
   suppressDetailFabReveal(180);
-  app.page = 'index';
-  render();
+  closeEntryPage();
 });
 btnScrollTop?.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
@@ -876,6 +964,129 @@ btnScrollTop?.addEventListener('click', () => {
 btnScrollBottom?.addEventListener('click', () => {
   window.scrollTo({ top: document.documentElement.scrollHeight, behavior: settings.animations ? 'smooth' : 'auto' });
   revealDetailFabsOnScroll();
+});
+
+
+// Dictionnaire Infernal-style Page Navigation (Keyboard Arrows, Touch Swipe, Mouse Drag, Escape)
+function isOverlayOpen() {
+  const lb = document.getElementById('lightbox');
+  if (lb && !lb.classList.contains('hidden')) return true;
+  if (document.querySelector('.modal-backdrop')) return true;
+  return false;
+}
+
+function isInteractiveInput(target) {
+  const tag = String(target?.tagName || '').toUpperCase();
+  return tag === 'TEXTAREA' || tag === 'INPUT' || tag === 'SELECT' || tag === 'BUTTON' || tag === 'A';
+}
+
+function navigateEntryRelative(delta) {
+  if (!app.activeEntryId || READY_ENTRIES.length < 2) return false;
+  const idx = READY_ENTRIES.findIndex((e) => e.id === app.currentId);
+  if (idx < 0) return false;
+  const next = READY_ENTRIES[idx + delta];
+  if (!next) return false;
+  openEntry(next.id, settings.pillMode === 'red');
+  return true;
+}
+
+let swipeStartX = null;
+let swipeStartY = null;
+
+document.addEventListener('touchstart', (event) => {
+  if (isOverlayOpen() || !app.activeEntryId) return;
+  if (isInteractiveInput(event?.target)) return;
+  const touch = event?.changedTouches?.[0] || event?.touches?.[0];
+  if (!touch) return;
+  swipeStartX = touch.clientX;
+  swipeStartY = touch.clientY;
+}, { passive: true });
+
+document.addEventListener('touchmove', (event) => {
+  if (swipeStartX === null || swipeStartY === null) return;
+  if (isOverlayOpen() || !app.activeEntryId) return;
+  const touch = event?.changedTouches?.[0] || event?.touches?.[0];
+  if (!touch) return;
+  const dx = Math.abs(touch.clientX - swipeStartX);
+  const upDelta = swipeStartY - touch.clientY;
+  if (upDelta > 14 && upDelta > dx * 1.2) {
+    revealDetailFabsOnScroll();
+  }
+}, { passive: true });
+
+document.addEventListener('touchend', (event) => {
+  if (swipeStartX === null || swipeStartY === null) return;
+  const startX = swipeStartX;
+  const startY = swipeStartY;
+  swipeStartX = null;
+  swipeStartY = null;
+  if (isOverlayOpen() || !app.activeEntryId) return;
+  const touch = event?.changedTouches?.[0];
+  if (!touch) return;
+  const dx = touch.clientX - startX;
+  const dy = touch.clientY - startY;
+  if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+    if (dx < 0) {
+      if (!navigateEntryRelative(1)) showToast('마지막 항목입니다.');
+    } else {
+      if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
+    }
+  }
+}, { passive: true });
+
+let mouseDownX = null;
+let mouseDownY = null;
+
+document.addEventListener('mousedown', (event) => {
+  if (isOverlayOpen() || !app.activeEntryId) return;
+  if (isInteractiveInput(event?.target)) return;
+  mouseDownX = event?.clientX ?? null;
+  mouseDownY = event?.clientY ?? null;
+});
+
+document.addEventListener('mouseup', (event) => {
+  if (mouseDownX === null || mouseDownY === null) return;
+  const startX = mouseDownX;
+  const startY = mouseDownY;
+  mouseDownX = null;
+  mouseDownY = null;
+  if (isOverlayOpen() || !app.activeEntryId) return;
+  if (typeof window !== 'undefined' && window.getSelection?.()?.toString()?.trim()?.length) {
+    return;
+  }
+  const dx = (event?.clientX ?? startX) - startX;
+  const dy = (event?.clientY ?? startY) - startY;
+  if (Math.abs(dx) >= 60 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+    if (dx < 0) {
+      if (!navigateEntryRelative(1)) showToast('마지막 항목입니다.');
+    } else {
+      if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
+    }
+  }
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event?.key === 'Escape') {
+    const lb = document.getElementById('lightbox');
+    if (lb && !lb.classList.contains('hidden')) {
+      closeLightbox();
+      return;
+    }
+    const modal = document.querySelector('.modal-backdrop');
+    if (modal) {
+      modal.remove();
+      return;
+    }
+  }
+  if (isOverlayOpen() || isInteractiveInput(event?.target)) return;
+  if (!app.activeEntryId) return;
+  if (event?.key === 'ArrowLeft' || event?.key === 'ArrowRight') {
+    if (event.key === 'ArrowRight') {
+      if (!navigateEntryRelative(1)) showToast('마지막 항목입니다.');
+    } else {
+      if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
+    }
+  }
 });
 
 applySettingsToDocument(settings);
