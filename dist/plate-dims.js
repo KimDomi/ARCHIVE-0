@@ -2,47 +2,47 @@
 export const PLATE_DIMS = {
   "media/blue/amaterasu.webp": [
     1200,
-    896
+    606
   ],
   "media/blue/eoduksini.webp": [
-    1200,
-    896
+    846,
+    1200
   ],
   "media/blue/fafnir.webp": [
-    1200,
-    896
+    842,
+    1200
   ],
   "media/blue/gumiho.webp": [
-    1200,
-    896
+    791,
+    1200
   ],
   "media/blue/kraken.webp": [
-    1200,
-    896
+    744,
+    1200
   ],
   "media/blue/manticore.webp": [
     1200,
-    896
+    749
   ],
   "media/blue/pazuzu.webp": [
-    1200,
-    896
+    800,
+    1200
   ],
   "media/blue/thunderbird.webp": [
     1200,
-    896
+    783
   ],
   "media/blue/wendigo.webp": [
-    1200,
-    896
+    857,
+    1200
   ],
   "media/blue/ymir.webp": [
     1200,
-    896
+    982
   ],
   "media/blue/zeus.webp": [
-    1200,
-    896
+    1011,
+    1200
   ],
   "media/red/amaterasu.webp": [
     960,
@@ -90,39 +90,39 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/amaterasu-blue.webp": [
     480,
-    358
+    242
   ],
   "media/thumbs/amaterasu-red.webp": [
     480,
     358
   ],
   "media/thumbs/eoduksini-blue.webp": [
-    480,
-    358
+    451,
+    640
   ],
   "media/thumbs/eoduksini-red.webp": [
     480,
     358
   ],
   "media/thumbs/fafnir-blue.webp": [
-    480,
-    358
+    449,
+    640
   ],
   "media/thumbs/fafnir-red.webp": [
     480,
     358
   ],
   "media/thumbs/gumiho-blue.webp": [
-    480,
-    358
+    422,
+    640
   ],
   "media/thumbs/gumiho-red.webp": [
     480,
     358
   ],
   "media/thumbs/kraken-blue.webp": [
-    480,
-    358
+    397,
+    640
   ],
   "media/thumbs/kraken-red.webp": [
     480,
@@ -130,15 +130,15 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/manticore-blue.webp": [
     480,
-    358
+    300
   ],
   "media/thumbs/manticore-red.webp": [
     480,
     358
   ],
   "media/thumbs/pazuzu-blue.webp": [
-    480,
-    358
+    427,
+    640
   ],
   "media/thumbs/pazuzu-red.webp": [
     480,
@@ -146,15 +146,15 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/thunderbird-blue.webp": [
     480,
-    358
+    313
   ],
   "media/thumbs/thunderbird-red.webp": [
     480,
     358
   ],
   "media/thumbs/wendigo-blue.webp": [
-    480,
-    358
+    457,
+    640
   ],
   "media/thumbs/wendigo-red.webp": [
     480,
@@ -162,7 +162,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/ymir-blue.webp": [
     480,
-    358
+    393
   ],
   "media/thumbs/ymir-red.webp": [
     480,
@@ -170,7 +170,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/zeus-blue.webp": [
     480,
-    358
+    570
   ],
   "media/thumbs/zeus-red.webp": [
     480,

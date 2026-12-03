@@ -1,8 +1,8 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=1b1c5a91e1aa';
-import { PLATE_DIMS } from './plate-dims.js?v=3111c73bf661';
+} from './entries.js?v=cf4f0e1efc8e';
+import { PLATE_DIMS } from './plate-dims.js?v=bf21691dd1e6';
 import { icon } from './icons.js?v=29eb457ab383';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
@@ -907,7 +907,7 @@ function renderSettingsView(main) {
         <p class="colophon">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편 (전체 목차 ${ENTRIES.length}편)<br />
           • 레드 모드(CASE): 4:3 파운드 풋티지 목격 사진과 2문단 익명 전승 서사<br />
-          • 블루 모드(도감): 4:3 고전 동판화·목판화 도판 및 객관적 민속·미디어 해설<br />
+          • 블루 모드(도감): 위키미디어 공용(PD·CC) 고전 판화·유물 도판 및 객관적 민속·미디어 해설<br />
           • 저장 안내: 열람 기록과 즐겨찾기는 이 기기 브라우저에 로컬 저장됩니다.
         </p>
       </div>

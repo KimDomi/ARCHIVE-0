@@ -35,8 +35,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Le_Jupiter_Olympien_ou_l%27art_de_la_sculpture_antique_1.jpg (Public domain)
       image: 'media/blue/zeus.webp',
-      caption: '19세기 유럽 고전 신화 사전 동판화 양식 재현 도판',
+      caption: '카트르메르 드 캥시 《올림피아의 유피테르》(1814–1815) 채색 동판화 — 페이디아스의 제우스 신상 복원도 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -91,8 +92,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic176_-_%E4%B9%9D%E5%B0%BE%E7%8B%90%E5%9C%96.png (Public domain)
       image: 'media/blue/gumiho.webp',
-      caption: '명·청대 《산해경》 목판화 양식 재현 도판',
+      caption: '청대 《고금도서집성》(古今圖書集成, 1726) 금충전 〈구미호도(九尾狐圖)〉 목판화 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -148,8 +150,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Masayoshi(1788)-Y%C5%8Dkai_chakut%C5%8Dch%C5%8D-fol01b-mikoshinyudo.jpg (Public domain)
       image: 'media/blue/eoduksini.webp',
-      caption: '고서 목판화 양식 재현 도판',
+      caption: '비교 민속 도판: 기타오 마사요시 《요괴착도첩》(1788) 〈미코시뉴도〉 목판화 — 시선에 따라 커지는 동아시아 밤 요괴 도상 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -204,8 +207,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Origin_of_the_Cave_Door_Dance_(Amaterasu)_by_Shunsai_Toshimasa_1889.jpg (Public domain)
       image: 'media/blue/amaterasu.webp',
-      caption: '에도 시대 목판화 양식으로 재현한 아마노이와토(天岩戸) 출현 도판',
+      caption: '슌사이 도시마사 〈이와토 신악의 기원〉(1889) 우키요에 3매속 목판화 — 아마노이와토를 나서는 아마테라스 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -260,8 +264,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wendigo_Wintery_Forest.jpg (CC BY-SA 4.0, DracoLumina17)
       image: 'media/blue/wendigo.webp',
-      caption: '19세기 민속지 동판화 양식으로 재현한 북미 알곤킨 전승의 동절기 거인 괴수 도판',
+      caption: '위키미디어 공용 현대 도상 해설화: DracoLumina17 〈Wendigo Wintery Forest〉(2020, CC BY-SA 4.0) — 전통 고전 판화가 전하지 않아 사슴 뿔형 현대 도상을 수록',
       sections: [
         {
           title: '개요',
@@ -316,8 +321,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Pazuzu_MNB467_mp3h9179.jpg (CC BY-SA 2.0 fr, Rama / Musée du Louvre MNB 467)
       image: 'media/blue/pazuzu.webp',
-      caption: '19세기 고고학 도록 동판화 양식으로 재현한 고대 메소포타미아 파주주 청동상 도판',
+      caption: '루브르 박물관 소장 신아시리아 기원전 1천년기 파주주 청동상(MNB 467) 실물 유물 사진 (Rama 촬영, CC BY-SA 2.0 FR)',
       sections: [
         {
           title: '개요',
@@ -371,8 +377,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Siegfried_and_the_Twilight_of_the_Gods_p_022.jpg (Public domain)
       image: 'media/blue/fafnir.webp',
-      caption: '19세기 유럽 신화 동판화 양식으로 재현한 황금 보물 위를 감싸고 있는 북유럽 악룡 파프니르 도판',
+      caption: '아서 래컴 삽화 〈황금을 지키는 용 파프니르〉 — 바그너 《지크프리트와 신들의 황혼》(1911) 도판 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -426,8 +433,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Audhumla_by_Abildgaard.jpg (Public domain)
       image: 'media/blue/ymir.webp',
-      caption: '19세기 낭만주의 목판화 양식으로 재현한 태초의 심연 긴눙가가프의 서리 거인 이미르 도판',
+      caption: '니콜라이 아빌고르 〈태초의 암소 아우둠블라의 젖을 먹는 이미르〉(c. 1777) 유화 — 덴마크 국립미술관 소장 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -482,8 +490,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Martigora_ca_1652_(21203315).jpg (Public domain)
       image: 'media/blue/manticore.webp',
-      caption: '19세기 유럽 박물지 동판화 양식으로 재현한 사자의 몸과 독침 꼬리를 지닌 만티코어 도판',
+      caption: '얀 욘스톤 《네발짐승 박물지》(c. 1652) 〈마르티고라(만티코어)〉 동판화 — 폴란드 국립도서관 소장본 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -538,8 +547,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Haida_double_thunderbird_1880.jpg (Public domain / No restrictions)
       image: 'media/blue/thunderbird.webp',
-      caption: '19세기 민속지 동판화 양식으로 재현한 폭풍과 번개를 몰고 오는 북미 신화의 선더버드 도판',
+      caption: '하이다족 쌍두 선더버드 전통 문양 도판 — 스미스소니언 민족학국 연보(1888) 수록 원주민 미술 기록 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -593,8 +603,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Le_Poulpe_Colossal.jpg (Public domain)
       image: 'media/blue/kraken.webp',
-      caption: '18~19세기 해양 박물지 동판화 양식으로 재현한 범선을 휘감는 북유럽 바다 괴수 크라켄 도판',
+      caption: '피에르 드니 드 몽포르·에티엔 클로드 부아사르 《연체동물 박물지》(1801) 제26도판 〈거대 문어(Le Poulpe Colossal)〉 동판화 (Public Domain)',
       sections: [
         {
           title: '개요',
