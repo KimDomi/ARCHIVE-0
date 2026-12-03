@@ -12,7 +12,7 @@ npm run check    # 구문 검사 + 전체 테스트
 
 ## 새 신화·괴이 추가 방법
 
-1. 원본 이미지를 `resources/raw/red/<id>.png` (`4:3` · `1200×896` 파운드 풋티지 목격 사진)와 `resources/raw/blue/<id>.(png|jpg)` (위키미디어 공용 PD·CC 검증 고전 삽화·유물 도판)에 넣습니다. 제대로 확인된 고전 삽화가 없는 경우에는 현대·임시 이미지를 넣지 않고 `resources/raw/blue/`를 비워 둡니다.
+1. **블루 모드 고전 삽화 우선 수집**: 해당 신화·괴이를 대표하는 **가장 대중적이고 상징적인 검증 고전 삽화·유물 도판**(위키미디어 공용 PD·CC)을 먼저 신중히 선별해 `resources/raw/blue/<id>.(png|jpg)`에 넣습니다(확인된 고전 삽화가 없으면 비워 둠). 그다음 수집한 블루 삽화의 도상·구도·특징을 토대로 괴리감이 없도록 `resources/raw/red/<id>.png` (`4:3` · `1200×896` 파운드 풋티지 목격 사진)를 생성합니다.
 2. WebP 및 `dist/plate-dims.js`를 자동 생성합니다(Python `Pillow` 필요):
    ```bash
    npm run media
