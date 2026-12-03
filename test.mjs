@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
+  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, filterEntries
+} from './dist/entries.js';
+import { PLATE_DIMS } from './dist/plate-dims.js';
+import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
+
+assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
+assert.equal(VALID_ENTRY_IDS.size, ENTRIES.length, 'Duplicate entry IDs detected');
+assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
+
+const tagSet = new Set(UNIFIED_TAGS);
+assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
+
+for (const e of READY_ENTRIES) {
+  assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
+  assert.ok(Array.isArray(e.tags) && e.tags.length >= 2, `Missing tags on ${e.id}`);
+  for (const t of e.tags) {
+    assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
+  }
+  assert.ok(e.red?.image && e.blue?.image, `Missing red/blue images on ${e.id}`);
+  assert.ok(e.red.paragraphs.length >= 1 && e.red.paragraphs.length <= 2, `Red mode must be <= 2 paragraphs on ${e.id}`);
+  assert.ok(Array.isArray(e.blue.sections) && e.blue.sections.length === 4, `Blue mode must have 4 sections on ${e.id}`);
+  assert.ok(Array.isArray(e.blue.refs) && e.blue.refs.length >= 1, `Missing verified refs on ${e.id}`);
+  for (const r of e.blue.refs) {
+    assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
+  }
+  for (const rel of [e.red.image, e.blue.image, `media/thumbs/${e.id}-red.webp`, `media/thumbs/${e.id}-blue.webp`]) {
+    assert.ok(fs.existsSync(path.join('dist', rel)), `Missing file dist/${rel}`);
+    assert.ok(Array.isArray(PLATE_DIMS[rel]), `Missing PLATE_DIMS entry for ${rel}`);
+  }
+}
+
+assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
+assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
+
+// Verify sibling-aligned settings contract (fontSize normal/large & string return)
+assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
+assert.deepEqual(normalizeSettings({ fontSize: 'lg' }).fontSize, 'large');
+const fakeDoc = {
+  documentElement: { dataset: {} },
+  querySelector: () => ({ setAttribute: () => {} })
+};
+const eff = applySettingsToDocument({ pillMode: 'blue', theme: 'dark', fontSize: 'large', animations: false }, fakeDoc);
+assert.equal(eff, 'dark');
+assert.equal(fakeDoc.documentElement.dataset.fontsize, 'large');
+assert.equal(fakeDoc.documentElement.dataset.animations, 'off');
+
+console.log(`PASS: ${READY_ENTRIES.length} entries, ${UNIFIED_TAGS.length} unified tags, media dims, filters, and settings contract`);

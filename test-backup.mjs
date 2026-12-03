@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import { VALID_ENTRY_IDS } from './dist/entries.js';
+import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/backup.js';
+
+const legacyMap = { 'old-zeus': 'zeus', 'old-gumiho': 'gumiho' };
+const initial = {
+  bookmarks: ['zeus', 'old-gumiho', 'zeus', 'unknown-id'],
+  readIds: ['old-zeus', 'eoduksini', '  ']
+};
+
+const clean = normalizeState(initial, VALID_ENTRY_IDS, legacyMap);
+assert.deepEqual(clean.bookmarks, ['zeus', 'gumiho']);
+assert.deepEqual(clean.readIds, ['zeus', 'eoduksini']);
+
+const payload = createBackupPayload(
+  clean,
+  { pillMode: 'blue', theme: 'dark', fontSize: 'large', keepAwake: true, animations: false },
+  '2026-12-04T00:00:00.000Z'
+);
+const parsed = parseBackupPayload(JSON.stringify(payload), VALID_ENTRY_IDS, legacyMap);
+
+assert.deepEqual(parsed.state, clean);
+assert.deepEqual(parsed.settings, {
+  pillMode: 'blue',
+  theme: 'dark',
+  fontSize: 'large',
+  keepAwake: true,
+  animations: false
+});
+
+assert.throws(() => parseBackupPayload('{invalid json', VALID_ENTRY_IDS), /유효한 JSON/);
+assert.throws(() => parseBackupPayload(JSON.stringify({ app: 'other-app', state: { bookmarks: [] } }), VALID_ENTRY_IDS), /ARCHIVE 0 백업 파일/);
+assert.throws(() => parseBackupPayload(JSON.stringify({ app: 'archive-0', state: {} }), VALID_ENTRY_IDS), /서재 기록/);
+
+console.log('PASS: backup normalization, legacyMap, export payload, and import validation');

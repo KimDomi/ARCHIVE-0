@@ -1,4 +1,4 @@
-import { syncSystemBars } from './native.js?v=3197cf683a29';
+import { syncSystemBars } from './native.js?v=882d3bd80c3a';
 
 export const SETTINGS_KEY = 'archive-0-settings-v1';
 
@@ -12,10 +12,11 @@ export const DEFAULT_SETTINGS = Object.freeze({
 
 export function normalizeSettings(raw) {
   const src = raw && typeof raw === 'object' ? raw : {};
+  const rawSize = src.fontSize === 'lg' ? 'large' : (src.fontSize === 'md' || src.fontSize === 'sm' ? 'normal' : src.fontSize);
   return {
     pillMode: ['red', 'blue'].includes(src.pillMode) ? src.pillMode : 'red',
     theme: ['dark', 'light', 'system'].includes(src.theme) ? src.theme : 'light',
-    fontSize: ['normal', 'large'].includes(src.fontSize) ? src.fontSize : 'normal',
+    fontSize: ['normal', 'large'].includes(rawSize) ? rawSize : 'normal',
     keepAwake: typeof src.keepAwake === 'boolean' ? src.keepAwake : false,
     animations: typeof src.animations === 'boolean' ? src.animations : true
   };
@@ -47,21 +48,21 @@ export function resolveEffectiveTheme(theme) {
 }
 
 export function applySettingsToDocument(settings, doc = globalThis.document) {
-  const effectiveBlueTheme = resolveEffectiveTheme(settings.theme);
-  const effectiveBarTheme = settings.pillMode === 'red' ? 'dark' : effectiveBlueTheme;
+  const effective = resolveEffectiveTheme(settings.theme);
+  const barTheme = settings.pillMode === 'red' ? 'dark' : effective;
 
   if (doc?.documentElement?.dataset) {
     doc.documentElement.dataset.pill = settings.pillMode;
-    doc.documentElement.dataset.theme = effectiveBlueTheme;
+    doc.documentElement.dataset.theme = effective;
     doc.documentElement.dataset.fontsize = settings.fontSize;
     doc.documentElement.dataset.animations = settings.animations ? 'on' : 'off';
   }
 
   const themeColor = settings.pillMode === 'red'
     ? '#050607'
-    : (effectiveBlueTheme === 'dark' ? '#0d1321' : '#f6f2e9');
+    : (effective === 'dark' ? '#0d1321' : '#f6f2e9');
 
   doc?.querySelector?.('meta[name="theme-color"]')?.setAttribute?.('content', themeColor);
-  syncSystemBars(effectiveBarTheme);
-  return { pillMode: settings.pillMode, theme: effectiveBlueTheme };
+  syncSystemBars(barTheme);
+  return effective;
 }

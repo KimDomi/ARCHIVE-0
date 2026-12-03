@@ -1,14 +1,18 @@
-import { REGIONS, TYPE_TAGS, TRAIT_TAGS, ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, filterEntries } from './entries.js?v=16cf088dccbb';
+import {
+  ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
+} from './entries.js?v=bd7b7447d49e';
 import { PLATE_DIMS } from './plate-dims.js?v=3111c73bf661';
 import { icon } from './icons.js?v=29eb457ab383';
-import { exportNativeBackup, installNativeNavigation, requestScreenLock, screenLockAvailable, storageNotice } from './native.js?v=3197cf683a29';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f235df58d92f';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=61521df650b5';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
+import {
+  exportNativeBackup, installNativeNavigation, requestScreenLock,
+  screenLockAvailable, storageNotice
+} from './native.js?v=882d3bd80c3a';
 
-// Image preloading + LRU cache
-const decodedCache = new Map();
-const preloadPromises = new Map();
-const MAX_PINNED = 48;
+// Image preloading & thumbnail helper
+const preloadedImages = new Set();
 
 function getThumbSrc(entry, mode) {
   const thumb = `media/thumbs/${entry.id}-${mode}.webp`;
@@ -16,48 +20,62 @@ function getThumbSrc(entry, mode) {
 }
 
 function preloadImage(src) {
-  if (!src || typeof Image === 'undefined') return Promise.resolve(null);
-  if (decodedCache.has(src)) return Promise.resolve(decodedCache.get(src));
-  if (preloadPromises.has(src)) return preloadPromises.get(src);
-  const p = new Promise((resolve) => {
-    const img = new Image();
-    img.onload = async () => {
-      try { if (typeof img.decode === 'function') await img.decode(); } catch {}
-      if (decodedCache.has(src)) decodedCache.delete(src);
-      decodedCache.set(src, img);
-      if (decodedCache.size > MAX_PINNED) {
-        const oldest = decodedCache.keys().next().value;
-        if (oldest) { decodedCache.delete(oldest); preloadPromises.delete(oldest); }
-      }
-      resolve(img);
-    };
-    img.onerror = () => { preloadPromises.delete(src); resolve(null); };
-    img.src = src;
-  });
-  preloadPromises.set(src, p);
-  return p;
+  if (!src || typeof Image === 'undefined' || preloadedImages.has(src)) return;
+  preloadedImages.add(src);
+  const img = new Image();
+  img.decoding = 'async';
+  img.src = src;
 }
 
 function prefetchEntryImages(entry) {
-  if (!entry || !entry.ready) return;
-  if (entry.red?.image) preloadImage(entry.red.image);
-  if (entry.blue?.image) preloadImage(entry.blue.image);
+  if (!entry) return;
+  preloadImage(entry.red?.image);
+  preloadImage(entry.blue?.image);
+  const idx = READY_ENTRIES.findIndex((e) => e.id === entry.id);
+  if (idx >= 0) {
+    const next = READY_ENTRIES[idx + 1];
+    const prev = READY_ENTRIES[idx - 1];
+    if (next) { preloadImage(next.red?.image); preloadImage(next.blue?.image); }
+    if (prev) { preloadImage(prev.red?.image); preloadImage(prev.blue?.image); }
+  }
 }
 
-// App State
+function escapeHtml(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+// Core DOM references
+const mainEl = document.getElementById('main');
+const modalEl = document.getElementById('modal');
+const toastEl = document.getElementById('toast');
+const backupFileEl = document.getElementById('backupfile');
+const fabStackEl = document.getElementById('detail-fab-stack');
+const btnFabList = document.getElementById('btn-fab-list');
+const btnScrollTop = document.getElementById('btn-scroll-top');
+const btnScrollBottom = document.getElementById('btn-scroll-bottom');
+
+if (btnFabList) btnFabList.innerHTML = icon('list');
+if (btnScrollTop) btnScrollTop.innerHTML = icon('scroll-top');
+if (btnScrollBottom) btnScrollBottom.innerHTML = icon('scroll-bottom');
+
+// App State (sibling architecture: activeTab + activeEntryId + per-tab state)
 let settings = loadSettings();
 let userState = loadUserState();
 let wakeLockHandle = null;
 
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
 const app = {
-  activeTab: 'index',           // 'index' | 'gallery' | 'random' | 'library' | 'settings'
+  activeTab: 'index',         // 'index' | 'gallery' | 'random' | 'library' | 'settings'
   activeEntryId: INITIAL_ENTRY_ID,
   currentId: INITIAL_ENTRY_ID,
   region: 'all',
   tag: 'all',
   query: '',
-  galleryRegion: 'all'          // 'all' | region.id
+  galleryRegion: 'all'
 };
 
 const tabEntryIds = {
@@ -73,13 +91,17 @@ const tabScrollY = {
   settings: 0
 };
 
-if (location.hash === '#mode=blue') settings = saveSettings({ ...settings, pillMode: 'blue' });
-if (location.hash === '#mode=red') settings = saveSettings({ ...settings, pillMode: 'red' });
+const randomFilter = {
+  readStatus: 'all',          // 'all' | 'unread' | 'read' | 'bookmarked'
+  region: 'all'               // 'all' | region.id
+};
+let randomHistory = [];
+let randomHistoryIndex = -1;
 
 function loadUserState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return normalizeState(raw ? JSON.parse(raw) : null, VALID_ENTRY_IDS);
+    return normalizeState(raw ? JSON.parse(raw) : null, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
   } catch {
     return { bookmarks: [], readIds: [] };
   }
@@ -89,60 +111,137 @@ function saveUserState() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(userState)); } catch {}
 }
 
+// WakeLock scoped strictly to detail / modal / random (sibling standard)
 async function syncWakeLock() {
-  if (!screenLockAvailable()) return;
-  try {
-    if (settings.keepAwake && !wakeLockHandle) {
-      wakeLockHandle = await requestScreenLock();
-    } else if (!settings.keepAwake && wakeLockHandle) {
-      await wakeLockHandle.release();
+  const shouldKeepAwake = settings.keepAwake && (Boolean(app.activeEntryId) || Boolean(modalEl?.open) || app.activeTab === 'random');
+  if (!shouldKeepAwake) {
+    if (wakeLockHandle) {
+      try { await wakeLockHandle.release?.(); } catch {}
       wakeLockHandle = null;
     }
-  } catch {}
+    return;
+  }
+  if (!wakeLockHandle && screenLockAvailable()) {
+    try {
+      wakeLockHandle = await requestScreenLock();
+    } catch {
+      wakeLockHandle = null;
+    }
+  }
 }
 
-function escapeHtml(str) {
-  return String(str ?? '')
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
-}
-
+// Toast
 let toastTimer = null;
 function showToast(msg) {
-  const el = document.getElementById('toast');
-  el.textContent = msg;
-  el.classList.add('show');
+  if (!toastEl || !msg) return;
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
 }
 
+// Restrained 240ms VHS tracking transition
+let vhsTimer = null;
 function triggerVhsTransition() {
   if (!settings.animations) return;
   const ov = document.getElementById('vhs-overlay');
-  const shell = document.getElementById('app-shell');
+  if (!ov) return;
   ov.classList.remove('active');
-  shell.classList.remove('vhs-jitter');
   void ov.offsetWidth;
   ov.classList.add('active');
-  shell.classList.add('vhs-jitter');
-  setTimeout(() => {
-    ov.classList.remove('active');
-    shell.classList.remove('vhs-jitter');
-  }, 260);
+  clearTimeout(vhsTimer);
+  vhsTimer = setTimeout(() => ov.classList.remove('active'), 250);
 }
 
-// Auto-read observer
+// Smooth theme crossfade & segmented FLIP slide (sibling standard)
+let themeSwitchTimer = 0;
+function beginThemeTransition() {
+  if (!settings.animations) return () => {};
+  const root = document.documentElement;
+  if (themeSwitchTimer) { clearTimeout(themeSwitchTimer); themeSwitchTimer = 0; }
+  root.classList.add('is-theme-switching');
+  return () => {
+    themeSwitchTimer = setTimeout(() => {
+      themeSwitchTimer = 0;
+      root.classList.remove('is-theme-switching');
+    }, 280);
+  };
+}
+
+function captureSegmentedSnapshot(container, groupName) {
+  if (!settings.animations || !container) return null;
+  const seg = container.querySelector(`.segmented[data-segmented="${groupName}"]`);
+  const activeBtn = seg?.querySelector('button.active');
+  if (!seg || !activeBtn) return null;
+  const segRect = seg.getBoundingClientRect();
+  const btnRect = activeBtn.getBoundingClientRect();
+  if (!btnRect.width || !btnRect.height) return null;
+  return {
+    groupName,
+    left: btnRect.left - segRect.left,
+    top: btnRect.top - segRect.top,
+    width: btnRect.width,
+    height: btnRect.height
+  };
+}
+
+function runSegmentedSlideAnimation(container, snap) {
+  if (!snap || !settings.animations || !container) return;
+  const seg = container.querySelector(`.segmented[data-segmented="${snap.groupName}"]`);
+  const activeBtn = seg?.querySelector('button.active');
+  if (!seg || !activeBtn) return;
+  const segRect = seg.getBoundingClientRect();
+  const toRect = activeBtn.getBoundingClientRect();
+  const toLeft = toRect.left - segRect.left;
+  const toTop = toRect.top - segRect.top;
+  if (Math.abs(toLeft - snap.left) < 1 && Math.abs(toRect.width - snap.width) < 1) return;
+
+  seg.querySelectorAll('.segmented-slide-pill').forEach((p) => p.remove());
+  const pill = document.createElement('span');
+  pill.className = 'segmented-slide-pill';
+  pill.setAttribute('aria-hidden', 'true');
+  pill.style.setProperty('--seg-from-x', `${snap.left.toFixed(1)}px`);
+  pill.style.setProperty('--seg-from-y', `${snap.top.toFixed(1)}px`);
+  pill.style.setProperty('--seg-from-w', `${snap.width.toFixed(1)}px`);
+  pill.style.setProperty('--seg-from-h', `${snap.height.toFixed(1)}px`);
+  pill.style.setProperty('--seg-to-x', `${toLeft.toFixed(1)}px`);
+  pill.style.setProperty('--seg-to-y', `${toTop.toFixed(1)}px`);
+  pill.style.setProperty('--seg-to-w', `${toRect.width.toFixed(1)}px`);
+  pill.style.setProperty('--seg-to-h', `${toRect.height.toFixed(1)}px`);
+
+  seg.classList.add('is-sliding');
+  seg.appendChild(pill);
+  let cleaned = false;
+  const finish = () => {
+    if (cleaned) return;
+    cleaned = true;
+    pill.remove();
+    seg.classList.remove('is-sliding');
+  };
+  pill.addEventListener('animationend', finish, { once: true });
+  setTimeout(finish, 300);
+}
+
+function syncSegmentedActiveButton(container, groupName, dataKey, value) {
+  const seg = container?.querySelector(`.segmented[data-segmented="${groupName}"]`);
+  if (!seg) return;
+  seg.querySelectorAll('button').forEach((b) => {
+    const active = b.dataset[dataKey] === value;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+}
+
+// Auto-read via IntersectionObserver (silent header check update)
 let readObserver = null;
 function attachReadSentinel() {
-  if (readObserver) readObserver.disconnect();
+  if (readObserver) { readObserver.disconnect(); readObserver = null; }
   const sentinel = document.querySelector('.read-sentinel');
-  if (!sentinel || !('IntersectionObserver' in window)) return;
+  if (!sentinel || typeof IntersectionObserver === 'undefined') return;
   readObserver = new IntersectionObserver((entries) => {
     for (const item of entries) {
       if (item.isIntersecting && app.activeEntryId) {
-        markEntryAsRead(app.currentId);
+        markEntryAsRead(app.activeEntryId);
       }
     }
   }, { threshold: 0.4 });
@@ -156,61 +255,182 @@ function markEntryAsRead(id) {
   syncHeaderAndNav();
 }
 
-// Lightbox
-function openLightbox(src, caption = '') {
-  const box = document.getElementById('lightbox');
-  document.getElementById('lightbox-img').src = src;
-  document.getElementById('lightbox-caption').textContent = caption;
-  box.classList.remove('hidden');
-}
-function closeLightbox() {
-  document.getElementById('lightbox').classList.add('hidden');
+// Unified <dialog id="modal"> with smooth zoom open/close (sibling standard)
+let modalCloseTimer = null;
+
+function isOverlayOpen() {
+  return Boolean(modalEl?.open);
 }
 
-// Backup Modal (Dictionnaire Infernal style)
+function openModalWithZoom(isLightbox = false) {
+  if (!modalEl) return;
+  if (modalCloseTimer) { clearTimeout(modalCloseTimer); modalCloseTimer = null; }
+  modalEl.classList.remove('is-closing');
+  modalEl.classList.toggle('is-lightbox', Boolean(isLightbox));
+  if (!modalEl.open) {
+    try { modalEl.showModal(); } catch { modalEl.setAttribute('open', ''); }
+  }
+  syncWakeLock();
+}
+
+function closeModalWithZoom() {
+  if (!modalEl?.open) return;
+  if (!settings.animations) {
+    modalEl.classList.remove('is-closing', 'is-lightbox');
+    try { modalEl.close(); } catch { modalEl.removeAttribute('open'); }
+    syncWakeLock();
+    return;
+  }
+  if (modalEl.classList.contains('is-closing')) return;
+  modalEl.classList.add('is-closing');
+  if (modalCloseTimer) clearTimeout(modalCloseTimer);
+  modalCloseTimer = setTimeout(() => {
+    modalCloseTimer = null;
+    modalEl.classList.remove('is-closing', 'is-lightbox');
+    if (modalEl.open) {
+      try { modalEl.close(); } catch { modalEl.removeAttribute('open'); }
+    }
+    syncWakeLock();
+  }, 190);
+}
+
+modalEl?.addEventListener('cancel', (event) => {
+  event.preventDefault();
+  closeModalWithZoom();
+});
+
+modalEl?.addEventListener('click', (event) => {
+  if (event.target === modalEl) {
+    closeModalWithZoom();
+  }
+});
+
+function openPlateLightbox(src, caption = '') {
+  if (!modalEl || !src) return;
+  modalEl.innerHTML = `
+    <div class="plate-lightbox-fullscreen">
+      <button type="button" class="plate-lightbox-close" data-action="close" aria-label="닫기" title="닫기">${icon('x')}</button>
+      <div class="plate-lightbox-stage" data-action="close">
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(caption)}" draggable="false" />
+      </div>
+      ${caption ? `<div class="plate-lightbox-caption">${escapeHtml(caption)}</div>` : ''}
+    </div>
+  `;
+  openModalWithZoom(true);
+}
+
 function openBackupModal() {
-  const existing = document.getElementById('backup-modal');
-  if (existing) existing.remove();
-  const el = document.createElement('div');
-  el.id = 'backup-modal';
-  el.className = 'backup-modal';
-  el.innerHTML = `
-    <div class="backup-card" role="dialog" aria-modal="true" aria-label="서재 정보 관리">
-      <h3>서재 정보 관리</h3>
-      <p>${escapeHtml(storageNotice())}</p>
-      <div class="backup-actions">
-        <button type="button" id="modal-export" class="primary">JSON 백업 내보내기</button>
-        <button type="button" id="modal-import">JSON 백업 가져오기</button>
-        <button type="button" id="modal-close">닫기</button>
+  if (!modalEl) return;
+  modalEl.innerHTML = `
+    <div class="modal-inner">
+      <div class="modal-top">
+        <h2>서재 백업 · 복원</h2>
+        <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
+      </div>
+      <p class="modal-note">${escapeHtml(storageNotice())}</p>
+      <div class="modal-actions">
+        <button type="button" data-action="backup-export">JSON 백업 내보내기</button>
+        <button type="button" data-action="backup-import">JSON 백업 가져오기</button>
       </div>
     </div>
   `;
-  document.body.appendChild(el);
-  el.addEventListener('click', (e) => { if (e.target === el) el.remove(); });
-  document.getElementById('modal-close').addEventListener('click', () => el.remove());
-  document.getElementById('modal-export').addEventListener('click', async () => {
-    const json = JSON.stringify(createBackupPayload(userState, settings), null, 2);
-    const filename = `archive-0-backup-${new Date().toISOString().slice(0, 10)}.json`;
-    try {
-      const nativeRes = await exportNativeBackup(filename, json);
-      if (!nativeRes) {
-        const blob = new Blob([json], { type: 'application/json' });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = filename;
-        a.click();
-        URL.revokeObjectURL(a.href);
-      }
-      el.remove();
-      showToast('백업 파일 저장 완료');
-    } catch (err) {
-      showToast(err.message || '백업 실패');
+  openModalWithZoom(false);
+}
+
+function openResetReadModal() {
+  if (!modalEl) return;
+  modalEl.innerHTML = `
+    <div class="modal-inner">
+      <div class="modal-top">
+        <h2>열람 정보 초기화</h2>
+        <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
+      </div>
+      <p class="modal-note">지금까지 기록된 열람 완료 항목(${userState.readIds.length.toLocaleString()}건)을 모두 미열람 상태로 초기화합니다. 즐겨찾기 목록은 그대로 유지됩니다.</p>
+      <div class="modal-actions">
+        <button type="button" class="reset-tone-btn" data-action="confirm-reset-read">초기화</button>
+        <button type="button" data-action="close">취소</button>
+      </div>
+    </div>
+  `;
+  openModalWithZoom(false);
+}
+
+function getRandomFilteredPool() {
+  return READY_ENTRIES.filter((e) => {
+    if (randomFilter.region !== 'all' && e.region !== randomFilter.region) return false;
+    if (randomFilter.readStatus === 'unread' && userState.readIds.includes(e.id)) return false;
+    if (randomFilter.readStatus === 'read' && !userState.readIds.includes(e.id)) return false;
+    if (randomFilter.readStatus === 'bookmarked' && !userState.bookmarks.includes(e.id)) return false;
+    return true;
+  });
+}
+
+function hasActiveRandomFilter() {
+  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all';
+}
+
+function renderRandomFilterModalContent() {
+  const pool = getRandomFilteredPool();
+  const activeRegions = REGIONS.filter((r) => r.id === 'all' || READY_ENTRIES.some((e) => e.region === r.id));
+  const statuses = [
+    { id: 'all', label: '전체' },
+    { id: 'unread', label: '미열람' },
+    { id: 'read', label: '열람 완료' },
+    { id: 'bookmarked', label: '즐겨찾기' }
+  ];
+  return `
+    <div class="modal-inner">
+      <div class="modal-top">
+        <h2>무작위 열람 필터 (${pool.length}편)</h2>
+        <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
+      </div>
+      <div class="modal-filter-group">
+        <p class="modal-filter-label">열람 상태</p>
+        <div class="modal-pill-wrap">
+          ${statuses.map((s) => `<button type="button" class="chip-btn ${randomFilter.readStatus === s.id ? 'active' : ''}" data-action="set-random-status" data-status="${s.id}">${s.label}</button>`).join('')}
+        </div>
+      </div>
+      <div class="modal-filter-group">
+        <p class="modal-filter-label">지역</p>
+        <div class="modal-pill-wrap">
+          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${randomFilter.region === r.id ? 'active' : ''}" data-action="set-random-region" data-region="${r.id}">${r.label}</button>`).join('')}
+        </div>
+      </div>
+      <div class="modal-actions">
+        ${hasActiveRandomFilter() ? '<button type="button" data-action="reset-random-filter">필터 초기화</button>' : ''}
+        <button type="button" data-action="close">적용 후 닫기</button>
+      </div>
+    </div>
+  `;
+}
+
+function openRandomFilterModal() {
+  if (!modalEl) return;
+  modalEl.innerHTML = renderRandomFilterModalContent();
+  openModalWithZoom(false);
+}
+
+async function handleBackupExport() {
+  const payload = createBackupPayload(userState, settings);
+  const json = JSON.stringify(payload, null, 2);
+  const filename = `archive-0-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  try {
+    const nativeRes = await exportNativeBackup(filename, json);
+    if (nativeRes?.cancelled) return;
+    if (!nativeRes) {
+      const blob = new Blob([json], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
     }
-  });
-  document.getElementById('modal-import').addEventListener('click', () => {
-    el.remove();
-    document.getElementById('backup-file').click();
-  });
+    showToast('백업 파일 저장 완료');
+    closeModalWithZoom();
+  } catch (err) {
+    showToast(err?.message || '백업 실패');
+  }
 }
 
 // Header & Bottom Nav Sync
@@ -254,7 +474,7 @@ function syncHeaderAndNav() {
   });
 }
 
-// Views
+// Helpers for CASE labels & views
 function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
@@ -262,7 +482,45 @@ function getCaseCode(entry) {
   return `CASE // ${getCaseName(entry)} // ${entry.regionLabel}`;
 }
 
+function renderRandomToolbarHtml() {
+  if (app.activeTab !== 'random') return '';
+  const canPrev = randomHistoryIndex > 0;
+  const poolCount = getRandomFilteredPool().length;
+  return `
+    <div class="random-toolbar">
+      <span class="random-toolbar-meta">RANDOM · ${poolCount}편 대상</span>
+      <div class="random-toolbar-actions">
+        <button type="button" class="random-mini-btn" data-action="random-prev" ${canPrev ? '' : 'disabled'}>← 이전</button>
+        <button type="button" class="random-mini-btn" data-action="random-next">다음 →</button>
+        <button type="button" class="random-mini-btn ${hasActiveRandomFilter() ? 'active' : ''}" data-action="open-random-filter">필터</button>
+      </div>
+    </div>
+  `;
+}
+
 function renderDetailPagerHtml(entryId) {
+  if (app.activeTab === 'random') {
+    const canPrev = randomHistoryIndex > 0;
+    const prevEntry = canPrev ? ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]) : null;
+    const isRed = settings.pillMode === 'red';
+    return `
+      <div class="detail-footer">
+        <nav class="detail-prev-next" aria-label="무작위 이전 및 다음 항목 이동">
+          ${prevEntry
+            ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
+                <span class="pn-dir">← 직전 기록</span>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE // ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
+              </button>`
+            : '<div class="prev-next-spacer"></div>'}
+          <button type="button" class="prev-next-btn next" data-action="random-next">
+            <span class="pn-dir">다음 무작위 →</span>
+            <strong>새로운 항목 열람</strong>
+          </button>
+        </nav>
+      </div>
+    `;
+  }
+
   const idx = READY_ENTRIES.findIndex((e) => e.id === entryId);
   if (idx < 0 || READY_ENTRIES.length < 2) return '';
   const prev = idx > 0 ? READY_ENTRIES[idx - 1] : null;
@@ -272,13 +530,13 @@ function renderDetailPagerHtml(entryId) {
     <div class="detail-footer">
       <nav class="detail-prev-next" aria-label="이전 및 다음 항목 이동">
         ${prev
-          ? `<button type="button" class="prev-next-btn prev" data-nav-entry="${escapeHtml(prev.id)}">
+          ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
               <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE // ${getCaseName(prev)}` : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
-          ? `<button type="button" class="prev-next-btn next" data-nav-entry="${escapeHtml(next.id)}">
+          ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
               <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE // ${getCaseName(next)}` : next.nameKo)}</strong>
             </button>`
@@ -296,9 +554,10 @@ function renderDetailView(main) {
 
   if (settings.pillMode === 'red') {
     main.innerHTML = `
+      ${renderRandomToolbarHtml()}
       <article>
         <div class="red-hero-wrap">
-          <button type="button" id="btn-zoom-hero" class="red-hero-btn">
+          <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(entry.red.image)}" data-caption="${escapeHtml(caseCode)}">
             <img src="${escapeHtml(entry.red.image)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
             <div class="vhs-scanlines"></div>
             <div class="red-hero-fade"></div>
@@ -317,13 +576,11 @@ function renderDetailView(main) {
         </div>
       </article>
     `;
-
-    document.getElementById('btn-zoom-hero').addEventListener('click', () => {
-      openLightbox(entry.red.image, caseCode);
-    });
   } else {
     const related = (entry.relatedIds || []).map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
+    const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
     main.innerHTML = `
+      ${renderRandomToolbarHtml()}
       <article class="blue-wrap">
         <div class="blue-header">
           <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
@@ -331,7 +588,7 @@ function renderDetailView(main) {
         </div>
         ${entry.blue.image ? `
           <figure class="blue-figure">
-            <button type="button" id="btn-zoom-plate" class="archival-plate">
+            <button type="button" class="archival-plate" data-action="zoom-plate" data-src="${escapeHtml(entry.blue.image)}" data-caption="${escapeHtml(blueCaption)}">
               <img src="${escapeHtml(entry.blue.image)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
             </button>
             ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
@@ -348,7 +605,7 @@ function renderDetailView(main) {
             <section class="blue-section">
               <h2>연관 항목</h2>
               <div class="related-row">
-                ${related.map((r) => `<button type="button" class="related-chip" data-open-id="${escapeHtml(r.id)}">${escapeHtml(r.nameKo)}</button>`).join('')}
+                ${related.map((r) => `<button type="button" class="related-chip" data-action="open-entry" data-entry-id="${escapeHtml(r.id)}">${escapeHtml(r.nameKo)}</button>`).join('')}
               </div>
             </section>
           ` : ''}
@@ -365,92 +622,71 @@ function renderDetailView(main) {
         ${renderDetailPagerHtml(entry.id)}
       </article>
     `;
-
-    document.getElementById('btn-zoom-plate')?.addEventListener('click', () => {
-      openLightbox(entry.blue.image, `${entry.nameKo} — ${entry.blue.caption || ''}`);
-    });
-    main.querySelectorAll('[data-open-id]').forEach((btn) => {
-      btn.addEventListener('click', () => openEntry(btn.dataset.openId));
-    });
   }
-
-  main.querySelectorAll('[data-nav-entry]').forEach((btn) => {
-    btn.addEventListener('click', () => openEntry(btn.dataset.navEntry, settings.pillMode === 'red'));
-  });
   attachReadSentinel();
+}
+
+function renderDictionaryResultsHtml(list) {
+  if (!list.length) return '<p class="empty-msg">검색 조건에 맞는 항목이 없습니다.</p>';
+  return list.map((e) => `
+    <button type="button" class="entry-row" data-action="open-entry" data-entry-id="${escapeHtml(e.id)}">
+      <div>
+        <div>
+          <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
+          <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
+          ${userState.readIds.includes(e.id) ? '<span class="entry-row-read">· 열람</span>' : ''}
+        </div>
+        <p class="entry-row-summary">${escapeHtml(e.summary)}</p>
+      </div>
+      <span class="entry-row-arrow">${e.ready ? '→' : '예정'}</span>
+    </button>
+  `).join('');
+}
+
+function updateDictionaryResults() {
+  const list = filterEntries({ region: app.region, tag: app.tag, query: app.query });
+  const resultsEl = document.getElementById('dict-results');
+  const countEl = document.getElementById('dict-count');
+  const clearBtn = document.querySelector('.search-clear-btn');
+  if (resultsEl) {
+    resultsEl.innerHTML = renderDictionaryResultsHtml(list);
+    if (countEl) countEl.textContent = `${list.length}편`;
+    if (clearBtn) clearBtn.classList.toggle('hidden', !app.query);
+  } else {
+    renderIndexView(mainEl);
+  }
 }
 
 function renderIndexView(main) {
   document.title = 'ARCHIVE 0 — 사전 탐색';
   const list = filterEntries({ region: app.region, tag: app.tag, query: app.query });
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => ENTRIES.some((e) => (e.tags || []).includes(t)));
+  const activeRegions = REGIONS.filter((r) => r.id === 'all' || ENTRIES.some((e) => e.region === r.id));
 
   main.innerHTML = `
     <section class="page-pad">
       <div class="search-box">
         ${icon('search')}
-        <input id="index-search" type="search" value="${escapeHtml(app.query)}" placeholder="신화·괴이 검색" />
+        <input id="index-search" type="search" value="${escapeHtml(app.query)}" placeholder="신화·괴이 검색" autocomplete="off" />
+        <button type="button" class="search-clear-btn ${app.query ? '' : 'hidden'}" data-action="clear-search" aria-label="검색어 지우기">✕</button>
       </div>
       <div class="filter-bar">
-        <div class="filter-chips">
-          ${REGIONS.filter((r) => r.id === 'all' || ENTRIES.some((e) => e.region === r.id)).map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-region="${r.id}">${r.label}</button>`).join('')}
+        <div class="filter-chips pill-row" style="padding:0;" role="group" aria-label="지역 필터">
+          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-action="set-region" data-region="${r.id}">${r.label}</button>`).join('')}
         </div>
-        <span class="count-label">${list.length}편</span>
+        <span id="dict-count" class="count-label">${list.length}편</span>
       </div>
-      <div class="pill-row" style="padding-bottom:10px;" role="group" aria-label="유형·성질 태그 필터">
-        ${usedTags.map((t) => `<button type="button" class="chip-btn ${app.tag === t ? 'active' : ''}" data-tag="${escapeHtml(t)}" aria-pressed="${app.tag === t ? 'true' : 'false'}">${escapeHtml(t)}</button>`).join('')}
+      <div class="pill-row" role="group" aria-label="유형·성질 태그 필터">
+        ${usedTags.map((t) => `<button type="button" class="chip-btn ${app.tag === t ? 'active' : ''}" data-action="toggle-tag" data-tag="${escapeHtml(t)}" aria-pressed="${app.tag === t ? 'true' : 'false'}">${escapeHtml(t)}</button>`).join('')}
       </div>
-      <div class="hairline-list">
-        ${list.map((e) => `
-          <button type="button" class="entry-row" data-entry-id="${e.id}">
-            <div>
-              <div>
-                <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
-                <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
-                ${userState.readIds.includes(e.id) ? '<span class="entry-row-read">· 열람</span>' : ''}
-              </div>
-              <p class="entry-row-summary">${escapeHtml(e.summary)}</p>
-            </div>
-            <span class="entry-row-arrow">${e.ready ? '→' : '예정'}</span>
-          </button>
-        `).join('')}
+      <div id="dict-results" class="hairline-list">
+        ${renderDictionaryResultsHtml(list)}
       </div>
     </section>
   `;
-
-  const input = document.getElementById('index-search');
-  input.addEventListener('input', (e) => {
-    app.query = e.target.value;
-    const pos = input.selectionStart;
-    renderIndexView(main);
-    const next = document.getElementById('index-search');
-    next.focus();
-    try { next.setSelectionRange(pos, pos); } catch {}
-  });
-  main.querySelectorAll('[data-region]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      app.region = btn.dataset.region;
-      if (app.region === 'all') app.tag = 'all';
-      renderIndexView(main);
-    });
-  });
-  main.querySelectorAll('[data-tag]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const nextTag = btn.dataset.tag;
-      app.tag = app.tag === nextTag ? 'all' : nextTag;
-      renderIndexView(main);
-    });
-  });
-  main.querySelectorAll('[data-entry-id]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const target = ENTRY_MAP.get(btn.dataset.entryId);
-      if (target?.ready) openEntry(target.id);
-      else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
-    });
-  });
+  syncAllPillScrollFades();
 }
 
-// Gallery synced with top Red/Blue pill switcher (shows active perspective only)
 function renderGalleryView(main) {
   document.title = 'ARCHIVE 0 — 삽화 도감';
   const mode = settings.pillMode;
@@ -460,9 +696,9 @@ function renderGalleryView(main) {
   for (const e of READY_ENTRIES) {
     if (app.galleryRegion !== 'all' && e.region !== app.galleryRegion) continue;
     if (mode === 'red' && e.red?.image) {
-      cards.push({ id: e.id, mode: 'red', name: `CASE // ${getCaseName(e)}`, tag: e.regionLabel, src: getThumbSrc(e, 'red'), full: e.red.image, caption: getCaseCode(e) });
+      cards.push({ id: e.id, mode: 'red', name: `CASE // ${getCaseName(e)}`, tag: e.regionLabel, src: getThumbSrc(e, 'red') });
     } else if (mode === 'blue' && e.blue?.image) {
-      cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: getThumbSrc(e, 'blue'), full: e.blue.image, caption: `${e.nameKo} — ${e.blue.caption || ''}` });
+      cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: getThumbSrc(e, 'blue') });
     }
   }
 
@@ -470,14 +706,13 @@ function renderGalleryView(main) {
     <section class="page-pad">
       <div class="gallery-toolbar">
         <div class="pill-row" role="group" aria-label="지역 필터">
-          ${regionFilters.map((r) => `<button type="button" class="g-pill ${app.galleryRegion === r.id ? 'active' : ''}" data-gregion="${r.id}">${r.label}</button>`).join('')}
+          ${regionFilters.map((r) => `<button type="button" class="g-pill ${app.galleryRegion === r.id ? 'active' : ''}" data-action="set-gallery-region" data-region="${r.id}">${r.label}</button>`).join('')}
         </div>
       </div>
-
       ${cards.length ? `
         <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}">
           ${cards.map((c) => `
-            <button type="button" class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}" data-gal-id="${c.id}">
+            <button type="button" class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}" data-action="open-entry" data-entry-id="${escapeHtml(c.id)}">
               <span class="plate-tile-img-btn">
                 <img src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" />
               </span>
@@ -494,243 +729,222 @@ function renderGalleryView(main) {
       ` : '<p class="empty-msg">조건에 맞는 삽화가 없습니다.</p>'}
     </section>
   `;
-
-  main.querySelectorAll('[data-gregion]').forEach((btn) => {
-    btn.addEventListener('click', () => { app.galleryRegion = btn.dataset.gregion; renderGalleryView(main); });
-  });
-  main.querySelectorAll('[data-gal-id]').forEach((btn) => {
-    btn.addEventListener('click', () => openEntry(btn.dataset.galId));
-  });
+  syncAllPillScrollFades();
 }
 
-// Dictionnaire Infernal-style Library (서재 열람 현황 패널 + 즐겨찾기 목록)
 function renderLibraryView(main) {
   document.title = 'ARCHIVE 0 — 나의 서재';
-  const bookmarkedEntries = userState.bookmarks.map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
-  const readCount = userState.readIds.filter((id) => VALID_ENTRY_IDS.has(id)).length;
+  const bmEntries = userState.bookmarks.map((id) => ENTRY_MAP.get(id)).filter(Boolean);
+  const readCount = userState.readIds.length;
+  const totalCount = READY_ENTRIES.length;
 
   main.innerHTML = `
     <section class="page-pad">
-      <div class="di-panel">
-        <h2 class="library-status-title">서재 열람 현황</h2>
-        <div class="library-status-stats">
-          <span>열람 <strong>${readCount}</strong>/${READY_ENTRIES.length}편</span>
-          <span aria-hidden="true">·</span>
-          <span>즐겨찾기 <strong>${bookmarkedEntries.length}</strong>편</span>
-        </div>
+      <div class="panel">
+        <p class="library-status-title">나의 서재 현황</p>
+        <p class="library-status-stats">열람 ${readCount} / ${totalCount}편 · 즐겨찾기 ${bmEntries.length}편</p>
+        <p class="library-status-note">${escapeHtml(storageNotice())}</p>
       </div>
-
-      ${bookmarkedEntries.length ? `
+      ${bmEntries.length ? `
         <div class="hairline-list">
-          ${bookmarkedEntries.map((e) => `
-            <button type="button" class="entry-row" data-lib-id="${e.id}">
+          ${bmEntries.map((e) => `
+            <button type="button" class="entry-row" data-action="open-entry" data-entry-id="${escapeHtml(e.id)}">
               <div>
-                <div>
-                  <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
-                  <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
-                  ${userState.readIds.includes(e.id) ? '<span class="entry-row-read">· 열람</span>' : ''}
-                </div>
+                <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
+                <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
                 <p class="entry-row-summary">${escapeHtml(e.summary)}</p>
               </div>
               <span class="entry-row-arrow">→</span>
             </button>
           `).join('')}
         </div>
-      ` : '<p class="empty-msg">아직 즐겨찾기한 항목이 없습니다. 상세 화면 상단의 책갈피 아이콘을 눌러 추가해 보세요.</p>'}
+      ` : '<p class="empty-msg">저장된 책갈피가 없습니다. 상세 페이지 상단의 북마크 아이콘을 눌러 항목을 모아보세요.</p>'}
     </section>
   `;
-
-  main.querySelectorAll('[data-lib-id]').forEach((btn) => {
-    btn.addEventListener('click', () => openEntry(btn.dataset.libId));
-  });
 }
 
-// Dictionnaire Infernal-style segmented FLIP slide + smooth theme transition
-let themeSwitchTimer = null;
-
-function captureSegmentedSnapshot(main, segKey) {
-  if (!settings.animations || !main || !segKey) return null;
-  try {
-    const group = main.querySelector(`.di-segmented[data-segmented="${segKey}"]`);
-    const activeBtn = group?.querySelector('button.active');
-    if (!group || !activeBtn) return null;
-    const gRect = group.getBoundingClientRect();
-    const bRect = activeBtn.getBoundingClientRect();
-    if (!bRect.width) return null;
-    return { segKey, relLeft: bRect.left - gRect.left, width: bRect.width };
-  } catch { return null; }
-}
-
-function syncSegmentedActiveButton(main, segKey, attrName, nextVal) {
-  const group = main?.querySelector(`.di-segmented[data-segmented="${segKey}"]`);
-  if (!group) return;
-  group.querySelectorAll('button').forEach((btn) => {
-    btn.classList.remove('is-sliding');
-    btn.classList.toggle('active', btn.dataset[attrName] === nextVal);
-  });
-}
-
-function runSegmentedSlideAnimation(main, segSnap) {
-  if (!settings.animations || !segSnap || !main) return;
-  try {
-    const group = main.querySelector(`.di-segmented[data-segmented="${segSnap.segKey}"]`);
-    const activeBtn = group?.querySelector('button.active');
-    if (!group || !activeBtn) return;
-    const gRect = group.getBoundingClientRect();
-    const bRect = activeBtn.getBoundingClientRect();
-    if (!bRect.width) return;
-    const dx = segSnap.relLeft - (bRect.left - gRect.left);
-    if (Math.abs(dx) < 0.5) return;
-    const sx = Math.max(0.2, segSnap.width / bRect.width);
-    activeBtn.style.setProperty('--seg-dx', `${dx}px`);
-    activeBtn.style.setProperty('--seg-sx', `${sx}`);
-    void activeBtn.offsetWidth;
-    activeBtn.classList.add('is-sliding');
-  } catch {}
-}
-
-function beginThemeTransition() {
-  if (!settings.animations) return () => {};
-  const root = document.documentElement;
-  if (themeSwitchTimer) { clearTimeout(themeSwitchTimer); themeSwitchTimer = null; }
-  root.classList.add('is-theme-switching');
-  void root.offsetHeight;
-  return () => {
-    themeSwitchTimer = setTimeout(() => {
-      themeSwitchTimer = null;
-      root.classList.remove('is-theme-switching');
-    }, 260);
-  };
-}
-
-// Dictionnaire Infernal-style Settings (3 panels + FLIP segmented + gliding switches + colophon)
 function renderSettingsView(main) {
   document.title = 'ARCHIVE 0 — 설정';
   const hasReads = userState.readIds.length > 0;
 
   main.innerHTML = `
     <section class="page-pad">
-      <div class="di-panel">
-        <div class="di-setting-row">
-          <span class="di-setting-label">블루 모드 테마</span>
-          <div class="di-segmented" data-segmented="theme" role="group" aria-label="블루 모드 테마">
-            <button type="button" class="${settings.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark" aria-label="다크" title="다크">${icon('theme-dark')}</button>
-            <button type="button" class="${settings.theme === 'light' ? 'active' : ''}" data-theme-opt="light" aria-label="페이퍼" title="페이퍼">${icon('theme-light')}</button>
-            <button type="button" class="${settings.theme === 'system' ? 'active' : ''}" data-theme-opt="system" aria-label="시스템" title="시스템">${icon('theme-system')}</button>
+      <div class="panel">
+        <div class="setting-row">
+          <span class="setting-label">블루 모드 테마</span>
+          <div class="segmented" data-segmented="theme" role="group" aria-label="블루 모드 테마">
+            <button type="button" class="${settings.theme === 'dark' ? 'active' : ''}" data-action="set-theme" data-theme-opt="dark" aria-label="다크" title="다크">${icon('theme-dark')}</button>
+            <button type="button" class="${settings.theme === 'light' ? 'active' : ''}" data-action="set-theme" data-theme-opt="light" aria-label="페이퍼" title="페이퍼">${icon('theme-light')}</button>
+            <button type="button" class="${settings.theme === 'system' ? 'active' : ''}" data-action="set-theme" data-theme-opt="system" aria-label="시스템" title="시스템">${icon('theme-system')}</button>
           </div>
         </div>
 
-        <div class="di-setting-row">
-          <span class="di-setting-label">글자 크기</span>
-          <div class="di-segmented" data-segmented="fontsize" role="group" aria-label="글자 크기">
-            <button type="button" class="${settings.fontSize === 'normal' ? 'active' : ''}" data-fs-opt="normal">기본</button>
-            <button type="button" class="${settings.fontSize === 'large' ? 'active' : ''}" data-fs-opt="large">크게</button>
+        <div class="setting-row">
+          <span class="setting-label">글자 크기</span>
+          <div class="segmented" data-segmented="fontsize" role="group" aria-label="글자 크기">
+            <button type="button" class="${settings.fontSize === 'normal' ? 'active' : ''}" data-action="set-fontsize" data-fs-opt="normal">기본</button>
+            <button type="button" class="${settings.fontSize === 'large' ? 'active' : ''}" data-action="set-fontsize" data-fs-opt="large">크게</button>
           </div>
         </div>
 
-        <div class="di-setting-row">
-          <span class="di-setting-label">열람 중 화면 켜짐 유지</span>
-          <button type="button" role="switch" id="btn-toggle-awake" class="setting-switch ${settings.keepAwake ? 'is-on' : ''}" aria-checked="${settings.keepAwake ? 'true' : 'false'}">
+        <div class="setting-row">
+          <span class="setting-label">열람 중 화면 켜짐 유지</span>
+          <button type="button" role="switch" id="btn-toggle-awake" class="setting-switch ${settings.keepAwake ? 'is-on' : ''}" data-action="toggle-awake" aria-checked="${settings.keepAwake ? 'true' : 'false'}">
             <span class="setting-switch-track" aria-hidden="true"><span class="setting-switch-thumb"></span></span>
           </button>
         </div>
 
-        <div class="di-setting-row">
-          <span class="di-setting-label">화면 전환 애니메이션</span>
-          <button type="button" role="switch" id="btn-toggle-anim" class="setting-switch ${settings.animations ? 'is-on' : ''}" aria-checked="${settings.animations ? 'true' : 'false'}">
+        <div class="setting-row">
+          <span class="setting-label">화면 전환 애니메이션</span>
+          <button type="button" role="switch" id="btn-toggle-anim" class="setting-switch ${settings.animations ? 'is-on' : ''}" data-action="toggle-anim" aria-checked="${settings.animations ? 'true' : 'false'}">
             <span class="setting-switch-track" aria-hidden="true"><span class="setting-switch-thumb"></span></span>
           </button>
         </div>
       </div>
 
-      <div class="di-panel">
-        <div class="di-setting-row">
-          <span class="di-setting-label">서재 정보 관리</span>
-          <button type="button" id="btn-open-backup" class="di-action-btn">내보내기 / 가져오기</button>
+      <div class="panel">
+        <div class="setting-row">
+          <span class="setting-label">서재 정보 관리</span>
+          <button type="button" class="setting-action-btn" data-action="open-backup">내보내기 / 가져오기</button>
         </div>
-        <div class="di-setting-row">
-          <span class="di-setting-label">열람 정보 초기화</span>
-          <button type="button" id="btn-reset-read" class="di-action-btn" ${hasReads ? '' : 'disabled'}>초기화</button>
+        <div class="setting-row">
+          <span class="setting-label">열람 정보 초기화</span>
+          <button type="button" id="btn-reset-read" class="setting-action-btn" data-action="open-reset-read" ${hasReads ? '' : 'disabled'}>초기화</button>
         </div>
       </div>
 
-      <div class="di-panel">
+      <div class="panel">
         <h2>아카이브 및 출처 표기</h2>
-        <p class="di-colophon">
+        <p class="colophon">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편 (전체 목차 ${ENTRIES.length}편)<br />
-          • 레드 모드(CASE): 현대 목격 콘셉트의 AI 생성 이미지와 구전·원전 전승 서사<br />
-          • 블루 모드(도감): 퍼블릭 도메인 고서 삽화 양식 및 객관적 민속·미디어 해설<br />
+          • 레드 모드(CASE): 4:3 파운드 풋티지 목격 사진과 2문단 익명 전승 서사<br />
+          • 블루 모드(도감): 4:3 고전 동판화·목판화 도판 및 객관적 민속·미디어 해설<br />
           • 저장 안내: 열람 기록과 즐겨찾기는 이 기기 브라우저에 로컬 저장됩니다.
         </p>
       </div>
     </section>
   `;
+}
 
-  main.querySelectorAll('[data-theme-opt]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const nextTheme = btn.dataset.themeOpt;
-      if (settings.theme === nextTheme) return;
-      const snap = captureSegmentedSnapshot(main, 'theme');
-      const finishTheme = beginThemeTransition();
-      settings = saveSettings({ ...settings, theme: nextTheme });
-      applySettingsToDocument(settings);
-      syncSegmentedActiveButton(main, 'theme', 'themeOpt', nextTheme);
-      runSegmentedSlideAnimation(main, snap);
-      finishTheme();
-    });
+// Pill Row Horizontal Scroll Fades & Drag/Wheel Scroll (sibling standard)
+function syncPillScrollFades(el) {
+  if (!el?.classList) return;
+  const sw = el.scrollWidth || 0;
+  const cw = el.clientWidth || 0;
+  if (sw <= cw + 2) {
+    el.classList.remove('fade-left', 'fade-right');
+    return;
+  }
+  const sl = el.scrollLeft || 0;
+  el.classList.toggle('fade-left', sl > 4);
+  el.classList.toggle('fade-right', sl + cw < sw - 4);
+}
+
+function syncAllPillScrollFades() {
+  document.querySelectorAll('.pill-row').forEach(syncPillScrollFades);
+}
+
+let suppressPillClickUntil = 0;
+(function setupPillRowDragScroll() {
+  let row = null;
+  let startX = 0;
+  let startScroll = 0;
+  let moved = false;
+
+  document.addEventListener('mousedown', (event) => {
+    if (event.button !== undefined && event.button !== 0) return;
+    row = event.target?.closest?.('.pill-row') || null;
+    if (!row) return;
+    startX = event.clientX;
+    startScroll = row.scrollLeft;
+    moved = false;
   });
 
-  main.querySelectorAll('[data-fs-opt]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const nextFs = btn.dataset.fsOpt;
-      if (settings.fontSize === nextFs) return;
-      const snap = captureSegmentedSnapshot(main, 'fontsize');
-      settings = saveSettings({ ...settings, fontSize: nextFs });
-      applySettingsToDocument(settings);
-      syncSegmentedActiveButton(main, 'fontsize', 'fsOpt', nextFs);
-      runSegmentedSlideAnimation(main, snap);
-    });
+  document.addEventListener('mousemove', (event) => {
+    if (!row) return;
+    const dx = event.clientX - startX;
+    if (!moved && Math.abs(dx) > 5) {
+      moved = true;
+      row.classList.add('dragging');
+    }
+    if (moved) {
+      row.scrollLeft = startScroll - dx;
+      syncPillScrollFades(row);
+    }
   });
 
-  const awakeBtn = document.getElementById('btn-toggle-awake');
-  awakeBtn.addEventListener('click', () => {
-    settings = saveSettings({ ...settings, keepAwake: !settings.keepAwake });
-    awakeBtn.classList.toggle('is-on', settings.keepAwake);
-    awakeBtn.setAttribute('aria-checked', settings.keepAwake ? 'true' : 'false');
-    syncWakeLock();
-  });
+  const endDrag = () => {
+    if (!row) return;
+    if (moved) suppressPillClickUntil = Date.now() + 180;
+    row.classList.remove('dragging');
+    row = null;
+    moved = false;
+  };
+  document.addEventListener('mouseup', endDrag);
+  window.addEventListener('blur', endDrag);
 
-  const animBtn = document.getElementById('btn-toggle-anim');
-  animBtn.addEventListener('click', () => {
-    settings = saveSettings({ ...settings, animations: !settings.animations });
-    animBtn.classList.toggle('is-on', settings.animations);
-    animBtn.setAttribute('aria-checked', settings.animations ? 'true' : 'false');
-    applySettingsToDocument(settings);
-  });
+  document.addEventListener('wheel', (event) => {
+    const targetRow = event.target?.closest?.('.pill-row');
+    if (!targetRow || targetRow.scrollWidth <= targetRow.clientWidth + 2) return;
+    if (Math.abs(event.deltaY) > Math.abs(event.deltaX)) {
+      targetRow.scrollLeft += event.deltaY;
+      syncPillScrollFades(targetRow);
+      event.preventDefault();
+    }
+  }, { passive: false });
 
-  document.getElementById('btn-open-backup').addEventListener('click', openBackupModal);
-  const resetBtn = document.getElementById('btn-reset-read');
-  resetBtn.addEventListener('click', () => {
-    userState.readIds = [];
-    saveUserState();
-    syncHeaderAndNav();
-    resetBtn.disabled = true;
-    showToast('열람 기록을 초기화했습니다.');
-  });
+  document.addEventListener('scroll', (event) => {
+    if (event.target?.classList?.contains?.('pill-row')) {
+      syncPillScrollFades(event.target);
+    }
+  }, true);
+
+  window.addEventListener('resize', syncAllPillScrollFades, { passive: true });
+})();
+
+// Navigation, History & Random Draw
+function drawNextRandomEntry() {
+  const pool = getRandomFilteredPool();
+  if (!pool.length) {
+    showToast('조건에 맞는 항목이 없습니다. 필터를 조정해 주세요.');
+    openRandomFilterModal();
+    return;
+  }
+  if (randomHistoryIndex < randomHistory.length - 1) {
+    randomHistoryIndex += 1;
+    openEntry(randomHistory[randomHistoryIndex], true, true);
+    return;
+  }
+  const others = pool.filter((e) => e.id !== app.currentId);
+  const picked = (others.length ? others : pool)[Math.floor(Math.random() * (others.length ? others.length : pool.length))];
+  randomHistory.push(picked.id);
+  randomHistoryIndex = randomHistory.length - 1;
+  openEntry(picked.id, true, true);
+}
+
+function stepPrevRandomEntry() {
+  if (randomHistoryIndex <= 0) {
+    showToast('첫 번째 무작위 기록입니다.');
+    return false;
+  }
+  randomHistoryIndex -= 1;
+  openEntry(randomHistory[randomHistoryIndex], true, true);
+  return true;
 }
 
 function openEntry(id, withTransition = false, pushHistory = true) {
-  if (!ENTRY_MAP.has(id)) return;
+  const resolvedId = LEGACY_ENTRY_ID_MAP[id] || id;
+  if (!ENTRY_MAP.has(resolvedId)) return;
   if (!app.activeEntryId && app.activeTab in tabScrollY) {
     tabScrollY[app.activeTab] = window.scrollY || 0;
   }
-  app.activeEntryId = id;
-  app.currentId = id;
+  app.activeEntryId = resolvedId;
+  app.currentId = resolvedId;
   if (app.activeTab in tabEntryIds) {
-    tabEntryIds[app.activeTab] = id;
+    tabEntryIds[app.activeTab] = resolvedId;
   }
   if (pushHistory && window.history?.pushState) {
-    try { history.pushState({ entryId: id, tab: app.activeTab }, '', `#entry/${id}`); } catch {}
+    try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', `#entry/${resolvedId}`); } catch {}
   }
   if (withTransition) triggerVhsTransition();
   render(0);
@@ -748,8 +962,7 @@ function closeEntryPage(fromPopState = false) {
   if (!fromPopState && window.history?.replaceState) {
     try { history.replaceState({ tab: app.activeTab }, '', `#${app.activeTab}`); } catch {}
   }
-  const restoreY = tabScrollY[app.activeTab] || 0;
-  render(restoreY);
+  render(tabScrollY[app.activeTab] || 0);
 }
 
 function switchTab(tab) {
@@ -757,10 +970,14 @@ function switchTab(tab) {
     if (!app.activeEntryId && app.activeTab in tabScrollY) {
       tabScrollY[app.activeTab] = window.scrollY || 0;
     }
-    const others = READY_ENTRIES.filter((e) => e.id !== app.currentId);
-    const next = others.length ? others[Math.floor(Math.random() * others.length)] : READY_ENTRIES[0];
     app.activeTab = 'random';
-    openEntry(next.id, true, true);
+    if (randomHistoryIndex >= 0 && app.activeEntryId && app.currentId === randomHistory[randomHistoryIndex]) {
+      drawNextRandomEntry();
+    } else if (randomHistoryIndex >= 0 && ENTRY_MAP.has(randomHistory[randomHistoryIndex])) {
+      openEntry(randomHistory[randomHistoryIndex], false, true);
+    } else {
+      drawNextRandomEntry();
+    }
     return;
   }
   if (tab === app.activeTab) {
@@ -775,12 +992,13 @@ function switchTab(tab) {
     tabScrollY[app.activeTab] = window.scrollY || 0;
   }
   app.activeTab = tab;
-  const rememberedEntry = tab in tabEntryIds ? tabEntryIds[tab] : null;
-  app.activeEntryId = rememberedEntry && ENTRY_MAP.has(rememberedEntry) ? rememberedEntry : null;
+  const remembered = tab in tabEntryIds ? tabEntryIds[tab] : null;
+  app.activeEntryId = remembered && ENTRY_MAP.has(remembered) ? remembered : null;
   if (app.activeEntryId) {
     app.currentId = app.activeEntryId;
     render(0);
   } else {
+    try { history.replaceState({ tab }, '', `#${tab}`); } catch {}
     render(tabScrollY[tab] || 0);
   }
 }
@@ -795,18 +1013,46 @@ function switchPill(mode) {
 }
 
 function render(scrollTopTarget = 0) {
-  const main = document.getElementById('main');
-  if (app.activeEntryId) renderDetailView(main);
-  else if (app.activeTab === 'index') renderIndexView(main);
-  else if (app.activeTab === 'gallery') renderGalleryView(main);
-  else if (app.activeTab === 'library') renderLibraryView(main);
-  else if (app.activeTab === 'settings') renderSettingsView(main);
+  if (app.activeEntryId) renderDetailView(mainEl);
+  else if (app.activeTab === 'index') renderIndexView(mainEl);
+  else if (app.activeTab === 'gallery') renderGalleryView(mainEl);
+  else if (app.activeTab === 'library') renderLibraryView(mainEl);
+  else if (app.activeTab === 'settings') renderSettingsView(mainEl);
   syncHeaderAndNav();
+  syncWakeLock();
   suppressDetailFabReveal(180);
   if (scrollTopTarget > 0) {
     requestAnimationFrame(() => window.scrollTo({ top: scrollTopTarget, behavior: 'auto' }));
   } else {
     window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+}
+
+// Hash Routing (#entry/<id>, legacy #entry=<id>, and tab hashes)
+function applyHashLocation(hashStr) {
+  const h = String(hashStr || '').replace(/^#/, '');
+  if (!h) return;
+  if (h === 'mode=blue' || h === 'mode=red') {
+    settings = saveSettings({ ...settings, pillMode: h.slice(5) });
+    applySettingsToDocument(settings);
+    return;
+  }
+  if (['index', 'gallery', 'library', 'settings'].includes(h)) {
+    app.activeTab = h;
+    app.activeEntryId = null;
+    return;
+  }
+  if (h === 'random') {
+    app.activeTab = 'random';
+    return;
+  }
+  let eid = '';
+  if (h.startsWith('entry/')) eid = h.slice(6);
+  else if (h.startsWith('entry=')) eid = h.slice(6);
+  const resolved = LEGACY_ENTRY_ID_MAP[eid] || eid;
+  if (resolved && ENTRY_MAP.has(resolved)) {
+    app.activeEntryId = resolved;
+    app.currentId = resolved;
   }
 }
 
@@ -820,90 +1066,18 @@ window.addEventListener('popstate', (event) => {
   }
 });
 
-// Global Wire-up
-document.getElementById('btn-brand').addEventListener('click', () => {
-  if (app.activeEntryId) {
-    closeEntryPage();
-  } else if (app.activeTab !== 'index') {
-    switchTab('index');
-  } else {
-    window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
-  }
-});
-document.querySelector('.mode-switch')?.addEventListener('click', () => {
-  switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
-});
-
-document.getElementById('btn-read-icon').addEventListener('click', () => {
-  const idx = userState.readIds.indexOf(app.currentId);
-  if (idx >= 0) userState.readIds.splice(idx, 1);
-  else userState.readIds.push(app.currentId);
-  saveUserState();
-  syncHeaderAndNav();
-  showToast(idx >= 0 ? '열람 해제' : '열람 완료');
-});
-
-document.getElementById('btn-bookmark').addEventListener('click', () => {
-  const idx = userState.bookmarks.indexOf(app.currentId);
-  if (idx >= 0) userState.bookmarks.splice(idx, 1);
-  else userState.bookmarks.push(app.currentId);
-  saveUserState();
-  syncHeaderAndNav();
-  showToast(idx >= 0 ? '즐겨찾기 해제' : '나의 서재에 저장');
-});
-
-document.querySelectorAll('.nav-tab').forEach((btn) => {
-  btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-});
-
-document.getElementById('btn-close-lightbox').innerHTML = icon('x');
-document.getElementById('btn-close-lightbox').addEventListener('click', closeLightbox);
-document.getElementById('lightbox').addEventListener('click', (e) => {
-  if (e.target.id === 'lightbox') closeLightbox();
-});
-
-document.getElementById('backup-file').addEventListener('change', async (e) => {
-  const file = e.target.files?.[0];
-  e.target.value = '';
-  if (!file) return;
-  try {
-    const text = await file.text();
-    const { state: nextState, settings: nextSettings } = parseBackupPayload(text, VALID_ENTRY_IDS);
-    userState = nextState;
-    saveUserState();
-    if (nextSettings) {
-      settings = saveSettings(nextSettings);
-      applySettingsToDocument(settings);
-    }
-    render();
-    showToast('백업 복원 완료');
-  } catch (err) {
-    showToast(err.message || '복원 실패');
+window.addEventListener('hashchange', () => {
+  const prevTab = app.activeTab;
+  const prevEntry = app.activeEntryId;
+  applyHashLocation(window.location.hash);
+  if (app.activeTab !== prevTab || app.activeEntryId !== prevEntry) {
+    render(0);
   }
 });
 
-installNativeNavigation(
-  () => {
-    if (!document.getElementById('lightbox').classList.contains('hidden')) { closeLightbox(); return true; }
-    const bm = document.getElementById('backup-modal');
-    if (bm) { bm.remove(); return true; }
-    if (app.activeEntryId) { closeEntryPage(); return true; }
-    if (app.activeTab !== 'index') { switchTab('index'); return true; }
-    return false;
-  },
-  () => { applySettingsToDocument(settings); syncWakeLock(); }
-);
-
-// Dictionnaire Infernal-faithful Detail FAB Stack (list + scroll-top + scroll-bottom)
+// Detail FAB Stack (scroll + wheel + touchmove; always reveals list button even on short pages)
 let detailFabHideTimer = 0;
 let suppressFabRevealUntil = 0;
-const fabStackEl = document.getElementById('detail-fab-stack');
-const btnFabList = document.getElementById('btn-fab-list');
-const btnScrollTop = document.getElementById('btn-scroll-top');
-const btnScrollBottom = document.getElementById('btn-scroll-bottom');
-if (btnFabList) btnFabList.innerHTML = icon('list');
-if (btnScrollTop) btnScrollTop.innerHTML = icon('scroll-top');
-if (btnScrollBottom) btnScrollBottom.innerHTML = icon('scroll-bottom');
 
 function clearDetailFabTimer() {
   if (detailFabHideTimer) { clearTimeout(detailFabHideTimer); detailFabHideTimer = 0; }
@@ -921,10 +1095,10 @@ function suppressDetailFabReveal(ms = 180) {
 }
 
 function syncDetailScrollButtons() {
-  if (!fabStackEl || !btnScrollTop || !btnScrollBottom) return false;
+  if (!fabStackEl || !btnScrollTop || !btnScrollBottom) return;
   if (!app.activeEntryId) {
     setDetailFabVisible(false);
-    return false;
+    return;
   }
   const docHeight = Math.max(document.documentElement.scrollHeight || 0, document.body.scrollHeight || 0);
   const winH = window.innerHeight || 0;
@@ -933,13 +1107,12 @@ function syncDetailScrollButtons() {
   const atBottom = docHeight <= winH + 16 || sy + winH >= docHeight - 24;
   btnScrollTop.classList.toggle('is-edge', atTop);
   btnScrollBottom.classList.toggle('is-edge', atBottom);
-  return docHeight > winH + 40;
 }
 
 function revealDetailFabsOnScroll() {
   if (!app.activeEntryId) return;
   if (Date.now() < suppressFabRevealUntil) return;
-  if (!syncDetailScrollButtons()) return;
+  syncDetailScrollButtons();
   setDetailFabVisible(true);
   clearDetailFabTimer();
   detailFabHideTimer = setTimeout(() => {
@@ -953,35 +1126,201 @@ window.addEventListener('scroll', () => {
   revealDetailFabsOnScroll();
 }, { passive: true });
 
-btnFabList?.addEventListener('click', () => {
-  suppressDetailFabReveal(180);
-  closeEntryPage();
-});
-btnScrollTop?.addEventListener('click', () => {
-  window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
-  revealDetailFabsOnScroll();
-});
-btnScrollBottom?.addEventListener('click', () => {
-  window.scrollTo({ top: document.documentElement.scrollHeight, behavior: settings.animations ? 'smooth' : 'auto' });
-  revealDetailFabsOnScroll();
+window.addEventListener('wheel', (event) => {
+  if (!app.activeEntryId || isOverlayOpen()) return;
+  if (Math.abs(event.deltaY) > 2) {
+    revealDetailFabsOnScroll();
+  }
+}, { passive: true });
+
+// Single document-level event delegation ([data-action] / [data-tab])
+document.addEventListener('click', (event) => {
+  if (Date.now() < suppressPillClickUntil && event.target?.closest?.('.pill-row')) {
+    return;
+  }
+
+  const tabBtn = event.target?.closest?.('[data-tab]');
+  if (tabBtn) {
+    switchTab(tabBtn.dataset.tab);
+    return;
+  }
+
+  const actionEl = event.target?.closest?.('[data-action]');
+  if (!actionEl) return;
+  const action = actionEl.dataset.action;
+
+  if (action === 'header-title') {
+    if (app.activeEntryId) closeEntryPage();
+    else if (app.activeTab !== 'index') switchTab('index');
+    else window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
+  } else if (action === 'toggle-pill') {
+    switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
+  } else if (action === 'toggle-read') {
+    const idx = userState.readIds.indexOf(app.currentId);
+    if (idx >= 0) userState.readIds.splice(idx, 1);
+    else userState.readIds.push(app.currentId);
+    saveUserState();
+    syncHeaderAndNav();
+    showToast(idx >= 0 ? '열람 해제' : '열람 완료');
+  } else if (action === 'toggle-bookmark') {
+    const idx = userState.bookmarks.indexOf(app.currentId);
+    if (idx >= 0) userState.bookmarks.splice(idx, 1);
+    else userState.bookmarks.push(app.currentId);
+    saveUserState();
+    syncHeaderAndNav();
+    showToast(idx >= 0 ? '즐겨찾기 해제' : '나의 서재에 저장');
+  } else if (action === 'open-entry') {
+    const target = ENTRY_MAP.get(actionEl.dataset.entryId);
+    if (target?.ready) openEntry(target.id);
+    else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
+  } else if (action === 'nav-entry') {
+    openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
+  } else if (action === 'close-detail') {
+    suppressDetailFabReveal(180);
+    closeEntryPage();
+  } else if (action === 'scroll-top') {
+    window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
+    revealDetailFabsOnScroll();
+  } else if (action === 'scroll-bottom') {
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: settings.animations ? 'smooth' : 'auto' });
+    revealDetailFabsOnScroll();
+  } else if (action === 'zoom-plate') {
+    openPlateLightbox(actionEl.dataset.src, actionEl.dataset.caption || '');
+  } else if (action === 'close') {
+    closeModalWithZoom();
+  } else if (action === 'clear-search') {
+    app.query = '';
+    const input = document.getElementById('index-search');
+    if (input) { input.value = ''; input.focus(); }
+    updateDictionaryResults();
+  } else if (action === 'set-region') {
+    app.region = actionEl.dataset.region;
+    if (app.region === 'all') app.tag = 'all';
+    renderIndexView(mainEl);
+  } else if (action === 'toggle-tag') {
+    const nextTag = actionEl.dataset.tag;
+    app.tag = app.tag === nextTag ? 'all' : nextTag;
+    renderIndexView(mainEl);
+  } else if (action === 'set-gallery-region') {
+    app.galleryRegion = actionEl.dataset.region;
+    renderGalleryView(mainEl);
+  } else if (action === 'random-prev') {
+    stepPrevRandomEntry();
+  } else if (action === 'random-next') {
+    drawNextRandomEntry();
+  } else if (action === 'open-random-filter') {
+    openRandomFilterModal();
+  } else if (action === 'set-random-status') {
+    randomFilter.readStatus = actionEl.dataset.status;
+    modalEl.innerHTML = renderRandomFilterModalContent();
+  } else if (action === 'set-random-region') {
+    randomFilter.region = actionEl.dataset.region;
+    modalEl.innerHTML = renderRandomFilterModalContent();
+  } else if (action === 'reset-random-filter') {
+    randomFilter.readStatus = 'all';
+    randomFilter.region = 'all';
+    modalEl.innerHTML = renderRandomFilterModalContent();
+  } else if (action === 'set-theme') {
+    const nextTheme = actionEl.dataset.themeOpt;
+    if (settings.theme === nextTheme) return;
+    const snap = captureSegmentedSnapshot(mainEl, 'theme');
+    const finishTheme = beginThemeTransition();
+    settings = saveSettings({ ...settings, theme: nextTheme });
+    applySettingsToDocument(settings);
+    syncSegmentedActiveButton(mainEl, 'theme', 'themeOpt', nextTheme);
+    runSegmentedSlideAnimation(mainEl, snap);
+    finishTheme();
+  } else if (action === 'set-fontsize') {
+    const nextFs = actionEl.dataset.fsOpt;
+    if (settings.fontSize === nextFs) return;
+    const snap = captureSegmentedSnapshot(mainEl, 'fontsize');
+    settings = saveSettings({ ...settings, fontSize: nextFs });
+    applySettingsToDocument(settings);
+    syncSegmentedActiveButton(mainEl, 'fontsize', 'fsOpt', nextFs);
+    runSegmentedSlideAnimation(mainEl, snap);
+  } else if (action === 'toggle-awake') {
+    settings = saveSettings({ ...settings, keepAwake: !settings.keepAwake });
+    actionEl.classList.toggle('is-on', settings.keepAwake);
+    actionEl.setAttribute('aria-checked', settings.keepAwake ? 'true' : 'false');
+    syncWakeLock();
+  } else if (action === 'toggle-anim') {
+    settings = saveSettings({ ...settings, animations: !settings.animations });
+    actionEl.classList.toggle('is-on', settings.animations);
+    actionEl.setAttribute('aria-checked', settings.animations ? 'true' : 'false');
+    applySettingsToDocument(settings);
+  } else if (action === 'open-backup') {
+    openBackupModal();
+  } else if (action === 'backup-export') {
+    handleBackupExport();
+  } else if (action === 'backup-import') {
+    closeModalWithZoom();
+    backupFileEl?.click();
+  } else if (action === 'open-reset-read') {
+    openResetReadModal();
+  } else if (action === 'confirm-reset-read') {
+    userState.readIds = [];
+    saveUserState();
+    syncHeaderAndNav();
+    const resetBtn = document.getElementById('btn-reset-read');
+    if (resetBtn) resetBtn.disabled = true;
+    closeModalWithZoom();
+    showToast('열람 기록을 초기화했습니다.');
+  }
 });
 
+// IME-safe partial search update (never re-renders #index-search input)
+document.addEventListener('input', (event) => {
+  if (event.target?.id === 'index-search') {
+    app.query = event.target.value || '';
+    updateDictionaryResults();
+  }
+});
 
-// Dictionnaire Infernal-style Page Navigation (Keyboard Arrows, Touch Swipe, Mouse Drag, Escape)
-function isOverlayOpen() {
-  const lb = document.getElementById('lightbox');
-  if (lb && !lb.classList.contains('hidden')) return true;
-  if (document.querySelector('.modal-backdrop')) return true;
-  return false;
-}
+// Backup file import
+backupFileEl?.addEventListener('change', async (e) => {
+  const file = e.target.files?.[0];
+  e.target.value = '';
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const { state: nextState, settings: nextSettings } = parseBackupPayload(text, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
+    userState = nextState;
+    saveUserState();
+    if (nextSettings) {
+      settings = saveSettings(nextSettings);
+      applySettingsToDocument(settings);
+    }
+    render(0);
+    showToast('백업 복원 완료');
+  } catch (err) {
+    showToast(err?.message || '복원 실패');
+  }
+});
 
+// Native Android Back & Resume Bridge
+installNativeNavigation(
+  () => {
+    if (isOverlayOpen()) { closeModalWithZoom(); return true; }
+    if (app.activeEntryId) { closeEntryPage(); return true; }
+    if (app.activeTab !== 'index') { switchTab('index'); return true; }
+    return false;
+  },
+  () => { applySettingsToDocument(settings); syncWakeLock(); }
+);
+
+// Page Navigation (Keyboard Arrows, Touch Swipe, Mouse Drag)
 function isInteractiveInput(target) {
   const tag = String(target?.tagName || '').toUpperCase();
   return tag === 'TEXTAREA' || tag === 'INPUT' || tag === 'SELECT' || tag === 'BUTTON' || tag === 'A';
 }
 
 function navigateEntryRelative(delta) {
-  if (!app.activeEntryId || READY_ENTRIES.length < 2) return false;
+  if (!app.activeEntryId) return false;
+  if (app.activeTab === 'random') {
+    if (delta > 0) { drawNextRandomEntry(); return true; }
+    return stepPrevRandomEntry();
+  }
+  if (READY_ENTRIES.length < 2) return false;
   const idx = READY_ENTRIES.findIndex((e) => e.id === app.currentId);
   if (idx < 0) return false;
   const next = READY_ENTRIES[idx + delta];
@@ -1051,9 +1390,7 @@ document.addEventListener('mouseup', (event) => {
   mouseDownX = null;
   mouseDownY = null;
   if (isOverlayOpen() || !app.activeEntryId) return;
-  if (typeof window !== 'undefined' && window.getSelection?.()?.toString()?.trim()?.length) {
-    return;
-  }
+  if (typeof window !== 'undefined' && window.getSelection?.()?.toString()?.trim()?.length) return;
   const dx = (event?.clientX ?? startX) - startX;
   const dy = (event?.clientY ?? startY) - startY;
   if (Math.abs(dx) >= 60 && Math.abs(dx) > Math.abs(dy) * 1.25) {
@@ -1066,17 +1403,9 @@ document.addEventListener('mouseup', (event) => {
 });
 
 document.addEventListener('keydown', (event) => {
-  if (event?.key === 'Escape') {
-    const lb = document.getElementById('lightbox');
-    if (lb && !lb.classList.contains('hidden')) {
-      closeLightbox();
-      return;
-    }
-    const modal = document.querySelector('.modal-backdrop');
-    if (modal) {
-      modal.remove();
-      return;
-    }
+  if (event?.key === 'Escape' && isOverlayOpen()) {
+    closeModalWithZoom();
+    return;
   }
   if (isOverlayOpen() || isInteractiveInput(event?.target)) return;
   if (!app.activeEntryId) return;
@@ -1089,6 +1418,7 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
+// Boot
+applyHashLocation(window.location.hash);
 applySettingsToDocument(settings);
-syncWakeLock();
-render();
+render(0);

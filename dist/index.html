@@ -1,25 +1,51 @@
 <!doctype html>
-<html lang="ko" data-pill="red" data-theme="light" data-fontsize="md" data-animations="on">
+<html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#050607" />
-  <meta name="description" content="세계 각국의 신화와 민속 괴이를 빨간 약(V/H/S 몰입)과 파란 약(객관 아카이브) 두 가지 시점으로 열람하는 모바일 도감." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050607">
+  <meta name="description" content="세계 각국의 신화와 민속 괴이를 레드 모드(파운드 풋티지 몰입)와 블루 모드(객관 아카이브 도감) 두 가지 시점으로 열람하는 아카이브.">
+  <style>
+    :root{color-scheme:dark;background:#050607}
+    :root[data-pill="blue"][data-theme="light"]{color-scheme:light;background:#f6f2e9}
+    :root[data-pill="blue"][data-theme="dark"]{color-scheme:dark;background:#0d1321}
+  </style>
+  <script>
+    (()=>{
+      let pill='red',mode='light',size='normal',anim='on';
+      try{
+        const saved=JSON.parse(localStorage.getItem('archive-0-settings-v1'));
+        if(['red','blue'].includes(saved?.pillMode))pill=saved.pillMode;
+        if(['light','dark','system'].includes(saved?.theme))mode=saved.theme;
+        if(['normal','large'].includes(saved?.fontSize))size=saved.fontSize;
+        if(typeof saved?.animations==='boolean')anim=saved.animations?'on':'off';
+      }catch{}
+      const dark=mode==='dark'||(mode==='system'&&typeof matchMedia==='function'&&matchMedia('(prefers-color-scheme: dark)').matches);
+      const eff=dark?'dark':'light';
+      const ds=document.documentElement.dataset;
+      ds.pill=pill;
+      ds.theme=eff;
+      ds.fontsize=size;
+      ds.animations=anim;
+      const tc=pill==='red'?'#050607':(eff==='dark'?'#0d1321':'#f6f2e9');
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content',tc);
+    })();
+  </script>
   <title>ARCHIVE 0</title>
-  <link rel="stylesheet" href="style.css?v=b27e734f837c" />
+  <link rel="stylesheet" href="style.css?v=04dec8255d7e">
 </head>
 <body>
   <div id="vhs-overlay" aria-hidden="true"></div>
 
-  <div class="app-shell" id="app-shell">
+  <div class="app">
     <div class="grain-overlay" aria-hidden="true"></div>
 
-    <header class="top-bar">
-      <div class="top-left">
-        <button id="btn-brand" type="button" class="brand-btn"></button>
+    <header>
+      <div class="header-left">
+        <button id="btn-brand" type="button" class="brand-btn" data-action="header-title"></button>
       </div>
-      <div class="top-center">
-        <div class="mode-switch" role="group" aria-label="시점 전환">
+      <div class="header-center">
+        <div class="mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
           <span class="mode-switch-thumb" aria-hidden="true"></span>
           <button id="btn-pill-red" type="button" class="mode-switch-btn" aria-label="레드 모드 (몰입)" title="레드 모드">
             <span class="mode-dot mode-dot-red" aria-hidden="true"></span>
@@ -29,38 +55,33 @@
           </button>
         </div>
       </div>
-      <div class="top-right">
-        <button id="btn-read-icon" type="button" class="icon-btn" aria-label="열람 완료" title="열람 완료"></button>
-        <button id="btn-bookmark" type="button" class="icon-btn" aria-label="책갈피" title="책갈피"></button>
+      <div class="header-right">
+        <button id="btn-read-icon" type="button" class="icon-btn" data-action="toggle-read" aria-label="열람 완료" title="열람 완료"></button>
+        <button id="btn-bookmark" type="button" class="icon-btn" data-action="toggle-bookmark" aria-label="책갈피" title="책갈피"></button>
       </div>
     </header>
 
-    <main id="main" class="main-content"></main>
+    <main id="main"></main>
 
     <div id="detail-fab-stack" class="detail-fab-stack" role="group" aria-label="목차 및 스크롤 이동">
-      <button id="btn-fab-list" type="button" class="detail-list-fab" aria-label="목록으로" title="목록으로"></button>
-      <button id="btn-scroll-top" type="button" class="detail-list-fab detail-scroll-btn" aria-label="맨 위로 이동" title="맨 위로"></button>
-      <button id="btn-scroll-bottom" type="button" class="detail-list-fab detail-scroll-btn" aria-label="맨 아래로 이동" title="맨 아래로"></button>
+      <button id="btn-fab-list" type="button" class="detail-list-fab" data-action="close-detail" aria-label="목록으로" title="목록으로"></button>
+      <button id="btn-scroll-top" type="button" class="detail-list-fab detail-scroll-btn" data-action="scroll-top" aria-label="맨 위로 이동" title="맨 위로"></button>
+      <button id="btn-scroll-bottom" type="button" class="detail-list-fab detail-scroll-btn" data-action="scroll-bottom" aria-label="맨 아래로 이동" title="맨 아래로"></button>
     </div>
 
-    <nav class="bottom-nav" aria-label="주 메뉴">
-      <button type="button" class="nav-tab" data-tab="index"></button>
-      <button type="button" class="nav-tab" data-tab="gallery"></button>
-      <button type="button" class="nav-tab" data-tab="random"></button>
-      <button type="button" class="nav-tab" data-tab="library"></button>
-      <button type="button" class="nav-tab" data-tab="settings"></button>
+    <nav aria-label="주 메뉴">
+      <button id="tab-dictionary" type="button" class="nav-tab" data-tab="index"></button>
+      <button id="tab-gallery" type="button" class="nav-tab" data-tab="gallery"></button>
+      <button id="tab-daily" type="button" class="nav-tab" data-tab="random"></button>
+      <button id="tab-bookmarks" type="button" class="nav-tab" data-tab="library"></button>
+      <button id="tab-settings" type="button" class="nav-tab" data-tab="settings"></button>
     </nav>
   </div>
 
-  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="이미지 확대">
-    <button id="btn-close-lightbox" type="button" class="lightbox-close" aria-label="닫기"></button>
-    <img id="lightbox-img" src="" alt="" />
-    <p id="lightbox-caption"></p>
-  </div>
+  <dialog id="modal"></dialog>
+  <input type="file" id="backupfile" accept=".json,application/json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
 
-  <input type="file" id="backup-file" accept=".json,application/json" hidden />
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <script type="module" src="app.js?v=91346b983407"></script>
+  <script type="module" src="app.js?v=3e82ff9fcdfc"></script>
 </body>
 </html>

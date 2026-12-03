@@ -646,3 +646,4 @@ export function filterEntries({ region = 'all', tag = 'all', query = '' } = {}) 
     return regionOk && tagOk && qOk;
   });
 }
+export const LEGACY_ENTRY_ID_MAP = Object.freeze({});

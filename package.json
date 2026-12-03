@@ -7,9 +7,10 @@
     "dev": "node serve.mjs",
     "media": "node scripts-media.mjs --clean",
     "version-assets": "node scripts-versions.mjs",
-    "check": "node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check scripts-media.mjs",
+    "check": "node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts-media.mjs && npm test",
     "deploy": "node scripts-versions.mjs && wrangler deploy",
-    "android:sync": "node scripts-versions.mjs && cap sync android"
+    "android:sync": "node scripts-versions.mjs && cap sync android",
+    "test": "node test.mjs && node test-backup.mjs && node test-native.mjs"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.0",
