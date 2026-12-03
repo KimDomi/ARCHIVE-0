@@ -644,9 +644,11 @@ export const READY_ENTRIES = ENTRIES.filter((e) => e.ready);
 export const ENTRY_MAP = new Map(ENTRIES.map((e) => [e.id, e]));
 export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
-export function filterEntries({ region = 'all', tag = 'all', query = '' } = {}) {
+const koCollator = new Intl.Collator('ko');
+
+export function filterEntries({ region = 'all', tag = 'all', query = '', sort = 'seq' } = {}) {
   const q = query.trim().toLowerCase();
-  return ENTRIES.filter((e) => {
+  const list = ENTRIES.filter((e) => {
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
     const qOk = !q
@@ -656,5 +658,9 @@ export function filterEntries({ region = 'all', tag = 'all', query = '' } = {}) 
       || (e.tags || []).some((t) => t.toLowerCase().includes(q));
     return regionOk && tagOk && qOk;
   });
+  if (sort === 'ko') {
+    list.sort((a, b) => koCollator.compare(a.nameKo, b.nameKo) || (a.no - b.no));
+  }
+  return list;
 }
 export const LEGACY_ENTRY_ID_MAP = Object.freeze({});

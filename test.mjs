@@ -38,6 +38,9 @@ for (const e of READY_ENTRIES) {
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
+const koSorted = filterEntries({ sort: 'ko' });
+assert.equal(koSorted[0].id, 'gumiho', 'First Korean-sorted entry should be 구미호');
+assert.equal(koSorted[koSorted.length - 1].id, 'fafnir', 'Last Korean-sorted entry should be 파프니르');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');

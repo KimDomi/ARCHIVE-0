@@ -287,11 +287,20 @@ main#main {
 .read-sentinel { height: 1px; margin-top: 24px; }
 
 /* Red Mode Detail */
-.red-hero-wrap { position: relative; width: 100%; flex-shrink: 0; background: #000; overflow: hidden; }
-.red-hero-btn { display: block; width: 100%; position: relative; cursor: zoom-in; }
+.red-hero-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  flex-shrink: 0;
+  background: #000;
+  overflow: hidden;
+}
+.red-hero-btn { display: block; width: 100%; height: 100%; position: relative; cursor: zoom-in; }
 .red-hero-img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
   display: block;
   filter: contrast(1.07) saturate(0.82) brightness(0.95);
 }
@@ -476,19 +485,33 @@ main#main {
 
 /* Index / Gallery / Library / Settings */
 .page-pad { padding: 16px 20px 40px; }
+.search-row {
+  --search-row-size: 42px;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 14px;
+}
 .search-box {
+  flex: 1;
+  min-width: 0;
+  height: var(--search-row-size);
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 9px 12px;
+  padding: 0 12px;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--surface);
-  margin-bottom: 14px;
+}
+.search-box:focus-within {
+  border-color: var(--ink);
 }
 .search-box .ui-icon { width: 15px; height: 15px; color: var(--muted); flex-shrink: 0; }
 .search-box input {
   width: 100%;
+  min-width: 0;
+  height: 100%;
   border: 0;
   outline: 0;
   background: transparent;
@@ -498,6 +521,104 @@ main#main {
   font-size: 12px;
   color: var(--muted);
   padding: 2px 4px;
+  flex-shrink: 0;
+}
+.sort-menu-wrap {
+  position: relative;
+  display: flex;
+  flex-shrink: 0;
+}
+.sort-icon-btn,
+.view-toggle-btn {
+  width: var(--search-row-size);
+  height: var(--search-row-size);
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
+}
+.sort-icon-btn .ui-icon,
+.view-toggle-btn .ui-icon {
+  width: 18px;
+  height: 18px;
+}
+.sort-icon-btn.open,
+.sort-icon-btn.is-sorted,
+.view-toggle-btn[aria-pressed="true"] {
+  border-color: var(--ink);
+  color: var(--accent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .sort-icon-btn:hover,
+  .view-toggle-btn:hover {
+    border-color: var(--ink);
+    color: var(--accent);
+  }
+}
+.sort-menu-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 35;
+  min-width: 176px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--plate-bg);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transform-origin: top right;
+  animation: sortMenuZoomIn 0.16s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sort-menu-popover[hidden] {
+  display: none !important;
+}
+@keyframes sortMenuZoomIn {
+  0% { opacity: 0; transform: scale(0.92) translateY(-4px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.sort-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+@media (hover: hover) and (pointer: fine) {
+  .sort-menu-item:hover {
+    background: var(--surface);
+  }
+}
+.sort-menu-item.active {
+  color: var(--accent);
+  background: var(--surface);
+  font-weight: 600;
+}
+.sort-menu-item .ui-icon {
+  width: 15px;
+  height: 15px;
+  opacity: 0;
+  color: var(--accent);
+}
+.sort-menu-item.active .ui-icon {
+  opacity: 1;
 }
 .filter-bar {
   display: flex;
@@ -965,7 +1086,7 @@ nav[aria-label="주 메뉴"] {
   height: 64px;
   z-index: 40;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   background: var(--nav-bg);
   backdrop-filter: blur(12px);
   border-top: 1px solid var(--border);
@@ -1282,7 +1403,7 @@ dialog#modal.is-lightbox::backdrop {
 
 @media (min-width: 640px) {
   .red-hero-wrap {
-    max-width: min(672px, calc(70dvh * var(--plate-ar, 1.3333)));
+    max-width: min(672px, calc(70dvh * 4 / 3));
     margin: 24px auto 0;
     border-radius: 6px;
     border: 1px solid var(--border);

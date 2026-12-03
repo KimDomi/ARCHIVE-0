@@ -14,6 +14,9 @@ const paths = {
   'theme-light': '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/>',
   'theme-system': '<circle cx="12" cy="12" r="6.8"/><path d="M12 5.2A6.8 6.8 0 0 0 12 18.8Z" fill="currentColor" stroke="none"/><path d="M12 2.5v1.4M12 20.1v1.4" opacity="0.65"/>',
   'list': '<path d="M5.5 5.8 6.8 7.1 5.5 8.4 4.2 7.1Z" fill="currentColor"/><path d="M9.5 7.1h9.5"/><path d="M5.5 10.7 6.8 12 5.5 13.3 4.2 12Z" fill="currentColor"/><path d="M9.5 12h9.5"/><path d="M5.5 15.6 6.8 16.9 5.5 18.2 4.2 16.9Z" fill="currentColor"/><path d="M9.5 16.9h9.5"/>',
+  'grid': '<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>',
+  'sort': '<path d="M4 16l3 4 3-4"/><path d="M7 4v16"/><path d="M5.5 6.5 7 4l1.5 2.5" opacity="0.65"/><path d="M12 5h8M12 9.5h6M12 14h4"/>',
+  'check': '<path d="m5 12 4.5 4.5L19 7"/>',
   'scroll-top': '<path d="M12 19.5V5"/><path d="M7.5 10 12 4.5 16.5 10"/><path d="M9.5 14.5 12 12l2.5 2.5" opacity="0.7"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/>',
   'scroll-bottom': '<path d="M12 4.5V19"/><path d="M7.5 14 12 19.5 16.5 14"/><path d="M9.5 9.5 12 12l2.5-2.5" opacity="0.7"/><circle cx="12" cy="4.5" r="1.2" fill="currentColor"/>'
 };
