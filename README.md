@@ -17,7 +17,7 @@ npm run check    # 구문 검사 + 전체 테스트
    ```bash
    npm run media
    ```
-3. `dist/entries.js`의 `ENTRIES` 배열에 새 항목을 추가합니다(레드 본문 최대 2문단·익명, 블루 4섹션, 고전 삽화 미확인 시 `blue.image: null`, 3축 단일 단어 태그).
+3. `dist/entries.js`의 `ENTRIES` 배열에 새 항목을 추가합니다(레드: 기존 전승의 금기·징조·모티프를 현대 배경으로 비튼 괴이한 목격담 1~2문단·항목명 비노출, 블루: 4섹션, 고전 삽화 미확인 시 `blue.image: null`, 3축 단일 단어 태그).
 4. 배포 전 에셋 해시를 갱신하고 테스트를 통과하는지 확인합니다:
    ```bash
    npm run version-assets

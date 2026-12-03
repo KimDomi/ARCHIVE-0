@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=dc2f05d5fc3f';
+} from './entries.js?v=c2354b3d29f9';
 import { PLATE_DIMS } from './plate-dims.js?v=f577abfed777';
 import { icon } from './icons.js?v=582293fe87d8';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
