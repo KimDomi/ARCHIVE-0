@@ -25,6 +25,13 @@ function getImgDimAttrs(src) {
   return Array.isArray(dims) && dims[0] > 0 && dims[1] > 0 ? ` width="${dims[0]}" height="${dims[1]}"` : '';
 }
 
+function getPlateArStyle(src) {
+  const dims = src ? PLATE_DIMS[src] : null;
+  return Array.isArray(dims) && dims[0] > 0 && dims[1] > 0
+    ? ` style="--plate-ar:${(dims[0] / dims[1]).toFixed(4)}"`
+    : '';
+}
+
 function markImageLoaded(img) {
   const src = img?.dataset?.trackSrc || img?.getAttribute?.('src');
   if (!src) return;
@@ -600,27 +607,29 @@ function renderDetailView(main) {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      ${renderRandomToolbarHtml()}
-      <article>
-        <div class="red-hero-wrap"${redLoading}>
-          <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-            <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
-            <div class="vhs-scanlines"></div>
-            <div class="red-hero-fade"></div>
-          </button>
-          <div class="red-hero-meta">
-            <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
+      <section class="entry-detail-page">
+        ${renderRandomToolbarHtml()}
+        <article>
+          <div class="red-hero-wrap"${redLoading}${getPlateArStyle(redImg)}>
+            <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
+              <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+              <div class="vhs-scanlines"></div>
+              <div class="red-hero-fade"></div>
+            </button>
+            <div class="red-hero-meta">
+              <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
+            </div>
           </div>
-        </div>
-        <div class="red-body-wrap">
-          <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
-          <div class="prose-stack">
-            ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+          <div class="red-body-wrap">
+            <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
+            <div class="prose-stack">
+              ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+            </div>
+            <div class="read-sentinel" aria-hidden="true"></div>
+            ${renderDetailPagerHtml(entry.id)}
           </div>
-          <div class="read-sentinel" aria-hidden="true"></div>
-          ${renderDetailPagerHtml(entry.id)}
-        </div>
-      </article>
+        </article>
+      </section>
     `;
   } else {
     const related = (entry.relatedIds || []).map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
@@ -628,47 +637,49 @@ function renderDetailView(main) {
     const blueImg = entry.blue.image;
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      ${renderRandomToolbarHtml()}
-      <article class="blue-wrap">
-        <div class="blue-header">
-          <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
-          <p class="blue-tags">${escapeHtml((entry.tags || []).join(' · '))}</p>
-        </div>
-        ${blueImg ? `
-          <figure class="blue-figure">
-            <button type="button" class="archival-plate"${blueLoading} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
-              <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
-            </button>
-            ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
-          </figure>
-        ` : ''}
-        <div class="prose-stack">
-          ${entry.blue.sections.map((sec) => `
-            <section class="blue-section">
-              <h2>${escapeHtml(sec.title)}</h2>
-              ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-            </section>
-          `).join('')}
-          ${related.length ? `
-            <section class="blue-section">
-              <h2>연관 항목</h2>
-              <div class="related-row">
-                ${related.map((r) => `<button type="button" class="related-chip" data-action="open-entry" data-entry-id="${escapeHtml(r.id)}">${escapeHtml(r.nameKo)}</button>`).join('')}
-              </div>
-            </section>
+      <section class="entry-detail-page">
+        ${renderRandomToolbarHtml()}
+        <article class="blue-wrap">
+          <div class="blue-header">
+            <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
+            <p class="blue-tags">${escapeHtml((entry.tags || []).join(' · '))}</p>
+          </div>
+          ${blueImg ? `
+            <figure class="blue-figure">
+              <button type="button" class="archival-plate"${blueLoading}${getPlateArStyle(blueImg)} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
+                <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
+              </button>
+              ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
+            </figure>
           ` : ''}
-          ${entry.blue.refs?.length ? `
-            <section class="blue-section">
-              <h2>참고 문헌</h2>
-              <ul class="ref-list">
-                ${entry.blue.refs.map((r) => `<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)} ↗</a></li>`).join('')}
-              </ul>
-            </section>
-          ` : ''}
-        </div>
-        <div class="read-sentinel" aria-hidden="true"></div>
-        ${renderDetailPagerHtml(entry.id)}
-      </article>
+          <div class="prose-stack">
+            ${entry.blue.sections.map((sec) => `
+              <section class="blue-section">
+                <h2>${escapeHtml(sec.title)}</h2>
+                ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+              </section>
+            `).join('')}
+            ${related.length ? `
+              <section class="blue-section">
+                <h2>연관 항목</h2>
+                <div class="related-row">
+                  ${related.map((r) => `<button type="button" class="related-chip" data-action="open-entry" data-entry-id="${escapeHtml(r.id)}">${escapeHtml(r.nameKo)}</button>`).join('')}
+                </div>
+              </section>
+            ` : ''}
+            ${entry.blue.refs?.length ? `
+              <section class="blue-section">
+                <h2>참고 문헌</h2>
+                <ul class="ref-list">
+                  ${entry.blue.refs.map((r) => `<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)} ↗</a></li>`).join('')}
+                </ul>
+              </section>
+            ` : ''}
+          </div>
+          <div class="read-sentinel" aria-hidden="true"></div>
+          ${renderDetailPagerHtml(entry.id)}
+        </article>
+      </section>
     `;
   }
   attachReadSentinel();
