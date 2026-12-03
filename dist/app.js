@@ -200,7 +200,7 @@ function showToast(msg) {
   toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
 }
 
-// Restrained 180ms VHS tracking transition
+// 280ms GPU-composited VHS static & tracking transition
 let vhsTimer = null;
 function triggerVhsTransition() {
   if (!settings.animations) return;
@@ -210,7 +210,7 @@ function triggerVhsTransition() {
   void ov.offsetWidth;
   ov.classList.add('active');
   clearTimeout(vhsTimer);
-  vhsTimer = setTimeout(() => ov.classList.remove('active'), 190);
+  vhsTimer = setTimeout(() => ov.classList.remove('active'), 300);
 }
 
 // Smooth theme crossfade & segmented FLIP slide (sibling standard)
@@ -1117,8 +1117,8 @@ function openEntry(id, withTransition = false, pushHistory = true) {
   if (pushHistory && window.history?.pushState) {
     try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', `#entry/${resolvedId}`); } catch {}
   }
-  if (withTransition) triggerVhsTransition();
   render(0);
+  if (withTransition) triggerVhsTransition();
 }
 
 function closeEntryPage(fromPopState = false) {
@@ -1134,6 +1134,7 @@ function closeEntryPage(fromPopState = false) {
     try { history.replaceState({ tab: app.activeTab }, '', `#${app.activeTab}`); } catch {}
   }
   render(tabScrollY[app.activeTab] || 0);
+  if (settings.pillMode === 'red') triggerVhsTransition();
 }
 
 function switchTab(tab) {
@@ -1145,7 +1146,7 @@ function switchTab(tab) {
     if (randomHistoryIndex >= 0 && app.activeEntryId && app.currentId === randomHistory[randomHistoryIndex]) {
       drawNextRandomEntry();
     } else if (randomHistoryIndex >= 0 && ENTRY_MAP.has(randomHistory[randomHistoryIndex])) {
-      openEntry(randomHistory[randomHistoryIndex], false, true);
+      openEntry(randomHistory[randomHistoryIndex], settings.pillMode === 'red', true);
     } else {
       drawNextRandomEntry();
     }
@@ -1179,6 +1180,7 @@ function switchTab(tab) {
     }
     render(tabScrollY[tab] || 0);
   }
+  if (settings.pillMode === 'red') triggerVhsTransition();
 }
 
 function switchPill(mode) {
@@ -1186,8 +1188,8 @@ function switchPill(mode) {
   const keepY = window.scrollY || 0;
   settings = saveSettings({ ...settings, pillMode: mode });
   applySettingsToDocument(settings);
-  triggerVhsTransition();
   render(keepY);
+  triggerVhsTransition();
 }
 
 function render(scrollTopTarget = 0) {
@@ -1248,7 +1250,7 @@ window.addEventListener('popstate', (event) => {
   sortMenuOpen = false;
   if (state?.entryId && ENTRY_MAP.has(state.entryId)) {
     if (state.tab) app.activeTab = state.tab;
-    openEntry(state.entryId, false, false);
+    openEntry(state.entryId, settings.pillMode === 'red', false);
   } else if (state?.tab && ['index', 'random', 'library', 'settings'].includes(state.tab)) {
     app.activeTab = state.tab;
     app.activeEntryId = null;
@@ -1256,9 +1258,11 @@ window.addEventListener('popstate', (event) => {
       app.activeEntryId = randomHistory[randomHistoryIndex];
       app.currentId = app.activeEntryId;
       render(0);
+      if (settings.pillMode === 'red') triggerVhsTransition();
       return;
     }
     render(tabScrollY[state.tab] || 0);
+    if (settings.pillMode === 'red') triggerVhsTransition();
   } else if (app.activeEntryId) {
     closeEntryPage(true);
   }
@@ -1384,7 +1388,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'open-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     const target = ENTRY_MAP.get(actionEl.dataset.entryId);
-    if (target?.ready) openEntry(target.id);
+    if (target?.ready) openEntry(target.id, settings.pillMode === 'red');
     else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
   } else if (action === 'nav-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
