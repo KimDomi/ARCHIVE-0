@@ -548,11 +548,17 @@ main#main {
   width: 18px;
   height: 18px;
 }
-.sort-icon-btn.open,
-.sort-icon-btn.is-sorted,
-.view-toggle-btn[aria-pressed="true"] {
+.sort-icon-btn.open {
   border-color: var(--ink);
   color: var(--accent);
+}
+.sort-icon-btn.is-sorted {
+  color: var(--accent);
+}
+.sort-icon-btn:focus-visible,
+.view-toggle-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 @media (hover: hover) and (pointer: fine) {
   .sort-icon-btn:hover,

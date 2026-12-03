@@ -22,18 +22,23 @@ for (const e of READY_ENTRIES) {
   for (const t of e.tags) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
   }
-  assert.ok(e.red?.image && e.blue?.image, `Missing red/blue images on ${e.id}`);
+  assert.ok(e.red?.image, `Missing red image on ${e.id}`);
   assert.ok(e.red.paragraphs.length >= 1 && e.red.paragraphs.length <= 2, `Red mode must be <= 2 paragraphs on ${e.id}`);
   assert.ok(Array.isArray(e.blue.sections) && e.blue.sections.length === 4, `Blue mode must have 4 sections on ${e.id}`);
   assert.ok(Array.isArray(e.blue.refs) && e.blue.refs.length >= 1, `Missing verified refs on ${e.id}`);
   for (const r of e.blue.refs) {
     assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
   }
-  for (const rel of [e.red.image, e.blue.image, `media/thumbs/${e.id}-red.webp`, `media/thumbs/${e.id}-blue.webp`]) {
+  const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
+  if (e.blue?.image) {
+    requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
+  }
+  for (const rel of requiredMedia) {
     assert.ok(fs.existsSync(path.join('dist', rel)), `Missing file dist/${rel}`);
     assert.ok(Array.isArray(PLATE_DIMS[rel]), `Missing PLATE_DIMS entry for ${rel}`);
   }
 }
+assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
 
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));

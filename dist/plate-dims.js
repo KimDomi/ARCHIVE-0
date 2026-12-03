@@ -32,10 +32,6 @@ export const PLATE_DIMS = {
     1200,
     783
   ],
-  "media/blue/wendigo.webp": [
-    857,
-    1200
-  ],
   "media/blue/ymir.webp": [
     1200,
     982
@@ -151,10 +147,6 @@ export const PLATE_DIMS = {
   "media/thumbs/thunderbird-red.webp": [
     480,
     358
-  ],
-  "media/thumbs/wendigo-blue.webp": [
-    457,
-    640
   ],
   "media/thumbs/wendigo-red.webp": [
     480,

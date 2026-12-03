@@ -1,8 +1,8 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=c5f303317662';
-import { PLATE_DIMS } from './plate-dims.js?v=bf21691dd1e6';
+} from './entries.js?v=dc2f05d5fc3f';
+import { PLATE_DIMS } from './plate-dims.js?v=f577abfed777';
 import { icon } from './icons.js?v=582293fe87d8';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
@@ -712,8 +712,8 @@ function renderDictionaryResultsHtml(list) {
       if (!e.ready) continue;
       if (mode === 'red' && e.red?.image) {
         cards.push({ id: e.id, mode: 'red', name: `CASE // ${getCaseName(e)}`, tag: e.regionLabel, src: getThumbSrc(e, 'red') });
-      } else if (mode === 'blue' && e.blue?.image) {
-        cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: getThumbSrc(e, 'blue') });
+      } else if (mode === 'blue') {
+        cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: e.blue?.image ? getThumbSrc(e, 'blue') : null });
       }
     }
     if (!cards.length) {
@@ -731,9 +731,11 @@ function renderDictionaryResultsHtml(list) {
           const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
           return `
             <button type="button" class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}" data-action="open-entry" data-entry-id="${escapeHtml(c.id)}">
-              <span class="plate-tile-img-btn"${isLoading}>
-                <img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" decoding="async" />
-              </span>
+              ${c.src ? `
+                <span class="plate-tile-img-btn"${isLoading}>
+                  <img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" decoding="async" />
+                </span>
+              ` : '<span class="plate-tile-img-btn is-empty" aria-hidden="true"></span>'}
               <span class="plate-tile-foot">
                 <span>
                   <span class="plate-tile-name" style="display:block;">${escapeHtml(c.name)}</span>
@@ -1424,15 +1426,18 @@ document.addEventListener('click', (event) => {
   } else if (action === 'toggle-sort-menu') {
     sortMenuOpen = !sortMenuOpen;
     syncSortAndViewControls();
+    if (!sortMenuOpen && event.detail > 0) actionEl.blur();
   } else if (action === 'set-sort') {
     app.sort = actionEl.dataset.sort === 'ko' ? 'ko' : 'seq';
     sortMenuOpen = false;
     updateDictionaryResults();
+    if (event.detail > 0) document.getElementById('sort-btn')?.blur();
   } else if (action === 'toggle-dict-view') {
     dictionaryViewMode = dictionaryViewMode === 'grid' ? 'list' : 'grid';
     saveDictionaryViewMode(dictionaryViewMode);
     sortMenuOpen = false;
     updateDictionaryResults();
+    if (event.detail > 0) actionEl.blur();
   } else if (action === 'random-prev') {
     stepPrevRandomEntry();
   } else if (action === 'random-next') {

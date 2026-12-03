@@ -264,9 +264,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Wendigo_Wintery_Forest.jpg (CC BY-SA 4.0, DracoLumina17)
-      image: 'media/blue/wendigo.webp',
-      caption: '위키미디어 공용 현대 도상 해설화: DracoLumina17 〈Wendigo Wintery Forest〉(2020, CC BY-SA 4.0) — 전통 고전 판화가 전하지 않아 사슴 뿔형 현대 도상을 수록',
+      // 확인된 고전·역사 삽화가 없어 이미지 칸을 비워 둠 (규칙: 검증된 고전 도판 부재 시 null)
+      image: null,
+      caption: '',
       sections: [
         {
           title: '개요',
