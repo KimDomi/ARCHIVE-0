@@ -11,12 +11,51 @@ import {
   screenLockAvailable, storageNotice
 } from './native.js?v=882d3bd80c3a';
 
-// Image preloading & thumbnail helper
+// Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
+const loadedImageSrcs = new Set();
 
 function getThumbSrc(entry, mode) {
   const thumb = `media/thumbs/${entry.id}-${mode}.webp`;
   return PLATE_DIMS[thumb] ? thumb : (mode === 'red' ? entry.red?.image : entry.blue?.image);
+}
+
+function getImgDimAttrs(src) {
+  const dims = src ? PLATE_DIMS[src] : null;
+  return Array.isArray(dims) && dims[0] > 0 && dims[1] > 0 ? ` width="${dims[0]}" height="${dims[1]}"` : '';
+}
+
+function markImageLoaded(img) {
+  const src = img?.dataset?.trackSrc || img?.getAttribute?.('src');
+  if (!src) return;
+  loadedImageSrcs.add(src);
+  img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
+}
+
+function syncLoadedImages() {
+  document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
+    if (img.complete && img.naturalWidth > 0) {
+      markImageLoaded(img);
+    }
+  });
+}
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('load', (event) => {
+    const img = event?.target;
+    if (img?.tagName !== 'IMG' || !img.dataset?.trackSrc) return;
+    if (typeof img.decode === 'function') {
+      img.decode().then(() => markImageLoaded(img), () => markImageLoaded(img));
+    } else {
+      markImageLoaded(img);
+    }
+  }, true);
+  document.addEventListener('error', (event) => {
+    const img = event?.target;
+    if (img?.tagName === 'IMG' && img.dataset?.trackSrc) {
+      img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
+    }
+  }, true);
 }
 
 function preloadImage(src) {
@@ -24,6 +63,7 @@ function preloadImage(src) {
   preloadedImages.add(src);
   const img = new Image();
   img.decoding = 'async';
+  img.onload = () => { loadedImageSrcs.add(src); };
   img.src = src;
 }
 
@@ -257,6 +297,7 @@ function markEntryAsRead(id) {
 
 // Unified <dialog id="modal"> with smooth zoom open/close (sibling standard)
 let modalCloseTimer = null;
+let suppressBackgroundClickUntil = 0;
 
 function isOverlayOpen() {
   return Boolean(modalEl?.open);
@@ -275,6 +316,7 @@ function openModalWithZoom(isLightbox = false) {
 
 function closeModalWithZoom() {
   if (!modalEl?.open) return;
+  suppressBackgroundClickUntil = Date.now() + 300;
   if (!settings.animations) {
     modalEl.classList.remove('is-closing', 'is-lightbox');
     try { modalEl.close(); } catch { modalEl.removeAttribute('open'); }
@@ -301,6 +343,8 @@ modalEl?.addEventListener('cancel', (event) => {
 
 modalEl?.addEventListener('click', (event) => {
   if (event.target === modalEl) {
+    event.preventDefault();
+    event.stopPropagation();
     closeModalWithZoom();
   }
 });
@@ -397,7 +441,7 @@ function renderRandomFilterModalContent() {
         </div>
       </div>
       <div class="modal-actions">
-        ${hasActiveRandomFilter() ? '<button type="button" data-action="reset-random-filter">필터 초기화</button>' : ''}
+        <button type="button" data-action="reset-random-filter"${hasActiveRandomFilter() ? '' : ' disabled'}>필터 초기화</button>
         <button type="button" data-action="close">적용 후 닫기</button>
       </div>
     </div>
@@ -553,12 +597,14 @@ function renderDetailView(main) {
   prefetchEntryImages(entry);
 
   if (settings.pillMode === 'red') {
+    const redImg = entry.red.image;
+    const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
       ${renderRandomToolbarHtml()}
       <article>
-        <div class="red-hero-wrap">
-          <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(entry.red.image)}" data-caption="${escapeHtml(caseCode)}">
-            <img src="${escapeHtml(entry.red.image)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+        <div class="red-hero-wrap"${redLoading}>
+          <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
+            <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
             <div class="vhs-scanlines"></div>
             <div class="red-hero-fade"></div>
           </button>
@@ -579,6 +625,8 @@ function renderDetailView(main) {
   } else {
     const related = (entry.relatedIds || []).map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
     const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
+    const blueImg = entry.blue.image;
+    const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
       ${renderRandomToolbarHtml()}
       <article class="blue-wrap">
@@ -586,10 +634,10 @@ function renderDetailView(main) {
           <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
           <p class="blue-tags">${escapeHtml((entry.tags || []).join(' · '))}</p>
         </div>
-        ${entry.blue.image ? `
+        ${blueImg ? `
           <figure class="blue-figure">
-            <button type="button" class="archival-plate" data-action="zoom-plate" data-src="${escapeHtml(entry.blue.image)}" data-caption="${escapeHtml(blueCaption)}">
-              <img src="${escapeHtml(entry.blue.image)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
+            <button type="button" class="archival-plate"${blueLoading} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
+              <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
             </button>
             ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
           </figure>
@@ -738,10 +786,12 @@ function renderGalleryView(main) {
       </div>
       ${cards.length ? `
         <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}">
-          ${cards.map((c) => `
+          ${cards.map((c) => {
+            const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
+            return `
             <button type="button" class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}" data-action="open-entry" data-entry-id="${escapeHtml(c.id)}">
-              <span class="plate-tile-img-btn">
-                <img src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" />
+              <span class="plate-tile-img-btn"${isLoading}>
+                <img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" decoding="async" />
               </span>
               <span class="plate-tile-foot">
                 <span>
@@ -751,7 +801,8 @@ function renderGalleryView(main) {
                 <span class="entry-row-arrow">→</span>
               </span>
             </button>
-          `).join('')}
+          `;
+          }).join('')}
         </div>
       ` : '<p class="empty-msg">조건에 맞는 삽화가 없습니다.</p>'}
     </section>
@@ -1035,10 +1086,16 @@ function switchTab(tab) {
   app.activeEntryId = remembered && ENTRY_MAP.has(remembered) ? remembered : null;
   if (app.activeEntryId) {
     app.currentId = app.activeEntryId;
-    try { history.replaceState({ entryId: app.activeEntryId, tab }, '', `#entry/${app.activeEntryId}`); } catch {}
+    const nextHash = `#entry/${app.activeEntryId}`;
+    if (window.location.hash !== nextHash) {
+      try { history.pushState({ entryId: app.activeEntryId, tab }, '', nextHash); } catch {}
+    }
     render(0);
   } else {
-    try { history.replaceState({ tab }, '', `#${tab}`); } catch {}
+    const nextHash = `#${tab}`;
+    if (window.location.hash !== nextHash) {
+      try { history.pushState({ tab }, '', nextHash); } catch {}
+    }
     render(tabScrollY[tab] || 0);
   }
 }
@@ -1058,6 +1115,7 @@ function render(scrollTopTarget = 0) {
   else if (app.activeTab === 'gallery') renderGalleryView(mainEl);
   else if (app.activeTab === 'library') renderLibraryView(mainEl);
   else if (app.activeTab === 'settings') renderSettingsView(mainEl);
+  syncLoadedImages();
   syncHeaderAndNav();
   syncWakeLock();
   suppressDetailFabReveal(180);
@@ -1103,9 +1161,15 @@ window.addEventListener('popstate', (event) => {
   if (state?.entryId && ENTRY_MAP.has(state.entryId)) {
     if (state.tab) app.activeTab = state.tab;
     openEntry(state.entryId, false, false);
-  } else if (state?.tab && ['index', 'gallery', 'library', 'settings'].includes(state.tab)) {
+  } else if (state?.tab && ['index', 'gallery', 'random', 'library', 'settings'].includes(state.tab)) {
     app.activeTab = state.tab;
     app.activeEntryId = null;
+    if (state.tab === 'random' && randomHistoryIndex >= 0 && ENTRY_MAP.has(randomHistory[randomHistoryIndex])) {
+      app.activeEntryId = randomHistory[randomHistoryIndex];
+      app.currentId = app.activeEntryId;
+      render(0);
+      return;
+    }
     render(tabScrollY[state.tab] || 0);
   } else if (app.activeEntryId) {
     closeEntryPage(true);
@@ -1219,10 +1283,12 @@ document.addEventListener('click', (event) => {
     syncHeaderAndNav();
     showToast(idx >= 0 ? '즐겨찾기 해제' : '나의 서재에 저장');
   } else if (action === 'open-entry') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     const target = ENTRY_MAP.get(actionEl.dataset.entryId);
     if (target?.ready) openEntry(target.id);
     else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
   } else if (action === 'nav-entry') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
   } else if (action === 'close-detail') {
     suppressDetailFabReveal(180);
@@ -1234,8 +1300,11 @@ document.addEventListener('click', (event) => {
     window.scrollTo({ top: document.documentElement.scrollHeight, behavior: settings.animations ? 'smooth' : 'auto' });
     revealDetailFabsOnScroll();
   } else if (action === 'zoom-plate') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     openPlateLightbox(actionEl.dataset.src, actionEl.dataset.caption || '');
   } else if (action === 'close') {
+    event.preventDefault();
+    event.stopPropagation();
     closeModalWithZoom();
   } else if (action === 'clear-search') {
     app.query = '';
@@ -1249,7 +1318,6 @@ document.addEventListener('click', (event) => {
     renderIndexView(mainEl);
   } else if (action === 'set-region') {
     app.region = actionEl.dataset.region;
-    if (app.region === 'all') app.tag = 'all';
     renderIndexView(mainEl);
   } else if (action === 'toggle-tag') {
     if (actionEl.disabled) return;
@@ -1486,6 +1554,14 @@ document.addEventListener('keydown', (event) => {
 applyHashLocation(window.location.hash);
 if (app.activeTab === 'random' && !app.activeEntryId) {
   initRandomLanding();
+}
+if (window.history?.replaceState) {
+  try {
+    const initState = app.activeEntryId
+      ? { entryId: app.activeEntryId, tab: app.activeTab }
+      : { tab: app.activeTab };
+    history.replaceState(initState, '', window.location.hash || '');
+  } catch {}
 }
 applySettingsToDocument(settings);
 render(0);

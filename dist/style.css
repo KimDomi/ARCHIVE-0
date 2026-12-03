@@ -603,7 +603,12 @@ main#main { flex: 1; padding-bottom: 84px; min-width: 0; }
   width: 100%;
   aspect-ratio: 4 / 4.4;
   overflow: hidden;
-  background: #000;
+  background: var(--plate-bg);
+}
+.red-hero-img,
+.archival-plate img,
+.plate-tile-img-btn img {
+  transition: opacity 220ms ease;
 }
 .plate-tile-img-btn img {
   width: 100%;
@@ -613,6 +618,24 @@ main#main { flex: 1; padding-bottom: 84px; min-width: 0; }
 }
 .plate-tile-img-btn img.is-red {
   filter: contrast(1.07) saturate(0.82) brightness(0.95);
+}
+[data-img-loading="1"],
+.plate-tile.is-polaroid .plate-tile-img-btn[data-img-loading="1"] {
+  background: linear-gradient(
+    110deg,
+    var(--plate-bg) 25%,
+    rgba(128, 128, 128, 0.14) 50%,
+    var(--plate-bg) 75%
+  );
+  background-size: 220% 100%;
+  animation: imgLoadingShimmer 1.25s ease-in-out infinite;
+}
+[data-img-loading="1"] img {
+  opacity: 0;
+}
+@keyframes imgLoadingShimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
 }
 .plate-tile-foot {
   width: 100%;
@@ -1043,6 +1066,7 @@ dialog#modal[open] {
 dialog#modal.is-closing {
   opacity: 0;
   transform: scale(0.96);
+  pointer-events: none;
 }
 dialog#modal::backdrop {
   background: rgba(0, 0, 0, 0.72);
@@ -1078,9 +1102,19 @@ dialog#modal.is-lightbox::backdrop {
   font-weight: 700;
 }
 .modal-top button {
-  padding: 5px;
+  width: 36px;
+  height: 36px;
+  margin: -6px -6px -6px 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   border-radius: 999px;
   color: var(--muted);
+}
+.modal-top button:hover {
+  color: var(--ink);
+  background: var(--surface);
 }
 .modal-note {
   margin: 0 0 14px;
@@ -1102,6 +1136,10 @@ dialog#modal.is-lightbox::backdrop {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--ink);
+}
+.modal-actions button:disabled {
+  opacity: 0.38;
+  cursor: default;
 }
 .modal-actions button.reset-tone-btn {
   border-color: rgba(220, 38, 38, 0.45);
