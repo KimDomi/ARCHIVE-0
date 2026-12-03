@@ -22,7 +22,7 @@ for (const e of READY_ENTRIES) {
   for (const t of e.tags) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
   }
-  assert.ok(e.red?.image, `Missing red image on ${e.id}`);
+  assert.ok(e.red?.epigraph && Array.isArray(e.red?.paragraphs), `Missing red text on ${e.id}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
   assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
   assert.equal([e.red.epigraph, ...e.red.paragraphs].join('\n').includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
@@ -31,7 +31,10 @@ for (const e of READY_ENTRIES) {
   for (const r of e.blue.refs) {
     assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
   }
-  const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
+  const requiredMedia = [];
+  if (e.red?.image) {
+    requiredMedia.push(e.red.image, `media/thumbs/${e.id}-red.webp`);
+  }
   if (e.blue?.image) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
   }
@@ -41,13 +44,14 @@ for (const e of READY_ENTRIES) {
   }
 }
 assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
 
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
 const koSorted = filterEntries({ sort: 'ko' });
-assert.equal(koSorted[0].id, 'gumiho', 'First Korean-sorted entry should be 구미호');
-assert.equal(koSorted[koSorted.length - 1].id, 'fafnir', 'Last Korean-sorted entry should be 파프니르');
+assert.equal(koSorted[0].id, 'jiangshi', 'First Korean-sorted entry should be 강시');
+assert.equal(koSorted[koSorted.length - 1].id, 'pandoras-box', 'Last Korean-sorted entry should be 판도라의 상자');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');

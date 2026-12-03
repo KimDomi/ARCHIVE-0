@@ -8,6 +8,10 @@ export const PLATE_DIMS = {
     1200,
     820
   ],
+  "media/blue/bloody-mary.webp": [
+    308,
+    500
+  ],
   "media/blue/eoduksini.webp": [
     846,
     1200
@@ -27,6 +31,10 @@ export const PLATE_DIMS = {
   "media/blue/manticore.webp": [
     1200,
     749
+  ],
+  "media/blue/pandoras-box.webp": [
+    703,
+    1200
   ],
   "media/blue/pazuzu.webp": [
     800,
@@ -108,6 +116,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/bloody-mary-blue.webp": [
+    308,
+    500
+  ],
   "media/thumbs/eoduksini-blue.webp": [
     451,
     640
@@ -147,6 +159,10 @@ export const PLATE_DIMS = {
   "media/thumbs/manticore-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/pandoras-box-blue.webp": [
+    375,
+    640
   ],
   "media/thumbs/pazuzu-blue.webp": [
     427,

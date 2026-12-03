@@ -1,8 +1,8 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=67c7d3ef29dd';
-import { PLATE_DIMS } from './plate-dims.js?v=6d73c057d6a5';
+} from './entries.js?v=d072cfb54872';
+import { PLATE_DIMS } from './plate-dims.js?v=0714d30d1486';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
@@ -621,10 +621,12 @@ function renderDetailView(main) {
     main.innerHTML = `
       <section class="entry-detail-page">
         <article>
-          <div class="red-hero-wrap"${redLoading}>
-            <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-              <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
-            </button>
+          <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
+            ${redImg ? `
+              <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
+                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+              </button>
+            ` : ''}
             <div class="red-hero-meta">
               <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
             </div>
@@ -701,8 +703,8 @@ function renderDictionaryResultsHtml(list) {
     const cards = [];
     for (const e of list) {
       if (!e.ready) continue;
-      if (mode === 'red' && e.red?.image) {
-        cards.push({ id: e.id, mode: 'red', name: `CASE / ${getCaseName(e)}`, tag: e.regionLabel, src: getThumbSrc(e, 'red') });
+      if (mode === 'red') {
+        cards.push({ id: e.id, mode: 'red', name: `CASE / ${getCaseName(e)}`, tag: e.regionLabel, src: e.red?.image ? getThumbSrc(e, 'red') : null });
       } else if (mode === 'blue') {
         cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.nameOrig || '', src: e.blue?.image ? getThumbSrc(e, 'blue') : null });
       }
