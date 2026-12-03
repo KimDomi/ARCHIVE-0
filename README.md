@@ -12,12 +12,12 @@ npm run check    # 구문 검사 + 전체 테스트
 
 ## 새 신화·괴이 추가 방법
 
-1. 원본 이미지를 `resources/raw/red/<id>.png` (`4:3` 파운드 풋티지 목격 사진)와 `resources/raw/blue/<id>.(png|jpg)` (위키미디어 공용 PD·CC 검증 고전 삽화·유물 도판)에 넣습니다. 제대로 확인된 고전 삽화가 없는 경우에는 현대·임시 이미지를 넣지 않고 `resources/raw/blue/`를 비워 둡니다.
+1. 원본 이미지를 `resources/raw/red/<id>.png` (`4:3` · `1200×896` 파운드 풋티지 목격 사진)와 `resources/raw/blue/<id>.(png|jpg)` (위키미디어 공용 PD·CC 검증 고전 삽화·유물 도판)에 넣습니다. 제대로 확인된 고전 삽화가 없는 경우에는 현대·임시 이미지를 넣지 않고 `resources/raw/blue/`를 비워 둡니다.
 2. WebP 및 `dist/plate-dims.js`를 자동 생성합니다(Python `Pillow` 필요):
    ```bash
    npm run media
    ```
-3. `dist/entries.js`의 `ENTRIES` 배열에 새 항목을 추가합니다(레드: `epigraph`에 실제 전승 요약 1문장 + 본문은 전승 모티프를 현대 배경으로 비튼 목격담을 기록하는 연구자 일지 1문단·코스믹 호러·항목명 비노출, 블루: 4섹션, 고전 삽화 미확인 시 `blue.image: null`, 3축 단일 단어 태그).
+3. `dist/entries.js`의 `ENTRIES` 배열에 새 항목을 추가합니다(레드: `epigraph`에 실제 전승 요약 1문장 + 본문은 전승 모티프를 현대 배경으로 비튼 목격담을 기록하는 연구자 일지 1문단 약 200자 내외·코스믹 호러·항목명 비노출, 블루: 4섹션, 고전 삽화 미확인 시 `blue.image: null`, 3축 단일 단어 태그).
 4. 배포 전 에셋 해시를 갱신하고 테스트를 통과하는지 확인합니다:
    ```bash
    npm run version-assets

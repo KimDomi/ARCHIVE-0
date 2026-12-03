@@ -15,14 +15,15 @@
 ## 2. 확정된 듀얼 시점 기획 (Red / Blue)
 
 ### 레드 모드 (`data-pill="red"`, 몰입 / 파운드 풋티지 아카이브)
-- **비주얼**: 딥 블랙(`#050607`), 은은한 VHS 스캔라인, `4:3` 비율 프레임(초과 이미지 내부 중앙 크롭)의 1990년대 파운드 풋티지 목격 사진, 절제된 180ms 트래킹 바 전환
-- **라벨 규칙**: 넘버링 없이 **`CASE // 영문 표제어 // REGION`** 형식 사용(단일 국가는 `KOREA`·`JAPAN`, 다지역 전승은 `EAST ASIA`·`NORTH AMERICA`·`MIDDLE EAST`·`NORDIC` 등 광역 표기)
-- **삽화 도감**: `1:1` 실사 폴라로이드 600 인화지 프레임(어두운 암실 톤, 종이 노이즈·유광 필름 반사광, 미세 기울기)
-- **서사 규칙 (`epigraph` + 1문단 고정, 한글 항목명 비노출)**:
-  - `red.epigraph`는 원전 신화·민속 전승의 핵심을 **짧고 함축적인 한 문장**으로 요약한 전승 원형 구절로 둔다.
-  - 본문은 완전히 새로운 창작 설정을 꾸며내기보다, **원전 전승의 핵심 모티프(금기·의례·변신·징조)를 현대 일상·관측 환경으로 비틀어 기이한 현상을 겪는 이야기**로 구성한다.
+- **비주얼·레이어 순서**: 딥 블랙(`#050607`), `4:3` 비율(`1200×896` 생성 → WebP `960×717` / 썸네일 `480×358`)의 1990년대 파운드 풋티지 목격 사진. 상세 히어로(`.red-hero-wrap`)는 **이미지(`.red-hero-btn`, `z:1`) → 폰트(`.red-hero-meta`, `z:2`) → 스캔라인(`.vhs-scanlines`, `z:3`) → 하단 비네트(`.red-hero-fade`, `z:4`)** 순으로 적층하고, 하단 비네트는 사진이 짤려 보이지 않도록 최하단만 옅게(`0.26~0.56`) 눌러준다.
+- **라벨·타이포그래피**: 넘버링 없이 단일 슬래시 **`CASE / 영문 표제어 / REGION`** 형식(단일 국가는 `KOREA`·`JAPAN`, 다지역 전승은 `EAST ASIA`·`NORTH AMERICA`·`MIDDLE EAST`·`NORDIC` 등 영문 권역 표기; 갤러리·페이저는 `CASE / 영문 표제어`). 사진 라벨(`.tape-code`)은 오프라인 내장 좁은 장평 데이터백 폰트 **`Saira Condensed`**(`--font-camera`, `weight: 400`, `dist/fonts/`)와 색상 **`#b8c0b9`**(`text-shadow` 포함)를 유지한다.
+- **전환 노이즈·그레인**: `#vhs-overlay`는 GPU 합성(`transform: translate3d`, `opacity`) 기반 **`280ms`** 정적 스노우·트래킹 바로 구현하며, 레드 모드에서는 모드 전환·카드 열기·상세 닫기·탭 전환·히스토리 이동 시 `render()` 직후 발동한다. 상시 `.grain-overlay`는 본문·배경 가독성을 해치지 않도록 아주 옅은 도트 그레인(`opacity: 0.45`)만 유지한다.
+- **삽화 도감**: `1:1` 폴라로이드 인화지 프레임(`.is-polaroid`)은 모바일 스크롤 프레임을 해치는 SVG `feTurbulence`·대형 다중 `box-shadow`를 배제하고 경량 그라데이션·단순 그림자만 사용한다. 호버 애니메이션은 `@media (hover: hover) and (pointer: fine)`에만 적용하고, 터치(`hover: none` / `pointer: coarse`) 환경에서는 스크롤 중 고정 바 `backdrop-filter`와 썸네일 CSS `filter` 체인을 생략한다.
+- **서사 규칙 (`epigraph` + 1문단 200자 내외, 한글 항목명 비노출)**:
+  - `red.epigraph`는 원전 신화·민속 전승의 핵심을 **짧고 함축적인 1문장**으로 요약한 전승 원형 구절로 둔다.
+  - 본문(`red.paragraphs`)은 완전히 새로운 창작 설정을 꾸며내기보다, **원전 전승의 핵심 모티프(금기·의례·변신·징조)를 현대 일상·관측 환경으로 비틀어 기이한 현상을 겪는 이야기**로 구성한다.
   - 괴기 목격담을 전해 듣고 현장 일지를 정리하는 **연구자의 1인칭·조사 기록 시점**으로 서술하며, 인간의 인지·척도·시간과 기억이 어긋나는 **코스믹 호러** 정서가 두드러지게 쓴다.
-  - 레드 서사 안에는 한글 표제어를 직접 노출하지 않고 익명 지칭(`그 존재`, `그것`, `형체` 등)을 유지하며, 오디오 기능 없이 순수 산문 **1문단 고정**(`paragraphs.length === 1`)으로 간결하게 끝맺는다.
+  - 레드 서사 안에는 한글 표제어를 직접 노출하지 않고 익명 지칭(`그 존재`, `그것`, `형체` 등)을 유지하며, **1문단 고정(`paragraphs.length === 1`)**, **공백 포함 약 200자 내외(`180~210자` 권장, 최대 230자 이내)**로 군더더기 없이 함축적으로 끝맺는다.
 
 ### 블루 모드 (`data-pill="blue"`, 객관 아카이브 도감)
 - **비주얼**: 위키미디어 공용(PD·CC)의 검증된 **고전·역사 판화·유물 도판**을 원본 비율 그대로 수록(`dist/entries.js` 내 출처 URL 주석 표기), 설정에서 **페이퍼 라이트 / 미드나잇 다크(`#0d1321`) / 시스템** 테마 전환 지원
@@ -33,8 +34,8 @@
 
 ## 3. 확정된 UI/UX 및 코어 규칙
 
-- **상단 바 (50px)**: `ARCHIVE 0` 워드마크(상세 진입 시에만 `<` 뒤로 가기 화살표 표시), 어느 쪽을 눌러도 토글되는 미니멀 레드/블루 원형 도트 스위치, 상세 전용 자동 열람 체크 & 책갈피 아이콘
-- **4개 하단 탭**: `사전 탐색`(목록/삽화 도감 전환 + 수록 번호/가나다 정렬 포함, 레거시 `#gallery` 해시 호환), `무작위 열람`(첫 진입 기본 화면 · 히스토리 + 필터 모달), `나의 서재`, `설정`
+- **상단 바 (50px)**: `ARCHIVE 0` 워드마크(상세 진입 시에만 `<` 뒤로 가기 화살표 표시), 어느 쪽을 눌러도 토글되는 미니멀 레드/블루 원형 도트 스위치, 상세 전용 자동 열람 체크 & 책갈피 아이콘, 그리고 **무작위 열람 전용 필터 아이콘(`#btn-random-filter`, 책갈피 오른쪽 배치)**
+- **4개 하단 탭**: `사전 탐색`(목록/삽화 도감 전환 + 수록 번호/가나다 정렬 포함, 레거시 `#gallery` 해시 호환), `무작위 열람`(첫 진입 기본 화면 · 상단 별도 이동 바 없이 본문 몰입 유지 · 헤더 필터 모달 + 하단/스와이프 히스토리 이동), `나의 서재`, `설정`
 - **상세 라우팅·조작**: `activeTab` + `activeEntryId` 분리(원래 탭·스크롤 복원), `#entry/<id>` 및 `#<tab>` 해시(레거시 `#entry=<id>` 호환), 키보드 `←`/`→`·`Esc`, 모바일 좌우 스와이프, PC 마우스 드래그, 우측 하단 3버튼 스택(`목록으로`는 짧은 페이지에서도 항상 표시 + `wheel` 이벤트 반응)
 - **공통 모듈 규칙**: `applySettingsToDocument()`는 유효 테마 문자열 반환, `normalizeSettings`는 `normal | large`, `backup.js`는 `legacyMap` 및 빈 백업 검증 지원, `native.js`는 `Archive0Native` / `archive0-back` / `archive0-app-resume` 사용, `syncWakeLock()`은 상세·모달·무작위 화면에서만 활성
 
@@ -52,17 +53,17 @@
 
 | ID | 표제어 | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|
-| `zeus` | 제우스 | `CASE // ZEUS // GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4) |
-| `gumiho` | 구미호 | `CASE // GUMIHO // EAST ASIA` | `한국`, `중국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
-| `eoduksini` | 어둑시니 | `CASE // EODUKSINI // KOREA` | `한국`, `괴수`, `금기` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
-| `amaterasu` | 아마테라스 | `CASE // AMATERASU // JAPAN` | `일본`, `신격`, `장소`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B8%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
-| `wendigo` | 웬디고 | `CASE // WENDIGO // NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
-| `pazuzu` | 파주주 | `CASE // PAZUZU // MIDDLE EAST` | `중동`, `악마`, `자연` | [나무위키](https://namu.wiki/w/%ED%8C%8C%EC%A3%BC%EC%A3%BC), [Fairytalez](https://fairytalez.com/ko/%EC%8B%A0%ED%99%94%ED%95%99/pazuzu/) |
-| `fafnir` | 파프니르 | `CASE // FAFNIR // NORDIC` | `북유럽`, `드래곤`, `변신`, `금기` | [나무위키](https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4), [볼숭 일족의 사가](https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%88%AD_%EC%9D%BC%EC%A1%B1%EC%9D%98_%EC%82%AC%EA%B0%80) |
-| `ymir` | 이미르 | `CASE // YMIR // NORDIC` | `북유럽`, `거인`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4), [나무위키](https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4) |
-| `manticore` | 만티코어 | `CASE // MANTICORE // MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 검증 출처 수록 |
-| `thunderbird` | 선더버드 | `CASE // THUNDERBIRD // NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
-| `kraken` | 크라켄 | `CASE // KRAKEN // NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
+| `zeus` | 제우스 | `CASE / ZEUS / GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4) |
+| `gumiho` | 구미호 | `CASE / GUMIHO / EAST ASIA` | `한국`, `중국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
+| `eoduksini` | 어둑시니 | `CASE / EODUKSINI / KOREA` | `한국`, `괴수`, `금기` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
+| `amaterasu` | 아마테라스 | `CASE / AMATERASU / JAPAN` | `일본`, `신격`, `장소`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B8%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
+| `wendigo` | 웬디고 | `CASE / WENDIGO / NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
+| `pazuzu` | 파주주 | `CASE / PAZUZU / MIDDLE EAST` | `중동`, `악마`, `자연` | [나무위키](https://namu.wiki/w/%ED%8C%8C%EC%A3%BC%EC%A3%BC), [Fairytalez](https://fairytalez.com/ko/%EC%8B%A0%ED%99%94%ED%95%99/pazuzu/) |
+| `fafnir` | 파프니르 | `CASE / FAFNIR / NORDIC` | `북유럽`, `드래곤`, `변신`, `금기` | [나무위키](https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4), [볼숭 일족의 사가](https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%88%AD_%EC%9D%BC%EC%A1%B1%EC%9D%98_%EC%82%AC%EA%B0%80) |
+| `ymir` | 이미르 | `CASE / YMIR / NORDIC` | `북유럽`, `거인`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4), [나무위키](https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4) |
+| `manticore` | 만티코어 | `CASE / MANTICORE / MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 검증 출처 수록 |
+| `thunderbird` | 선더버드 | `CASE / THUNDERBIRD / NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
+| `kraken` | 크라켄 | `CASE / KRAKEN / NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
 
 > **남은 태그 채우기 예정 항목 (4편)**: `밴시`(유럽·요정), `강시`(언데드), `블러디 메리`(유령), `판도라의 상자`(유물)
 

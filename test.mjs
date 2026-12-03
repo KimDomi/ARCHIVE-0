@@ -24,6 +24,7 @@ for (const e of READY_ENTRIES) {
   }
   assert.ok(e.red?.image, `Missing red image on ${e.id}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
+  assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
   assert.equal([e.red.epigraph, ...e.red.paragraphs].join('\n').includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
   assert.ok(Array.isArray(e.blue.sections) && e.blue.sections.length === 4, `Blue mode must have 4 sections on ${e.id}`);
   assert.ok(Array.isArray(e.blue.refs) && e.blue.refs.length >= 1, `Missing verified refs on ${e.id}`);
