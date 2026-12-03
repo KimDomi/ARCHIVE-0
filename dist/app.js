@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=c2354b3d29f9';
+} from './entries.js?v=69be1e7762e1';
 import { PLATE_DIMS } from './plate-dims.js?v=f577abfed777';
 import { icon } from './icons.js?v=582293fe87d8';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -976,7 +976,7 @@ function renderSettingsView(main) {
         <h2>아카이브 및 출처 표기</h2>
         <p class="colophon">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편 (전체 목차 ${ENTRIES.length}편)<br />
-          • 레드 모드(CASE): 4:3 파운드 풋티지 목격 사진과 2문단 익명 전승 서사<br />
+          • 레드 모드(CASE): 4:3 파운드 풋티지 목격 사진과 1문단 연구자 기록 일지<br />
           • 블루 모드(도감): 위키미디어 공용(PD·CC) 고전 판화·유물 도판 및 객관적 민속·미디어 해설<br />
           • 저장 안내: 열람 기록과 즐겨찾기는 이 기기 브라우저에 로컬 저장됩니다.
         </p>
