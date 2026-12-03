@@ -537,12 +537,11 @@ function syncHeaderAndNav() {
     { id: 'library', icon: 'bookmark-check', label: '나의 서재' },
     { id: 'settings', icon: 'settings', label: '설정' }
   ];
-  const anySaved = userState.readIds.length > 0 || userState.bookmarks.length > 0;
   document.querySelectorAll('.nav-tab').forEach((btn) => {
     const t = tabs.find((x) => x.id === btn.dataset.tab);
     if (!t) return;
     btn.classList.toggle('active', app.activeTab === t.id);
-    btn.innerHTML = `${icon(t.icon)}<span>${t.label}</span>${t.id === 'library' && anySaved ? '<span class="nav-dot"></span>' : ''}`;
+    btn.innerHTML = `${icon(t.icon)}<span>${t.label}</span>`;
   });
 }
 

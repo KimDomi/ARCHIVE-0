@@ -481,7 +481,7 @@ main#main {
 }
 .archival-plate {
   display: block;
-  width: min(100%, 520px, calc(70dvh * var(--plate-ar, 1.3333)));
+  width: min(100%, 520px, calc(70svh * var(--plate-ar, 1.3333)));
   margin: 0 auto;
   padding: 5px;
   background: var(--plate-bg);
@@ -1128,15 +1128,6 @@ nav[aria-label="주 메뉴"] {
   position: relative;
 }
 .nav-tab.active { color: var(--ink); font-weight: 600; }
-.nav-dot {
-  position: absolute;
-  top: 10px;
-  right: calc(50% - 14px);
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: var(--accent);
-}
 
 /* Detail Footer & Prev/Next Pager */
 .detail-footer {
@@ -1428,7 +1419,7 @@ dialog#modal.is-lightbox::backdrop {
 
 @media (min-width: 640px) {
   .red-hero-wrap {
-    max-width: min(672px, calc(70dvh * 4 / 3));
+    max-width: min(672px, calc(70svh * 4 / 3));
     margin: 24px auto 0;
     border-radius: 6px;
     border: 1px solid var(--border);
