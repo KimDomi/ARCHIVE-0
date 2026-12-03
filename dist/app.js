@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
 } from './entries.js?v=4d03cc311305';
 import { PLATE_DIMS } from './plate-dims.js?v=f577abfed777';
-import { icon } from './icons.js?v=582293fe87d8';
+import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
 import {
@@ -510,10 +510,19 @@ function syncHeaderAndNav() {
   blueBtn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
 
   const isDetail = Boolean(app.activeEntryId);
+  const isRandom = app.activeTab === 'random';
   const readBtn = document.getElementById('btn-read-icon');
   const bmBtn = document.getElementById('btn-bookmark');
+  const filterBtn = document.getElementById('btn-random-filter');
   readBtn.classList.toggle('hidden', !isDetail);
   bmBtn.classList.toggle('hidden', !isDetail);
+  if (filterBtn) {
+    filterBtn.classList.toggle('hidden', !isRandom);
+    filterBtn.innerHTML = icon('filter');
+    const isFiltered = hasActiveRandomFilter();
+    filterBtn.classList.toggle('is-filtered', isFiltered);
+    filterBtn.setAttribute('aria-pressed', String(isFiltered));
+  }
 
   const isRead = userState.readIds.includes(app.currentId);
   const isBm = userState.bookmarks.includes(app.currentId);
@@ -549,22 +558,6 @@ function getOrderedReadyEntries(entryId) {
   const filtered = filterEntries({ region: app.region, tag: app.tag, query: app.query, sort: app.sort }).filter((e) => e.ready);
   if (filtered.some((e) => e.id === entryId)) return filtered;
   return filterEntries({ sort: app.sort }).filter((e) => e.ready);
-}
-
-function renderRandomToolbarHtml() {
-  if (app.activeTab !== 'random') return '';
-  const canPrev = randomHistoryIndex > 0;
-  const poolCount = getRandomFilteredPool().length;
-  return `
-    <div class="random-toolbar">
-      <span class="random-toolbar-meta">RANDOM · ${poolCount}편 대상</span>
-      <div class="random-toolbar-actions">
-        <button type="button" class="random-mini-btn" data-action="random-prev" ${canPrev ? '' : 'disabled'}>← 이전</button>
-        <button type="button" class="random-mini-btn" data-action="random-next">다음 →</button>
-        <button type="button" class="random-mini-btn ${hasActiveRandomFilter() ? 'active' : ''}" data-action="open-random-filter">필터</button>
-      </div>
-    </div>
-  `;
 }
 
 function renderDetailPagerHtml(entryId) {
@@ -627,7 +620,6 @@ function renderDetailView(main) {
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
       <section class="entry-detail-page">
-        ${renderRandomToolbarHtml()}
         <article>
           <div class="red-hero-wrap"${redLoading}>
             <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
@@ -657,7 +649,6 @@ function renderDetailView(main) {
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
       <section class="entry-detail-page">
-        ${renderRandomToolbarHtml()}
         <article class="blue-wrap">
           <div class="blue-header">
             <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
@@ -1451,22 +1442,16 @@ document.addEventListener('click', (event) => {
   } else if (action === 'set-random-status') {
     randomFilter.readStatus = actionEl.dataset.status;
     modalEl.innerHTML = renderRandomFilterModalContent();
-    const metaEl = document.querySelector('.random-toolbar-meta');
-    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
-    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
+    syncHeaderAndNav();
   } else if (action === 'set-random-region') {
     randomFilter.region = actionEl.dataset.region;
     modalEl.innerHTML = renderRandomFilterModalContent();
-    const metaEl = document.querySelector('.random-toolbar-meta');
-    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
-    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
+    syncHeaderAndNav();
   } else if (action === 'reset-random-filter') {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
     modalEl.innerHTML = renderRandomFilterModalContent();
-    const metaEl = document.querySelector('.random-toolbar-meta');
-    if (metaEl) metaEl.textContent = `RANDOM · ${getRandomFilteredPool().length}편 대상`;
-    document.querySelector('[data-action="open-random-filter"]')?.classList.toggle('active', hasActiveRandomFilter());
+    syncHeaderAndNav();
   } else if (action === 'set-theme') {
     const nextTheme = actionEl.dataset.themeOpt;
     if (settings.theme === nextTheme) return;

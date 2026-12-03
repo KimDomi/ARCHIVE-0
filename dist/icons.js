@@ -18,7 +18,8 @@ const paths = {
   'sort': '<path d="M4 16l3 4 3-4"/><path d="M7 4v16"/><path d="M5.5 6.5 7 4l1.5 2.5" opacity="0.65"/><path d="M12 5h8M12 9.5h6M12 14h4"/>',
   'check': '<path d="m5 12 4.5 4.5L19 7"/>',
   'scroll-top': '<path d="M12 19.5V5"/><path d="M7.5 10 12 4.5 16.5 10"/><path d="M9.5 14.5 12 12l2.5 2.5" opacity="0.7"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/>',
-  'scroll-bottom': '<path d="M12 4.5V19"/><path d="M7.5 14 12 19.5 16.5 14"/><path d="M9.5 9.5 12 12l2.5-2.5" opacity="0.7"/><circle cx="12" cy="4.5" r="1.2" fill="currentColor"/>'
+  'scroll-bottom': '<path d="M12 4.5V19"/><path d="M7.5 14 12 19.5 16.5 14"/><path d="M9.5 9.5 12 12l2.5-2.5" opacity="0.7"/><circle cx="12" cy="4.5" r="1.2" fill="currentColor"/>',
+  'filter': '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>'
 };
 
 export function icon(name, className = 'ui-icon') {
