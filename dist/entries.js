@@ -1318,6 +1318,62 @@ export const ENTRIES = [
         { label: 'Wikipedia — Anubis', url: 'https://en.wikipedia.org/wiki/Anubis' }
       ]
     }
+  },
+  {
+    id: 'ouroboros',
+    no: 35,
+    nameKo: '우로보로스',
+    nameEn: 'OUROBOROS',
+    nameOrig: 'οὐροβόρος / Ouroboros',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'phenomenon',
+    tags: ['그리스', '드래곤', '변신'],
+    summary: '자신의 꼬리를 삼키며 끝없는 순환과 재생을 상징하는 고대 그리스·이집트 연금술의 뱀.',
+    relatedIds: ['anubis', 'philosophers-stone'],
+    ready: true,
+    red: {
+      image: 'media/red/ouroboros.webp',
+      epigraph: '시작과 끝이 맞물린 뱀은 제 꼬리를 삼키며 영원히 되돌아온다.',
+      paragraphs: [
+        '점검 로버의 카메라는 배수관 깊은 곳에서 내벽을 한 바퀴 두른 검은 띠를 비췄다. 이음매는 어디에도 없었고, 조명을 비출 때마다 띠가 조금씩 조여드는 듯했다. 로버를 몇 미터 전진시켜도 같은 띠가 같은 거리에서 다시 나타났으며, 회수한 케이블 끝에는 비늘 같은 검은 잔해가 말라붙어 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Serpiente_alquimica.jpg (Public domain)
+      image: 'media/blue/ouroboros.webp',
+      caption: '후기 비잔틴 그리스 연금술 필사본 속 우로보로스 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '우로보로스(Ouroboros)는 자신의 꼬리를 입에 문 채 원을 이루는 뱀 또는 용의 도상으로, 영원회귀와 순환, 죽음과 재생의 상징이다. 고대 이집트에서 비롯되어 그리스 연금술과 영지주의를 거쳐 유럽 전반의 상징 체계로 전해졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '그리스어 ‘우로보로스’는 ‘꼬리(ourá)’와 ‘삼키는(-boros)’의 합성으로 ‘꼬리를 먹는 자’를 뜻한다. 가장 이른 사례는 투탕카멘의 황금 사당에 새겨진 《죽은 자의 서》 계열 《지하세계의 수수께끼 서》 도상으로 알려져 있으며, 헬레니즘기 이집트의 연금술 문헌 《클레오파트라의 크리소포이아》에서 ‘하나는 전부(헨 토 판)’라는 문구와 함께 정착되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '연금술에서는 물질이 소멸과 재생을 되풀이하며 하나의 원질로 돌아간다는 뜻으로 쓰였고, 영지주의에서는 우주의 순환과 닫힌 세계를 가리켰다. 북유럽 신화의 요르문간드가 몸으로 세계를 둘러 꼬리를 문다는 전승과 자주 비교되나 기원은 서로 별개로 본다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '심리학자 카를 융은 우로보로스를 자기 완결적 원형 이미지로 해석했고, 만화·애니메이션 《강철의 연금술사》에서는 호문쿨루스의 문양으로, 소설과 영화 곳곳에서는 끝없는 반복의 상징으로 널리 변주되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 우로보로스', url: 'https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4' },
+        { label: 'Wikipedia — Ouroboros', url: 'https://en.wikipedia.org/wiki/Ouroboros' }
+      ]
+    }
   }
 ];
 

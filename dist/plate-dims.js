@@ -52,6 +52,10 @@ export const PLATE_DIMS = {
     1171,
     1200
   ],
+  "media/blue/ouroboros.webp": [
+    625,
+    621
+  ],
   "media/blue/pandoras-box.webp": [
     703,
     1200
@@ -137,6 +141,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/medusa.webp": [
+    960,
+    717
+  ],
+  "media/red/ouroboros.webp": [
     960,
     717
   ],
@@ -281,6 +289,14 @@ export const PLATE_DIMS = {
     492
   ],
   "media/thumbs/medusa-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ouroboros-blue.webp": [
+    480,
+    477
+  ],
+  "media/thumbs/ouroboros-red.webp": [
     480,
     358
   ],
