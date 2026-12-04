@@ -56,6 +56,10 @@ export const PLATE_DIMS = {
     1171,
     1200
   ],
+  "media/blue/naga.webp": [
+    770,
+    473
+  ],
   "media/blue/ouroboros.webp": [
     625,
     621
@@ -149,6 +153,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/medusa.webp": [
+    960,
+    717
+  ],
+  "media/red/naga.webp": [
     960,
     717
   ],
@@ -305,6 +313,14 @@ export const PLATE_DIMS = {
     492
   ],
   "media/thumbs/medusa-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/naga-blue.webp": [
+    480,
+    295
+  ],
+  "media/thumbs/naga-red.webp": [
     480,
     358
   ],

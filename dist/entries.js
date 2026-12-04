@@ -1,4 +1,4 @@
-export const CULTURE_TAGS = ['한국', '일본', '중국', '그리스', '북유럽', '유럽', '중동', '아메리카'];
+export const CULTURE_TAGS = ['한국', '일본', '중국', '인도', '그리스', '북유럽', '유럽', '중동', '아메리카'];
 export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '요정', '언데드', '유령', '유물'];
 export const TRAIT_TAGS = ['자연', '변신', '금기', '괴담'];
 export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
@@ -6,6 +6,7 @@ export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
 export const REGIONS = [
   { id: 'all', label: '전체' },
   { id: 'east-asia', label: '동아시아' },
+  { id: 'south-asia', label: '인도' },
   { id: 'greco-roman', label: '그리스' },
   { id: 'nordic', label: '북유럽' },
   { id: 'europe', label: '유럽' },
@@ -1428,6 +1429,62 @@ export const ENTRIES = [
       refs: [
         { label: '위키백과 — 바바 야가', url: 'https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80' },
         { label: 'Wikipedia — Baba Yaga', url: 'https://en.wikipedia.org/wiki/Baba_Yaga' }
+      ]
+    }
+  },
+  {
+    id: 'naga',
+    no: 37,
+    nameKo: '나가',
+    nameEn: 'NAGA',
+    nameOrig: 'नाग / Nāga',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '수생', '괴수', '자연'],
+    summary: '물속 보석 궁전에 살며 비와 강물을 다스리는 인도 신화의 다두(多頭) 코브라 종족.',
+    relatedIds: ['ouroboros', 'kraken'],
+    ready: true,
+    red: {
+      image: 'media/red/naga.webp',
+      epigraph: '물밑 궁전에 사는 뱀의 종족은 비와 강을 거두고 내리며, 제 보물을 건드린 자를 용서하지 않는다.',
+      paragraphs: [
+        '강변 계단을 비추던 방범 CCTV가 한밤 폭우 속 불어난 강물에서 솟은 일곱 가닥의 목을 잡아냈다. 목마다 넓게 펼친 두건이 서로 다른 방향으로 흔들렸고, 물 아래 똬리는 계단 쪽으로 천천히 다가왔다. 녹화는 일곱 번째 목이 렌즈 쪽으로 돌아선 순간 끊겼고, 날이 밝자 강물은 평소보다 한 길이나 낮아져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Vishnu_reclining_on_the_cosmic_serpent_Shesha,_with_Brahma_emerging_from_his_navel.jpg (Public domain)
+      image: 'media/blue/naga.webp',
+      caption: '19세기 초 인도 세밀화 〈우주의 뱀 셰샤 위에 누운 비슈누, 배꼽에서 솟은 연꽃 위의 브라흐마〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '나가(Nāga)는 인도 신화와 불교·자이나교 전승에 등장하는 뱀 또는 코브라 형상의 반신적 존재로, 여러 개의 머리와 넓게 펼친 목덜미를 지닌 모습으로 그려진다. 강과 호수, 지하 세계에 살며 비와 풍요를 관장하고 보물을 지키는 수호자로 숭배되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘나가(nāga)’는 본래 뱀, 특히 코브라를 뜻하는 말이다. 인도 전역의 뱀 숭배 신앙에서 비롯되어 《마하바라타》와 푸라나 문헌에서 파타라 세계에 사는 종족으로 체계화되었고, 불교와 함께 동남아시아로 전해져 용 신앙과도 맞물렸다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '나가의 왕 셰샤(아난타)는 천 개의 머리로 세계를 떠받치며 비슈누의 침상이 되고, 바수키는 신과 아수라가 바다를 휘저을 때 밧줄이 된다. 붓다가 깨달음을 얻은 뒤 비바람 속에서 나가왕 무찰린다가 몸으로 감싸 지켰다는 이야기도 전해진다. 해마다 나가 판차미 축일에 뱀에게 우유를 바친다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '앙코르와트와 동남아 사원의 일곱 머리 나가 난간 조각을 통해 도상이 널리 알려졌으며, 《던전 앤 드래곤》과 《스타크래프트》 등 게임, 《해리 포터》의 나기니를 비롯한 대중문화에서 뱀 인간 또는 수호 괴수로 변주되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 나가', url: 'https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80' },
+        { label: 'Wikipedia — Nāga', url: 'https://en.wikipedia.org/wiki/N%C4%81ga' }
       ]
     }
   }

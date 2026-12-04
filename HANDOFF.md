@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획 정리 및 형제 저장소 정렬 인수인계 문서
 
-다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(25편)을 정리했습니다.
+다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(26편)을 정리했습니다.
 
 ---
 
@@ -57,15 +57,15 @@
 
 ## 4. 확정된 태그·관측 유형 체계 (`dist/entries.js`)
 
-- **3축 단일 단어 통합 태그 (24종, 사용자 UI 노출)**:
-  - **문화권 (`CULTURE_TAGS`, 8종)**: `한국`, `일본`, `중국`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
+- **3축 단일 단어 통합 태그 (25종, 사용자 UI 노출)**:
+  - **문화권 (`CULTURE_TAGS`, 9종)**: `한국`, `일본`, `중국`, `인도`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
   - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
   - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
-- **관측 유형 내부 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 24개 태그 및 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
+- **관측 유형 내부 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 25개 태그 및 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
 
 ---
 
-## 5. 현재 수록된 항목 (25편)
+## 5. 현재 수록된 항목 (26편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -94,8 +94,9 @@
 | `anubis` | 아누비스 | `artifact` (유물·금기) | `CASE / ANUBIS / EGYPT` | `중동`, `신격`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
 | `ouroboros` | 우로보로스 | `phenomenon` (현상) | `CASE / OUROBOROS / GREECE` | `그리스`, `드래곤`, `변신` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Ouroboros) |
 | `baba-yaga` | 바바 야가 | `entity` (개체) | `CASE / BABA YAGA / EASTERN EUROPE` | `유럽`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/Baba_Yaga) |
+| `naga` | 나가 | `entity` (개체) | `CASE / NAGA / INDIA` | `인도`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/N%C4%81ga) |
 
-> **수록 현황**: 총 25편 모두 **24종 통합 태그 전량 사용 완료**, 25편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
+> **수록 현황**: 총 26편 모두 **25종 통합 태그 전량 사용 완료**, 26편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
 
 ---
 
