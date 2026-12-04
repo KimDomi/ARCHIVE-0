@@ -1,5 +1,5 @@
 export const CULTURE_TAGS = ['한국', '일본', '중국', '그리스', '북유럽', '유럽', '중동', '아메리카'];
-export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '요정', '언데드', '유령', '유물', '장소'];
+export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '요정', '언데드', '유령', '유물'];
 export const TRAIT_TAGS = ['자연', '변신', '금기', '괴담'];
 export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
 
@@ -190,7 +190,7 @@ export const ENTRIES = [
     nameOrig: '天照大御神',
     region: 'east-asia',
     regionLabel: 'JAPAN',
-    tags: ['일본', '신격', '장소', '자연'],
+    tags: ['일본', '신격', '자연'],
     summary: '바위 동굴 뒤로 숨는 순간 세상의 모든 빛을 거두어 암흑으로 가두는 태양의 주재신.',
     relatedIds: ['zeus', 'eoduksini'],
     ready: true,

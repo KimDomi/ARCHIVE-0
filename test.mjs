@@ -11,6 +11,7 @@ import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
 assert.equal(VALID_ENTRY_IDS.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
+assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should not exist');
 
 const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
