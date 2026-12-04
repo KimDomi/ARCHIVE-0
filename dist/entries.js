@@ -1084,9 +1084,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Marcus_Gheeraerts_I_-_Fable_of_the_basilisk_and_weasel.jpeg (Public domain)
+      // Source: https://commons.wikimedia.org/wiki/File:Basilic_Harley_3244.jpg (Public domain)
       image: 'media/blue/basilisk.webp',
-      caption: '마르퀴스 헤라르츠 〈바실리스크와 족제비의 우화〉(16세기) 동판화 (Public Domain)',
+      caption: '영국 도서관 《할리 베스티아리(Harley MS 3244)》(13세기) 채색 사본 속 왕관 쓴 뱀형 바실리스크 (Public Domain)',
       sections: [
         {
           title: '개요',

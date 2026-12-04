@@ -9,8 +9,8 @@ export const PLATE_DIMS = {
     820
   ],
   "media/blue/basilisk.webp": [
-    750,
-    628
+    1200,
+    598
   ],
   "media/blue/fafnir.webp": [
     842,
@@ -170,7 +170,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/basilisk-blue.webp": [
     480,
-    402
+    239
   ],
   "media/thumbs/basilisk-red.webp": [
     480,
