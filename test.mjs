@@ -22,7 +22,7 @@ for (const e of READY_ENTRIES) {
   for (const t of e.tags) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
   }
-  assert.ok(e.red?.epigraph && Array.isArray(e.red?.paragraphs), `Missing red text on ${e.id}`);
+  assert.ok(e.red?.image, `Missing red image on ${e.id}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
   assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
   assert.equal([e.red.epigraph, ...e.red.paragraphs].join('\n').includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
@@ -31,10 +31,7 @@ for (const e of READY_ENTRIES) {
   for (const r of e.blue.refs) {
     assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
   }
-  const requiredMedia = [];
-  if (e.red?.image) {
-    requiredMedia.push(e.red.image, `media/thumbs/${e.id}-red.webp`);
-  }
+  const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
   if (e.blue?.image) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
   }

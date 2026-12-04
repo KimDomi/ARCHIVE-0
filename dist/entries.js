@@ -694,7 +694,7 @@ export const ENTRIES = [
     relatedIds: ['eoduksini', 'gumiho'],
     ready: true,
     red: {
-      image: null,
+      image: 'media/red/jiangshi.webp',
       epigraph: '넋(魄)이 육신에 남은 시신은 관절이 굽지 않은 채 눈을 감고 산 자의 숨결만을 좇아 뛰어온다.',
       paragraphs: [
         '이끼 낀 대숲 속 옛 사당 회랑에서 회수한 테이프에는 낡은 관복 차림의 시신이 도교 부적을 이마에 붙인 채 뻣뻣이 서 있었다. 부적이 떨어지자 관절이 꺾이지 않아 두 팔을 뻗고 뛰어오르기 시작했고, 앞을 못 봐 숨결로 사람을 찾는다는 옛 기록대로 숨을 참자 발소리가 멎었으나 문턱 너머 비린 한기는 오래도록 가시지 않았다.'
@@ -748,7 +748,7 @@ export const ENTRIES = [
     relatedIds: ['eoduksini', 'banshee'],
     ready: true,
     red: {
-      image: null,
+      image: 'media/red/bloody-mary.webp',
       epigraph: '촛불을 든 채 어두운 거울 앞에서 금기의 이름을 세 번 부르면, 유리 안쪽의 시선이 깨어난다.',
       paragraphs: [
         '벽지가 들뜬 오래된 폐가 욕실에서 수거한 일회용 필름에는 미래 배우자를 엿보던 옛 거울 점술처럼 촛불 하나만 켠 채 어두운 거울 앞에서 금기의 이름을 세 번 외운 직후의 컷이 남아 있었다. 인화된 유리 안쪽엔 호명자 대신 손톱을 세워 눈을 노리는 핏빛 그림자가 먼저 박혀 있었고, 불을 켠 뒤에도 거울 속 방만은 어둠을 토해냈다.'
@@ -802,7 +802,7 @@ export const ENTRIES = [
     relatedIds: ['zeus', 'fafnir'],
     ready: true,
     red: {
-      image: null,
+      image: 'media/red/pandoras-box.webp',
       epigraph: '원래는 토기 항아리였으나 오역으로 상자가 된 봉인 용기엔 재앙이 빠져나간 뒤에도 ‘희망’이 남았다.',
       paragraphs: [
         '어두운 숲 물가 석실 유적에서 찍힌 발굴 필름에는 원래 큰 토기 항아리였으나 라틴어 오역으로 상자가 된 청동 함의 뚜껑을 누군가 살짝 열어젖힌 찰나가 담겨 있었다. 온갖 질병과 재앙 같은 그을음이 틈새로 쏟아져 나온 뒤 바닥에 마지막으로 남았다던 ‘희망’이 실은 가장 지독한 기만이었는지, 조사원들은 굶주림 속에서도 함을 놓지 못했다.'

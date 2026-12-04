@@ -52,6 +52,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/bloody-mary.webp": [
+    960,
+    717
+  ],
   "media/red/eoduksini.webp": [
     960,
     717
@@ -64,11 +68,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/jiangshi.webp": [
+    960,
+    717
+  ],
   "media/red/kraken.webp": [
     960,
     717
   ],
   "media/red/manticore.webp": [
+    960,
+    717
+  ],
+  "media/red/pandoras-box.webp": [
     960,
     717
   ],
@@ -108,6 +120,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/bloody-mary-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/eoduksini-red.webp": [
     480,
     358
@@ -125,6 +141,10 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/gumiho-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/jiangshi-red.webp": [
     480,
     358
   ],
@@ -147,6 +167,10 @@ export const PLATE_DIMS = {
   "media/thumbs/pandoras-box-blue.webp": [
     375,
     640
+  ],
+  "media/thumbs/pandoras-box-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/pazuzu-blue.webp": [
     427,

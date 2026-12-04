@@ -70,7 +70,7 @@
 | `bloody-mary` | 블러디 메리 | `CASE / BLOODY MARY / WEST` | `아메리카`, `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)), [영문 위키백과](https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)) |
 | `pandoras-box` | 판도라의 상자 | `CASE / PANDORA'S BOX / GREECE` | `그리스`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%8C%90%EB%8F%84%EB%9D%BC%EC%9D%98_%EC%83%81%EC%9E%90), [영문 위키백과](https://en.wikipedia.org/wiki/Pandora%27s_box) |
 
-> **남은 후속 작업**: 25종 통합 태그 모두 사용 완료. `강시`, `블러디 메리`, `판도라의 상자` Red 이미지 3건은 이미지 생성 할당량 복구 후 `resources/raw/red/<id>.png` 생성 및 연결 예정 (`test.mjs`에서도 레드 이미지 생성 후 `e.red?.image` 필수 검사 복구 권장).
+> **수록 현황**: 총 15편 모두 Red 이미지·서사 및 Blue 고증·검증(유효 역사 도판 11편 + 고전 삽화 부재 `null` 4편) 완성, **25종 통합 태그 전량 사용 완료**.
 
 ---
 
