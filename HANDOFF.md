@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획 정리 및 형제 저장소 정렬 인수인계 문서
 
-다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(15편)을 정리했습니다.
+다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(21편)을 정리했습니다.
 
 ---
 
@@ -50,7 +50,7 @@
 
 ---
 
-### 5. 현재 수록된 항목 (15편)
+## 5. 현재 수록된 항목 (21편)
 
 | ID | 표제어 | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|
@@ -69,8 +69,14 @@
 | `jiangshi` | 강시 | `CASE / JIANGSHI / CHINA` | `중국`, `언데드`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%95%EC%8B%9C), [나무위키](https://namu.wiki/w/%EA%B0%95%EC%8B%9C) |
 | `bloody-mary` | 블러디 메리 | `CASE / BLOODY MARY / WEST` | `아메리카`, `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)), [영문 위키백과](https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)) |
 | `pandoras-box` | 판도라의 상자 | `CASE / PANDORA'S BOX / GREECE` | `그리스`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%8C%90%EB%8F%84%EB%9D%BC%EC%9D%98_%EC%83%81%EC%9E%90), [영문 위키백과](https://en.wikipedia.org/wiki/Pandora%27s_box) |
+| `gashadokuro` | 가샤도쿠로 | `CASE / GASHADOKURO / JAPAN` | `일본`, `거인`, `언데드`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Gashadokuro) |
+| `flying-dutchman` | 플라잉 더치맨 | `CASE / FLYING DUTCHMAN / EUROPE` | `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%A9%ED%95%98%EB%8A%94_%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EC%9D%B8), [영문 위키백과](https://en.wikipedia.org/wiki/Flying_Dutchman) |
+| `kelpie` | 켈피 | `CASE / KELPIE / SCOTLAND` | `유럽`, `수생`, `변신`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC), [영문 위키백과](https://en.wikipedia.org/wiki/Kelpie) |
+| `medusa` | 메두사 | `CASE / MEDUSA / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%91%90%EC%82%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Medusa) |
+| `basilisk` | 바실리스크 | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
+| `philosophers-stone` | 현자의 돌 | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
 
-> **수록 현황**: 총 15편 모두 Red 이미지·서사 및 Blue 고증·검증(유효 역사 도판 11편 + 고전 삽화 부재 `null` 4편) 완성, **24종 통합 태그 전량 사용 완료**.
+> **수록 현황**: 총 21편 모두 **24종 통합 태그 전량 사용 완료**. (`#27~#32` Red 이미지 6종은 `resources/raw/red/<id>.png`에 4:3 더미 플레이스홀더를 배치해 두었으며, 사용자 교체 후 `npm run media`로 WebP 재변환 예정)
 
 ---
 

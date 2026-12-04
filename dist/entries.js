@@ -843,6 +843,336 @@ export const ENTRIES = [
         { label: 'Wikipedia — Pandora\'s box', url: 'https://en.wikipedia.org/wiki/Pandora%27s_box' }
       ]
     }
+  },
+  {
+    id: 'gashadokuro',
+    no: 27,
+    nameKo: '가샤도쿠로',
+    nameEn: 'GASHADOKURO',
+    nameOrig: '餓者髑髏',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    tags: ['일본', '거인', '언데드', '괴담'],
+    summary: '매장되지 못한 아사자와 전사자의 백골·원념이 한데 뭉쳐 밤들판을 배회하는 거대한 해골 요괴.',
+    relatedIds: ['amaterasu', 'jiangshi'],
+    ready: true,
+    red: {
+      image: 'media/red/gashadokuro.webp',
+      epigraph: '굶주린 망자들의 뼈가 모여 이룬 거대한 해골은 밤들판을 헤매며 이가 부딪치는 소리를 낸다.',
+      paragraphs: [
+        '고막을 찌르는 쇳소리 같은 이명이 들릴 때마다 야간 열화상 화면 끝 능선이 미세하게 일그러졌다. 매장되지 못한 아사자들의 뼈가 뭉쳐 거대한 골격이 된다던 요괴 백과 구절처럼, 이를 딱딱 맞부딪치는 ‘가치가치’ 진동이 안개를 뚫고 잦아든 직후 계곡 바위 틈엔 주저앉은 사람 손만한 지골 조각들만 흩어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Mitsukuni_defying_the_skeleton_spectre_invoked_by_princess_Takiyasha.jpg (Public domain)
+      image: 'media/blue/gashadokuro.webp',
+      caption: '우타가와 구니요시 〈소마의 고내리에서 다키야샤히메가 불러낸 해골 요괴〉(1844) 3매속 우키요에 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '가샤도쿠로(餓者髑髏)는 매장되지 못한 굶주린 자와 전사자들의 해골·원한이 하나로 뭉쳐 거대한 인골 형상을 이룬다는 일본의 요괴다. 이름의 ‘가샤’는 이가 맞부딪치는 소리(‘가치가치’) 또는 굶어 죽은 아사자(餓死者)에서 유래했다고 풀이된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고전 민간 전승에서 직접 유래한 존재라기보다 1960년대 후반~1970년대 일본 아동·요괴 도감(사토 아리후미, 미즈키 시게루 등)에서 확립된 현대 요괴다. 당시 삽화가들이 우타가와 구니요시의 1844년 우키요에 《소마의 고내리》에 등장한 초대형 해골 그림을 대표 도상으로 차용하면서 널리 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '밤중 들판이나 황무지를 배회하며 다가올 때 귓속에서 종이 울리는 듯한 이명과 뼈 마디·턱이 부딪치는 ‘가치가치’ 소리가 들린다고 전해진다. 먹이를 발견하면 거대한 손으로 움켜쥐어 뼈째 으깨 삼키지만, 원전 독본에서 인용되던 《일본영이기》의 눈 아픈 해골 설화와도 자주 혼동되어 구전된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '구니요시의 거대 해골 구도를 오마주해 동양 요괴물에서 가장 자주 등장하는 보스급 거대 언데드 중 하나로 자리 잡았다. 만화 《누라리횬의 손자》, 게임 《음양사》·《인왕》·《진 여신전생》 시리즈 등 수많은 작품에서 압도적인 크기의 해골 괴수로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 가샤도쿠로', url: 'https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C' },
+        { label: 'Wikipedia — Gashadokuro', url: 'https://en.wikipedia.org/wiki/Gashadokuro' }
+      ]
+    }
+  },
+  {
+    id: 'flying-dutchman',
+    no: 28,
+    nameKo: '플라잉 더치맨',
+    nameEn: 'FLYING DUTCHMAN',
+    nameOrig: 'The Flying Dutchman',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    tags: ['유럽', '유령', '금기', '괴담'],
+    summary: '폭풍 속 곶을 넘으려다 저주받아 끝내 기항하지 못한 채 대양을 영원히 떠도는 유령선 전설.',
+    relatedIds: ['kraken', 'banshee'],
+    ready: true,
+    red: {
+      image: 'media/red/flying-dutchman.webp',
+      epigraph: '폭풍 속 곶을 넘으려다 저주받은 범선은 끝내 기항하지 못한 채 산 배들에게 침몰의 징조로 나타난다.',
+      paragraphs: [
+        '레이더에 아무 점도 잡히지 않던 폭풍 해역에서 조타수는 갑판 너머로 희뿌옇게 빛나는 삼단 돛대를 손가락으로 가리켰다. 뱃사람들 사이에선 이미 죽은 선원들이 육지의 지인에게 전해 달라 편지를 던진다던 유령선 구전 그대로, 젖은 돛 그림자가 스쳐 지난 뒤 우리 배의 나침반 바늘은 육지를 등진 쪽으로만 빙글빙글 돌았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:The_Flying_Dutchman_by_Charles_Temple_Dix.jpg (Public domain)
+      image: 'media/blue/flying-dutchman.webp',
+      caption: '찰스 템플 딕스 유화 〈플라잉 더치맨(The Flying Dutchman)〉 (19세기, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '플라잉 더치맨(Flying Dutchman, 방황하는 네덜란드인)은 어떤 항구에도 정박하지 못한 채 망망대해를 영원히 항해해야 하는 저주에 걸린 유령선 전설이다. 서구 해양 민속에서 가장 유명한 불길한 전조로 손꼽힌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '17세기 대항해시대 네덜란드 동인도회사 선박들의 원양 항해와 희망봉 해역의 험난한 기상에서 비롯된 선원 전설로 본다. 18세기 후반 존 맥도널드의 항해기(1790)와 조지 배링턴의 저술(1795)에 초기 문헌 기록이 남았으며, 판 데르 데켄 선장이 최후의 심판날까지 돌아서지 않겠다고 신성모독적 맹세를 해 저주받았다는 서사가 굳어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '목격담에 따르면 거친 폭풍우 속에서도 돛을 가득 편 채 물 위를 스치듯 날아가며, 선체 전체가 으스스한 인광을 발한다. 조우한 다른 배에 이미 오래전 사망한 이들에게 전할 편지를 넘기려 하며, 선상에서 이를 목격하거나 편지를 받아 들면 곧 난파·파멸을 맞는다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '리하르트 바그너의 오페라 《방황하는 네덜란드인》(1843)이 예술적 원형을 세웠으며, 현대 대중문화에서는 영화 《캐리비안의 해적》 시리즈의 데비 존스가 이끄는 심해 유령선, 애니메이션 《스폰지밥 네모바지》의 유령 선장 등으로 폭넓게 변주되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 방황하는 네덜란드인', url: 'https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%A9%ED%95%98%EB%8A%94_%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EC%9D%B8' },
+        { label: 'Wikipedia — Flying Dutchman', url: 'https://en.wikipedia.org/wiki/Flying_Dutchman' }
+      ]
+    }
+  },
+  {
+    id: 'kelpie',
+    no: 29,
+    nameKo: '켈피',
+    nameEn: 'KELPIE',
+    nameOrig: 'Kelpie / Each-uisge',
+    region: 'europe',
+    regionLabel: 'SCOTLAND',
+    tags: ['유럽', '수생', '변신', '괴수'],
+    summary: '호숫가에서 매혹적인 검은 말이나 인간으로 변신해 올라탄 자의 살을 붙인 채 물밑으로 끌고 가는 물의 정령.',
+    relatedIds: ['kraken', 'banshee'],
+    ready: true,
+    red: {
+      image: 'media/red/kelpie.webp',
+      epigraph: '젖은 검은 말이나 나그네로 모습을 바꾼 물의 정령은 등에 오른 이의 살을 붙여 수면 아래로 끌고 간다.',
+      paragraphs: [
+        '수초 엉킨 갈기를 쓰다듬던 손바닥이 말 가죽에 쩍 달라붙어 떨어지지 않았던 그 밤 이후, 나는 호숫가 풀밭에 찍힌 말굽 자국부터 먼저 살핀다. 발굽이 반대로 박혀 있거나 머리칼에 젖은 물풀이 남는다는 옛 전승처럼, 안장에서 억지로 굴레만 벗겨 내자 굉음과 함께 물속으로 잠겨 든 뒤 수면엔 기름 띠만 번졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Goble-Book_of_Fairy_Poetry034Kelpie_of_Corrievreckan.jpg (Public domain)
+      image: 'media/blue/kelpie.webp',
+      caption: '워릭 고블 〈코리브레칸의 켈피〉 — 《요정 시집》(1920) 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '켈피(Kelpie)는 스코틀랜드의 강과 호수(로크, Loch)에 깃든다고 전해지는 변신 수생 괴물이자 물의 정령이다. 주로 젖어 번들거리는 검은 말이나 아름다운 인간의 모습으로 나타나 방심한 나그네를 물밑으로 끌고 가 삼킨다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스코트어 ‘kelpie’의 어원은 게일어로 수망아지·암송아지를 뜻하는 ‘칼파(calpa)’·‘카일페크(cailpeach)’ 등에서 유래했다는 설이 유력하다. 고대 스칸디나비아·켈트 문화의 수마(水馬) 제의나 급류·익사 사고의 위험을 아이들에게 경고하려던 실용적 민속 금기가 결합해 형성된 것으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '피부가 접착제처럼 변해 한 번 등에 올라타거나 만지면 손이 떨어지지 않은 채 깊은 물로 끌려 들어가지만, 발굽이 뒤로 향해 있거나 인간으로 변했을 때도 머리카락에 물풀이 섞여 있어 정체가 탄로 난다. 생명과 힘의 원천이 ‘마구(굴레)’에 깃들어 있어, 굴레를 빼앗기면 꼼짝없이 복종하거나 24시간 내에 죽는다는 약점이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '스코틀랜드 폴커크 운하의 높이 30m 거대 말 조각상 《켈피스》가 대표적 현대 조형물로 유명하며, 판타지 소설 《신비한 동물사전》 시리즈의 수생 말 크리처와 《던전 앤 드래곤》·《위쳐》 등 여러 RPG에서 변신형 수생 마수로 재해석되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 켈피', url: 'https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC' },
+        { label: 'Wikipedia — Kelpie', url: 'https://en.wikipedia.org/wiki/Kelpie' }
+      ]
+    }
+  },
+  {
+    id: 'medusa',
+    no: 30,
+    nameKo: '메두사',
+    nameEn: 'MEDUSA',
+    nameOrig: 'Μέδουσα',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    tags: ['그리스', '키메라', '괴수', '금기'],
+    summary: '무수한 독사의 머리카락과 상대를 돌로 굳게 만드는 시선을 지닌 그리스 신화 고르곤 세 자매 중 유일한 필멸자.',
+    relatedIds: ['zeus', 'pandoras-box'],
+    ready: true,
+    red: {
+      image: 'media/red/medusa.webp',
+      epigraph: '뱀 머리카락을 인 고르곤을 맨눈으로 마주하면 피와 살이 식어 그 자리에서 돌로 굳어 버린다.',
+      paragraphs: [
+        '노출계를 켜기도 전에 지하 신전 회랑을 비추던 손전등 불빛이 흰 석회 가루처럼 바스라졌다. 불멸의 두 언니와 달리 유일한 필멸자였던 고르곤은 청동 방패에 비친 거울상으로만 베어졌다는 신화를 떠올려 나는 렌즈 대신 손거울 각도를 꺾어 틈새를 살폈고, 유리 표면에 스친 뱀 비늘 윤곽만으로도 눈꺼풀이 뻣뻣하게 굳었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg (Public domain)
+      image: 'media/blue/medusa.webp',
+      caption: '미켈란젤로 메리시 다 카라바조 유화 〈메두사(Medusa)〉 (c. 1597, 우피치 미술관 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '메두사(Medusa)는 그리스 신화에 등장하는 고르곤(Gorgon) 세 자매 중 막내로, 살아 움직이는 독사들로 이루어진 머리카락과 직시한 자를 그 자리에서 석화시키는 흉측한 시선을 지닌 존재다. 불사신인 두 언니 스텐노·에우리알레와 달리 유일하게 필멸의 몸을 가졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘메두사(Μέδουσα)’는 고대 그리스어로 ‘여왕’ 또는 ‘수호자’를 뜻하는 분사에서 유래했다. 본래 그리스 선주민과 지중해권에서 숭배되던 대지·수호 여신이 헬레네스 신화 체계로 편입되면서 두려운 괴물로 재편되었고, 오비디우스의 《변신 이야기》에 이르러 아테나의 저주를 받아 괴물이 된 비극적 여인 서사가 굳어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '영웅 페르세우스는 세 마녀 그라이아이에게서 은신처를 알아낸 뒤, 하데스의 투명 투구와 헤르메스의 날개 달린 샌들을 착용하고 아테나의 거울처럼 닦은 청동 방패에 비친 상만을 보며 잠든 메두사의 목을 베었다. 잘린 목에서 솟구친 피에서 날개 달린 말 페가수스와 크리사오르가 태어났으며, 머리는 사후에도 석화의 힘을 잃지 않아 아테나의 방패 아이기스 중앙에 박혔다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '카라바조·루벤스의 명화를 거쳐 패션 브랜드 베르사체의 로고 엠블럼으로 상징화되었으며, 영화 《타이탄》 시리즈, 소설 《퍼시 잭슨》, 게임 《갓 오브 워》·《페이트》 시리즈 등 고대 신화를 다룬 거의 모든 작품에서 석화 능력의 원형으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 메두사', url: 'https://ko.wikipedia.org/wiki/%EB%A9%94%EB%91%90%EC%82%AC' },
+        { label: 'Wikipedia — Medusa', url: 'https://en.wikipedia.org/wiki/Medusa' }
+      ]
+    }
+  },
+  {
+    id: 'basilisk',
+    no: 31,
+    nameKo: '바실리스크',
+    nameEn: 'BASILISK',
+    nameOrig: 'Βασιλίσκος',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    tags: ['유럽', '드래곤', '키메라', '괴수'],
+    summary: '시선과 숨결만으로 생명을 끊고 바위마저 부수지만 수탉 울음과 족제비·거울을 두려워하는 ‘뱀의 왕’.',
+    relatedIds: ['medusa', 'fafnir'],
+    ready: true,
+    red: {
+      image: 'media/red/basilisk.webp',
+      epigraph: '수탉의 알을 두꺼비가 품어 부화한 뱀의 작은 왕은 시선과 독기로 바위마저 부수며 거울과 수탉 울음을 두려워한다.',
+      paragraphs: [
+        '동굴 어귀의 잡초와 관목이 불탄 듯 하얗게 말라 죽어 있는 걸 보았을 때부터 평범한 독사 굴이 아님을 직감했다. 수탉이 낳은 알에서 태어나 시선으로 숨통을 끊지만 유독 족제비와 제 모습 비친 거울엔 약하다는 중세 박물지 기록대로, 바닥에 엎드려 녹음된 닭 울음소리를 틀자 비늘 스치는 파찰음이 돌연 잦아들었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Marcus_Gheeraerts_I_-_Fable_of_the_basilisk_and_weasel.jpeg (Public domain)
+      image: 'media/blue/basilisk.webp',
+      caption: '마르퀴스 헤라르츠 〈바실리스크와 족제비의 우화〉(16세기) 동판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바실리스크(Basilisk)는 고대 로마의 박물지부터 중세·르네상스 유럽의 동물우화집(베스티아리)에 이르기까지 ‘뱀들의 왕’으로 불린 전설의 파충류 괴수다. 마주치는 것만으로 상대를 죽이는 치명적인 시선과 맹독을 지녔다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 고대 그리스어로 ‘작은 왕(왕자)’을 뜻하는 ‘바실리스코스(βασιλίσκος)’에서 왔다. 대 플리니우스의 《박물지》에서는 머리 위에 왕관처럼 하얀 띠가 있는 북아프리카의 작은 독사로 묘사되었으나(실존 코브라의 특징에서 유래했다는 설이 있음), 중세 유럽으로 건너오며 코카트리스 전승과 섞여 수탉과 뱀을 합친 날개 달린 괴수로 확장되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '중세 전승에 따르면 7년 된 수탉이 낳은 둥근 알을 두꺼비나 뱀이 9년간 품어 부화한다고 전해진다. 지나간 자리의 초목이 말라 죽고 숨결로 돌을 깨뜨릴 만큼 막강하지만, 유일한 천적인 족제비(운향 잎으로 해독하며 덤빔), 수탉의 울음소리, 그리고 자기 자신의 모습을 비춘 거울에 치명적으로 약하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '소설 《해리 포터와 비밀의 방》에서 비밀의 방에 서식하는 초대형 거대 뱀으로 등장해 현대 대중에게 강렬히 각인되었으며, 《던전 앤 드래곤》, 《위쳐》 시리즈 등 수많은 판타지 게임에서는 석화 브레스나 시선을 쏘는 파충류·도마뱀형 마수로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 바실리스크', url: 'https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC' },
+        { label: 'Wikipedia — Basilisk', url: 'https://en.wikipedia.org/wiki/Basilisk' }
+      ]
+    }
+  },
+  {
+    id: 'philosophers-stone',
+    no: 32,
+    nameKo: '현자의 돌',
+    nameEn: "PHILOSOPHER'S STONE",
+    nameOrig: 'Lapis Philosophorum',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    tags: ['유럽', '유물', '금기'],
+    summary: '비금속을 황금으로 바꾸고 불로장생의 영약을 만든다고 믿어진 서양 중세·르네상스 연금술의 궁극 물질.',
+    relatedIds: ['pandoras-box', 'fafnir'],
+    ready: true,
+    red: {
+      image: 'media/red/philosophers-stone.webp',
+      epigraph: '모든 비금속을 황금으로 바꾸고 영원한 생명을 연다는 연금술의 궁극 물질은 흑·백·황·적의 단계를 거쳐 완성된다.',
+      paragraphs: [
+        '봉인된 도가니 바닥의 짙은 붉은 가루를 핀셋 끝으로 건드린 지 닷새 만에, 공방 안에 방치된 납 조각 모서리가 거울처럼 노랗게 변색되기 시작했다. 검게 썩고 희게 정화된 뒤 붉게 굳는다는 연금술사들의 4단계 색채 연쇄와 달리, 유리 플라스크 안쪽에선 은빛 수은 방울이 스스로 맥박치듯 부풀며 공기의 온도까지 빨아들이고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg (Public domain)
+      image: 'media/blue/philosophers-stone.webp',
+      caption: '조지프 라이트 오브 더비 〈현자의 돌을 찾다 인(燐)을 발견한 연금술사〉 (1771·1795, 더비 박물관 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '현자의 돌(Philosopher\'s Stone, 라틴어 Lapis Philosophorum)은 납·수은 같은 값싼 비금속을 순금으로 변환(금속 변성)시키고 모든 질병을 치유하며 불로장생의 영약(엘릭시르)을 빚는다고 믿어진 연금술 최고의 성물이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원후 헬레니즘 시기 알렉산드리아의 연금술 전통과 이슬람 연금술(자비르 이븐 하이얀의 ‘불멸의 물약 알익시르’)을 거쳐 12세기 이후 중세 라틴 유럽에서 ‘철학자의 돌’이라는 개념으로 집대성되었다. 물질적 황금 제조뿐 아니라 영혼을 불순물에서 해방하는 정신적 완성을 상징하기도 했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '연금술 문헌에서는 원초 물질(프리마 마테리아)을 아타노르 화로에 넣고 부패(니그레도, 흑) → 정화(알베도, 백) → 숙성(치트리니타스, 황) → 완성(루베도, 적)의 네 색채 단계를 거쳐 ‘위대한 작업(Magnum Opus)’ 끝에 얻는 붉은 가루나 결정체로 묘사된다. 실제 1669년 함부르크의 연금술사 헤니히 브란트가 현자의 돌을 찾으려다 인(Phosphorus)을 발견한 일화도 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '소설 《해리 포터와 마법사의 돌》에서는 니콜라 플라멜이 만든 영생과 황금의 붉은 돌로 대중화되었고, 만화·애니메이션 《강철의 연금술사》에서는 수많은 인간 생명을 대가로 연성하는 금기의 적색 촉매로 재해석되며 작품 전체를 관통하는 핵심 유물로 쓰였다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 현자의 돌', url: 'https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C' },
+        { label: 'Wikipedia — Philosopher\'s stone', url: 'https://en.wikipedia.org/wiki/Philosopher%27s_stone' }
+      ]
+    }
   }
 ];
 

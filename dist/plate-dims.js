@@ -8,12 +8,28 @@ export const PLATE_DIMS = {
     1200,
     820
   ],
+  "media/blue/basilisk.webp": [
+    750,
+    628
+  ],
   "media/blue/fafnir.webp": [
     842,
     1200
   ],
+  "media/blue/flying-dutchman.webp": [
+    1200,
+    738
+  ],
+  "media/blue/gashadokuro.webp": [
+    1200,
+    579
+  ],
   "media/blue/gumiho.webp": [
     791,
+    1200
+  ],
+  "media/blue/kelpie.webp": [
+    778,
     1200
   ],
   "media/blue/kraken.webp": [
@@ -24,12 +40,20 @@ export const PLATE_DIMS = {
     1200,
     749
   ],
+  "media/blue/medusa.webp": [
+    1171,
+    1200
+  ],
   "media/blue/pandoras-box.webp": [
     703,
     1200
   ],
   "media/blue/pazuzu.webp": [
     800,
+    1200
+  ],
+  "media/blue/philosophers-stone.webp": [
+    925,
     1200
   ],
   "media/blue/thunderbird.webp": [
@@ -52,6 +76,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/basilisk.webp": [
+    960,
+    717
+  ],
   "media/red/bloody-mary.webp": [
     960,
     717
@@ -64,11 +92,23 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/flying-dutchman.webp": [
+    960,
+    717
+  ],
+  "media/red/gashadokuro.webp": [
+    960,
+    717
+  ],
   "media/red/gumiho.webp": [
     960,
     717
   ],
   "media/red/jiangshi.webp": [
+    960,
+    717
+  ],
+  "media/red/kelpie.webp": [
     960,
     717
   ],
@@ -80,11 +120,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/medusa.webp": [
+    960,
+    717
+  ],
   "media/red/pandoras-box.webp": [
     960,
     717
   ],
   "media/red/pazuzu.webp": [
+    960,
+    717
+  ],
+  "media/red/philosophers-stone.webp": [
     960,
     717
   ],
@@ -120,6 +168,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/basilisk-blue.webp": [
+    480,
+    402
+  ],
+  "media/thumbs/basilisk-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/bloody-mary-red.webp": [
     480,
     358
@@ -136,6 +192,22 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/flying-dutchman-blue.webp": [
+    480,
+    295
+  ],
+  "media/thumbs/flying-dutchman-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/gashadokuro-blue.webp": [
+    480,
+    232
+  ],
+  "media/thumbs/gashadokuro-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/gumiho-blue.webp": [
     422,
     640
@@ -145,6 +217,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/jiangshi-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kelpie-blue.webp": [
+    415,
+    640
+  ],
+  "media/thumbs/kelpie-red.webp": [
     480,
     358
   ],
@@ -164,6 +244,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/medusa-blue.webp": [
+    480,
+    492
+  ],
+  "media/thumbs/medusa-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/pandoras-box-blue.webp": [
     375,
     640
@@ -177,6 +265,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/pazuzu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/philosophers-stone-blue.webp": [
+    480,
+    622
+  ],
+  "media/thumbs/philosophers-stone-red.webp": [
     480,
     358
   ],
