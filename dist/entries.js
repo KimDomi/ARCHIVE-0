@@ -1262,6 +1262,62 @@ export const ENTRIES = [
         { label: 'Wikipedia — Leviathan', url: 'https://en.wikipedia.org/wiki/Leviathan' }
       ]
     }
+  },
+  {
+    id: 'anubis',
+    no: 34,
+    nameKo: '아누비스',
+    nameEn: 'ANUBIS',
+    nameOrig: 'Inpu / Ἄνουβις',
+    region: 'middle-east',
+    regionLabel: 'EGYPT',
+    caseType: 'artifact',
+    tags: ['중동', '신격', '유물', '금기'],
+    summary: '죽은 자의 심장을 깃털과 저울에 달아 내세로 들일지 가리는 고대 이집트의 자칼 머리 장례·방부의 신.',
+    relatedIds: ['pandoras-box', 'philosophers-stone'],
+    ready: true,
+    red: {
+      image: 'media/red/anubis.webp',
+      epigraph: '죽은 자의 심장은 깃털과 함께 저울에 올라, 가벼워야만 문턱을 넘는다.',
+      paragraphs: [
+        '발굴팀 바디캠은 막 뚫은 석실 안쪽, 석재 들보에 매달린 청동 저울 하나를 비췄다. 한쪽 접시에는 말라붙은 검은 덩어리, 반대쪽에는 깃털 한 장이 놓였는데 저울은 흔들림 없이 수평이었다. 먼지가 가라앉는 동안 접시 아래 어둠에서 무언가 천천히 입맛을 다시는 소리가 들렸다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart.jpg (Public domain)
+      image: 'media/blue/anubis.webp',
+      caption: '《아니의 사자의 서》 파피루스 중 〈심장의 무게 달기〉 장면, 대영박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아누비스(Anubis)는 고대 이집트 신화에서 자칼 또는 자칼 머리를 한 인간의 모습으로 그려지는 장례와 방부, 사자(死者)의 인도를 관장하는 신이다. 미라 제작자의 수호신이자 저승 재판에서 죽은 자의 심장을 저울에 다는 집행자로 숭배되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트어 이름은 ‘인푸(Inpu)’이며, 아누비스는 그리스어 ‘아노우비스(Ἄνουβις)’에서 온 표기이다. 초기에는 무덤을 지키는 신으로 숭배되었으나 중왕국 이후 오시리스 신앙이 확산되면서 오시리스의 장례를 돌본 신으로 편입되었다. 자칼이 묘지 주변을 배회하던 습성이 도상에 영향을 주었다고 흔히 해석된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《사자의 서》 125장에 따르면 죽은 자의 심장은 아누비스가 진리의 여신 마아트의 깃털과 함께 저울에 올린다. 심장이 깃털보다 가벼우면 오시리스 앞으로 나아가 내세를 얻고, 무거우면 곁에서 기다리던 괴수 암무트에게 삼켜져 영원히 소멸한다고 전해진다. 토트 신은 그 결과를 기록한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '근대 이집트학 열풍과 투탕카멘 무덤 발굴 이후 자칼 머리 신의 도상은 영화 《미이라》 시리즈, 만화·애니메이션 《유희왕》, 게임 《어쌔신 크리드 오리진스》와 《문 나이트》 등에서 저승의 심판자로 거듭 차용되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 아누비스', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4' },
+        { label: 'Wikipedia — Anubis', url: 'https://en.wikipedia.org/wiki/Anubis' }
+      ]
+    }
   }
 ];
 
