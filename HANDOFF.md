@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획 정리 및 형제 저장소 정렬 인수인계 문서
 
-다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(24편)을 정리했습니다.
+다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(25편)을 정리했습니다.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 5. 현재 수록된 항목 (24편)
+## 5. 현재 수록된 항목 (25편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -93,8 +93,9 @@
 | `leviathan` | 리바이어던 | `entity` (개체) | `CASE / LEVIATHAN / MIDDLE EAST` | `중동`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%8C%EC%95%BC%EB%8B%A8), [영문 위키백과](https://en.wikipedia.org/wiki/Leviathan) |
 | `anubis` | 아누비스 | `artifact` (유물·금기) | `CASE / ANUBIS / EGYPT` | `중동`, `신격`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
 | `ouroboros` | 우로보로스 | `phenomenon` (현상) | `CASE / OUROBOROS / GREECE` | `그리스`, `드래곤`, `변신` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Ouroboros) |
+| `baba-yaga` | 바바 야가 | `entity` (개체) | `CASE / BABA YAGA / EASTERN EUROPE` | `유럽`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/Baba_Yaga) |
 
-> **수록 현황**: 총 24편 모두 **24종 통합 태그 전량 사용 완료**, 24편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
+> **수록 현황**: 총 25편 모두 **24종 통합 태그 전량 사용 완료**, 25편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
 
 ---
 

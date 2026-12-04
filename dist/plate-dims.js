@@ -8,6 +8,10 @@ export const PLATE_DIMS = {
     1200,
     618
   ],
+  "media/blue/baba-yaga.webp": [
+    937,
+    1200
+  ],
   "media/blue/banshee.webp": [
     1200,
     820
@@ -85,6 +89,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/anubis.webp": [
+    960,
+    717
+  ],
+  "media/red/baba-yaga.webp": [
     960,
     717
   ],
@@ -189,6 +197,14 @@ export const PLATE_DIMS = {
     247
   ],
   "media/thumbs/anubis-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/baba-yaga-blue.webp": [
+    480,
+    615
+  ],
+  "media/thumbs/baba-yaga-red.webp": [
     480,
     358
   ],

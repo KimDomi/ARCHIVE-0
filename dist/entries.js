@@ -1374,6 +1374,62 @@ export const ENTRIES = [
         { label: 'Wikipedia — Ouroboros', url: 'https://en.wikipedia.org/wiki/Ouroboros' }
       ]
     }
+  },
+  {
+    id: 'baba-yaga',
+    no: 36,
+    nameKo: '바바 야가',
+    nameEn: 'BABA YAGA',
+    nameOrig: 'Баба-яга / Baba Yaga',
+    region: 'europe',
+    regionLabel: 'EASTERN EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '금기', '괴담'],
+    summary: '닭다리 위에 선 오두막에 살며 절구를 타고 숲을 날아다니는 슬라브 민담의 마녀.',
+    relatedIds: ['wendigo', 'banshee'],
+    ready: true,
+    red: {
+      image: 'media/red/baba-yaga.webp',
+      epigraph: '닭다리 위의 오두막은 숲을 찾아든 길손을 향해 천천히 돌아선다.',
+      paragraphs: [
+        '블랙박스 영상은 눈길에서 길을 잃은 차량이 숲속 빈터를 비추는 장면을 담았다. 가느다란 두 다리로 선 오두막의 작은 창이 노랗게 켜져 있었고, 울타리 말뚝 끝마다 희끄무레한 것이 꽂혀 있었다. 차가 후진해 빠져나오는 내내 오두막은 도로 쪽으로 천천히 몸을 돌렸고, 마지막 프레임에서 창의 불빛이 한 번 깜박였다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Bilibin._Baba_Yaga.jpg (Public domain)
+      image: 'media/blue/baba-yaga.webp',
+      caption: '이반 빌리빈 《아름다운 바실리사》(1900) 삽화 〈바바 야가〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바바 야가(Baba Yaga)는 동슬라브 민담에 등장하는 노파 모습의 마녀로, 깊은 숲속 닭다리 위에 세워진 오두막에 살며 절구를 타고 절굿공이로 노를 저어 날아다닌다. 길손을 잡아먹기도 하고 지혜로운 주인공에게는 조언과 마법 도구를 내려 주기도 하는 양면적 존재이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘바바’는 슬라브어로 노파를, ‘야가’의 어원은 학자마다 달라 뱀·공포·병 등을 뜻하는 어근과 연결하는 설이 있으나 확정되지 않았다. 이 인물이 이교 시대의 죽음과 입문 의례, 숲의 여신 신앙에서 비롯되었다는 해석이 널리 논의된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민담에서 오두막은 해골 울타리와 뼈로 만든 문 걸쇠로 둘러싸여 있고, 주문을 외워야 비로소 길손 쪽으로 돌아서 문을 연다고 한다. 《아름다운 바실리사》에서는 바바 야가가 주인공에게 어려운 과제를 내리고, 해낸 이에게는 불붙은 해골 등불을 건넨다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '무소륵스키의 《전람회의 그림》 중 〈바바 야가의 오두막〉과 이반 빌리빈의 삽화로 도상이 굳어졌고, 이후 영화 《헬보이》, 《존 윅》 시리즈 속 암시와 게임 《위쳐》, 《하데스》 등 다양한 작품에서 숲의 마녀로 변주되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 바바 야가', url: 'https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80' },
+        { label: 'Wikipedia — Baba Yaga', url: 'https://en.wikipedia.org/wiki/Baba_Yaga' }
+      ]
+    }
   }
 ];
 
