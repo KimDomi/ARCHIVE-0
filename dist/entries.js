@@ -1206,6 +1206,62 @@ export const ENTRIES = [
         { label: 'Wikipedia — Philosopher\'s stone', url: 'https://en.wikipedia.org/wiki/Philosopher%27s_stone' }
       ]
     }
+  },
+  {
+    id: 'leviathan',
+    no: 33,
+    nameKo: '리바이어던',
+    nameEn: 'LEVIATHAN',
+    nameOrig: 'לִוְיָתָן / Livyatan',
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '수생', '괴수', '자연'],
+    summary: '깊은 바다를 솥처럼 끓게 하는 고대 히브리 전승의 거대한 바다 뱀이자 혼돈의 수중 괴수.',
+    relatedIds: ['kraken', 'ymir'],
+    ready: true,
+    red: {
+      image: 'media/red/leviathan.webp',
+      epigraph: '깊은 물을 솥처럼 끓게 하고, 지나간 자리에는 빛나는 길을 남기는 바다의 뱀.',
+      paragraphs: [
+        '갑판 감시카메라는 폭풍 속 수평선 쪽에서 솟았다 가라앉는 검은 호 하나를 담았다. 파도마루라 보기엔 지나치게 길고 매끈했으며, 그 곁의 해수면은 솥처럼 끓어올라 하얀 거품이 허공으로 흩어졌다. 재생할 때마다 호의 길이가 달랐고, 마지막 프레임에서는 호 아래의 어둠이 선체 쪽으로 천천히 말려 들어왔다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg (Public domain)
+      image: 'media/blue/leviathan.webp',
+      caption: '귀스타브 도레 《도레 성경 삽화》(1866) 〈리바이어던의 파멸(The Destruction of Leviathan)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '리바이어던(Leviathan)은 구약성경 《욥기》·《시편》·《이사야서》 등에 등장하는 거대한 바다 괴수로, 고대 근동의 혼돈의 바다 신화를 배경으로 한 히브리 전승의 상징적 존재이다. 신이 창조하고 제어하는 압도적 힘의 상징이자 인간이 길들일 수 없는 심해의 공포로 그려진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '히브리어 ‘리브야탄(לִוְיָתָן)’은 ‘꼬이다, 감다’를 뜻하는 어근과 관련되어 ‘똬리를 튼 자’로 풀이되는 경우가 많다. 고대 우가리트 문헌에 바알에게 패하는 일곱 머리 바다뱀 ‘로타누(Lôtan)’가 등장해 가나안 신화와의 연관성이 자주 논의된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《욥기》 41장은 입에서 불꽃이 튀고 콧구멍에서 연기가 나며 깊은 물을 솥처럼 끓게 하는 괴수로 묘사한다. 《이사야서》 27장은 신이 날랜 뱀 리바이어던을 칼로 벌하리라 예언하고, 후대 유대 전승에서는 종말의 날 메시아의 잔치에 오를 존재로 이야기된다. 중세 기독교 도상에서는 지옥의 입과 결합되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '토머스 홉스의 《리바이어던》(1651)에서 절대 국가를 가리키는 은유로 쓰였고, 허먼 멜빌의 《모비 딕》과 도레의 판화를 거치며 거대한 해양 괴수의 이미지가 굳어졌다. 이후 《슈퍼내추럴》, 판타지 계열 게임과 영화에서 심해의 군주 또는 대재앙급 괴수로 널리 변주되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 리워야단', url: 'https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%8C%EC%95%BC%EB%8B%A8' },
+        { label: 'Wikipedia — Leviathan', url: 'https://en.wikipedia.org/wiki/Leviathan' }
+      ]
+    }
   }
 ];
 

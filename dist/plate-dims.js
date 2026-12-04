@@ -36,6 +36,10 @@ export const PLATE_DIMS = {
     744,
     1200
   ],
+  "media/blue/leviathan.webp": [
+    957,
+    1200
+  ],
   "media/blue/manticore.webp": [
     1200,
     749
@@ -113,6 +117,10 @@ export const PLATE_DIMS = {
     716
   ],
   "media/red/kraken.webp": [
+    960,
+    717
+  ],
+  "media/red/leviathan.webp": [
     960,
     717
   ],
@@ -233,6 +241,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/kraken-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/leviathan-blue.webp": [
+    480,
+    602
+  ],
+  "media/thumbs/leviathan-red.webp": [
     480,
     358
   ],
