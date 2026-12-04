@@ -77,7 +77,7 @@
 | `basilisk` | 바실리스크 | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
 | `philosophers-stone` | 현자의 돌 | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
 
-> **수록 현황**: 총 21편 모두 **24종 통합 태그 전량 사용 완료**. (`#28~#30`, `#32` Red 이미지 4종은 `resources/raw/red/<id>.png`에 4:3 더미 플레이스홀더를 배치해 두었으며, 사용자 교체 후 `npm run media`로 WebP 재변환 예정)
+> **수록 현황**: 총 21편 모두 **24종 통합 태그 전량 사용 완료**. (`#28`, `#30`, `#32` Red 이미지 3종은 `resources/raw/red/<id>.png`에 4:3 더미 플레이스홀더를 배치해 두었으며, 사용자 교체 후 `npm run media`로 WebP 재변환 예정)
 
 ---
 

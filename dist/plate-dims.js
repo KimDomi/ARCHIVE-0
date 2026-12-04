@@ -110,7 +110,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/kelpie.webp": [
     960,
-    717
+    716
   ],
   "media/red/kraken.webp": [
     960,
