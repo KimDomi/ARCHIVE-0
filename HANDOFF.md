@@ -55,41 +55,43 @@
 
 ---
 
-## 4. 확정된 3축 단일 단어 태그 체계 (24종, `dist/entries.js`)
+## 4. 확정된 태그·관측 유형 체계 (`dist/entries.js`)
 
-- **문화권 (`CULTURE_TAGS`, 8종)**: `한국`, `일본`, `중국`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
-- **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
-- **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
+- **3축 단일 단어 통합 태그 (24종, 사용자 UI 노출)**:
+  - **문화권 (`CULTURE_TAGS`, 8종)**: `한국`, `일본`, `중국`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
+  - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
+  - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
+- **관측 유형 내부 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 24개 태그 및 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
 
 ---
 
 ## 5. 현재 수록된 항목 (21편)
 
-| ID | 표제어 | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
-|---|---|---|---|---|
-| `zeus` | 제우스 | `CASE / ZEUS / GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4) |
-| `gumiho` | 구미호 | `CASE / GUMIHO / EAST ASIA` | `한국`, `중국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
-| `eoduksini` | 어둑시니 | `CASE / EODUKSINI / KOREA` | `한국`, `괴수`, `금기` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
-| `amaterasu` | 아마테라스 | `CASE / AMATERASU / JAPAN` | `일본`, `신격`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B4%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
-| `wendigo` | 웬디고 | `CASE / WENDIGO / NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
-| `pazuzu` | 파주주 | `CASE / PAZUZU / MIDDLE EAST` | `중동`, `악마`, `자연` | [나무위키](https://namu.wiki/w/%ED%8C%8C%EC%A3%BC%EC%A3%BC), [Fairytalez](https://fairytalez.com/ko/%EC%8B%A0%ED%99%94%ED%95%99/pazuzu/) |
-| `fafnir` | 파프니르 | `CASE / FAFNIR / NORDIC` | `북유럽`, `드래곤`, `변신`, `금기` | [나무위키](https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4), [볼숭 일족의 사가](https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%88%AD_%EC%9D%BC%EC%A1%B1%EC%9D%98_%EC%82%AC%EA%B0%80) |
-| `ymir` | 이미르 | `CASE / YMIR / NORDIC` | `북유럽`, `거인`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4), [나무위키](https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4) |
-| `manticore` | 만티코어 | `CASE / MANTICORE / MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 검증 출처 수록 |
-| `thunderbird` | 선더버드 | `CASE / THUNDERBIRD / NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
-| `kraken` | 크라켄 | `CASE / KRAKEN / NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
-| `banshee` | 밴시 | `CASE / BANSHEE / IRELAND` | `유럽`, `요정`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)), [나무위키](https://namu.wiki/w/%EB%B0%B4%EC%8B%9C) |
-| `jiangshi` | 강시 | `CASE / JIANGSHI / CHINA` | `중국`, `언데드`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%95%EC%8B%9C), [나무위키](https://namu.wiki/w/%EA%B0%95%EC%8B%9C) |
-| `bloody-mary` | 블러디 메리 | `CASE / BLOODY MARY / WEST` | `아메리카`, `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)), [영문 위키백과](https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)) |
-| `pandoras-box` | 판도라의 상자 | `CASE / PANDORA'S BOX / GREECE` | `그리스`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%8C%90%EB%8F%84%EB%9D%BC%EC%9D%98_%EC%83%81%EC%9E%90), [영문 위키백과](https://en.wikipedia.org/wiki/Pandora%27s_box) |
-| `gashadokuro` | 가샤도쿠로 | `CASE / GASHADOKURO / JAPAN` | `일본`, `거인`, `언데드`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Gashadokuro) |
-| `flying-dutchman` | 플라잉 더치맨 | `CASE / FLYING DUTCHMAN / EUROPE` | `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%A9%ED%95%98%EB%8A%94_%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EC%9D%B8), [영문 위키백과](https://en.wikipedia.org/wiki/Flying_Dutchman) |
-| `kelpie` | 켈피 | `CASE / KELPIE / SCOTLAND` | `유럽`, `수생`, `변신`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC), [영문 위키백과](https://en.wikipedia.org/wiki/Kelpie) |
-| `medusa` | 메두사 | `CASE / MEDUSA / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%91%90%EC%82%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Medusa) |
-| `basilisk` | 바실리스크 | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
-| `philosophers-stone` | 현자의 돌 | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
+| ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
+|---|---|---|---|---|---|
+| `zeus` | 제우스 | `phenomenon` (현상) | `CASE / ZEUS / GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4) |
+| `gumiho` | 구미호 | `entity` (개체) | `CASE / GUMIHO / EAST ASIA` | `한국`, `중국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
+| `eoduksini` | 어둑시니 | `entity` (개체) | `CASE / EODUKSINI / KOREA` | `한국`, `괴수`, `금기` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
+| `amaterasu` | 아마테라스 | `phenomenon` (현상) | `CASE / AMATERASU / JAPAN` | `일본`, `신격`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B4%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
+| `wendigo` | 웬디고 | `entity` (개체) | `CASE / WENDIGO / NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
+| `pazuzu` | 파주주 | `entity` (개체) | `CASE / PAZUZU / MIDDLE EAST` | `중동`, `악마`, `자연` | [나무위키](https://namu.wiki/w/%ED%8C%8C%EC%A3%BC%EC%A3%BC), [Fairytalez](https://fairytalez.com/ko/%EC%8B%A0%ED%99%94%ED%95%99/pazuzu/) |
+| `fafnir` | 파프니르 | `remnant` (변이·잔해) | `CASE / FAFNIR / NORDIC` | `북유럽`, `드래곤`, `변신`, `금기` | [나무위키](https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4), [볼숭 일족의 사가](https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%88%AD_%EC%9D%BC%EC%A1%B1%EC%9D%98_%EC%82%AC%EA%B0%80) |
+| `ymir` | 이미르 | `remnant` (변이·잔해) | `CASE / YMIR / NORDIC` | `북유럽`, `거인`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4), [나무위키](https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4) |
+| `manticore` | 만티코어 | `entity` (개체) | `CASE / MANTICORE / MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 검증 출처 수록 |
+| `thunderbird` | 선더버드 | `entity` (개체) | `CASE / THUNDERBIRD / NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
+| `kraken` | 크라켄 | `entity` (개체) | `CASE / KRAKEN / NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
+| `banshee` | 밴시 | `entity` (개체) | `CASE / BANSHEE / IRELAND` | `유럽`, `요정`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)), [나무위키](https://namu.wiki/w/%EB%B0%B4%EC%8B%9C) |
+| `jiangshi` | 강시 | `entity` (개체) | `CASE / JIANGSHI / CHINA` | `중국`, `언데드`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%95%EC%8B%9C), [나무위키](https://namu.wiki/w/%EA%B0%95%EC%8B%9C) |
+| `bloody-mary` | 블러디 메리 | `entity` (개체) | `CASE / BLOODY MARY / WEST` | `아메리카`, `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)), [영문 위키백과](https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)) |
+| `pandoras-box` | 판도라의 상자 | `artifact` (유물·금기) | `CASE / PANDORA'S BOX / GREECE` | `그리스`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%8C%90%EB%8F%84%EB%9D%BC%EC%9D%98_%EC%83%81%EC%9E%90), [영문 위키백과](https://en.wikipedia.org/wiki/Pandora%27s_box) |
+| `gashadokuro` | 가샤도쿠로 | `entity` (개체) | `CASE / GASHADOKURO / JAPAN` | `일본`, `거인`, `언데드`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Gashadokuro) |
+| `flying-dutchman` | 플라잉 더치맨 | `phenomenon` (현상) | `CASE / FLYING DUTCHMAN / EUROPE` | `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%A9%ED%95%98%EB%8A%94_%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EC%9D%B8), [영문 위키백과](https://en.wikipedia.org/wiki/Flying_Dutchman) |
+| `kelpie` | 켈피 | `entity` (개체) | `CASE / KELPIE / SCOTLAND` | `유럽`, `수생`, `변신`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC), [영문 위키백과](https://en.wikipedia.org/wiki/Kelpie) |
+| `medusa` | 메두사 | `entity` (개체) | `CASE / MEDUSA / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%91%90%EC%82%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Medusa) |
+| `basilisk` | 바실리스크 | `entity` (개체) | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
+| `philosophers-stone` | 현자의 돌 | `artifact` (유물·금기) | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
 
-> **수록 현황**: 총 21편 모두 **24종 통합 태그 전량 사용 완료**, 21편 전량 Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료.
+> **수록 현황**: 총 21편 모두 **24종 통합 태그 전량 사용 완료**, 21편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
 
 ---
 

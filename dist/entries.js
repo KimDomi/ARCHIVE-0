@@ -13,6 +13,14 @@ export const REGIONS = [
   { id: 'americas-other', label: '아메리카' }
 ];
 
+export const CASE_TYPES = [
+  { id: 'entity', label: '개체' },
+  { id: 'phenomenon', label: '현상' },
+  { id: 'remnant', label: '변이·잔해' },
+  { id: 'artifact', label: '유물·금기' }
+];
+export const VALID_CASE_TYPE_IDS = new Set(CASE_TYPES.map((t) => t.id));
+
 export const ENTRIES = [
   {
     id: 'zeus',
@@ -22,6 +30,7 @@ export const ENTRIES = [
     nameOrig: 'Ζεύς / Zeus',
     region: 'greco-roman',
     regionLabel: 'GREECE',
+    caseType: 'phenomenon',
     tags: ['그리스', '신격', '변신', '자연'],
     summary: '폭풍과 백조·황소의 형상으로 내려와 필멸자의 삶에 개입하는 천공의 신격.',
     relatedIds: ['gumiho'],
@@ -30,7 +39,7 @@ export const ENTRIES = [
       image: 'media/red/zeus.webp',
       epigraph: '짐승의 탈을 벗고 진신(眞身)을 드러낸 하늘의 주인을 마주한 자는 단번에 재가 되었다.',
       paragraphs: [
-        '장마철 고속도로에서 천둥 대신 대기 전체가 찢어지는 저주파를 들었다며 제보자는 두 손을 떨었다. 회수한 블랙박스 0.3초 정지 컷엔 성층권까지 뻗은 날개와 수염의 윤곽이 백색 낙뢰 너머로 도로를 내려다보고 있었고, 아스팔트가 유리질로 녹은 그날 이후 낮에도 눈을 감으면 시야 안쪽에서 하늘의 윤곽이 지워지지 않는다고 했다.'
+        '장마철 고속도로에서 천둥 대신 대기 전체가 찢어지는 저주파를 들었다며 제보자는 두 손을 떨었다. 회수한 블랙박스 0.3초 정지 컷엔 구름 대신 한 점에 꽂혀 흩어지지 않는 거대한 백색 방전 기둥이 도로를 태우고 있었고, 아스팔트가 유리질로 녹은 그날 이후 낮에도 눈을 감으면 시야 안쪽에서 그 눈부신 섬광의 잔상이 지워지지 않는다고 했다.'
       ]
     },
     blue: {
@@ -78,6 +87,7 @@ export const ENTRIES = [
     nameOrig: '九尾狐',
     region: 'east-asia',
     regionLabel: 'EAST ASIA',
+    caseType: 'entity',
     tags: ['한국', '중국', '괴수', '변신'],
     summary: '청구산에서 유래한 아홉 꼬리의 여우. 신수와 요호의 양면성을 지닌 동아시아 전승.',
     relatedIds: ['eoduksini', 'zeus'],
@@ -135,6 +145,7 @@ export const ENTRIES = [
     nameOrig: '어둑서니',
     region: 'east-asia',
     regionLabel: 'KOREA',
+    caseType: 'entity',
     tags: ['한국', '괴수', '금기'],
     summary: '어둠 속에서 올려다볼수록 끝없이 거대해지지만, 내려다보거나 외면하면 사라지는 괴이.',
     relatedIds: ['gumiho'],
@@ -191,6 +202,7 @@ export const ENTRIES = [
     nameOrig: '天照大御神',
     region: 'east-asia',
     regionLabel: 'JAPAN',
+    caseType: 'phenomenon',
     tags: ['일본', '신격', '자연'],
     summary: '바위 동굴 뒤로 숨는 순간 세상의 모든 빛을 거두어 암흑으로 가두는 태양의 주재신.',
     relatedIds: ['zeus', 'eoduksini'],
@@ -247,6 +259,7 @@ export const ENTRIES = [
     nameOrig: 'Wendigo / Wetiko',
     region: 'americas-other',
     regionLabel: 'NORTH AMERICA',
+    caseType: 'entity',
     tags: ['아메리카', '괴수', '금기', '괴담'],
     summary: '끝없는 굶주림과 식인의 금기 속에서 태어나 겨울 숲을 배회하는 북미 원주민 전승의 기아 괴수.',
     relatedIds: ['eoduksini', 'gumiho'],
@@ -304,6 +317,7 @@ export const ENTRIES = [
     nameOrig: 'Pazuzu',
     region: 'middle-east',
     regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
     tags: ['중동', '악마', '자연'],
     summary: '열병과 모래폭풍을 몰고 오면서도 더 흉악한 악귀를 쫓는 부적으로 숭배된 메소포타미아 바람의 악마.',
     relatedIds: ['zeus', 'wendigo'],
@@ -359,6 +373,7 @@ export const ENTRIES = [
     nameOrig: 'Fáfnir',
     region: 'nordic',
     regionLabel: 'NORDIC',
+    caseType: 'remnant',
     tags: ['북유럽', '드래곤', '변신', '금기'],
     summary: '저주받은 황금에 대한 탐욕 끝에 독을 품은 거대한 용으로 변모해 보물을 지키는 북유럽 신화의 악룡.',
     relatedIds: ['ymir', 'wendigo'],
@@ -414,6 +429,7 @@ export const ENTRIES = [
     nameOrig: 'Ymir / Aurgelmir',
     region: 'nordic',
     regionLabel: 'NORDIC',
+    caseType: 'remnant',
     tags: ['북유럽', '거인', '자연'],
     summary: '얼음과 불의 틈새에서 태어나 죽음 이후 그 육신 자체가 대지와 바다, 하늘이 된 북유럽 신화의 태초 거인.',
     relatedIds: ['zeus', 'fafnir'],
@@ -470,6 +486,7 @@ export const ENTRIES = [
     nameOrig: 'Manticore / Martiya-Khwar',
     region: 'middle-east',
     regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
     tags: ['중동', '키메라', '괴수'],
     summary: '사자의 몸통에 사람의 얼굴과 전갈의 독침 꼬리를 결합한 페르시아 기원의 식인 괴수.',
     relatedIds: ['pazuzu', 'gumiho'],
@@ -526,6 +543,7 @@ export const ENTRIES = [
     nameOrig: 'Thunderbird',
     region: 'americas-other',
     regionLabel: 'NORTH AMERICA',
+    caseType: 'entity',
     tags: ['아메리카', '괴조', '자연'],
     summary: '거대한 날갯짓으로 천둥과 폭풍을 일으키며 하늘을 수호하는 북미 원주민 신화의 전설적 거대 맹금.',
     relatedIds: ['zeus', 'wendigo'],
@@ -581,6 +599,7 @@ export const ENTRIES = [
     nameOrig: 'Kraken',
     region: 'nordic',
     regionLabel: 'NORDIC',
+    caseType: 'entity',
     tags: ['북유럽', '수생', '괴수', '자연'],
     summary: '섬처럼 거대한 몸체와 수많은 촉수로 북대서양의 선박을 심해로 끌어내리는 북유럽 항해 전설의 바다 괴수.',
     relatedIds: ['ymir', 'fafnir'],
@@ -636,6 +655,7 @@ export const ENTRIES = [
     nameOrig: 'Bean Sí / Ben Síde',
     region: 'europe',
     regionLabel: 'IRELAND',
+    caseType: 'entity',
     tags: ['유럽', '요정', '괴담'],
     summary: '고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.',
     relatedIds: ['kraken', 'fafnir'],
@@ -691,6 +711,7 @@ export const ENTRIES = [
     nameOrig: '殭屍 / 僵屍',
     region: 'east-asia',
     regionLabel: 'CHINA',
+    caseType: 'entity',
     tags: ['중국', '언데드', '금기', '괴담'],
     summary: '사후 넋(魄)이 육신에 남아 뻣뻣이 굳은 채 움직이며 산 자의 기운을 탐한다는 중국 민간의 시귀(屍鬼).',
     relatedIds: ['eoduksini', 'gumiho'],
@@ -746,6 +767,7 @@ export const ENTRIES = [
     nameOrig: 'Bloody Mary',
     region: 'americas-other',
     regionLabel: 'WEST',
+    caseType: 'entity',
     tags: ['아메리카', '유럽', '유령', '금기', '괴담'],
     summary: '불을 끈 방에서 촛불을 들고 어두운 거울을 향해 이름을 세 번 부르면 나타난다는 서양 거울 괴담의 원령.',
     relatedIds: ['eoduksini', 'banshee'],
@@ -801,6 +823,7 @@ export const ENTRIES = [
     nameOrig: 'Πίθος της Πανδώρας',
     region: 'greco-roman',
     regionLabel: 'GREECE',
+    caseType: 'artifact',
     tags: ['그리스', '유물', '금기'],
     summary: '최초의 여성 판도라가 금기를 깨고 열어젖히자 온갖 재앙이 쏟아져 나온 그리스 신화의 봉인 용기.',
     relatedIds: ['zeus', 'fafnir'],
@@ -856,6 +879,7 @@ export const ENTRIES = [
     nameOrig: '餓者髑髏',
     region: 'east-asia',
     regionLabel: 'JAPAN',
+    caseType: 'entity',
     tags: ['일본', '거인', '언데드', '괴담'],
     summary: '매장되지 못한 아사자와 전사자의 백골·원념이 한데 뭉쳐 밤들판을 배회하는 거대한 해골 요괴.',
     relatedIds: ['amaterasu', 'jiangshi'],
@@ -911,6 +935,7 @@ export const ENTRIES = [
     nameOrig: 'The Flying Dutchman',
     region: 'europe',
     regionLabel: 'EUROPE',
+    caseType: 'phenomenon',
     tags: ['유럽', '유령', '금기', '괴담'],
     summary: '폭풍 속 곶을 넘으려다 저주받아 끝내 기항하지 못한 채 대양을 영원히 떠도는 유령선 전설.',
     relatedIds: ['kraken', 'banshee'],
@@ -966,6 +991,7 @@ export const ENTRIES = [
     nameOrig: 'Kelpie / Each-uisge',
     region: 'europe',
     regionLabel: 'SCOTLAND',
+    caseType: 'entity',
     tags: ['유럽', '수생', '변신', '괴수'],
     summary: '호숫가에서 매혹적인 검은 말이나 인간으로 변신해 올라탄 자의 살을 붙인 채 물밑으로 끌고 가는 물의 정령.',
     relatedIds: ['kraken', 'banshee'],
@@ -1021,6 +1047,7 @@ export const ENTRIES = [
     nameOrig: 'Μέδουσα',
     region: 'greco-roman',
     regionLabel: 'GREECE',
+    caseType: 'entity',
     tags: ['그리스', '키메라', '괴수', '금기'],
     summary: '무수한 독사의 머리카락과 상대를 돌로 굳게 만드는 시선을 지닌 그리스 신화 고르곤 세 자매 중 유일한 필멸자.',
     relatedIds: ['zeus', 'pandoras-box'],
@@ -1076,6 +1103,7 @@ export const ENTRIES = [
     nameOrig: 'Βασιλίσκος',
     region: 'europe',
     regionLabel: 'EUROPE',
+    caseType: 'entity',
     tags: ['유럽', '드래곤', '키메라', '괴수'],
     summary: '시선과 숨결만으로 생명을 끊고 바위마저 부수지만 수탉 울음과 족제비·거울을 두려워하는 ‘뱀의 왕’.',
     relatedIds: ['medusa', 'fafnir'],
@@ -1131,6 +1159,7 @@ export const ENTRIES = [
     nameOrig: 'Lapis Philosophorum',
     region: 'europe',
     regionLabel: 'EUROPE',
+    caseType: 'artifact',
     tags: ['유럽', '유물', '금기'],
     summary: '비금속을 황금으로 바꾸고 불로장생의 영약을 만든다고 믿어진 서양 중세·르네상스 연금술의 궁극 물질.',
     relatedIds: ['pandoras-box', 'fafnir'],
@@ -1186,17 +1215,18 @@ export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
 const koCollator = new Intl.Collator('ko');
 
-export function filterEntries({ region = 'all', tag = 'all', query = '', sort = 'seq' } = {}) {
+export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', sort = 'seq' } = {}) {
   const q = query.trim().toLowerCase();
   const list = ENTRIES.filter((e) => {
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
+    const caseTypeOk = caseType === 'all' || e.caseType === caseType;
     const qOk = !q
       || e.nameKo.toLowerCase().includes(q)
       || (e.nameOrig || '').toLowerCase().includes(q)
       || (e.summary || '').toLowerCase().includes(q)
       || (e.tags || []).some((t) => t.toLowerCase().includes(q));
-    return regionOk && tagOk && qOk;
+    return regionOk && tagOk && caseTypeOk && qOk;
   });
   if (sort === 'ko') {
     list.sort((a, b) => koCollator.compare(a.nameKo, b.nameKo) || (a.no - b.no));

@@ -3,13 +3,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
-  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, filterEntries
+  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
+  CASE_TYPES, VALID_CASE_TYPE_IDS, filterEntries
 } from './dist/entries.js';
 import { PLATE_DIMS } from './dist/plate-dims.js';
 import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
 assert.equal(VALID_ENTRY_IDS.size, ENTRIES.length, 'Duplicate entry IDs detected');
+assert.equal(CASE_TYPES.length, 4, 'Expected 4 canonical observation case types');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
 assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should not exist');
 
@@ -18,6 +20,7 @@ assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.le
 
 for (const e of READY_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
+  assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
   assert.ok(!/[\u{12000}-\u{123FF}]/u.test(e.nameOrig || ''), `Unsupported cuneiform glyph in nameOrig on ${e.id}`);
   assert.ok(Array.isArray(e.tags) && e.tags.length >= 2, `Missing tags on ${e.id}`);
   for (const t of e.tags) {
@@ -51,6 +54,9 @@ assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary witho
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
+assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ caseType: 'remnant' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
+assert.ok(filterEntries({ caseType: 'artifact' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'gashadokuro', 'First Korean-sorted entry should be 가샤도쿠로');
 assert.equal(koSorted[koSorted.length - 1].id, 'philosophers-stone', 'Last Korean-sorted entry should be 현자의 돌');
