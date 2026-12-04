@@ -1107,7 +1107,7 @@ function openEntry(id, withTransition = false, pushHistory = true) {
     tabEntryIds[app.activeTab] = resolvedId;
   }
   if (pushHistory && window.history?.pushState) {
-    try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', `#entry/${resolvedId}`); } catch {}
+    try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', window.location.pathname + window.location.search); } catch {}
   }
   render(0);
   if (withTransition) triggerVhsTransition();
@@ -1123,7 +1123,7 @@ function closeEntryPage(fromPopState = false) {
     app.activeTab = 'index';
   }
   if (!fromPopState && window.history?.replaceState) {
-    try { history.replaceState({ tab: app.activeTab }, '', `#${app.activeTab}`); } catch {}
+    try { history.replaceState({ tab: app.activeTab }, '', window.location.pathname + window.location.search); } catch {}
   }
   render(tabScrollY[app.activeTab] || 0);
   if (settings.pillMode === 'red') triggerVhsTransition();
@@ -1158,17 +1158,16 @@ function switchTab(tab) {
   app.activeTab = tab;
   const remembered = tab in tabEntryIds ? tabEntryIds[tab] : null;
   app.activeEntryId = remembered && ENTRY_MAP.has(remembered) ? remembered : null;
+  const cleanUrl = window.location.pathname + window.location.search;
   if (app.activeEntryId) {
     app.currentId = app.activeEntryId;
-    const nextHash = `#entry/${app.activeEntryId}`;
-    if (window.location.hash !== nextHash) {
-      try { history.pushState({ entryId: app.activeEntryId, tab }, '', nextHash); } catch {}
+    if (window.history?.pushState) {
+      try { history.pushState({ entryId: app.activeEntryId, tab }, '', cleanUrl); } catch {}
     }
     render(0);
   } else {
-    const nextHash = `#${tab}`;
-    if (window.location.hash !== nextHash) {
-      try { history.pushState({ tab }, '', nextHash); } catch {}
+    if (window.history?.pushState) {
+      try { history.pushState({ tab }, '', cleanUrl); } catch {}
     }
     render(tabScrollY[tab] || 0);
   }
@@ -1653,7 +1652,11 @@ document.addEventListener('keydown', (event) => {
 });
 
 // Boot
-applyHashLocation(window.location.hash);
+const navEntry = window.performance?.getEntriesByType?.('navigation')?.[0];
+const isReloadNav = navEntry?.type === 'reload' || window.performance?.navigation?.type === 1;
+if (!isReloadNav) {
+  applyHashLocation(window.location.hash);
+}
 if (app.activeTab === 'random' && !app.activeEntryId) {
   initRandomLanding();
 }
@@ -1662,7 +1665,7 @@ if (window.history?.replaceState) {
     const initState = app.activeEntryId
       ? { entryId: app.activeEntryId, tab: app.activeTab }
       : { tab: app.activeTab };
-    history.replaceState(initState, '', window.location.hash || '');
+    history.replaceState(initState, '', window.location.pathname + window.location.search);
   } catch {}
 }
 applySettingsToDocument(settings);
