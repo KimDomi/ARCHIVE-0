@@ -149,6 +149,7 @@ export const ENTRIES = [
     blue: {
       image: null,
       caption: '',
+      missingReason: '구전 설화를 통해 전해진 한국 민속 요괴로, 당대를 대표하는 검증된 고전 화보·판화나 실물 유물 도판이 남아 있지 않아 도판을 수록하지 않았습니다.',
       sections: [
         {
           title: '개요',
@@ -261,6 +262,7 @@ export const ENTRIES = [
       // 확인된 고전·역사 삽화가 없어 이미지 칸을 비워 둠 (규칙: 검증된 고전 도판 부재 시 null)
       image: null,
       caption: '',
+      missingReason: '알곤킨어족 원주민의 구전 전승으로만 이어져 당대의 검증된 역사 삽화가 남아 있지 않으며, 널리 알려진 사슴 뿔 괴수 도상은 20세기 현대 대중문화에서 창작된 이미지라 수록하지 않았습니다.',
       sections: [
         {
           title: '개요',
@@ -703,6 +705,7 @@ export const ENTRIES = [
     blue: {
       image: null,
       caption: '',
+      missingReason: '《자불어》 등 청대 필기소설의 문자 기록으로만 전해져 당대를 대표하는 검증된 고전 단독 삽화가 확인되지 않았으며, 청나라 관복·부적 형상은 1980년대 홍콩 영화에서 정립된 이미지라 수록하지 않았습니다.',
       sections: [
         {
           title: '개요',
@@ -757,6 +760,7 @@ export const ENTRIES = [
     blue: {
       image: null,
       caption: '',
+      missingReason: '20세기 중반 이후 현대 구전·도시전설 형태로 형성되어 퍼블릭 도메인에 속하는 고전·역사 삽화나 실물 유물 도판이 존재하지 않아 수록하지 않았습니다.',
       sections: [
         {
           title: '개요',

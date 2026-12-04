@@ -35,6 +35,8 @@ for (const e of READY_ENTRIES) {
   const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
   if (e.blue?.image) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
+  } else {
+    assert.ok(e.blue?.missingReason && e.blue.missingReason.trim().length >= 10, `Missing blue.missingReason on ${e.id}`);
   }
   for (const rel of requiredMedia) {
     assert.ok(fs.existsSync(path.join('dist', rel)), `Missing file dist/${rel}`);

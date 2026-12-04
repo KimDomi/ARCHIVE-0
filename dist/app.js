@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=15f0d6b6dc49';
+} from './entries.js?v=720ac81e8dd1';
 import { PLATE_DIMS } from './plate-dims.js?v=0808947987ad';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -662,7 +662,12 @@ function renderDetailView(main) {
               </button>
               ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
             </figure>
-          ` : ''}
+          ` : `
+            <aside class="blue-no-plate" aria-label="고전 도판 미수록 안내">
+              <span class="blue-no-plate-kicker">도판 미수록</span>
+              <p class="blue-no-plate-reason">${escapeHtml(entry.blue.missingReason || '이 항목은 당사자를 직접 다룬 검증된 고전·역사 도판이 확인되지 않아 도판 영역을 비워 두었습니다.')}</p>
+            </aside>
+          `}
           <div class="prose-stack">
             ${entry.blue.sections.map((sec) => `
               <section class="blue-section">
@@ -727,7 +732,7 @@ function renderDictionaryResultsHtml(list) {
                 <span class="plate-tile-img-btn"${isLoading}>
                   <img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" decoding="async" />
                 </span>
-              ` : '<span class="plate-tile-img-btn is-empty" aria-hidden="true"></span>'}
+              ` : '<span class="plate-tile-img-btn is-empty" aria-hidden="true"><span>도판 미수록</span></span>'}
               <span class="plate-tile-foot">
                 <span>
                   <span class="plate-tile-name" style="display:block;">${escapeHtml(c.name)}</span>
