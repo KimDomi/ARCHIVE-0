@@ -98,7 +98,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/gashadokuro.webp": [
     960,
-    717
+    716
   ],
   "media/red/gumiho.webp": [
     960,
@@ -130,7 +130,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/pazuzu.webp": [
     960,
-    717
+    716
   ],
   "media/red/philosophers-stone.webp": [
     960,
