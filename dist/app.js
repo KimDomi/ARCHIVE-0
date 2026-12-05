@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=7328db10eff2';
+} from './entries.js?v=40ae3c8fcdac';
 import { PLATE_DIMS } from './plate-dims.js?v=dcbaaf4e24f5';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -36,31 +36,74 @@ function markImageLoaded(img) {
   const src = img?.dataset?.trackSrc || img?.getAttribute?.('src');
   if (!src) return;
   loadedImageSrcs.add(src);
-  img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
+  const holder = img.closest?.('[data-img-loading], [data-img-error]');
+  if (holder) {
+    holder.removeAttribute('data-img-loading');
+    holder.removeAttribute('data-img-error');
+  }
 }
 
+function handleImageError(img) {
+  if (!img) return;
+  const origSrc = img.dataset?.trackSrc || img.getAttribute?.('src');
+  if (origSrc && !img.dataset.imgRetried && !origSrc.startsWith('data:')) {
+    img.dataset.imgRetried = '1';
+    const sep = origSrc.includes('?') ? '&' : '?';
+    img.src = `${origSrc}${sep}retry=1`;
+    return;
+  }
+  const holder = img.closest?.('.red-hero-wrap, .archival-plate, .plate-tile-img-btn, [data-img-loading]');
+  if (holder) {
+    holder.removeAttribute('data-img-loading');
+    holder.setAttribute('data-img-error', '1');
+  }
+}
+
+let imgFallbackTimer = null;
 function syncLoadedImages() {
-  document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
-    if (img.complete && img.naturalWidth > 0) {
-      markImageLoaded(img);
+  if (typeof document === 'undefined') return;
+  const pending = document.querySelectorAll('[data-img-loading] img[data-track-src]');
+  pending.forEach((img) => {
+    if (img.complete) {
+      if (img.naturalWidth > 0) {
+        markImageLoaded(img);
+      } else {
+        handleImageError(img);
+      }
     }
   });
+  if (typeof requestAnimationFrame === 'function') {
+    requestAnimationFrame(() => {
+      document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
+        if (img.complete && img.naturalWidth > 0) markImageLoaded(img);
+      });
+    });
+  }
+  if (imgFallbackTimer) clearTimeout(imgFallbackTimer);
+  if (pending.length) {
+    imgFallbackTimer = setTimeout(() => {
+      document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
+        if (img.complete) {
+          if (img.naturalWidth > 0) markImageLoaded(img);
+          else handleImageError(img);
+        } else {
+          img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
+        }
+      });
+    }, 1500);
+  }
 }
 
 if (typeof document !== 'undefined') {
   document.addEventListener('load', (event) => {
     const img = event?.target;
     if (img?.tagName !== 'IMG' || !img.dataset?.trackSrc) return;
-    if (typeof img.decode === 'function') {
-      img.decode().then(() => markImageLoaded(img), () => markImageLoaded(img));
-    } else {
-      markImageLoaded(img);
-    }
+    markImageLoaded(img);
   }, true);
   document.addEventListener('error', (event) => {
     const img = event?.target;
     if (img?.tagName === 'IMG' && img.dataset?.trackSrc) {
-      img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
+      handleImageError(img);
     }
   }, true);
 }
@@ -70,8 +113,14 @@ function preloadImage(src) {
   preloadedImages.add(src);
   const img = new Image();
   img.decoding = 'async';
-  img.onload = () => { loadedImageSrcs.add(src); };
+  img.onload = () => {
+    loadedImageSrcs.add(src);
+    syncLoadedImages();
+  };
   img.src = src;
+  if (img.complete && img.naturalWidth > 0) {
+    loadedImageSrcs.add(src);
+  }
 }
 
 function prefetchEntryImages(entry) {

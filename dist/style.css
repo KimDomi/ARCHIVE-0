@@ -986,6 +986,26 @@ main#main {
 [data-img-loading="1"] img {
   opacity: 0;
 }
+[data-img-error="1"] {
+  position: relative;
+  min-height: 160px;
+}
+[data-img-error="1"] img {
+  opacity: 0;
+}
+[data-img-error="1"]::after {
+  content: "도판을 불러오지 못했습니다";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  pointer-events: none;
+}
 @keyframes imgLoadingShimmer {
   0% { background-position: 100% 0; }
   100% { background-position: -100% 0; }
