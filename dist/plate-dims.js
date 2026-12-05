@@ -36,6 +36,14 @@ export const PLATE_DIMS = {
     791,
     1200
   ],
+  "media/blue/haetae.webp": [
+    900,
+    1200
+  ],
+  "media/blue/kappa.webp": [
+    500,
+    660
+  ],
   "media/blue/kelpie.webp": [
     778,
     1200
@@ -136,7 +144,15 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/haetae.webp": [
+    960,
+    717
+  ],
   "media/red/jiangshi.webp": [
+    960,
+    717
+  ],
+  "media/red/kappa.webp": [
     960,
     717
   ],
@@ -280,7 +296,23 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/haetae-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/haetae-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/jiangshi-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kappa-blue.webp": [
+    480,
+    634
+  ],
+  "media/thumbs/kappa-red.webp": [
     480,
     358
   ],

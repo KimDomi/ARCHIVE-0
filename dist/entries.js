@@ -1543,6 +1543,118 @@ export const ENTRIES = [
         { label: 'Wikipedia — Sphinx', url: 'https://en.wikipedia.org/wiki/Sphinx' }
       ]
     }
+  },
+  {
+    id: 'kappa',
+    no: 39,
+    nameKo: '갓파',
+    nameEn: 'KAPPA',
+    nameOrig: '河童 / Kappa',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '수생', '괴수', '괴담'],
+    summary: '머리 위 접시의 물이 힘의 근원이며 강가에서 사람과 말을 물속으로 끌어들이는 일본 민담의 물귀신.',
+    relatedIds: ['kelpie', 'naga'],
+    ready: true,
+    red: {
+      image: 'media/red/kappa.webp',
+      epigraph: '강가의 작은 괴물은 오이를 좋아하고, 머리의 물이 마르면 힘을 잃으며, 물가에 선 이를 끌어들인다.',
+      paragraphs: [
+        '방범 CCTV는 폭우로 불어난 강변 계단에서 웅크린 작은 형체를 잡아냈다. 등에는 껍질이 솟아 있었고 머리 꼭대기가 움푹 파여 빗물이 고여 있었으며, 새 부리 같은 입에는 베어 문 오이가 물려 있었다. 형체는 렌즈 쪽을 바라본 채 긴 팔 하나를 물속으로 천천히 뻗었고, 그 직후부터 프레임 밖 난간에 놓아 둔 물건들이 하나씩 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kappa_jap_myth.jpg (Public domain)
+      image: 'media/blue/kappa.webp',
+      caption: '도리야마 세키엔 《금석화도속백귀》(1781) 삽화 〈가와타로(河太郎)〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '갓파(河童)는 일본 전역의 강·늪·연못에 산다고 전해지는 수생 요괴로, 어린아이 크기의 몸에 거북 같은 등딱지, 부리 모양의 입, 머리 위 접시를 지닌 모습으로 그려진다. 씨름을 좋아하고 오이를 즐기며, 사람과 가축을 물속으로 끌어들이는 존재이자 약방문과 농사를 도와 주는 존재로도 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘갓파’는 ‘강(川·河)의 아이(童)’라는 뜻의 ‘가와와라와’가 변한 말로 알려져 있으며 가와타로, 히효스베 등 지역별 이름이 많다. 익사 사고에 대한 경계와 물의 신 신앙, 인형을 물에 흘려 보내던 풍습 등에서 비롯되었다는 해석이 논의된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '갓파는 머리 접시의 물이 마르거나 쏟아지면 힘을 잃는다고 하며, 그래서 정중히 인사하면 같이 고개를 숙이다 물을 흘린다는 이야기가 전해진다. 오이를 던져 주면 얌전해지고, 엉덩이의 구슬(시리코다마)을 뽑아 간다는 이야기도 있다. 규슈와 도호쿠 등에는 갓파의 미라나 손이라고 전하는 물건을 모신 사찰이 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아쿠타가와 류노스케의 소설 《갓파》와 만화·애니메이션 《게게게의 키타로》, 《나츠메 우인장》 등에서 친숙한 요괴로 자리 잡았다. 오이 속을 김으로 만 김밥을 ‘갓파마키’라 부르는 등 일상 문화에도 스며 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 갓파', url: 'https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C' },
+        { label: 'Wikipedia — Kappa (folklore)', url: 'https://en.wikipedia.org/wiki/Kappa_(folklore)' }
+      ]
+    }
+  },
+  {
+    id: 'haetae',
+    no: 40,
+    nameKo: '해태',
+    nameEn: 'HAETAE',
+    nameOrig: '獬豸 / 해치',
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'artifact',
+    tags: ['한국', '괴수', '유물', '금기'],
+    summary: '옳고 그름을 가려 악인을 들이받고 화재와 재앙을 막는다고 믿어 궁궐 앞에 세운 한국의 상상 속 수호 신수.',
+    relatedIds: ['gumiho', 'eoduksini'],
+    ready: true,
+    red: {
+      image: 'media/red/haetae.webp',
+      epigraph: '궁궐 앞의 돌짐승은 선악을 가려 뿔로 들이받고, 불의 재앙을 눌러 삼킨다.',
+      paragraphs: [
+        '블랙박스는 비 갠 밤 텅 빈 석재 광장 가장자리에서 받침대 위의 돌짐승이 고개를 돌리는 장면을 담았다. 외뿔과 비늘 같은 갈기, 튀어나온 눈이 전조등 불빛을 정면으로 받아 냈고, 받침대 곳곳에 새 균열이 번져 있었다. 차가 멈춘 뒤에도 돌 입속에서 붉은 빛이 가늘게 깜박였으며, 영상은 그 빛이 점점 커지는 순간 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Haetae_In_Gyeongbokgung_Palace.JPG (CC BY-SA 3.0, 쉰지식인)
+      image: 'media/blue/haetae.webp',
+      caption: '경복궁 해태상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '해태(해치)는 사자를 닮은 몸에 비늘과 뿔을 지닌 상상 속 신수로, 시비와 선악을 분별해 죄 있는 자를 뿔로 들이받는다고 믿었다. 조선 시대에는 사헌부 관원의 상징으로 삼았고, 화재를 막는 영물로 여겨 궁궐 앞에 석상을 세웠다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '중국 고대의 외뿔 신수 ‘해치(獬豸)’에서 유래했으며 한국에서는 ‘해태’로 굳어졌다. 《이물지》 등 중국 문헌에 곡직을 가려 판결을 돕는 영물로 나오고, 조선에서는 불의 기운을 누르는 화기 방지의 의미가 더해졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '경복궁 맞은편 관악산의 불기운을 누르기 위해 광화문 앞에 해태상을 세웠다는 이야기가 전해진다. 사헌부 대관은 해태 무늬를 단 관을 쓰고 흉배에 해태를 새겨 공정함의 상징으로 삼았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '서울시는 해치를 서울의 상징 캐릭터로 지정했고, 해태 제과·야구단 등 상호와 마스코트에도 쓰였다. 웹툰·게임에서는 정의와 수호를 상징하는 신수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 해태', url: 'https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C' },
+        { label: 'Wikipedia — Haetae', url: 'https://en.wikipedia.org/wiki/Haetae' }
+      ]
+    }
   }
 ];
 

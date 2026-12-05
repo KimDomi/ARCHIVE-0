@@ -1,8 +1,8 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=3bf7b6537948';
-import { PLATE_DIMS } from './plate-dims.js?v=b85ba72e50e2';
+} from './entries.js?v=385518856865';
+import { PLATE_DIMS } from './plate-dims.js?v=3d5250c2caa9';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
