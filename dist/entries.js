@@ -1529,8 +1529,8 @@ export const ENTRIES = [
     nameOrig: 'Inpu / Ἄνουβις',
     region: 'egypt',
     regionLabel: 'EGYPT',
-    caseType: 'artifact',
-    tags: ['이집트', '신격', '유물', '금기'],
+    caseType: 'phenomenon',
+    tags: ['이집트', '신격', '금기'],
     summary: '죽은 자의 심장을 깃털과 저울에 달아 내세로 들일지 가리는 고대 이집트의 자칼 머리 장례·방부의 신.',
     culture: ['고대 이집트 신화'],
     origin: {
@@ -1932,8 +1932,8 @@ export const ENTRIES = [
     nameOrig: '獬豸 / 해치',
     region: 'east-asia',
     regionLabel: 'KOREA',
-    caseType: 'artifact',
-    tags: ['한국', '괴수', '유물', '금기'],
+    caseType: 'entity',
+    tags: ['한국', '괴수', '금기'],
     summary: '옳고 그름을 가려 악인을 들이받고 화재와 재앙을 막는다고 믿어 궁궐 앞에 세운 한국의 상상 속 수호 신수.',
     culture: ['한국 조선 민속', '중국 고대 《이물지》 신수 계보'],
     origin: {

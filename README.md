@@ -1,35 +1,45 @@
 # ARCHIVE 0 — 레드 / 블루 듀얼 시점 신화·전승 아카이브
 
-`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app` 형제 저장소와 동일한 무번들러 Vanilla ESM + Cloudflare Pages + Capacitor 코어 구조로 정렬된 아카이브 웹앱입니다.
+전 세계의 신화·전승·괴이를 수집·기록하고, 서로 다른 문화권에 존재하는 유사 모티프와 역사적·문화적 관계를 함께 탐색하는 통합 아카이브 웹앱입니다. `dictionnaire-infernal-app` · `toriyama-sekien-yokai-app` 형제 저장소와 동일한 코어 계약으로 정렬되어 있습니다.
 
-## 필독 문서
+## 듀얼 시점 콘셉트
 
-- **[AGENTS.md](AGENTS.md)**: AI 에이전트·작업자 필수 사전 규칙 요약
-- **[HANDOFF.md](HANDOFF.md)**: 확정된 기획(4대 관측 유형, 레드/블루 규칙), UI·형제 저장소 계약, 태그·수록 항목 명세서
-- **[PROMPTS.md](PROMPTS.md)**: 레드 모드 관측 사진(`4:3` · `1200×896`) 생성을 위한 **2단계 프롬프트 레시피**
+- **RED MODE (`CASE`)**: 신화적 실체가 현대에 남긴 흔적·현상·접촉을 서술형으로 기록하는 사건 아카이브
+- **BLUE MODE (`도감`)**: 고전 문헌·민속학·비교신화학 기반의 설명과 기원·연관 관계를 정리한 객관적 백과사전
 
-## 빠른 실행 및 검증
+## 기술 스택
+
+- **프런트엔드**: 무번들러 Vanilla ESM (`HTML` / `CSS` / `JavaScript`)
+- **웹 배포**: Cloudflare Pages (`wrangler.jsonc`)
+- **모바일 래퍼**: Capacitor Android (`capacitor.config.json`)
+- **미디어 파이프라인**: Node.js + Python 3 (`Pillow`) 기반 WebP 및 썸네일·메타 생성
+
+## 설치 및 실행
+
+Node.js(22 권장) 환경에서 실행합니다. 이미지 변환 스크립트(`npm run media`)를 사용할 때는 Python 3와 `Pillow`가 필요합니다.
 
 ```bash
-npm run dev      # http://localhost:8080
-npm test         # 데이터·백업·네이티브 브리지 테스트
-npm run check    # 구문 검사 + 전체 테스트
+npm install         # 배포·네이티브 동기화 도구(wrangler, capacitor) 설치 시
+npm run dev         # 로컬 개발 서버 실행 (http://localhost:8080)
+npm test            # 데이터·백업·네이티브 브리지 단위 테스트
+npm run check       # 전체 JS 구문 검사 + 단위 테스트
+npm run deploy      # 에셋 캐시 버스팅 후 Cloudflare 배포
+npm run android:sync
 ```
 
-## 새 신화·괴이 추가 방법
+## 주요 디렉터리 및 파일 구조
 
-> 항목을 추가·수정하기 전에 반드시 **[HANDOFF.md](HANDOFF.md)**의 선별 기준·서사 규칙과 **[PROMPTS.md](PROMPTS.md)**의 프롬프트 레시피를 먼저 확인하세요.
+- `dist/` — 웹앱 실행 및 배포 번들
+  - `index.html`, `style.css`, `app.js` — 셸 DOM, 테마·레이아웃 스타일, 화면·탐색 로직
+  - `entries.js` — 29편 수록 데이터, 태그·권역·관측 유형·관계·기원 상수
+  - `settings.js`, `backup.js`, `native.js` — 설정·백업·Capacitor 브리지 모듈
+  - `icons.js`, `plate-dims.js`, `fonts/`, `media/` — 내장 아이콘, 도판 치수 메타, 오프라인 폰트, WebP 이미지·썸네일
+- `resources/raw/` — `red/`, `blue/` 원본 이미지 저장소
+- `scripts-media.mjs` · `scripts-versions.mjs` · `serve.mjs` — WebP 변환, 에셋 해시 갱신, 로컬 서버
+- `test.mjs` · `test-backup.mjs` · `test-native.mjs` — 엔트리·백업·네이티브 브리지 검증 테스트
 
-1. **관측 유형 판별 & 블루 도판 우선 수집**: 항목의 `caseType`(`entity` · `phenomenon` · `remnant` · `artifact`)을 먼저 정한 뒤, 대표 고전·역사 삽화(위키미디어 공용 PD·CC)를 `resources/raw/blue/<id>.(png|jpg)`에 넣습니다(확인된 고전 삽화가 없으면 비워 둠). 그다음 **[PROMPTS.md](PROMPTS.md)**의 2단계 프롬프트 레시피를 사용해 `resources/raw/red/<id>.png` (`4:3` · `1200×896`)를 생성합니다.
-2. WebP 및 `dist/plate-dims.js`를 자동 생성합니다(Python `Pillow` 필요):
-   ```bash
-   npm run media
-   ```
-3. `dist/entries.js`의 `ENTRIES` 배열에 새 항목을 추가하고([HANDOFF.md](HANDOFF.md) 5절 표에도 반영), `caseType` · `REGIONS` · 3축 단일 단어 태그 26종·레드/블루 규격을 맞춥니다.
-   - 레드: `epigraph` 과거 시제 요약 1문장(`~였다`/`~었다`) + 연구자 관측 기록 1문단(약 `160~210자`·코스믹 호러·항목명/날짜/지명/백과 인용 비노출·이미지와 촬영 매체 일치)
-   - 블루: 4섹션 + `culture` · `origin` · `relations` 비교민속학 메타, 고전 삽화 미확인 시 `blue.image: null` + `blue.missingReason` 표기
-4. 배포 전 에셋 해시를 갱신하고 테스트를 통과하는지 확인합니다:
-   ```bash
-   npm run version-assets
-   npm run check
-   ```
+## 문서 안내
+
+- **[HANDOFF.md](HANDOFF.md)**: 확정된 기획, RED/BLUE 모드 규칙, UI·형제 저장소 계약, 데이터 스키마, 용어 정의, 수록 항목 현황
+- **[AGENTS.md](AGENTS.md)**: AI 에이전트·작업자 필수 준수 원칙, 신규 항목 추가 절차, 작업 유형별 테스트·검증 명령
+- **[PROMPTS.md](PROMPTS.md)**: RED/BLUE 시각 방향, 이미지 규격·변환 스펙, 2단계 프롬프트 레시피

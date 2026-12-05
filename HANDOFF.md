@@ -1,23 +1,30 @@
-# ARCHIVE 0 — 기획 정리 및 형제 저장소 정렬 인수인계 문서
+# ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-다른 채팅방이나 로컬 개발 환경에서 바로 작업을 이어갈 수 있도록 확정된 기획, 형제 저장소(`dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`) 기준 코어 구조, 태그 체계, 현재 수록 항목(29편)을 정리했습니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(29편)을 관리하는 핵심 명세 문서입니다.
 
-> **필수 선행 안내**: 새 항목을 추가하거나 레드 이미지를 생성·재작업할 때는 반드시 **[AGENTS.md](AGENTS.md)**와 **[PROMPTS.md](PROMPTS.md)**의 2단계 프롬프트 레시피를 먼저 읽고 그대로 따릅니다.
+> - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
+> - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
 
 ---
 
-## 1. 프로젝트 개요
+## 1. 프로젝트 개요 및 관측 유형(`caseType`) 기준
 
 - **프로젝트명**: **ARCHIVE 0** (`font-weight: 900` 헤비 고딕 워드마크)
-- **핵심 콘셉트**: 전 세계의 신화·전승·괴이를 두 가지 시선으로 기록·교차 열람하는 모바일·PC 반응형(최대 `960px`) 웹앱
-  - **블루 모드 (도감)**: 고전 문헌·민속학·신화학 기반의 객관적 백과사전
-  - **레드 모드 (CASE)**: 신화적 실체가 현대에 남긴 흔적·현상·접촉을 기록한 사건 파일
-- **핵심 원칙**: 모든 항목을 '살아있는 괴물(크리처)'로 억지 해석하지 않고, 원전 신화의 설정(사망, 봉인, 변이, 자연 현상 등)을 존중한 채 **현대에 관측 가능한 이상 흔적(잔향·현상)**으로 재해석한다.
-- **아카이브 관측 유형 (`caseType`, 1차 분류 기준)**:
-  1. **`entity` (개체)**: 인간 세상에서 직접 조우하거나 반복 목격되는 괴이·요괴·괴수 → 파운드 푸티지, 목격자 진술, 야간 촬영 필름 중심 (예: 구미호, 어둑시니, 웬디고, 만티코어)
-  2. **`phenomenon` (현상)**: 고대인들이 신격·초자연으로 이름 붙인 압도적 자연·기상·천문·집단 이상 → 인격신을 괴물처럼 묘사하지 않고 기상 관측·전파·천문 이상 기록으로 접근 (예: 제우스, 아마테라스, 우로보로스)
+- **핵심 콘셉트**: 전 세계의 신화·전승·괴이를 수집·기록하고 문화권 간 관계와 계보까지 추적하는 모바일·PC 반응형(최대 `960px`) 통합 아카이브
+  - **블루 모드 (도감)**: 고전 문헌·민속학·비교신화학 기반의 객관적 백과사전
+  - **레드 모드 (CASE)**: 신화적 실체가 현대에 남긴 흔적·현상·접촉을 서술형으로 기록한 사건 아카이브
+- **핵심 원칙**: 모든 항목을 '살아있는 괴물(크리처)'로 억지 해석하지 않고, 원전 신화의 설정(신격, 자연 원리, 사망·변이, 유물 등)을 존중한 채 **현대에 관측 가능한 이상 흔적(잔향·현상)**으로 재해석한다.
+- **아카이브 관측 유형 (`caseType`, 원전 본질 우선 판별 기준)**:
+  - `caseType`은 레드 모드 연출의 물리적 소품·매개물이 아니라 **원전 신화·전승 속 존재·현상·사건의 본질**을 기준으로 분류한다.
+  1. **`entity` (개체)**: 인간 세상에서 직접 조우하거나 반복 목격되는 괴이·요괴·괴수·수호 신수·언데드·정령 → 파운드 푸티지, 목격자 진술, 야간 촬영 필름 중심 (예: 구미호, 어둑시니, 웬디고, 만티코어, 해태, 메두사)
+  2. **`phenomenon` (현상)**: 인격 괴물로 축소하기 어려운 **주신격·초자연 질서** 또는 **압도적 자연·기상·천문·순환 원리·도상** → 기상 관측·전파·천문·환경 이상 기록으로 접근 (예: 제우스, 아마테라스, 아누비스, 우로보로스, 플라잉 더치맨)
   3. **`remnant` (변이·잔해)**: 신화 속 사건(죽음, 저주, 둔갑 등) 이후 남겨진 결과물이나 변이 사례 → 지질·유적 탐사 기록, 의학적·심리적 변이 보고서로 접근 (예: 이미르, 파프니르)
-  4. **`artifact` (유물·금기)**: 특정 사물이나 금기 자체가 이상 사건의 매개 또는 원인이 되는 경우 → 발굴·분실 보고서, 개봉 이후 확산된 잔류 현상 추적 기록으로 접근 (예: 판도라의 상자, 현자의 돌, 아누비스)
+  4. **`artifact` (유물·금기)**: 존재의 본질 자체가 물리적 사물·용기·물질인 유물과 그 봉인·금기 → 발굴·분실 보고서, 개봉 이후 확산된 잔류 현상 추적 기록으로 접근 (예: 판도라의 상자, 현자의 돌)
+- **관측 유형 경계 기준 및 재검토 반영 기록**:
+  - **아누비스 (`anubis`)**: 레드 모드가 석실의 청동 저울을 다루나, 원전 본질이 이집트 장례·내세 심판을 관장하는 **신격**이므로 `artifact`에서 **`phenomenon`**으로 재분류(`zeus`·`amaterasu`와 신격 분류 통일, `'유물'` 태그 제거).
+  - **해태 (`haetae`)**: 레드 모드가 광장의 석상 받침을 다루나, 석상은 조형물 표현일 뿐 원전 본질이 선악을 가리고 재앙을 막는 **상상 속 수호 신수**이므로 `artifact`에서 **`entity`**로 재분류(`'유물'` 태그 제거).
+  - **메두사 (`medusa`)**: '고르곤'이라는 종족 개념이 있으나, 전승과 대중 인식이 개별 인물 '메두사'에 집중되어 있으므로 현행 **`entity`**를 유지한다. (향후에도 종족 전체가 핵심인 전승은 종족명으로, 대표 고유 인물이 확고한 경우는 고유명사로 수록하되 블루 섹션에서 종족 계보를 함께 다룬다.)
+  - **우로보로스 (`ouroboros`)**: 원전상 상징·도상이지만 영원한 순환과 재생 원리가 시공·자연 이상으로 발현되는 구조이므로 현행 **`phenomenon`**을 유지한다.
 - **신규 항목 선별 기준**: 새 신화·전승 항목을 추가할 때는 아래 질문 하나를 통과하는지 확인한다.
   > "이 신화 요소가 현대의 필름, 관측 장비, 혹은 목격자의 일지에 우연히 걸렸을 때 기이한 장면이 한 컷 떠오르는가?"
   - **수록**: 신격·괴수·유물·사건의 구분과 무관하게 현대 관측 기록으로 치환했을 때 선명한 장면과 서사가 나오는 항목
@@ -32,20 +39,15 @@
 ## 2. 확정된 듀얼 시점 기획 (Red / Blue)
 
 ### 레드 모드 (`data-pill="red"`, 몰입 / CASE 아카이브)
-- **이미지 생성 작업 순서 (필수)**: 레드 이미지를 만들 때는 임의 프롬프트를 쓰지 않고 **[PROMPTS.md](PROMPTS.md)**의 `caseType`별 2단계 레시피로 `resources/raw/red/<id>.png`(`4:3`, `1200×896`)를 생성한다.
-- **블루 도판·원전 설정 정렬**:
-  - **블루 모드 고전 삽화를 먼저 수집**한 뒤 해당 도상의 핵심 특징·구도 또는 원전 설정을 토대로 레드 현장 사진을 생성한다(대중적 인식과 지나치게 어긋나면 블루 도판 자체를 대표 계보 도판으로 재선정; `blue.image: null` 예외 항목만 원전 문헌 직접 참조).
-  - **현상(`phenomenon`)·변이·잔해(`remnant`)·유물·금기(`artifact`) 항목은 인격체·괴물 형상 없이** 기상·지질·유물·의료 이상 흔적만으로도 레드 사진과 서사를 구성한다.
-  - 선명한 중앙 크리처 포즈·CGI·판타지 느낌을 배제하고 **원근 척도(안개·능선·전경 수풀 등)와 각 관측 매체 특유의 노이즈·노출 편차·흔들림 블러·부분 훼손**으로 현장 채록 톤을 유지한다.
-- **비주얼·레이어 순서**:
-  - 딥 블랙(`#050607`), `4:3` 비율(`1200×896` 생성 → WebP `960×717` / 썸네일 `480×358`)
-  - 상세 히어로(`.red-hero-wrap`) 적층: **이미지(`.red-hero-btn`, `z:1`) → 폰트(`.red-hero-meta`, `z:2`) → 스캔라인(`.vhs-scanlines`, `z:3`) → 하단 비네트(`.red-hero-fade`, `z:4`)** (최하단만 `0.26~0.56`으로 옅게 눌러줌)
-- **라벨·타이포그래피**:
-  - 넘버링 없이 단일 슬래시 **`CASE / 영문 표제어 / REGION`** 형식(단일 국가 `KOREA`·`JAPAN`·`INDIA`·`EGYPT`, 다지역 `EAST ASIA`·`NORTH AMERICA`·`MIDDLE EAST`·`NORDIC` 등; 갤러리·페이저는 `CASE / 영문 표제어`)
+- **비주얼·도판 정합성**: 세부 프롬프트 레시피 및 해상도 규격(`4:3` · `1200×896` 기준 → WebP `960×717` / 썸네일 `480×358`)은 **[PROMPTS.md](PROMPTS.md)**를 따른다.
+  - 블루 모드 고전 삽화(또는 `blue.image: null` 시 원전 문헌)를 바탕으로 현장 스냅샷을 구성하되, 비개체(`phenomenon`·`remnant`·`artifact`) 항목은 인격체·괴물 형상 없이 기상·지질·유물·의료 이상 흔적으로 구성한다.
+- **레이어·라벨·성능**:
+  - 딥 블랙(`#050607`), 상세 히어로(`.red-hero-wrap`) 적층: **이미지(`.red-hero-btn`, `z:1`) → 폰트(`.red-hero-meta`, `z:2`) → 스캔라인(`.vhs-scanlines`, `z:3`) → 하단 비네트(`.red-hero-fade`, `z:4`)** (최하단만 `0.26~0.56`으로 옅게 눌러줌)
+  - 코드 라벨: 넘버링 없이 단일 슬래시 **`CASE / 영문 표제어 / REGION`** 형식(단일 국가 `KOREA`·`JAPAN`·`INDIA`·`EGYPT`, 다지역 `EAST ASIA`·`NORTH AMERICA`·`MIDDLE EAST`·`NORDIC` 등; 갤러리·페이저는 `CASE / 영문 표제어`)
   - 사진 라벨(`.tape-code`): 오프라인 내장 폰트 **`Saira Condensed`**(`--font-camera`, `weight: 400`, `dist/fonts/`), 색상 **`#b8c0b9`**(`text-shadow` 포함)
-- **전환 노이즈·그레인**: `#vhs-overlay`는 GPU 합성(`transform: translate3d`, `opacity`) 기반 **`280ms`** 정적 스노우·트래킹 바로 구현(레드 모드 전환/열기/닫기/탭/히스토리 이동 `render()` 직후 발동). `.grain-overlay`는 아주 옅은 도트 그레인(`opacity: 0.45`)만 유지.
-- **삽화 도감 성능**: `1:1` 폴라로이드 인화지(`.is-polaroid`)는 SVG `feTurbulence`·대형 다중 `box-shadow`를 배제하고 경량 그라데이션·단순 그림자만 사용. 호버는 `@media (hover: hover) and (pointer: fine)` 한정, 터치 환경에선 스크롤 중 고정 바 `backdrop-filter`와 썸네일 CSS `filter` 체인 생략.
-- **서사 규칙 (`epigraph` + 1문단 `160~210자` 내외, 한글 항목명 비노출)**:
+  - 전환 노이즈·그레인: `#vhs-overlay`는 GPU 합성(`transform: translate3d`, `opacity`) 기반 **`280ms`** 정적 스노우·트래킹 바로 구현(레드 모드 전환/열기/닫기/탭/히스토리 이동 `render()` 직후 발동). `.grain-overlay`는 아주 옅은 도트 그레인(`opacity: 0.45`)만 유지.
+  - 삽화 도감 성능: `1:1` 폴라로이드 인화지(`.is-polaroid`)는 SVG `feTurbulence`·대형 다중 `box-shadow`를 배제하고 경량 그라데이션·단순 그림자만 사용. 호버는 `@media (hover: hover) and (pointer: fine)` 한정, 터치 환경에선 스크롤 중 고정 바 `backdrop-filter`와 썸네일 CSS `filter` 체인 생략.
+- **서사 규칙 (`red.epigraph` + 1문단 `160~210자` 내외, 정본)**:
   - `red.epigraph`: 원전 신화·민속 전승 핵심을 **과거 시제 종결어미(과거형 해라체 · `~였다`/`~었다`/`~았다` 등)** 1문장으로 요약(`~인다`/`~는다` 현재형·백과/오역 해설 금지)
   - `red.paragraphs`: 원전 모티프를 현장 증언·물증·물리 이상 그 자체로 녹이며 **`"~라는 옛 구전처럼"`, `"~박물지 기록대로"`, `"~오역 탓에"` 같은 백과 인용 문구 금지**. 실제 이미지·도판 디테일과 모순되는 과장 수식어 회피
   - **촬영·관측 매체 다양화**: 블랙박스, 방범·선교 CCTV, 적외선 트레일캠, 바디캠, 드론 열화상/항공샷, 레이더·소나, 기상 감시탑, 원격 내시경, 타임랩스 등 환경에 맞는 매체를 적극 활용하되 **이미지에 없는 장비 묘사 금지**
@@ -53,33 +55,50 @@
   - **금지 항목 & 분량**: 한글 표제어 직접 노출 금지(익명 지칭 사용), **특정 연도·날짜 및 특정 지명·장소명(국가·지역 고유명사) 본문/이미지 타임스탬프 언급 금지**, **1문단 고정(`paragraphs.length === 1`)**, **공백 포함 `160~210자` 내외(최대 `230자` 이내)**
 
 ### 블루 모드 (`data-pill="blue"`, 객관 아카이브 도감)
-- **선행 수집 & 대중성 우선**: 위키미디어 공용(PD·CC)의 검증된 **고전·역사 판화·유물 도판**을 **레드 이미지보다 먼저 수집**해 원본 비율 그대로 수록(`dist/entries.js` 내 출처 URL 주석 표기). 마이너한 도판보다 가장 대표적이고 상징적인 고전 삽화 선정.
-- **테마 & 예외 규칙**: 설정에서 **페이퍼 라이트 / 미드나잇 다크(`#0d1321`) / 시스템** 전환 지원. 검증된 당사자 고전 삽화가 없으면 임의 대체하지 않고 **`blue.image: null` + `blue.missingReason` 명시**(`.blue-no-plate` 카드 및 도감 `.is-empty` 프레임 처리).
-- **구성**: 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → **기원 및 전승 맥락(`origin`·`culture`)** → **연관 항목(`relations`: 유형·확실성·근거 1줄)** → 검증된 외부 참고 문헌 링크
+- **도판 수집 규칙**: 위키미디어 공용(PD·CC)의 검증된 **고전·역사 판화·유물 도판**을 레드 이미지보다 먼저 수집해 원본 비율 그대로 수록(`dist/entries.js` 내 출처 URL 주석 표기). 당사자 고전 삽화가 없으면 임의 대체하지 않고 **`blue.image: null` + `blue.missingReason` 명시**(`.blue-no-plate` 카드 및 도감 `.is-empty` 프레임 처리).
+- **테마 및 화면 구성**: 설정에서 **페이퍼 라이트 / 미드나잇 다크(`#0d1321`) / 시스템** 전환 지원. 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → **기원 및 전승 맥락(`culture`·`origin`)** → **연관 항목(`relations`: 유형·신뢰도·근거 1줄)** → 검증된 외부 참고 문헌(`refs`) 링크.
+- **참고 문헌 및 출처 품질 기준 (`blue.refs`)**:
+  - **1차 자료**: 고전 문헌, 원전, 사서·고고학·민속 채록 원기록
+  - **2차 자료**: 학술 논문, 박물관·연구기관 아카이브, 전문 백과사전(예: 한국민속대백과사전)
+  - **보조 자료**: 일반 백과사전(위키백과 등) 및 기타 웹 자료
+  - 신규·개정 항목은 가능한 한 1·2차 자료를 우선 연결하고 커뮤니티·단일 비검증 웹 의존을 지양한다. 출처가 부족하거나 다설이 존재하는 경우 임의로 단정하지 않고 `origin.certainty` 및 `relations[].confidence`로 불확실성을 명시한다. (기존 29편 내 보조·커뮤니티 출처의 1·2차 자료 보강은 점진적으로 진행한다.)
 
 ---
 
 ## 3. 확정된 UI/UX 및 코어 규칙
 
 - **상단 바 (`50px`)**: `ARCHIVE 0` 워드마크(상세에서만 `<` 뒤로 가기 화살표 표시), 레드/블루 원형 도트 스위치, 상세 전용 자동 열람 체크 & 책갈피 아이콘, **무작위 열람 전용 필터 아이콘(`#btn-random-filter`)**
-- **3개 하단 탭**: `사전 탐색`(목록/도감 전환 · 즐겨찾기 퀵 전환 · 검색창 옆 필터 모달로 상태/권역/관측 유형/태그 관리 · 수록 번호/가나다 정렬, 레거시 `#gallery`·`#library` 호환), `무작위 열람`(첫 진입 기본 화면 · 열람 상태/지역/관측 유형 필터 모달 · 하단/스와이프 히스토리 이동), `설정` *(기존 `나의 서재` 탭은 `사전 탐색` 즐겨찾기 필터로 통합)*
+- **3개 하단 탭**: `사전 탐색`(목록/도감 전환 · 즐겨찾기 퀵 전환 · 검색창 옆 `#btn-index-filter` 필터 모달 · 수록 번호/가나다 정렬, 레거시 `#gallery`·`#library` 호환), `무작위 열람`(첫 진입 기본 화면 · 필터 모달 · 하단/스와이프 히스토리 이동), `설정` *(기존 `나의 서재` 탭은 `사전 탐색` 즐겨찾기 필터로 통합)*
+- **필터 모달 레이아웃 (`.modal-inner.filter-modal`)**: 대제목(`<h2>`) 없이 우측 상단 닫기 버튼(`×`)만 배치하고, 하단에 `초기화` + `열람 (N편)` / `보기 (N편)` 컴팩트 2버튼을 가로 배치한다.
 - **상세 라우팅·조작**: `activeTab` + `activeEntryId` 분리(탭·스크롤 복원), 일반 이동 시 URL 해시 없이 `history.state`만 기록(새로고침 시 기본 화면 복귀; 초기 `#entry/<id>`/`#<tab>`/`#entry=<id>` 진입만 허용 후 주소 정리), 키보드 `←`/`→`·`Esc`, 모바일 스와이프, PC 드래그, 우측 하단 3버튼 스택(`목록으로` 상시 표시 + `wheel` 반응)
 - **공통 모듈 규칙**: `applySettingsToDocument()`는 유효 테마 문자열 반환, `normalizeSettings`는 `normal | large`, `backup.js`는 `legacyMap`·빈 백업 검증 지원, `native.js`는 `Archive0Native`·`archive0-back`·`archive0-app-resume` 사용, `syncWakeLock()`은 상세·모달·무작위 화면에서만 활성
 
 ---
 
-## 4. 확정된 태그·권역·관측 유형·관계 체계 (`dist/entries.js`)
+## 4. 확정된 태그·권역·관측 유형·기원·관계 체계 (`dist/entries.js`)
 
 - **3축 단일 단어 통합 태그 (26종)**:
   - **문화권 (`CULTURE_TAGS`, 10종)**: `한국`, `일본`, `중국`, `인도`, `이집트`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
   - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
   - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
 - **권역 필터 (`REGIONS`, 9종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
-- **관측 유형 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 제작 기준 메타 및 `사전 탐색`·`무작위 열람 필터` UI 연동(기존 26종 태그 및 형제 저장소 코어 계약 유지)
-- **비교민속학 메타 (블루 모드 전용, `culture` · `origin` · `relations`)**:
-  - `culture`: 실제 전승 문화권 배열(권역 `region`과 분리 관리, 유사 문화권 항목은 합치지 않고 독립 보존)
-  - `origin`: `{ firstRecorded, culture, spread, certainty }` (`confirmed` · `probable` · `uncertain` · `unknown`)
-  - `relations`: `[{ targetId, type, confidence, note }]` (`origin` · `derived_from` · `influenced_by` · `variant_of` · `similar_to` · `syncretized_with`), `relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지
+- **관측 유형 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 원전 본질 기준 분류 및 `사전 탐색`·`무작위 열람 필터` UI 연동(기존 26종 태그 및 형제 저장소 코어 계약 유지)
+- **비교민속학 메타 (`culture` · `origin` · `relations`, 블루 모드 전용)**:
+  - `culture`: 실제 전승 문화권 배열(지리 권역 `region`과 분리 관리, 유사 문화권 항목은 합치지 않고 독립 보존)
+  - `origin`: **항목 자체의 기원 정보 객체** `{ firstRecorded, culture, spread, certainty }`
+    - `firstRecorded`: 최초 문헌·유물 기록
+    - `culture`: 기원으로 추정되는 문화권
+    - `spread`: 전승이 확산된 지역
+    - `certainty`: **항목 자체의 기원 고증에 대한 확실성** (`CERTAINTY_LEVELS`: `confirmed` 근거 명확 · `probable` 유력 추정 · `uncertain` 다설/불확실 · `unknown` 기원 미상)
+  - `relations`: `[{ targetId, type, confidence, note }]` (`relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지)
+    - `RELATION_TYPES` (6종):
+      - `origin`: **현재 항목(`entry`)이 대상(`targetId`)의 기원·선행 원형(`A is origin of B`, `origin_of` 방향)**임 (`derived_from`의 역방향; *`entry.origin` 객체와 명칭 중복을 피하기 위해 향후 스키마 개편 시 `origin_of` 또는 `source_of` 명칭 전환 검토 대상*)
+      - `derived_from`: 현재 항목이 대상(`targetId`)에서 직접 파생됨
+      - `influenced_by`: 현재 항목이 대상(`targetId`)의 문화적·문헌적 영향을 받음
+      - `variant_of`: 동일 존재의 지역적 변형
+      - `similar_to`: 유사한 모티프를 공유하나 직접 계보 관계가 확인되지 않은 경우
+      - `syncretized_with`: 서로 다른 전승이 결합·융합된 경우
+    - `confidence`: **두 항목 간 연결 관계 자체의 근거 신뢰도**(항목 기원 고증인 `origin.certainty`와 대상이 구분되며, 코드상 4단계 상수 `CERTAINTY_LEVELS`를 공용함)
 
 ---
 
@@ -95,9 +114,9 @@
 | `pazuzu` | 파주주 | `entity` (개체) | `CASE / PAZUZU / MIDDLE EAST` | `중동`, `악마`, `자연` | [나무위키](https://namu.wiki/w/%ED%8C%8C%EC%A3%BC%EC%A3%BC), [Fairytalez](https://fairytalez.com/ko/%EC%8B%A0%ED%99%94%ED%95%99/pazuzu/) |
 | `fafnir` | 파프니르 | `remnant` (변이·잔해) | `CASE / FAFNIR / NORDIC` | `북유럽`, `드래곤`, `변신`, `금기` | [나무위키](https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4), [볼숭 일족의 사가](https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%88%AD_%EC%9D%BC%EC%A1%B1%EC%9D%98_%EC%82%AC%EA%B0%80) |
 | `ymir` | 이미르 | `remnant` (변이·잔해) | `CASE / YMIR / NORDIC` | `북유럽`, `거인`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4), [나무위키](https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4) |
-| `manticore` | 만티코어 | `entity` (개체) | `CASE / MANTICORE / MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 검증 출처 수록 |
-| `thunderbird` | 선더버드 | `entity` (개체) | `CASE / THUNDERBIRD / NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
-| `kraken` | 크라켄 | `entity` (개체) | `CASE / KRAKEN / NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 검증 출처 수록 |
+| `manticore` | 만티코어 | `entity` (개체) | `CASE / MANTICORE / MIDDLE EAST` | `중동`, `키메라`, `괴수` | `dist/entries.js` 내 수록 |
+| `thunderbird` | 선더버드 | `entity` (개체) | `CASE / THUNDERBIRD / NORTH AMERICA` | `아메리카`, `괴조`, `자연` | `dist/entries.js` 내 수록 |
+| `kraken` | 크라켄 | `entity` (개체) | `CASE / KRAKEN / NORDIC` | `북유럽`, `수생`, `괴수`, `자연` | `dist/entries.js` 내 수록 |
 | `banshee` | 밴시 | `entity` (개체) | `CASE / BANSHEE / IRELAND` | `유럽`, `요정`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)), [나무위키](https://namu.wiki/w/%EB%B0%B4%EC%8B%9C) |
 | `jiangshi` | 강시 | `entity` (개체) | `CASE / JIANGSHI / CHINA` | `중국`, `언데드`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%95%EC%8B%9C), [나무위키](https://namu.wiki/w/%EA%B0%95%EC%8B%9C) |
 | `bloody-mary` | 블러디 메리 | `entity` (개체) | `CASE / BLOODY MARY / WEST` | `아메리카`, `유럽`, `유령`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)), [영문 위키백과](https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)) |
@@ -109,24 +128,12 @@
 | `basilisk` | 바실리스크 | `entity` (개체) | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
 | `philosophers-stone` | 현자의 돌 | `artifact` (유물·금기) | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
 | `leviathan` | 리바이어던 | `entity` (개체) | `CASE / LEVIATHAN / MIDDLE EAST` | `중동`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%8C%EC%95%BC%EB%8B%A8), [영문 위키백과](https://en.wikipedia.org/wiki/Leviathan) |
-| `anubis` | 아누비스 | `artifact` (유물·금기) | `CASE / ANUBIS / EGYPT` | `이집트`, `신격`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
+| `anubis` | 아누비스 | `phenomenon` (현상) | `CASE / ANUBIS / EGYPT` | `이집트`, `신격`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
 | `ouroboros` | 우로보로스 | `phenomenon` (현상) | `CASE / OUROBOROS / GREECE` | `그리스`, `드래곤`, `변신` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Ouroboros) |
 | `baba-yaga` | 바바 야가 | `entity` (개체) | `CASE / BABA YAGA / EASTERN EUROPE` | `유럽`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/Baba_Yaga) |
 | `naga` | 나가 | `entity` (개체) | `CASE / NAGA / INDIA` | `인도`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/N%C4%81ga) |
 | `sphinx` | 스핑크스 | `entity` (개체) | `CASE / SPHINX / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%95%91%ED%81%AC%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Sphinx) |
 | `kappa` | 갓파 | `entity` (개체) | `CASE / KAPPA / JAPAN` | `일본`, `수생`, `괴수`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Kappa_(folklore)) |
-| `haetae` | 해태 | `artifact` (유물·금기) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
+| `haetae` | 해태 | `entity` (개체) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
 
-> **수록 현황**: 총 29편 모두 **26종 통합 태그 전량 사용 완료**, 29편 전량 `caseType` · `culture` · `origin` · `relations` 분류, 관측 유형별 Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료.
-
----
-
-## 6. 로컬 검증 및 배포 명령어
-
-```bash
-npm run dev             # 로컬 개발 서버
-npm run media           # resources/raw -> dist/media WebP + 썸네일 + plate-dims.js
-npm run version-assets  # dist/ 에셋 SHA-256 캐시 버스팅
-npm run check           # 전체 구문 검사 + test.mjs + test-backup.mjs + test-native.mjs
-npm run deploy          # Cloudflare 배포
-```
+> **수록 현황**: 총 29편 (`entity` 20편 · `phenomenon` 5편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

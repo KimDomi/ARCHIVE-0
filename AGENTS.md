@@ -1,23 +1,42 @@
 # AGENTS.md — ARCHIVE 0 작업 지침
 
-이 저장소에서 작업을 시작하기 전에 **아래 두 문서를 먼저 읽고 규칙을 확인하세요.**
+이 저장소에서 작업을 시작하기 전에 **아래 두 문서를 먼저 읽고 규칙과 규격을 확인하세요.**
 
-1. **[HANDOFF.md](HANDOFF.md)** — 전체 기획(4대 관측 유형, 레드/블루 규칙, UI·형제 저장소 계약, 태그·항목 현황)
-2. **[PROMPTS.md](PROMPTS.md)** — 레드 모드 이미지(`resources/raw/red/<id>.png`) 생성 시 **반드시** 따라야 하는 2단계 프롬프트 레시피
+1. **[HANDOFF.md](HANDOFF.md)** — 확정된 기획(4대 관측 유형, 레드/블루 서사·출처 규칙, UI·형제 저장소 계약, 데이터 스키마, 수록 현황)
+2. **[PROMPTS.md](PROMPTS.md)** — 레드/블루 시각 방향, 이미지 규격 및 2단계 프롬프트 레시피
 
 ---
 
-## 핵심 필수 규칙 요약
+## 1. 작업 원칙 및 보존 규칙
 
-- **관측 유형(`caseType`) 우선 판별**: 모든 항목을 살아있는 괴물(`entity`)로 억지 변환하지 않습니다. 원전 설정에 따라 `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) 중 하나로 분류합니다.
-- **새 항목 추가 순서**:
-  1. [HANDOFF.md](HANDOFF.md) 1절의 **신규 항목 선별 질문** 통과 여부 확인
-  2. **블루 도판 선행 수집**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(jpg|png)`에 저장(검증된 고전 삽화가 없으면 `blue.image: null` + `blue.missingReason` 기재)
-  3. **레드 이미지 생성**: 임의 프롬프트를 쓰지 말고 **[PROMPTS.md](PROMPTS.md)**의 관측 유형별 **1단계 묘사 추출 → 2단계 `[고정 스타일]` + `[매체별 색감·조명 분기]`** 레시피로 `resources/raw/red/<id>.png`(`4:3`, `1200×896`) 생성
-  4. **레드 서사 작성**: `epigraph` 1문장(**과거 시제 종결어미 `~였다`/`~었다` 체**, 백과/오역 해설 금지) + `paragraphs` 1문단(약 `160~210자`, 최대 `230자`). 한글 표제어·특정 날짜/연도·특정 지명/국가명·백과/구전 인용문 금지, 이미지와 촬영 매체 일치
-  5. **`dist/entries.js` 및 문서 갱신**: `caseType`, `REGIONS`(9종), 26종 통합 태그(3축), 블루 전용 `culture`·`origin`·`relations` 검증 후 [HANDOFF.md](HANDOFF.md) 5절 표 업데이트
+- **기존 기능·스키마 임의 변경 금지**: 명시적 지시 없이 UI 구조, 데이터 스키마·필드명, 기존 수록 항목을 임의로 변경·삭제·통합하지 않습니다.
 - **형제 저장소 계약 유지**: `dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`과 정렬된 셸 DOM, CSS 클래스, `settings.js`·`backup.js`·`native.js` 시그니처, `test*.mjs` 계약을 깨뜨리지 않습니다.
-- **검증 절차**: 리소스나 `dist/` 수정 후 항상 아래 명령이 통과하는지 확인합니다.
+- **원전 본질 우선 판별**: `caseType`은 레드 연출의 물리적 매개물이 아니라 **원전 속 존재·현상·사건의 본질**을 기준으로 판별하며, 근거가 불확실한 기원·관계는 확정하지 않고 `certainty`·`confidence` 등급으로 명시합니다.
+
+---
+
+## 2. 신규 항목 추가 절차
+
+1. **선별 및 관측 유형 판별**: [HANDOFF.md](HANDOFF.md) 1절의 신규 항목 선별 질문 통과 여부를 확인하고 `caseType`(`entity` · `phenomenon` · `remnant` · `artifact`)을 결정합니다.
+2. **블루 도판 선행 수집 & 출처 검토**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(png|jpg)`에 저장합니다(당사자 고전 삽화가 없으면 비워 두고 `blue.image: null` + `blue.missingReason` 기재). 참고 문헌은 [HANDOFF.md](HANDOFF.md) 2절의 출처 품질 기준을 따릅니다.
+3. **레드 이미지 생성**: 임의 프롬프트를 쓰지 않고 [PROMPTS.md](PROMPTS.md)의 2단계 레시피와 규격을 따라 `resources/raw/red/<id>.png`를 생성합니다.
+4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사 규칙·블루 4섹션)과 4절(26종 태그·9종 `REGIONS`·`culture`·`origin`·`relations`)에 맞춰 작성합니다.
+5. **데이터 등록 및 문서 갱신**: `dist/entries.js`의 `ENTRIES`에 항목을 추가하고, [HANDOFF.md](HANDOFF.md) 5절 수록 현황 표를 업데이트합니다.
+
+---
+
+## 3. 작업 유형별 테스트 및 검증 절차
+
+[`package.json`](package.json)의 스크립트 동작에 맞춰 변경 범위에 해당하는 명령만 실행합니다.
+
+- **일반 코드·데이터 수정** (`dist/*.js`, `dist/*.css`, `dist/index.html` 등):
+  ```bash
+  npm run version-assets   # 배포·캐시 대상 에셋 변경 시 실행
+  npm run check            # 전체 구문 검사 + test.mjs, test-backup.mjs, test-native.mjs
+  ```
+- **원본 이미지 추가·교체·삭제** (`resources/raw/red/*`, `resources/raw/blue/*`):
   ```bash
   npm run media && npm run version-assets && npm run check
   ```
+  > **주의**: `npm run media`는 `node scripts-media.mjs --clean`으로 동작하므로 `resources/raw/`에 대응 원본이 없는 `dist/media/`의 WebP 파일을 자동 삭제합니다. 이미지 변경이 없는 일반 코드·데이터·문서 수정 시에는 실행하지 마세요.
+- **Markdown 문서만 수정**: 코드·에셋이 바뀌지 않았으면 `npm run media`를 생략하고 문서 간 링크·표 정합성을 확인합니다.
