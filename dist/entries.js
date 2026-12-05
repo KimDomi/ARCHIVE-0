@@ -2059,6 +2059,73 @@ export const ENTRIES = [
         { label: 'Wikipedia — Ra', url: 'https://en.wikipedia.org/wiki/Ra' }
       ]
     }
+  },
+  {
+    id: 'roc',
+    no: 42,
+    nameKo: '로크',
+    nameEn: 'ROC',
+    nameOrig: 'رخ / Rukh, Roc',
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '괴조', '괴수'],
+    summary: '코끼리를 발톱에 쥐고 날며 새끼의 먹이로 삼는 아랍 항해 설화 속 초대형 맹금.',
+    culture: ['아랍 민속', '페르시아 민속'],
+    origin: {
+      firstRecorded: '《천일야화》 신드바드 항해담과 마르코 폴로 여행기(13세기)의 거대 맹금 기록',
+      culture: '아랍·페르시아 인도양 항해 설화 (페르시아 설화 속 거대 새의 영향 가능성)',
+      spread: '아라비아해·인도양·지중해 세계와 마다가스카르 전승',
+      certainty: 'uncertain'
+    },
+    relations: [
+      { targetId: 'thunderbird', type: 'similar_to', confidence: 'uncertain', note: '하늘을 지배하는 초대형 새와 거대한 날개 모티프의 유사성' },
+      { targetId: 'manticore', type: 'similar_to', confidence: 'uncertain', note: '중동·페르시아 문헌에서 사람과 짐승을 해치는 거대 괴수로 전해진 점이 유사' }
+    ],
+    relatedIds: ['thunderbird', 'manticore'],
+    ready: true,
+    red: {
+      image: 'media/red/roc.webp',
+      epigraph: '코끼리를 새끼의 먹이로 삼는다던 새의 그림자가 모래 위로 먼저 닿았다.',
+      paragraphs: [
+        '기상 감시탑 카메라는 사막 평원을 가로지르는 거대한 날개 그림자를 담았다. 그림자가 지나가자 낙타 떼가 사방으로 흩어졌고, 먼지 속에서 발톱에 무언가를 늘어뜨린 형체가 낮게 스쳐 갔다. 그 뒤 덩치 큰 한 마리는 끝내 돌아오지 않았고, 탑 난간에는 깃대만 한 깃털이 걸려 있었으며 그 끝은 한참 동안 바람에 떨리지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Edward_Julius_Detmold49.jpg (Public domain)
+      image: 'media/blue/roc.webp',
+      caption: '에드워드 줄리어스 데트몰드 《아라비안 나이트》 삽화 〈코끼리와 코뿔소를 새끼에게 먹이는 로크〉 (신드바드의 두 번째 항해, Hodder & Stoughton, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '로크(Roc, 아랍어 Rukh)는 중동의 민간 설화와 아랍 지리지·항해담에 등장하는 거대한 맹금이다. 코끼리를 발톱으로 낚아채 날아오르고 산 같은 둥지에 알을 품는다고 전해지며, 《천일야화》의 신드바드 이야기로 널리 알려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘루크(rukh)’라는 이름의 기원은 확실하지 않아 페르시아어에서 왔다는 설과 거대한 새를 가리키는 다른 설화 어휘와 연결하는 설이 함께 거론된다. 13세기 말 마르코 폴로는 마다가스카르 부근의 ‘루크’ 전승을 기록했고, 이를 마다가스카르에 실존했던 날지 못하는 거대 조류 코끼리새(Aepyornis)와 연관 짓는 해석이 있으나 확정된 것은 아니다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신드바드는 두 번째 항해에서 무인도에서 하얀 돔 같은 거대한 알을 발견하고, 곧 하늘을 가리며 내려앉은 로크를 만난다. 그는 터번으로 자신을 새의 발에 묶어 골짜기를 빠져나온다. 다섯 번째 항해에서는 선원들이 알을 깨뜨려 어미 새들의 보복으로 배가 바위에 맞아 부서진다. 중세 아랍 여행기에도 거대한 새의 기록이 반복된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '신드바드를 다룬 영화·애니메이션과 에드워드 줄리어스 데트몰드 등 삽화가의 도판을 통해 도상이 널리 퍼졌고, 《던전 앤 드래곤》과 《파이널 판타지》 시리즈 등 판타지 게임에서는 거대한 비행 괴수나 탈것으로 반복 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 로크 (신화)', url: 'https://ko.wikipedia.org/wiki/%EB%A1%9C%ED%81%AC_(%EC%8B%A0%ED%99%94)' },
+        { label: 'Wikipedia — Roc (mythology)', url: 'https://en.wikipedia.org/wiki/Roc_(mythology)' }
+      ]
+    }
   }
 ];
 

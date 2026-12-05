@@ -88,6 +88,10 @@ export const PLATE_DIMS = {
     628,
     1200
   ],
+  "media/blue/roc.webp": [
+    763,
+    1024
+  ],
   "media/blue/sphinx.webp": [
     1002,
     1200
@@ -201,6 +205,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/ra.webp": [
+    960,
+    717
+  ],
+  "media/red/roc.webp": [
     960,
     717
   ],
@@ -409,6 +417,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/ra-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/roc-blue.webp": [
+    477,
+    640
+  ],
+  "media/thumbs/roc-red.webp": [
     480,
     358
   ],
