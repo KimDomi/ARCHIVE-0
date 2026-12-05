@@ -96,7 +96,7 @@
 | `baba-yaga` | 바바 야가 | `entity` (개체) | `CASE / BABA YAGA / EASTERN EUROPE` | `유럽`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/Baba_Yaga) |
 | `naga` | 나가 | `entity` (개체) | `CASE / NAGA / INDIA` | `인도`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/N%C4%81ga) |
 
-> **수록 현황**: 총 26편 모두 **25종 통합 태그 전량 사용 완료**, 26편 전량 `caseType` 분류, Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료. (`fafnir`·`pandoras-box` Red 도판·서사 2차 재작업은 이미지 생성 쿼터 해제 후 반영 예정)
+> **수록 현황**: 총 26편 모두 **25종 통합 태그 전량 사용 완료**, 26편 전량 `caseType` 분류, 관측 유형별 Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료.
 
 ---
 
