@@ -967,12 +967,9 @@ function renderDictionaryResultsHtml(list) {
       ${list.map((e) => `
         <button type="button" class="entry-row" data-action="open-entry" data-entry-id="${escapeHtml(e.id)}">
           <div>
-            <div>
-              <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
-              <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
-              ${userState.readIds.includes(e.id) ? '<span class="entry-row-read">· 열람</span>' : ''}
-            </div>
-            <p class="entry-row-summary">${escapeHtml(e.summary)}</p>
+            <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
+            <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
+            ${userState.readIds.includes(e.id) ? '<span class="entry-row-read">· 열람</span>' : ''}
           </div>
           ${e.ready ? '' : '<span class="entry-row-arrow">예정</span>'}
         </button>
