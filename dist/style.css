@@ -12,11 +12,19 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Noto Sans Devanagari";
+  src: url("fonts/noto-sans-devanagari-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
+}
 
 :root {
-  --font-sans: "Pretendard Variable", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: "Gowun Batang", "Noto Serif KR", Georgia, serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Pretendard Variable", "Noto Sans KR", "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Gowun Batang", "Noto Serif KR", "Noto Sans Devanagari", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", monospace, sans-serif;
   --font-camera: "Saira Condensed", var(--font-mono);
 
   --bg: #050607;
@@ -106,6 +114,16 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-track,
 html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
   transition-duration: 240ms !important;
 }
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
 
 /* App Shell (sibling .app 960px responsive container) */
 .app {
@@ -135,7 +153,7 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
 }
 html[data-pill="red"] .grain-overlay { opacity: 0.45; }
 
-/* 280ms GPU-composited VHS static & tracking transition */
+/* 180ms GPU-composited VHS static & tracking transition */
 #vhs-overlay {
   pointer-events: none;
   position: fixed;
@@ -181,9 +199,9 @@ html[data-pill="red"] .grain-overlay { opacity: 0.45; }
   );
   will-change: transform;
 }
-#vhs-overlay.active { animation: vhsFade 280ms ease-out forwards; }
-#vhs-overlay.active::before { animation: vhsNoise 280ms steps(1, end) forwards; }
-#vhs-overlay.active::after { animation: vhsBar 280ms linear forwards; }
+#vhs-overlay.active { animation: vhsFade 180ms ease-out forwards; }
+#vhs-overlay.active::before { animation: vhsNoise 180ms steps(1, end) forwards; }
+#vhs-overlay.active::after { animation: vhsBar 180ms linear forwards; }
 @keyframes vhsFade {
   0% { opacity: 0; }
   14% { opacity: 1; }

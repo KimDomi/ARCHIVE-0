@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=c69cbba80e5f';
+} from './entries.js?v=952f4723b0c6';
 import { PLATE_DIMS } from './plate-dims.js?v=c8ab45c1c173';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -214,23 +214,32 @@ function showToast(msg) {
   toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
 }
 
-// 280ms GPU-composited VHS static & tracking transition
+// 180ms GPU-composited VHS static & tracking transition
+function shouldAnimate() {
+  if (!settings.animations) return false;
+  if (typeof globalThis.matchMedia === 'function'
+    && globalThis.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return false;
+  }
+  return true;
+}
+
 let vhsTimer = null;
 function triggerVhsTransition() {
-  if (!settings.animations) return;
+  if (!shouldAnimate()) return;
   const ov = document.getElementById('vhs-overlay');
   if (!ov) return;
   ov.classList.remove('active');
   void ov.offsetWidth;
   ov.classList.add('active');
   clearTimeout(vhsTimer);
-  vhsTimer = setTimeout(() => ov.classList.remove('active'), 300);
+  vhsTimer = setTimeout(() => ov.classList.remove('active'), 200);
 }
 
 // Smooth theme crossfade & segmented FLIP slide (sibling standard)
 let themeSwitchTimer = 0;
 function beginThemeTransition() {
-  if (!settings.animations) return () => {};
+  if (!shouldAnimate()) return () => {};
   const root = document.documentElement;
   if (themeSwitchTimer) { clearTimeout(themeSwitchTimer); themeSwitchTimer = 0; }
   root.classList.add('is-theme-switching');
@@ -243,7 +252,7 @@ function beginThemeTransition() {
 }
 
 function captureSegmentedSnapshot(container, groupName) {
-  if (!settings.animations || !container) return null;
+  if (!shouldAnimate() || !container) return null;
   const seg = container.querySelector(`.segmented[data-segmented="${groupName}"]`);
   const activeBtn = seg?.querySelector('button.active');
   if (!seg || !activeBtn) return null;
@@ -260,7 +269,7 @@ function captureSegmentedSnapshot(container, groupName) {
 }
 
 function runSegmentedSlideAnimation(container, snap) {
-  if (!snap || !settings.animations || !container) return;
+  if (!snap || !shouldAnimate() || !container) return;
   const seg = container.querySelector(`.segmented[data-segmented="${snap.groupName}"]`);
   const activeBtn = seg?.querySelector('button.active');
   if (!seg || !activeBtn) return;
