@@ -2126,6 +2126,73 @@ export const ENTRIES = [
         { label: 'Wikipedia — Roc (mythology)', url: 'https://en.wikipedia.org/wiki/Roc_(mythology)' }
       ]
     }
+  },
+  {
+    id: 'noahs-ark',
+    no: 43,
+    nameKo: '노아의 방주',
+    nameEn: "NOAH'S ARK",
+    nameOrig: 'תֵּבָה / Tevah, Noah\'s Ark',
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'remnant',
+    tags: ['중동', '유물', '자연'],
+    summary: '대홍수에서 노아의 가족과 모든 생물 한 쌍을 구한 뒤 산 위에 닿았다는 거대한 목선.',
+    culture: ['히브리 민속', '메소포타미아 민속'],
+    origin: {
+      firstRecorded: '《창세기》 6~9장(히브리 성서)과 메소포타미아 홍수 서사(《아트라하시스》·《길가메시 서사시》)',
+      culture: '고대 근동의 홍수 설화 (히브리 성서가 메소포타미아 서사를 이어받았다는 견해가 유력)',
+      spread: '유대·기독교·이슬람 전승과 지중해·유럽 세계',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'zeus', type: 'similar_to', confidence: 'uncertain', note: '신의 심판으로 인류를 쓸어버린 대홍수와 생존자 모티프의 유사성' },
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'uncertain', note: '혼돈의 물과 심판을 다루는 고대 근동의 바다·홍수 모티프 공유' }
+    ],
+    relatedIds: ['zeus', 'leviathan'],
+    ready: true,
+    red: {
+      image: 'media/red/noahs-ark.webp',
+      epigraph: '산정의 얼음이 물러난 뒤에야 오래 잠겨 있던 것이 제 모습을 드러냈다.',
+      paragraphs: [
+        '등반대 스마트폰은 눈보라가 걷힌 빙벽 틈에서 시커멓게 탄 듯 굳은 목재의 긴 옆구리를 비췄다. 네모난 칸들이 일정한 간격으로 뚫려 있었고, 칸마다 역청 같은 검은 침전물이 얼어붙어 있었다. 대원이 얼음도끼로 벽을 두드리자 어둠에 잠긴 안쪽에서 수많은 짐승의 숨소리가 일제히 멎는 기척이 전해졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Edward_Hicks,_American_-_Noah%27s_Ark_-_Google_Art_Project.jpg (Public domain)
+      image: 'media/blue/noahs-ark.webp',
+      caption: '에드워드 힉스 〈노아의 방주(Noah\'s Ark)〉(1846), 필라델피아 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '노아의 방주는 히브리 성서 《창세기》에 따라 신이 대홍수로 세상을 심판할 때 의인 노아가 지어 가족과 모든 생물의 암수 한 쌍을 태웠다는 거대한 배이다. 유대교·기독교·이슬람 모두에서 홍수와 구원의 상징으로 전승된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '히브리어 ‘테바(תֵּבָה)’는 배보다 상자·궤에 가까운 말로, 모세가 담겨 떠내려간 갈대 상자에도 쓰인다. 《창세기》 홍수 이야기는 《아트라하시스》와 《길가메시 서사시》 등 더 앞선 메소포타미아 홍수 서사와 구조가 매우 비슷해 이를 이어받았다는 견해가 유력하다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《창세기》는 방주가 고페르 나무로 지어졌고 안팎에 역청을 발랐으며 길이 300규빗, 너비 50규빗, 높이 30규빗에 3층 구조였다고 전한다. 물이 빠진 뒤 방주는 아라랏 산지에 머물렀다고 하며, 이후 터키 동부의 산 일대에서 방주 잔해를 찾았다는 주장이 여러 차례 제기되었으나 학계는 인정하지 않는다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중세 필사본과 에드워드 힉스의 회화 이후 동물을 짝지어 태우는 도상이 굳어졌고, 영화 《노아》와 애니메이션 《노아의 방주》, 실물 크기로 지은 테마파크 방주 등 다양한 방식으로 재현되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 노아의 방주', url: 'https://ko.wikipedia.org/wiki/%EB%85%B8%EC%95%84%EC%9D%98_%EB%B0%A9%EC%A3%BC' },
+        { label: 'Wikipedia — Noah\'s Ark', url: 'https://en.wikipedia.org/wiki/Noah%27s_Ark' }
+      ]
+    }
   }
 ];
 

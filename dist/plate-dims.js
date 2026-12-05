@@ -68,6 +68,10 @@ export const PLATE_DIMS = {
     770,
     473
   ],
+  "media/blue/noahs-ark.webp": [
+    1200,
+    1047
+  ],
   "media/blue/ouroboros.webp": [
     625,
     621
@@ -185,6 +189,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/naga.webp": [
+    960,
+    717
+  ],
+  "media/red/noahs-ark.webp": [
     960,
     717
   ],
@@ -377,6 +385,14 @@ export const PLATE_DIMS = {
     295
   ],
   "media/thumbs/naga-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/noahs-ark-blue.webp": [
+    480,
+    419
+  ],
+  "media/thumbs/noahs-ark-red.webp": [
     480,
     358
   ],
