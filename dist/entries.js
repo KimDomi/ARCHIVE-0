@@ -60,9 +60,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'pandoras-box', type: 'origin', confidence: 'confirmed', note: '인류를 시험하기 위해 봉인 용기를 내려보낸 주체로 동일 서사의 원천을 이룸' },
-      { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 올림포스 신화 계보 및 아이기스 방패 상징을 공유함' }
+      { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 올림포스 신화 계보 및 아이기스 방패 상징을 공유함' },
+      { targetId: 'necklace-of-harmonia', type: 'influenced_by', confidence: 'confirmed', note: '테베 왕가 카드모스와 하르모니아의 신성 혼례 선물로 저주가 얽히며 제우스·올림포스 신계의 파국 서사로 이어짐' }
     ],
-    relatedIds: ['pandoras-box', 'medusa'],
+    relatedIds: ['pandoras-box', 'medusa', 'necklace-of-harmonia'],
     ready: true,
     red: {
       image: 'media/red/zeus.webp',
@@ -261,9 +262,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 야마타노오로치에서 꺼내 아마테라스에게 헌상한 삼종신기 신검의 원천 신격' },
-      { targetId: 'yamata-no-orochi', type: 'influenced_by', confidence: 'confirmed', note: '스사노오가 퇴치한 오로치에서 나온 신검을 누이 아마테라스에게 헌상한 동일 기키(記紀) 신화 계보' }
+      { targetId: 'yamata-no-orochi', type: 'influenced_by', confidence: 'confirmed', note: '스사노오가 퇴치한 오로치에서 나온 신검을 누이 아마테라스에게 헌상한 동일 기키(記紀) 신화 계보' },
+      { targetId: 'yomotsu-hirasaka', type: 'influenced_by', confidence: 'confirmed', note: '《고사기》에서 이자나기가 황천비량사에서 도망쳐 나와 정화 의식을 행할 때 왼쪽 눈에서 아마테라스가 탄생한 직접 계보' }
     ],
-    relatedIds: ['kusanagi', 'yamata-no-orochi'],
+    relatedIds: ['kusanagi', 'yamata-no-orochi', 'yomotsu-hirasaka'],
     ready: true,
     red: {
       image: 'media/red/amaterasu.webp',
@@ -991,9 +993,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'zeus', type: 'derived_from', confidence: 'confirmed', note: '제우스가 인류를 시험하기 위해 내려보낸 봉인 용기라는 직접 서사에서 파생됨' },
-      { targetId: 'wings-of-icarus', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화 문헌군 내 금기와 경계 침범의 비극 서사를 공유함' }
+      { targetId: 'wings-of-icarus', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화 문헌군 내 금기와 경계 침범의 비극 서사를 공유함' },
+      { targetId: 'tamatebako', type: 'similar_to', confidence: 'probable', note: '열지 말라는 금기를 어기고 상자를 연 순간 재앙이나 세월의 저주가 한꺼번에 분출되는 대표적 금기 함 모티프' }
     ],
-    relatedIds: ['zeus', 'wings-of-icarus'],
+    relatedIds: ['zeus', 'wings-of-icarus', 'tamatebako'],
     ready: true,
     red: {
       image: 'media/red/pandoras-box.webp',
@@ -2876,6 +2879,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['avalon'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/excalibur.webp',
       epigraph: '물결 아래로 던져지지 않은 칼날은, 바위와 호수의 금기를 깨고도 손잡이를 내주지 않았다.',
@@ -2945,6 +2949,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['amaterasu', 'yamata-no-orochi'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/kusanagi.webp',
       epigraph: '여덟 갈래 뱀의 꼬리에서 나온 검은, 풀을 베자 바람 방향부터 뒤집어 불길을 되돌렸다.',
@@ -3011,6 +3016,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tower-of-babel.webp',
       epigraph: '구름 닿는 곳까지 쌓아 올리려던 돌탑은 무너진 자리에 흩어진 말소리만 남겼다.',
@@ -3559,9 +3565,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 저승·괴수 계보를 공유함' },
       { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함' },
-      { targetId: 'typhon', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보' }
+      { targetId: 'typhon', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보' },
+      { targetId: 'lake-avernus', type: 'influenced_by', confidence: 'confirmed', note: '베르길리우스 《아에네이스》 제6권에서 아이네이아스가 아베르누스 호수 입구를 거쳐 저승에 내려가 케르베로스를 마주함' }
     ],
-    relatedIds: ['medusa', 'sphinx', 'typhon'],
+    relatedIds: ['medusa', 'sphinx', 'typhon', 'lake-avernus'],
     ready: true,
     red: {
       image: 'media/red/cerberus.webp',
@@ -3901,6 +3908,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/atlantis.webp',
       epigraph: '동심원 운하와 붉은 금속 성벽을 두르던 교만한 섬 도시는, 하룻밤의 지진과 해일 끝에 깊은 물밑으로 가라앉았다.',
@@ -4040,6 +4048,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['jormungandr', 'ymir'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/mjolnir.webp',
       epigraph: '짧은 자루를 쥔 채 번개와 함께 던져진 거대한 망치는, 거인의 두개골을 부순 뒤 어김없이 주인의 손으로 되돌아왔다.',
@@ -4969,6 +4978,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['excalibur', 'fata-morgana'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/avalon.webp',
       epigraph: '안개 너머의 사과 섬에서는 계절이 멈추었고, 캄란에서 상처 입은 왕은 다시 깨어날 날을 기다리며 잠들었다.',
@@ -5102,6 +5112,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/el-dorado.webp',
       epigraph: '수지 기름과 황금 가루로 몸을 덮은 왕은 뗏목을 타고 호수 한가운데로 나아가 보물을 바쳤고, 뭍의 이방인들은 그 빛을 도시라 믿었다.',
@@ -5237,6 +5248,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['anubis'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/canopic-jars.webp',
       epigraph: '자칼과 매, 개코원숭이, 사람의 얼굴로 깎은 네 뚜껑 아래엔 내세 부활을 기다리는 망자의 숨결이 갈무리되었다.',
@@ -5300,9 +5312,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'fafnir', type: 'origin', confidence: 'confirmed', note: '《볼숭그 일족의 사가》에서 로키에게 강탈당한 저주의 반지 안드바라나우트를 차지하려 파프니르가 부친을 살해하고 용으로 변이하는 직접 발단' }
+      { targetId: 'fafnir', type: 'origin', confidence: 'confirmed', note: '《볼숭그 일족의 사가》에서 로키에게 강탈당한 저주의 반지 안드바라나우트를 차지하려 파프니르가 부친을 살해하고 용으로 변이하는 직접 발단' },
+      { targetId: 'tyrfing', type: 'influenced_by', confidence: 'probable', note: '드워프에게 강탈당하자마자 소유자와 가문을 대대로 파멸로 모는 북유럽 사가의 드워프 저주 보물 계보' }
     ],
-    relatedIds: ['fafnir'],
+    relatedIds: ['fafnir', 'tyrfing'],
     ready: true,
     red: {
       image: 'media/red/andvaranaut.webp',
@@ -6219,6 +6232,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/shambhala.webp',
       epigraph: '여덟 겹 설산 너머에 감춰진 원형 성채는 세속의 나침반과 발걸음을 허락하지 않았다.',
@@ -6347,9 +6361,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'fimbulwinter', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 태초의 서리와 안개 세계 니플헤임의 절대 냉기가 라그나로크 직전 대지 전체를 덮는 핌불베트르 혹한 계보와 맞닿음' }
+      { targetId: 'fimbulwinter', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 태초의 서리와 안개 세계 니플헤임의 절대 냉기가 라그나로크 직전 대지 전체를 덮는 핌불베트르 혹한 계보와 맞닿음' },
+      { targetId: 'mimirs-head', type: 'influenced_by', confidence: 'confirmed', note: '《산문 에다》에서 니플헤임과 미미르의 지혜 샘이 우주수 이그드라실의 세 뿌리 아래 나란히 배치된 동일 북유럽 우주관' }
     ],
-    relatedIds: ['fimbulwinter'],
+    relatedIds: ['fimbulwinter', 'mimirs-head'],
     ready: true,
     red: {
       image: 'media/red/niflheim.webp',
@@ -6481,6 +6496,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/nine-cauldrons.webp',
       epigraph: '아홉 고을의 쇠를 녹여 만물의 기이한 형상을 새긴 아홉 솥은, 덕이 스러진 왕조를 버리고 깊은 강물 아래로 잠겼다.',
@@ -6547,6 +6563,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['ammit'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/heart-scarab.webp',
       epigraph: '푸른 돌에 새긴 침묵의 주문은, 저울 앞에서조차 심장이 제 주인을 배반하지 못하도록 입을 틀어막았다.',
@@ -6681,6 +6698,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['tiamat', 'anzu'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tablets-of-destiny.webp',
       epigraph: '쐐기문자가 깊게 패인 점토판이 가슴에 닿은 자는 입을 여는 것만으로 별의 궤도와 신들의 숨결마저 고쳐 썼다.',
@@ -6723,10 +6741,725 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — 대영박물관 《에누마 엘리시》 K.3473 서판', url: 'https://commons.wikimedia.org/wiki/File:Enuma_Elish_K.3473.jpg' }
       ]
     }
+  },
+  {
+    id: 'hand-of-glory',
+    no: 112,
+    nameKo: '핸드 오브 글로리',
+    nameEn: 'HAND OF GLORY',
+    nameOrig: 'Hand of Glory / Main de gloire',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'artifact',
+    tags: ['유럽', '유물', '언데드', '금기'],
+    summary: '교수형당한 살인자의 잘린 왼손을 소금과 초석으로 절여 말린 뒤 시신 지방으로 만든 양초를 꽂아 태우면 집 안의 모든 산 자를 꼼짝 못 하게 마비시킨다는 유럽의 암흑 주술구.',
+    culture: ['중세·근세 서유럽 민속 흑마술 및 《프티 알베르》 마도서 전승'],
+    origin: {
+      firstRecorded: '16세기 브뤼헐·판 데르 헤이던 판화 도상(1565) 및 《프티 알베르》(Le Petit Albert, 1706)',
+      culture: '프랑스어 ‘망 드 글루아르(Main de gloire, 만드라고라의 음운 전와 및 사형수 주술 결합)’에서 유래한 서유럽 민간 흑마술',
+      spread: '영국 요크셔(위트비 박물관 실물 표본)·프랑스·독일 민속 설화 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/hand-of-glory.webp',
+      epigraph: '교수대 아래서 잘려 나와 소금에 절여진 다섯 손가락 끝에 불을 붙이자 문밖의 모든 숨소리가 돌처럼 굳어 갔다.',
+      paragraphs: [
+        '폐쇄된 법원 압수품 보관고 야간 CCTV 화면에 유리 진열함 속 검게 말라붙은 잘린 왼손 모형이 비쳤고, 전원이 내려간 밤 복도 한가운데서 다섯 손가락 끝마다 푸른 심지 불꽃이 저절로 돋아났다. 이상 열감을 감지해 진입한 당직 요원의 바디캠은 열기 없이 얼어붙은 듯 문지방에 선 채 손가락 하나 움직이지 못하는 동료의 뒷모습만 담고 끊겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/hand-of-glory.webp',
+      caption: '다섯 손가락 끝에 불이 붙은 핸드 오브 글로리를 묘사한 1565년 저지대 동판화 〈성 야고보와 마술사 헤르모게네스〉 부분도 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '핸드 오브 글로리(Hand of Glory, 영광의 손)는 교수대에서 처형당한 범죄자의 잘린 손—대개 살인을 저지른 그 손이나 왼손—을 말려 촛대처럼 만든 서유럽 근세 민간 흑마술의 대표적인 금기 주술구다. 다섯 손가락 끝이나 손아귀에 사형수의 지방과 밀랍·참깨 기름으로 빚은 양초를 꽂아 불을 붙이면, 그 불빛이 닿는 집 안의 잠든 사람들을 영원히 깨어나지 못하게 묶어 두고 모든 잠긴 문빗장을 저절로 열어 준다고 믿어졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '민속학자 월터 스콧과 프랜시스 그로즈 등은 이 명칭이 원래의 ‘영광’을 뜻하는 프랑스어 ‘망 드 글루아르(Main de gloire)’에서 왔으며, 이 말이 본래 독일·프랑스의 요초 ‘만드라고라(Mandragora → Mandagloire)’가 음운 변이를 거치면서 사형수 손에 촛불을 꽂는 강도들의 강령 주술과 뒤섞여 굳어졌다고 분석했다. 18세기 마도서 《프티 알베르》는 헝겊에 싸서 핏기를 짠 뒤 롱메이 소금·초석·긴후추와 함께 토기 항아리에 보름 동안 절여 햇볕이나 쑥 불에 바싹 말리는 섬뜩한 제조법을 상세히 적었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '가장 널리 알려진 전승에서 이 불꽃은 평범한 물이나 입김으로는 절대 꺼지지 않으며 오직 ‘우유’를 부어야만 꺼진다고 전해진다. 영국 요크셔의 스피탈 여관 설화에서는 한 거지가 말린 손가락에 불을 붙이자 집 안 모든 손님이 마비됐으나 하녀가 잠들지 않고 몰래 불을 발견해 우유통을 끼얹어 일행을 구했다고 한다. 놀랍게도 실제로 20세기 초 영국 요크셔 캐슬턴의 옛 오두막 벽 속에서 주술용으로 숨겨졌던 미라화 손 한 점이 발견되어 현재 위트비 박물관(Whitby Museum)에 보존 전시되고 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '위트비 박물관의 실물 표본과 《프티 알베르》의 상세한 제조 기록 덕분에 근대 오컬트 문학과 호러 영화의 단골 소재가 됐다. 《해리 포터》 시리즈에서 빛을 사용자에게만 비춰 주는 마법 도구 ‘영광의 손’으로 등장하며, 영화 《위커맨》, 《헬보이》, 게임 《블러드본》·《파스모포비아》 등에서도 강령과 마비의 암흑 유물로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Hand of Glory', url: 'https://en.wikipedia.org/wiki/Hand_of_Glory' },
+        { label: 'Wikimedia Commons — 1565년 핸드 오브 글로리 동판화', url: 'https://commons.wikimedia.org/wiki/File:Main_de_gloire,_detail_of_print_(cropped).jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mimirs-head',
+    no: 113,
+    nameKo: '미미르의 머리',
+    nameEn: 'MIMIR\'S HEAD',
+    nameOrig: 'Mímishǫfuð',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'artifact',
+    tags: ['북유럽', '유물', '신격', '금기'],
+    summary: '에시르·바니르 전쟁의 희생양이 되어 잘린 지혜의 거인 미미르의 머리를 오딘이 약초와 룬 주술로 방부 처리해 두고 비밀과 미래의 예언을 묻곤 했다는 북유럽의 금기 두상.',
+    culture: ['고대 북유럽 《고 에다》 〈무녀의 예언〉·《산문 에다》·《헤임스크링글라》'],
+    origin: {
+      firstRecorded: '《고 에다》 〈무녀의 예언(Völuspá)〉 및 스노리 스투를루손의 《윙글링가 사가》(13세기)',
+      culture: '지혜의 샘을 지키는 존재이자 잘린 머리로 신탁을 내리는 고대 게르만·켈트 계열 참수 두상 신탁 모티프',
+      spread: '아이슬란드·스칸디나비아 에다 및 초기 사가 문헌 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'niflheim', type: 'influenced_by', confidence: 'confirmed', note: '《산문 에다》에서 미미르의 지혜 샘과 빙설계 니플헤임이 우주수 이그드라실의 뿌리 아래 나란히 자리한 동일 북유럽 우주론 계보' }
+    ],
+    relatedIds: ['niflheim'],
+    ready: true,
+    red: {
+      image: 'media/red/mimirs-head.webp',
+      epigraph: '약초와 주술로 썩지 않게 봉인된 잘린 머리는 수백 년이 지나도 마른 입술을 열어 죽음 너머의 비밀만 속삭였다.',
+      paragraphs: [
+        '고대 사료 보존고 저온 수장실의 음향 감시 장치에 사람이 아무도 없는 심야 시간대마다 굵고 메마른 고대어 억양의 속삭임이 포착됐다. 부패 방지 약재 흔적이 남은 고대 방부 처리 두개골 보관함 앞으로 내시경 렌즈를 들이밀자, 유리 덮개 안쪽 온도가 영하로 곤두박질치며 멈춰야 할 치아와 턱뼈 그림자가 천천히 어긋나고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/mimirs-head.webp',
+      caption: '달빛 아래 잘린 미미르의 시신과 머리를 내려다보는 오딘을 그린 19세기 북유럽 판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '미미르의 머리(Mímir\'s Head)는 북유럽 신화에서 지혜와 기억의 수호자 미미르(Mímir)가 참수당한 뒤, 최고신 오딘이 주술과 약초로 썩지 않게 방부 처리해 지니고 다니며 세상 모든 비밀과 미래의 재앙(라그나로크)을 상의하던 살아 말하는 두상(頭像)이다. 신들 가운데서도 가장 기괴한 강령 유물 중 하나로 꼽힌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘미미르’라는 이름은 고대 노르드어에서 ‘기억하는 자’ 또는 ‘숙고하는 자(고대 영어 mimorian, 라틴어 memor와 동계)’에서 유래한 것으로 추정된다. 원래 미미르는 세계수 이그드라실의 서리 거인 쪽 뿌리 아래 솟아나는 ‘미미르의 샘(Mímisbrunnr)’을 지키는 존재로, 오딘조차 이 샘물을 한 모금 마시기 위해 자신의 오른쪽 눈을 뽑아 바쳤을 만큼 지혜의 원천 자체를 상징했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《헤임스크링글라》의 첫 편인 《윙글링가 사가》에 따르면, 에시르 신족과 바니르 신족이 휴전하며 인질을 교환할 때 에시르 측이 보낸 회니르(Hœnir)와 미미르 사이에 비극이 벌어졌다. 회니르는 미미르 없이는 아무 결정도 내리지 못했고, 이를 속임수라 여긴 바니르 신족이 분노해 미미르의 목을 베어 오딘에게 돌려보냈다. 오딘은 그 잘린 머리를 거두어 썩지 않는 약초를 바르고 주문을 불어넣어 생전처럼 말하고 숨겨진 진실을 일러 주게 만들었으며, 종말의 날 라그나로크가 닥칠 때도 오딘은 최후의 전장에 나서기 직전 미미르의 머리를 찾아가 마지막 조언을 구한다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘잘린 상태로 주술적으로 보존되어 주인공에게 신화의 비밀을 들려주는 기괴한 조언자’라는 원형 자체가 강렬해 현대 미디어에서도 거의 변형 없이 차용된다. 대표적으로 게임 《갓 오브 워(2018)》·《갓 오브 워 라그나로크》에서는 주인공 크레토스의 허리춤에 매달린 살아 있는 미미르의 머리가 북유럽 세계관 해설의 중심축을 맡고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mímir', url: 'https://en.wikipedia.org/wiki/M%C3%ADmir' },
+        { label: '위키백과 — 미미르', url: 'https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%AF%B4%EB%A5%B4' },
+        { label: 'Wikisource — The Prose Edda (Gylfaginning)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning' },
+        { label: 'Wikimedia Commons — 오딘과 미미르 판화', url: 'https://commons.wikimedia.org/wiki/File:Oden_vid_Mims_lik.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tamatebako',
+    no: 114,
+    nameKo: '타마테바코',
+    nameEn: 'TAMATEBAKO',
+    nameOrig: '玉手箱 (Tamatebako)',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'artifact',
+    tags: ['일본', '유물', '수생', '금기'],
+    summary: '절대 열지 말라는 용궁 여인의 금기를 어기고 뚜껑을 여는 순간 하얀 연기가 뿜어져 나와 산 자의 잃어버린 수백 년 세월을 한순간에 되돌려 노쇠·즉사시킨다는 일본의 금기 옥갑.',
+    culture: ['고대 일본 《단고국풍토기》 일문·《일본서기》·《만엽집》 및 오토기조시 민담'],
+    origin: {
+      firstRecorded: '《단고국풍토기》 일문(8세기)·《일본서기》 유랴쿠 천황 22년조(720) ‘미즈노에노 우라시마코’ 기록',
+      culture: '신선계(용궁·도코요)에서 흐르는 비정상적 시간과 현세 시간의 낙차를 옻칠 상자에 가둔 일본 고대 타계 방문 설화',
+      spread: '일본 교토부 단고 반도·나가노현 등 일본 열도 전역 민담과 가부키·무용',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'pandoras-box', type: 'similar_to', confidence: 'probable', note: '절대 열지 말라는 금기를 어기고 상자를 열자마자 재앙이나 세월의 저주가 한꺼번에 분출되는 대표적 금기 함 모티프' }
+    ],
+    relatedIds: ['pandoras-box'],
+    ready: true,
+    red: {
+      image: 'media/red/tamatebako.webp',
+      epigraph: '어두운 바다에서 건져 올린 옻칠 상자의 끈을 풀자 고여 있던 세월의 연기가 한꺼번에 뿜어져 나왔다.',
+      paragraphs: [
+        '해저 유물 인양선의 선상 작업대 고정 카메라가 조개와 따개비에 덮여 있던 작은 나전 옻칠 상자의 뚜껑이 작업 도중 미세하게 어긋나는 순간을 기록했다. 틈새로 정체 모를 차가운 흰 김이 피어오르자마자 상자를 쥐고 있던 다이버의 장갑 위 손목 피부가 화면 안에서 수초 만에 마른 종잇장처럼 쭈그러들며 색이 바랬다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/tamatebako.webp',
+      caption: '거북 등 위에서 왼손에 타마테바코를 안고 현세로 돌아오는 우라시마 타로를 그린 오가타 겟코 목판화(1887, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '타마테바코(玉手箱, 옥갑)는 일본에서 가장 유명한 전래 설화 ‘우라시마 타로(浦島太郎)’의 핵심 유물로, 바다 너머 신선의 세계 용궁(도코요)에서 돌아오려는 어부에게 용왕의 딸 오토히메(또는 카메히메)가 이별 선물로 건네주며 “무슨 일이 있어도 절대 뚜껑을 열지 말라”고 경고한 옻칠 보석 상자다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '한자 표기 ‘玉手箱(옥수상)’은 귀한 옥으로 꾸민 손상자라는 뜻이지만, 본래 ‘타마(たま)’는 보석뿐 아니라 인간의 ‘영혼·넋·수명(혼백 魂)’을 가리키는 고어와 음이 통한다. 즉 상자 안에 갇혀 있던 것은 보물이 아니라 용궁에 머무르는 동안 늙지 않고 유예되어 있던 우라시마 타로의 ‘세월과 넋’ 그 자체였음을 암시하는 중의적 유물이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사흘 동안 용궁에서 지낸 줄 알았던 우라시마가 상자를 안고 고향에 돌아와 보니 이미 수백 년이 흘러 아는 얼굴도 집터도 사라진 뒤였다. 《단고국풍토기》에 따르면 그는 넋이 나가 상자를 열지 말라는 약속을 잊고 뚜껑을 열어 버렸고, 그 안에서 보랏빛(또는 흰) 구름·연기가 하늘로 치솟으며 우라시마의 젊음이 단번에 증발해 백발 노인이 되어 죽고 만다(근세 오토기조시 판본에서는 한 마리 학으로 변해 날아가기도 한다). 고대 문헌에서는 ‘신선계에서 얻은 넋이 흩어져 불사의 기회를 영영 잃는 비극’으로, 민담에서는 ‘금기를 어긴 호기심의 혹독한 대가’로 전승된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '현대에 들어 ‘겉보기엔 호화로운 선물이지만 열어 보는 순간 돌이킬 수 없는 파국과 노화가 닥치는 함정 상자’의 대명사로 쓰인다. 일본 만화 《원피스》의 어인섬 에피소드에서는 열면 대폭발을 일으키는 폭탄 상자 ‘타마테바코’로 직접 오마주됐으며, 《동방프로젝트》·《오오카미》 등 수많은 판타지 작품에 시간 조작·노화 저주 유물로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Urashima Tarō', url: 'https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D' },
+        { label: '위키백과 — 우라시마 타로', url: 'https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EC%8B%9C%EB%A7%88_%ED%83%80%EB%A1%9C' },
+        { label: 'Wikimedia Commons — 오가타 겟코 〈우라시마〉(1887)', url: 'https://commons.wikimedia.org/wiki/File:Gishi47zu-vol2-009-Gekko-zuihitsu-Mizunoe-no-Urashima.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'muramasa',
+    no: 115,
+    nameKo: '요도 무라마사',
+    nameEn: 'MURAMASA',
+    nameOrig: '妖刀 村正 (Yōtō Muramasa)',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'artifact',
+    tags: ['일본', '유물', '괴담', '금기'],
+    summary: '칼집에서 뽑으면 피를 보기 전에는 집어넣을 수 없으며 소유자의 정신을 잠식해 학살이나 자결을 부른다는 에도 시대 이래 일본 최고의 저주받은 요도.',
+    culture: ['센고쿠~에도 시대 일본 도검 전승 및 가부키·강담 괴담'],
+    origin: {
+      firstRecorded: '무로마치 시대 말기 이세국 쿠와나의 도공 센고 무라마사(千子村正) 작 도검 및 도쿠가와 이에야스 가문 기피 기록(16~17세기)',
+      culture: '기이한 예리함 탓에 도쿠가와 집안 인물들이 잇달아 부상·사망한 실화에서 피를 갈망하는 요도(妖刀) 괴담으로 비대해짐',
+      spread: '에도·메이지 시대 강담·가부키(〈카고츠루베 사토노 에이자메〉 등) 및 일본 대중문화 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/muramasa.webp',
+      epigraph: '쇠를 버린 자리마다 유난히 검붉은 광택이 맴돌던 칼날은 주인의 손목을 타고 먼저 피의 맛을 기억했다.',
+      paragraphs: [
+        '유물 보존실 진열장을 비추던 고정 광학 CCTV 속에서 진열 거치대 위 구부러진 외날 장검 한 자루의 칼날 끝 미세 진동과 함께 아크릴 내부 습도가 급락했다. 유리문 잠금 기록이 전혀 없었는데도 야간 순찰 직원의 손전등 불빛이 닿자 칼집 바깥 바닥에 주저앉은 관리인이 자신의 손등을 베어 붉은 방울을 떨어뜨리고서야 멍한 시선을 거뒀다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/muramasa.webp',
+      caption: '에도 시대 이래 저주의 칼로 전승된 이세국 도공 무라마사 서명 일본도 실물 표본 (도쿄국립박물관 소장, CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '요도 무라마사(妖刀 村正)는 무로마치 시대 말기 이세국 쿠와나에서 활동한 도공 센고 무라마사와 그 일파가 벼려 낸 일본도 가운데, 특히 주인에게 불행을 가져오고 피를 부른다고 전해지는 저주받은 검들을 통칭한다. 명검의 대명사인 마사무네(正宗)와 대척점에 서서 ‘살기를 품고 스스로 피를 요구하는 마검’의 원형이 되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '실존 도공 무라마사가 만든 칼은 본래 실전성과 절삭력이 대단히 뛰어난 수작으로 미카와 무사들 사이에서 인기가 높았다. 그러나 하필 도쿠가와 가문과의 기이한 악연이 전설의 도화선이 됐다. 도쿠가와 이에야스의 조부 마쓰다이라 기요야스가 가신 손에 베여 죽을 때도, 부친 히로타다가 습격당할 때도, 이에야스 본인이 어린 시절 칼날에 손을 베일 때도, 심지어 장남 노부야스가 할복할 때 개착도로 쓰인 칼까지 모두 ‘무라마사’였다고 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '에도 시대에 들어서자 무라마사 소지가 곧 막부에 대한 반역·흉조로 여겨져 전국 무가에서 칼의 명문(銘文)을 갈아 내고 ‘마사무네’나 다른 이름으로 위조해 숨기기까지 했다. 이 정치적 금기에 강담과 가부키가 결합하면서 “무라마사는 칼집에서 뽑으면 피를 묻히지 않고는 다시 꽂을 수 없다”, “손에 쥔 자를 피의 광기에 휩싸이게 해 무고한 사람까지 베게 만든다”는 요도 괴담이 완성됐다. 훗날 사이고 다카모리나 막부 타도파 무사들은 역설적으로 그 ‘도쿠가와를 베는 칼’이라는 전설 때문에 무라마사를 일부러 차고 다니기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘피에 굶주려 소유자의 이성을 갉아먹는 저주받은 동양 마검’이라는 스테레오타입을 사실상 혼자 정립했다. 《위저드리》·《파이널 판타지》 시리즈 이래 거의 모든 동서양 RPG에서 저주 무기의 최고 티어 이름으로 등장하며, 《귀멸의 칼날》·《페이트》·《블리치》·《은혼》 등 일본 서브컬처에서도 단골 소재로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Muramasa', url: 'https://en.wikipedia.org/wiki/Muramasa' },
+        { label: '위키백과 — 무라마사', url: 'https://ko.wikipedia.org/wiki/%EB%AC%B4%EB%9D%BC%EB%A7%88%EC%82%AC' },
+        { label: 'Wikimedia Commons — 무라마사 도검 실물 사진', url: 'https://commons.wikimedia.org/wiki/File:Katana_Muramasa.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'tyrfing',
+    no: 116,
+    nameKo: '티르빙',
+    nameEn: 'TYRFING',
+    nameOrig: 'Tyrfingr',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'artifact',
+    tags: ['북유럽', '유물', '언데드', '금기'],
+    summary: '돌이나 철을 두부처럼 베며 백전백승을 안기지만 한 번 칼집을 벗어나면 반드시 사람 목숨을 앗아야 들어가고 세 가지 끔찍한 저주를 부른다는 북유럽 사가의 마검.',
+    culture: ['고대 북유럽 포르날다르쇠구르 《헤르보르와 헤이드레크 사가》 및 《고 에다》'],
+    origin: {
+      firstRecorded: '아이슬란드 《헤르보르와 헤이드레크 사가(Hervarar saga ok Heiðreks)》(13세기) 및 《고 에다》 〈헤르보르의 노래〉',
+      culture: '지하 대장장이 드워프(드발린·두린)에게 강제로 벼려 내게 해 저주가 깃든 북유럽 사가 특유의 파멸 서사',
+      spread: '아이슬란드·스칸디나비아 전설 사가 및 19세기 북유럽 낭만주의 문학',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'andvaranaut', type: 'influenced_by', confidence: 'probable', note: '드워프에게 강탈당하자마자 소유자와 가문을 대대로 파멸로 모는 북유럽 사가의 드워프 저주 보물 계보' }
+    ],
+    relatedIds: ['andvaranaut'],
+    ready: true,
+    red: {
+      image: 'media/red/tyrfing.webp',
+      epigraph: '녹슬지 않는 황금 자루 검이 땅속 돌무덤에서 끌려 나온 뒤엔 산 자의 숨이 끊길 때까지 쇳소리가 멎지 않았다.',
+      paragraphs: [
+        '고고학 발굴 현장의 고분 석실 안을 비추던 야간 적외선 트레일캠이 무덤 돌판 틈으로 뻗어 나온 굵은 녹빛 검신 자루를 포착했다. 발굴 대원 한 명이 보호 장갑 위로 자루를 잡자마자 카메라 마이크에 쇠가 돌을 찢는 굉음이 걸렸고, 곧 무전기가 끊긴 암전 화면 바깥에서 비명과 함께 젖은 칼날이 칼집으로 미끄러져 들어가는 소리만 녹음됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/tyrfing.webp',
+      caption: '드워프 두린과 드발린을 협박해 마검 티르빙을 강탈하는 스바프를라메 왕을 묘사한 1906년 북유럽 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '티르빙(Tyrfing)은 북유럽의 전설 사가 《헤르보르와 헤이드레크 사가》 중심에 놓인 저주받은 마검이다. 절대 녹슬지 않고 불꽃처럼 빛나며 돌과 강철마저 꿰뚫어 소유자에게 무적의 무력을 부여하지만, 그 대가로 세대를 넘어 주인과 일족 전체를 비참한 배신과 죽음으로 몰고 간다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '가르다리키(옛 루스)의 왕 스바프를라메가 사냥 도중 큰 바위 옆에서 드워프 형제 드발린과 두린을 사로잡아, 자기 그림자처럼 빛나고 절대 부러지지 않는 검을 만들라고 강박해 목숨을 걸고 벼려 낸 검이다. 드워프들은 완벽한 검을 건네주면서 원한을 품고 저주를 걸었다. “이 검은 칼집에서 뽑힐 때마다 반드시 누군가의 죽음을 불러올 것이며, 이로써 세 가지 가장 끔찍한 악행(니딩스베르크)이 저질러질 것이고, 너 자신의 목숨까지 앗아가리라.”'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '첫 주인 스바프를라메는 광전사 아른그림과의 결투에서 자기 칼 티르빙에 찔려 죽으면서 첫 번째 저주가 실행됐다. 검은 아른그림의 아들 앙간튀르와 함께 삼쇠 섬의 저주받은 무덤에 묻혔으나, 무덤 밖에서 유령이 된 아버지를 꺾고 검을 꺼내 든 여전사 딸 **헤르보르(Hervör)**에게 넘어가면서 일족의 파멸이 이어졌다. 헤르보르의 아들 헤이드레크는 실수로 형제를 죽이고 장인을 베었으며 마침내 노예들의 손에 티르빙으로 살해됨으로써 ‘세 가지 큰 악행’을 모두 채우고 만다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《반지의 제왕》의 톨킨이 ‘헤르보르의 노래’와 티르빙 저주 서사에 직접 영향을 받았으며, 게임 《파이어 엠블렘 성전의 계보》의 성검 티르빙, 《파이널 판타지》·《던전 앤 드래곤》 계통 판타지 등에서 가장 유서 깊은 북유럽 저주 검의 대명사로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tyrfing', url: 'https://en.wikipedia.org/wiki/Tyrfing' },
+        { label: '위키백과 — 티르빙', url: 'https://ko.wikipedia.org/wiki/%ED%8B%B0%EB%A5%B4%EB%B9%99' },
+        { label: 'Wikimedia Commons — 티르빙을 얻는 스바프를라메 왕 삽화(1906)', url: 'https://commons.wikimedia.org/wiki/File:King_Svafrlame_Secures_the_Sword_Tyrfing.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'necklace-of-harmonia',
+    no: 117,
+    nameKo: '하르모니아의 목걸이',
+    nameEn: 'NECKLACE OF HARMONIA',
+    nameOrig: 'Ὅρμος Ἁρμονίας',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'artifact',
+    tags: ['그리스', '유물', '신격', '금기'],
+    summary: '대장장이 신 헤파이스토스가 아프로디테의 불륜에 복수하려 저주를 담아 빚어내어, 손에 넣는 여인과 왕가마다 배신과 살육을 불렀다는 그리스 신화의 치명적 황금 목걸이.',
+    culture: ['고대 그리스 《비블리오테카》·아이스킬로스·에우리피데스·스타티우스 《테바이스》'],
+    origin: {
+      firstRecorded: '고대 그리스 서사시권 《테바이스》 파편, 《비블리오테카》 제3권, 파우사니아스 《그리스 기행》',
+      culture: '테베 건국신 카드모스 왕가의 몰락과 에리필레의 배신을 설명하는 고대 그리스 신화 저주 유물 서사',
+      spread: '고전 그리스 비극(아이스킬로스·소포클레스·에우리피데스) 및 로마 서사시',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'zeus', type: 'influenced_by', confidence: 'confirmed', note: '테베 왕가 카드모스와 하르모니아의 신성 혼례 선물로 저주가 얽히며 제우스·올림포스 신계의 파국 서사로 이어짐' }
+    ],
+    relatedIds: ['zeus'],
+    ready: true,
+    red: {
+      image: 'media/red/necklace-of-harmonia.webp',
+      epigraph: '신부 목에 걸리던 황금 두 줄 매듭은 가문이 대를 이어 피를 부른 뒤에야 다른 손으로 뜯겨 나갔다.',
+      paragraphs: [
+        '고미술 경매사 금고 내부를 비추는 저조도 보안 카메라 프레임 한가운데, 발굴 직후 도굴품 상자에서 꺼낸 두 마리 뱀 꼬리가 맞물린 고대 황금 목걸이가 금속 받침대에 걸려 있었다. 진위 감정을 위해 목걸이 잠금쇠에 손을 대던 감정사 두 명이 1분도 채 되지 않아 서로의 목을 향해 감정용 확대경 칼날을 치켜드는 장면이 고스란히 기록됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/necklace-of-harmonia.webp',
+      caption: '에리필레에게 저주받은 하르모니아의 목걸이를 뇌물로 건네는 폴리네이케스를 묘사한 기원전 5세기 아티카 적색화 도기 (루브르 박물관 G442, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '하르모니아의 목걸이(Necklace of Harmonia)는 고대 그리스 신화에서 올림포스의 대장장이 신 헤파이스토스가 직접 빚어 만든 황금 장신구로, 착용자에게 영원한 아름다움과 젊음을 주지만 동시에 그 물건을 탐하거나 지닌 모든 인물과 왕가에 끔찍한 불행과 배신·살육을 안기는 그리스 신화 최고(最古)의 저주 유물이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '그리스 신화의 영웅 카드모스가 아레스와 아프로디테의 불륜으로 태어난 딸 **하르모니아(Harmonia)**와 결혼할 때, 올림포스의 신들이 축복 속에 테베의 혼례식에 참석했다. 그러나 아내 아프로디테가 전쟁의 신 아레스와의 사이에서 딸을 낳은 사실에 분노한 대장장이 신 **헤파이스토스**는 치밀한 복수를 품고 겉보기엔 찬란하지만 죽음과 파멸의 마법이 스민 황금 목걸이(두 마리 뱀이 맞물린 고리 또는 보석 목걸이)를 혼례 선물로 바쳤다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '하르모니아의 목걸이가 거친 자리마다 피가 흘렀다. 카드모스와 하르모니아 자신도 말년에 뱀으로 변하는 기구한 운명을 맞았고, 그 후손 오이디푸스 왕가의 내전 당시 폴리네이케스는 이 목걸이를 예언자 암피아라오스의 아내 **에리필레**에게 뇌물로 바쳐 남편을 죽음의 테베 원정으로 내몰게 만들었다. 훗날 아버지의 복수를 맹세한 아들 알크마이온이 어머니 에리필레를 직접 죽여 목걸이를 회수했으나, 그 역시 복수의 여신 에리니에스에게 쫓기다 아내의 형제들에게 살해당했다. 결국 마지막 소유자가 델포이(또는 아테나 프로나이아) 신전에 목걸이를 봉납하여 저주의 고리를 봉인했으나, 훗날 포키스 약탈자들이 신전에서 이를 훔쳐 가면서 다시 끔찍한 비극이 반복됐다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘탐욕을 부채질해 가족끼리 죽이게 만드는 완벽한 저주의 장신구’라는 점에서 J.R.R. 톨킨의 《실마릴리온》 ‘나우글라미르(요정과 난쟁이의 파멸을 부른 목걸이)’와 《반지의 제왕》 절대반지 서사의 고대 그리스적 선행 모델 중 하나로 꼽히며, 신화학·고전 RPG에서 치명적 아티팩트 소재로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Necklace of Harmonia', url: 'https://en.wikipedia.org/wiki/Necklace_of_Harmonia' },
+        { label: 'Wikimedia Commons — 루브르 박물관 하르모니아 목걸이 도기 G442', url: 'https://commons.wikimedia.org/wiki/File:Polynices_Eriphyle_Louvre_G442.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mandrake',
+    no: 118,
+    nameKo: '만드레이크',
+    nameEn: 'MANDRAKE',
+    nameOrig: 'Mandragora',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'artifact',
+    tags: ['유럽', '유물', '자연', '금기'],
+    summary: '두 갈래 뿌리가 헐벗은 사람 다리처럼 뻗어 있고, 땅속에서 뽑아 올리는 순간 사람 목청처럼 끔찍한 비명을 질러 듣는 자를 즉사시키거나 미치게 만든다는 유럽의 요초.',
+    culture: ['고대 지중해 요세푸스·플리니우스 기록 및 중세~근세 유럽 약초서(《오르투스 사니타티스》) 민속'],
+    origin: {
+      firstRecorded: '유대 역사가 요세푸스 《유대 전쟁사》(1세기)·플리니우스 《박물지》 제25권 및 중세 약초서(15세기)',
+      culture: '실제 트로판 알칼로이드 성분을 지닌 가지과 마취·환각 식물의 인체형 뿌리에 개를 동원한 주술 채취 금기가 결합함',
+      spread: '지중해 전역·독일(알라우네 Alraune)·프랑스(망드글루아르)·영국 중세 민속',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mandrake.webp',
+      epigraph: '사람 허벅지처럼 갈라진 뿌리 덩이가 흙을 벗어나자마자 공기 중으로 고막을 찢는 날카로운 비명이 번졌다.',
+      paragraphs: [
+        '폐기된 식물 검역 온실의 야간 모션 감시 카메라에 흙 화분 속에서 사람 무릎처럼 뒤틀린 갈색 뿌리 줄기 윗부분이 붉게 맥동하며 흙을 밀어 올리는 장면이 찍혔다. 뿌리 껍질이 절반쯤 노출된 찰나, 음향 채널 수치가 백색 소음으로 포화되며 유리창 전체가 안쪽 진동에 금이 가고 녹화 장치의 클럭마저 정지해 버렸다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/mandrake.webp',
+      caption: '뿌리가 헐벗은 남성의 형상을 한 만드라고라(알라우네)를 그린 1491년 중세 라틴·독일 약초서 《오르투스 사니타티스》 목판화 (Wellcome Collection, CC BY 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '만드레이크(Mandrake, 학명 Mandragora)는 고대 지중해와 중세 유럽에서 수면·마취·최음·강령 주술에 쓰이던 가지과 식물로, 두 가닥으로 갈라진 굵은 뿌리가 영락없는 사람의 엉덩이와 두 다리를 닮아 ‘반인(半人) 식물’로 두려워했다. 중세 민속에서는 교수형당한 사형수의 정액이나 피가 떨어진 자리에서 자라난다는 기괴한 기원설까지 결합했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘만드라고라스(μανδραγόρας)’에서 유래했으며, 독일권에서는 예언·비밀을 뜻하는 ‘알라우네(Alraune)’라 불렀다. 실제로 만드레이크 뿌리에는 아트로핀·스코폴라민 같은 강력한 트로판 알칼로이드가 포함되어 있어, 고대에는 외과 수술용 마취제로 쓰였으나 용량을 조금만 넘겨도 극심한 섬망과 환각, 호흡 정지를 일으켜 예로부터 마녀와 마술사들의 치명적 독초로 취급됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '1세기 역사가 플라비우스 요세푸스의 《유대 전쟁사》부터 중세 약초서까지 일관되게 전하는 채취 금기가 있다. 만드레이크를 맨손으로 뽑으면 뿌리가 끔찍한 인간 비명을 내질러 그 소리를 들은 자는 그 자리에서 즉사하거나 평생 미쳐 버린다. 이 때문에 채취자는 밤중에 귓구멍을 밀랍으로 꽉 틀어막고, 칼끝으로 뿌리 주변 흙에 원을 세 번 그은 뒤 뿌리 목을 굶주린 검은 개의 꼬리(또는 목줄)에 묶고 멀찍이 고깃덩이를 던져 개가 대신 뿌리를 뽑고 비명을 들어 죽도록 방치했다는 섬뜩한 전승이 내려온다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오늘날 ‘사람처럼 비명을 지르는 뽑기 금기 식물’이라는 모티프는 대중문화의 상징이 됐다. 영화·소설 《해리 포터와 비밀의 방》에서 귀마개 없이 울음소리를 들으면 기절·사망하는 약초학 수업 생물로 그려졌고, 영화 《판의 미로》, 《베르세르크》, 각종 판타지 RPG의 희귀 연금술·저주 재료로 빼놓지 않고 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mandrake', url: 'https://en.wikipedia.org/wiki/Mandrake' },
+        { label: '위키백과 — 맨드레이크', url: 'https://ko.wikipedia.org/wiki/%EB%A7%A8%EB%93%9C%EB%A0%88%EC%9D%B4%ED%81%AC' },
+        { label: 'Wikisource — Natural History (Pliny)', url: 'https://en.wikisource.org/wiki/Natural_History_(Pliny)' },
+        { label: 'Wikimedia Commons — 《오르투스 사니타티스》 만드레이크 목판(1491)', url: 'https://commons.wikimedia.org/wiki/File:Hortus_sanitatis_Wellcome_M0017913.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'yomotsu-hirasaka',
+    no: 119,
+    nameKo: '요모쓰히라사카',
+    nameEn: 'YOMOTSU-HIRASAKA',
+    nameOrig: '黄泉比良坂 (Yomotsu-hirasaka)',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'remnant',
+    tags: ['일본', '언데드', '신격', '금기'],
+    summary: '부패한 여신 이자나미를 피해 도망친 이자나기가 천 명이 겨우 밀 거대한 바위로 입구를 틀어막으며 이승과 죽음의 나라 황천을 영구히 단절시킨 기괴한 경계 비탈길.',
+    culture: ['고대 일본 《고사기》 상권(712) 황천국 방문 신화 및 이즈모(시마네현) 전승'],
+    origin: {
+      firstRecorded: '일본 최고(最古) 역사서 《고사기(古事記)》(712년) 상권 이자나기·이자나미 황천국 단절 조항',
+      culture: '산 자가 죽은 자의 썩은 모습을 엿보는 ‘금기 위반(보는 것의 금기)’과 사자(死者) 세계의 경계 바위 신앙',
+      spread: '시마네현 마쓰에시 히가시이즈모 일대 전설지 및 일본 민속 저승관 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'amaterasu', type: 'influenced_by', confidence: 'confirmed', note: '《고사기》에서 이자나기가 황천비량사에서 도망쳐 나와 정화 의식을 행할 때 왼쪽 눈에서 아마테라스가 탄생한 직접 신화 계보' }
+    ],
+    relatedIds: ['amaterasu'],
+    ready: true,
+    red: {
+      image: 'media/red/yomotsu-hirasaka.webp',
+      epigraph: '이끼 낀 거대한 바위 뒤편 비탈길 끝자락에선 매일 천 명의 숨을 거두겠다는 썩어 가는 여자의 목소리가 아직도 멈추지 않았다.',
+      paragraphs: [
+        '출입이 통제된 산간 옛 터널 붕괴 구간의 거대한 낙석 앞을 비추던 무인 지진 감시 카메라가 사방이 멎은 밤, 바위 틈새에서 짙은 부패 가스가 새어 나오는 장면을 잡았다. 바위 반대편을 수색하려 밀어 넣은 원격 음향 센서가 닿는 찰나, 바위 자체를 울리며 긁히는 듯한 수많은 손톱 소리와 쉰 목소리의 저주 같은 파형만 연속으로 찍히고 신호가 끊겼다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '《고사기》 문헌 기록과 현대 지명 표지석은 전해지나, 황천비량사 경계 비탈길과 천인소반석 장면을 직접 묘사한 검증된 근대 이전 회화·판화 도판이 위키미디어 공용에 부재함.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '요모쓰히라사카(黄泉比良坂, 황천비량사)는 일본 신화 《고사기》에서 산 자의 땅 아시하라노나카쓰쿠니(현세)와 죽은 자의 땅 요미노쿠니(황천국)를 가르는 유일한 접경 비탈길이다. 창세신 이자나기가 죽은 아내 이자나미를 되찾으려 내려갔다가 경악해 도망친 뒤 거대한 바위로 막아 버린 죽음의 관문이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘요모쓰(황천의)’와 ‘히라사카(완만한 비탈, 혹은 경계의 비탈)’가 합쳐진 이름으로, 고대 일본에서 산골짜기 어두운 동굴이나 횡혈식 돌방무덤의 어두운 석실로 들어가는 비탈진 통로를 신화적으로 거대화한 지형으로 해석된다. 《고사기》는 그 지점이 오늘날의 이즈모국 이후야자카(시마네현 마쓰에시)에 해당한다고 명시적으로 적고 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '이자나기가 죽은 이자나미를 데리러 어두운 황천 궁전까지 갔을 때, 여신은 “이미 황천의 음식을 먹었으니 돌아가려면 허락을 구해야 한다. 그사이 절대 내 모습을 들여다보지 말라”고 경고했다. 기다리다 못한 이자나기가 머리빗의 큰 살 하나를 부러뜨려 불을 붙이자, 구더기가 들끓고 몸 곳곳에 여덟 뇌신(야쿠사노이카즈치)이 꿈틀거리며 썩어 가는 여신의 시신이 드러났다. 수치와 분노에 미친 이자나미가 요모쓰시코메(황천의 추녀)와 죽음의 군단을 보내 쫓자, 이자나기는 포도와 복숭아 세 알을 던져 쫓아낸 뒤 이승 경계인 요모쓰히라사카 입구를 천 명이 겨우 당길 큰 바위 **치비키노이와(千引岩)**로 틀어막았다. 바위 양쪽에 선 두 신이 “네가 날마다 천 명의 백성을 목 졸라 죽이겠다면 나는 하루에 천오백 개의 산실을 세우겠다”고 선언하며 생사의 영원한 균형이 정해졌다는 섬뜩한 결말이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘뒤돌아보지 말라는 금기(오르페우스 모티프와의 세계적 병행)’와 ‘바위 하나로 차단된 썩은 저승 통로’라는 이미지가 일본 호러 장르의 원형을 이뤘다. 일본 괴담·오컬트 만화와 게임 《여신전생》·《사이렌》·《영(ZERO)》·《인왕》 등에서 죽은 자와 마주치는 금기 터널과 봉인 바위로 거듭 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Yomi', url: 'https://en.wikipedia.org/wiki/Yomi' },
+        { label: '위키백과 — 요미', url: 'https://ko.wikipedia.org/wiki/%EC%9A%94%EB%AF%B8' },
+        { label: 'Wikisource — Kojiki', url: 'https://en.wikisource.org/wiki/Kojiki' }
+      ]
+    }
+  },
+  {
+    id: 'cave-of-trophonius',
+    no: 120,
+    nameKo: '트로포니오스의 동굴',
+    nameEn: 'CAVE OF TROPHONIUS',
+    nameOrig: 'Ἄντρον Τροφωνίου',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'remnant',
+    tags: ['그리스', '유물', '신격', '금기'],
+    summary: '고대 그리스인들이 신탁을 구하러 거꾸로 기어 들어갔다 나오면, 며칠 동안 넋이 나가 공포에 질린 채 평생 다시는 웃지 못하게 된다는 보이오티아 레바데이아의 지하 신탁 굴.',
+    culture: ['고대 그리스 파우사니아스 《그리스 기행》 제9권 및 플루타르코스·아리스토파네스 문헌'],
+    origin: {
+      firstRecorded: '아리스토파네스 《구름》(BC 423) 언급 및 파우사니아스 《그리스 기행》 제9권 제39장 실제 체험 기록(2세기)',
+      culture: '실제 고대 레바데이아에서 거행된 지하 하강(카타바시스)·감각 차단 및 생매장 체험형 신탁 의례',
+      spread: '고전 그리스 전역 및 근대 유럽 문학·심리학 사조',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/cave-of-trophonius.webp',
+      epigraph: '지하 좁은 돌구멍 속 보이지 않는 물살에 발목이 잡혀 끌려갔다 나온 자들은 그날 이후 평생 입꼬리를 올리지 못했다.',
+      paragraphs: [
+        '석회암 협곡 유적지의 좁은 수직 석조 갱도 아래로 내려보낸 내시경 탐사 로봇 카메라가 지름 수십 센티미터 남짓한 어두운 암반 틈새 앞에서 거친 흡입 기류에 빨려 들듯 흔들렸다. 렌즈 앞에 고인 물웅덩이 끝에서 사람의 양발이 들어갈 만한 검은 구멍이 열린 찰나, 동굴 바깥 대원 한 명이 극심한 공황 발작처럼 초점을 잃고 굳어 버린 모습만 구조 카메라에 남았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/cave-of-trophonius.webp',
+      caption: '보이오티아 레바데이아의 암벽 아래 입구를 벌린 고대 ‘트로포니오스의 신탁 동굴’을 그린 제임스 스킨의 1838~1845년 수채화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '트로포니오스의 동굴(Cave of Trophonius)은 고대 그리스 보이오티아의 레바데이아(오늘날 리바디아)에 실재했던 기괴한 지하 신탁소다. 아폴론 신전의 델포이 무녀처럼 사제가 대신 신탁을 읊어 주는 것이 아니라, 질문자가 직접 땅속 좁은 구멍으로 거꾸로 빨려 들어가 끔찍한 지하 환영을 보고 기어 나오는 실체험 공포 의식으로 악명 높았다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '신화의 건축가 트로포니오스가 왕의 보물창고를 털다 동료의 목을 베고 달아난 뒤 땅이 갈라지며 산 채로 삼켜진 자리에서 신탁이 시작됐다고 전해진다. 2세기 여행가 파우사니아스는 자신이 직접 이곳에 내려가 본 경험을 《그리스 기행》 제9권에 소상히 기록했을 만큼, 단순 전설이 아닌 실제 고대 그리스 종교 의례로 기능했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신탁을 받으려는 이는 며칠 동안 찬 강물에 몸을 씻고 망각의 샘(‘레테’)과 기억의 샘(‘므네모시네’) 물을 연달아 마신 뒤 밤중에 사다리 두 개를 딛고 좁은 지하 구덩이로 내려가야 했다. 바닥 구멍에 두 발을 집어넣으면 순식간에 마치 세찬 급류 소용돌이에 휘말리듯 무릎과 온몸이 보이지 않는 지하 틈새로 빨려 들어갔다. 어둠 속에서 어떤 자는 소리를 듣고 어떤 자는 소름 끼치는 환영을 본 뒤 다시 발부터 거꾸로 밀려 나왔는데, 제정신을 완전히 잃어 사제들이 ‘기억의 의자’에 앉히고 무엇을 보았는지 받아 적을 정도였다. 이 때문에 고대 그리스에선 전혀 웃지 않는 우울하고 창백한 사람을 보면 “트로포니오스의 동굴에 갔다 왔나 보다”라는 속담이 돌았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘좁은 지하 구멍 속으로 발부터 빨려 들어가는 폐소·감각 차단 공포’와 ‘다녀온 뒤 영혼이 망가진 생존자’라는 고대 체험담이 오늘날 동굴 탐험 크리피파스타와 H.P. 러브크래프트식 코스믹 호러, 심리 스릴러 영화·다큐멘터리에서 원형적 실제 사례로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Trophonius', url: 'https://en.wikipedia.org/wiki/Trophonius' },
+        { label: 'Wikimedia Commons — 제임스 스킨 〈트로포니오스의 신탁 동굴〉(1838)', url: 'https://commons.wikimedia.org/wiki/File:Oracular_cavern_of_Trophonius_-_Skene_James_-_1838-1845.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'lake-avernus',
+    no: 121,
+    nameKo: '아베르누스 호수',
+    nameEn: 'LAKE AVERNUS',
+    nameOrig: 'Lacus Avernus',
+    region: 'greco-roman',
+    regionLabel: 'ROME',
+    caseType: 'remnant',
+    tags: ['그리스', '유물', '자연', '금기'],
+    summary: '수면에서 뿜어져 나오는 시커먼 유황·유독 기체 탓에 위를 날아가던 새들이 숨이 막혀 그대로 떨어져 죽으며 고대 로마인들이 저승으로 내려가는 입구로 여긴 화구호.',
+    culture: ['고대 로마 베르길리우스 《아에네이스》 제6권 및 루크레티우스·스트라본 지리지'],
+    origin: {
+      firstRecorded: '베르길리우스 《아에네이스》 제6권(기원전 19년)·루크레티우스 《사물의 본성에 대하여》 및 이탈리아 캄파니아 실제 화구호',
+      culture: '실제 활화산 칼데라(플레그레아 화산지대)에서 분출되던 화산 유독가스와 사후 세계 하데스 관문 신화의 결합',
+      spread: '이탈리아 나폴리만·쿠마이 시빌 신탁 전승 및 유럽 고전 회화(터너·윌슨 등)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'cerberus', type: 'influenced_by', confidence: 'confirmed', note: '베르길리우스 《아에네이스》 제6권에서 아이네이아스가 아베르누스 호수 입구를 거쳐 저승에 내려가 케르베로스를 마주함' }
+    ],
+    relatedIds: ['cerberus'],
+    ready: true,
+    red: {
+      image: 'media/red/lake-avernus.webp',
+      epigraph: '바람 한 점 없는 검푸른 화구호 수면 위를 가로지르던 철새 떼는 아무 소리도 내지 못한 채 수직으로 물속에 꽂혔다.',
+      paragraphs: [
+        '사화산 분화구 호수 수면 감시탑의 고정 광학 카메라 아래로 아침 짙은 안개 위로 날아오르던 새 수십 마리가 허공 한 지점을 지나자마자 일제히 날개를 접고 호수 한가운데로 추락했다. 호수 주변 가스 계측기가 유독 수치 경보를 울리는 찰나, 잔잔해야 할 호수 한쪽 해안의 닫혀 있던 고대 석조 굴 안에서 무언가가 물살을 가르며 기어 나오는 파문이 잡혔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/lake-avernus.webp',
+      caption: '아베르누스 호수 저승 입구에서 황금 가지를 들고 시빌과 마주한 아이네이아스를 그린 J.M.W. 터너의 1798년 유화 (테이트·내셔널 갤러리, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아베르누스 호수(Lake Avernus, 이탈리아어 라구 다베르노 Lago d\'Averno)는 이탈리아 남부 나폴리 서쪽 플레그레아 화산지대(Campi Flegrei)에 실재하는 둥근 분화구 호수다. 고대 그리스·로마인들은 호수 한쪽에 뚫린 어두운 동굴이 곧 **저승(하데스·오르쿠스)으로 내려가는 진짜 입구**라고 믿었으며, 호수 이름 자체가 지옥의 별칭으로 통했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '그리스어 **아오르노스(ἄορνος, ‘새가 없는 곳’)**에서 유래했다는 것이 고대 로마 시인 루크레티우스와 베르길리우스 이래의 정설이다. 화산 칼데라 지형 특성상 깊은 숲으로 에워싸인 호수 바닥과 물가 암석 틈에서 황화수소·이산화탄소 같은 유독 화산 기체가 지속적으로 새어 나와, 실제로 호수 위 낮은 고도를 날던 새들이 질식해 떨어졌기 때문에 ‘새조차 날 수 없는 죽음의 호수’라 불렸다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '베르길리우스의 라틴 대서사시 《아에네이스》 제6권에서 트로이 영웅 아이네이아스는 쿠마이의 여예언자 시빌의 인도를 받아 바로 이 아베르누스 호숫가의 어둡고 악취 나는 동굴 입구로 발을 들임으로써 지하 세계로 하강한다. 이곳에서 그는 검은 소 네 마리를 밤의 여신과 저승 신들에게 제물로 바치고, 굶주림·공포·질병 같은 괴물들과 삼두견 케르베로스를 지나 아케론 강가에 섰다. 훗날 로마 장군 아그리파가 기원전 37년 군항 건설을 위해 주변 숲을 모두 베어내고 바다로 물길을 트면서 유독 가스 농도가 옅어졌고, 오늘날에도 인근엔 로마인이 파 놓은 지하 터널(그로타 디 코체이오)과 쿠마이 시빌 동굴 유적이 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '실재하는 지질학적 데드존(화산가스 질식 호수)이 저승 신화와 맞물린 대표 사례로, 18~19세기 리처드 윌슨과 J.M.W. 터너의 회화 연작 주제로 사랑받았으며 현대 지질 미스터리 다큐멘터리와 게임 《아베르누스》·《에이지 오브 디카던스》 등의 종말 지하세계 명칭으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Lake Avernus', url: 'https://en.wikipedia.org/wiki/Lake_Avernus' },
+        { label: 'Wikisource — Aeneid (Dryden) Book VI', url: 'https://en.wikisource.org/wiki/Aeneid_(Dryden)/Book_VI' },
+        { label: 'Wikimedia Commons — 터너 〈아이네이아스와 시빌, 아베르누스 호수〉(1798)', url: 'https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Aeneas_and_the_Sibyl,_Lake_Avernus_-_N00463_-_National_Gallery.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'gu-poison',
+    no: 122,
+    nameKo: '고독',
+    nameEn: 'GU POISON',
+    nameOrig: '蠱毒 (Gǔdú)',
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'remnant',
+    tags: ['중국', '유물', '괴담', '금기'],
+    summary: '독충과 파충류 백 마리를 좁은 밀폐 항아리에 가둬 서로 잡아먹게 만든 뒤, 모든 독을 머금고 끝까지 살아남은 최후의 한 마리로 표적에게 끔찍한 저주와 죽음을 내리는 고대 중국의 암흑 주술 잔해.',
+    culture: ['고대 중국 《수서》 지리지·《수신기》·《본초강목》 및 남방 묘족·무고(巫蠱) 민속'],
+    origin: {
+      firstRecorded: '갑골문자(상대 商代 蠱 자형)·《좌전》 소공 원년(BC 541)·《수서(隋書)》 지리지 및 간보 《수신기(搜神記)》(4세기)',
+      culture: '그릇(皿) 안에 벌레(蟲)가 들끓는 형상과 한나라 무고(巫蠱)의 화 이래 금기시된 남방 독충 주술',
+      spread: '중국 남방(운남·귀주·호남·복건 일대) 민속 설화 및 한국(고독·염매)·일본(코도쿠) 민간 주술 전파',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/gu-poison.webp',
+      epigraph: '밀봉된 질그릇 항아리 밑바닥에선 서로를 찢어 먹은 수백 마리의 껍질 위로 한 마리만의 굵은 기어 다니는 소리가 남았다.',
+      paragraphs: [
+        '낡은 가옥 마루 밑 굴착 현장을 비추던 내시경 카메라 끝에 검은 실타래 같은 끈으로 두껍게 밀봉된 낡은 투박한 질그릇 항아리가 잡혔다. 고고학 팀이 밀랍 마개를 뜯어내고 내부로 LED 조명을 비추자마자 깨진 지네와 거미 껍질 더미 한복판에서 비정상적으로 비대해진 검은 갑충 한 마리가 렌즈 유리를 향해 튀어 오르며 화면이 끊겼다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '상대 갑골문과 《수서》·《수신기》·《본초강목》 등 방대한 고전 문헌 기록은 남아 있으나, 고독 항아리 주술 장면을 독립 묘사한 검증된 근대 이전 판화·회화 도판이 위키미디어 공용에 부재함.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '고독(蠱毒, Gu poison)은 고대 중국에서 행해진 가장 악명 높고 금기시된 암흑 독살·저주 주술이자 그 과정을 거쳐 탄생한 독물이다. 지네·전갈·두꺼비·뱀·거미 같은 독충 수십~수백 마리를 한 개의 항아리에 몰아넣어 굶긴 채 서로 죽이고 잡아먹게 만든 뒤, 다른 개체의 모든 독기와 원한을 흡수하고 최후에 살아남은 단 한 마리(‘고 蠱’)를 이용해 표적을 병들게 하거나 재물을 빼앗는다고 믿어졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '한자 **‘蠱(고)’**는 그릇을 뜻하는 ‘皿(명)’ 위에 벌레 세 마리를 뜻하는 ‘蟲(충)’이 올라앉아, 이미 상나라 갑골문 시대부터 그릇 안에 기생충이나 독충을 기르는 모습을 직접 상형했다. 기원전 91년 전한 무제 말기에 궁중을 피바다로 물들인 ‘무고(巫蠱)의 화’ 이후 역대 중국 왕조는 고독을 제조·소지하는 것 자체를 사형에 처하는 극형으로 금지했으나, 수·당·명대 의서와 지방지까지 꾸준히 기록이 이어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《수서(隋書)》 지리지와 갈홍의 《포박자》, 이시진의 《본초강목》 등에는 단오날 온갖 맹독 생물을 항아리에 가두고 땅에 묻었다가 1년 뒤 파내어 최후의 생존자(‘금잠 金蠶’ 등)를 꺼내는 방식이 상세히 전해진다. 민간 설화에서 고독을 기르는 자(‘고파 蠱婆’)는 그 독을 음식에 타 타인을 중독사시키고 망자의 재물을 자기 집으로 끌어들이지만, 반대로 고독의 주인은 매해 반드시 제물을 바쳐야 하며 함부로 버리려 해도 도리어 주인의 가족부터 갉아먹기 때문에 피로 대물림되는 끔찍한 저주로 그려진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '일본에서는 이를 그대로 차용한 ‘고도쿠(蠱毒)’ 개념이 서브컬처에 뿌리내려, 한정된 공간에 강자들을 가둬 최후의 1인이 남을 때까지 서로 죽이게 만드는 ‘배틀로얄’·‘성배전쟁’·《주술회전》(‘사멸회유’) 같은 서사의 원형으로 광범위하게 인용되며 아시아 오컬트 공포물의 대표 소재로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Gu (poison)', url: 'https://en.wikipedia.org/wiki/Gu_(poison)' },
+        { label: '위키백과 — 고독', url: 'https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%8F%85' },
+        { label: '中文維基百科 — 蠱毒', url: 'https://zh.wikipedia.org/wiki/%E8%A0%B1%E6%AF%92' }
+      ]
+    }
   }
 ];
 
-export const READY_ENTRIES = ENTRIES.filter((e) => e.ready);
+export const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);
 export const ENTRY_MAP = new Map(ENTRIES.map((e) => [e.id, e]));
 export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
@@ -6735,6 +7468,7 @@ const koCollator = new Intl.Collator('ko');
 export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', sort = 'seq' } = {}) {
   const q = query.trim().toLowerCase();
   const list = ENTRIES.filter((e) => {
+    if (e.hidden) return false;
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;

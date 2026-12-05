@@ -31,7 +31,7 @@ for (const e of READY_ENTRIES) {
   assert.ok(Array.isArray(e.relations) && e.relations.length <= 4, `Expected 0-4 relations on ${e.id}, got ${e.relations?.length}`);
   const seenTargets = new Set();
   for (const rel of e.relations) {
-    assert.ok(VALID_ENTRY_IDS.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
+    assert.ok(ENTRY_MAP.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
     assert.ok(!seenTargets.has(rel.targetId), `Duplicate relation targetId "${rel.targetId}" on ${e.id}`);
     seenTargets.add(rel.targetId);
     assert.ok(RELATION_TYPES[rel.type], `Invalid relation type "${rel.type}" on ${e.id}`);
@@ -66,6 +66,9 @@ for (const e of READY_ENTRIES) {
   for (const r of e.blue.refs) {
     assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
   }
+}
+
+for (const e of ENTRIES) {
   const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
   if (e.blue?.image) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
@@ -78,7 +81,7 @@ for (const e of READY_ENTRIES) {
   }
 }
 
-const allRelations = READY_ENTRIES.flatMap((e) => e.relations);
+const allRelations = READY_ENTRIES.flatMap((e) => e.relations.filter((r) => VALID_ENTRY_IDS.has(r.targetId)));
 const similarRatio = allRelations.filter((r) => r.type === 'similar_to').length / allRelations.length;
 const uncertainRatio = allRelations.filter((r) => r.confidence === 'uncertain').length / allRelations.length;
 assert.ok(similarRatio <= 0.15, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep <= 15%`);
@@ -123,6 +126,23 @@ const smokingMirrorEntry = ENTRY_MAP.get('smoking-mirror');
 assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl' && r.type === 'influenced_by'), 'smoking-mirror should reference quetzalcoatl');
 const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
+
+const hiddenIds = [
+  'excalibur', 'kusanagi', 'tower-of-babel', 'atlantis', 'mjolnir', 'avalon',
+  'el-dorado', 'canopic-jars', 'shambhala', 'nine-cauldrons', 'heart-scarab', 'tablets-of-destiny'
+];
+for (const hid of hiddenIds) {
+  assert.equal(ENTRY_MAP.get(hid)?.hidden, true, `Expected ${hid} to be hidden`);
+  assert.equal(VALID_ENTRY_IDS.has(hid), false, `Hidden entry ${hid} must not be in VALID_ENTRY_IDS`);
+  assert.equal(filterEntries({}).some((e) => e.id === hid), false, `Hidden entry ${hid} must not appear in filterEntries`);
+}
+for (const nid of ['hand-of-glory', 'mimirs-head', 'tamatebako', 'muramasa', 'tyrfing', 'necklace-of-harmonia', 'mandrake', 'yomotsu-hirasaka', 'cave-of-trophonius', 'lake-avernus', 'gu-poison']) {
+  assert.equal(VALID_ENTRY_IDS.has(nid), true, `Expected new entry ${nid} in VALID_ENTRY_IDS`);
+}
+assert.ok(ENTRY_MAP.get('tamatebako').relations.some((r) => r.targetId === 'pandoras-box' && r.type === 'similar_to'));
+assert.ok(ENTRY_MAP.get('yomotsu-hirasaka').relations.some((r) => r.targetId === 'amaterasu' && r.type === 'influenced_by'));
+assert.ok(ENTRY_MAP.get('lake-avernus').relations.some((r) => r.targetId === 'cerberus' && r.type === 'influenced_by'));
+assert.ok(ENTRY_MAP.get('tyrfing').relations.some((r) => r.targetId === 'andvaranaut' && r.type === 'influenced_by'));
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');

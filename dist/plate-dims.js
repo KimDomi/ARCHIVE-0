@@ -68,6 +68,10 @@ export const PLATE_DIMS = {
     1025,
     966
   ],
+  "media/blue/cave-of-trophonius.webp": [
+    800,
+    529
+  ],
   "media/blue/cerberus.webp": [
     1200,
     860
@@ -144,6 +148,10 @@ export const PLATE_DIMS = {
     900,
     1200
   ],
+  "media/blue/hand-of-glory.webp": [
+    459,
+    475
+  ],
   "media/blue/heart-scarab.webp": [
     960,
     1200
@@ -180,6 +188,10 @@ export const PLATE_DIMS = {
     1200,
     1200
   ],
+  "media/blue/lake-avernus.webp": [
+    1106,
+    852
+  ],
   "media/blue/lamashtu.webp": [
     800,
     1200
@@ -190,6 +202,10 @@ export const PLATE_DIMS = {
   ],
   "media/blue/leviathan.webp": [
     957,
+    1200
+  ],
+  "media/blue/mandrake.webp": [
+    900,
     1200
   ],
   "media/blue/manticore.webp": [
@@ -204,9 +220,17 @@ export const PLATE_DIMS = {
     1200,
     1200
   ],
+  "media/blue/mimirs-head.webp": [
+    277,
+    375
+  ],
   "media/blue/mjolnir.webp": [
     1056,
     1200
+  ],
+  "media/blue/muramasa.webp": [
+    1200,
+    193
   ],
   "media/blue/naga.webp": [
     770,
@@ -215,6 +239,10 @@ export const PLATE_DIMS = {
   "media/blue/naglfar.webp": [
     1025,
     425
+  ],
+  "media/blue/necklace-of-harmonia.webp": [
+    1000,
+    1200
   ],
   "media/blue/nine-cauldrons.webp": [
     1200,
@@ -292,6 +320,10 @@ export const PLATE_DIMS = {
     531,
     1200
   ],
+  "media/blue/tamatebako.webp": [
+    818,
+    1200
+  ],
   "media/blue/taotie.webp": [
     1200,
     800
@@ -311,6 +343,10 @@ export const PLATE_DIMS = {
   "media/blue/typhon.webp": [
     1200,
     990
+  ],
+  "media/blue/tyrfing.webp": [
+    1200,
+    815
   ],
   "media/blue/tzitzimime.webp": [
     339,
@@ -440,6 +476,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/cave-of-trophonius.webp": [
+    960,
+    717
+  ],
   "media/red/cerberus.webp": [
     960,
     717
@@ -516,11 +556,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/gu-poison.webp": [
+    960,
+    717
+  ],
   "media/red/gumiho.webp": [
     960,
     717
   ],
   "media/red/haetae.webp": [
+    960,
+    717
+  ],
+  "media/red/hand-of-glory.webp": [
     960,
     717
   ],
@@ -568,6 +616,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/lake-avernus.webp": [
+    960,
+    717
+  ],
   "media/red/lamashtu.webp": [
     960,
     717
@@ -577,6 +629,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/leviathan.webp": [
+    960,
+    717
+  ],
+  "media/red/mandrake.webp": [
     960,
     717
   ],
@@ -592,7 +648,15 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/mimirs-head.webp": [
+    960,
+    717
+  ],
   "media/red/mjolnir.webp": [
+    960,
+    717
+  ],
+  "media/red/muramasa.webp": [
     960,
     717
   ],
@@ -601,6 +665,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/naglfar.webp": [
+    960,
+    717
+  ],
+  "media/red/necklace-of-harmonia.webp": [
     960,
     717
   ],
@@ -688,6 +756,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/tamatebako.webp": [
+    960,
+    717
+  ],
   "media/red/taotie.webp": [
     960,
     717
@@ -705,6 +777,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/typhon.webp": [
+    960,
+    717
+  ],
+  "media/red/tyrfing.webp": [
     960,
     717
   ],
@@ -753,6 +829,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/ymir.webp": [
+    960,
+    717
+  ],
+  "media/red/yomotsu-hirasaka.webp": [
     960,
     717
   ],
@@ -908,6 +988,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/cave-of-trophonius-blue.webp": [
+    480,
+    317
+  ],
+  "media/thumbs/cave-of-trophonius-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/cerberus-blue.webp": [
     480,
     344
@@ -1052,6 +1140,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/gu-poison-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/gumiho-blue.webp": [
     422,
     640
@@ -1065,6 +1157,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/haetae-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/hand-of-glory-blue.webp": [
+    459,
+    475
+  ],
+  "media/thumbs/hand-of-glory-red.webp": [
     480,
     358
   ],
@@ -1148,6 +1248,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/lake-avernus-blue.webp": [
+    480,
+    370
+  ],
+  "media/thumbs/lake-avernus-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/lamashtu-blue.webp": [
     427,
     640
@@ -1169,6 +1277,14 @@ export const PLATE_DIMS = {
     602
   ],
   "media/thumbs/leviathan-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mandrake-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/mandrake-red.webp": [
     480,
     358
   ],
@@ -1196,11 +1312,27 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/mimirs-head-blue.webp": [
+    277,
+    375
+  ],
+  "media/thumbs/mimirs-head-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/mjolnir-blue.webp": [
     480,
     545
   ],
   "media/thumbs/mjolnir-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/muramasa-blue.webp": [
+    480,
+    77
+  ],
+  "media/thumbs/muramasa-red.webp": [
     480,
     358
   ],
@@ -1217,6 +1349,14 @@ export const PLATE_DIMS = {
     199
   ],
   "media/thumbs/naglfar-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/necklace-of-harmonia-blue.webp": [
+    480,
+    576
+  ],
+  "media/thumbs/necklace-of-harmonia-red.webp": [
     480,
     358
   ],
@@ -1380,6 +1520,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/tamatebako-blue.webp": [
+    436,
+    640
+  ],
+  "media/thumbs/tamatebako-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/taotie-blue.webp": [
     480,
     320
@@ -1417,6 +1565,14 @@ export const PLATE_DIMS = {
     396
   ],
   "media/thumbs/typhon-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/tyrfing-blue.webp": [
+    480,
+    326
+  ],
+  "media/thumbs/tyrfing-red.webp": [
     480,
     358
   ],
@@ -1509,6 +1665,10 @@ export const PLATE_DIMS = {
     393
   ],
   "media/thumbs/ymir-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/yomotsu-hirasaka-red.webp": [
     480,
     358
   ],
