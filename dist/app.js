@@ -1024,9 +1024,6 @@ function renderIndexView(main) {
           <input id="index-search" type="search" value="${escapeHtml(app.query)}" placeholder="신화·괴이 검색" autocomplete="off" />
           <button type="button" class="search-clear-btn ${app.query ? '' : 'hidden'}" data-action="clear-search" aria-label="검색어 지우기">✕</button>
         </div>
-        <button type="button" id="btn-index-filter" class="view-toggle-btn${isFiltered ? ' is-filtered' : ''}" data-action="open-index-filter" aria-label="탐색 필터" title="탐색 필터" aria-pressed="${isFiltered ? 'true' : 'false'}">
-          ${icon('filter')}
-        </button>
         <div class="sort-menu-wrap">
           <button type="button" id="sort-btn" class="sort-icon-btn${sortMenuOpen ? ' open' : ''}${app.sort !== 'seq' ? ' is-sorted' : ''}" data-action="toggle-sort-menu" aria-label="정렬 기준" title="정렬 기준" aria-expanded="${sortMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
             ${icon('sort')}
@@ -1061,6 +1058,9 @@ function renderIndexView(main) {
             </button>
           </div>
         </div>
+        <button type="button" id="btn-index-filter" class="view-toggle-btn${isFiltered ? ' is-filtered' : ''}" data-action="open-index-filter" aria-label="탐색 필터" title="탐색 필터" aria-pressed="${isFiltered ? 'true' : 'false'}">
+          ${icon('filter')}
+        </button>
       </div>
       <div id="index-filter-bar" class="filter-bar">
         ${renderIndexFilterBarInnerHtml(list)}
