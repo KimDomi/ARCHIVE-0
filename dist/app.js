@@ -115,6 +115,7 @@ let userState = loadUserState();
 let wakeLockHandle = null;
 
 const DICT_VIEW_MODE_KEY = 'archive0-dict-view-v1';
+const DICT_GRID_DENSITY_KEY = 'archive0-dict-density-v1';
 function loadDictionaryViewMode() {
   try {
     return localStorage.getItem(DICT_VIEW_MODE_KEY) === 'grid' ? 'grid' : 'list';
@@ -124,6 +125,16 @@ function loadDictionaryViewMode() {
 }
 function saveDictionaryViewMode(mode) {
   try { localStorage.setItem(DICT_VIEW_MODE_KEY, mode === 'grid' ? 'grid' : 'list'); } catch {}
+}
+function loadDictionaryGridDensity() {
+  try {
+    return localStorage.getItem(DICT_GRID_DENSITY_KEY) === 'compact' ? 'compact' : 'default';
+  } catch {
+    return 'default';
+  }
+}
+function saveDictionaryGridDensity(density) {
+  try { localStorage.setItem(DICT_GRID_DENSITY_KEY, density === 'compact' ? 'compact' : 'default'); } catch {}
 }
 
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
@@ -140,7 +151,9 @@ const app = {
 };
 
 let dictionaryViewMode = loadDictionaryViewMode();
+let dictionaryGridDensity = loadDictionaryGridDensity();
 let sortMenuOpen = false;
+let viewMenuOpen = false;
 
 const tabEntryIds = {
   index: null
@@ -857,7 +870,7 @@ function renderDictionaryResultsHtml(list) {
       `;
     }
     return `
-      <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}">
+      <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
         ${cards.map((c) => {
           const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
           return `
@@ -958,13 +971,23 @@ function syncSortAndViewControls() {
     });
   }
   const viewBtn = document.getElementById('view-mode-btn');
+  const viewPopover = document.getElementById('view-menu-popover');
+  const isGrid = dictionaryViewMode === 'grid';
+  const isCompact = isGrid && dictionaryGridDensity === 'compact';
+  const activeViewKey = isGrid ? (isCompact ? 'grid-compact' : 'grid-default') : 'list';
   if (viewBtn) {
-    const isGrid = dictionaryViewMode === 'grid';
-    const nextLabel = isGrid ? '상세 목록 보기로 전환' : '삽화 도감 보기로 전환';
-    viewBtn.innerHTML = icon(isGrid ? 'list' : 'grid');
-    viewBtn.setAttribute('aria-label', nextLabel);
-    viewBtn.setAttribute('title', nextLabel);
-    viewBtn.setAttribute('aria-pressed', isGrid ? 'true' : 'false');
+    viewBtn.classList.toggle('open', viewMenuOpen);
+    viewBtn.classList.toggle('is-grid', isGrid);
+    viewBtn.innerHTML = icon(isGrid ? 'grid' : 'list');
+    viewBtn.setAttribute('aria-expanded', viewMenuOpen ? 'true' : 'false');
+  }
+  if (viewPopover) {
+    viewPopover.hidden = !viewMenuOpen;
+    viewPopover.querySelectorAll('[data-action="set-dict-view"]').forEach((item) => {
+      const active = item.dataset.view === activeViewKey;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-checked', active ? 'true' : 'false');
+    });
   }
 }
 
@@ -989,7 +1012,8 @@ function renderIndexView(main) {
   document.title = 'ARCHIVE 0 — 사전 탐색';
   const { list } = getDictionaryFilteredLists();
   const isGrid = dictionaryViewMode === 'grid';
-  const viewToggleLabel = isGrid ? '상세 목록 보기로 전환' : '삽화 도감 보기로 전환';
+  const isCompact = isGrid && dictionaryGridDensity === 'compact';
+  const activeViewKey = isGrid ? (isCompact ? 'grid-compact' : 'grid-default') : 'list';
   const isFiltered = hasActiveIndexFilter();
 
   main.innerHTML = `
@@ -1018,9 +1042,25 @@ function renderIndexView(main) {
             </button>
           </div>
         </div>
-        <button type="button" id="view-mode-btn" class="view-toggle-btn" data-action="toggle-dict-view" aria-label="${viewToggleLabel}" title="${viewToggleLabel}" aria-pressed="${isGrid ? 'true' : 'false'}">
-          ${icon(isGrid ? 'list' : 'grid')}
-        </button>
+        <div class="view-menu-wrap">
+          <button type="button" id="view-mode-btn" class="view-toggle-btn${viewMenuOpen ? ' open' : ''}${isGrid ? ' is-grid' : ''}" data-action="toggle-view-menu" aria-label="보기 방식" title="보기 방식" aria-expanded="${viewMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
+            ${icon(isGrid ? 'grid' : 'list')}
+          </button>
+          <div id="view-menu-popover" class="sort-menu-popover" role="menu" aria-label="보기 방식 선택"${viewMenuOpen ? '' : ' hidden'}>
+            <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'list' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'list' ? ' active' : ''}" data-action="set-dict-view" data-view="list">
+              <span>상세 목록</span>
+              ${icon('check')}
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'grid-default' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'grid-default' ? ' active' : ''}" data-action="set-dict-view" data-view="grid-default">
+              <span><span class="view-label-mobile">도감 · 2열</span><span class="view-label-desktop">도감 · 3열</span></span>
+              ${icon('check')}
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'grid-compact' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'grid-compact' ? ' active' : ''}" data-action="set-dict-view" data-view="grid-compact">
+              <span><span class="view-label-mobile">도감 · 3열</span><span class="view-label-desktop">도감 · 4열</span></span>
+              ${icon('check')}
+            </button>
+          </div>
+        </div>
       </div>
       <div id="index-filter-bar" class="filter-bar">
         ${renderIndexFilterBarInnerHtml(list)}
@@ -1364,6 +1404,7 @@ function applyHashLocation(hashStr) {
 window.addEventListener('popstate', (event) => {
   const state = event?.state;
   sortMenuOpen = false;
+  viewMenuOpen = false;
   if (state?.entryId && ENTRY_MAP.has(state.entryId)) {
     if (state.tab) app.activeTab = state.tab;
     openEntry(state.entryId, settings.pillMode === 'red', false);
@@ -1464,14 +1505,16 @@ document.addEventListener('click', (event) => {
   const tabBtn = event.target?.closest?.('[data-tab]');
   if (tabBtn) {
     sortMenuOpen = false;
+    viewMenuOpen = false;
     switchTab(tabBtn.dataset.tab);
     return;
   }
 
   const actionEl = event.target?.closest?.('[data-action]');
   if (!actionEl) {
-    if (sortMenuOpen) {
+    if (sortMenuOpen || viewMenuOpen) {
       sortMenuOpen = false;
+      viewMenuOpen = false;
       syncSortAndViewControls();
     }
     return;
@@ -1479,6 +1522,10 @@ document.addEventListener('click', (event) => {
   const action = actionEl.dataset.action;
   if (sortMenuOpen && action !== 'toggle-sort-menu' && action !== 'set-sort') {
     sortMenuOpen = false;
+    syncSortAndViewControls();
+  }
+  if (viewMenuOpen && action !== 'toggle-view-menu' && action !== 'set-dict-view') {
+    viewMenuOpen = false;
     syncSortAndViewControls();
   }
 
@@ -1561,6 +1608,7 @@ document.addEventListener('click', (event) => {
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     updateDictionaryResults();
   } else if (action === 'toggle-sort-menu') {
+    viewMenuOpen = false;
     sortMenuOpen = !sortMenuOpen;
     syncSortAndViewControls();
     if (!sortMenuOpen && event.detail > 0) actionEl.blur();
@@ -1569,12 +1617,31 @@ document.addEventListener('click', (event) => {
     sortMenuOpen = false;
     updateDictionaryResults();
     if (event.detail > 0) document.getElementById('sort-btn')?.blur();
-  } else if (action === 'toggle-dict-view') {
-    dictionaryViewMode = dictionaryViewMode === 'grid' ? 'list' : 'grid';
-    saveDictionaryViewMode(dictionaryViewMode);
+  } else if (action === 'toggle-view-menu') {
+    sortMenuOpen = false;
+    viewMenuOpen = !viewMenuOpen;
+    syncSortAndViewControls();
+    if (!viewMenuOpen && event.detail > 0) actionEl.blur();
+  } else if (action === 'set-dict-view') {
+    const viewOpt = actionEl.dataset.view;
+    if (viewOpt === 'grid-compact') {
+      dictionaryViewMode = 'grid';
+      dictionaryGridDensity = 'compact';
+      saveDictionaryViewMode('grid');
+      saveDictionaryGridDensity('compact');
+    } else if (viewOpt === 'grid-default') {
+      dictionaryViewMode = 'grid';
+      dictionaryGridDensity = 'default';
+      saveDictionaryViewMode('grid');
+      saveDictionaryGridDensity('default');
+    } else {
+      dictionaryViewMode = 'list';
+      saveDictionaryViewMode('list');
+    }
+    viewMenuOpen = false;
     sortMenuOpen = false;
     updateDictionaryResults();
-    if (event.detail > 0) actionEl.blur();
+    if (event.detail > 0) document.getElementById('view-mode-btn')?.blur();
   } else if (action === 'random-prev') {
     stepPrevRandomEntry();
   } else if (action === 'random-next') {
@@ -1792,6 +1859,12 @@ document.addEventListener('mouseup', (event) => {
 document.addEventListener('keydown', (event) => {
   if (event?.key === 'Escape' && isOverlayOpen()) {
     closeModalWithZoom();
+    return;
+  }
+  if (event?.key === 'Escape' && (sortMenuOpen || viewMenuOpen)) {
+    sortMenuOpen = false;
+    viewMenuOpen = false;
+    syncSortAndViewControls();
     return;
   }
   if (isOverlayOpen() || isInteractiveInput(event?.target)) return;
