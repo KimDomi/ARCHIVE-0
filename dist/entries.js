@@ -2492,7 +2492,7 @@ export const ENTRIES = [
       { targetId: 'manticore', type: 'similar_to', confidence: 'uncertain', note: '사자 등 맹수와 파충류·초식 거수의 신체가 결합된 고대 키메라 도상 비교' }
     ],
     relatedIds: ['anubis', 'manticore'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/ammit.webp',
       epigraph: '저울이 한쪽으로 기울어지는 순간, 마루 아래 숨 죽이던 턱이 조용히 벌어졌다.',
@@ -2560,7 +2560,7 @@ export const ENTRIES = [
       { targetId: 'sphinx', type: 'similar_to', confidence: 'uncertain', note: '인간에게 수수께끼·윤리적 질문을 던져 답을 시험하는 설화 구조 유사' }
     ],
     relatedIds: ['jiangshi', 'sphinx'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/vetala.webp',
       epigraph: '거꾸로 매달린 시신의 입술이 열리자, 잠들었던 넋이 산 자의 어깨를 파고들었다.',
@@ -2628,7 +2628,7 @@ export const ENTRIES = [
       { targetId: 'manticore', type: 'similar_to', confidence: 'uncertain', note: '사자 머리와 여러 짐승의 신체가 결합된 고대 근동 괴물 도상 비교' }
     ],
     relatedIds: ['pazuzu', 'manticore'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/lamashtu.webp',
       epigraph: '불길한 짐승을 쫓던 붉은 흙집 문틈 사이로 사자의 갈기와 매의 발톱이 스쳐 지나갔다.',
@@ -2696,7 +2696,7 @@ export const ENTRIES = [
       { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '유럽 민속 속 인간과 자연 경계에 머물며 소리로 징조를 전하는 요정/정령 계보' }
     ],
     relatedIds: ['baba-yaga', 'banshee'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/leshy.webp',
       epigraph: '숲의 주인이 휘파람을 불 때마다 익숙한 길이 사라지고 나무들이 키를 키웠다.',
@@ -2765,7 +2765,7 @@ export const ENTRIES = [
       { targetId: 'leviathan', type: 'similar_to', confidence: 'uncertain', note: '깊은 바다를 지배하며 종말과 맞닿은 초대형 해양 거수 모티프' }
     ],
     relatedIds: ['fenrir', 'ouroboros', 'leviathan'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/jormungandr.webp',
       epigraph: '깊은 바다를 한 바퀴 두른 뱀이 제 꼬리를 놓는 날, 모든 해안이 잠겼다.',
@@ -2834,7 +2834,7 @@ export const ENTRIES = [
       { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '인간이 거부하기 힘든 초자연적 울음·노래 소리로 죽음과 얽히는 모티프' }
     ],
     relatedIds: ['sphinx', 'banshee'],
-    ready: false,
+    ready: true,
     red: {
       image: 'media/red/siren.webp',
       epigraph: '절벽 위 새의 날개를 접은 채 부르던 그 노랫소리를 들은 배는 돛을 내리지 못했다.',
