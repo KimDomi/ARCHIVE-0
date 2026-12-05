@@ -20,6 +20,10 @@ export const PLATE_DIMS = {
     1200,
     947
   ],
+  "media/blue/atlantis.webp": [
+    1200,
+    798
+  ],
   "media/blue/baba-yaga.webp": [
     937,
     1200
@@ -32,9 +36,17 @@ export const PLATE_DIMS = {
     1200,
     598
   ],
+  "media/blue/cerberus.webp": [
+    1200,
+    860
+  ],
   "media/blue/excalibur.webp": [
     793,
     1200
+  ],
+  "media/blue/eye-of-horus.webp": [
+    1200,
+    800
   ],
   "media/blue/fafnir.webp": [
     842,
@@ -92,6 +104,10 @@ export const PLATE_DIMS = {
     1200,
     593
   ],
+  "media/blue/labyrinth.webp": [
+    1200,
+    1200
+  ],
   "media/blue/lamashtu.webp": [
     800,
     1200
@@ -110,6 +126,10 @@ export const PLATE_DIMS = {
   ],
   "media/blue/medusa.webp": [
     1171,
+    1200
+  ],
+  "media/blue/mjolnir.webp": [
+    1056,
     1200
   ],
   "media/blue/naga.webp": [
@@ -132,9 +152,21 @@ export const PLATE_DIMS = {
     925,
     1200
   ],
+  "media/blue/quetzalcoatl.webp": [
+    1200,
+    878
+  ],
   "media/blue/ra.webp": [
     628,
     1200
+  ],
+  "media/blue/rahu.webp": [
+    640,
+    1200
+  ],
+  "media/blue/rakshasa.webp": [
+    1200,
+    845
   ],
   "media/blue/roc.webp": [
     763,
@@ -168,6 +200,10 @@ export const PLATE_DIMS = {
     1200,
     825
   ],
+  "media/blue/will-o-the-wisp.webp": [
+    875,
+    1200
+  ],
   "media/blue/wings-of-icarus.webp": [
     1200,
     783
@@ -175,6 +211,10 @@ export const PLATE_DIMS = {
   "media/blue/xingtian.webp": [
     687,
     556
+  ],
+  "media/blue/yamata-no-orochi.webp": [
+    1200,
+    578
   ],
   "media/blue/ymir.webp": [
     1200,
@@ -204,6 +244,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/atlantis.webp": [
+    960,
+    717
+  ],
   "media/red/baba-yaga.webp": [
     960,
     717
@@ -220,11 +264,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/cerberus.webp": [
+    960,
+    717
+  ],
   "media/red/eoduksini.webp": [
     960,
     717
   ],
   "media/red/excalibur.webp": [
+    960,
+    717
+  ],
+  "media/red/eye-of-horus.webp": [
     960,
     717
   ],
@@ -288,6 +340,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/labyrinth.webp": [
+    960,
+    717
+  ],
   "media/red/lamashtu.webp": [
     960,
     717
@@ -305,6 +361,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/medusa.webp": [
+    960,
+    717
+  ],
+  "media/red/mjolnir.webp": [
     960,
     717
   ],
@@ -328,7 +388,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/quetzalcoatl.webp": [
+    960,
+    717
+  ],
   "media/red/ra.webp": [
+    960,
+    717
+  ],
+  "media/red/rahu.webp": [
+    960,
+    717
+  ],
+  "media/red/rakshasa.webp": [
     960,
     717
   ],
@@ -368,11 +440,19 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/will-o-the-wisp.webp": [
+    960,
+    717
+  ],
   "media/red/wings-of-icarus.webp": [
     960,
     717
   ],
   "media/red/xingtian.webp": [
+    960,
+    717
+  ],
+  "media/red/yamata-no-orochi.webp": [
     960,
     717
   ],
@@ -424,6 +504,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/atlantis-blue.webp": [
+    480,
+    319
+  ],
+  "media/thumbs/atlantis-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/baba-yaga-blue.webp": [
     480,
     615
@@ -452,6 +540,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/cerberus-blue.webp": [
+    480,
+    344
+  ],
+  "media/thumbs/cerberus-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/eoduksini-red.webp": [
     480,
     358
@@ -461,6 +557,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/excalibur-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/eye-of-horus-blue.webp": [
+    480,
+    320
+  ],
+  "media/thumbs/eye-of-horus-red.webp": [
     480,
     358
   ],
@@ -580,6 +684,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/labyrinth-blue.webp": [
+    480,
+    480
+  ],
+  "media/thumbs/labyrinth-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/lamashtu-blue.webp": [
     427,
     640
@@ -617,6 +729,14 @@ export const PLATE_DIMS = {
     492
   ],
   "media/thumbs/medusa-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mjolnir-blue.webp": [
+    480,
+    545
+  ],
+  "media/thumbs/mjolnir-red.webp": [
     480,
     358
   ],
@@ -660,11 +780,35 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/quetzalcoatl-blue.webp": [
+    480,
+    351
+  ],
+  "media/thumbs/quetzalcoatl-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/ra-blue.webp": [
     335,
     640
   ],
   "media/thumbs/ra-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/rahu-blue.webp": [
+    342,
+    640
+  ],
+  "media/thumbs/rahu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/rakshasa-blue.webp": [
+    480,
+    338
+  ],
+  "media/thumbs/rakshasa-red.webp": [
     480,
     358
   ],
@@ -736,6 +880,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/will-o-the-wisp-blue.webp": [
+    467,
+    640
+  ],
+  "media/thumbs/will-o-the-wisp-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/wings-of-icarus-blue.webp": [
     480,
     313
@@ -749,6 +901,14 @@ export const PLATE_DIMS = {
     388
   ],
   "media/thumbs/xingtian-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/yamata-no-orochi-blue.webp": [
+    480,
+    231
+  ],
+  "media/thumbs/yamata-no-orochi-red.webp": [
     480,
     358
   ],

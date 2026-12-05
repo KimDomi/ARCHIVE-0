@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(50편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(60편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -103,7 +103,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (50편)
+## 5. 현재 수록된 항목 (60편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -157,5 +157,15 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `wild-hunt` | 와일드 헌트 | `phenomenon` (현상) | `CASE / WILD HUNT / NORDIC` | `북유럽`, `유령`, `자연`, `괴담` | [노르웨이 국립미술관 (Arbo 1872)](https://www.nasjonalmuseet.no/en/collection/object/NG.M.00258), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%93%9C_%ED%97%8C%ED%8A%B8), [영문 위키백과](https://en.wikipedia.org/wiki/Wild_Hunt) |
 | `xingtian` | 형천 | `entity` (개체) | `CASE / XINGTIAN / CHINA` | `중국`, `거인`, `괴수` | [中國哲學書電子化計劃 《산해경》](https://ctext.org/shan-hai-jing/hai-wai-xi-jing/zh), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jiang_Yinghao_-_Xingtian.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%98%95%EC%B2%9C) |
 | `apep` | 아펩 | `entity` (개체) | `CASE / APEP / EGYPT` | `이집트`, `드래곤`, `자연`, `금기` | [Wikimedia Commons (MET TT359)](https://commons.wikimedia.org/wiki/File:Cat_Killing_a_Serpent_MET_eg30.4.1.jpg), [Budge (1904)](https://archive.org/details/cu31924092320518), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%ED%8E%A9) |
+| `yamata-no-orochi` | 야마타노오로치 | `entity` (개체) | `CASE / YAMATA NO OROCHI / JAPAN` | `일본`, `드래곤`, `괴수`, `금기` | [Wikisource 《일본서기》](https://en.wikisource.org/wiki/Nihongi/Book_I), [Wikimedia Commons (지카노부)](https://commons.wikimedia.org/wiki/File:YamataNoOrochi.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%95%BC%EB%A7%88%ED%83%80%EB%85%B8%EC%98%A4%EB%A1%9C%EC%B9%98) |
+| `quetzalcoatl` | 케찰코아틀 | `entity` (개체) | `CASE / QUETZALCOATL / MESOAMERICA` | `아메리카`, `신격`, `드래곤`, `자연` | [Digital Florentine Codex (Getty)](https://florentinecodex.getty.edu/en/book/1/folio/3r), [Wikimedia Commons (코덱스 라우드)](https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%BC%80%EC%B0%B0%EC%BD%94%EC%95%84%ED%8B%80) |
+| `cerberus` | 케르베로스 | `entity` (개체) | `CASE / CERBERUS / GREECE` | `그리스`, `괴수`, `키메라`, `금기` | [Wikisource 《신통기》](https://en.wikisource.org/wiki/Theogony), [루브르 박물관 A481](https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Louvre_A481.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%BC%80%EB%A5%B4%EB%B2%A0%EB%A1%9C%EC%8A%A4) |
+| `rakshasa` | 라크샤사 | `entity` (개체) | `CASE / RAKSHASA / INDIA` | `인도`, `악마`, `변신`, `괴담` | [Wikisource 《라마야나》](https://en.wikisource.org/wiki/The_Ramayana), [보스턴 미술관 (MFA)](https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%81%AC%EC%83%A4%EC%82%AC) |
+| `rahu` | 라후 | `phenomenon` (현상) | `CASE / RAHU / INDIA` | `인도`, `신격`, `자연`, `금기` | [Wikisource 《마하바라타》 아디파르바](https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_XIX), [대영박물관 1951.7-20.2](https://commons.wikimedia.org/wiki/File:Rahu,_one_of_the_heavenly_bodies_of_the_astrology_of_India.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%9B%84) |
+| `will-o-the-wisp` | 윌 오 더 위습 | `phenomenon` (현상) | `CASE / WILL-O'-THE-WISP / EUROPE` | `유럽`, `유령`, `자연`, `괴담` | [Wikimedia Commons (뵈클린)](https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%8F%84%EA%B9%A8%EB%B9%84%EB%B6%88), [영문 위키백과](https://en.wikipedia.org/wiki/Will-o%27-the-wisp) |
+| `labyrinth` | 크노소스 미궁 | `remnant` (변이·잔해) | `CASE / LABYRINTH / GREECE` | `그리스`, `유물`, `금기` | [Wikisource 《변신 이야기》](https://en.wikisource.org/wiki/Translation:Metamorphoses/Daedalus_and_Icarus), [베를린 화폐박물관 스타테르](https://commons.wikimedia.org/wiki/File:Knosos_-_330-300_BC_-_silver_stater_-_head_of_Ariadne_-_labyrinth_-_Berlin_MK_AM.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%B9%84%EB%A6%B0%ED%86%A0%EC%8A%A4) |
+| `atlantis` | 아틀란티스 | `remnant` (변이·잔해) | `CASE / ATLANTIS / GREECE` | `그리스`, `유물`, `금기` | [Wikisource 《티마이오스》](https://en.wikisource.org/wiki/Timaeus_(Jowett)), [Wikisource 《크리티아스》](https://en.wikisource.org/wiki/Critias_(Jowett)), [Wikimedia Commons (키르허 1678)](https://commons.wikimedia.org/wiki/File:Atlantis_Kircher_Mundus_subterraneus_1678.jpg) |
+| `eye-of-horus` | 호루스의 눈 | `artifact` (유물·금기) | `CASE / EYE OF HORUS / EGYPT` | `이집트`, `유물`, `신격`, `금기` | [Wikimedia Commons (MET 26.7.1032)](https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%98%B8%EB%A3%A8%EC%8A%A4%EC%9D%98_%EB%88%88), [영문 위키백과](https://en.wikipedia.org/wiki/Eye_of_Horus) |
+| `mjolnir` | 묠니르 | `artifact` (유물·금기) | `CASE / MJOLNIR / NORDIC` | `북유럽`, `유물`, `자연`, `금기` | [Wikisource 《산문 에다》](https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l), [스웨덴 역사박물관 SHM 9822:810](https://commons.wikimedia.org/wiki/File:Torshammare_fr_Sk%C3%A5ne_(KVHoA_Akademiens_M%C3%A5nadsblad_1895_s102_fig82)_vit_bakgr.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%AC%A0%EB%8B%88%EB%A5%B4) |
 
-> **수록 현황**: 총 **50편** (`entity` 34편 · `phenomenon` 8편 · `remnant` 4편 · `artifact` 4편; `#48~#61` 14편은 교체용 레드 더미 도판 연결 상태) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: 총 **60편** (`entity` 38편 · `phenomenon` 10편 · `remnant` 6편 · `artifact` 6편; `#48~#71` 24편은 교체용 레드 더미 도판 연결 상태) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

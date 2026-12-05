@@ -258,9 +258,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 야마타노오로치에서 꺼내 아마테라스에게 헌상한 삼종신기 신검의 원천 신격' }
+      { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 야마타노오로치에서 꺼내 아마테라스에게 헌상한 삼종신기 신검의 원천 신격' },
+      { targetId: 'yamata-no-orochi', type: 'influenced_by', confidence: 'confirmed', note: '스사노오가 퇴치한 오로치에서 나온 신검을 누이 아마테라스에게 헌상한 동일 기키(記紀) 신화 계보' }
     ],
-    relatedIds: ['kusanagi'],
+    relatedIds: ['kusanagi', 'yamata-no-orochi'],
     ready: true,
     red: {
       image: 'media/red/amaterasu.webp',
@@ -526,9 +527,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'fafnir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》 문헌군 내 북유럽 신화 체계와 거인·괴수 전승을 공유함' },
       { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 문헌군 속 서리 거인 혈통과 라그나로크 종말 계보를 함께 이룸' },
-      { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 세계 규모의 신체와 우주적 해체를 공유하는 원초적 계보' }
+      { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 세계 규모의 신체와 우주적 해체를 공유하는 원초적 계보' },
+      { targetId: 'mjolnir', type: 'influenced_by', confidence: 'confirmed', note: '《산문 에다》 서리 거인들을 타도하고 북유럽 세계 질서를 지키는 동일 에다 계보를 공유함' }
     ],
-    relatedIds: ['fafnir', 'fenrir', 'jormungandr'],
+    relatedIds: ['fafnir', 'fenrir', 'jormungandr', 'mjolnir'],
     ready: true,
     red: {
       image: 'media/red/ymir.webp',
@@ -1249,9 +1251,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'zeus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 그리스 올림포스 신화 및 아이기스 방패 계보를 공유함' },
-      { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 신화의 대표적 여성형·재앙 괴수 계보' }
+      { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 신화의 대표적 여성형·재앙 괴수 계보' },
+      { targetId: 'cerberus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 저승·괴수 계보를 공유함' }
     ],
-    relatedIds: ['zeus', 'sphinx'],
+    relatedIds: ['zeus', 'sphinx', 'cerberus'],
     ready: true,
     red: {
       image: 'media/red/medusa.webp',
@@ -1512,9 +1515,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 지하세계 신화권을 함께 이룸' },
-      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' }
+      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
+      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함' }
     ],
-    relatedIds: ['ra', 'ammit'],
+    relatedIds: ['ra', 'ammit', 'eye-of-horus'],
     ready: true,
     red: {
       image: 'media/red/anubis.webp',
@@ -1713,9 +1717,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'garuda', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 등 힌두·베다 신화에서 비나타의 속박과 암리타를 두고 대립하는 숙적 쌍' },
-      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》 등 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' }
+      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》 등 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' },
+      { targetId: 'rahu', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 암리타 서사 계보를 공유함' }
     ],
-    relatedIds: ['garuda', 'vetala'],
+    relatedIds: ['garuda', 'vetala', 'rahu'],
     ready: true,
     red: {
       image: 'media/red/naga.webp',
@@ -1781,9 +1786,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 신화의 대표적 재앙 괴수 계보를 공유함' },
       { targetId: 'siren', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 짐승·새의 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' },
-      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' }
+      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' },
+      { targetId: 'cerberus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함' }
     ],
-    relatedIds: ['medusa', 'siren', 'manticore'],
+    relatedIds: ['medusa', 'siren', 'manticore', 'cerberus'],
     ready: true,
     red: {
       image: 'media/red/sphinx.webp',
@@ -1979,9 +1985,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 두아트를 항해하며 격돌하는 태양과 혼돈의 대립 쌍' },
       { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 내세 신화권의 핵심 주신격' },
-      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함' }
+      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함' },
+      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨' }
     ],
-    relatedIds: ['apep', 'anubis', 'ouroboros'],
+    relatedIds: ['apep', 'anubis', 'ouroboros', 'eye-of-horus'],
     ready: true,
     red: {
       image: 'media/red/ra.webp',
@@ -2180,9 +2187,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》에서 어머니 비나타의 속박과 암리타를 둘러싸고 대립하는 숙적 관계' }
+      { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》에서 어머니 비나타의 속박과 암리타를 둘러싸고 대립하는 숙적 관계' },
+      { targetId: 'rahu', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 아디파르바 동일 불멸 감로수(암리타) 쟁탈 서사에 함께 등장함' }
     ],
-    relatedIds: ['naga'],
+    relatedIds: ['naga', 'rahu'],
     ready: true,
     red: {
       image: 'media/red/garuda.webp',
@@ -2515,9 +2523,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'naga', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' }
+      { targetId: 'naga', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' },
+      { targetId: 'rakshasa', type: 'influenced_by', confidence: 'probable', note: '고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함' }
     ],
-    relatedIds: ['naga'],
+    relatedIds: ['naga', 'rakshasa'],
     ready: true,
     red: {
       image: 'media/red/vetala.webp',
@@ -2718,9 +2727,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 문헌군 내 북유럽 우주론과 거인·괴수 혈통 맥락을 공유함' },
       { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수' },
-      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침' }
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침' },
+      { targetId: 'mjolnir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》에서 토르가 묠니르를 휘둘러 요르문간드와 라그나로크까지 격돌하는 직접 대립 숙적 무기' }
     ],
-    relatedIds: ['ymir', 'fenrir', 'ouroboros'],
+    relatedIds: ['ymir', 'fenrir', 'ouroboros', 'mjolnir'],
     ready: true,
     red: {
       image: 'media/red/jormungandr.webp',
@@ -2920,9 +2930,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'amaterasu', type: 'derived_from', confidence: 'confirmed', note: '스사노오가 여덟 머리 뱀의 꼬리에서 얻어 누이 아마테라스에게 바친 삼종신기 신검에서 유래' }
+      { targetId: 'amaterasu', type: 'derived_from', confidence: 'confirmed', note: '스사노오가 여덟 머리 뱀의 꼬리에서 얻어 누이 아마테라스에게 바친 삼종신기 신검에서 유래' },
+      { targetId: 'yamata-no-orochi', type: 'derived_from', confidence: 'confirmed', note: '스사노오가 야마타노오로치를 베어 마지막 꼬리 속에서 꺼낸 신검에서 직접 유래함' }
     ],
-    relatedIds: ['amaterasu'],
+    relatedIds: ['amaterasu', 'yamata-no-orochi'],
     ready: true,
     red: {
       image: 'media/red/kusanagi.webp',
@@ -3054,9 +3065,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'pandoras-box', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화권에서 인간의 경계 침범과 금기 위반이 비극을 부르는 모티프' }
+      { targetId: 'pandoras-box', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화권에서 인간의 경계 침범과 금기 위반이 비극을 부르는 모티프' },
+      { targetId: 'labyrinth', type: 'influenced_by', confidence: 'confirmed', note: '다이달로스가 크레타 왕 미노스의 명으로 미궁을 짓고, 그 감금에서 탈출하려 밀랍 날개를 만든 동일 크레타 서사' }
     ],
-    relatedIds: ['pandoras-box'],
+    relatedIds: ['pandoras-box', 'labyrinth'],
     ready: true,
     red: {
       image: 'media/red/wings-of-icarus.webp',
@@ -3373,6 +3385,683 @@ export const ENTRIES = [
         { label: 'Internet Archive — E. A. W. Budge, The Gods of the Egyptians (1904)', url: 'https://archive.org/details/cu31924092320518' },
         { label: '위키백과 — 아펩', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%ED%8E%A9' },
         { label: 'Wikipedia — Apophis', url: 'https://en.wikipedia.org/wiki/Apophis' }
+      ]
+    }
+  },
+  {
+    id: 'yamata-no-orochi',
+    no: 62,
+    nameKo: '야마타노오로치',
+    nameEn: 'YAMATA NO OROCHI',
+    nameOrig: '八岐大蛇 / Yamata no Orochi',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '드래곤', '괴수', '금기'],
+    summary: '여덟 머리와 여덟 꼬리를 끌고 강 범람과 인신 공양을 부르다 스사노오에게 베여 꼬리 속에서 신검을 남겼다는 일본 신화의 거대 뱀.',
+    culture: ['일본 고대 《고사기》·《일본서기》 이즈모 신화'],
+    origin: {
+      firstRecorded: '《고사기》(712년) 상권 및 《일본서기》(720년) 권1 신대(神代) 상',
+      culture: '일본 고대 이즈모 수해·제철(다타라) 신화',
+      spread: '일본 전역 신토 제의·카구라(신악)·요괴 민속',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 여덟 머리 뱀을 베어 꼬리 속에서 쿠사나기노쓰루기를 꺼낸 직접 원형' },
+      { targetId: 'amaterasu', type: 'influenced_by', confidence: 'confirmed', note: '스사노오가 퇴치한 오로치에서 나온 신검을 누이 아마테라스에게 헌상한 동일 기키(記紀) 신화 계보' }
+    ],
+    relatedIds: ['kusanagi', 'amaterasu'],
+    ready: true,
+    red: {
+      image: 'media/red/yamata-no-orochi.webp',
+      epigraph: '여덟 머리와 여덟 꼬리를 끌고 강물을 붉게 물들이던 뱀은, 마지막 꼬리 끝에서 신성한 검을 남기고 쓰러졌다.',
+      paragraphs: [
+        '산간 계곡 홍수 감시 CCTV가 짙은 밤안개 속 급류 위로 술 냄새가 밴 듯 붉게 엉긴 수면을 비추던 중, 렌즈 화각 양끝으로 굵은 비늘 띠 같은 검은 그림자 여덟 갈래가 서로 다른 방향으로 꿈틀거리며 스쳤다. 급류 너머 소나무 숲이 통째로 휘청인 직후 카메라가 물보라에 뒤덮였고, 이튿날 제방 모래톱엔 핏빛 황갈색 점액만 길게 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:YamataNoOrochi.jpg (Public domain)
+      image: 'media/blue/yamata-no-orochi.webp',
+      caption: '요슈 지카노부(楊洲周延)의 메이지 시대 우키요에 3매속 〈이즈모국 히노카와 야마타노오로치 퇴치〉 — 술독과 여덟 머리 뱀, 스사노오가 묘사돼 있다 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '야마타노오로치(八岐大蛇)는 일본 고대 신화에서 이즈모 지역 히이(肥) 강 상류에 출몰해 여덟 계곡과 여덟 봉우리에 걸칠 만큼 거대한 몸집을 지녔다는 전설의 큰 뱀이다. 꽈리처럼 붉게 빛나는 눈과 이끼·삼나무가 자란 등을 지녔으며, 해마다 처녀를 제물로 삼다가 폭풍의 신 스사노오에게 퇴치당했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘야마타(八岐)’는 여덟 갈래로 나뉜 것을, ‘오로치’는 고대 일본어로 거대한 뱀이나 영물 뱀을 뜻한다. 《고사기》(712)와 《일본서기》(720)에 실려 있으며, 여덟 갈래 강줄기가 범람하던 히이강의 치수(治水) 기억과 아울러 ‘붉은 배’·꼬리 속 철검이 시사하는 고대 이즈모 지역의 사철 제련(다타라 제철) 문화가 신화로 응집된 것으로 해석된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신화에 따르면 노부부 아시나즈치·테나즈치의 여덟 딸 가운데 일곱 명이 차례로 오로치에게 잡혀먹히고 막내 쿠시나다히메만 남았을 때 하늘에서 내려온 스사노오가 나타났다. 스사노오는 여덟 개의 문마다 독한 술(야시오리노사케)을 담은 큰 통을 두어 오로치가 여덟 머리를 모두 들이켜고 잠든 틈을 타 토막 냈다. 이때 마지막 꼬리를 베자 칼날이 이가 나갈 정도로 단단한 보검 아메노무라쿠모노쓰루기(후일의 쿠사나기노쓰루기)가 나왔고, 스사노오는 이를 아마테라스 오미카미에게 바쳤다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '여덟 머리 거대 용·뱀이라는 강렬한 시각 이미지 덕분에 일본 현대 대중문화에서 가장 빈번히 변주되는 신수다. 게임 《오오카미》의 핵심 보스와 《더 킹 오브 파이터즈》 시리즈의 오로치 일족 서사, 만화 《나루토》의 팔기(八岐) 술법 등 다수 작품이 야마타노오로치의 봉인과 술, 신검 전승을 직접 차용했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Nihongi (Book I)', url: 'https://en.wikisource.org/wiki/Nihongi/Book_I' },
+        { label: 'Wikimedia Commons — Toyohara Chikanobu, Yamata no Orochi', url: 'https://commons.wikimedia.org/wiki/File:YamataNoOrochi.jpg' },
+        { label: '위키백과 — 야마타노오로치', url: 'https://ko.wikipedia.org/wiki/%EC%95%BC%EB%A7%88%ED%83%80%EB%85%B8%EC%98%A4%EB%A1%9C%EC%B9%98' },
+        { label: 'Wikipedia — Yamata no Orochi', url: 'https://en.wikipedia.org/wiki/Yamata_no_Orochi' }
+      ]
+    }
+  },
+  {
+    id: 'quetzalcoatl',
+    no: 63,
+    nameKo: '케찰코아틀',
+    nameEn: 'QUETZALCOATL',
+    nameOrig: 'Quetzalcōātl',
+    region: 'americas-other',
+    regionLabel: 'MESOAMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '드래곤', '자연'],
+    summary: '케찰 새의 초록 깃털을 두른 뱀의 형상으로 바람·새벽별·인류 재창조를 관장하던 메소아메리카의 대표 신격.',
+    culture: ['아즈텍·톨텍·마야 등 메소아메리카 신화'],
+    origin: {
+      firstRecorded: '테오티우아칸 깃털 달린 뱀 신전(기원후 2~3세기) 및 《코덱스 라우드》·《플로렌스 코덱스》',
+      culture: '고대 중부 멕시코·메소아메리카 바람·새벽별(금성) 신앙',
+      spread: '멕시코 계곡·유카탄(쿠쿨칸)·과테말라 고지대(구쿠마츠) 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/quetzalcoatl.webp',
+      epigraph: '초록 깃털과 바람을 두른 뱀이 하늘 아래를 가로지를 때마다, 마른 대지 위로 비구름과 새벽빛이 열렸다.',
+      paragraphs: [
+        '고산 기상 관측탑의 타임랩스 카메라가 가뭄으로 갈라진 계단식 유적 상공에서 정오인데도 기압계가 급락하며 소용돌이치는 구름을 포착했다. 돌풍이 거세지던 프레임 구석으로 짙은 잿빛 구름 틈을 가르는 무지갯빛 광택의 비늘과 긴 깃털 띠 같은 띠 구름 일부가 휘돌아 스쳤고, 풍향계가 부러진 직후 유적 석단 위로 차가운 소나기가 쏟아졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg (Public domain)
+      image: 'media/blue/quetzalcoatl.webp',
+      caption: '15세기 스페인 정복 이전 그림문서 《코덱스 라우드》(Codex Laud) 19면 — 왼쪽의 깃털 달린 뱀 케찰코아틀과 오른쪽의 바람 신 에헤카틀이 함께 그려져 있다 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '케찰코아틀(Quetzalcōātl)은 아즈텍을 비롯한 메소아메리카 여러 문명이 널리 숭배한 ‘깃털 달린 뱀(Feathered Serpent)’ 신격이다. 하늘을 날아다니는 화려한 케찰 새의 깃털과 땅을 기는 방울뱀의 몸이 결합된 모습으로, 바람(에헤카틀)과 비·새벽별(금성)·학문·달력, 그리고 현세대 인류의 창조와 연결됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나와틀어 ‘케찰리(quetzalli, 화려한 꼬리 깃털 또는 귀한 케찰 새)’와 ‘코아틀(cōātl, 뱀)’이 합쳐져 ‘귀한 깃털을 지닌 뱀’을 뜻한다. 도상 자체는 테오티우아칸의 ‘깃털 달린 뱀 신전’(3세기경)과 올메크 문화까지 거슬러 올라가며, 마야 문명의 쿠쿨칸(Kukulkan) 및 키체 마야의 구쿠마츠(Qʼuqʼumatz)와 동일한 메소아메리카 원형을 공유한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아즈텍 창세 신화 〈다섯 개의 태양〉에 따르면, 케찰코아틀은 검은 테스카틀리포카의 경쟁자이자 세계가 멸망한 뒤 지하세계 믹틀란으로 내려가 죽은 자들의 뼈를 가져와 자신의 피를 뿌려 새 인류를 빚어낸 신이었다. 또한 톨텍의 통치자 토필친 케찰코아틀 전설과 맞물려 동쪽 바다로 뗏목을 타고 떠났다가 언젠가 돌아온다는 전승이 스페인 정복기 문헌에 기록되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '라틴아메리카 신화를 대표하는 상징으로서 《여신전생》·《페이트》 시리즈와 RPG·비디오 게임에서 거대한 깃털 뱀 또는 바람·태양 권능을 지닌 초월적 존재로 자주 등장한다. 멕시코·미국 남부에서 발견된 거대 익룡 케찰코아틀루스(Quetzalcoatlus)의 학명 역시 이 신격의 이름에서 유래했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Digital Florentine Codex (Getty) — Book 1 Folio 3r', url: 'https://florentinecodex.getty.edu/en/book/1/folio/3r' },
+        { label: 'Wikimedia Commons — Codex Laud Folio 19 (Quetzalcoatl)', url: 'https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg' },
+        { label: '위키백과 — 케찰코아틀', url: 'https://ko.wikipedia.org/wiki/%EC%BC%80%EC%B0%B0%EC%BD%94%EC%95%84%ED%8B%80' },
+        { label: 'Wikipedia — Quetzalcóatl', url: 'https://en.wikipedia.org/wiki/Quetzalc%C3%B3atl' }
+      ]
+    }
+  },
+  {
+    id: 'cerberus',
+    no: 64,
+    nameKo: '케르베로스',
+    nameEn: 'CERBERUS',
+    nameOrig: 'Κέρβερος / Cerberus',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '키메라', '금기'],
+    summary: '죽은 자들이 지하세계에서 빠져나오지 못하도록 세 개의 머리와 뱀 꼬리로 저승 문을 지키던 그리스 신화의 사냥개.',
+    culture: ['고대 그리스·로마 신화'],
+    origin: {
+      firstRecorded: '호메로스 《일리아스》·《오디세이아》 및 헤시오도스 《신통기》(기원전 8~7세기)',
+      culture: '고대 그리스 하데스·타르타로스 내세 문지기 전승',
+      spread: '그리스·로마 및 중세 단테 《신곡》 지옥편으로 계승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 저승·괴수 계보를 공유함' },
+      { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함' }
+    ],
+    relatedIds: ['medusa', 'sphinx'],
+    ready: true,
+    red: {
+      image: 'media/red/cerberus.webp',
+      epigraph: '지하 문턱을 지키던 세 머리의 사냥개는 산 자의 숨결을 쫓아 발목을 묶었고, 돌아서려는 자에게만 이빨을 드러냈다.',
+      paragraphs: [
+        '폐쇄된 탄광 수직 갱도 입구를 비추던 무인 적외선 트레일캠이 자정 직후 철창 안쪽에서 서로 다른 방향을 향해 컹컹 울리는 세 갈래의 개 짖는 소리를 동시에 녹음했다. 묵직한 발걸음에 흙먼지가 피어오른 틈으로 어둠 가장자리에 셋으로 갈라진 굵은 그림자와 뱀 꼬리처럼 휘어지는 검은 윤곽만 스쳤고, 철문이 안쪽에서 뜯기듯 휘어진 채 영상이 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Louvre_A481.jpg (Public domain)
+      image: 'media/blue/cerberus.webp',
+      caption: '기원전 510년경 로도스 카메이로스 출토 아티카 흑회식 암포라(루브르 박물관 A481) — 아테나와 헤라클레스 앞에 묶인 케르베로스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '케르베로스(Cerberus, 그리스어 케르베로스 Κέρβερος)는 그리스 신화에서 저승 신 하데스가 다스리는 지하세계 입구를 지키는 거대한 파수견이다. 보통 머리 셋과 뱀의 꼬리, 등 위에 솟은 뱀 갈기를 지닌 모습으로 묘사되며, 들어가는 망자는 반기되 밖으로 도망치려는 자는 결코 놓아 보내지 않았다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '가장 이른 문헌은 호메로스 《일리아스》·《오디세이아》에서 ‘하데스의 개’로 언급된 대목이며, 헤시오도스 《신통기》(310~312행)는 괴수 에키드나와 튀폰 사이에서 태어나 ‘청동 목소리를 내는 쉰 개의 머리’를 가졌다고 적었다. 후대 서사와 도기 미술에서 세 개의 머리 도상으로 정립됐으며, 인도유럽어족의 개 형태 저승 수호신(*ḱérberos, ‘얼룩진 자’)에서 유래했다는 비교언어학 가설도 제기된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '산 자 가운데 케르베로스를 통과한 사례는 극소수였다. 오르페우스는 리라 연주로 짐승을 잠재웠고, 프시케와 아이네이아스는 꿀이 섞인 수면 과자를 던져 재웠다. 가장 유명한 일화는 헤라클레스의 열두 번째 과업으로, 하데스의 허락 아래 무기 없이 맨손으로 케르베로스의 목을 제압해 지상으로 끌고 나갔다 돌아온 전승이다. 이때 케르베로스가 지상 햇빛을 보며 흘린 침에서 맹독 식물 투구꽃(아코니툼)이 자라났다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '단테의 《신곡》 지옥편(탐식 지옥의 괴수)과 밀턴의 문학을 거쳐 오늘날까지 ‘삼두(三頭) 지옥견’의 원형으로 확고하다. 《해리 포터와 마법사의 돌》의 세 머리 개 ‘플러피’부터 《데빌 메이 크라이》·《하데스》·《갓 오브 워》 등 여러 게임과 판타지 작품에서 저승이나 금역의 문지기로 끊임없이 재등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Hesiod, Theogony', url: 'https://en.wikisource.org/wiki/Theogony' },
+        { label: 'Wikimedia Commons — Herakles & Cerberus (Louvre A481)', url: 'https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Louvre_A481.jpg' },
+        { label: '위키백과 — 케르베로스', url: 'https://ko.wikipedia.org/wiki/%EC%BC%80%EB%A5%B4%EB%B2%A0%EB%A1%9C%EC%8A%A4' },
+        { label: 'Wikipedia — Cerberus', url: 'https://en.wikipedia.org/wiki/Cerberus' }
+      ]
+    }
+  },
+  {
+    id: 'rakshasa',
+    no: 65,
+    nameKo: '라크샤사',
+    nameEn: 'RAKSHASA',
+    nameOrig: 'राक्षस / Rākṣasa',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '악마', '변신', '괴담'],
+    summary: '밤이 깊어질수록 기력이 치솟으며 사람과 짐승으로 둔갑해 제사를 방해하고 산 자를 덮친다는 인도 신화의 악귀 종족.',
+    culture: ['인도 베다·힌두 서사시 및 불교(나찰) 전승'],
+    origin: {
+      firstRecorded: '《리그베다》·《아타르바베다》 및 서사시 《라마야나》·《마하바라타》',
+      culture: '고대 인도 아대륙 밤의 악령·식인 정령 신앙',
+      spread: '남아시아·동남아시아 힌두-불교 문화권(한역 ‘나찰 羅刹’)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함' }
+    ],
+    relatedIds: ['vetala'],
+    ready: true,
+    red: {
+      image: 'media/red/rakshasa.webp',
+      epigraph: '밤이 깊으면 사람의 가죽을 빌려 쓰고 길손을 속이던 악귀는, 피 냄새를 맡는 순간 송곳니를 감추지 못했다.',
+      paragraphs: [
+        '고목이 우거진 공동묘지 외곽 방범 카메라에 한밤중 흰 상복 차림으로 걸어가던 인물이 가로등 사각지대로 들어서자 어깨선이 기형적으로 뒤틀리는 장면이 찍혔다. 목이 기이하게 꺾인 채 프레임 구석 어둠 속으로 쪼그라든 그림자 사이로 붉은 안광 두 점이 스쳤고, 출동한 야간 순찰대가 도착했을 땐 부러진 나뭇가지 밑에 낯선 짐승 발톱 자국만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg (Public domain)
+      image: 'media/blue/rakshasa.webp',
+      caption: '18세기 인도 파하리(만디) 양식 《라마야나》 채색 세밀화 — 라크샤사 왕 라바나가 악귀 대군과 회의를 여는 장면, 보스턴 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라크샤사(Rākṣasa, 여성형 라크샤시)는 힌두교와 불교·자이나교 전승에 두루 등장하는 초자연적 존재로, 불교 한역 경전에서는 ‘나찰(羅刹)’로 음역됐다. 주로 밤과 화장터·어두운 숲에 출몰해 제사의식을 훼방 놓고, 자유자재로 모습을 바꾸며 인간을 현혹하거나 해치는 사나운 종족으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘라크샤스(rakṣas)’는 ‘해치다·파괴하다’ 또는 반대로 ‘경계하며 지키다(rakṣ-)’에서 유래했다는 설이 공존하며, 브라흐마가 태초의 물을 지키기 위해 빚어낸 존재 가운데 굶주림으로 서로를 물려 한 무리가 라크샤사가 되었다는 설화가 《비슈누 푸라나》 등에 전한다. 《리그베다》에서부터 밤에 활동하며 새나 개 모습으로 변신하는 위험한 영적 존재로 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '대서사시 《라마야나》는 랑카 섬의 열 머리 왕 라바나와 거인 동생 쿰바카르나, 황금 사슴으로 변해 라마와 시타를 유인한 마리차 등 수많은 라크샤사의 변신술과 무력을 집대성했다. 이들은 해가 진 뒤 자정에 가장 강해지며, 독이 묻은 손톱과 뾰족한 송곳니, 공중 비행 능력과 환술을 부리는 반면 새벽빛과 맹렬한 신성 의례에는 약한 것으로 그려진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '서구 판타지 《던전 앤 드래곤》에서 호랑이 머리와 거꾸로 꺾인 손바닥을 지닌 지능적 환술 악마로 정립되며 전 세계 RPG에 퍼졌고, 드라마 《수퍼내추럴》이나 《여신전생》·《파스모포비아》 같은 게임·호러 매체에서도 변신과 기만으로 사냥하는 괴이로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Ramayana', url: 'https://en.wikisource.org/wiki/The_Ramayana' },
+        { label: 'Project Gutenberg — The Rámáyan of Válmíki (Griffith)', url: 'https://www.gutenberg.org/ebooks/24869' },
+        { label: 'Wikimedia Commons — Ravana and the Rakshasas (MFA Boston)', url: 'https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg' },
+        { label: '위키백과 — 라크샤사', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%81%AC%EC%83%A4%EC%82%AC' }
+      ]
+    }
+  },
+  {
+    id: 'rahu',
+    no: 66,
+    nameKo: '라후',
+    nameEn: 'RAHU',
+    nameOrig: 'राहु / Rāhu',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'phenomenon',
+    tags: ['인도', '신격', '자연', '금기'],
+    summary: '불멸의 감로수를 훔쳐 마시다 목이 잘린 뒤에도 허공을 떠돌며 해와 달을 삼켜 일식·월식을 일으킨다는 그림자 존재.',
+    culture: ['인도 힌두·베다 천문학(나바그라하) 및 불교(나후라) 전승'],
+    origin: {
+      firstRecorded: '《아타르바베다》·《마하바라타》 아디파르바(유해 교반 설화)',
+      culture: '고대 인도 일식·월식 천문 신화 및 나바그라하(아홉 행성) 신앙',
+      spread: '인도 전역 및 티베트·동아시아 불교 천문(나후성 羅睺星)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'garuda', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 아디파르바 동일 불멸 감로수(암리타) 쟁탈 서사에 함께 등장함' },
+      { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 암리타 서사 계보를 공유함' }
+    ],
+    relatedIds: ['garuda', 'naga'],
+    ready: true,
+    red: {
+      image: 'media/red/rahu.webp',
+      epigraph: '불멸의 감로수를 훔쳐 마신 채 잘려 나간 머리는, 지금도 하늘을 떠돌며 해와 달을 입 안에 가뒀다.',
+      paragraphs: [
+        '천문대 태양 망원경과 지평선 광각 감시 카메라가 예고된 식(蝕) 주기와 무관한 정오 무렵 대낮 하늘이 순식간에 먹구름 없이 암전되는 이상 현상을 기록했다. 과노출 차단 필터 너머 태양 원반을 둥글게 파먹듯 덮친 검은 그림자 바깥으로 잘린 목선처럼 거친 암흑 경계가 번졌고, 통신 잡음 속 저주파 웅얼거림이 지나간 뒤에야 빛이 되돌아왔다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Rahu,_one_of_the_heavenly_bodies_of_the_astrology_of_India.jpg (CC BY-SA 4.0)
+      image: 'media/blue/rahu.webp',
+      caption: '13세기 인도 오디샤(Orissa) 석조 부조의 라후 상 — 양손에 초승달·그믐달을 쥔 반신(半身) 형상, 대영박물관 소장 (1951.7-20.2, CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라후(Rāhu)는 힌두교 신화와 인도 점성술(나바그라하)에서 목 아래 몸통 없이 머리만 남은 채 하늘을 떠도는 아수라(아홉 천체 중 하나)다. 잘린 몸통인 케투(Ketu)와 짝을 이루며, 천문학적으로는 달의 궤도와 황도가 만나는 교점(승교점)을 신격화해 일식과 월식을 일으키는 어둠의 그림자로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘라후’는 ‘붙잡는 자·가리는 자’라는 어근(rabh-)과 연결되며, 일식·월식을 일으키는 마귀 스바르바누(Svarbhānu)에서 출발했다. 《마하바라타》 아디파르바와 푸라나 문헌의 ‘우유 바다(유해) 휘젓기’ 대목에서 스바르바누의 목이 잘려 머리가 라후, 뱀 꼬리 몸통이 케투로 나뉘는 기원이 완성됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신들과 아수라들이 젖의 바다를 저어 불멸의 감로수(암리타)를 얻었을 때, 라후는 신으로 변장해 몰래 암리타를 들이켰다. 이를 지켜보던 태양신 수리야와 달의 신 찬드라가 비슈누에게 고하자 비슈누가 원반 무기(수다르샤나 차크라)를 던져 라후의 목을 베어 버렸다. 그러나 암리타가 이미 목구멍에 닿았기에 불멸이 된 머리는 죽지 않았고, 원한을 품은 채 주기적으로 해와 달을 삼키려 쫓아다니나 목이 잘려 있어 입으로 삼켜도 아래로 빠져나가기 때문에 식(蝕)이 영구히 이어지지 못한다고 설명된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '불교를 거쳐 동아시아에 전해진 뒤 ‘나후(羅睺)’ 또는 구요성(九曜星) 중 ‘라후성’이라는 흉성 이름으로 자리 잡았다. 현대 창작물에서는 《그랑블루 판타지》와 인도·아시아 배경 판타지, 《나루토》 등에서 일식·어둠을 부르거나 빛을 삼키는 그림자 괴수·천체 술법의 모티프로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Mahabharata Book 1, Adi Parva Section XIX', url: 'https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_XIX' },
+        { label: 'Wikimedia Commons — Rahu Relief (British Museum 1951.7-20.2)', url: 'https://commons.wikimedia.org/wiki/File:Rahu,_one_of_the_heavenly_bodies_of_the_astrology_of_India.jpg' },
+        { label: '위키백과 — 라후', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%9B%84' },
+        { label: 'Wikipedia — Rahu', url: 'https://en.wikipedia.org/wiki/Rahu' }
+      ]
+    }
+  },
+  {
+    id: 'will-o-the-wisp',
+    no: 67,
+    nameKo: '윌 오 더 위습',
+    nameEn: 'WILL-O\'-THE-WISP',
+    nameOrig: 'Will-o\'-the-wisp / Ignis Fatuus',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'phenomenon',
+    tags: ['유럽', '유령', '자연', '괴담'],
+    summary: '밤안개 낀 늪과 황무지 위를 떠돌며 등불인 척 행인을 유인해 수렁 속으로 끌어들이는 유럽 민속의 도깨비불 현상.',
+    culture: ['영국·독일·북서유럽 민간 전승'],
+    origin: {
+      firstRecorded: '중세 라틴어 자연지 문헌(이그니스 파투우스, 16세기 이후 기록) 및 17세기 영국 민속 문헌',
+      culture: '유럽 늪지대 유령 등불(도깨비불) 민속 및 연소 가스 자연 현상',
+      spread: '영국·독일(이르리히트)·스칸디나비아·북미 전역 민속',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/will-o-the-wisp.webp',
+      epigraph: '습지 안개 너머 등불처럼 일렁이며 나그네를 부르던 푸른 불꽃은, 발을 딛는 순간 수렁 깊은 곳으로 꺼졌다.',
+      paragraphs: [
+        '늪지 생태 모니터링용 야간 트레일캠이 바람 한 점 없는 습지 수면 위 열 센서가 전혀 반응하지 않는 청백색 발광체 여럿을 잡아냈다. 열화상 채널엔 영하권 냉기만 찍히는데도 광학 렌즈 속 불빛들은 마치 누군가 손에 쥔 랜턴처럼 탐방로를 벗어나 깊은 수렁 쪽으로 천천히 멀어졌고, 뒤따른 수색대의 장화만 진흙 턱에 꽂힌 채 회수됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg (Public domain)
+      image: 'media/blue/will-o-the-wisp.webp',
+      caption: '아르놀트 뵈클린 작(1862/1882) 〈도깨비불(Das Irrlicht)〉 — 어두운 숲과 습지 가장자리에서 여행자를 유인하는 희미한 빛, 게오르크 셰퍼 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '윌 오 더 위습(Will-o\'-the-wisp)은 밤에 늪이나 이탄지·공동묘지 위를 낮게 떠돌며 길손을 헷갈리게 만드는 푸르스름한 대기 발광 현상과 그에 얽힌 유럽 민속을 가리킨다. 쫓아가려 할수록 멀어지며 안전한 길을 벗어나 깊은 늪에 빠지게 만든다고 하여 ‘어리석은 불’이라는 뜻의 라틴어 ‘이그니스 파투우스(ignis fatuus)’로도 불렸다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘위습(wisp)’은 옛날 길 안내용 횃불로 묶어 쓰던 마른 짚단이나 막대기를 뜻하며, ‘등불 든 윌(Will of the torch)’이라는 의인화 명칭이 17세기 영국에서 정착했다. 독일에서는 ‘미혹하는 빛’이라는 뜻의 ‘이르리히트(Irrlicht)’, 프랑스에서는 ‘푀 폴레(feu follet)’라 불렀으며, 자연과학적으로는 늪 밑바닥의 유기물 부패로 발생한 메탄·포스핀(PH₃) 가스가 공기 중에서 자연 발화하는 냉광(냉불) 현상으로 설명되곤 한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민담에서는 생전 죄를 지어 천국에도 지옥에도 가지 못한 ‘대장장이 윌(또는 잭)’이 악마에게서 받은 석탄 불씨 하나를 순무 속에 담아 영원히 늪을 헤매는 이야기(할로윈 잭 오 랜턴 기원담의 일부)나, 세례받지 못한 영혼·장난기 많은 요정이 등불을 흔들어 길손을 조난시키는 전설로 변주됐다. 이 빛을 보고 이름을 부르거나 욕하면 불꽃이 코앞까지 덮친다는 금기도 함께 전해졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '한국어의 ‘도깨비불’과 번역어로 자주 대응되며, 판타지와 게임에서 빠지지 않는 유령 불꽃 원형이 됐다. 픽사 애니메이션 《메리다와 마법의 숲》에서 주인공을 운명의 장소로 안내하는 푸른 불빛, 《포켓몬스터》의 기술 ‘도깨비불’, 《엘더 스크롤》과 《던전 앤 드래곤》의 늪지 몬스터로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Arnold Böcklin, Das Irrlicht', url: 'https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg' },
+        { label: '위키백과 — 도깨비불', url: 'https://ko.wikipedia.org/wiki/%EB%8F%84%EA%B9%A8%EB%B9%84%EB%B6%88' },
+        { label: 'Wikipedia — Will-o\'-the-wisp', url: 'https://en.wikipedia.org/wiki/Will-o%27-the-wisp' }
+      ]
+    }
+  },
+  {
+    id: 'labyrinth',
+    no: 68,
+    nameKo: '크노소스 미궁',
+    nameEn: 'LABYRINTH',
+    nameOrig: 'Λαβύρινθος / Labyrinth',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'remnant',
+    tags: ['그리스', '유물', '금기'],
+    summary: '반우반인 괴물 미노타우로스를 가두기 위해 장인 다이달로스가 한 번 들어가면 빠져나올 수 없게 지었다는 크레타의 미궁.',
+    culture: ['고대 크레타·그리스 신화'],
+    origin: {
+      firstRecorded: '헤로도토스 《역사》·아폴로도로스 《비블리오테케》·오비디우스 《변신 이야기》 제8권',
+      culture: '고대 크레타 미노스 문명(크노소스 궁전) 기억 및 그리스 영웅 신화',
+      spread: '그리스·로마 모자이크, 중세 성당 바닥 문양 및 전 세계 미로 상징',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'wings-of-icarus', type: 'influenced_by', confidence: 'confirmed', note: '다이달로스가 크레타 왕 미노스의 명으로 미궁을 짓고, 그 감금에서 탈출하려 밀랍 날개를 만든 동일 크레타 서사' }
+    ],
+    relatedIds: ['wings-of-icarus'],
+    ready: true,
+    red: {
+      image: 'media/red/labyrinth.webp',
+      epigraph: '한 번 발을 들이면 빠져나올 수 없도록 엇갈리게 짠 돌벽의 미궁은, 중심부에 갇힌 괴수의 울음만 되울렸다.',
+      paragraphs: [
+        '고대 석조 유적 하부 동굴을 탐사하던 지중 투과 레이더와 원격 주행 로봇이 설계도상 존재하지 않는 직각 복도 층위를 찾아냈다. 좁은 석벽 틈새로 기어든 내시경 카메라가 칠흑 같은 모퉁이를 돌 때마다 자이로 센서가 방향을 잃고 맴돌았으며, 바닥에 끊어진 붉은 실타래 올처럼 낡은 섬유 조각 앞에서 육중한 콧김 소리가 잡힌 직후 교신이 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Knosos_-_330-300_BC_-_silver_stater_-_head_of_Ariadne_-_labyrinth_-_Berlin_MK_AM.jpg (CC BY-SA 4.0)
+      image: 'media/blue/labyrinth.webp',
+      caption: '기원전 330~300년경 크레타 크노소스에서 발행된 은화 스타테르 뒷면 — 정사각 미궁 도안이 새겨져 있다, 베를린 화폐박물관 소장 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '크노소스 미궁(라비린토스 Λαβύρινθος)은 그리스 신화에서 크레타 왕 미노스가 소 머리 괴물 미노타우로스를 가두기 위해 당대 최고의 장인 다이달로스에게 명령해 세운 거대한 건축물이다. 한 번 들어가면 방향 감각을 완전히 잃고 영원히 출구를 찾을 수 없도록 교묘히 설계된 이 구조물은 이후 ‘미로(labyrinth)’라는 어휘의 직접 기원이 됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '그리스어 ‘라비린토스’는 미노아 문명의 의식용 쌍날 도끼를 뜻하는 ‘라브리스(labrys)’와 연관되어 ‘양날 도끼의 집’ 곧 크노소스 궁전의 복잡한 다실 구조를 가리켰다는 설이 유력하다. 고대 크노소스 도시 국가가 발행한 은화 뒷면에는 이미 기원전 5~4세기부터 정교한 미궁 도안이 도시 문장으로 새겨졌으며, 20세기 초 아서 에번스가 발굴한 실제 크노소스 궁전의 방대한 다층 회랑이 신화 형성에 영향을 준 것으로 평가된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아테네는 해마다 소년·소녀 열네 명을 크레타로 보내 미궁 속 미노타우로스에게 바쳐야 했다. 왕자 테세우스가 공주 아리아드네의 도움으로 붉은 실타래(아리아드네의 실)를 문설주에 매고 안으로 들어가 괴물을 쓰러뜨린 뒤 실을 되감아 탈출하자, 미노스 왕은 비밀이 새어 나간 책임을 물어 설계자 다이달로스와 아들 이카루스를 미궁(또는 높은 탑)에 가뒀고, 두 사람은 새 깃털과 밀랍 날개를 만들어 탈출을 시도했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '끝없이 꺾이는 지하 회랑과 중심부의 괴수라는 공간 구조는 현대 서스펜스·던전 크롤러 장르의 원형이 됐다. 호르헤 루이스 보르헤스의 소설부터 영화 《판의 미로》·《라비린스》, 소설 《퍼시 잭슨》 시리즈, 그리고 게임 《울트라킬》·《페르소나》 등의 ‘미궁/던전’ 설정 전반에 깊은 영향을 미쳤다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Ovid, Metamorphoses (Daedalus & Labyrinth)', url: 'https://en.wikisource.org/wiki/Translation:Metamorphoses/Daedalus_and_Icarus' },
+        { label: 'Wikimedia Commons — Silver Stater of Knossos (Berlin MK)', url: 'https://commons.wikimedia.org/wiki/File:Knosos_-_330-300_BC_-_silver_stater_-_head_of_Ariadne_-_labyrinth_-_Berlin_MK_AM.jpg' },
+        { label: '위키백과 — 라비린토스', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%B9%84%EB%A6%B0%ED%86%A0%EC%8A%A4' },
+        { label: 'Wikipedia — Labyrinth', url: 'https://en.wikipedia.org/wiki/Labyrinth' }
+      ]
+    }
+  },
+  {
+    id: 'atlantis',
+    no: 69,
+    nameKo: '아틀란티스',
+    nameEn: 'ATLANTIS',
+    nameOrig: 'Ἀτλαντὶς νῆσος / Atlantis',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'remnant',
+    tags: ['그리스', '유물', '금기'],
+    summary: '동심원 운하와 오리할콘 성벽을 두른 채 번영하다 오만에 빠져 하룻밤 지진 끝에 대양 밑으로 가라앉았다는 전설의 섬.',
+    culture: ['고대 그리스 플라톤 문헌 및 근현대 해양 전승'],
+    origin: {
+      firstRecorded: '플라톤 대화편 《티마이오스》·《크리티아스》(기원전 360년경)',
+      culture: '고대 그리스 철학·정치 우화(미노아 테라/산토리니 분화 기억 반영설)',
+      spread: '헬레니즘·르네상스(베이컨·키르허) 및 근대 해저 문명 전설',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/atlantis.webp',
+      epigraph: '동심원 운하와 붉은 금속 성벽을 두르던 교만한 섬 도시는, 하룻밤의 지진과 해일 끝에 깊은 물밑으로 가라앉았다.',
+      paragraphs: [
+        '대양 해저 지형을 훑던 심해 음향 측심기(소나)가 해저 평원 수천 미터 아래에서 자연 지질로는 형성될 수 없는 완벽한 삼중 동심원 성벽과 수로 패턴을 포착했다. 탐사용 무인 잠수정의 탁한 조명 아래 모서리가 깎인 거대한 주상 돌기둥 일부와 붉게 산화된 구리빛 금속 판재 틈새만 스쳤고, 돌연 솟구친 해저 진흙 기둥에 렌즈가 덮이며 잠수정이 유실됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Atlantis_Kircher_Mundus_subterraneus_1678.jpg (Public domain)
+      image: 'media/blue/atlantis.webp',
+      caption: '아타나시우스 키르허 《지하세계》(Mundus Subterraneus, 1664/1678)에 실린 아틀란티스 지도 동판화 — 이베리아·아프리카와 아메리카 사이의 거대한 섬으로 그려져 있다 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아틀란티스(Atlantis)는 고대 그리스 철학자 플라톤의 저작 《티마이오스》와 《크리티아스》에서 처음 등장하는 전설의 섬 대륙이다. ‘헤라클레스의 기둥(지브롤터 해협)’ 너머 대서양에 자리 잡고 막강한 해군력과 진귀한 금속 오리할콘으로 번영했으나, 탐욕과 오만에 물들어 원시 아테네와의 전쟁에 패한 뒤 단 하룻밤의 지진과 대홍수로 바다 깊숙이 침몰했다고 기록됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘아틀라스의 섬(Atlantis nesos)’이라는 뜻으로, 바다 신 포세이돈이 인간 여인 클레이토와의 사이에서 낳은 열 아들 중 맏이 아틀라스의 이름에서 비롯했다. 현대 고전학계와 고고학계에서는 플라톤이 이상 국가 아테네의 도덕적 우월성을 대비시키기 위해 지어낸 정치적 우화로 보는 견해가 지배적이지만, 청동기 시대 미노아 문명과 테라(산토리니) 화산 대폭발의 기억이 이집트 기록을 거쳐 투영됐을 가능성도 꾸준히 논의된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《크리티아스》의 묘사에 따르면 아틀란티스의 수도는 포세이돈이 언덕 주위를 물과 육지의 고리로 세 겹·두 겹씩 동심원 형태로 둘러 만든 거대 계획도시였다. 성벽은 바깥부터 청동·주석, 그리고 불처럼 붉게 빛나는 미지의 금속 ‘오리할콘(orichalcum)’으로 도금돼 있었다. 그러나 신의 혈통이 옅어지고 정복욕이 커지자 제우스가 징벌을 결정한 대목 직후 플라톤의 대화편이 미완으로 끊기면서 수세기에 걸친 탐험과 상상을 낳았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '19세기 이그나티우스 도넬리의 저작 이후 실존 잃어버린 초고대 문명의 대명사가 되었고, 쥘 베른 《해저 2만리》의 네모 선장이 잠수함으로 방문하는 장면을 필두로 디즈니 《아틀란티스: 잃어버린 제국》, 《아쿠아맨》, 《유희왕》·《어쌔신 크리드 오디세이》 등 수많은 작품에서 해저 유적·초문명의 원형으로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Plato, Timaeus (Jowett)', url: 'https://en.wikisource.org/wiki/Timaeus_(Jowett)' },
+        { label: 'Wikisource — Plato, Critias (Jowett)', url: 'https://en.wikisource.org/wiki/Critias_(Jowett)' },
+        { label: 'Wikimedia Commons — Athanasius Kircher, Map of Atlantis (1678)', url: 'https://commons.wikimedia.org/wiki/File:Atlantis_Kircher_Mundus_subterraneus_1678.jpg' },
+        { label: '위키백과 — 아틀란티스', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%ED%8B%80%EB%9E%80%ED%8B%B0%EC%8A%A4' }
+      ]
+    }
+  },
+  {
+    id: 'eye-of-horus',
+    no: 70,
+    nameKo: '호루스의 눈',
+    nameEn: 'EYE OF HORUS',
+    nameOrig: 'wḏꜣt / Wedjat, Eye of Horus',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'artifact',
+    tags: ['이집트', '유물', '신격', '금기'],
+    summary: '세트와의 혈투 중 여섯 조각으로 찢겼으나 토트의 치유로 온전해진 뒤 산 자와 망자를 지키는 호부가 된 고대 이집트의 신성한 눈.',
+    culture: ['고대 이집트 장례·호부 신앙'],
+    origin: {
+      firstRecorded: '고왕국 《피라미드 텍스트》 및 신왕국 《사자의 서》·각종 파이앙스 우제트 호부',
+      culture: '고대 이집트 호루스·오시리스 재생 신앙 및 수호 부적 전통',
+      spread: '이집트 전역 무덤 부장품·지중해 항해선 뱃머리 문양',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨' },
+      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함' }
+    ],
+    relatedIds: ['ra', 'anubis'],
+    ready: true,
+    red: {
+      image: 'media/red/eye-of-horus.webp',
+      epigraph: '싸움 속에서 여섯 조각으로 찢겨 흩어졌던 신의 왼쪽 눈은, 되찾아 맞춰진 뒤로도 산 자와 죽은 자를 내려다봤다.',
+      paragraphs: [
+        '고고학 수장고의 야간 보안 CCTV가 유리 진열장 안 청록빛 도자기 눈 부적 하나만 유독 어둠 속에서 미세하게 회전하는 듯한 프레임을 기록했다. 정면 진열대 유리가 안쪽에서 맺힌 성애로 반쯤 흐려진 가운데 눈동자 부위가 천천히 카메라 렌즈를 향하자 수장고 내 모든 인체 감지 센서가 오작동하며 경보가 울렸고, 다음 날 아침 부적 표면엔 미세한 틈만 번졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg (CC0 1.0)
+      image: 'media/blue/eye-of-horus.webp',
+      caption: '고대 이집트 제3중간기~후기 왕조 청록 파이앙스 우제트(호루스의 눈) 호부, 메트로폴리탄 미술관 소장 (26.7.1032, CC0 1.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '호루스의 눈(우제트 Wedjat, 𓂀)은 매의 머리를 한 하늘의 신 호루스의 왼쪽 눈을 형상화한 고대 이집트 최대의 수호·치유 부적(호부)이다. 눈썹과 눈동자 아래로 매의 뺨 무늬와 눈물방울 모양 장식이 더해진 도상은 사악한 기운을 물리치고 상처를 회복시키며 망자의 육신을 온전히 보존하는 힘을 지녔다고 믿어졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트어 ‘우제트(wḏꜣt)’는 ‘온전한 것·건강한 것·치유된 것’을 뜻한다. 《피라미드 텍스트》에서 호루스가 사막과 혼돈의 신 세트와 왕좌를 두고 싸우다 왼쪽 눈을 잃거나 여섯 조각으로 찢겼으나, 지혜의 신 토트가 조각을 모아 다시 맞춰주어 온전해졌다는 신화에서 유래했다. 또한 눈의 각 부위가 1/2, 1/4, 1/8, 1/16, 1/32, 1/64(합 63/64) 분수를 나타낸다는 고대 이집트 곡물 계량 단위의 상징으로도 널리 해석됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '치유된 호루스의 눈은 호루스가 죽은 아버지 오시리스에게 바쳐 내세의 생명을 되살린 제물로 여겨졌다. 그 때문에 이집트인들은 미라의 복부 절개 부위 위에 금속·파이앙스 우제트 판을 덮어 썩지 않기를 기원했고, 목관 바깥면과 배의 뱃머리에 두 눈을 그려 망자와 항해자가 앞길을 볼 수 있게 했다. 태양과 결합된 오른쪽 눈은 ‘라의 눈’과 종종 짝을 이뤄 적을 불태우는 권능으로 묘사됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '지중해 선박의 이물 눈 장식과 서양 오컬트·미스터리 도상의 핵심 상징으로 살아남았다. 만화·애니메이션 《유희왕》의 ‘천년 아이템’과 어둠의 게임 서사를 비롯해, 《문 나이트》·《어쌔신 크리드 오리진》·《오버워치》 등 이집트 신화 모티프를 다루는 현대 매체에서 감시와 초자연적 각성의 유물로 빠짐없이 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Wedjat Eye Amulet (MET 26.7.1032)', url: 'https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg' },
+        { label: '위키백과 — 호루스의 눈', url: 'https://ko.wikipedia.org/wiki/%ED%98%B8%EB%A3%A8%EC%8A%A4%EC%9D%98_%EB%88%88' },
+        { label: 'Wikipedia — Eye of Horus', url: 'https://en.wikipedia.org/wiki/Eye_of_Horus' }
+      ]
+    }
+  },
+  {
+    id: 'mjolnir',
+    no: 71,
+    nameKo: '묠니르',
+    nameEn: 'MJOLNIR',
+    nameOrig: 'Mjǫllnir',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'artifact',
+    tags: ['북유럽', '유물', '자연', '금기'],
+    summary: '난쟁이 장인이 벼려낸 짧은 자루의 천둥 망치로, 목표를 부순 뒤 주인의 손으로 되돌아와 아스가르드와 미드가르드를 지켰다는 북유럽 신화의 신기.',
+    culture: ['북유럽·노르드 에다(Edda) 신화 및 바이킹 시대 호부'],
+    origin: {
+      firstRecorded: '《고 에다》 〈스림의 노래〉·〈바프스루드니르가 말하기를〉 및 《산문 에다》 〈시어법〉(약 1220년)',
+      culture: '게르만·노르드 천둥신 토르 신앙 및 스칸디나비아 은제 망치 펜던트 전통',
+      spread: '아이슬란드·스칸디나비아·영국 데인로(Danelaw) 등 바이킹 문화권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》에서 토르가 묠니르를 휘둘러 요르문간드와 라그나로크까지 격돌하는 직접 대립 숙적 무기' },
+      { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《산문 에다》 서리 거인들을 타도하고 북유럽 세계 질서를 지키는 동일 에다 계보를 공유함' }
+    ],
+    relatedIds: ['jormungandr', 'ymir'],
+    ready: true,
+    red: {
+      image: 'media/red/mjolnir.webp',
+      epigraph: '짧은 자루를 쥔 채 번개와 함께 던져진 거대한 망치는, 거인의 두개골을 부순 뒤 어김없이 주인의 손으로 되돌아왔다.',
+      paragraphs: [
+        '고위도 고원 지대의 낙뢰 감시 고속 카메라가 마른하늘 한 점에 수십 차례 연속 내리꽂힌 이상 방전 지점을 촬영했다. 현장 조사용 드론 카메라가 검게 유리질로 녹아내린 현무암 구덩이 가장자리로 반쯤 묻힌 은빛 부적 형태의 묵직한 망치 머리 모서리를 비춘 찰나, 공기 중 정전기가 폭주하며 드론과 지면 장비의 나침반이 일제히 한 방향만 가리킨 채 멈췄다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Torshammare_fr_Sk%C3%A5ne_(KVHoA_Akademiens_M%C3%A5nadsblad_1895_s102_fig82)_vit_bakgr.jpg (Public domain)
+      image: 'media/blue/mjolnir.webp',
+      caption: '스웨덴 스코네(Skåne) 출토 바이킹 시대 은제 세공 묠니르 펜던트(스톡홀름 스웨덴 역사박물관 SHM 9822:810)의 1895년 목판 도판 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '묠니르(Mjǫllnir)는 북유럽 신화의 천둥과 폭풍의 신 토르가 지닌 무쇠 망치다. 어떤 방패도 뚫고 던져도 절대로 빗나가지 않으며 목표를 산산조각 낸 뒤에는 부메랑처럼 반드시 토르의 손아귀로 되돌아온다고 전해져, 서리 거인들과 종말의 괴수로부터 신들과 인간의 세계를 지키는 최강의 무기로 숭배됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘묠니르(Mjǫllnir)’는 ‘부수는 자·분쇄자’ 또는 번개의 섬광(‘빛나는 것’)과 어원이 닿아 있는 것으로 해석된다. 《산문 에다》 〈시어법〉에 따르면 로키의 계략으로 시프의 황금 머리카락을 되갚아야 했을 때, 난쟁이 대장장이 브로크와 에이트리가 목숨을 건 내기 끝에 쇠망치를 벼려냈으나 파리(로키의 변신)가 풀무질하던 브로크의 눈꺼풀을 물어 자루가 유독 짧게 완성됐다고 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '묠니르는 파괴의 무기인 동시에 축복과 정화의 의례 도구이기도 했다. 토르는 자신의 염소 탕그리스니르와 탕그뇨스트의 뼈 위에 묠니르를 휘둘러 되살렸으며, 〈스림의 노래〉에서는 거인 왕 스림이 묠니르를 훔쳐 가자 토르가 여신 프레이야로 여장하고 잠입해 결혼식 축성 순간 망치를 되찾아 거인 일족을 전멸시켰다. 바이킹 시대에는 기독교 십자가에 맞서는 수호 부적으로 스칸디나비아 전역에서 은·청동 묠니르 목걸이를 널리 착용했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '마블 코믹스와 마블 시네마틱 유니버스(MCU)에서 ‘고결한 자격자만 들 수 있는 마법 망치’로 각색되며 현대 대중에게 가장 널리 알려진 신화 무기가 됐다. 이 밖에도 《갓 오브 워 라그나로크》와 《트와일라잇》·《리그 오브 레전드》·《에이지 오브 미쏠로지》 등 수많은 작품에서 번개·천둥 무기의 대표 원형으로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Prose Edda (Skáldskaparmál)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l' },
+        { label: 'Wikimedia Commons — Silver Thor\'s Hammer from Skåne (1895)', url: 'https://commons.wikimedia.org/wiki/File:Torshammare_fr_Sk%C3%A5ne_(KVHoA_Akademiens_M%C3%A5nadsblad_1895_s102_fig82)_vit_bakgr.jpg' },
+        { label: '위키백과 — 묠니르', url: 'https://ko.wikipedia.org/wiki/%EB%AC%A0%EB%8B%88%EB%A5%B4' },
+        { label: 'Wikipedia — Mjölnir', url: 'https://en.wikipedia.org/wiki/Mj%C3%B6lnir' }
       ]
     }
   }
