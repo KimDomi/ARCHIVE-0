@@ -108,6 +108,13 @@ assert.ok(filterEntries({ caseType: 'artifact' }).some((e) => e.id === 'pandoras
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
 assert.equal(koSorted[koSorted.length - 1].id, 'eye-of-horus', 'Last Korean-sorted entry should be 호루스의 눈');
+const xiezhiEntry = ENTRY_MAP.get('xiezhi');
+assert.ok(xiezhiEntry.relations.some((r) => r.targetId === 'haetae' && r.type === 'origin'), 'xiezhi should reference haetae as origin');
+const kitsuneEntry = ENTRY_MAP.get('kitsune');
+assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'gumiho' && r.type === 'variant_of'), 'kitsune should reference gumiho as variant_of');
+assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'sessho-seki' && r.type === 'origin'), 'kitsune should reference sessho-seki as origin');
+const andvaranautEntry = ENTRY_MAP.get('andvaranaut');
+assert.ok(andvaranautEntry.relations.some((r) => r.targetId === 'fafnir' && r.type === 'origin'), 'andvaranaut should reference fafnir as origin');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
