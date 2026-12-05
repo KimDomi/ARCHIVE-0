@@ -81,13 +81,14 @@ for (const e of READY_ENTRIES) {
 const allRelations = READY_ENTRIES.flatMap((e) => e.relations);
 const similarRatio = allRelations.filter((r) => r.type === 'similar_to').length / allRelations.length;
 const uncertainRatio = allRelations.filter((r) => r.confidence === 'uncertain').length / allRelations.length;
-assert.ok(similarRatio < 0.30, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep < 30%`);
-assert.ok(uncertainRatio < 0.10, `Too many uncertain links (${(uncertainRatio * 100).toFixed(1)}%), keep < 10%`);
+assert.ok(similarRatio <= 0.15, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep <= 15%`);
+assert.equal(uncertainRatio, 0, `Expected 0 uncertain links, got ${(uncertainRatio * 100).toFixed(1)}%`);
 assert.equal(ENTRY_MAP.get('amaterasu')?.relations?.find((r) => r.targetId === 'kusanagi')?.type, 'origin');
 assert.equal(ENTRY_MAP.get('kusanagi')?.relations?.find((r) => r.targetId === 'amaterasu')?.type, 'derived_from');
 assert.equal(ENTRY_MAP.get('ra')?.relations?.find((r) => r.targetId === 'apep')?.type, 'influenced_by');
 assert.equal(ENTRY_MAP.get('anubis')?.relations?.find((r) => r.targetId === 'ammit')?.type, 'influenced_by');
 assert.equal(ENTRY_MAP.get('pazuzu')?.relations?.find((r) => r.targetId === 'lamashtu')?.type, 'influenced_by');
+assert.equal(ENTRY_MAP.get('roc')?.relations?.find((r) => r.targetId === 'thunderbird')?.type, 'similar_to');
 assert.equal(ENTRY_MAP.get('kraken')?.relatedIds?.length, 0, 'kraken should not be padded with superficial sea/size links');
 
 assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
