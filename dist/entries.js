@@ -2126,6 +2126,211 @@ export const ENTRIES = [
         { label: 'Wikipedia — Roc (mythology)', url: 'https://en.wikipedia.org/wiki/Roc_(mythology)' }
       ]
     }
+  },
+  {
+    id: 'taotie',
+    no: 43,
+    nameKo: '도철',
+    nameEn: 'TAOTIE',
+    nameOrig: '饕餮',
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴수', '금기'],
+    summary: '양의 몸과 호랑이 이빨, 겨드랑이의 눈을 지닌 채 만물을 집어삼키다 제 몸까지 해쳤다는 고대 중국의 탐식 흉수.',
+    culture: ['중국 고대 《산해경》·청동기 신화 계보'],
+    origin: {
+      firstRecorded: '선진 문헌 《좌전》·《여씨춘추》·《산해경》 북산경(포효) 및 상·주 청동기 도철문',
+      culture: '고대 중국 상·주대 제사 도상 및 사흉(四凶) 설화',
+      spread: '중국 전역 및 동아시아 한자 문화권',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'uncertain', note: '채워지지 않는 식욕과 인육 탐식의 금기 괴수라는 공통 모티프' },
+      { targetId: 'fafnir', type: 'similar_to', confidence: 'uncertain', note: '지나친 탐욕이 스스로를 파멸과 괴물로 몰아넣는 서사 유사' }
+    ],
+    relatedIds: ['wendigo', 'fafnir'],
+    ready: true,
+    red: {
+      image: 'media/red/taotie.webp',
+      epigraph: '허기를 채우려 만물을 삼키던 짐승은 아기 울음소리로 사냥감을 불렀고, 마침내 제 아랫몸마저 먹어 치웠다.',
+      paragraphs: [
+        '폐쇄된 광산 갱도 안쪽으로 보낸 탐사 로버가 흙더미 뒤에서 끊어질 듯 우는 아기 소리를 잡아냈다. 약한 작업등 불빛 끝, 바위 모서리에 반쯤 가린 거대한 짐승의 윗턱과 겨드랑이 위치에서 번득이는 두 개의 눈알 같은 반사광이 찰나 스쳤다. 신호가 끊기기 직전 화면 바닥에는 제 살점이 뜯긴 듯 부서진 바위와 짐승 뼈가 사방으로 흩어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Ding_Taotie_Face.jpg (CC0 1.0)
+      image: 'media/blue/taotie.webp',
+      caption: '서주(西周) 시대 청동 정(鼎)에 새겨진 도철문(饕餮紋), 뤄양 박물관 소장 (CC0 1.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '도철(饕餮)은 고대 중국 전설에서 혼돈·궁기·도올과 함께 ‘사흉(四凶)’으로 꼽히는 탐욕의 흉수다. 상(商)·주(周) 시대 청동 제기에 좌우 대칭으로 새겨진 거대한 짐승 얼굴 문양을 후대에 도철문이라 불렀으며, 끝없는 식탐과 그로 인한 자멸을 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《좌전》에서는 재물과 음식을 탐하는 불초한 악신으로 적혔고, 《여씨춘추》는 “주나라 솥에 새긴 도철은 머리는 있으나 몸이 없고, 사람을 삼키려다 삼키기도 전에 제 몸까지 해쳤다”고 풀이했다. 《산해경》 북산경의 포효(狍鴞) 역시 양의 몸에 사람 얼굴, 겨드랑이 아래 눈, 호랑이 이빨과 아기 울음소리를 지닌 식인 짐승으로 기록돼 도철의 원형으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '명대의 《승암집》 등에서는 도철을 용의 아홉 아들(용생구자) 가운데 음식과 술을 좋아하는 존재로 편입시켜 솥 뚜껑에 새기는 장식의 유래로 설명했다. 송대 이후 학자들은 청동기에 새긴 무서운 얼굴이 사악한 기운을 물리치는 벽사이자, 탐욕을 경계하라는 경고의 표식이었다고 해석했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '현대 대중문화에서는 무엇이든 집어삼키는 폭식과 탐욕의 화신으로 자주 변주된다. 영화 《그레이트 월》(2016)에서는 60년마다 떼를 지어 침공하는 괴수 군단으로 등장했으며, 《여신전생》·《동방강욕이문》·《원신》 등 게임과 애니메이션에서도 대죄나 흉수의 대표 격으로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '中國哲學書電子化計劃 — 《산해경》 북산경(포효)', url: 'https://ctext.org/shan-hai-jing/bei-shan-jing/zh' },
+        { label: 'Encyclopaedia Britannica — Taotie', url: 'https://www.britannica.com/art/taotie' },
+        { label: 'Wikipedia — Taotie', url: 'https://en.wikipedia.org/wiki/Taotie' }
+      ]
+    }
+  },
+  {
+    id: 'garuda',
+    no: 44,
+    nameKo: '가루다',
+    nameEn: 'GARUDA',
+    nameOrig: 'गरुड / Garuḍa',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴조', '자연'],
+    summary: '눈부신 금빛 날개로 하늘을 가르며 불멸의 감로수를 빼앗고 뱀 종족의 천적으로 군림하는 인도 신화의 거대 신조.',
+    culture: ['인도 힌두·베다 신화', '불교·동남아 전승'],
+    origin: {
+      firstRecorded: '《리그베다》(가루트만) 및 서사시 《마하바라타》 아디파르바',
+      culture: '고대 인도 베다·힌두 신화',
+      spread: '인도 아대륙과 티베트·동남아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'naga', type: 'similar_to', confidence: 'confirmed', note: '《마하바라타》에서 어머니 비나타의 속박과 불멸 감로수(암리타)를 둘러싸고 대립하는 숙적 관계' },
+      { targetId: 'roc', type: 'similar_to', confidence: 'uncertain', note: '하늘을 뒤덮는 거대한 날개와 초대형 맹금 모티프를 공유하나 독립 전승임' },
+      { targetId: 'thunderbird', type: 'similar_to', confidence: 'uncertain', note: '폭풍우와 하늘의 권능을 띠며 뱀 종족과 맞서는 거대 새 모티프 유사' }
+    ],
+    relatedIds: ['naga', 'roc', 'thunderbird'],
+    ready: true,
+    red: {
+      image: 'media/red/garuda.webp',
+      epigraph: '독사의 사슬을 끊으려 하늘의 불멸을 훔친 거대한 새는, 구름 너머로 뱀들의 비늘만 떨어뜨린 채 날아올랐다.',
+      paragraphs: [
+        '열대 폭풍우 속 실종된 측량 드론이 추락 직전 전송한 저고도 영상에는 짙은 비구름과 우림 캐노피 사이를 스친 거대한 황금빛 날개 끝자락이 담겼다. 천둥에 묻힌 강풍 소용돌이 너머로 날카로운 갈고리 발톱 일부가 허공을 찢듯 어른거렸고, 수색대가 젖은 늪지 수풀에서 수거한 건 반쯤 찢긴 성인 팔뚝 굵기의 비단구렁이 허물뿐이었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Garuda_returning_with_the_vase_of_Amrita.jpg (Public domain)
+      image: 'media/blue/garuda.webp',
+      caption: '남인도 세밀화 〈불멸의 감로수 항아리를 들고 돌아오는 가루다〉(약 1825), 빅토리아 앨버트 박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '가루다(Garuḍa)는 힌두교와 불교 신화에서 새들의 왕이자 비슈누 신의 탈것(바하나)으로 추앙받는 거대한 반인반조(半人半鳥)다. 매의 부리와 거대한 금빛 날개, 인간의 몸통을 지닌 모습으로 묘사되며, 뱀 종족인 나가(Nāga)를 사냥하는 영원한 숙적으로 전승된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘가루다’는 “삼키는 자”라는 뜻과 연결되며, 초기 베다 문헌인 《리그베다》에서 날개 달린 태양의 신격 가루트만(Garutman)으로 원형이 등장한다. 이후 《마하바라타》에서는 현자 카샤파와 비나타 사이에서 알로 태어나 천지를 뒤흔드는 눈부신 빛을 발하며 탄생한 이야기가 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '계모 카드루와 그 자식들인 나가에게 종속된 어머니 비나타를 풀어주기 위해 가루다는 천상의 신들과 맞서 불멸의 영약 암리타를 탈취해 왔다. 돌아오는 길에 만난 비슈누의 공명정대함에 감복해 그의 탈것이 되었고, 이후 나가와 뱀들을 가차 없이 잡아먹는 조류의 수호신이자 불교의 팔부신중(금시조)으로도 자리 잡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도네시아와 태국의 국장(國章)이자 항공사의 상징으로 쓰일 만큼 남아시아·동남아시아의 대표 문화 아이콘이다. 게임 《파이널 판타지》 시리즈에서는 거센 바람을 다루는 소환수로, 특촬·괴수물과 《여신전생》·《메이플스토리》 등 현대 서브컬처에서도 고속 비행과 폭풍을 다루는 신수로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Victoria and Albert Museum — Garuda returning with the vase of Amrita', url: 'https://collections.vam.ac.uk/item/O68216/painting-garuda-returning-with-the-vase/' },
+        { label: 'Encyclopaedia Britannica — Garuda', url: 'https://www.britannica.com/topic/Garuda' },
+        { label: 'Wikipedia — Garuda', url: 'https://en.wikipedia.org/wiki/Garuda' }
+      ]
+    }
+  },
+  {
+    id: 'golem',
+    no: 45,
+    nameKo: '골렘',
+    nameEn: 'GOLEM',
+    nameOrig: 'גולם / Golem',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '거인', '금기'],
+    summary: '강가의 진흙으로 빚고 이마에 신성한 문자를 새겨 숨을 불어넣으면 주인의 명을 따르다 통제를 벗어나 폭주하는 유대 민속의 인공 피조물.',
+    culture: ['유대 카발라 민속', '중부유럽 프라하 유대인 전승'],
+    origin: {
+      firstRecorded: '《탈무드》(산헤드린) 및 중세 카발라 《예치라의 서》 주석 → 16~19세기 프라하 랍비 뢰브 전승',
+      culture: '고대 유대 문헌 어원 · 중세~근세 유럽 아슈케나즈 카발라 민속',
+      spread: '중부·동부 유럽 유대인 공동체 및 서구 문학·영화 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'philosophers-stone', type: 'similar_to', confidence: 'uncertain', note: '무생물 질료에 비의(秘義)의 원리를 불어넣어 생명을 창조하려는 중세 연금술·카발라 모티프 공유' },
+      { targetId: 'ymir', type: 'similar_to', confidence: 'uncertain', note: '태초의 질료에서 비롯되어 인간 척도를 넘어선 거대한 형체를 이룬다는 존재론적 비교' }
+    ],
+    relatedIds: ['philosophers-stone', 'ymir'],
+    ready: true,
+    red: {
+      image: 'media/red/golem.webp',
+      epigraph: '이마에 진실의 글자가 새겨지자 차가운 진흙 덩어리가 숨을 얻었고, 첫 획이 지워질 때까지 발걸음을 멈추지 않았다.',
+      paragraphs: [
+        '침수된 옛 공방 지하를 비추던 무인 보안 카메라는 문틀 어둠 속에 반쯤 걸친 비대하게 굵은 점토질 어깨와 갈라진 팔뚝을 포착했다. 내장 적외선 플래시가 날린 앞쪽 벽면 너머, 둔중한 발소리가 끊긴 이튿날 아침 바닥엔 사람 키를 훌쩍 넘는 젖은 진흙 무더기와 긁혀 파인 이마 모양의 흙덩이만 허물어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Golem_%E2%80%93_Mikol%C3%A1%C5%A1_Ale%C5%A1_(Star%C3%A9_pov%C4%9Bsti_%C4%8Desk%C3%A9).jpg (Public domain)
+      image: 'media/blue/golem.webp',
+      caption: '미콜라슈 알레슈 〈골렘과 랍비 뢰브〉 — 《체코 고전 전설》(1899) 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '골렘(Golem)은 유대교 민속과 카발라 신비주의 전승에 등장하는 진흙 인형 형태의 인공 존재다. 성직자나 현자가 강가의 진흙을 사람 모양으로 빚은 뒤 신의 비밀스러운 이름이나 성스러운 문자를 적어 생명을 불어넣으면, 말 없이 묵묵히 명령을 수행하는 거대한 수호자이자 통제 불능의 괴물로 변모한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '히브리어 ‘골렘(גולם)’은 《시편》 139편 16절과 《탈무드》에서 아직 형태를 다 갖추지 못한 ‘미완성의 덩어리’나 배아를 가리키는 말이었다. 중세 아슈케나즈 유대교 공동체에서는 신비 문헌 《예치라의 서》에 담긴 히브리 문자 조합의 힘으로 흙에 생명을 불어넣을 수 있다는 설화로 발전했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '가장 널리 알려진 16세기 프라하의 랍비 유다 뢰브 벤 베찰렐(마하랄) 전승에서, 골렘은 이마에 히브리어로 ‘진실’을 뜻하는 ‘에메트(אמת)’를 새기면 움직이고, 맨 앞 글자 알레프(א)를 지워 ‘죽음’을 뜻하는 ‘메트(מת)’로 바꾸면 다시 흙더미로 무너진다. 안식일에 쉬게 하지 않거나 명령이 어긋나면 거칠게 폭주해 시내를 부수는 금기가 뒤따랐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '구스타프 마이링크의 소설 《골렘》(1915)과 파울 베게너의 무성 영화 《골렘》(1920)은 이후 《프랑켄슈타인》 등 서구 호러 영화 속 인조 괴물의 전형을 세웠다. 현대 판타지 소설과 《던전 앤 드래곤》·《마인크래프트》·《포켓몬스터》 등 게임에서는 돌·철·점토 등 무기물로 움직이는 파수꾼 몬스터의 대명사가 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Jewish Encyclopedia — Golem', url: 'https://jewishencyclopedia.com/articles/6777-golem' },
+        { label: 'Encyclopaedia Britannica — Golem', url: 'https://www.britannica.com/topic/golem-Jewish-folklore' },
+        { label: 'Wikipedia — Golem', url: 'https://en.wikipedia.org/wiki/Golem' }
+      ]
+    }
   }
 ];
 

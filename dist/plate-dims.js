@@ -28,9 +28,17 @@ export const PLATE_DIMS = {
     1200,
     738
   ],
+  "media/blue/garuda.webp": [
+    900,
+    1200
+  ],
   "media/blue/gashadokuro.webp": [
     1200,
     579
+  ],
+  "media/blue/golem.webp": [
+    835,
+    1200
   ],
   "media/blue/gumiho.webp": [
     791,
@@ -96,6 +104,10 @@ export const PLATE_DIMS = {
     1002,
     1200
   ],
+  "media/blue/taotie.webp": [
+    1200,
+    800
+  ],
   "media/blue/thunderbird.webp": [
     1200,
     783
@@ -144,9 +156,17 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/garuda.webp": [
+    960,
+    717
+  ],
   "media/red/gashadokuro.webp": [
     960,
     716
+  ],
+  "media/red/golem.webp": [
+    960,
+    717
   ],
   "media/red/gumiho.webp": [
     960,
@@ -213,6 +233,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/sphinx.webp": [
+    960,
+    717
+  ],
+  "media/red/taotie.webp": [
     960,
     717
   ],
@@ -296,11 +320,27 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/garuda-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/garuda-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/gashadokuro-blue.webp": [
     480,
     232
   ],
   "media/thumbs/gashadokuro-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/golem-blue.webp": [
+    445,
+    640
+  ],
+  "media/thumbs/golem-red.webp": [
     480,
     358
   ],
@@ -433,6 +473,14 @@ export const PLATE_DIMS = {
     575
   ],
   "media/thumbs/sphinx-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/taotie-blue.webp": [
+    480,
+    320
+  ],
+  "media/thumbs/taotie-red.webp": [
     480,
     358
   ],

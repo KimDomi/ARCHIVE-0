@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(31편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(34편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -102,7 +102,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (31편)
+## 5. 현재 수록된 항목 (34편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -137,5 +137,8 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `haetae` | 해태 | `entity` (개체) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
 | `roc` | 로크 | `entity` (개체) | `CASE / ROC / MIDDLE EAST` | `중동`, `괴조`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A1%9C%ED%81%AC_(%EC%8B%A0%ED%99%94)), [영문 위키백과](https://en.wikipedia.org/wiki/Roc_(mythology)) |
 | `ra` | 라 | `phenomenon` (현상) | `CASE / RA / EGYPT` | `이집트`, `신격`, `자연` | [Budge, The Gods of the Egyptians (1904)](https://archive.org/details/cu31924092320518), [Mercer, The Pyramid Texts](https://sacred-texts.com/egy/pyt/index.htm), [위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)) |
+| `taotie` | 도철 | `entity` (개체) | `CASE / TAOTIE / CHINA` | `중국`, `괴수`, `금기` | [中國哲學書電子化計劃 《산해경》](https://ctext.org/shan-hai-jing/bei-shan-jing/zh), [Britannica](https://www.britannica.com/art/taotie), [영문 위키백과](https://en.wikipedia.org/wiki/Taotie) |
+| `garuda` | 가루다 | `entity` (개체) | `CASE / GARUDA / INDIA` | `인도`, `괴조`, `자연` | [V&A Museum](https://collections.vam.ac.uk/item/O68216/painting-garuda-returning-with-the-vase/), [Britannica](https://www.britannica.com/topic/Garuda), [영문 위키백과](https://en.wikipedia.org/wiki/Garuda) |
+| `golem` | 골렘 | `entity` (개체) | `CASE / GOLEM / EUROPE` | `유럽`, `거인`, `금기` | [Jewish Encyclopedia](https://jewishencyclopedia.com/articles/6777-golem), [Britannica](https://www.britannica.com/topic/golem-Jewish-folklore), [영문 위키백과](https://en.wikipedia.org/wiki/Golem) |
 
-> **수록 현황**: 총 31편 (`entity` 21편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: 총 34편 (`entity` 24편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
