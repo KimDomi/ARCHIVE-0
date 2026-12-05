@@ -84,6 +84,10 @@ export const PLATE_DIMS = {
     925,
     1200
   ],
+  "media/blue/ra.webp": [
+    628,
+    1200
+  ],
   "media/blue/sphinx.webp": [
     1002,
     1200
@@ -193,6 +197,10 @@ export const PLATE_DIMS = {
     716
   ],
   "media/red/philosophers-stone.webp": [
+    960,
+    717
+  ],
+  "media/red/ra.webp": [
     960,
     717
   ],
@@ -393,6 +401,14 @@ export const PLATE_DIMS = {
     622
   ],
   "media/thumbs/philosophers-stone-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ra-blue.webp": [
+    335,
+    640
+  ],
+  "media/thumbs/ra-red.webp": [
     480,
     358
   ],

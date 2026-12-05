@@ -1990,6 +1990,75 @@ export const ENTRIES = [
         { label: 'Wikipedia — Haetae', url: 'https://en.wikipedia.org/wiki/Haetae' }
       ]
     }
+  },
+  {
+    id: 'ra',
+    no: 41,
+    nameKo: '라',
+    nameEn: 'RA',
+    nameOrig: 'Rꜥ / Ra',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'phenomenon',
+    tags: ['이집트', '신격', '자연'],
+    summary: '낮에는 하늘 배로 천공을, 밤에는 지하세계를 건너며 매일 태양을 되살리는 고대 이집트의 태양신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '고왕국 제5왕조 《피라미드 텍스트》 · 헬리오폴리스 신학',
+      culture: '고대 이집트 헬리오폴리스 태양 신앙',
+      spread: '이집트 전역 및 누비아·헬레니즘 지중해권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'anubis', type: 'similar_to', confidence: 'probable', note: '《사자의 서》·지하세계 서적 도상권에서 함께 등장하며 사후 세계 서사를 공유함' },
+      { targetId: 'ouroboros', type: 'origin', confidence: 'uncertain', note: '투탕카멘 황금 사당 등 이집트 지하세계 도상에서 태양신의 몸을 두른 뱀이 확인되나 우로보로스와의 직접 계보는 학설이 갈림' }
+    ],
+    relatedIds: ['anubis', 'ouroboros'],
+    ready: true,
+    red: {
+      image: 'media/red/ra.webp',
+      epigraph: '정오의 태양은 하늘의 뱃길을 좇아 나아갔고, 그 가장자리에서 붉은 실이 풀려 나왔다.',
+      paragraphs: [
+        '기상 감시탑의 정오 프레임에서 태양이 원반째로 아래로 처지며 가장자리에서 가느다란 붉은 선 하나를 길게 풀어냈다. 선은 뱀의 몸처럼 휘어 지평선 쪽으로 끌려갔고, 같은 시각 관측 마스트의 그림자는 서로 다른 두 방향에 놓였다. 이후 일몰 기록 없이 하루가 지나는 동안 온도계는 한밤의 수치에 머물렀다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Ra-Horakhty,_Wallis_Budge.jpg (Public domain)
+      image: 'media/blue/ra.webp',
+      caption: 'E. A. 월리스 버지 《이집트인의 신들》(1904) 수록 〈라-호라크티〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라(Ra)는 고대 이집트 신화의 태양신으로, 매의 머리 위에 태양 원반과 우라이오스(성스러운 코브라)를 얹은 모습으로 자주 그려진다. 헬리오폴리스 신학에서 세계와 신들을 낳은 창조의 근원으로 숭배되었고, 후대에는 호루스와 결합한 라-호라크티, 아몬과 결합한 아몬-라로도 모셔졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트어 이름 ‘레(Rꜥ)’는 태양 자체를 뜻하는 말로 알려져 있다. 고왕국 제5왕조 왕들이 ‘라의 아들’ 칭호를 쓰며 국가 신앙의 중심으로 올라섰고, 이후 중왕국과 신왕국을 거치며 아몬과 결합해 제국의 최고신이 되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '라는 낮에는 만제트 배, 밤에는 메센케트 배를 타고 하늘과 지하세계를 건넌다고 전해진다. 밤의 항해에서 혼돈의 뱀 아포피스가 배를 덮치지만 신들이 이를 물리치고, 라는 새벽에 다시 떠오른다. 이 이야기는 《암두앗》과 《사자의 서》 등 장례 문헌에 상세히 실려 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영화 《스타게이트》(1994)에서 라는 외계 지배자로 재해석되었고, 만화·카드게임 《유희왕》의 신 카드 〈라의 익신룡〉 등으로 대중에 알려졌다. 태양 원반과 매 머리 도상은 이집트를 상징하는 이미지로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Mercer — The Pyramid Texts (Sacred Texts Archive)', url: 'https://sacred-texts.com/egy/pyt/index.htm' },
+        { label: 'E. A. Wallis Budge — The Gods of the Egyptians (1904, Internet Archive)', url: 'https://archive.org/details/cu31924092320518' },
+        { label: '위키백과 — 라', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)' },
+        { label: 'Wikipedia — Ra', url: 'https://en.wikipedia.org/wiki/Ra' }
+      ]
+    }
   }
 ];
 
