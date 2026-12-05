@@ -1,6 +1,6 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
-  REGIONS, TYPE_TAGS, TRAIT_TAGS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
+  REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './entries.js?v=a33a6eec50f2';
 import { PLATE_DIMS } from './plate-dims.js?v=3d5250c2caa9';
 import { icon } from './icons.js?v=c311ac3c810c';
@@ -132,6 +132,7 @@ const app = {
   activeEntryId: null,
   currentId: INITIAL_ENTRY_ID,
   region: 'all',
+  caseType: 'all',
   tag: 'all',
   query: '',
   sort: 'seq'                 // 'seq' | 'ko'
@@ -153,7 +154,8 @@ const tabScrollY = {
 
 const randomFilter = {
   readStatus: 'all',          // 'all' | 'unread' | 'read' | 'bookmarked'
-  region: 'all'               // 'all' | region.id
+  region: 'all',              // 'all' | region.id
+  caseType: 'all'             // 'all' | caseType.id
 };
 let randomHistory = [];
 let randomHistoryIndex = -1;
@@ -422,6 +424,7 @@ function openResetReadModal() {
 function getRandomFilteredPool() {
   return READY_ENTRIES.filter((e) => {
     if (randomFilter.region !== 'all' && e.region !== randomFilter.region) return false;
+    if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
     if (randomFilter.readStatus === 'unread' && userState.readIds.includes(e.id)) return false;
     if (randomFilter.readStatus === 'read' && !userState.readIds.includes(e.id)) return false;
     if (randomFilter.readStatus === 'bookmarked' && !userState.bookmarks.includes(e.id)) return false;
@@ -430,12 +433,13 @@ function getRandomFilteredPool() {
 }
 
 function hasActiveRandomFilter() {
-  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all';
+  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all';
 }
 
 function renderRandomFilterModalContent() {
   const pool = getRandomFilteredPool();
   const activeRegions = REGIONS.filter((r) => r.id === 'all' || READY_ENTRIES.some((e) => e.region === r.id));
+  const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES];
   const statuses = [
     { id: 'all', label: '전체' },
     { id: 'unread', label: '미열람' },
@@ -458,6 +462,12 @@ function renderRandomFilterModalContent() {
         <p class="modal-filter-label">지역</p>
         <div class="modal-pill-wrap">
           ${activeRegions.map((r) => `<button type="button" class="chip-btn ${randomFilter.region === r.id ? 'active' : ''}" data-action="set-random-region" data-region="${r.id}">${r.label}</button>`).join('')}
+        </div>
+      </div>
+      <div class="modal-filter-group">
+        <p class="modal-filter-label">관측 유형</p>
+        <div class="modal-pill-wrap">
+          ${caseTypes.map((c) => `<button type="button" class="chip-btn ${randomFilter.caseType === c.id ? 'active' : ''}" data-action="set-random-case-type" data-case-type="${c.id}">${c.label}</button>`).join('')}
         </div>
       </div>
       <div class="modal-actions">
@@ -554,7 +564,7 @@ function getCaseCode(entry) {
 }
 
 function getOrderedReadyEntries(entryId) {
-  const filtered = filterEntries({ region: app.region, tag: app.tag, query: app.query, sort: app.sort }).filter((e) => e.ready);
+  const filtered = filterEntries({ region: app.region, caseType: app.caseType, tag: app.tag, query: app.query, sort: app.sort }).filter((e) => e.ready);
   if (filtered.some((e) => e.id === entryId)) return filtered;
   return filterEntries({ sort: app.sort }).filter((e) => e.ready);
 }
@@ -761,7 +771,7 @@ function renderDictionaryResultsHtml(list) {
       }
     }
     if (!cards.length) {
-      const hasFilter = Boolean(app.query.trim()) || app.region !== 'all' || app.tag !== 'all';
+      const hasFilter = Boolean(app.query.trim()) || app.region !== 'all' || app.caseType !== 'all' || app.tag !== 'all';
       return `
         <div class="empty-state">
           <p class="empty-msg">일치하는 삽화가 없습니다.</p>
@@ -794,7 +804,7 @@ function renderDictionaryResultsHtml(list) {
   }
 
   if (!list.length) {
-    const hasFilter = Boolean(app.query.trim()) || app.region !== 'all' || app.tag !== 'all';
+    const hasFilter = Boolean(app.query.trim()) || app.region !== 'all' || app.caseType !== 'all' || app.tag !== 'all';
     return `
       <div class="empty-state">
         <p class="empty-msg">일치하는 기록이 없습니다.</p>
@@ -860,7 +870,7 @@ function syncSortAndViewControls() {
 }
 
 function updateDictionaryResults() {
-  const baseList = filterEntries({ region: app.region, tag: 'all', query: app.query, sort: app.sort });
+  const baseList = filterEntries({ region: app.region, caseType: app.caseType, tag: 'all', query: app.query, sort: app.sort });
   const list = app.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(app.tag));
   const resultsEl = document.getElementById('dict-results');
   const countEl = document.getElementById('dict-count');
@@ -879,10 +889,11 @@ function updateDictionaryResults() {
 
 function renderIndexView(main) {
   document.title = 'ARCHIVE 0 — 사전 탐색';
-  const baseList = filterEntries({ region: app.region, tag: 'all', query: app.query, sort: app.sort });
+  const baseList = filterEntries({ region: app.region, caseType: app.caseType, tag: 'all', query: app.query, sort: app.sort });
   const list = app.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(app.tag));
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => ENTRIES.some((e) => (e.tags || []).includes(t)));
   const activeRegions = REGIONS.filter((r) => r.id === 'all' || ENTRIES.some((e) => e.region === r.id));
+  const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES];
   const isGrid = dictionaryViewMode === 'grid';
   const viewToggleLabel = isGrid ? '상세 목록 보기로 전환' : '삽화 도감 보기로 전환';
 
@@ -918,6 +929,9 @@ function renderIndexView(main) {
           ${activeRegions.map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-action="set-region" data-region="${r.id}">${r.label}</button>`).join('')}
         </div>
         <span id="dict-count" class="count-label">${list.length}편</span>
+      </div>
+      <div id="index-casetype-row" class="pill-row" role="group" aria-label="관측 유형 필터">
+        ${caseTypes.map((c) => `<button type="button" class="chip-btn ${app.caseType === c.id ? 'active' : ''}" data-action="set-case-type" data-case-type="${c.id}" aria-pressed="${app.caseType === c.id ? 'true' : 'false'}">${c.label}</button>`).join('')}
       </div>
       <div id="index-tag-row" class="pill-row" role="group" aria-label="유형·성질 태그 필터">
         ${usedTags.map((t) => {
@@ -1460,10 +1474,14 @@ document.addEventListener('click', (event) => {
   } else if (action === 'clear-filters') {
     app.query = '';
     app.region = 'all';
+    app.caseType = 'all';
     app.tag = 'all';
     renderIndexView(mainEl);
   } else if (action === 'set-region') {
     app.region = actionEl.dataset.region;
+    renderIndexView(mainEl);
+  } else if (action === 'set-case-type') {
+    app.caseType = actionEl.dataset.caseType || 'all';
     renderIndexView(mainEl);
   } else if (action === 'toggle-tag') {
     if (actionEl.disabled) return;
@@ -1499,9 +1517,14 @@ document.addEventListener('click', (event) => {
     randomFilter.region = actionEl.dataset.region;
     modalEl.innerHTML = renderRandomFilterModalContent();
     syncHeaderAndNav();
+  } else if (action === 'set-random-case-type') {
+    randomFilter.caseType = actionEl.dataset.caseType || 'all';
+    modalEl.innerHTML = renderRandomFilterModalContent();
+    syncHeaderAndNav();
   } else if (action === 'reset-random-filter') {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
+    randomFilter.caseType = 'all';
     modalEl.innerHTML = renderRandomFilterModalContent();
     syncHeaderAndNav();
   } else if (action === 'set-theme') {

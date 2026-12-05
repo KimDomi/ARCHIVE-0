@@ -62,7 +62,7 @@
 ## 3. 확정된 UI/UX 및 코어 규칙
 
 - **상단 바 (`50px`)**: `ARCHIVE 0` 워드마크(상세에서만 `<` 뒤로 가기 화살표 표시), 레드/블루 원형 도트 스위치, 상세 전용 자동 열람 체크 & 책갈피 아이콘, **무작위 열람 전용 필터 아이콘(`#btn-random-filter`)**
-- **4개 하단 탭**: `사전 탐색`(목록/도감 전환 + 수록 번호/가나다 정렬, 레거시 `#gallery` 호환), `무작위 열람`(첫 진입 기본 화면 · 헤더 필터 모달 · 하단/스와이프 히스토리 이동), `나의 서재`, `설정`
+- **4개 하단 탭**: `사전 탐색`(목록/도감 전환 · 권역/관측 유형/태그 필터 · 수록 번호/가나다 정렬, 레거시 `#gallery` 호환), `무작위 열람`(첫 진입 기본 화면 · 열람 상태/지역/관측 유형 필터 모달 · 하단/스와이프 히스토리 이동), `나의 서재`, `설정`
 - **상세 라우팅·조작**: `activeTab` + `activeEntryId` 분리(탭·스크롤 복원), 일반 이동 시 URL 해시 없이 `history.state`만 기록(새로고침 시 기본 화면 복귀; 초기 `#entry/<id>`/`#<tab>`/`#entry=<id>` 진입만 허용 후 주소 정리), 키보드 `←`/`→`·`Esc`, 모바일 스와이프, PC 드래그, 우측 하단 3버튼 스택(`목록으로` 상시 표시 + `wheel` 반응)
 - **공통 모듈 규칙**: `applySettingsToDocument()`는 유효 테마 문자열 반환, `normalizeSettings`는 `normal | large`, `backup.js`는 `legacyMap`·빈 백업 검증 지원, `native.js`는 `Archive0Native`·`archive0-back`·`archive0-app-resume` 사용, `syncWakeLock()`은 상세·모달·무작위 화면에서만 활성
 
@@ -75,7 +75,7 @@
   - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
   - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
 - **권역 필터 (`REGIONS`, 9종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
-- **관측 유형 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
+- **관측 유형 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 제작 기준 메타 및 `사전 탐색`·`무작위 열람 필터` UI 연동(기존 26종 태그 및 형제 저장소 코어 계약 유지)
 - **비교민속학 메타 (블루 모드 전용, `culture` · `origin` · `relations`)**:
   - `culture`: 실제 전승 문화권 배열(권역 `region`과 분리 관리, 유사 문화권 항목은 합치지 않고 독립 보존)
   - `origin`: `{ firstRecorded, culture, spread, certainty }` (`confirmed` · `probable` · `uncertain` · `unknown`)
