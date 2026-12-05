@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(32편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(31편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -28,7 +28,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 - **신규 항목 선별 기준**: 새 신화·전승 항목을 추가할 때는 아래 질문 하나를 통과하는지 확인한다.
   > "이 신화 요소가 현대의 필름, 관측 장비, 혹은 목격자의 일지에 우연히 걸렸을 때 기이한 장면이 한 컷 떠오르는가?"
   - **수록**: 신격·괴수·유물·사건의 구분과 무관하게 현대 관측 기록으로 치환했을 때 선명한 장면과 서사가 나오는 항목
-  - **보류/제외**: 유명하더라도 단순 영웅담, 가계도, 도덕적 우화에 머물러 현대 미스터리 사건으로 전환하기 어려운 항목
+  - **보류/제외**: 유명하더라도 단순 영웅담, 가계도, 도덕적·구원 우화, 또는 괴이·금기성이 없는 **단순 종교 성물·유사역사(오파츠) 발굴 미스터리**에 머물러 아카이브의 초자연적 괴이 톤과 어긋나는 항목
 - **형제 저장소 정렬**: [지옥사전](https://dictionnaire-infernal-app.pages.dev/)·[요괴 도감](https://toriyama-sekien-yokai-app.pages.dev/)과 일괄 패치 가능하도록 코어 계약 정렬 완료
   - 셸 DOM: `.app`, `<header>`, `<main id="main">`, `<nav aria-label="주 메뉴">`, `<dialog id="modal">`, `#backupfile`, `#toast`, FOUC 방지 인라인 스크립트
   - CSS·모듈 시그니처: `.panel`, `.setting-row`, `.segmented`, `.setting-switch`, `.setting-action-btn`, `settings.js`, `backup.js`, `native.js`
@@ -102,7 +102,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (32편)
+## 5. 현재 수록된 항목 (31편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -136,7 +136,6 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `kappa` | 갓파 | `entity` (개체) | `CASE / KAPPA / JAPAN` | `일본`, `수생`, `괴수`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Kappa_(folklore)) |
 | `haetae` | 해태 | `entity` (개체) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
 | `roc` | 로크 | `entity` (개체) | `CASE / ROC / MIDDLE EAST` | `중동`, `괴조`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A1%9C%ED%81%AC_(%EC%8B%A0%ED%99%94)), [영문 위키백과](https://en.wikipedia.org/wiki/Roc_(mythology)) |
-| `noahs-ark` | 노아의 방주 | `remnant` (변이·잔해) | `CASE / NOAH'S ARK / MIDDLE EAST` | `중동`, `유물`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%85%B8%EC%95%84%EC%9D%98_%EB%B0%A9%EC%A3%BC), [영문 위키백과](https://en.wikipedia.org/wiki/Noah%27s_Ark) |
 | `ra` | 라 | `phenomenon` (현상) | `CASE / RA / EGYPT` | `이집트`, `신격`, `자연` | [Budge, The Gods of the Egyptians (1904)](https://archive.org/details/cu31924092320518), [Mercer, The Pyramid Texts](https://sacred-texts.com/egy/pyt/index.htm), [위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)) |
 
-> **수록 현황**: 총 32편 (`entity` 21편 · `phenomenon` 6편 · `remnant` 3편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: 총 31편 (`entity` 21편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
