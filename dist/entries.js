@@ -2468,6 +2468,417 @@ export const ENTRIES = [
         { label: 'Wikipedia — Fenrir', url: 'https://en.wikipedia.org/wiki/Fenrir' }
       ]
     }
+  },
+  {
+    id: 'ammit',
+    no: 48,
+    nameKo: '아미트',
+    nameEn: 'AMMIT',
+    nameOrig: 'ꜥm-mwt / Ammit',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '괴수', '키메라', '금기'],
+    summary: '사후 심판에서 깃털보다 무거운 죄인의 심장을 삼켜 두 번째 죽음으로 영원히 소멸시키는 고대 이집트의 합성 괴수.',
+    culture: ['고대 이집트 《사자의 서》·내세 심판 신앙'],
+    origin: {
+      firstRecorded: '신왕국 제18왕조 《사자의 서》(아멘호테프 3세·후네페르 파피루스 등)',
+      culture: '고대 이집트 두아트(지하세계) 마아트 법정 전승',
+      spread: '이집트 전역 장례 파피루스 및 지중해 박물관 소장 유물',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'anubis', type: 'similar_to', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
+      { targetId: 'manticore', type: 'similar_to', confidence: 'uncertain', note: '사자 등 맹수와 파충류·초식 거수의 신체가 결합된 고대 키메라 도상 비교' }
+    ],
+    relatedIds: ['anubis', 'manticore'],
+    ready: false,
+    red: {
+      image: 'media/red/ammit.webp',
+      epigraph: '저울이 한쪽으로 기울어지는 순간, 마루 아래 숨 죽이던 턱이 조용히 벌어졌다.',
+      paragraphs: [
+        '붕괴된 지하 석실 안쪽으로 구조용 헤드램프를 비추자 매캐한 석회암 먼지 사이로 쇠가 긁히는 숨소리가 울렸다. 쓰러진 돌더미가 시야 대부분을 가려 전신은 보이지 않았으나, 부서진 석재 모서리 너머 어둠 속에서 비늘이 돋은 길쭉한 악어 주둥이와 묵직한 사자 앞발 윤곽만이 찰나의 빛을 받아 드러났다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg (Public domain)
+      image: 'media/blue/ammit.webp',
+      caption: '아멘호테프 3세 시기(기원전 14세기) 《사자의 서》 파피루스에 그려진 초기 아미트 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아미트(Ammit, 암무트)는 고대 이집트 장례 문헌 《사자의 서》에서 죽은 자의 영혼이 오시리스의 법정에 섰을 때 심판의 저울 아래 웅크리고 기다리는 괴수다. 악어의 머리, 사자(또는 표범)의 상반신과 갈기, 하마의 엉덩이와 뒷다리를 한 몸에 지닌 합성 수호자로, 죄가 무거운 심장을 먹어 치우는 역할을 맡는다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트어 ‘아므-무트(ꜥm-mwt)’는 ‘죽은 자를 삼키는 자’ 또는 ‘심장을 먹는 자’라는 뜻이다. 고대 이집트인들이 나일강 유역에서 가장 두려워하던 세 맹수인 악어·사자·하마의 신체 부위를 결합해, 인간이 마주할 수 있는 가장 치명적인 위협을 형상화한 도상으로 신왕국 시대 파피루스부터 본격적으로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사후 심판에서 아누비스가 진실의 여신 마아트의 깃털과 망자의 심장을 저울에 달 때, 심장이 깃털보다 무겁거나 균형을 잃으면 아미트가 즉시 그 심장을 삼킨다고 믿었다. 심장을 잃은 영혼은 오시리스의 영원한 낙원 아아루에 들지 못한 채 불길의 호수에서 ‘두 번째 죽음’을 맞아 존재 자체가 영원히 소멸된다고 전해진다. 신으로 숭배받기보다는 내세의 공포를 일깨우는 경계자였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 이집트의 심장 저울 도상과 함께 각종 다큐멘터리와 판타지 작품에 널리 등장한다. 마블 코믹스 및 드라마 《문 나이트》에서는 악어 머리의 여신으로 각색되어 주요 적대자 아서 해로우가 섬기는 심판자로 그려졌으며, 《유희왕》·《페르소나》 등 게임에서도 이집트 계열 소환수·악마로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Early Ammit (Book of the Dead)', url: 'https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg' },
+        { label: 'Internet Archive — E. A. W. Budge, The Book of the Dead (1895)', url: 'https://archive.org/stream/TheBookOfTheDead-Budge-1895/TheBookOfTheDead-Budge-1895_djvu.txt' },
+        { label: 'Wikipedia — Ammit', url: 'https://en.wikipedia.org/wiki/Ammit' }
+      ]
+    }
+  },
+  {
+    id: 'vetala',
+    no: 49,
+    nameKo: '베탈라',
+    nameEn: 'VETALA',
+    nameOrig: 'वेताल / Vetāla',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '언데드', '유령', '괴담'],
+    summary: '화장터의 시신에 깃들어 나무에 거꾸로 매달린 채 산 자에게 도덕적 난제를 던진다는 인도 설화의 시귀(屍鬼).',
+    culture: ['인도 산스크리트 문학·힌두 민속 설화'],
+    origin: {
+      firstRecorded: '소마데바 《카타사리트사가》(11세기) 수록 《베탈라판차빈샤티》 및 산스크리트 설화집',
+      culture: '고대·중세 인도 화장터 영혼·시귀 민속',
+      spread: '인도 전역 및 티베트·히말라야 불교 설화권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'jiangshi', type: 'similar_to', confidence: 'uncertain', note: '죽은 시신이 외부의 기운·영혼에 의해 부패 없이 움직이는 아시아 시귀(屍鬼) 모티프' },
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'uncertain', note: '인간에게 수수께끼·윤리적 질문을 던져 답을 시험하는 설화 구조 유사' }
+    ],
+    relatedIds: ['jiangshi', 'sphinx'],
+    ready: false,
+    red: {
+      image: 'media/red/vetala.webp',
+      epigraph: '거꾸로 매달린 시신의 입술이 열리자, 잠들었던 넋이 산 자의 어깨를 파고들었다.',
+      paragraphs: [
+        '자정이 넘은 고목 아래로 비춘 적외선 탐지 화면에는 나뭇가지에 거꾸로 매달린 인체 실루엣의 하반신 일부만 흐릿하게 잡혔다. 바람 한 점 없는 어둠 속에서 천천히 몸이 젖혀지자 찢어진 낡은 수의 사이로 싸늘하게 뜬 흰자위와 거칠게 내뱉는 쇳소리가 오디오 채널에 겹쳐졌고, 다음 순간 줄에 매달렸던 흔적조차 텅 비어 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:RF_Burton_Vikram_and_the_Vampire_(1870)_Illustrated_by_Ernest_Griset_page048.png (Public domain)
+      image: 'media/blue/vetala.webp',
+      caption: '어니스트 그리세 삽화 〈다시 베탈라의 머리카락을 붙잡은 비크람〉 — 리처드 버턴 《비크람과 뱀파이어》(1870) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '베탈라(Vetāla)는 힌두 신화와 인도 민간 설화에서 묘지나 화장터에 버려진 시체에 깃들어 활동하는 초자연적 존재다. 흔히 박쥐처럼 나무에 거꾸로 매달려 지내며, 시신의 부패를 막은 채 생전 이상의 지혜와 과거·미래를 꿰뚫는 통찰력으로 산 자와 지략 대결을 벌인다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘베탈라(वेताल)’는 ‘시신을 차지해 움직이는 영’을 가리키며, 근대 영어권 번역 과정에서 뱀파이어(Vampire)나 구울(Ghoul)에 빗대어 소개되기도 했다. 가장 이른 문학적 결실로는 11세기 카슈미르의 시인 소마데바가 엮은 설화 대집 《카타사리트사가(이야기의 바다)》 속 《베탈라판차빈샤티(베탈라의 25가지 이야기)》가 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전설에 따르면 비크라마디티야 왕은 한 주술사의 부탁을 받고 화장터의 시리샤 나무에 거꾸로 매달린 시신을 등에 업어 옮기려 했다. 그러나 시신 속 베탈라는 묵언의 계율을 틈타 기묘한 이야기를 들려준 뒤 마지막마다 도덕적 수수께끼를 던졌고, 왕이 답을 말하는 순간 시신은 다시 나무 위로 날아가 매달리곤 했다. 스물다섯 번째 질문 끝에 왕이 침묵하자 베탈라는 왕의 지혜를 인정하고 주술사의 흉계를 미리 일러주었다고 한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '리처드 프랜시스 버턴의 영문 번역본 《비크람과 뱀파이어》(1870)를 통해 서구에도 널리 알려졌고, 인도에서는 1985년 인기 TV 드라마 《비크람 아우르 베탈》로 방영돼 국민적 설화로 자리 잡았다. 《던전 앤 드래곤》과 《여신전생》·《페이트》 등 현대 게임에서도 시체에 깃든 영적 언데드나 지적인 요괴로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Project Gutenberg — Vikram and the Vampire (Burton, 1870)', url: 'https://www.gutenberg.org/files/2400/2400-h/2400-h.htm' },
+        { label: 'Wikipedia — Vetala', url: 'https://en.wikipedia.org/wiki/Vetala' },
+        { label: 'Wikipedia — Vetala Panchavimshati', url: 'https://en.wikipedia.org/wiki/Vetala_Panchavimshati' }
+      ]
+    }
+  },
+  {
+    id: 'lamashtu',
+    no: 50,
+    nameKo: '라마슈투',
+    nameEn: 'LAMASHTU',
+    nameOrig: 'Lamaštu / Dimme',
+    region: 'middle-east',
+    regionLabel: 'MESOPOTAMIA',
+    caseType: 'entity',
+    tags: ['중동', '악마', '키메라', '금기'],
+    summary: '사자의 머리와 당나귀의 이빨, 맹금류의 발톱을 지니고 산모와 갓난아기를 노려 파주주 부적으로 퇴치하던 고대 메소포타미아의 여악마.',
+    culture: ['고대 수메르·바빌로니아·아시리아 메소포타미아 신화'],
+    origin: {
+      firstRecorded: '고바빌로니아 시대 설형문자 주술 서판 및 신아시리아 청동 호신 부적(기원전 1천년기)',
+      culture: '고대 메소포타미아 역병·출산 수호 및 구마 주술 전통',
+      spread: '메소포타미아 전역(수메르·아카드·아시리아)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'pazuzu', type: 'similar_to', confidence: 'confirmed', note: '메소포타미아 청동 부적에서 라마슈투를 쫓기 위해 맞세워 불러내던 대립 악령 계보' },
+      { targetId: 'manticore', type: 'similar_to', confidence: 'uncertain', note: '사자 머리와 여러 짐승의 신체가 결합된 고대 근동 괴물 도상 비교' }
+    ],
+    relatedIds: ['pazuzu', 'manticore'],
+    ready: false,
+    red: {
+      image: 'media/red/lamashtu.webp',
+      epigraph: '불길한 짐승을 쫓던 붉은 흙집 문틈 사이로 사자의 갈기와 매의 발톱이 스쳐 지나갔다.',
+      paragraphs: [
+        '폐쇄된 산부인과 신생아실 복도 감시 카메라가 한밤중 비상구 틈새의 이례적인 열기를 포착했다. 렌즈가 흔들리는 사이 벽 모서리 그림자에 반쯤 가린 거친 갈기와 날카로운 맹금류 발톱 끝이 방화문 안쪽을 긁는 듯한 흔적이 스쳤고, 복도 온도 기록계는 문틈을 따라 붉게 그을린 찰흙 조각만 남긴 채 급락했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Plaque_de_protection_contre_Lamashtu.jpg (Public domain)
+      image: 'media/blue/lamashtu.webp',
+      caption: '고대 아시리아 청동 퇴마 부적 〈지하세계의 서판(AO 22205)〉에 새겨진 라마슈투 — 상단에는 이를 물리치는 파주주의 머리가 솟아 있다, 루브르 박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라마슈투(Lamaštu)는 고대 메소포타미아 신화에서 하늘의 신 아누의 딸이자 스스로의 의지로 재앙을 몰고 다니던 여악마(반신격 악령)다. 사자의 머리와 털 돋친 몸, 당나귀의 귀와 이빨, 맹금류의 발톱을 지닌 합성 흉수로 묘사되며 산모와 신생아의 생명을 앗아 가는 역병의 화신으로 두려움의 대상이 됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '수메르어로는 ‘딤메(Dimme)’로, 아카드어로는 ‘라마슈투’로 불렸으며 기원전 2천년기 고바빌로니아 시대 설형문자 주문 서판에서 이미 독자적 신격을 지닌 마녀·악령으로 확인된다. 다른 악령들이 상위 신의 명을 받아 재앙을 내렸던 것과 달리, 라마슈투는 신들의 허락 없이 스스로 역병과 유산·영아 급사를 일으키는 존재로 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '도판과 주문에서는 주로 나귀나 지하세계의 강 위 배를 탄 채 양손에 뱀을 쥐고 가슴에는 개와 돼지에게 젖을 물린 기괴한 모습으로 새겨졌다. 메소포타미아인들은 산실 벽에 청동·돌 부적을 걸어 라마슈투를 쫓았는데, 특히 바람의 악신 파주주에게 “내 어미를 닮은 여악마를 서쪽 사막 너머로 몰아내 달라”고 빌어 악으로 악을 제압하는 의식을 치렀다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '유대 전승의 릴리트 연구와 함께 고대 근동의 원형적 밤의 여악마로 자주 인용된다. 미국 드라마 《콘스탄틴》과 게임 《패스파인더》·《던전 앤 드래곤》·《여신전생》 등에서 사자 머리와 짐승의 모성을 지닌 고대 마신·악마로 재해석됐다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Musée du Louvre — Plaque des Enfers (AO 22205)', url: 'https://collections.louvre.fr/ark:/53355/cl010120479' },
+        { label: 'Wikimedia Commons — Plaque de protection contre Lamashtu', url: 'https://commons.wikimedia.org/wiki/File:Plaque_de_protection_contre_Lamashtu.jpg' },
+        { label: 'Wikipedia — Lamashtu', url: 'https://en.wikipedia.org/wiki/Lamashtu' }
+      ]
+    }
+  },
+  {
+    id: 'leshy',
+    no: 51,
+    nameKo: '레시',
+    nameEn: 'LESHY',
+    nameOrig: 'Леший / Leshy',
+    region: 'europe',
+    regionLabel: 'SLAVIC',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '자연', '변신'],
+    summary: '숲 안에서는 나무만큼 커지고 풀밭에서는 풀잎만큼 작아지며 휘파람과 지인의 목소리로 길손을 유인해 길을 잃게 만드는 슬라브 숲의 정령.',
+    culture: ['슬라브·러시아 민간 숲 정령 전승'],
+    origin: {
+      firstRecorded: '러시아·슬라브 구전 민속 채록집 및 19세기 민족지 문헌(달·아파나시예프 등)',
+      culture: '동슬라브 수렵·삼림 수호 정령 신앙',
+      spread: '러시아·벨라루스·우크라이나 및 동유럽 삼림 지대',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'baba-yaga', type: 'similar_to', confidence: 'confirmed', note: '동일 슬라브 삼림 민속권에서 숲의 경계와 미지의 위험을 체현하는 존재' },
+      { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '유럽 민속 속 인간과 자연 경계에 머물며 소리로 징조를 전하는 요정/정령 계보' }
+    ],
+    relatedIds: ['baba-yaga', 'banshee'],
+    ready: false,
+    red: {
+      image: 'media/red/leshy.webp',
+      epigraph: '숲의 주인이 휘파람을 불 때마다 익숙한 길이 사라지고 나무들이 키를 키웠다.',
+      paragraphs: [
+        '실종된 등산객의 야간 액션캠 마지막 구간에는 짙은 침엽수 안개 너머에서 동료의 이름을 부르는 선명한 휘파람과 웃음소리가 번갈아 녹음되어 있었다. 손전등이 꺾인 나무줄기 뒤편을 스친 찰나, 굵은 이끼 덮인 수피와 구분되지 않을 만큼 길게 늘어난 회색 손가락과 눈썹 없는 창백한 측면만 스치고는 화면 전체가 녹색 노이즈로 덮였다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Leshy_(1906).jpg (Public domain)
+      image: 'media/blue/leshy.webp',
+      caption: '이반 빌리빈 삽화 〈레시〉(1906, 풍자 잡지 《레시》 제1호 표지) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '레시(Leshy, 레시이)는 슬라브 민속에서 숲과 야생동물을 다스리는 수호 정령이다. 대체로 길고 텁수룩한 이끼 수염을 기른 노인이나 나뭇가지·솔방울을 두른 숲의 거인으로 나타나지만, 숲 밖 초원이나 농가로 나서면 풀잎 높이까지 키가 줄어든다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '러시아어 ‘레시(Леший)’는 ‘숲(лес, les)’에서 파생해 문자 그대로 ‘숲의 존재’를 뜻한다. 19세기 블라디미르 달과 알렉산드르 아파나시예프 등의 민속학 채록을 통해 슬라브 전역의 민간 신앙이 정리됐으며, 겉옷의 앞섬을 왼쪽과 오른쪽 반대로 여미거나 신발을 짝짝이로 신는 기이한 식별 특징으로 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민담 속 레시는 겉모습을 사냥꾼이나 동행인으로 둔갑하고 휘파람과 박수, 메아리를 흉내 내 여행자가 방향을 잃고 숲 깊은 곳에서 맴돌게 만든다. 눈썹과 속눈썹, 오른쪽 귀가 없고 그림자를 남기지 않으며, 사냥꾼이 정중한 예의를 갖추면 사냥감을 몰아 주지만 숲을 훼손하거나 욕심을 부리면 무섭게 골탕을 먹인다. 레시의 장난에서 벗어나려면 신발을 좌우로 바꿔 신거나 겉옷을 뒤집어 입고 웃어야 한다는 민속이 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '이반 빌리빈의 상징적인 1906년 삽화 이후 동유럽 민속 환상 문학의 대표 캐릭터가 됐다. 안제이 삽코프스키의 소설과 게임 《더 위쳐 3》에서는 사슴 뿔 두개골을 쓰고 까마귀와 늑대를 부리는 음산한 고대 삼림 괴수 ‘레센(Leshen)’으로 강렬하게 각색되어 널리 알려졌다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Ivan Bilibin, Leshy (1906)', url: 'https://commons.wikimedia.org/wiki/File:Leshy_(1906).jpg' },
+        { label: '위키백과 — 레시', url: 'https://ko.wikipedia.org/wiki/%EB%A0%88%EC%8B%9C' },
+        { label: 'Wikipedia — Leshy', url: 'https://en.wikipedia.org/wiki/Leshy' }
+      ]
+    }
+  },
+  {
+    id: 'jormungandr',
+    no: 52,
+    nameKo: '요르문간드',
+    nameEn: 'JORMUNGANDR',
+    nameOrig: 'Jǫrmungandr',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '드래곤', '수생'],
+    summary: '심해에 던져진 뒤 세계의 바다를 한 바퀴 두를 만큼 거대해져 라그나로크 때 토르와 최후의 사투를 벌인다는 북유럽 신화의 바다 뱀.',
+    culture: ['북유럽·노르드 에다(Edda) 신화 계보'],
+    origin: {
+      firstRecorded: '《고 에다》 〈휘미르의 노래〉 · 〈무녀의 예언〉 및 《산문 에다》(약 1220년)',
+      culture: '중세 아이슬란드·스칸디나비아 게르만·노르드 우주론',
+      spread: '북유럽 전역(아이슬란드 필사본 및 브리튼 고스포스 십자가 부조 등)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'fenrir', type: 'similar_to', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수' },
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 세계를 두르는 거대 뱀 도상의 대표적 비교 대상' },
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'uncertain', note: '깊은 바다를 지배하며 종말과 맞닿은 초대형 해양 거수 모티프' }
+    ],
+    relatedIds: ['fenrir', 'ouroboros', 'leviathan'],
+    ready: false,
+    red: {
+      image: 'media/red/jormungandr.webp',
+      epigraph: '깊은 바다를 한 바퀴 두른 뱀이 제 꼬리를 놓는 날, 모든 해안이 잠겼다.',
+      paragraphs: [
+        '외해 심해 케이블 점검 잠수정이 수심 사천 미터 해구 경계에서 거대한 해저 지층처럼 솟아오른 비늘 벽면을 스쳤다. 서치라이트가 닿은 쪽은 끝이 보이지 않는 녹색 독무로 흐려졌으며, 음향 측심기가 해구를 가로질러 거대한 고리 모양으로 이어진 단일 생체 반향음을 잡은 직후 해류 급변 경보와 함께 수면 위 폭풍이 터졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_79v,_Thor_and_J%C3%B6rmungandr.jpg (Public domain)
+      image: 'media/blue/jormungandr.webp',
+      caption: '아이슬란드 필사본 SÁM 66(79v, 1765~1766년, 야코프 시구르드손)에 묘사된 황소 머리로 요르문간드를 낚아 올리는 토르와 휘미르 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '요르문간드(Jǫrmungandr)는 북유럽 신화에서 로키와 여거인 앙그르보다 사이에서 태어난 거대한 바다 뱀으로, ‘미드가르드의 뱀(Miðgarðsormr)’이라고도 불린다. 인간 세계 미드가르드를 둘러싼 대양을 한 바퀴 휘감고 제 꼬리를 물고 있을 만큼 거대하며, 천둥의 신 토르의 숙적으로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘요르문간드’는 ‘거대한(jǫrmun-) 지팡이·괴수(gandr)’라는 뜻을 지닌다. 9~10세기 스칼드 시가 〈라그나르스드라파〉와 《고 에다》의 〈휘미르의 노래〉·〈무녀의 예언〉, 그리고 스노리 스투를루손의 《산문 에다》에 상세히 기록됐으며, 잉글랜드 고스포스 십자가 등 바이킹 시대 석조 유물에도 낚시 장면이 새겨졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오딘은 태어난 요르문간드가 신들에게 화를 부를 것임을 예견하고 인간 세상 밖 깊은 바다로 내던졌으나, 뱀은 바다를 다 채울 만큼 자라 자기 꼬리를 물었다. 거인 휘미르와 함께 배를 탄 토르가 거대한 황소 머리를 미끼로 던져 요르문간드를 낚아 올렸다가 휘미르가 겁에 질려 낚싯줄을 끊어 놓쳤다는 일화가 유명하다. 결국 라그나로크가 오면 요르문간드는 꼬리를 놓고 뭍으로 올라 대지를 독으로 물들이며, 토르는 망치 묠니르로 이를 물리치지만 독기에 아홉 걸음을 걷고 쓰러진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '세계를 두른 거대 해사라는 압도적 스케일 덕분에 현대 창작물에서도 자주 등장한다. 게임 《갓 오브 워》(2018)에서는 9개 호수를 뒤덮은 거대한 ‘세계의 뱀’이자 주인공의 조력자로 주요 서사를 이끌었으며, 《파이널 판타지》와 각종 북유럽 기반 RPG에서도 초거대 수생 드래곤으로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Prose Edda (Gylfaginning)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning' },
+        { label: 'MyNDIR (UVic) — SÁM 66, f. 79v Thor and Jörmungandr', url: 'https://myndir.uvic.ca/SAM66-079v.html' },
+        { label: '위키백과 — 요르문간드', url: 'https://ko.wikipedia.org/wiki/%EC%9A%94%EB%A5%B4%EB%AC%B8%EA%B0%84%EB%93%9C' },
+        { label: 'Wikipedia — Jörmungandr', url: 'https://en.wikipedia.org/wiki/J%C3%B6rmungandr' }
+      ]
+    }
+  },
+  {
+    id: 'siren',
+    no: 53,
+    nameKo: '세이렌',
+    nameEn: 'SIREN',
+    nameOrig: 'Σειρήν / Seirēn',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴조', '유령', '금기'],
+    summary: '여인의 얼굴에 거대한 새의 날개와 발톱을 지니고 감미로운 노랫소리로 항해자들을 바위섬 뼈 무더기로 이끌던 그리스 신화의 괴조.',
+    culture: ['고대 그리스 서사시·도기 미술 및 중세 유럽 전승'],
+    origin: {
+      firstRecorded: '호메로스 《오디세이아》 제12권(기원전 8~7세기) 및 아티카 적회식 도기',
+      culture: '고대 지중해·그리스 항해 금기 및 망자 위령 도상',
+      spread: '그리스·로마 지중해권 및 중세 유럽(후대 인어 이미지와 혼용)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'probable', note: '여인의 머리와 맹수/새의 신체가 결합돼 지나가는 인간을 시험·파멸시키는 그리스 괴수' },
+      { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '인간이 거부하기 힘든 초자연적 울음·노래 소리로 죽음과 얽히는 모티프' }
+    ],
+    relatedIds: ['sphinx', 'banshee'],
+    ready: false,
+    red: {
+      image: 'media/red/siren.webp',
+      epigraph: '절벽 위 새의 날개를 접은 채 부르던 그 노랫소리를 들은 배는 돛을 내리지 못했다.',
+      paragraphs: [
+        '짙은 해무가 낀 무인 암초 부근 조난 선박의 무선 블랙박스에는 선원들의 다급한 비명 대신 고음역의 매혹적인 다성 화음이 뱃전을 감싸듯 녹음돼 있었다. 선미 감시 카메라가 해무 틈 바위 위를 스친 순간, 희미한 깃털 날개를 접고 웅크린 채 뼈 무더기 너머 바다를 내려다보는 반조반인의 실루엣 일부만 찍히고 신호가 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg (Public domain)
+      image: 'media/blue/siren.webp',
+      caption: '기원전 480~470년경 아티카 적회식 스탐노스(대영박물관 E440) — 돛대에 묶인 오디세우스 주변을 날아다니는 고전 새-여인 형상의 세이렌들 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '세이렌(Siren, 그리스어 세이렌 Σειρήν)은 그리스 신화에서 황홀한 노랫소리로 항해자들을 바위섬으로 유인해 죽음에 이르게 하는 치명적 존재다. 후대 중세·근대 유럽에서 물고기 꼬리를 지닌 인어와 자주 혼동되었으나, 고대 그리스 원전과 고고학 도기·묘비에서는 여인의 머리와 거대한 새의 몸·날개·발톱을 가진 반조반인 괴조로 묘사됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘세이렌’의 어원은 ‘끈으로 묶어 얽매는 자’ 또는 ‘가뭄·작열(세이리오스)’과 연결하는 가설 등이 있으나 단정하기 어렵다. 호메로스의 《오디세이아》 제12권에서 키르케의 경고와 함께 가장 이른 문헌 기록이 전하며, 기원전 5세기 아티카 도기와 케라메이코스 묘역에서는 망자의 영혼을 애도하고 저승으로 인도하는 날개 달린 위령 조각으로도 널리 세워졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오디세우스는 세이렌의 섬을 지날 때 선원들의 귀를 밀랍으로 막고 자신만 돛대에 밧줄로 묶인 채 노래를 들었으며, 모든 진실을 알려 주겠다는 유혹에도 무사히 해역을 벗어났다. 《아르고나우티카》에서는 오르페우스가 더 아름다운 리라 연주로 세이렌의 노랫소리를 덮어 아르고호 선원들을 구했고, 세이렌들은 자신들의 노래가 패배하면 바다에 몸을 던진다는 예언대로 절벽에서 떨어졌다고 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중세 동물우화집 이후 하반신이 물고기로 변하면서 오늘날 ‘사이렌(Siren)’ 경보음 어원과 치명적 바다 요괴 이미지의 원형이 되었다. 영화 《캐리비안의 해적》과 게임 《더 위쳐 3》·《갓 오브 워》 등에서는 고전 날개형 괴수와 현대 인어형 해괴 두 계열이 모두 다양하게 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Homer, The Odyssey (Book 12)', url: 'https://en.wikisource.org/wiki/The_Odyssey_of_Homer,_with_the_Hymns,_Epigrams,_and_Battle_of_the_Frogs_and_Mice/The_Odyssey/Book_12' },
+        { label: 'Wikimedia Commons — Attic Red-Figure Stamnos BM E440', url: 'https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg' },
+        { label: '위키백과 — 세이렌', url: 'https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9D%B4%EB%A0%8C' },
+        { label: 'Wikipedia — Siren (mythology)', url: 'https://en.wikipedia.org/wiki/Siren_(mythology)' }
+      ]
+    }
   }
 ];
 

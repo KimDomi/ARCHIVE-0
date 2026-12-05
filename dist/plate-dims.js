@@ -8,6 +8,10 @@ export const PLATE_DIMS = {
     1200,
     606
   ],
+  "media/blue/ammit.webp": [
+    1200,
+    946
+  ],
   "media/blue/anubis.webp": [
     1200,
     618
@@ -56,6 +60,10 @@ export const PLATE_DIMS = {
     900,
     1200
   ],
+  "media/blue/jormungandr.webp": [
+    936,
+    1153
+  ],
   "media/blue/kappa.webp": [
     500,
     660
@@ -67,6 +75,14 @@ export const PLATE_DIMS = {
   "media/blue/kraken.webp": [
     744,
     1200
+  ],
+  "media/blue/lamashtu.webp": [
+    800,
+    1200
+  ],
+  "media/blue/leshy.webp": [
+    638,
+    539
   ],
   "media/blue/leviathan.webp": [
     957,
@@ -108,6 +124,10 @@ export const PLATE_DIMS = {
     763,
     1024
   ],
+  "media/blue/siren.webp": [
+    1200,
+    840
+  ],
   "media/blue/sphinx.webp": [
     1002,
     1200
@@ -119,6 +139,10 @@ export const PLATE_DIMS = {
   "media/blue/thunderbird.webp": [
     1200,
     783
+  ],
+  "media/blue/vetala.webp": [
+    367,
+    604
   ],
   "media/blue/ymir.webp": [
     1200,
@@ -288,6 +312,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/ammit-blue.webp": [
+    480,
+    378
+  ],
   "media/thumbs/anubis-blue.webp": [
     480,
     247
@@ -396,6 +424,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/jormungandr-blue.webp": [
+    480,
+    591
+  ],
   "media/thumbs/kappa-blue.webp": [
     480,
     634
@@ -419,6 +451,14 @@ export const PLATE_DIMS = {
   "media/thumbs/kraken-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/lamashtu-blue.webp": [
+    427,
+    640
+  ],
+  "media/thumbs/leshy-blue.webp": [
+    480,
+    406
   ],
   "media/thumbs/leviathan-blue.webp": [
     480,
@@ -500,6 +540,10 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/siren-blue.webp": [
+    480,
+    336
+  ],
   "media/thumbs/sphinx-blue.webp": [
     480,
     575
@@ -523,6 +567,10 @@ export const PLATE_DIMS = {
   "media/thumbs/thunderbird-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/vetala-blue.webp": [
+    367,
+    604
   ],
   "media/thumbs/wendigo-red.webp": [
     480,

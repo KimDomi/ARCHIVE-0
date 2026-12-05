@@ -10,7 +10,8 @@ import { PLATE_DIMS } from './dist/plate-dims.js';
 import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
-assert.equal(VALID_ENTRY_IDS.size, ENTRIES.length, 'Duplicate entry IDs detected');
+assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
+assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
 assert.equal(CASE_TYPES.length, 4, 'Expected 4 canonical observation case types');
 assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
 assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
