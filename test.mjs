@@ -28,12 +28,25 @@ for (const e of READY_ENTRIES) {
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
   assert.ok(Array.isArray(e.culture) && e.culture.length >= 1, `Missing culture array on ${e.id}`);
   assert.ok(e.origin && e.origin.firstRecorded && e.origin.culture && e.origin.spread && CERTAINTY_LEVELS[e.origin.certainty], `Invalid origin metadata on ${e.id}`);
-  assert.ok(Array.isArray(e.relations) && e.relations.length >= 1, `Missing relations on ${e.id}`);
+  assert.ok(Array.isArray(e.relations) && e.relations.length >= 2 && e.relations.length <= 4, `Expected 2-4 relations on ${e.id}, got ${e.relations?.length}`);
+  const seenTargets = new Set();
   for (const rel of e.relations) {
     assert.ok(VALID_ENTRY_IDS.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
+    assert.ok(!seenTargets.has(rel.targetId), `Duplicate relation targetId "${rel.targetId}" on ${e.id}`);
+    seenTargets.add(rel.targetId);
     assert.ok(RELATION_TYPES[rel.type], `Invalid relation type "${rel.type}" on ${e.id}`);
     assert.ok(CERTAINTY_LEVELS[rel.confidence], `Invalid relation confidence "${rel.confidence}" on ${e.id}`);
-    assert.ok(rel.note && rel.note.trim().length >= 8, `Missing relation note on ${e.id} -> ${rel.targetId}`);
+    assert.ok(rel.note && rel.note.trim().length >= 15, `Relation note too short on ${e.id} -> ${rel.targetId}`);
+    const rev = ENTRY_MAP.get(rel.targetId)?.relations?.find((r) => r.targetId === e.id);
+    assert.ok(rev, `Missing symmetric reverse relation ${rel.targetId} -> ${e.id}`);
+    assert.equal(rev.confidence, rel.confidence, `Confidence mismatch ${e.id} (${rel.confidence}) <-> ${rel.targetId} (${rev.confidence})`);
+    const inverseValid = (
+      (rel.type === 'origin' && (rev.type === 'derived_from' || rev.type === 'influenced_by')) ||
+      (rel.type === 'derived_from' && rev.type === 'origin') ||
+      (rel.type === 'influenced_by' && (rev.type === 'origin' || rev.type === 'influenced_by')) ||
+      ((rel.type === 'similar_to' || rel.type === 'variant_of' || rel.type === 'syncretized_with') && rev.type === rel.type)
+    );
+    assert.ok(inverseValid, `Incompatible inverse relation types ${e.id}->${rel.targetId}: ${rel.type} vs ${rev.type}`);
   }
   assert.deepEqual(e.relatedIds, e.relations.map((r) => r.targetId), `relatedIds must mirror relations on ${e.id}`);
   assert.ok(!/[\u{12000}-\u{123FF}]/u.test(e.nameOrig || ''), `Unsupported cuneiform glyph in nameOrig on ${e.id}`);
@@ -64,6 +77,18 @@ for (const e of READY_ENTRIES) {
     assert.ok(Array.isArray(PLATE_DIMS[rel]), `Missing PLATE_DIMS entry for ${rel}`);
   }
 }
+
+const allRelations = READY_ENTRIES.flatMap((e) => e.relations);
+const similarRatio = allRelations.filter((r) => r.type === 'similar_to').length / allRelations.length;
+const uncertainRatio = allRelations.filter((r) => r.confidence === 'uncertain').length / allRelations.length;
+assert.ok(similarRatio < 0.55, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep < 55%`);
+assert.ok(uncertainRatio < 0.20, `Too many uncertain links (${(uncertainRatio * 100).toFixed(1)}%), keep < 20%`);
+assert.equal(ENTRY_MAP.get('amaterasu')?.relations?.find((r) => r.targetId === 'kusanagi')?.type, 'origin');
+assert.equal(ENTRY_MAP.get('kusanagi')?.relations?.find((r) => r.targetId === 'amaterasu')?.type, 'derived_from');
+assert.equal(ENTRY_MAP.get('ra')?.relations?.find((r) => r.targetId === 'apep')?.type, 'influenced_by');
+assert.equal(ENTRY_MAP.get('anubis')?.relations?.find((r) => r.targetId === 'ammit')?.type, 'influenced_by');
+assert.equal(ENTRY_MAP.get('pazuzu')?.relations?.find((r) => r.targetId === 'lamashtu')?.type, 'influenced_by');
+
 assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
