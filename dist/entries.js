@@ -1487,6 +1487,62 @@ export const ENTRIES = [
         { label: 'Wikipedia — Nāga', url: 'https://en.wikipedia.org/wiki/N%C4%81ga' }
       ]
     }
+  },
+  {
+    id: 'sphinx',
+    no: 38,
+    nameKo: '스핑크스',
+    nameEn: 'SPHINX',
+    nameOrig: 'Σφίγξ / Sphinx',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '키메라', '괴수', '금기'],
+    summary: '사자의 몸과 날개, 여인의 얼굴로 길목에서 수수께끼를 내고 틀린 자를 삼키는 그리스 신화의 괴물.',
+    relatedIds: ['medusa', 'manticore'],
+    ready: true,
+    red: {
+      image: 'media/red/sphinx.webp',
+      epigraph: '길목을 막은 날개 달린 짐승은 수수께끼를 던지고, 답하지 못한 자를 놓아주지 않는다.',
+      paragraphs: [
+        '트레일캠이 협곡 틈에 걸린 바위 위에서 적외선 섬광을 맞고 눈을 뜬 형체를 잡아냈다. 사자의 몸통에 펼친 날개, 사람을 닮은 얼굴이 렌즈를 똑바로 바라보았고, 앞발 아래에는 주인 잃은 배낭과 가지런히 쌓인 뼈가 놓여 있었다. 이후 프레임마다 입술이 조금씩 달라져 있었는데, 마치 무언가를 되풀이해 묻는 듯했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_Oedipus_and_the_Sphinx_-_Walters_379.jpg (Public domain)
+      image: 'media/blue/sphinx.webp',
+      caption: '장 오귀스트 도미니크 앵그르 〈오이디푸스와 스핑크스〉(1864, 월터스 미술관 소장) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스핑크스(Sphinx)는 그리스 신화에서 사자의 몸, 새의 날개, 여인의 얼굴을 가진 괴물로, 테베로 가는 길목에서 지나가는 이에게 수수께끼를 내고 풀지 못하면 잡아먹었다고 전한다. 이집트의 스핑크스와는 형상과 성격이 다른 별개의 전승으로 구분된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '그리스어 ‘스핑크스(Σφίγξ)’는 흔히 ‘목을 조르다’를 뜻하는 동사 ‘스핑게인’과 연결되나 확정된 어원은 아니다. 이집트와 근동의 사자 몸 합성 수호상이 그리스에 전해져 날개 달린 여성형 괴물로 재해석되었다는 설명이 널리 받아들여진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤시오도스는 스핑크스를 에키드나와 튀폰의 자손으로 전한다. 헤라의 명으로 테베를 괴롭힌 스핑크스는 ‘아침에는 네 발, 낮에는 두 발, 저녁에는 세 발로 걷는 것은?’이라는 수수께끼를 냈고, 오이디푸스가 ‘인간’이라고 답하자 절벽에서 몸을 던졌다고 한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '앵그르와 귀스타브 모로의 회화 이래 오이디푸스 장면은 서양 미술의 상징적 주제가 되었고, 소포클레스의 《오이디푸스 왕》과 프로이트의 해석으로 문학·심리학에도 영향을 미쳤다. 《해리 포터》, 《퍼시 잭슨》 등 현대 판타지 작품에서 수수께끼를 내는 수문장으로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 스핑크스', url: 'https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%95%91%ED%81%AC%EC%8A%A4' },
+        { label: 'Wikipedia — Sphinx', url: 'https://en.wikipedia.org/wiki/Sphinx' }
+      ]
+    }
   }
 ];
 
