@@ -115,6 +115,8 @@ assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'gumiho' && r.type =
 assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'sessho-seki' && r.type === 'origin'), 'kitsune should reference sessho-seki as origin');
 const andvaranautEntry = ENTRY_MAP.get('andvaranaut');
 assert.ok(andvaranautEntry.relations.some((r) => r.targetId === 'fafnir' && r.type === 'origin'), 'andvaranaut should reference fafnir as origin');
+const tzitzimimeEntry = ENTRY_MAP.get('tzitzimime');
+assert.ok(tzitzimimeEntry.relations.some((r) => r.targetId === 'quetzalcoatl' && r.type === 'influenced_by'), 'tzitzimime should reference quetzalcoatl');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');

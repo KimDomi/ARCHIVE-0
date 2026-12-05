@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=40ae3c8fcdac';
+} from './entries.js?v=02b275cdbd1f';
 import { PLATE_DIMS } from './plate-dims.js?v=dcbaaf4e24f5';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -816,7 +816,7 @@ function renderDetailView(main) {
         <article class="blue-wrap">
           <div class="blue-header">
             <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
-            <p class="blue-tags">${escapeHtml((entry.tags || []).join(' · '))}</p>
+            <div class="blue-tags" role="group" aria-label="항목 태그 필터">${(entry.tags || []).map((t) => `<button type="button" class="blue-tag-chip" data-action="filter-by-tag" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}</div>
           </div>
           ${blueImg ? `
             <figure class="blue-figure">
@@ -1610,8 +1610,34 @@ document.addEventListener('click', (event) => {
   } else if (action === 'open-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     const target = ENTRY_MAP.get(actionEl.dataset.entryId);
-    if (target?.ready) openEntry(target.id, settings.pillMode === 'red');
-    else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
+    if (target?.ready) {
+      if (app.activeTab === 'random') {
+        if (randomHistoryIndex < randomHistory.length - 1) {
+          randomHistory = randomHistory.slice(0, randomHistoryIndex + 1);
+        }
+        if (randomHistory[randomHistoryIndex] !== target.id) {
+          randomHistory.push(target.id);
+          randomHistoryIndex = randomHistory.length - 1;
+        }
+      }
+      openEntry(target.id, settings.pillMode === 'red');
+    } else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
+  } else if (action === 'filter-by-tag') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
+    const tag = actionEl.dataset.tag || 'all';
+    app.query = '';
+    app.region = 'all';
+    app.caseType = 'all';
+    app.readStatus = 'all';
+    app.tag = tag;
+    app.activeEntryId = null;
+    app.activeTab = 'index';
+    tabEntryIds.index = null;
+    if (window.history?.pushState) {
+      try { history.pushState({ tab: 'index' }, '', window.location.pathname + window.location.search); } catch {}
+    }
+    render(0);
+    if (settings.pillMode === 'red') triggerVhsTransition();
   } else if (action === 'nav-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');

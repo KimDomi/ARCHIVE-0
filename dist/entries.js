@@ -3483,8 +3483,10 @@ export const ENTRIES = [
       spread: '멕시코 계곡·유카탄(쿠쿨칸)·과테말라 고지대(구쿠마츠) 전역',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'tzitzimime', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' }
+    ],
+    relatedIds: ['tzitzimime'],
     ready: true,
     red: {
       image: 'media/red/quetzalcoatl.webp',
@@ -4817,8 +4819,10 @@ export const ENTRIES = [
       spread: '멕시코 중앙 고원 테노치티틀란에서 메소아메리카 후고전기 전역으로 전승',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'quetzalcoatl', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' }
+    ],
+    relatedIds: ['quetzalcoatl'],
     ready: true,
     red: {
       image: 'media/red/tzitzimime.webp',
