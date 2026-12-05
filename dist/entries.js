@@ -2879,6 +2879,558 @@ export const ENTRIES = [
         { label: 'Wikipedia — Siren (mythology)', url: 'https://en.wikipedia.org/wiki/Siren_(mythology)' }
       ]
     }
+  },
+  {
+    id: 'excalibur',
+    no: 54,
+    nameKo: '엑스칼리버',
+    nameEn: 'EXCALIBUR',
+    nameOrig: 'Excalibur / Caliburnus',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'artifact',
+    tags: ['유럽', '유물', '금기'],
+    summary: '호수의 여인에게서 건네받아 왕권의 정통성을 증명했으나 최후에는 반드시 물속으로 돌려보내야 했던 아서왕 전설의 신검.',
+    culture: ['영국·켈트·아서왕 전설 문학 계보'],
+    origin: {
+      firstRecorded: '제프리 오브 먼머스 《브리타니아 열왕사》(칼리부르누스, 1136년경) 및 토머스 말로리 《아서왕의 죽음》(1485년)',
+      culture: '중세 웨일스·브리튼 아서왕 기사 로망스 및 호수 제의 전통',
+      spread: '브리튼 제도 및 서유럽 중세 문헌 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'philosophers-stone', type: 'similar_to', confidence: 'uncertain', note: '중세 유럽 서사에서 소유 자격과 다루는 금기가 엄격히 따르는 전설적 유물' },
+      { targetId: 'kusanagi', type: 'similar_to', confidence: 'uncertain', note: '왕권의 정통성과 신성한 수호 권능을 상징하는 대표적 신검 전승 비교' }
+    ],
+    relatedIds: ['philosophers-stone', 'kusanagi'],
+    ready: true,
+    red: {
+      image: 'media/red/excalibur.webp',
+      epigraph: '물결 아래로 던져지지 않은 칼날은, 바위와 호수의 금기를 깨고도 손잡이를 내주지 않았다.',
+      paragraphs: [
+        '수심 측정 잠수정이 안개 낀 담수호 바닥 진흙 속에서 비정상적인 자기장 이상 지점을 찾아냈다. 탐사 집게가 뻘 속에 절반쯤 잠긴 녹슨 장검의 코등이를 붙잡아 끌어올리려 했으나, 수중 카메라 위로 하얀 소매 같은 부유물 그림자가 팔목처럼 감기며 유압 장치가 역방향으로 꺾여 검을 다시 바닥으로 떨어뜨렸다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Excalibur_the_Sword,_Howard_Pyle_1902.jpg (Public domain)
+      image: 'media/blue/excalibur.webp',
+      caption: '하워드 파일 《아서왕과 원탁의 기사 이야기》(1902) 수록 〈검 엑스칼리버〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '엑스칼리버(Excalibur)는 브리튼의 전설적인 군주 아서왕이 지녔던 신화 속 성검이다. 바위에서 뽑아 왕이 되었다는 검과 호수의 여인이 수면 위로 내밀어 건넨 검 두 전승이 후대에 겹쳐 전해지며, 주인이 쓰러진 뒤에는 다시 호수로 돌려보내야만 안식을 얻는 반환의 금기가 따른다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '초기 웨일스 전승에서는 ‘칼레드불흐(Caledfwlch, 단단한 틈·벼락)’로 불렸고, 12세기 제프리 오브 먼머스의 라틴어 연대기 《브리타니아 열왕사》에서 ‘칼리부르누스(Caliburnus)’로 적히며 아발론 섬에서 벼려졌다고 소개됐다. 이후 프랑스어 로망스와 토머스 말로리의 《아서왕의 죽음》을 거치며 ‘엑스칼리버’라는 이름이 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '말로리의 판본에 따르면 아서는 펠리노어 왕과의 결투에서 바위 검이 부러진 뒤 마법사 멀린의 안내로 호수의 여인에게서 눈부신 엑스칼리버와 칼집을 얻는다. 검 자체도 강철을 가르지만 칼집을 찬 동안에는 상처에서 피가 흐르지 않아 죽지 않는다고 전해졌다. 캄란 전투 뒤 치명상을 입은 아서는 베디비어 경에게 검을 호수에 던지라 명했고, 두 번 망설인 끝에 세 번째로 던지자 수면에서 뻗은 팔이 검을 받아 세 번 흔든 뒤 물밑으로 사라졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '하워드 파일과 아서 래컴 등 19~20세기 삽화가들의 작품을 통해 서구 판타지 성검의 원형이 되었다. 영화 《엑스칼리버》(1981), 《킹 아서》 시리즈뿐 아니라 애니메이션·게임 《페이트》 시리즈의 보구 ‘약속된 승리의 검’에 이르기까지 왕권과 성검을 다루는 거의 모든 창작물에 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Thomas Malory, Le Morte d\'Arthur', url: 'https://en.wikisource.org/wiki/Le_Morte_d%27Arthur' },
+        { label: 'Wikimedia Commons — Howard Pyle, Excalibur the Sword (1902)', url: 'https://commons.wikimedia.org/wiki/File:Excalibur_the_Sword,_Howard_Pyle_1902.jpg' },
+        { label: '위키백과 — 엑스칼리버', url: 'https://ko.wikipedia.org/wiki/%EC%97%91%EC%8A%A4%EC%B9%BC%EB%A6%AC%EB%B2%84' },
+        { label: 'Wikipedia — Excalibur', url: 'https://en.wikipedia.org/wiki/Excalibur' }
+      ]
+    }
+  },
+  {
+    id: 'kusanagi',
+    no: 55,
+    nameKo: '쿠사나기노쓰루기',
+    nameEn: 'KUSANAGI',
+    nameOrig: '草薙剣 / Kusanagi no Tsurugi',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'artifact',
+    tags: ['일본', '유물', '드래곤'],
+    summary: '야마타노오로치의 꼬리에서 발견돼 아마테라스에게 바쳐졌으며 바람과 불길을 다스렸다고 전해지는 일본 삼종신기의 신검.',
+    culture: ['일본 고대 《고사기》·《일본서기》 신화'],
+    origin: {
+      firstRecorded: '일본 고대 사서 《고사기》(712년) 및 《일본서기》(720년)',
+      culture: '일본 야마토 왕권 삼종신기·아쓰타 신궁 신앙',
+      spread: '일본 열도 전역(이세 신궁·아쓰타 신궁 전승)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'amaterasu', type: 'origin', confidence: 'confirmed', note: '스사노오가 여덟 머리 뱀의 꼬리에서 얻어 누이 아마테라스 오미카미에게 바친 삼종신기 신검' },
+      { targetId: 'excalibur', type: 'similar_to', confidence: 'uncertain', note: '신화 속 왕권 수호와 초자연적 권능을 상징하는 성검 유물 모티프 비교' }
+    ],
+    relatedIds: ['amaterasu', 'excalibur'],
+    ready: true,
+    red: {
+      image: 'media/red/kusanagi.webp',
+      epigraph: '여덟 갈래 뱀의 꼬리에서 나온 검은, 풀을 베자 바람 방향부터 뒤집어 불길을 되돌렸다.',
+      paragraphs: [
+        '산불 저지선을 촬영하던 열화상 감시 카메라가 거센 맞바람 속에서도 잿더미 한가운데만 타지 않고 남는 이상 구역을 잡아냈다. 현장 소방대원의 바디캠이 엉킨 마른 풀뿌리 틈에 꽂힌 낡은 검신 조각을 비춘 찰나, 열기류 방향이 거꾸로 꺾이며 카메라 마이크 너머로 뱀이 쉿 소리를 내듯 거센 강풍이 몰아쳤다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Susanoo-no-Mikoto-slays-Yamata-no-Orochi-in-Izumo-By-Tsukioka-Yoshitoshi.png (Public domain)
+      image: 'media/blue/kusanagi.webp',
+      caption: '쓰키오카 요시토시 우키요에 〈이즈모 히카와 상류에서 야마타노오로치를 베는 스사노오〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '쿠사나기노쓰루기(草薙剣)는 야타노카가미(거울)·야사카니노마가타마(곡옥)와 함께 일본 왕실의 ‘삼종신기(三種神器)’를 이루는 전설의 보검이다. 본래 이름은 ‘아메노무라쿠모노쓰루기(하늘의 뭉친 구름의 검)’였으며, 위기 순간 주변의 풀을 베어 바람과 불길을 되돌렸다는 일화에서 ‘풀을 베는 검’이라는 뜻의 현재 이름이 붙었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고사기》와 《일본서기》에 따르면 폭풍의 신 스사노오가 독한 술로 취하게 만든 여덟 머리 거대 뱀 야마타노오로치를 베다가 꼬리 중간에서 칼날이 이가 빠지자, 꼬리를 갈라 그 안에서 나온 신검을 꺼내 하늘의 아마테라스에게 바쳤다고 전한다. 뱀이 있던 곳 위로 항상 구름이 모여 있어 ‘아메노무라쿠모(天叢雲)’라 불렀다는 설명이 전한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '후대 야마토타케루 노 미코토가 동국 정벌에 나섰을 때, 적이 마른 들판에 불을 놓아 그를 가두자 이 검으로 불탄 풀을 베고 부싯돌로 맞불을 놓았다. 그러자 바람이 적진 쪽으로 역류하며 불길을 되돌렸고, 이때부터 ‘쿠사나기(초치검)’라는 이름을 얻었다. 이후 나고야의 아쓰타 신궁에 신령한 신체로 봉안되었다고 전해지며, 실물은 일반에 공개되지 않는 엄격한 비공개 금기 유물로 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '일본 신화의 대표 보검으로서 만화·애니메이션과 격투·롤플레잉 게임 전반에서 광범위하게 인용된다. 《더 킹 오브 파이터즈》의 주인공 쿠사나기 쿄 일족의 불꽃 기술명과 《나루토》의 마검, 《오오카미》·《여신전생》 시리즈의 핵심 무기로도 널리 알려졌다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Nihongi (Book I)', url: 'https://en.wikisource.org/wiki/Nihongi/Book_I' },
+        { label: 'Wikisource — Kojiki / The Eight-Forked Serpent', url: 'https://en.wikisource.org/wiki/Shinto:_The_Way_of_the_Gods/Chapter_6' },
+        { label: '위키백과 — 쿠사나기노쓰루기', url: 'https://ko.wikipedia.org/wiki/%EC%BF%A0%EC%82%AC%EB%82%98%EA%B8%B0%EB%85%B8%EC%93%B0%EB%A3%A8%EA%B8%B0' },
+        { label: 'Wikipedia — Kusanagi no Tsurugi', url: 'https://en.wikipedia.org/wiki/Kusanagi_no_Tsurugi' }
+      ]
+    }
+  },
+  {
+    id: 'tower-of-babel',
+    no: 56,
+    nameKo: '바벨탑',
+    nameEn: 'TOWER OF BABEL',
+    nameOrig: 'מִגְדַּל בָּבֶל / Migdal Bavel',
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'remnant',
+    tags: ['중동', '거인', '금기'],
+    summary: '인류가 하늘에 닿으려 시날 평야에 쌓아 올렸으나 신의 개입으로 언어가 흩어지며 미완의 폐허로 남았다는 구약성경 속 거대 탑 잔해.',
+    culture: ['고대 근동 메소포타미아 지구라트 건축', '구약성경 창세기 전승'],
+    origin: {
+      firstRecorded: '구약성경 《창세기》 제11장 및 요세푸스 《유대 고대사》',
+      culture: '고대 바빌론 에테메난키 지구라트 전승 및 히브리 성서 서사',
+      spread: '고대 근동 및 유대·기독교·서양 미술 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'confirmed', note: '동일 구약성경 문헌군에서 인간의 오만과 신적 경계를 드러내는 핵심 모티프' },
+      { targetId: 'ymir', type: 'similar_to', confidence: 'uncertain', note: '고대 세계 질서의 분화와 거대한 공간적 스케일을 체현하는 잔해/원형 비교' }
+    ],
+    relatedIds: ['leviathan', 'ymir'],
+    ready: true,
+    red: {
+      image: 'media/red/tower-of-babel.webp',
+      epigraph: '구름 닿는 곳까지 쌓아 올리려던 돌탑은 무너진 자리에 흩어진 말소리만 남겼다.',
+      paragraphs: [
+        '황무지 지하 레이더 탐사에서 거대한 나선형 경사로와 구운 벽돌 기초가 지층 아래 수십 층 깊이까지 묻혀 있는 것이 확인됐다. 발굴팀 헬멧 무전기를 통해 내부 계단부로 내려간 순간, 같은 모국어를 쓰던 대원들의 음성 채널이 각기 알아들을 수 없는 낯선 억양과 끊어진 음절로 뒤섞여 통신 자체가 먹통이 됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg (Public domain)
+      image: 'media/blue/tower-of-babel.webp',
+      caption: '피터 브뢰겔 〈바벨탑〉(1563, 빈 미술사 박물관 소장) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바벨탑(Tower of Babel)은 구약성경 《창세기》 11장에 기록된 거대한 미완의 건축물이다. 대홍수 이후 하나의 언어를 쓰던 인류가 온 땅에 흩어지지 않고 이름을 내기 위해 하늘에 닿는 성읍과 탑을 쌓으려 하자, 신이 사람들의 말을 뒤섞어 공사를 중단시키고 사방으로 흩어 놓았다는 기원 신화의 상징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '성서에서는 히브리어 동사 ‘발랄(뒤섞다·혼란시키다)’과 연관 지어 ‘바벨’이라는 이름의 유래를 설명한다. 반면 아카드어 원명 ‘밥-일리(Bāb-ili)’는 본래 ‘신의 문’이라는 뜻이며, 고고학적으로는 고대 바빌론 한가운데 높이 90m 넘게 세워졌던 계단식 신전 지구라트 ‘에테메난키(하늘과 땅의 기초의 집)’의 웅장한 모습과 반복적인 붕괴·재건 역사가 설화의 실재 모델로 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '성서 본문에는 인명이 명시되지 않지만, 유대 역사가 플라비우스 요세푸스와 탈무드·후대 외경에서는 사냥꾼 왕 니므롯이 신에게 맞서 바벨탑 공사를 주도했다는 서사가 덧붙었다. 어떤 이는 신의 천벌과 강풍으로 탑 꼭대기가 무너졌다고, 또 어떤 전승은 탑 일부가 땅속으로 꺼지거나 불에 타 버려 오직 어지러운 폐허와 수많은 방언만이 남았다고 해석한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '1563년 피터 브뢰겔이 콜로세움을 본떠 그린 유화가 오늘날 나선형 거대 탑의 대표 시각 이미지로 굳어졌다. 테드 창의 소설 〈바빌론의 탑〉과 호르헤 루이스 보르헤스의 〈바벨의 도서관〉 등 문학뿐 아니라 수많은 SF·게임에서 인간의 오만과 거대 아키텍처의 상징으로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Book of Genesis (Chapter 11)', url: 'https://en.wikisource.org/wiki/Bible_(King_James)/Genesis#Chapter_11' },
+        { label: 'Wikimedia Commons — Pieter Bruegel, The Tower of Babel (1563)', url: 'https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg' },
+        { label: '위키백과 — 바벨탑', url: 'https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B2%A8%ED%83%91' },
+        { label: 'Wikipedia — Tower of Babel', url: 'https://en.wikipedia.org/wiki/Tower_of_Babel' }
+      ]
+    }
+  },
+  {
+    id: 'wings-of-icarus',
+    no: 57,
+    nameKo: '이카루스의 날개',
+    nameEn: 'WINGS OF ICARUS',
+    nameOrig: 'Πτέρυγες Ἰκάρου / Wings of Icarus',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'remnant',
+    tags: ['그리스', '유물', '금기'],
+    summary: '크레타 미궁을 탈출하려 새 깃털과 밀랍으로 빚었으나 태양 가까이 날아오른 오만 끝에 바다 위로 녹아 흩어졌다는 인공 날개 잔해.',
+    culture: ['고대 그리스·로마 신화(오비디우스 《변신 이야기》)'],
+    origin: {
+      firstRecorded: '아폴로도로스 《비블리오테케》 · 오비디우스 《변신 이야기》 제8권(기원전후 1세기)',
+      culture: '고대 지중해 에게해 지명 기원 및 인간 한계 경계 신화',
+      spread: '그리스·로마 및 르네상스 이후 서양 미술·문학 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'pandoras-box', type: 'similar_to', confidence: 'confirmed', note: '동일 그리스 신화권에서 인간의 호기심과 경계 침범이 비극을 부르는 금기 장치' },
+      { targetId: 'tower-of-babel', type: 'similar_to', confidence: 'uncertain', note: '하늘의 영역에 오르려다 추락과 파편만을 남긴 오만(휴브리스)의 잔해 비교' }
+    ],
+    relatedIds: ['pandoras-box', 'tower-of-babel'],
+    ready: true,
+    red: {
+      image: 'media/red/wings-of-icarus.webp',
+      epigraph: '실과 밀랍으로 엮은 날개가 녹아내리자, 하늘과 바다 사이에 깃털 부스러기만 흩어졌다.',
+      paragraphs: [
+        '원격 해저 인양기가 바닷물 깊은 곳 암초 틈에서 기름 막처럼 엉긴 밀랍 덩어리와 수천 년 묵은 갈매기·수리 깃털 다발을 한데 건져 올렸다. 갑판 작업등 아래 돋보기로 살펴보자 깃대마다 인위적으로 꼰 끈 매듭과 높은 열에 그을린 흔적이 남아 있었고, 어선 선원의 녹음기에는 거친 물보라 소리만 되감겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg (Public domain)
+      image: 'media/blue/wings-of-icarus.webp',
+      caption: '피터 브뢰겔 작(또는 16세기 모작) 〈이카루스의 추락이 있는 풍경〉 — 오른쪽 아래 바다에 빠져 허우적거리는 두 다리와 흩날리는 깃털이 보인다, 벨기에 왕립미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '이카루스의 날개(Wings of Icarus)는 그리스 신화 속 천재 장인 다이달로스가 크레타 섬의 유폐에서 벗어나기 위해 새 깃털을 삼베실과 밀랍으로 이어 붙여 만든 비행 도구다. 아들 이카루스가 중도를 지키라는 경고를 잊고 태양 가까이 날아오르면서 밀랍이 녹아 버렸고, 흩어진 깃털과 소년의 시신은 ‘이카리아 바다’라는 지명의 기원이 되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원후 1세기 로마 시인 오비디우스의 《변신 이야기》 제8권에 가장 생생한 제작 과정과 비행 묘사가 전한다. 다이달로스는 큰 깃털에서 작은 깃털 순으로 판파이프처럼 배열한 뒤 가운데를 실로 묶고 밑동을 밀랍으로 고정해 새 날개의 곡률을 재현했으며, 바다 습기에도 무거워지지 않고 태양 열기에도 녹지 않는 중간 항로를 당부했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '하늘을 나는 쾌감에 취한 이카루스는 아버지를 뒤로하고 점점 더 높이 솟구쳤다. 작열하는 태양열이 깃털을 붙잡던 향긋한 밀랍을 녹이자 날개는 순식간에 풀려 나갔고, 이카루스는 아버지의 이름을 부르며 푸른 바다로 추락했다. 다이달로스는 수면 위에 떠다니는 깃털들을 보고 아들의 죽음을 깨달은 뒤 가까운 섬에 시신을 묻어 주었으며, 이후 그 섬과 바다는 이카리아라 불렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오른쪽 아래 물보라 속 두 다리만 겨우 그려 넣은 브뢰겔의 16세기 회화와 W. H. 오든의 시로 재조명되며 무관심과 인간 한계의 비유로 자리 잡았다. 항공·우주 공학의 경구부터 《키드 이카루스》·《갓 오브 워》 등 게임에서 도전과 추락의 모티프로 자주 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Ovid, Metamorphoses (Daedalus and Icarus)', url: 'https://en.wikisource.org/wiki/Translation:Metamorphoses/Daedalus_and_Icarus' },
+        { label: 'Wikimedia Commons — Landscape with the Fall of Icarus', url: 'https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg' },
+        { label: '위키백과 — 이카루스', url: 'https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B9%B4%EB%A3%A8%EC%8A%A4' },
+        { label: 'Wikipedia — Icarus', url: 'https://en.wikipedia.org/wiki/Icarus' }
+      ]
+    }
+  },
+  {
+    id: 'hyakki-yagyo',
+    no: 58,
+    nameKo: '백귀야행',
+    nameEn: 'HYAKKI YAGYO',
+    nameOrig: '百鬼夜行 / Hyakki Yagyō',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'phenomenon',
+    tags: ['일본', '유령', '괴담', '금기'],
+    summary: '한밤중 교토의 빈 거리를 수백의 요괴와 오래된 사물의 정령들이 떼를 지어 행진하며 마주친 자를 화에 빠뜨린다는 일본 민속 현상.',
+    culture: ['일본 헤이안·무로마치 귀괴 설화 및 에마키 도상'],
+    origin: {
+      firstRecorded: '헤이안 말기 설화집 《곤자쿠모노가타리슈》·《우지슈이모노가타리》 및 무로마치 《백귀야행 에마키》',
+      culture: '일본 쓰쿠모가미(기물 영혼) 및 음양도 야행 금기 민속',
+      spread: '일본 전역 및 에도 시대 도감 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'gashadokuro', type: 'similar_to', confidence: 'probable', note: '일본 요괴 도감 및 한밤중 산 자를 덮치는 백귀 전승 계보 공유' },
+      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'uncertain', note: '밤하늘과 빈 거리를 질주하며 목격자에게 금기를 강요하는 집단 망령 행렬 현상 비교' }
+    ],
+    relatedIds: ['gashadokuro', 'wild-hunt'],
+    ready: true,
+    red: {
+      image: 'media/red/hyakki-yagyo.webp',
+      epigraph: '자정 골목의 행렬과 마주친 자는 문틈을 닫고 숨을 죽이기 전까지 발을 떼지 못했다.',
+      paragraphs: [
+        '심야 인적 없는 골목길 모퉁이 방범 카메라가 정전 직전 삼 분 동안 비정상적인 음향 간섭을 기록했다. 빈 아스팔트 바닥 위로 사람 발소리와 가구 끌리는 소리, 방울 흔드는 소음이 뒤섞인 수십 갈래의 일그러진 그림자 대열이 골목을 꺾어 나갔고, 그 시각 길가 닫힌 셔터 바깥에 있던 순찰자만 홀로 자취를 감췄다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg (Public domain)
+      image: 'media/blue/hyakki-yagyo.webp',
+      caption: '무로마치 시대 진주안 소장 《백귀야행 에마키》 두루마리 일부 — 쓰쿠모가미와 기이한 요괴 무리의 행진 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '백귀야행(百鬼夜行)은 음력 특정한 날의 한밤중에 온갖 요괴와 기이한 생물들이 무리를 지어 거리를 행진한다는 일본의 민속 현상이다. 우연히 그 행렬과 마주친 사람은 그대로 죽거나 병을 얻는다고 여겨졌으며, 부적이나 불경의 힘 없이 정면으로 보는 것이 엄격한 금기였다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤이안 시대 말기의 《곤자쿠모노가타리슈》와 《우지슈이모노가타리》 등 설화집에서 이미 귀족들이 야간 통행을 삼가고 음양사가 점쳐 준 ‘백귀야행일’을 피하려 애쓴 기록이 전한다. 무로마치 시대에 제작된 《백귀야행 에마키》 두루마리에 이르러서는 100년 넘게 낡은 우산·거문고·솥 등이 요괴로 변한 ‘쓰쿠모가미’ 대열이 춤추며 달리는 독창적 도상으로 정립됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 백귀야행의 기척은 멀리서 들리는 북과 퉁소 소리, 기괴한 웃음소리로 먼저 알 수 있다. 길에서 행렬을 마주쳤을 때는 다리 밑이나 처마 그늘에 몸을 숨긴 채 눈을 감아야 했으며, 《우지슈이모노가타리》에는 소지하고 있던 불승의 소매 끝 진언과 부적 빛 덕분에 요괴 무리가 “무서운 것이 있다”고 비명을 지르며 물러났다는 일화가 실려 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '에도 시대 도리야마 세키엔의 백과 도감을 거쳐 현대 일본 만화·애니메이션의 ‘요괴 총출동’ 구도로 정착했다. 이마 이치코의 만화 《백귀야행》과 영화 《폼포코 너구리 대작전》, 게임 《음양사》·《인왕》 시리즈 등에서 일본 요괴 세계관을 대표하는 사건명으로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Hyakki Yagyō Emaki (Shinju-an)', url: 'https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg' },
+        { label: '위키백과 — 백귀야행', url: 'https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B7%80%EC%95%BC%ED%96%89' },
+        { label: 'Wikipedia — Hyakki Yagyō', url: 'https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D' }
+      ]
+    }
+  },
+  {
+    id: 'wild-hunt',
+    no: 59,
+    nameKo: '와일드 헌트',
+    nameEn: 'WILD HUNT',
+    nameOrig: 'Wild Hunt / Åsgårdsreien',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'phenomenon',
+    tags: ['북유럽', '유령', '자연', '괴담'],
+    summary: '폭풍우 몰아치는 겨울 밤하늘을 가르며 죽은 자들의 기마대와 검은 사냥개가 질주해 목격자에게 재앙이나 납치를 부른다는 북·서유럽 폭풍 행렬 현상.',
+    culture: ['북유럽·게르만·켈트 민간 폭풍 행렬 전승'],
+    origin: {
+      firstRecorded: '중세 《피터버러 연대기》(1127년) 및 야코프 그림 《독일 신화학》(1835년)',
+      culture: '고대 게르만 오딘/보탄 폭풍 행렬 및 북유럽 오스코레이아(Oskoreia) 민속',
+      spread: '스칸디나비아·독일·브리튼 제도 및 북유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'fenrir', type: 'similar_to', confidence: 'probable', note: '북유럽 종말·오딘 신화 및 폭풍 밤의 짐승 무리 모티프 공유' },
+      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'uncertain', note: '밤중에 몰려다니며 산 자의 시선을 금기시하는 초자연적 군집 행렬 비교' },
+      { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '죽음·전쟁·재앙을 예고하며 밤공기를 가르는 유럽 민속 현상 비교' }
+    ],
+    relatedIds: ['fenrir', 'hyakki-yagyo', 'banshee'],
+    ready: true,
+    red: {
+      image: 'media/red/wild-hunt.webp',
+      epigraph: '겨울 폭풍 밤하늘을 가르며 달리던 사냥 행렬이 지나가자, 지상의 모든 문이 흔들렸다.',
+      paragraphs: [
+        '고지대 기상 관측소의 폭풍 레이더가 먹구름층 한복판에서 지표를 스치듯 저공 비행하는 거대한 미확인 반사체 무리를 잡아냈다. 밤하늘 CCTV가 벼락이 치는 찰나를 찍자 말발굽과 사냥개 울음 같은 굉음 너머로 구름 속에 엉킨 기수 형체의 그림자가 어른거렸고, 폭풍이 지난 뒤 마당 눈 위에는 말굽 자국 대신 재만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_wild_Hunt_of_Odin_-_NG.M.00258_-_National_Museum_of_Art,_Architecture_and_Design.jpg (Public domain)
+      image: 'media/blue/wild-hunt.webp',
+      caption: '페터 니콜라이 아르보 〈오딘의 와일드 헌트(Åsgårdsreien)〉(1872, 노르웨이 국립미술관 소장) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '와일드 헌트(Wild Hunt)는 북유럽과 게르만·켈트 민속에서 폭풍우 치는 밤하늘을 가로질러 질주하는 초자연적인 사냥 행렬 현상이다. 사냥개 떼와 날개 없는 검은 말에 탄 망령·요정·신들의 무리가 바람과 천둥 소리를 이끌고 날아가며, 이를 우연히 본 사람은 전쟁이나 전염병의 불길한 징조를 맞거나 행렬 속으로 끌려간다고 전해졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '19세기 민속학자 야코프 그림이 《독일 신화학》(1835)에서 ‘사나운 무리(Wütendes Heer)’라는 이름과 함께 북유럽의 폭풍신 보탄(오딘)을 이 행렬의 우두머리로 연결하며 널리 학계에 정립됐다. 노르웨이 민속에서는 ‘오스코레이아(Oskoreia)’ 또는 ‘오스가르스레이엔(아스가르드의 질주)’이라 불렀고, 1127년 영국의 《피터버러 연대기》에도 검은 사냥꾼과 사냥개 떼 목격담이 기록돼 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '지역에 따라 선두에 서는 존재는 북유럽의 오딘, 아서왕, 켈트의 구인 압 누드, 혹은 죽은 기사들로 달라진다. 겨울철 성탄 무렵 폭풍이 몰아칠 때 밖을 내다보거나 호각을 불어 행렬을 부르는 것은 금기였으며, 마당에 엎드려 얼굴을 땅에 묻어야만 망령 사냥꾼들의 시선과 납치를 피할 수 있다는 방어 민속이 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '1872년 페터 니콜라이 아르보의 장엄한 유화가 현대 대중문화의 시각적 기준이 됐다. 판타지 소설과 게임 《더 위쳐 3: 와일드 헌트》에서는 차원을 건너와 세계를 얼려 버리는 불길한 유령 기사단으로 핵심 서사를 맡았고, 수많은 헤비메탈 음반과 판타지 작품의 모티프로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Nasjonalmuseet Oslo — Peter Nicolai Arbo, Åsgårdsreien (1872)', url: 'https://www.nasjonalmuseet.no/en/collection/object/NG.M.00258' },
+        { label: '위키백과 — 와일드 헌트', url: 'https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%93%9C_%ED%97%8C%ED%8A%B8' },
+        { label: 'Wikipedia — Wild Hunt', url: 'https://en.wikipedia.org/wiki/Wild_Hunt' }
+      ]
+    }
+  },
+  {
+    id: 'xingtian',
+    no: 60,
+    nameKo: '형천',
+    nameEn: 'XINGTIAN',
+    nameOrig: '刑天 / Xíngtiān',
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '거인', '괴수'],
+    summary: '천제와 겨루다 목이 잘린 뒤에도 양 젖꼭지를 눈으로, 배꼽을 입으로 삼아 방패와 도끼를 휘두르며 계속 싸웠다는 중국 《산해경》의 거인.',
+    culture: ['중국 고대 《산해경》 신화 계보'],
+    origin: {
+      firstRecorded: '선진·한대 지리 신화서 《산해경》 해외서경(海外西經) 및 《회남자》',
+      culture: '고대 중국 염제-황제 신화 및 굴하지 않는 저항 정신 서사',
+      spread: '중국 전역(도연명 시·곽박 찬 및 명·청대 목판 삽화)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'taotie', type: 'similar_to', confidence: 'confirmed', note: '동일한 고대 중국 문헌 《산해경》 계보에 수록된 기괴한 신체 변형 존재' },
+      { targetId: 'ymir', type: 'similar_to', confidence: 'uncertain', note: '신화와 거인 서사를 통해 압도적 체격과 원초적 힘을 드러내는 거인 도상 비교' }
+    ],
+    relatedIds: ['taotie', 'ymir'],
+    ready: true,
+    red: {
+      image: 'media/red/xingtian.webp',
+      epigraph: '머리를 잃고도 쓰러지지 않은 거인은 가슴에 두 눈을 뜬 채 도끼와 방패를 멈추지 않았다.',
+      paragraphs: [
+        '산악 지질 탐사대의 야간 적외선 드론이 깊은 협곡 안개 너머 바위 사면에서 목 위쪽이 텅 빈 거대한 인체형 실루엣을 포착했다. 렌즈를 확대한 순간 어깨와 팔 길이만 보통 사람 두 배는 넘을 법한 몸통 한가운데서 두 개의 붉은 열원이 눈처럼 번득였고, 녹슨 도끼날을 휘두르듯 팔이 들린 직후 드론 신호가 두절됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Jiang_Yinghao_-_Xingtian.jpg (Public domain)
+      image: 'media/blue/xingtian.webp',
+      caption: '청대 장응호(蔣應鎬) 판본 《산해경》 목판 삽화 〈형천〉 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '형천(刑天)은 고대 중국 지리·신화서 《산해경》에 실린 머리 없는 거인 신이자 전사다. 최고의 지위를 두고 천제와 싸우다 목을 잃었으나 죽지 않고, 가슴에 눈을 뜨고 배꼽으로 입을 열어 왼손에 방패, 오른손에 큰 도끼를 쥔 채 끝없이 무용과 항전을 이어 간 모습으로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘형천(刑天)’이라는 이름은 본래 천제(황제)에게 목 베이는 형벌을 받았다 하여 붙여졌으며, 한대 문헌 《회남자》에서는 ‘형잔지시(형벌로 몸이 상한 시신)’로도 기록된다. 가장 이른 정전 문헌인 《산해경》 해외서경에는 단 몇 줄의 간결하면서도 강렬한 기록으로 남아 후대 시인과 주석가들의 찬탄을 받았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《산해경》에 따르면 형천은 염제(또는 황제)와 지위를 다투다 천제가 그의 머리를 베어 상양산(常羊之山) 아래에 묻어 버렸다. 그러자 형천은 머리가 묻힌 산을 뒤로한 채 양 젖꼭지를 두 눈으로 삼고 배꼽을 입으로 변형시켜(以乳為目, 以臍為口), 방패와 도끼를 휘두르며 맹렬히 춤추고 싸웠다고 전한다. 진(晉)나라 시인 도연명은 〈독산해경〉에서 정위새와 함께 끝내 뜻을 꺾지 않는 기개의 상징으로 노래했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '도철·사흉과 함께 《산해경》을 대표하는 가장 파격적인 실루엣 덕분에 중국·동아시아 판타지 매체에서 널리 재해석된다. 《여신전생》과 《스마이트》·《페이트》 시리즈 및 무협·선협 게임에서 불굴의 광전사나 머리 없는 거인 보스 몬스터로 꾸준히 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '中國哲學書電子化計劃 — 《산해경》 해외서경(형천)', url: 'https://ctext.org/shan-hai-jing/hai-wai-xi-jing/zh' },
+        { label: 'Wikimedia Commons — Jiang Yinghao, Xingtian', url: 'https://commons.wikimedia.org/wiki/File:Jiang_Yinghao_-_Xingtian.jpg' },
+        { label: '위키백과 — 형천', url: 'https://ko.wikipedia.org/wiki/%ED%98%95%EC%B2%9C' },
+        { label: 'Wikipedia — Xingtian', url: 'https://en.wikipedia.org/wiki/Xingtian' }
+      ]
+    }
+  },
+  {
+    id: 'apep',
+    no: 61,
+    nameKo: '아펩',
+    nameEn: 'APEP',
+    nameOrig: 'ꜥꜣpp / Apep, Apophis',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '드래곤', '자연', '금기'],
+    summary: '매일 밤 태양의 배가 지나가는 지하세계를 가로막고 빛을 삼켜 어둠과 혼돈을 부르려 싸웠다는 고대 이집트의 거대한 혼돈 뱀.',
+    culture: ['고대 이집트 《암두앗》·《관문의 서》·신왕국 신화'],
+    origin: {
+      firstRecorded: '중왕국 장례 문헌(《관의 텍스트》) 및 신왕국 《암두앗》·《관문의 서》·〈아펩 타도의 서〉',
+      culture: '고대 이집트 마아트(질서) 대 이스페트(혼돈) 이원론 신앙',
+      spread: '이집트 전역(왕가의 계곡 무덤 벽화 및 신전 주술 파피루스)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ra', type: 'similar_to', confidence: 'confirmed', note: '매일 밤 지하세계 두아트에서 태양신 라의 배를 덮쳐 빛의 질서(마아트)와 맞서는 숙적 관계' },
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'uncertain', note: '이집트 지하세계 도상권 속 거대한 뱀 형상과 혼돈·경계의 모티프 비교' },
+      { targetId: 'jormungandr', type: 'similar_to', confidence: 'uncertain', note: '어둠과 심해에서 우주의 질서를 위협하는 초대형 신화 뱀 모티프' }
+    ],
+    relatedIds: ['ra', 'ouroboros', 'jormungandr'],
+    ready: true,
+    red: {
+      image: 'media/red/apep.webp',
+      epigraph: '밤의 배를 가로막던 어둠의 뱀이 지평선 아래에서 몸을 틀 때마다 빛이 흔들렸다.',
+      paragraphs: [
+        '지하 수직갱도 끝의 침수된 통로를 촬영하던 원격 잠수 카메라가 탁한 물밑에서 거대한 비늘 벽면처럼 똬리를 튼 검은 덩어리를 스쳤다. 조명이 닿은 지점마다 기름진 암흑이 렌즈 가장자리로 짙게 번져 나가며 수심 측정기가 바닥을 잃었고, 수면 위로 올라온 케이슨 내벽에는 불에 그을린 듯한 검은 선만 남았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Cat_Killing_a_Serpent_MET_eg30.4.1.jpg (CC0 1.0)
+      image: 'media/blue/apep.webp',
+      caption: '데이르 엘 메디나 인헤르카우 무덤(TT359) 벽화 모사본 — 거대한 고양이 형상의 라(Ra)가 성스러운 나무 아래에서 아펩을 단검으로 베는 장면, 메트로폴리탄 미술관 소장 (CC0 1.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아펩(Apep, 그리스어 표기 아포피스 Apophis)은 고대 이집트 신화에서 우주 질서(마아트)를 위협하는 원초적 혼돈(이스페트)과 암흑의 화신인 거대한 뱀이다. 신격으로서 숭배받기보다는 매일 밤 태양신 라가 이끄는 태양선을 습격해 세상을 영원한 어둠에 가두려는 파괴적 적으로 묘사됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트어 ‘아페프(ꜥꜣpp)’는 ‘기어가는 자’ 또는 ‘거대한 뱀’에서 유래한 것으로 보며, 후대 그리스어로 ‘아포피스’라 불렸다. 고왕국 초기 문헌에는 보이지 않다가 중왕국의 《관의 텍스트》에서 처음 등장한 뒤, 신왕국의 《암두앗》·《관문의 서》와 왕가의 계곡 무덤 벽화에서 거대한 뱀 형상으로 정립됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신화에 따르면 해가 지고 라의 배가 지하세계 두아트(Duat)를 지날 때마다, 길이를 헤아릴 수 없는 아펩이 모래톱을 가로막고 거대한 똬리로 배를 묶으려 했다. 이때 뱃머리에 탄 세트와 호루스·이시스 등 여러 신들이 창과 마법으로 아펩을 물리치거나, 라 스스로 거대한 야생 고양이 모습으로 변해 단검으로 아펩의 머리를 베어 냈다. 사제들은 신전에서 매일 촛불이나 밀랍 인형으로 아펩을 태우며 태양의 승리를 기원하는 의식을 올렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아포피스라는 이름 덕분에 드라마 《스타게이트 SG-1》의 주적 외계 지배자와 게임 《유희왕》·《스마이트》·《페르소나》 시리즈에 자주 등장한다. 2004년 발견된 실제 지구 위협 소행성 ‘99942 아포피스’ 역시 이 혼돈의 뱀 이름에서 따왔다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikimedia Commons — Cat Killing a Serpent (TT359, MET)', url: 'https://commons.wikimedia.org/wiki/File:Cat_Killing_a_Serpent_MET_eg30.4.1.jpg' },
+        { label: 'Internet Archive — E. A. W. Budge, The Gods of the Egyptians (1904)', url: 'https://archive.org/details/cu31924092320518' },
+        { label: '위키백과 — 아펩', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%ED%8E%A9' },
+        { label: 'Wikipedia — Apophis', url: 'https://en.wikipedia.org/wiki/Apophis' }
+      ]
+    }
   }
 ];
 

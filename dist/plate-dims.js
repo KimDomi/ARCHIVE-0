@@ -16,6 +16,10 @@ export const PLATE_DIMS = {
     1200,
     618
   ],
+  "media/blue/apep.webp": [
+    1200,
+    947
+  ],
   "media/blue/baba-yaga.webp": [
     937,
     1200
@@ -27,6 +31,10 @@ export const PLATE_DIMS = {
   "media/blue/basilisk.webp": [
     1200,
     598
+  ],
+  "media/blue/excalibur.webp": [
+    793,
+    1200
   ],
   "media/blue/fafnir.webp": [
     842,
@@ -60,6 +68,10 @@ export const PLATE_DIMS = {
     900,
     1200
   ],
+  "media/blue/hyakki-yagyo.webp": [
+    1200,
+    598
+  ],
   "media/blue/jormungandr.webp": [
     936,
     1153
@@ -75,6 +87,10 @@ export const PLATE_DIMS = {
   "media/blue/kraken.webp": [
     744,
     1200
+  ],
+  "media/blue/kusanagi.webp": [
+    1200,
+    593
   ],
   "media/blue/lamashtu.webp": [
     800,
@@ -140,9 +156,25 @@ export const PLATE_DIMS = {
     1200,
     783
   ],
+  "media/blue/tower-of-babel.webp": [
+    1200,
+    878
+  ],
   "media/blue/vetala.webp": [
     367,
     604
+  ],
+  "media/blue/wild-hunt.webp": [
+    1200,
+    825
+  ],
+  "media/blue/wings-of-icarus.webp": [
+    1200,
+    783
+  ],
+  "media/blue/xingtian.webp": [
+    687,
+    556
   ],
   "media/blue/ymir.webp": [
     1200,
@@ -168,6 +200,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/apep.webp": [
+    960,
+    717
+  ],
   "media/red/baba-yaga.webp": [
     960,
     717
@@ -185,6 +221,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/eoduksini.webp": [
+    960,
+    717
+  ],
+  "media/red/excalibur.webp": [
     960,
     717
   ],
@@ -220,6 +260,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/hyakki-yagyo.webp": [
+    960,
+    717
+  ],
   "media/red/jiangshi.webp": [
     960,
     717
@@ -237,6 +281,10 @@ export const PLATE_DIMS = {
     716
   ],
   "media/red/kraken.webp": [
+    960,
+    717
+  ],
+  "media/red/kusanagi.webp": [
     960,
     717
   ],
@@ -304,11 +352,27 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/tower-of-babel.webp": [
+    960,
+    717
+  ],
   "media/red/vetala.webp": [
     960,
     717
   ],
   "media/red/wendigo.webp": [
+    960,
+    717
+  ],
+  "media/red/wild-hunt.webp": [
+    960,
+    717
+  ],
+  "media/red/wings-of-icarus.webp": [
+    960,
+    717
+  ],
+  "media/red/xingtian.webp": [
     960,
     717
   ],
@@ -352,6 +416,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/apep-blue.webp": [
+    480,
+    379
+  ],
+  "media/thumbs/apep-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/baba-yaga-blue.webp": [
     480,
     615
@@ -381,6 +453,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/eoduksini-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/excalibur-blue.webp": [
+    423,
+    640
+  ],
+  "media/thumbs/excalibur-red.webp": [
     480,
     358
   ],
@@ -448,6 +528,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/hyakki-yagyo-blue.webp": [
+    480,
+    239
+  ],
+  "media/thumbs/hyakki-yagyo-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/jiangshi-red.webp": [
     480,
     358
@@ -481,6 +569,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/kraken-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kusanagi-blue.webp": [
+    480,
+    237
+  ],
+  "media/thumbs/kusanagi-red.webp": [
     480,
     358
   ],
@@ -612,6 +708,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/tower-of-babel-blue.webp": [
+    480,
+    351
+  ],
+  "media/thumbs/tower-of-babel-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/vetala-blue.webp": [
     367,
     604
@@ -621,6 +725,30 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/wendigo-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/wild-hunt-blue.webp": [
+    480,
+    330
+  ],
+  "media/thumbs/wild-hunt-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/wings-of-icarus-blue.webp": [
+    480,
+    313
+  ],
+  "media/thumbs/wings-of-icarus-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/xingtian-blue.webp": [
+    480,
+    388
+  ],
+  "media/thumbs/xingtian-red.webp": [
     480,
     358
   ],

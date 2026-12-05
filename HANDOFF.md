@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(42편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(50편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -102,7 +102,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (42편)
+## 5. 현재 수록된 항목 (50편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -148,5 +148,13 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `leshy` | 레시 | `entity` (개체) | `CASE / LESHY / SLAVIC` | `유럽`, `요정`, `자연`, `변신` | [Wikimedia Commons (빌리빈 1906)](https://commons.wikimedia.org/wiki/File:Leshy_(1906).jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%8B%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Leshy) |
 | `jormungandr` | 요르문간드 | `entity` (개체) | `CASE / JORMUNGANDR / NORDIC` | `북유럽`, `드래곤`, `수생` | [Wikisource 《산문 에다》](https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning), [MyNDIR (SÁM 66)](https://myndir.uvic.ca/SAM66-079v.html), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%9A%94%EB%A5%B4%EB%AC%B8%EA%B0%84%EB%93%9C) |
 | `siren` | 세이렌 | `entity` (개체) | `CASE / SIREN / GREECE` | `그리스`, `괴조`, `유령`, `금기` | [Wikisource 《오디세이아》 12권](https://en.wikisource.org/wiki/The_Odyssey_of_Homer,_with_the_Hymns,_Epigrams,_and_Battle_of_the_Frogs_and_Mice/The_Odyssey/Book_12), [대영박물관 E440](https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9D%B4%EB%A0%8C) |
+| `excalibur` | 엑스칼리버 | `artifact` (유물·금기) | `CASE / EXCALIBUR / EUROPE` | `유럽`, `유물`, `금기` | [Wikisource 《아서왕의 죽음》](https://en.wikisource.org/wiki/Le_Morte_d%27Arthur), [Wikimedia Commons (Pyle 1902)](https://commons.wikimedia.org/wiki/File:Excalibur_the_Sword,_Howard_Pyle_1902.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%97%91%EC%8A%A4%EC%B9%BC%EB%A6%AC%EB%B2%84) |
+| `kusanagi` | 쿠사나기노쓰루기 | `artifact` (유물·금기) | `CASE / KUSANAGI / JAPAN` | `일본`, `유물`, `드래곤` | [Wikisource 《일본서기》](https://en.wikisource.org/wiki/Nihongi/Book_I), [Wikisource 《고사기》](https://en.wikisource.org/wiki/Shinto:_The_Way_of_the_Gods/Chapter_6), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%BF%A0%EC%82%AC%EB%82%98%EA%B8%B0%EB%85%B8%EC%93%B0%EB%A3%A8%EA%B8%B0) |
+| `tower-of-babel` | 바벨탑 | `remnant` (잔해·흔적) | `CASE / TOWER OF BABEL / MIDDLE EAST` | `중동`, `거인`, `금기` | [Wikisource 《창세기》 11장](https://en.wikisource.org/wiki/Bible_(King_James)/Genesis#Chapter_11), [Wikimedia Commons (브뢰겔 1563)](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B2%A8%ED%83%91) |
+| `wings-of-icarus` | 이카루스의 날개 | `remnant` (잔해·흔적) | `CASE / WINGS OF ICARUS / GREECE` | `그리스`, `유물`, `금기` | [Wikisource 《변신 이야기》](https://en.wikisource.org/wiki/Translation:Metamorphoses/Daedalus_and_Icarus), [Wikimedia Commons (브뢰겔)](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B9%B4%EB%A3%A8%EC%8A%A4) |
+| `hyakki-yagyo` | 백귀야행 | `phenomenon` (현상) | `CASE / HYAKKI YAGYO / JAPAN` | `일본`, `유령`, `괴담`, `금기` | [Wikimedia Commons (진주안 에마키)](https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B7%80%EC%95%BC%ED%96%89), [영문 위키백과](https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D) |
+| `wild-hunt` | 와일드 헌트 | `phenomenon` (현상) | `CASE / WILD HUNT / NORDIC` | `북유럽`, `유령`, `자연`, `괴담` | [노르웨이 국립미술관 (Arbo 1872)](https://www.nasjonalmuseet.no/en/collection/object/NG.M.00258), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%93%9C_%ED%97%8C%ED%8A%B8), [영문 위키백과](https://en.wikipedia.org/wiki/Wild_Hunt) |
+| `xingtian` | 형천 | `entity` (개체) | `CASE / XINGTIAN / CHINA` | `중국`, `거인`, `괴수` | [中國哲學書電子化計劃 《산해경》](https://ctext.org/shan-hai-jing/hai-wai-xi-jing/zh), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jiang_Yinghao_-_Xingtian.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%98%95%EC%B2%9C) |
+| `apep` | 아펩 | `entity` (개체) | `CASE / APEP / EGYPT` | `이집트`, `드래곤`, `자연`, `금기` | [Wikimedia Commons (MET TT359)](https://commons.wikimedia.org/wiki/File:Cat_Killing_a_Serpent_MET_eg30.4.1.jpg), [Budge (1904)](https://archive.org/details/cu31924092320518), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%ED%8E%A9) |
 
-> **수록 현황**: 총 **42편** (`entity` 32편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편; `#48~#53` 6편은 교체용 레드 더미 도판 연결 상태) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: 총 **50편** (`entity` 34편 · `phenomenon` 8편 · `remnant` 4편 · `artifact` 4편; `#48~#61` 14편은 교체용 레드 더미 도판 연결 상태) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

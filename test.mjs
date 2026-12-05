@@ -80,7 +80,7 @@ assert.ok(filterEntries({ caseType: 'remnant' }).some((e) => e.id === 'fafnir' &
 assert.ok(filterEntries({ caseType: 'artifact' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
-assert.equal(koSorted[koSorted.length - 1].id, 'philosophers-stone', 'Last Korean-sorted entry should be 현자의 돌');
+assert.equal(koSorted[koSorted.length - 1].id, 'xingtian', 'Last Korean-sorted entry should be 형천');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
