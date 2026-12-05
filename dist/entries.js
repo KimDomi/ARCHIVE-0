@@ -2011,7 +2011,7 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'anubis', type: 'similar_to', confidence: 'probable', note: '《사자의 서》·지하세계 서적 도상권에서 함께 등장하며 사후 세계 서사를 공유함' },
-      { targetId: 'ouroboros', type: 'origin', confidence: 'uncertain', note: '투탕카멘 황금 사당 등 이집트 지하세계 도상에서 태양신의 몸을 두른 뱀이 확인되나 우로보로스와의 직접 계보는 학설이 갈림' }
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'uncertain', note: '투탕카멘 황금 사당 등 이집트 지하세계 도상에서 태양신의 몸을 두른 뱀이 확인되나 우로보로스와의 직접 계보는 학설이 갈림' }
     ],
     relatedIds: ['anubis', 'ouroboros'],
     ready: true,
@@ -2086,9 +2086,9 @@ export const ENTRIES = [
     ready: true,
     red: {
       image: 'media/red/roc.webp',
-      epigraph: '코끼리를 새끼의 먹이로 삼는다던 새의 그림자가 모래 위로 먼저 닿았다.',
+      epigraph: '하늘을 가리던 거대한 날개는 모습을 드러내기 전에 차가운 그림자부터 모래 위에 드리웠다.',
       paragraphs: [
-        '기상 감시탑 카메라는 사막 평원을 가로지르는 거대한 날개 그림자를 담았다. 그림자가 지나가자 낙타 떼가 사방으로 흩어졌고, 먼지 속에서 발톱에 무언가를 늘어뜨린 형체가 낮게 스쳐 갔다. 그 뒤 덩치 큰 한 마리는 끝내 돌아오지 않았고, 탑 난간에는 깃대만 한 깃털이 걸려 있었으며 그 끝은 한참 동안 바람에 떨리지 않았다.'
+        '사막 도로를 달리던 차량 블랙박스가 짙은 황사 구름 뒤에 반쯤 삼켜진 거대한 날개 윤곽을 포착했다. 모래폭풍보다 거무스름한 그림자가 평원을 덮치자 길가의 낙타 떼가 사방으로 흩어졌고, 굉음과 함께 돌풍이 차량을 뒤흔든 뒤 끝내 한 마리는 보이지 않았다. 한참 뒤 먼지가 가라앉은 노견 표지판에는 사람 키만 한 검은 깃털 하나가 걸려 있었다.'
       ]
     },
     blue: {
