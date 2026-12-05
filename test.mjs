@@ -117,6 +117,12 @@ const andvaranautEntry = ENTRY_MAP.get('andvaranaut');
 assert.ok(andvaranautEntry.relations.some((r) => r.targetId === 'fafnir' && r.type === 'origin'), 'andvaranaut should reference fafnir as origin');
 const tzitzimimeEntry = ENTRY_MAP.get('tzitzimime');
 assert.ok(tzitzimimeEntry.relations.some((r) => r.targetId === 'quetzalcoatl' && r.type === 'influenced_by'), 'tzitzimime should reference quetzalcoatl');
+const anzuEntry = ENTRY_MAP.get('anzu');
+assert.ok(anzuEntry.relations.some((r) => r.targetId === 'tablets-of-destiny' && r.type === 'influenced_by'), 'anzu should reference tablets-of-destiny');
+const smokingMirrorEntry = ENTRY_MAP.get('smoking-mirror');
+assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl' && r.type === 'influenced_by'), 'smoking-mirror should reference quetzalcoatl');
+const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
+assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');

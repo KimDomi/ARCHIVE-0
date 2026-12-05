@@ -2462,9 +2462,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' }
+      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
+      { targetId: 'heart-scarab', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부' }
     ],
-    relatedIds: ['anubis'],
+    relatedIds: ['anubis', 'heart-scarab'],
     ready: true,
     red: {
       image: 'media/red/ammit.webp',
@@ -2802,9 +2803,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 날개·짐승 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' }
+      { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 날개·짐승 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' },
+      { targetId: 'charybdis', type: 'influenced_by', confidence: 'confirmed', note: '호메로스 《오디세이아》 제12권에서 키르케의 예언에 따라 오디세우스가 세이렌의 바다를 벗어난 직후 마주해야 하는 연쇄 해양 관문 재앙' }
     ],
-    relatedIds: ['sphinx'],
+    relatedIds: ['sphinx', 'charybdis'],
     ready: true,
     red: {
       image: 'media/red/siren.webp',
@@ -3347,9 +3349,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 라의 태양선을 습격해 빛의 질서(마아트)와 맞서는 숙적 관계' }
+      { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 라의 태양선을 습격해 빛의 질서(마아트)와 맞서는 숙적 관계' },
+      { targetId: 'duat', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》과 《관문의 서》에서 두아트의 12시간 지하 동굴 항로를 항해하는 태양신 라를 혼돈의 뱀 아펩이 매일 밤 습격해 가로막는 직접 무대' }
     ],
-    relatedIds: ['ra'],
+    relatedIds: ['ra', 'duat'],
     ready: true,
     red: {
       image: 'media/red/apep.webp',
@@ -3484,9 +3487,11 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'tzitzimime', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' }
+      { targetId: 'tzitzimime', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' },
+      { targetId: 'cipactli', type: 'influenced_by', confidence: 'confirmed', note: '《메시카 연대기》에서 창세신 케찰코아틀과 테스카틀리포카가 협력해 거대 수생 괴물 시파크틀리를 찢어 대지와 하늘을 세우는 직접 창세 서사' },
+      { targetId: 'smoking-mirror', type: 'influenced_by', confidence: 'confirmed', note: '톨텍·아즈텍 전승에서 테스카틀리포카가 연기의 거울로 케찰코아틀의 추한 늙은 모습을 비춰 타락·추방시킨 직접적 숙적 매개물' }
     ],
-    relatedIds: ['tzitzimime'],
+    relatedIds: ['tzitzimime', 'cipactli', 'smoking-mirror'],
     ready: true,
     red: {
       image: 'media/red/quetzalcoatl.webp',
@@ -3553,9 +3558,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 저승·괴수 계보를 공유함' },
-      { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함' }
+      { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함' },
+      { targetId: 'typhon', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보' }
     ],
-    relatedIds: ['medusa', 'sphinx'],
+    relatedIds: ['medusa', 'sphinx', 'typhon'],
     ready: true,
     red: {
       image: 'media/red/cerberus.webp',
@@ -3691,9 +3697,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'garuda', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 아디파르바 동일 불멸 감로수(암리타) 쟁탈 서사에 함께 등장함' },
-      { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 암리타 서사 계보를 공유함' }
+      { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 암리타 서사 계보를 공유함' },
+      { targetId: 'asura', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 힌두 푸라나 신화에서 아수라 일족의 일원인 라후가 데바들의 감로수를 몰래 훔쳐 마시며 영원한 대립을 이어 감' }
     ],
-    relatedIds: ['garuda', 'naga'],
+    relatedIds: ['garuda', 'naga', 'asura'],
     ready: true,
     red: {
       image: 'media/red/rahu.webp',
@@ -3960,9 +3967,10 @@ export const ENTRIES = [
     relations: [
       { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨' },
       { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함' },
-      { targetId: 'book-of-thoth', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 《사자의 서》와 내세 마법 문헌에서 토트가 부서진 호루스의 눈을 치유·복원하고 신성 문자의 권능을 주관하는 신앙권을 공유함' }
+      { targetId: 'book-of-thoth', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 《사자의 서》와 내세 마법 문헌에서 토트가 부서진 호루스의 눈을 치유·복원하고 신성 문자의 권능을 주관하는 신앙권을 공유함' },
+      { targetId: 'sekhmet', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함' }
     ],
-    relatedIds: ['ra', 'anubis', 'book-of-thoth'],
+    relatedIds: ['ra', 'anubis', 'book-of-thoth', 'sekhmet'],
     ready: true,
     red: {
       image: 'media/red/eye-of-horus.webp',
@@ -4428,8 +4436,10 @@ export const ENTRIES = [
       spread: '신바빌로니아·신아시리아 새해 아키투(Akītu) 제의 낭송을 통해 메소포타미아 전역 전파',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'tablets-of-destiny', type: 'influenced_by', confidence: 'confirmed', note: '《에누마 엘리시》에서 원초 여신 티아마트가 사령관 킹구의 가슴에 ‘운명의 서판’을 직접 달아 주며 젊은 신들에 맞서 최고 통수권을 부여함' }
+    ],
+    relatedIds: ['tablets-of-destiny'],
     ready: true,
     red: {
       image: 'media/red/tiamat.webp',
@@ -4820,9 +4830,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'quetzalcoatl', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' }
+      { targetId: 'quetzalcoatl', type: 'influenced_by', confidence: 'confirmed', note: '《플로렌스 코덱스》 등 아즈텍 5대 태양 우주관에서 케찰코아틀이 창조·수호한 현 시대 질서와 일식 종말 때 내려오는 별 악령 치치미메가 직접 대립함' },
+      { targetId: 'mictlan', type: 'influenced_by', confidence: 'confirmed', note: '《코덱스 보르기아》·《마글리아베키아노》 등 아즈텍 그림 필사본 내 해골·죽음 도상과 멸망·사후 영계 문헌권을 공유함' }
     ],
-    relatedIds: ['quetzalcoatl'],
+    relatedIds: ['quetzalcoatl', 'mictlan'],
     ready: true,
     red: {
       image: 'media/red/tzitzimime.webp',
@@ -5400,6 +5411,1316 @@ export const ENTRIES = [
         { label: 'Wikipedia — Seal of Solomon', url: 'https://en.wikipedia.org/wiki/Seal_of_Solomon' },
         { label: '위키백과 — 솔로몬', url: 'https://ko.wikipedia.org/wiki/%EC%86%94%EB%A1%9C%EB%AA%AC' },
         { label: 'Wikimedia Commons — 《솔로몬의 열쇠》 히브리 필사본 BL Or. 14759', url: 'https://commons.wikimedia.org/wiki/File:Clavicula_Salomonis_BL_Oriental_14759_35a.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'bulgasari',
+    no: 92,
+    nameKo: '불가사리',
+    nameEn: 'BULGASARI',
+    nameOrig: '불가사리 / 不可殺伊',
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '괴수', '키메라', '금기'],
+    summary: '밥알을 뭉쳐 빚은 작은 인형이 바늘과 무쇠를 먹어 치우며 집채만큼 불어난 뒤, 불로도 죽일 수 없어 온 성읍을 태웠다는 한국 설화의 식철 괴수.',
+    culture: ['고려 말·조선 시대 한반도 구전 설화 및 한문 야담'],
+    origin: {
+      firstRecorded: '조재삼 《송남잡지(松南雜識)》(19세기) 및 《청야만집(靑野漫輯)》 등 조선 후기 야담·설화집',
+      culture: '고려 말 국운 쇠퇴 징조 및 무쇠·불의 재앙과 결합된 한국 독자 괴수 전승',
+      spread: '개성·한반도 전역 구전 민담 및 근대 구전 채록집',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/bulgasari.webp',
+      epigraph: '쇠붙이를 씹어 삼키며 몸을 불린 짐승은 타오르는 장작불조차 온몸에 두른 채 걸어 나왔다.',
+      paragraphs: [
+        '폐쇄된 제철소 야적장 야간 감시 CCTV 프레임 안에서 야적된 두꺼운 H빔 철근 더미가 스스로 굽어지며 보이지 않는 힘에 끌려 무너졌다. 고열 경보와 함께 현장에 출동한 소방대원의 바디캠엔 코끼리 코와 두꺼운 바늘 털 가죽 같은 검은 덩치가 시뻘건 불길을 온몸에 붙인 채 쇳덩이를 으스러뜨리는 굉음만 녹화됐다.'
+      ]
+    },
+    blue: {
+      image: null,
+      caption: '',
+      missingReason: '조선 후기 야담집과 구전 설화로 주로 전해지며, 고려·조선 당대의 검증된 원전 당사자 도판이 확인되지 않아 후대 맥(貘) 도상 등 불확실한 이미지를 임의 대체하지 않고 비워 두었습니다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '불가사리(不可殺伊)는 ‘죽일 수 없다’ 또는 ‘불(火)로 가히 죽일 수 없다’는 뜻을 지닌 한국의 전설적 괴수다. 곰의 몸에 코끼리의 코, 무소의 눈, 소의 꼬리, 호랑이의 다리가 뒤섞인 기이한 모습으로 묘사되며, 오직 쇠만을 먹이로 삼아 바늘에서 시작해 농기구와 무기까지 모두 먹어 치우며 거대해진다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 한자 음차 ‘불가살(不可殺)’에서 비롯됐으나 후대 ‘화(火)가살’ 즉 불로 죽여야 할 짐승 또는 불을 몰고 다니는 괴수로도 풀이되었다. 19세기 조재삼의 《송남잡지》 등에 따르면 고려 말 승려 사냥 때 피신하던 스님이 밥알을 뭉쳐 작은 짐승을 빚고 바늘을 먹여 키운 데서 유래했다고 기록되며, 혼란기 민심이 투영된 종말론적 설화로 분석된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '고려 조정의 병사들이 아무리 창칼로 베어도 모든 무쇠 무기를 씹어 먹어 치우는 바람에 궁지에 몰린 관군이 마침내 장작더미를 쌓아 불로 태워 죽이려 했다. 그러나 이 괴수는 타오르는 맹화조차 죽지 않고 오히려 몸에 불을 붙인 채 송도 온 시내로 뛰쳐나와 가옥을 전부 불살랐다고 전해지며, 이 설화가 훗날 왕조 교체를 예견한 괴이담으로 남았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '해양생물 ‘불가사리(별불가사리)’의 국명 어원이 되었으며, 한국·북한 합작 특촬 괴수 영화 《불가사리》(1985)를 비롯해 수많은 판타지 소설·웹툰·게임에서 쇠를 먹고 진화하는 한국적 강철 괴수의 대표 원형으로 자리매김했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '위키백과 — 불가사리 (신화)', url: 'https://ko.wikipedia.org/wiki/%EB%B6%88%EA%B0%80%EC%82%AC%EB%A6%AC' },
+        { label: 'Wikipedia — Bulgasari', url: 'https://en.wikipedia.org/wiki/Bulgasari' }
+      ]
+    }
+  },
+  {
+    id: 'nue',
+    no: 93,
+    nameKo: '누에',
+    nameEn: 'NUE',
+    nameOrig: '鵺 (Nue)',
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '키메라', '괴수', '괴담'],
+    summary: '원숭이 머리에 너구리 몸, 호랑이 발과 뱀 꼬리를 달고 한밤중 검은 구름을 몰고 궁궐 지붕 위에 내려앉아 흉조의 울음을 터뜨렸다는 일본의 합체 요괴.',
+    culture: ['일본 헤이안·가마쿠라 시대 궁중 괴담 및 군담소설 《헤이케 이야기》'],
+    origin: {
+      firstRecorded: '《헤이케 이야기(平家物語)》 권4 〈누에〉(13세기 성립) 및 《겐페이 성쇠기》',
+      culture: '호랑지빠귀의 밤 울음소리에 대한 공포와 원령·병마 신앙의 결합',
+      spread: '교토 궁중 설화에서 오사카 요도가와 하구(‘누에즈카’) 전승 및 노(能)·에도 우키요에로 확산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nue.webp',
+      epigraph: '한밤중 검은 구름이 지붕 위를 덮을 때마다, 짐승 여럿이 뒤섞인 불길한 울음소리가 잠든 전각을 흔들었다.',
+      paragraphs: [
+        '오래된 목조 전각 지붕 능선을 비추던 야간 감시 CCTV 화면 상공에 기상 레이더에도 잡히지 않은 짙은 먹구름 덩어리가 처마 바로 위에 멈춰 섰다. 먹구름 그림자 속 기왓장이 날카로운 맹수 발톱에 긁히듯 차례로 떨어져 내리자 수음 마이크에 새 울음과 뱀의 쉬익거리는 숨소리가 동시에 입력됐고, 빗줄기 사이로 붉은 눈빛만 번뜩였다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/nue.webp',
+      caption: '쓰키오카 요시토시(月岡芳年) 《신형삼십육괴선: 다이리에서 이노 하야타가 누에를 찌르는 그림》(1890, LACMA 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '누에(鵺)는 일본 문학에 등장하는 대표적인 키메라형 요괴다. 원숭이의 얼굴, 너구리의 몸통, 호랑이의 네 다리, 그리고 살아 움직이는 독사의 꼬리를 지녔으며, 한밤중 칠흑 같은 구름에 싸여 나타나 구슬프고 기괴한 울음소리를 내며 천황과 궁정에 알 수 없는 병마와 가위를 안긴다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '원래 ‘누에(鵺)’라는 말은 고대 《만엽집》 등에서는 깊은 밤 산속에서 으스스하게 울어 대는 새인 호랑지빠귀(*Zoothera dauma*)를 가리키는 명칭이었다. 헤이안 시대 궁중에 역병과 악몽이 돌던 공포가 《헤이케 이야기》에서 ‘누에의 울음소리를 내는 기형 짐승’으로 실체화되면서 오늘날의 요괴 도상이 확립됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《헤이케 이야기》에 따르면 1153년 고노에 천황이 매일 밤 검은 구름과 괴성에 시달려 병석에 눕자 명궁 미나모토노 요리마사가 부름을 받았다. 요리마사가 구름 한복판을 향해 활을 쏘아 맞히자 지붕에서 기괴한 합체 짐승이 떨어졌고, 시종 이노 하야타가 곧장 덮쳐 단도로 숨통을 끊었다. 시신은 우쓰보배(속이 빈 배)에 실려 가모강을 따라 흘려보냈으며, 오늘날에도 오사카에는 그 사체가 닿아 묻혔다는 ‘누에무덤(鵺塚)’ 전승이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘정체를 종잡을 수 없는 인물을 비유하는 말’로 일본어 관용어에 살아남았으며, 요괴 만화 《누라리횬의 손자》·《지옥선생 누베》·《주술회전》의 식신과 게임 《인왕》·《데빌 서머너》 등에서 번개와 흑운을 몰고 다니는 합체 요수로 즐겨 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nue', url: 'https://en.wikipedia.org/wiki/Nue' },
+        { label: '위키백과 — 누에 (요괴)', url: 'https://ko.wikipedia.org/wiki/%EB%88%84%EC%97%90' },
+        { label: 'Wikimedia Commons — 요시토시 〈이노 하야타와 누에〉(1890)', url: 'https://commons.wikimedia.org/wiki/File:Ii_No_Hayata_Kills_the_Nue_at_the_Imperial_Palace_LACMA_M.84.31.229.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'asura',
+    no: 94,
+    nameKo: '아수라',
+    nameEn: 'ASURA',
+    nameOrig: 'असुर (Asura)',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '악마', '신격', '금기'],
+    summary: '신들과 같은 태생이면서도 끊임없는 분노와 시기에 사로잡혀 삼면육비의 모습으로 영원한 전쟁을 벌인다는 베다·힌두·불교의 투쟁 반신 종족.',
+    culture: ['고대 인도 베다·푸라나·힌두 신화 및 불교 육도·팔부중 전승'],
+    origin: {
+      firstRecorded: '《리그베다(Rigveda)》(기원전 1500~1200년경) 및 《마하바라타》·불교 《아함경》',
+      culture: '초기 아리아인 천신·영적 힘(‘아수’) 관념에서 힌두 선신 데바와의 대립 및 불교 호법 팔부중으로의 재편',
+      spread: '인도 아대륙에서 중앙아시아·티베트·중국·한반도·일본(고후쿠지 아수라 상)까지 확산',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'rahu', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 유해(乳海) 교반과 힌두 푸라나 신화에서 아수라 일족의 일원인 라후가 데바들의 감로수를 몰래 훔쳐 마시며 영원한 대립을 이어 감' }
+    ],
+    relatedIds: ['rahu'],
+    ready: true,
+    red: {
+      image: 'media/red/asura.webp',
+      epigraph: '질투와 노여움을 버리지 못한 반신들은 여섯 팔을 돋우어 끝없는 전장의 피비린내를 좇았다.',
+      paragraphs: [
+        '산악 암굴 사원 발굴 현장의 구조대원 헬멧캠이 붕괴된 석실 벽면의 다완(多腕) 고대 부조 앞을 비춘 직후, 영상의 인체 모션 트래커가 오작동하며 빈 공간 한복판에 사람 하나를 중심으로 여섯 개의 상박과 세 개의 겹친 얼굴 좌표를 동시에 생성했다. 대원이 뒤로 물러서자 마이크엔 쇠 창살과 갑옷이 부딪히는 전장 함성만 아득히 잡혔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/asura.webp',
+      caption: '8세기 일본 나라 고후쿠지(興福寺) 탈활건칠 삼면육비 아수라 상의 고아카이브 도판(1930년대, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아수라(Asura)는 고대 인도 신화에서 천상의 선신 데바(Deva)들과 권력 및 불멸의 감로수(암리타)를 두고 끝없이 전쟁을 벌이는 강대한 반신(Demi-god) 종족이다. 대개 분노와 시기심이 극에 달한 투쟁의 화신으로 그려지며, 동아시아 불교 조형 예술에서는 세 개의 얼굴과 여섯 개의 팔을 지닌 삼면육비(三面六臂) 도상으로 널리 알려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘아수라(असुर)’는 본래 초기 《리그베다》에서 ‘신성한 생명력·영력을 지닌 자(아수 Asu)’를 뜻하는 존칭으로 아후라 마즈다(고대 페르시아 아베스타)와 어원을 공유했다. 그러나 후기 베다와 브라흐마나 시대에 접어들며 ‘수라(Sura·천신)가 아닌 자(A-sura)’ 또는 술을 멀리한 자라는 민간 어원이 덧씌워지면서, 점차 신들과 대립하는 오만하고 호전적인 악신·거인 집단으로 의미가 뒤집혔다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '힌두 푸라나에서는 발리·브리트라·라후·숨바와 니숨바 등 막강한 아수라 왕들이 세 차례 이상 신계(스바르가)를 정복해 인드라와 비슈누·두르가가 온 힘을 다해 몰아내야 했다고 전한다. 불교에서는 이들이 선행은 쌓았으나 분노와 아집(‘수라심’)을 버리지 못해 인간과 축생 사이의 ‘아수라 도(阿修羅道)’에 떨어졌다고 설명하며, 훗날 부처의 설법을 듣고 귀의해 팔부신중의 하나가 됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '나라 고후쿠지의 수려하면서도 고뇌 어린 소년 모습의 아수라 상은 일본 불교 미술의 대표 걸작으로 꼽히며, 현대에는 끝없는 피의 전장 ‘아수라장(阿修羅場)’이라는 일상어와 함께 《아수라의 분노》·《진 여신전생》·《원피스》 등 액션·판타지 작품에서 다완의 투신 모티프로 활발히 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Asura', url: 'https://en.wikipedia.org/wiki/Asura' },
+        { label: '위키백과 — 아수라', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%EC%88%98%EB%9D%BC' },
+        { label: 'Wikimedia Commons — 고후쿠지 아수라 상(1930s)', url: 'https://commons.wikimedia.org/wiki/File:ASURA_Kohfukuji.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'sekhmet',
+    no: 95,
+    nameKo: '세크메트',
+    nameEn: 'SEKHMET',
+    nameOrig: 'Sḫmt (Sekhmet)',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수', '금기'],
+    summary: '태양신 라의 눈에서 태어난 사자 머리의 여신으로, 오만한 인류를 피의 강에 잠기게 할 만큼 무섭게 학살하다가 붉은 술에 취해 가까스로 멈췄다는 이집트의 파괴신.',
+    culture: ['고대 이집트 멤피스 트리아드(프타-세크메트-네페르템) 및 라의 눈 신화'],
+    origin: {
+      firstRecorded: '신왕국 〈인류 파멸의 서(Book of the Heavenly Cow)〉(세티 1세·투탕카멘 무덤 벽문)',
+      culture: '고대 이집트 사막 열풍(역병의 바람)·왕권 수호 및 사자 여신 제의',
+      spread: '멤피스·카르나크 무트 신전(수백 기 섬록암 석상 봉헌) 등 이집트 전역 숭배',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함' }
+    ],
+    relatedIds: ['eye-of-horus'],
+    ready: true,
+    red: {
+      image: 'media/red/sekhmet.webp',
+      epigraph: '뜨거운 태양의 눈에서 떨어진 암사자 여신은, 피로 물든 강이 아니면 제 분노의 이빨을 멈추지 않았다.',
+      paragraphs: [
+        '사막 유적 보존 구역을 비추던 야간 감시 열화상 카메라가 검은 섬록암 사자 여신상 주변 모래 표면에서 급격히 치솟는 지열 파동을 잡았다. 광학 보조 렌즈엔 아무 비도 내리지 않는데 여신상 발밑 모래가 짙은 붉은 액체처럼 검붉게 젖어 들었고, 기온 계측기가 한계치를 울리는 순간 프레임 바깥으로 거대한 사자 송곳니 그림자가 스쳐 지나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/sekhmet.webp',
+      caption: '이집트 제18왕조 아멘호테프 3세 시기 제작된 검은 섬록암 세크메트 여신 좌상(루브르 박물관 소장, CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '세크메트(Sekhmet)는 고대 이집트 신화에서 전쟁과 사막의 열풍, 그리고 역병과 치유를 동시에 관장하는 암사자 머리의 여신이다. 머리 위에 코브라(우라에우스)가 감긴 태양 원반을 이고 있으며, 파라오의 적들을 불타는 입김으로 태워 버리는 전장의 여신이자 역병을 일으키고 달래는 치명적 신격이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 ‘세케메트(Sḫmt)’는 ‘강력한 여인(The Powerful One)’을 뜻하는 여성형 낱말이다. 멤피스 지역에서 창조신 프타(Ptah)의 아내이자 연꽃 신 네페르템의 어머니로 숭배되었으며, 해마다 사막에서 불어오는 뜨거운 모래바람(함신)과 전염병의 계절을 세크메트의 맹렬한 숨결로 여겨 매일 아침저녁 수백 기의 석상 앞에서 진정 제의를 올렸다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신왕국 왕실 무덤에 새겨진 〈인류 파멸의 서〉에 따르면, 늙은 태양신 라에게 인간들이 반역을 꾀하자 격노한 라가 자신의 눈을 뽑아 사자 여신 세크메트를 만들어 지상으로 보냈다. 그녀는 인류를 무자비하게 도살하며 피 맛에 취해 갔고, 전멸을 걱정한 라가 석류 즙을 섞어 붉게 물들인 맥주 7,000단지를 들판에 쏟아붓자 이를 사람의 피로 착각해 마신 세크메트가 깊은 잠에 빠져 인류가 살아남았다고 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘피에 취한 사자 여신’과 ‘맥주 축제로 달래야만 잠드는 파괴신’이라는 강렬한 이중성 덕분에 오늘날 이집트 기반 판타지와 게임에서 널리 다뤄진다. 《스마이트(SMITE)》, 《에이지 오브 미쏠로지》, 《문나이트》 등 수많은 작품에서 태양열과 파괴, 야성의 힘을 휘두르는 여신으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Sekhmet', url: 'https://en.wikipedia.org/wiki/Sekhmet' },
+        { label: '위키백과 — 세크메트', url: 'https://ko.wikipedia.org/wiki/%EC%84%B8%ED%81%AC%EB%A9%94%ED%8A%B8' },
+        { label: 'Wikimedia Commons — 루브르 박물관 세크메트 석상(CC0)', url: 'https://commons.wikimedia.org/wiki/File:D%C3%A9esse_Sekhmet_-_18%C3%A8_dynastie.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'anzu',
+    no: 96,
+    nameKo: '안주',
+    nameEn: 'ANZU',
+    nameOrig: 'Anzû (Imdugud)',
+    region: 'middle-east',
+    regionLabel: 'MESOPOTAMIA',
+    caseType: 'entity',
+    tags: ['중동', '괴조', '키메라', '금기'],
+    summary: '사자의 머리와 거대한 독수리 날개를 갖추고 날갯짓으로 폭풍과 구름을 부르며, 신왕 엔릴의 ‘운명의 서판’을 훔쳐 달아난 메소포타미아의 폭풍 괴조.',
+    culture: ['고대 수메르·아카드(바빌로니아) 《안주 서사시》 및 니누르타 신화'],
+    origin: {
+      firstRecorded: '기원전 3천년기 텔 알우바이드 구리 부조(임두구드) 및 아카드어 《안주 서사시》(기원전 2천년기)',
+      culture: '수메르·아카드 지역의 거대 뇌운(임두구드 ‘무거운 바람’) 신격화와 왕권·신위 쟁탈 신화',
+      spread: '라가시·니푸르·님루드 등 메소포타미아 전역 신전 장식 및 아시리아 궁정 문학',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'tablets-of-destiny', type: 'influenced_by', confidence: 'confirmed', note: '《안주 서사시》에서 괴조 안주가 엔릴 신이 목욕하는 틈을 타 ‘운명의 서판’을 탈취해 천상의 법도를 마비시키는 핵심 중심 서사' }
+    ],
+    relatedIds: ['tablets-of-destiny'],
+    ready: true,
+    red: {
+      image: 'media/red/anzu.webp',
+      epigraph: '거친 사자 울음을 토하며 날개를 펼친 괴조는, 잠든 신의 보좌에서 운명의 서판을 낚아채 구름 위로 사라졌다.',
+      paragraphs: [
+        '사막 풍력 단지를 순찰하던 고고도 감시 드론의 전방 광학 렌즈가 지면 모래 폭풍 속에서 거대한 검은 깃털 날개 끝자락을 스치듯 잡아냈다. 돌풍 속 수음 장치에 날갯짓보다 먼저 맹수의 거친 포효가 겹쳐 찍히자 풍속계와 기압 센서가 한꺼번에 멎었고, 드론 복귀 후 회수한 쐐기문자 유적 스캔 데이터 파일만 손상된 빈 헤더로 남았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/anzu.webp',
+      caption: '기원전 2500년경 텔 알우바이드(Tell al-Ubaid) 신전 출토 임두구드(안주) 구리 부조 프리즈(대영박물관 소장, CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '안주(Anzû, 초기 수메르어 임두구드 Imdugud)는 고대 수메르와 아카드 신화에 등장하는 거대한 폭풍의 괴조다. 사자의 머리와 포효를 지닌 거대 독수리의 모습으로 묘사되며, 한 번 날개를 퍼덕이면 하늘을 뒤덮는 뇌운과 모래폭풍이 휘몰아치고 맹수의 울음소리가 천둥처럼 울려 퍼진다고 전해졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '수메르어 ‘임두구드(IM.DUGUD)’는 직역하면 ‘무거운 바람’ 또는 ‘먹구름 폭풍’을 뜻하며, 땅에 단비를 몰고 오는 동시에 도시를 휩쓰는 파괴적인 뇌운을 의인화한 이름이다. 기원전 2500년경 수메르 도시국가 라가시의 왕들과 엔테메나 왕의 은제 항아리, 텔 알우바이드 신전 정면 동판에서 두 마리의 수사슴을 양발로 움켜쥔 위엄 있는 도상으로 널리 조형됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아카드 서사시 《안주의 노래》에 따르면 엔릴의 신전 문지기로 일하던 안주는 엔릴이 신성한 물로 목욕하러 들어가 왕관과 ‘운명의 서판(Tablets of Destiny)’을 내려놓은 틈을 타 서판을 훔쳐 산악 거처로 날아올랐다. 서판이 훔쳐지자 신들의 명령권과 우주 법칙이 멈추어 버렸고, 전쟁신 니누르타(또는 닝기르수)가 7대 폭풍과 광풍을 동원해 안주의 날개를 꺾은 뒤에야 서판을 되찾아 올 수 있었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '사자 머리를 한 거대 폭풍 괴조라는 독창적인 외형은 후대 그리스·유럽 그리핀 도상 형성에도 직간접적인 비교 연구 대상이 되며, 현대 판타지 게임 《파이널 판타지 XI》·《페이트》 시리즈와 보드게임 등에서 사자의 턱과 폭풍을 몰고 다니는 고대 신수로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Anzû', url: 'https://en.wikipedia.org/wiki/Anz%C3%BB' },
+        { label: 'Wikimedia Commons — 텔 알우바이드 임두구드(안주) 구리 부조', url: 'https://commons.wikimedia.org/wiki/File:Frieze_of_Imdugud_(Anzu)_grasping_a_pair_of_deer,_from_Tell_Al-Ubaid..JPG' }
+      ]
+    }
+  },
+  {
+    id: 'typhon',
+    no: 97,
+    nameKo: '티폰',
+    nameEn: 'TYPHON',
+    nameOrig: 'Τυφῶν (Typhōn)',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '괴수', '자연'],
+    summary: '별들에 머리가 닿을 만큼 거대한 몸에 어깨마다 백 개의 독사 머리가 솟아올라, 화염과 광풍을 내뿜으며 올림포스 신들마저 쫓아낸 그리스 최악의 폭풍 거인.',
+    culture: ['고대 그리스 신화(헤시오도스 《신통기》·아폴로도로스 《비블리오테카》)'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기(Theogony)》 820~880행(기원전 8~7세기경) 및 호메로스 《일리아스》',
+      culture: '지진·화산 폭발(에트나산)·지중해 태풍을 인격화한 그리스 우주 질서 최후의 적대 거인 전승',
+      spread: '그리스·시칠리아(에트나 화산 봉인설) 및 로마 제국 문학 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'cerberus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보' }
+    ],
+    relatedIds: ['cerberus'],
+    ready: true,
+    red: {
+      image: 'media/red/typhon.webp',
+      epigraph: '어깨에서 돋은 백 개의 뱀 머리가 불길과 아우성을 토해 내자, 하늘의 신들조차 제 모습을 감추고 흩어졌다.',
+      paragraphs: [
+        '활화산 분화구 외곽 지진계와 열감지 카메라가 맑은 밤 지각 심부에서 거대한 금속 찢어지는 듯한 굉음과 함께 솟구친 화산재 기둥을 기록했다. 열화상 렌즈 속 연무 한가운데 거인의 어깨처럼 불쑥 솟은 암석 능선 양쪽으로 수십 갈래 뱀 모양 화염 혀가 동시에 날름거리며 뻗었고, 지진파 관측 바늘은 한계선 너머에서 부러진 채 멈췄다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/typhon.webp',
+      caption: '기원전 540~530년경 제작된 고대 그리스 칼키스식 흑회식 히드리아 도기에 그려진 날개와 뱀 하반신을 지닌 티폰(뮌헨 고대 유물 박물관 596, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '티폰(Typhon, 또는 티포에우스 Typhoeus)은 그리스 신화에서 올림포스의 패권에 마지막으로 도전한 대지 여신 가이아와 나락 타르타로스의 가장 거대하고 흉포한 아들이다. 머리는 하늘의 별들에 닿고 팔은 동서 지평선 끝까지 뻗었으며, 하반신은 똬리를 튼 독사 덩어리로 이루어지고 어깨마다 백 개의 용과 뱀 머리가 번갈아 울부짖는 우주적 괴수였다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘튀폰(Τυφῶν)’은 ‘연기를 뿜는 자·소용돌이 열풍’에서 유래했으며 훗날 대서양·태평양의 ‘태풍(Typhoon)’ 어원과 음운적으로 결합해 널리 쓰이게 됐다. 히타이트·근동 신화의 용 괴물 ‘일루얀카’나 폭풍신 대결 신화 계보가 아나톨리아를 거쳐 초기 그리스 문학으로 유입되어 에트나 화산 지진 설화와 융합됐다는 학설이 유력하다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《신통기》와 《비블리오테카》에 따르면 티폰이 맹렬한 화염과 바위를 내던지며 진격하자 제우스를 제외한 모든 올림포스 신들이 공포에 질려 이집트로 도망쳐 동물 모습으로 숨었다. 제우스 역시 첫 교전에서 손발의 힘줄을 빼앗겨 동굴에 갇혔으나, 헤르메스가 힘줄을 되찾아 준 덕분에 마침내 전차를 몰아 벼락을 퍼부었고, 도망치던 티폰을 시칠리아의 에트나 화산 아래 짓눌러 봉인했다. 이후 화산에서 뿜어져 나오는 용암과 연기는 모두 묻힌 티폰의 숨결로 여겨졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '괴수의 여왕 에키드나와의 사이에서 케르베로스·히드라·키메라·네메아의 사자 등을 낳아 ‘모든 괴물의 아버지’로 불리며, 《퍼시 잭슨과 올림포스의 신》, 《갓 오브 워》, 《이모탈 피닉스 라이징》 등에서 올림포스 신계를 멸망 직전까지 몰아넣은 최종 재앙 거신으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Theogony (Hesiod)', url: 'https://en.wikisource.org/wiki/Theogony' },
+        { label: 'Wikipedia — Typhon', url: 'https://en.wikipedia.org/wiki/Typhon' },
+        { label: '위키백과 — 티폰', url: 'https://ko.wikipedia.org/wiki/%ED%8B%B0%ED%8F%B0' },
+        { label: 'Wikimedia Commons — 뮌헨 고대 도기 티폰 도판', url: 'https://commons.wikimedia.org/wiki/File:Typhon_Staatliche_Antikensammlungen_596.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'balor',
+    no: 98,
+    nameKo: '발로르',
+    nameEn: 'BALOR',
+    nameOrig: 'Balor Béimeann',
+    region: 'europe',
+    regionLabel: 'IRELAND',
+    caseType: 'entity',
+    tags: ['유럽', '거인', '악마', '금기'],
+    summary: '네 명의 장정이 갈고리로 무거운 눈꺼풀을 들어 올려야 열리는 이마 한가운데 외눈에서 파멸의 시선을 쏘아, 마주친 군대를 몰살시켰다는 켈트 포모르의 거인 왕.',
+    culture: ['고대·중세 아일랜드 켈트 신화 《모이투라 제2차 전투기(Cath Maige Tuired)》'],
+    origin: {
+      firstRecorded: '아일랜드 중세 신화 《모이투라 제2차 전투기(Cath Maige Tuired)》(9~12세기 필사 전승) 및 토리 섬 구전 민담',
+      culture: '게일 켈트족의 바다 거인 종족 ‘포모르(Fomorians)’와 사안(邪眼·Evil Eye) 폭위 신앙',
+      spread: '아일랜드 북서부 도네갈 토리 섬 전설 및 브리튼·웨일스 켈트 문학권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/balor.webp',
+      epigraph: '일곱 겹 눈꺼풀을 억지로 들어 올린 거인의 외눈이 열릴 때마다, 시선이 닿은 대지 위의 모든 산 것이 재로 꺼졌다.',
+      paragraphs: [
+        '절벽 위 해상 감시 타워의 장거리 광학 카메라가 어두운 폭풍 전선 구름 틈으로 걸어 들어오는 비정상적으로 거대한 그림자 하나를 잡았다. 안개 너머 거인의 이마 부근 수평 갈라짐이 네 갈고리에 걸린 듯 천천히 들려 붉게 번뜩이는 찰나, 카메라 광학 센서가 백색 포화로 타 버렸고 다음 날 현장 드론엔 맞은편 절벽 초지만 검게 그을린 띠로 남았다.'
+      ]
+    },
+    blue: {
+      image: null,
+      caption: '',
+      missingReason: '중세 아일랜드 켈트 신화 문헌과 도네갈 토리 섬 구전 민담으로 이어져 당대의 검증된 단독 고전 삽화·유물이 남아 있지 않아, 연관 인물 삽화로 대체하지 않고 비워 두었습니다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '발로르(Balor)는 아일랜드 켈트 신화에서 신족 투아하 데 다난의 숙적인 바다 괴물·거인 종족 포모르(Fomorians)를 이끌던 잔혹한 왕이다. 이마 한가운데(또는 머리 앞뒤에) 치명적인 독기를 품은 거대한 외눈 하나를 지녀, 시선이 닿는 모든 생명체와 군대를 단숨에 잿더미로 만드는 ‘사안(Evil Eye)의 발로르’로 불렸다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 아일랜드어 어원은 ‘불꽃처럼 번뜩이는 자·고통을 주는 자’와 닿아 있는 것으로 해석되며, 아일랜드 서부 토리 섬 민담과 《모이투라 제2차 전투기》를 통해 전해졌다. 전설에 따르면 어린 시절 발로르가 아버지의 드루이드들이 독약을 달이던 창문을 몰래 들여다보다가 독기 연기가 한쪽 눈으로 스며들어 죽음의 사안을 얻게 됐다고 한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '발로르는 자신의 외손자에게 죽을 것이라는 예언을 피해 외동딸 에흐네(Ethniu)를 토리 섬의 유리 탑에 가뒀으나, 투아하 데 다난의 영웅 키안이 변장해 침입하여 태어난 아이가 바로 태양과 광명의 영웅 루(Lugh)였다. 제2차 마그 투이레드 전투에서 발로르는 네 명의 부하가 손잡이로 무거운 눈꺼풀을 들어 올리는 찰나 투아하 데 다난의 왕 누아다를 죽였으나, 눈이 완전히 닫히기 전 루가 던진 투석기 돌팔매(타슬룸)가 외눈을 관통해 뒤통수로 뚫고 나가면서 뒤편에 있던 자신의 포모르 군세마저 함께 전멸했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '눈을 마주치면 즉사하는 거인 왕이라는 독특한 설정으로 《던전 앤 드래곤》의 대악마 ‘발로르(Balor)’, J.R.R. 톨킨의 발록(어원 논의) 및 사우론의 눈 모티프 비교 연구, 그리고 일본 RPG와 《페이트》·《마비노기》 등 수많은 판타지 작품의 핵심 보스로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Balor', url: 'https://en.wikipedia.org/wiki/Balor' },
+        { label: '위키백과 — 발로르', url: 'https://ko.wikipedia.org/wiki/%EB%B0%9C%EB%A1%9C%EB%A5%B4' }
+      ]
+    }
+  },
+  {
+    id: 'cipactli',
+    no: 99,
+    nameKo: '시파크틀리',
+    nameEn: 'CIPACTLI',
+    nameOrig: 'Cipactli',
+    region: 'americas-other',
+    regionLabel: 'MESOAMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '괴수', '수생', '신격'],
+    summary: '태초의 검은 바다에 살며 모든 관절마다 굶주린 입이 달려 닿는 무엇이든 집어삼키다, 창세 신들에게 붙잡혀 대지가 되었다는 아즈텍의 원초 악어 괴물.',
+    culture: ['아즈텍(메시카) 창세 신화 《메시카 연대기(Histoyre du Mechique)》 및 《코덱스 보르기아》'],
+    origin: {
+      firstRecorded: '16세기 프랑스어 초록 아즈텍 창세 문헌 《메시카 연대기》 및 전식민기 《코덱스 보르기아》 제27엽',
+      culture: '메소아메리카 아즈텍의 대지·바다 괴수 창세 신화 및 신성력(토날포우알리) 첫째 날 징표',
+      spread: '멕시코 중앙 고원 및 믹스텍·마야(‘이트삼 카브 아인’) 비교 신화권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'quetzalcoatl', type: 'influenced_by', confidence: 'confirmed', note: '《메시카 연대기》에서 창세신 케찰코아틀과 테스카틀리포카가 협력해 거대 수생 괴물 시파크틀리를 찢어 대지와 하늘을 세우는 직접 창세 서사' },
+      { targetId: 'smoking-mirror', type: 'influenced_by', confidence: 'confirmed', note: '동일 창세 전투에서 테스카틀리포카가 미끼로 내어준 오른발을 시파크틀리가 물어가면서 그 빈자리에 연기의 거울을 달게 된 직결 기원' }
+    ],
+    relatedIds: ['quetzalcoatl', 'smoking-mirror'],
+    ready: true,
+    red: {
+      image: 'media/red/cipactli.webp',
+      epigraph: '몸 마디마다 달린 무수한 아가리를 딱딱 부딪치며 원초의 바다를 떠돌던 괴물은, 찢겨 땅이 된 뒤에도 피의 굶주림을 잊지 않았다.',
+      paragraphs: [
+        '열대 석호 습지의 탁한 수면 아래로 투입한 음향 측심기 소나 모니터에 진흙 바닥 자체가 들썩이며 입을 벌리는 듯한 다중 턱 구조 음영이 일제히 잡혔다. 수면 바로 아래서 굵은 뼈가 맞물리는 듯한 수십 개의 파열음이 연달아 수중 마이크를 때리자 관측용 부유 뗏목 쇠밧줄이 단번에 끊기며 진창 속으로 통째로 가라앉았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/cipactli.webp',
+      caption: '전식민기 아즈텍 그림 필사본 《코덱스 보르기아》에 묘사된 온몸의 관절마다 이빨과 부싯돌 가시가 돋은 시파크틀리(Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '시파크틀리(Cipactli)는 아즈텍 창세 신화에서 천지창조 이전 광활하고 어두운 원초의 바다를 헤엄치며 모든 창조물을 닥치는 대로 먹어 치우던 반 악어·반 물고기·반 두꺼비 형상의 태초 괴수다. 팔꿈치와 무릎, 발목 등 온몸의 마디마다 날카로운 이빨과 눈이 달려 있어 끝없는 허기와 대지의 탐식을 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나후아틀어 ‘시파크틀리’는 보통 ‘가시 달린 악어(카이만)’ 또는 ‘황새치’로 번역되며, 아즈텍 신성력(토날포우알리)의 20개 날짜 표지 가운데 제일 첫 번째 날을 상징한다. 고대의 거대한 카이만이나 톱상어에서 도상을 따온 것으로 보이며, 마야 문명의 대지 악어 ‘이트삼 카브 아인’이나 틀랄테쿠틀리 여신과도 신화적 원형을 공유한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《메시카 연대기》에 따르면 창조신 케찰코아틀과 테스카틀리포카는 아무것도 만들 수 없을 만큼 괴물이 창조물을 계속 삼켜 버리자 직접 시파크틀리를 사냥하기로 결심했다. 테스카틀리포카가 자신의 오른발을 물 위에 미끼로 내밀어 괴물이 물어뜯은 틈을 타 두 신이 거대한 몸뚱이를 사방으로 잡아 찢어 하늘과 대지(‘틀랄티파크’)를 세웠다. 그러나 그 이후에도 대지가 된 시파크틀리의 관절 입들은 밤마다 울부짖으며 인간의 심장과 피를 바치지 않으면 곡식을 내어주지 않았다고 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '메소아메리카 신화를 다룬 게임 《스마이트》, 소설과 다크 판타지 RPG에서 대지 그 자체로 깔려 희생을 요구하는 태고의 악어 거수로 인용된다. 또한 2010년대 이후 아즈텍 창세 신화와 인신공양 우주론이 재조명되면서 원초 혼돈을 대표하는 거대 수생 괴물로 자주 묘사된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Cipactli', url: 'https://en.wikipedia.org/wiki/Cipactli' },
+        { label: 'Wikimedia Commons — 《코덱스 보르기아》 시파크틀리 도상', url: 'https://commons.wikimedia.org/wiki/File:Cipactli_2.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'fimbulwinter',
+    no: 100,
+    nameKo: '핌불베트르',
+    nameEn: 'FIMBULWINTER',
+    nameOrig: 'Fimbulvetr',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'phenomenon',
+    tags: ['북유럽', '자연', '금기'],
+    summary: '중간에 단 한 번의 여름도 끼지 않은 채 세 해의 매서운 겨울이 연달아 몰아쳐, 대지가 얼어붙고 형제끼리 칼을 겨누며 종말을 부른다는 북유럽의 대혹한.',
+    culture: ['북유럽 에다(Edda) 라그나로크 종말론 및 스칸디나비아 기후 위기 기억'],
+    origin: {
+      firstRecorded: '《고 에다》 〈바프스루드니르가 말하기를(Vafþrúðnismál)〉 제44~45연 및 《산문 에다》 〈귈피의 속임수〉(13세기)',
+      culture: '기원후 536~540년경 화산 분화 한파 재앙의 집단 기억과 노르드 종말 예언의 결합',
+      spread: '아이슬란드·노르웨이·스웨덴 등 북유럽 게르만 문화권 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'niflheim', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 태초의 서리와 안개 세계 니플헤임의 절대 냉기가 라그나로크 직전 대지 전체를 덮는 핌불베트르 혹한 계보와 맞닿음' }
+    ],
+    relatedIds: ['niflheim'],
+    ready: true,
+    red: {
+      image: 'media/red/fimbulwinter.webp',
+      epigraph: '여름 없이 세 해를 내리 이어진 겨울 바람 속에서, 태양은 빛을 잃고 살아남은 자들은 서로에게 칼을 겨누었다.',
+      paragraphs: [
+        '고위도 산악 지대의 무인 자동 기상 관측 스테이션에서 전송된 타임랩스 카메라 사진이 하짓날 정오임에도 사방이 한겨울 눈보라와 짙은 어둠에 잠긴 풍경을 비췄다. 풍속과 적설량 센서가 3년 치 누적치를 초과한 채 멈춘 화면 속에서 유리창 바깥 서리 결정은 거꾸로 안쪽을 향해 가시처럼 뻗으며 태양 고도계까지 부러뜨렸다.'
+      ]
+    },
+    blue: {
+      image: null,
+      caption: '',
+      missingReason: '여름 없이 삼 년 연속 이어지는 종말의 기후 재앙 현상으로 당대의 검증된 단독 역사 도판이 전하지 않아 비워 두었습니다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '핌불베트르(Fimbulvetr, 영어 Fimbulwinter)는 북유럽 신화에서 세계의 종말인 라그나로크(Ragnarök)가 임박했음을 알리는 처절한 대혹한 현상이다. 사방에서 눈보라가 몰아치고 태양의 온기가 사라진 가운데 단 한 번의 여름도 찾아오지 않고 연속으로 3년간 겨울만 이어지며 모든 문명과 윤리가 붕괴되는 사건이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어로 ‘위대한·무시무시한(Fimbul)’과 ‘겨울(Vetr)’이 결합해 ‘거대한 겨울(Great Winter)’을 뜻한다. 현대 역사학·고고학에서는 서기 536년 북반구를 덮친 대규모 화산 분화로 수년간 태양이 가려지고 스칸디나비아 인구의 절반 가까이가 굶어 죽은 ‘536년 화산 겨울(한파 재앙)’의 처참한 기억이 신화화됐다는 가설이 유력하게 지지받는다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《산문 에다》 〈귈피의 속임수〉 제51장에 따르면, 핌불베트르에 앞서 먼저 ‘세 해 동안 이어지는 끔찍한 전쟁의 겨울’이 닥쳐 탐욕과 굶주림에 미친 형제들이 서로를 죽이고 아비와 아들이 칼을 맞댄다. 뒤이어 3년 내내 태양빛이 힘없이 식어 가고 폭설이 세계를 뒤덮는 사이 두 늑대 스콜과 하티가 해와 달을 삼키며 대지진 속에 펜리르와 나글파르가 풀려난다. 오직 두 인간 리프와 리프트라시르만이 호드미미르의 숲에 숨어 아침 이슬을 마시며 이 혹한을 버텨 새 세상의 시조가 된다고 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《갓 오브 워(2018)》와 《갓 오브 워 라그나로크》에서 발두르의 죽음 직후 아홉 왕국 전체를 꽁꽁 얼려 버리는 도입 사건으로 핵심 역할을 맡았으며, 기후 종말 SF·핵겨울 담론과 판타지 문학 전반에서 인류 문명을 정지시키는 절대 혹한의 상징으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Prose Edda (Gylfaginning)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning' },
+        { label: 'Wikipedia — Fimbulwinter', url: 'https://en.wikipedia.org/wiki/Fimbulwinter' },
+        { label: '위키백과 — 핌불베트르', url: 'https://ko.wikipedia.org/wiki/%ED%95%8C%EB%B6%88%EB%B2%A0%ED%8A%B8%EB%A5%B4' }
+      ]
+    }
+  },
+  {
+    id: 'charybdis',
+    no: 101,
+    nameKo: '카리브디스',
+    nameEn: 'CHARYBDIS',
+    nameOrig: 'Χάρυβδις (Chárybdis)',
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'phenomenon',
+    tags: ['그리스', '수생', '자연', '금기'],
+    summary: '좁은 해협의 무화과나무 바위 밑에서 하루 세 차례 거대한 검정 소용돌이를 일으켜, 바닷물과 뱃전을 통째로 빨아들였다가 토해 내는 그리스 해협의 파멸 현상.',
+    culture: ['고대 그리스 서사시 호메로스 《오디세이아》 및 메시나 해협 항해 전승'],
+    origin: {
+      firstRecorded: '호메로스 《오디세이아(Odyssey)》 제12권(기원전 8세기경) 및 아폴로니오스 《아르고나우티카》',
+      culture: '시칠리아-이탈리아 본토 사이 메시나 해협의 실제 격렬한 조석 와류 현상 신격화',
+      spread: '지중해 항해 민속 및 ‘진퇴양난(Between Scylla and Charybdis)’ 서구 관용 표현 정착',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'siren', type: 'influenced_by', confidence: 'confirmed', note: '호메로스 《오디세이아》 제12권에서 키르케의 예언에 따라 오디세우스가 세이렌의 바다를 벗어난 직후 마주해야 하는 연쇄 해양 관문 재앙' }
+    ],
+    relatedIds: ['siren'],
+    ready: true,
+    red: {
+      image: 'media/red/charybdis.webp',
+      epigraph: '하루 세 번 바다는 돌연 바닥 없는 아가리를 벌려 검은 소용돌이로 선단을 삼킨 뒤 산산이 부숴 토해 냈다.',
+      paragraphs: [
+        '좁은 해협 관측 부표에 고정된 전천후 수면 카메라와 유속 센서가 하루 정확히 세 차례씩 잔잔한 해수면 한복판에 뚫리는 검은 깔때기 소용돌이를 기록했다. 해저 암반이 훤히 들여다보일 만큼 물이 순식간에 빨려 들어간 뒤, 수분 뒤 부표 마이크를 찢는 거대한 수압 폭발음과 함께 오래된 목선 용골 파편과 모래 진흙이 거꾸로 뿜어져 나왔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/charybdis.webp',
+      caption: '헨리 퓨젤리 원화 · 윌리엄 브롬리(William Bromley) 판각 《스킬라와 카리브디스 사이의 오디세우스》(1806년 동판화, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '카리브디스(Charybdis)는 고대 그리스 서사시 《오디세이아》에 등장하는 무시무시한 해양 현상이자 수중 괴물이다. 여섯 머리의 괴물 스킬라(Scylla)가 도사린 절벽 맞은편, 커다란 야생 무화과나무 한 그루가 자라는 낮은 암초 밑에 숨어 하루에 세 번 막대한 양의 바닷물을 들이마셨다가 끓는 가마솥처럼 토해 내며 지나는 모든 배를 수장시켰다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어로 ‘빨아들이는 자(The Sucker Down)’를 의미하며, 후대 주석가들에 따르면 본래 바다의 신 포세이돈과 가이아의 딸이었으나 탐욕스럽게 헤라클레스의 소 떼를 훔쳐 삼킨 죄로 제우스의 벼락을 맞아 바다 밑 소용돌이 괴수로 변했다는 기원이 덧붙었다. 실제 지리적으로는 이탈리아 본토와 시칠리아 섬 사이 좁은 메시나 해협에서 조류 충돌로 생기는 실제 와류(Garofalo)에서 유래했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《오디세이아》 제12권에서 마녀 키르케는 오디세우스에게 “배 전체를 잃을 카리브디스 쪽을 피하고 차라리 스킬라 바위 쪽에 붙여 노를 저어 선원 여섯만 잃으라”고 충고한다. 이후 부하들이 멸망하고 뗏목 하나에 의지해 홀로 다시 해협으로 떠밀려 온 오디세우스는 소용돌이가 뗏목을 삼키자 위쪽 무화과나무 가지에 박쥐처럼 매달린 채, 카리브디스가 부서진 돛대와 용골을 토해 낼 때까지 수 시간을 버틴 끝에 기적적으로 살아남았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오늘날 ‘이러지도 저러지도 못하는 진퇴양난’을 뜻하는 서양 관용구 “Between Scylla and Charybdis”의 한 축으로 살아 있으며, 영화 《퍼시 잭슨과 괴물의 바다》와 게임 《갓 오브 워》·《어쌔신 크리드 오디세이》 등에서 배와 바다 전체를 집어삼키는 자연 재앙급 심해 소용돌이로 시각화된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Odyssey (Book XII)', url: 'https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_XII' },
+        { label: 'Wikipedia — Charybdis', url: 'https://en.wikipedia.org/wiki/Charybdis' },
+        { label: '위키백과 — 카리브디스', url: 'https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A6%AC%EB%B8%8C%EB%94%94%EC%8A%A4' },
+        { label: 'Wikimedia Commons — 윌리엄 브롬리 〈스킬라와 카리브디스〉(1806)', url: 'https://commons.wikimedia.org/wiki/File:William_Bromley_-_Odysseus_Between_Scylla_and_Charybdis,_1806.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'walpurgisnacht',
+    no: 102,
+    nameKo: '발푸르기스의 밤',
+    nameEn: 'WALPURGISNACHT',
+    nameOrig: 'Walpurgisnacht',
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'phenomenon',
+    tags: ['유럽', '악마', '자연', '괴담'],
+    summary: '봄의 문턱인 4월 마지막 날 밤, 하르츠 산맥 브로켄 정상의 짙은 안개와 강풍 속으로 수많은 마녀와 악령이 몰려들어 광란의 축제를 벌인다는 유럽의 봄밤 괴현상.',
+    culture: ['중부·북유럽 게르만 민속 및 요한 볼프강 폰 괴테 《파우스트》 전승'],
+    origin: {
+      firstRecorded: '요하네스 프라이토리우스 《브로켄 산의 행위(Blockes-Berges Verrichtung)》(1668년) 및 괴테 《파우스트 제1부》(1808년)',
+      culture: '게르만 이교 봄맞이 화톳불·브로켄 산의 거대 그림자 광학(브로켄의 요괴) 현상과 중세 마녀 집회(사바트) 민속 결합',
+      spread: '독일 하르츠 산맥에서 스칸디나비아·중앙유럽 전역의 봄밤 민속 의례로 확산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/walpurgisnacht.webp',
+      epigraph: '오월의 문턱을 앞둔 그믐날 밤이면, 험준한 바위산 정상 안개 위로 인간의 것이 아닌 그림자 무리가 원을 그리며 솟아올랐다.',
+      paragraphs: [
+        '안개 낀 고산 송신탑 외벽에 설치된 타임랩스 카메라가 돌풍 속에서 산 정상을 향해 거꾸로 뻗은 기이한 무지개 테두리와 수십 개의 거대 인체 그림자(브로켄 현상)가 원을 그리며 회전하는 장면을 포착했다. 송신탑 주변에 단 한 명의 등산객도 없었는데, 무인 기상 라디오 녹음 채널에는 다성 합창과 염소 울음 같은 불협화음이 밤새 겹쳐 입력됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/walpurgisnacht.webp',
+      caption: '요하네스 프라이토리우스 《브로켄 산의 행위(Blockes-Berges Verrichtung)》(1668년 라이프치히 출판)에 수록된 발푸르기스의 밤 마녀 집회 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '발푸르기스의 밤(Walpurgisnacht)은 매년 4월 30일 밤에서 5월 1일 새벽으로 넘어가는 시기에 독일 하르츠(Harz) 산맥 최고봉인 브로켄(Brocken) 산 정상에서 마녀와 악마들이 모여 대규모 야간 축제를 벌인다는 독일 및 중부·북유럽 민속의 대표적 초자연 현상이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '5월 1일이 축일인 8세기 잉글랜드 출신 수녀 성녀 발푸르가(Saint Walpurga)의 이름에서 유래했다. 본래 게르만 민족이 겨울의 악령을 몰아내고 봄의 다산을 기원하던 벨테인(Beltane)·오월제 전야의 산불 축제와, 구름 위로 관측자의 거대한 그림자에 무지개 띠가 맺히는 브로켄 산 특유의 기상 광학 현상(‘브로켄의 요괴’)이 중세 마녀사냥 담론과 결합되며 완성됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민속 전승에 따르면 이날 밤 마녀들은 빗자루나 검은 숫염소를 타고 밤하늘을 날아 브로켄(속칭 블록스베르크) 정상에 모여 화톳불을 피우고 악마를 숭배한 뒤 봄 농사를 망칠 주문을 외운다. 이 때문에 산기슭 마을 주민들은 집 앞 대문에 성수를 뿌리고 십자가를 걸거나 문설주에 마가목 가지를 꽂아 두었으며, 1808년 괴테가 희곡 《파우스트》에서 메피스토펠레스가 파우스트를 이 광란의 밤으로 데려가는 명장면을 쓰며 불멸의 문학적 원형이 됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오늘날 하르츠 산맥 지역에서는 매년 관광객과 민속 축제가 열리는 문화 유산으로 남았으며, 브람 스퇴커의 단편 〈드라큘라의 손님〉, 애니메이션 《마법소녀 마도카☆마기카》의 최강 마녀 ‘발푸르기스의 밤’, 소설 《거장과 마르가리타》 등에서 혼돈과 마법이 극대화되는 밤의 상징으로 꾸준히 재창조되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Walpurgis Night', url: 'https://en.wikipedia.org/wiki/Walpurgis_Night' },
+        { label: '위키백과 — 발푸르기스의 밤', url: 'https://ko.wikipedia.org/wiki/%EB%B0%9C%ED%91%B8%EB%A5%B4%EA%B8%B0%EC%8A%A4%EC%9D%98_%EB%B0%A4' },
+        { label: 'Wikimedia Commons — 프라이토리우스 〈브로켄 산의 행위〉(1668)', url: 'https://commons.wikimedia.org/wiki/File:Praetorius_Blocksberg.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'nishir-dak',
+    no: 103,
+    nameKo: '니시르 다크',
+    nameEn: 'NISHIR DAK',
+    nameOrig: 'নিশির ডাক (Nishir Dak)',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'phenomenon',
+    tags: ['인도', '악마', '괴담', '금기'],
+    summary: '한밤중 적막이 내린 집 밖에서 사랑하는 가족이나 이웃의 목소리를 완벽히 흉내 내 세 번 이름을 부르며, 세 번째 응답 전 문을 열면 영혼을 빼앗아 간다는 벵골의 밤 부름 현상.',
+    culture: ['인도 서벵골·방글라데시 민속 밤 악령(니시 Nishi) 구전 괴담'],
+    origin: {
+      firstRecorded: '19~20세기 초 벵골 민속 채록집(닥쉬나라냔 미트라 마줌다르 등 벵골 민담·루프코타 전통)',
+      culture: '벵골 농촌·열대 우림 밤길의 청각 환각 및 가족 목소리 사칭 경계 민속 금기',
+      spread: '인도 서벵골·아삼·방글라데시 전역 구전 괴담',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nishir-dak.webp',
+      epigraph: '한밤중 문밖에서 들려오는 가장 친숙한 이의 부름은, 세 번을 헤아리기 전에 문고리를 잡은 자의 숨을 거두었다.',
+      paragraphs: [
+        '외딴 습지 농가의 현관 인터컴과 출입문 CCTV에 새벽 2시경 실종 처리된 지 석 달 지난 딸의 목소리와 100% 일치하는 성문 파형이 녹음됐다. 적외선 화면 바깥 현관 계단엔 개미 한 마리 없는데도 스피커가 정확히 집주인의 이름을 세 차례 호명한 직후, 바깥쪽 문고리 표면에 살얼음이 돋으며 현관문 잠금장치가 안쪽에서 풀려 버렸다.'
+      ]
+    },
+    blue: {
+      image: null,
+      caption: '',
+      missingReason: '벵골 지역 구전 민담의 보이지 않는 청각 유인 현상(니시 Nishi)으로 전근대 고전 회화나 단독 역사 도판이 전해지지 않아 비워 두었습니다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '니시르 다크(Nishir Dak, ‘밤의 부름’)는 인도 서벵골과 방글라데시 민속에서 가장 악명 높은 야간 청각 괴현상이다. 한밤중 잠든 사람의 집 창문이나 대문 바깥에서 가장 믿고 사랑하는 부모·배우자·자녀·친구의 목소리를 소름 끼치도록 똑같이 모방해 피해자의 이름을 부르는 악령 ‘니시(Nishi)’의 사냥 수법이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '벵골어로 ‘니시(নিশি)’는 ‘깊은 밤’, ‘다크(ডাক)’는 ‘부름·외침’을 뜻한다. 전승에 따라 이 존재는 정해진 거처 없이 어둠 속을 떠도는 악령이나, 한밤중 숲에서 길을 잃거나 저주받은 망자가 제 대신 밤의 침묵을 채워 줄 동반자를 찾아 맴도는 존재로 해석되며, 농촌 사회에서 심야 외출과 낯선 노크를 경계하는 금기 전승으로 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '이 현상에는 매우 엄격한 민속 법칙이 전해진다. 니시는 한 사람당 최대 세 번까지만 이름을 부를 수 있기 때문에, 첫 번째나 두 번째 부름에 속아 “누구세요?” 하고 대답하거나 문을 열어 주면 곧장 최면에 걸려 집 밖으로 걸어 나가게 되며 다음 날 황량한 늪지나 폐허, 공동묘지에서 넋이 나간 채 또는 숨진 채 발견된다. 반면 벵골 노인들의 가르침대로 세 번째 부름이 완전히 지나갈 때까지 숨죽여 침묵을 지키면 그 악령은 힘을 잃고 물러난다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘창문 밖 가족 목소리 3회 제한’이라는 정교한 공포 규칙 덕분에 현대 벵골 문학과 스릴러·오컬트 드라마(《Nishir Daak》 등), 남아시아 공포 팟캐스트 및 유튜브 괴담 아카이브에서 현대적 오디오 미믹(Voice Mimic) 괴담의 대표 고전 원형으로 널리 재조명된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nishir Daak', url: 'https://en.wikipedia.org/wiki/Nishir_Daak' },
+        { label: 'Wikipedia — Bengali folklore', url: 'https://en.wikipedia.org/wiki/Bengali_folklore' }
+      ]
+    }
+  },
+  {
+    id: 'shambhala',
+    no: 104,
+    nameKo: '샴발라',
+    nameEn: 'SHAMBHALA',
+    nameOrig: 'Śambhala (शम्भल)',
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'remnant',
+    tags: ['인도', '유물', '자연', '금기'],
+    summary: '여덟 송이 연꽃잎 모양 설산 장벽 너머 숨겨져 있어 세속의 지도에는 잡히지 않으며, 탐욕을 품고 경계를 넘은 자를 백설 폭풍 속에 가둔다는 히말라야의 숨겨진 성역.',
+    culture: ['인도-티베트 불교 《칼라차크라 탄트라(시륜금강)》 및 《비슈누 푸라나》'],
+    origin: {
+      firstRecorded: '산스크리트 불교 밀교 경전 《칼라차크라 탄트라(Kālacakra Tantra)》(10~11세기) 및 《비슈누 푸라나》',
+      culture: '히말라야 이북 여덟 봉우리 설산 너머 은닉 성역 신앙과 말세 구원 예언',
+      spread: '인도·네팔·티베트·몽골 불교권 및 19~20세기 중앙아시아 탐험·신지학 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/shambhala.webp',
+      epigraph: '여덟 겹 설산 너머에 감춰진 원형 성채는 세속의 나침반과 발걸음을 허락하지 않았다.',
+      paragraphs: [
+        '고산 만년설 능선을 측량하던 항공 라이다(LiDAR) 스캔과 하방 카메라 화면에 빙하 두께 아래 자연 암반과는 이질적인 완벽한 8분할 연꽃 테두리 성곽 지형이 떠올랐다. 지형 좌표가 입력된 찰나 탐사 항공기의 자이로 나침반이 방향 감각 없이 고속 회전하며 화이트아웃 눈폭풍 속으로 시야가 하얗게 백색 암전됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/shambhala.webp',
+      caption: '루빈 미술관 소장 티베트 탕카 《샴발라의 만다라(Mandala of Shambhala)》(CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '샴발라(Shambhala)는 티베트 불교와 고대 인도 힌두교 문헌에 등장하는 험준한 설산 장벽 너머에 감춰진 신비의 왕국이자 성역이다. 바깥세상과 철저히 차단된 원형 계곡 한가운데 자리해 순수한 깨달음과 불교 경전의 지혜를 간직하고 있으며, 말세의 어둠이 지상을 덮을 때 최후의 군대가 출정할 숨겨진 전초 유적으로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘샴발라(शम्भल)’는 ‘평온과 행복의 근원지’라는 뜻으로 해석되며, 인도 《비슈누 푸라나》에서는 비슈누의 마지막 화신 칼키(Kalki)가 태어날 성지로 처음 언급된다. 이후 11세기 티베트에 전파된 《칼라차크라 탄트라(시륜금강)》에서 여덟 겹의 산맥으로 둘러싸여 960개의 마을이 연꽃잎처럼 배열된 거대 만다라 도시로 체계화되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '티베트 안내서 《샴발라로 가는 길》에 따르면 오직 영적 수행을 완수하고 내면의 부름을 받은 순례자만이 눈보라와 환상의 사막을 뚫고 이 땅에 발을 디딜 수 있으며, 욕심과 정복욕을 품고 찾으려 드는 자는 폭설 속에서 길을 잃고 얼어 죽는다. 예언에 의하면 세상에서 법도가 사라질 때 제25대 릭덴(쿨리카) 왕 루드라차크린이 신비의 군대를 이끌고 샴발라에서 나와 어둠의 세력을 정화하고 새 황금시대를 연다고 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '19세기 헬레나 블라바츠키의 신지학과 니콜라이 레리히의 중앙아시아 탐험, 그리고 제임스 힐튼의 소설 《잃어버린 지평선》 속 ‘샹그릴라(Shangri-La)’의 직접적 모델이 되었으며, 게임 《언차티드 2: 황금도와 사라진 함대》와 영화·만화에서 신비의 불멸 에너지와 잃어버린 고대 도시로 거듭 변주되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Shambhala', url: 'https://en.wikipedia.org/wiki/Shambhala' },
+        { label: '위키백과 — 샴발라', url: 'https://ko.wikipedia.org/wiki/%EC%83%B4%EB%B0%9C%EB%9D%BC' },
+        { label: 'Wikimedia Commons — 루빈 미술관 샴발라 만다라 탕카', url: 'https://commons.wikimedia.org/wiki/File:Mandala_of_Shambhala_(Buddhist_Pureland)_-_Rubin_Museum_of_Art_-_F1997.38.2.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'duat',
+    no: 105,
+    nameKo: '두아트',
+    nameEn: 'DUAT',
+    nameOrig: 'Duat (dwꜣt)',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'remnant',
+    tags: ['이집트', '언데드', '신격', '금기'],
+    summary: '열두 밤 시간의 관문마다 불 뿜는 뱀과 악마가 도사리고 있어, 해 진 뒤 태양신 라와 망자의 영혼이 반드시 지나가야만 새벽 부활에 닿는다는 고대 이집트의 지하세계.',
+    culture: ['고대 이집트 신왕국 왕가의 계곡 《암두앗》·《관문의 서》 내세 지형학'],
+    origin: {
+      firstRecorded: '고왕국 《피라미드 텍스트》(기원전 24세기) 및 신왕국 왕가의 계곡 《암두앗(Amduat)》·《관문의 서》',
+      culture: '이집트 나일강·사막 지하 암굴에서 밤 사이 태양이 재생한다는 장례 우주론',
+      spread: '이집트 전역 왕실 분묘 벽화 및 《사자의 서》 파피루스',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》과 《관문의 서》에서 두아트의 12시간 지하 동굴 항로를 항해하는 태양신 라를 혼돈의 뱀 아펩이 매일 밤 습격해 가로막는 직접 무대' }
+    ],
+    relatedIds: ['apep'],
+    ready: true,
+    red: {
+      image: 'media/red/duat.webp',
+      epigraph: '불 뿜는 뱀이 지키는 열두 관문을 지나지 못한 혼백은, 지하의 검은 강 너머 영원한 암흑 속에 갇혔다.',
+      paragraphs: [
+        '사막 지하 분묘 수직갱으로 내려보낸 원격 크롤러 탐사 로봇 카메라가 미개봉 석문 뒤 좁은 틈을 비췄다. 지표 아래 수십 미터 깊이 사막 한가운데인데도 석문 너머에선 세찬 지하 강물 흐르는 소리가 녹음됐고, 낡은 아치형 천장 암반에는 실제 밤하늘 별자리와는 다른 고대 성좌 점광원들이 느리게 이동하는 듯 비쳐 올랐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/duat.webp',
+      caption: '고대 이집트 제19왕조 람세스 1세 무덤의 《관문의 서》 벽화: 뱀 메헨에 둘러싸인 채 두아트 지하를 항해하는 라의 태양선 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '두아트(Duat)는 고대 이집트 신화에서 죽은 자의 영혼이 심판을 받기 위해 내려가고, 태양신 라(Ra)가 서쪽 지평선으로 진 뒤 다음 날 동쪽에서 다시 떠오르기까지 밤의 12시간 동안 배를 저어 통과하는 지하세계다. 단순한 무덤 속 어둠이 아니라 강과 호수, 불타는 웅덩이, 그리고 열두 개의 굳게 잠긴 성문으로 이루어진 치밀한 내세 공간으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 ‘두아트(dwꜣt)’는 상형문자로 ‘원 안에 들어간 다섯 갈래 별’로 표기되며, 땅속 깊숙이 숨겨진 밤의 영역 혹은 여신 누트의 뱃속을 뜻한다. 신왕국 시대에 이르러 왕가의 계곡 파라오 무덤 내부 전체가 거대한 두아트의 지형도를 옮겨 놓은 일종의 입체 내세 지도(《암두앗》과 《관문의 서》)로 설계되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《암두앗》에 따르면 두아트는 밤의 첫째 시간부터 열두째 시간까지 12개의 구역으로 나뉘며, 구역 사이마다 불을 내뿜는 코브라와 칼을 쥔 동물 머리 수문장들이 길을 막는다. 죽은 자는 생전에 부장받은 《사자의 서》 주문을 읊어 수문장들의 비밀 이름을 정확히 대야만 문을 통과할 수 있었으며, 이 과정에서 진실의 깃털로 심장을 달아 쟀고, 태양선 곁을 지키는 신들은 매 시간 혼돈의 뱀 아펩을 물리쳐 내일의 새벽을 열었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 문명의 정교한 내세 지형 모델이라는 매력 덕분에 드라마 《문나이트》에서 모래 배를 타고 심판을 향해 나아가는 광활한 황야 저승으로, 게임 《어쌔신 크리드 오리진》·《라라 크로프트》 시리즈 등에서 영혼의 관문이 이어지는 신비의 이계 던전으로 자주 구현된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Duat', url: 'https://en.wikipedia.org/wiki/Duat' },
+        { label: '위키백과 — 두아트', url: 'https://ko.wikipedia.org/wiki/%EB%91%90%EC%95%84%ED%8A%B8' },
+        { label: 'Wikimedia Commons — 《관문의 서》 람세스 1세 무덤 벽화', url: 'https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'niflheim',
+    no: 106,
+    nameKo: '니플헤임',
+    nameEn: 'NIFLHEIM',
+    nameOrig: 'Niflheimr',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'remnant',
+    tags: ['북유럽', '자연', '언데드', '금기'],
+    summary: '아홉 세계 중 가장 깊고 차가운 태초의 안개와 얼음의 땅으로, 모든 독기 강물이 솟아나는 흐베르겔미르 샘과 망자의 시체 해안 나스트론드가 맞닿은 북유럽의 극한 영역.',
+    culture: ['북유럽 에다(Edda) 9대 우주론 및 헬헤임·태초 창세 전승'],
+    origin: {
+      firstRecorded: '《고 에다》 〈발드르의 꿈〉 및 《산문 에다》 〈귈피의 속임수〉(13세기)',
+      culture: '불의 무스펠헤임과 대조되는 북방 얼음·독기·망자 지하계 우주관',
+      spread: '아이슬란드·스칸디나비아 전역 노르드 신화 체계',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'fimbulwinter', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 태초의 서리와 안개 세계 니플헤임의 절대 냉기가 라그나로크 직전 대지 전체를 덮는 핌불베트르 혹한 계보와 맞닿음' }
+    ],
+    relatedIds: ['fimbulwinter'],
+    ready: true,
+    red: {
+      image: 'media/red/niflheim.webp',
+      epigraph: '태초부터 짙은 안개와 서리만 깔렸던 땅 아래에선, 뱀들이 우글거리는 차가운 샘이 끝없이 흘러내렸다.',
+      paragraphs: [
+        '거대한 만년 빙하의 심부 균열을 내려다보는 내시경 시추 카메라에 얼음 벽 아래 검고 묵직한 유독성 안개층이 가라앉아 있는 모습이 찍혔다. 영하 수십 도의 빙하 밑바닥인데도 얼지 않고 검은 쇳물처럼 흐르는 물줄기가 시추공 끝에 닿자 강철 드릴 끝날이 부식되어 뭉개졌고, 수음 센서에 수많은 뱀들이 뒤엉킨 듯한 미세 진동만 이어졌다.'
+      ]
+    },
+    blue: {
+      image: null,
+      caption: '',
+      missingReason: '북유럽 에다 우주론에 등장하는 태초의 얼음·안개 영역으로 당대의 검증된 단독 역사 도판이 전하지 않아, 현대 아이슬란드 지형 사진으로 대체하지 않고 비워 두었습니다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '니플헤임(Niflheim)은 북유럽 신화의 아홉 세계 가운데 가장 춥고 어두운 태초의 북방 세계이자, 거대한 세계수 위그드라실의 세 번째 뿌리가 뻗어 내린 얼음과 안개의 영역이다. 남쪽의 작열하는 불의 세계 무스펠헤임(Muspelheim)과 함께 천지창조 이전부터 존재했던 두 원초 극점 중 하나로, 후대 전승에서는 명예롭게 죽지 못한 자들이 가는 차가운 지하세계 헬헤임(니플헬)의 바닥을 이뤘다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘니플(Nifl, 안개·어둠)’과 ‘헤임르(Heimr, 세계·고향)’가 합쳐져 직역하면 ‘안개의 집(Home of Fog)’이 된다. 《산문 에다》 〈귈피의 속임수〉에서는 이 차가운 땅 한가운데 들끓는 거대한 샘 ‘흐베르겔미르(Hvergelmir)’에서 엘리바가르(Élivágar)라 불리는 열한 개의 얼음 강물이 흘러나와, 남쪽 무스펠헤임의 불꽃과 기눙가가프(태초의 공허)에서 만나 녹아내리면서 태초의 거인 이미르를 빚어냈다고 전한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '니플헤임의 가장 깊숙한 어둠 속 흐베르겔미르 샘 밑에서는 시체를 씹어 먹는 악룡 니드호그(Níðhöggr)와 수많은 독사들이 위그드라실의 거대한 뿌리를 갉아먹고 있다. 또한 그 너머 북쪽으로 문이 뚫린 시체 해안 ‘나스트론드(Náströnd)’에는 살인자와 맹세 배반자들이 모여 독사의 뼈로 엮은 지붕 아래로 쏟아지는 독액을 맞으며 영원히 고통받는다고 묘사되어, 북유럽인들이 가장 두려워하던 차가운 나락으로 여겨졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《갓 오브 워(2018)》와 《갓 오브 워 라그나로크》에서 유독한 저주 안개가 가득한 미궁이자 절대 냉기의 영토로 구현되었으며, 《파이널 판타지 VII》의 지명 ‘니블헤임(Nibelheim)’을 비롯해 수많은 판타지 작품에서 서리와 망자가 깃든 심연 영역의 대표 명칭으로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Niflheim', url: 'https://en.wikipedia.org/wiki/Niflheim' },
+        { label: '위키백과 — 니플헤임', url: 'https://ko.wikipedia.org/wiki/%EB%8B%88%ED%94%8C%ED%97%A4%EC%9E%84' }
+      ]
+    }
+  },
+  {
+    id: 'mictlan',
+    no: 107,
+    nameKo: '믹틀란',
+    nameEn: 'MICTLAN',
+    nameOrig: 'Mictlān',
+    region: 'americas-other',
+    regionLabel: 'MESOAMERICA',
+    caseType: 'remnant',
+    tags: ['아메리카', '언데드', '악마', '금기'],
+    summary: '칼날 바람과 맞부딪히는 산, 검은 강물 등 아홉 겹의 혹독한 지하 관문을 4년 동안 건너야만 뼈의 신 믹틀란테쿠틀리 앞에 다다른다는 아즈텍의 지하세계.',
+    culture: ['아즈텍(메시카) 사후 세계 우주론 및 망자의 날(Día de Muertos) 기원'],
+    origin: {
+      firstRecorded: '베르나르디노 데 사아군 《플로렌스 코덱스》 제3권(16세기) 및 《코덱스 보르기아》·《코덱스 리오스》',
+      culture: '전쟁·익사·출산 등 특수사 외의 일반인이 사후 4년간 통과해야 하는 아즈텍 9층 지하계 시련 전승',
+      spread: '멕시코 중앙 계곡 테노치티틀란 및 멕시코 중남부 전역 문화 계승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'tzitzimime', type: 'influenced_by', confidence: 'confirmed', note: '《코덱스 보르기아》·《마글리아베키아노》 등 아즈텍 그림 필사본 내 해골·죽음 도상과 멸망·사후 영계 문헌권을 공유함' }
+    ],
+    relatedIds: ['tzitzimime'],
+    ready: true,
+    red: {
+      image: 'media/red/mictlan.webp',
+      epigraph: '아홉 겹 어둠의 계곡에서 부는 흑요석 칼날 바람은, 검은 개를 따르지 못한 혼백의 살을 뼈만 남길 때까지 저며 냈다.',
+      paragraphs: [
+        '정글 깊은 곳 석회암 싱크홀 수직 동굴을 탐사하던 드론의 저조도 광학 카메라가 붉은 점토와 인골 조각이 수북이 깔린 아홉 번째 계단식 동굴 바닥을 비췄다. 탐사용 라이트 너머 바람 한 점 없을 지하 강물 위 허공에서 미세한 흑요석 조각들이 회오리처럼 떠돌다 드론 회전날개에 스치자 카메라 렌즈 앞쪽에 날카로운 선형 흠집이 번졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/mictlan.webp',
+      caption: '전식민기 《코덱스 보르기아》 제56엽: 믹틀란 지하계 영역 위에서 등을 맞댄 해골의 군주 믹틀란테쿠틀리와 케찰코아틀 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '믹틀란(Mictlān)은 아즈텍 신화에서 노환이나 일반 질병으로 평범하게 숨진 대부분의 인간이 죽음 뒤 내려가는 아홉 층으로 이루어진 차갑고 어두운 지하세계다. 죽음의 신 믹틀란테쿠틀리(Mictlāntēuctli)와 아내 미크테카시우아틀이 다스리며, 선악을 심판하는 지옥이 아니라 살아 있는 자의 기억을 비우고 영원한 안식으로 녹아들기 위해 반드시 거쳐야 할 4년간의 여정이었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나후아틀어로 ‘죽음의 장소(Place of the Dead)’를 뜻한다. 아즈텍 우주관에서는 전사자나 출산 중 사망한 여성은 태양의 낙원으로, 익사자는 물의 신 틀랄록의 세계로 가는 반면 나머지 모든 이는 북쪽 지하 9계층의 믹틀란으로 향한다고 여겨, 망자의 무덤에 여정에 필요한 옥구슬, 붉은 실, 그리고 붉은 털의 숄로이츠퀸틀리(멕시코 무모견) 조각을 함께 부장했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《플로렌스 코덱스》에 따르면 망자의 영혼은 붉은 개의 안내를 받아 첫 관문인 아파노우아얀 강을 건넌 뒤, 서로 부딪쳐 부숴 버리는 두 산(테페틀 모나나미퀴얀), 살을 도려내는 흑요석 칼날 바람의 계곡(이츠에헤카얀), 깃발처럼 나부끼는 동결의 땅, 인간의 심장을 먹는 야수 테오코요알로아를 차례로 4년간 넘어야만 아홉 번째 바닥 치쿠나우믹틀란에 닿아 비로소 영면을 얻었다. 또한 창세 때 케찰코아틀이 이곳에 직접 내려가 믹틀란테쿠틀리에게서 조상의 뼈를 훔쳐 와 현 인류를 빚었다는 설화도 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '스페인 정복 이후 멕시코의 ‘망자의 날(Día de Muertos)’ 문화와 혼합되며 멕시코 문화 정체성의 심장부로 남았고, 픽사 애니메이션 《코코(Coco)》에서 숄로이츠퀸틀리 개 단테가 영혼의 강과 꽃잎 다리를 안내하는 여정 설정과 영화 《북 오브 라이프》 등에서 화려하고도 처연한 사후 세계로 재탄생했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mictlān', url: 'https://en.wikipedia.org/wiki/Mictl%C4%81n' },
+        { label: '위키백과 — 믹틀란', url: 'https://ko.wikipedia.org/wiki/%EB%AF%B9%ED%8B%80%EB%9E%80' },
+        { label: 'Wikimedia Commons — 《코덱스 보르기아》 제56엽 믹틀란테쿠틀리', url: 'https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'nine-cauldrons',
+    no: 108,
+    nameKo: '구정',
+    nameEn: 'NINE CAULDRONS',
+    nameOrig: '九鼎 (Jiǔdǐng)',
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'artifact',
+    tags: ['중국', '유물', '신격', '금기'],
+    summary: '우왕이 천하 구주의 쇠를 모아 요괴와 산천 귀신의 모습을 주조해 새겨 넣었으며, 주나라 몰락과 함께 강물에 가라앉아 영영 행방을 감췄다는 고대 중국 천자의 아홉 신정.',
+    culture: ['고대 중국 하·상·주 천자 천명(天命) 정통성 및 진시황 《사수노정》 전설'],
+    origin: {
+      firstRecorded: '《춘추좌씨전(春秋左氏傳)》 선공 3년(기원전 606년·왕손만의 대답) 및 사마천 《사기(史記)》 〈진시황본기〉',
+      culture: '고대 중국 청동 솥(鼎)의 백물 귀신 제압 기능과 천자 권력 상징 결합',
+      spread: '중원 하·상·주·진한(한대 화상석 《사수노정》)을 거쳐 동아시아 정치·금석학 사상 전반으로 전승',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nine-cauldrons.webp',
+      epigraph: '아홉 고을의 쇠를 녹여 만물의 기이한 형상을 새긴 아홉 솥은, 덕이 스러진 왕조를 버리고 깊은 강물 아래로 잠겼다.',
+      paragraphs: [
+        '탁한 황토 강바닥을 수색하던 준설 크레인 하부 수중 소나 카메라에 거대한 청동 세 발 솥의 테두리 문양이 부분 포착됐다. 인양용 쇠사슬 갈고리가 솥 손잡이에 걸리는 찰나, 청동 표면에 돋을새김 된 기형 괴수 부조들이 진흙 물결 사이로 뒤엉킨 듯한 잔상과 함께 수십 톤 급 강철 쇠줄이 허망하게 끊어져 물속으로 가라앉았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/nine-cauldrons.webp',
+      caption: '청대 궁정 화가 천수(陳書) 《역대제왕도통도》 중 주나라 성왕이 아홉 솥(구정)을 안치하는 장면(국립고궁박물원 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '구정(九鼎, Nine Tripod Cauldrons)은 고대 중국 하나라의 시조 우왕(禹王)이 홍수를 다스리고 천하를 아홉 고을(구주 九州)로 나눈 뒤, 각지에서 바친 구리를 녹여 빚어낸 아홉 개의 거대한 세 발 청동 솥이다. 천하의 산과 물에 사는 온갖 귀신과 괴물(이매망량)의 모습을 표면에 주조해 넣어 백성들이 야산과 습지를 다닐 때 어떤 요괴가 앞을 막는지 미리 식별해 화를 피하게 해 주었다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘정(鼎)’은 본래 제사 때 고기를 삶던 세 발 솥이었으나 상·주 시대에 이르러 소유자의 신분에 따라 개수(제후 7정, 대부 5정, 천자 9정)를 엄격히 제한하면서 곧 국가와 제왕의 천명을 가리키는 최고 보물로 승격됐다. 오늘날 “말 한마디가 아홉 솥처럼 무겁다”는 뜻의 고사성어 ‘일언구정(一言九鼎)’ 역시 여기에서 유래했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《사기》에 따르면 주나라가 망하고 진나라가 동주를 멸망시킨 뒤 9정을 수도 함양으로 옮기던 도중, 팽성 인근 사수(泗水) 강물에 빠져 행방이 묘연해졌다. 훗날 천하를 통일한 진시황과 한 문제까지 수천 명을 풀어 강물 속에서 솥을 끌어올리려 했으나, 줄이 걸릴 때마다 물속에서 검은 용이 나타나 줄을 물어뜯어 끝내 인양하지 못했다는 《사수노정(泗水撈鼎)》 전설이 한대 화상석의 단골 소재로 남았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '실물 고고학 유적으로는 확인된 바 없는 전설의 보물이지만 측천무후와 송 휘종, 베트남 응우옌 왕조에 이르기까지 여러 제왕들이 정통성을 과시하려 거듭 복원 주조를 시도했으며, 현대 중국 역사·판타지 소설과 게임 《진삼국무쌍》·《산해경》 세계관 물에서 천하를 호령하는 궁극의 청동 성물로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nine Tripod Cauldrons', url: 'https://en.wikipedia.org/wiki/Nine_Tripod_Cauldrons' },
+        { label: '維基文庫 — 史記', url: 'https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98' },
+        { label: 'Wikimedia Commons — 천수 〈주 성왕 복년정정(九鼎)〉', url: 'https://commons.wikimedia.org/wiki/File:%E9%99%88%E4%B9%A6%E7%94%BB%E5%8E%86%E4%BB%A3%E5%B8%9D%E7%8E%8B%E9%81%93%E7%BB%9F%E5%9B%BE%E9%92%B1%E9%99%88%E7%BE%A4%E4%B9%A6%E8%B5%9E%E5%90%88%E5%86%8C11.png' }
+      ]
+    }
+  },
+  {
+    id: 'heart-scarab',
+    no: 109,
+    nameKo: '심장 스카라베',
+    nameEn: 'HEART SCARAB',
+    nameOrig: 'ib-ḫpr (Heart Scarab)',
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'artifact',
+    tags: ['이집트', '유물', '언데드', '금기'],
+    summary: '심장의 무게를 다는 최후 심판의 날, 망자의 심장이 제 주인의 죄악을 증언하지 못하도록 침묵시키는 《사자의 서》 제30B장을 아랫면에 새겨 미라 가슴에 얹던 녹색 옥석 부적.',
+    culture: ['고대 이집트 중왕국~말기왕조 미라 장례 의례 및 《사자의 서》 제30B장'],
+    origin: {
+      firstRecorded: '제2중간기·신왕국 《사자의 서》 제30B장(기원전 16세기경 이후 미라 흉부 부장품)',
+      culture: '오시리스 사후 심판 시 심장이 배신하는 것을 봉쇄하려 했던 이집트 방어 주술',
+      spread: '이집트 전역 왕실·귀족 무덤 부장품(메트·대영박물관 다수 소장)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부' }
+    ],
+    relatedIds: ['ammit'],
+    ready: true,
+    red: {
+      image: 'media/red/heart-scarab.webp',
+      epigraph: '푸른 돌에 새긴 침묵의 주문은, 저울 앞에서조차 심장이 제 주인을 배반하지 못하도록 입을 틀어막았다.',
+      paragraphs: [
+        '유물 보존실 X선·매크로 촬영 카메라가 붕대가 일부 풀린 미라 흉부 위에 놓인 주먹 크기 녹색 석제 풍뎅이 부적을 근접 스캔했다. 연구원이 부적 뒷면에 음각된 침묵의 주문을 해독 녹음으로 재생한 찰나, 고요하던 전시관 생체 표본 데모용 맥박 계측기가 일제히 ‘0’으로 뚝 떨어지며 카메라 녹음 채널에 묵직한 심장 박동 한 번만 울렸다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/heart-scarab.webp',
+      caption: '기원전 1550~1295년경 제18왕조 제작 녹색 석제 심장 스카라베(뉴욕 메트로폴리탄 미술관 26.7.730, CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '심장 스카라베(Heart Scarab)는 고대 이집트 장례 풍습에서 미라의 가슴(심장 부위) 바로 위에 얹거나 붕대 속에 함께 감싸 묻었던 주먹만 한 타원형 쇠똥구리 모양의 옥석 호부다. 일반 장신구용 스카라베보다 훨씬 크며 주로 짙은 녹색의 사문석(Serpentinite)이나 현무암, 벽옥 등으로 정교하게 조각했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트인들은 굴리는 쇠똥 경단에서 태어나는 쇠똥구리(케프리 Khepri)를 스스로 부활하는 태양과 재생의 상징으로 여겼으며, 지성과 감정·양심의 좌소로 믿은 심장(입 Ib)이 훼손되거나 사후 심판에서 거짓 혹은 불리한 자백을 하는 일을 막기 위해 이 부적을 고안했다. 제2중간기 왕실 무덤(소베크엠사프 2세 등)에서 처음 본격 등장해 신왕국 이후 필수 장례 유물이 됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '심장 스카라베 평평한 아랫면에는 거의 예외 없이 《사자의 서》 제30B장 주문이 촘촘히 새겨져 있다. 그 내용은 “내 어머니에게서 받은 나의 심장이여, 증언의 자리에서 나에게 맞서 일어서지 말라. 심판관들 앞에서 나를 비난하지 말며, 저울의 수호자 앞에서 나를 해롭게 무겁게 만들지 말라”는 간절한 명령문으로, 마아트의 깃털과 무게를 겨루기 전 심장이 주인의 죄를 폭로하는 치명적 위기를 막아 아미트에게 먹히지 않게 하는 고대 이집트인들의 영적 방패였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '메트로폴리탄 미술관 소장품 등 소유자 이름 자리가 비워진 채 거래되었던 기성품 스카라베(예: 26.7.730)까지 다수 남아 고고학계에서 주목받으며, 영화 《미이라(1999)》의 식인 스카라베 군집 모티프와는 별개로 오컬트·미스터리 작품에서 ‘침묵과 양심을 강제로 봉인하는 영생 유물’로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Papyrus of Ani', url: 'https://en.wikisource.org/wiki/The_Papyrus_of_Ani' },
+        { label: 'Wikipedia — Heart scarab', url: 'https://en.wikipedia.org/wiki/Heart_scarab' },
+        { label: 'Wikimedia Commons — 메트로폴리탄 미술관 심장 스카라베(26.7.730)', url: 'https://commons.wikimedia.org/wiki/File:Heart_Scarab_MET_26.7.730_EGDP012364.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'smoking-mirror',
+    no: 110,
+    nameKo: '연기의 거울',
+    nameEn: 'SMOKING MIRROR',
+    nameOrig: 'Tezcatlipōca (Smoking Mirror)',
+    region: 'americas-other',
+    regionLabel: 'MESOAMERICA',
+    caseType: 'artifact',
+    tags: ['아메리카', '유물', '신격', '금기'],
+    summary: '매끄럽게 간 검은 흑요석 원반 표면에 인간의 얼굴 대신 세상의 죄악과 다가올 왕조의 파멸을 검은 연기와 함께 비춰 보인다는 아즈텍 신 테스카틀리포카의 점복 거울.',
+    culture: ['아즈텍·톨텍 점복 사제 의례 및 테스카틀리포카(‘연기 나는 거울’) 신앙'],
+    origin: {
+      firstRecorded: '《코덱스 보르기아》 제17엽·《플로렌스 코덱스》 및 스페인 연대기(디에고 두란 기록, 16세기)',
+      culture: '메소아메리카 흑요석·황철석 거울을 통한 지하계 교신·미래 투시 의례',
+      spread: '멕시코 중앙 고원 및 16세기 유럽 오컬트(존 디 John Dee의 아즈텍 흑요석 점술 거울 소장)로 전승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'quetzalcoatl', type: 'influenced_by', confidence: 'confirmed', note: '톨텍·아즈텍 전승에서 테스카틀리포카가 연기의 거울로 케찰코아틀의 추한 늙은 모습을 비춰 타락·추방시킨 직접적 숙적 매개물' },
+      { targetId: 'cipactli', type: 'influenced_by', confidence: 'confirmed', note: '태초 괴수 시파크틀리와의 창세 전투에서 잘린 테스카틀리포카의 오른발 자리에 연기의 거울이 대체 장착되었다는 동일 창세 계보' }
+    ],
+    relatedIds: ['quetzalcoatl', 'cipactli'],
+    ready: true,
+    red: {
+      image: 'media/red/smoking-mirror.webp',
+      epigraph: '검게 갈아 닦은 화산 유리 거울 속엔 들여다본 자의 얼굴이 아니라 이미 멸망한 앞날의 재와 연기가 먼저 비쳤다.',
+      paragraphs: [
+        '고고학 유물 촬영실 삼각대 위의 미러리스 카메라가 지름 20센티미터 남짓한 칠흑색 원반형 흑요석 거울 정면을 비췄다. 셔터를 누르자 거울 표면에는 맞은편 삼각대나 촬영자의 모습 대신 정체 모를 짙은 검은 연기가 피어오르며 불타는 계단식 석조 건물의 잔상만 거울 안쪽에 갇힌 듯 선명하게 찍혀 나왔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/smoking-mirror.webp',
+      caption: '전식민기 《코덱스 보르기아》에 묘사된 검은 테스카틀리포카: 잘린 오른발과 관자놀이 대신 연기 피어오르는 흑요석 거울이 결합되어 있다 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '연기의 거울(Smoking Mirror, 나후아틀어 테스카틀리포카)은 멕시코 중앙 고원의 흑요석(화산 유리)을 거울처럼 거울면이 나오게 갈아 닦아 만든 아즈텍 신성 점복 유물이다. 밤과 운명, 전쟁, 그리고 숨겨진 죄악을 꿰뚫어 보는 최고신 중 한 명인 테스카틀리포카(‘연기 나는 거울’이란 뜻 그 자체)의 본체이자 권능의 도구로, 사제와 왕들이 지하세계와 교신하고 미래의 흉조를 들여다보는 데 사용했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아즈텍 화가들은 테스카틀리포카의 관자놀이와, 창세 괴수 시파크틀리에게 물어뜯긴 오른발을 대신하는 발목 끝에 검은 연기와 물 문양이 감도는 원형 거울을 반드시 그려 넣었다. 아즈텍의 왕들은 양면 흑요석 거울을 지니고 다니며 한쪽 면으로 백성의 은밀한 속내를 살피고 신들의 뜻을 점쳤다고 스페인 연대기자 디에고 두란이 기록했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '톨텍 전설에서 테스카틀리포카는 평화롭던 툴라의 지도자 케찰코아틀을 몰락시키기 위해 손바닥만 한 ‘연기의 거울’을 들고 늙은 의사로 변장해 접근했다. 케찰코아틀이 거울을 들여다보자 그 안에는 자신의 주름지고 부은 끔찍한 늙은 얼굴이 비쳤고, 절망에 빠진 케찰코아틀이 술에 취해 금기를 어기고 결국 동쪽 바다로 추방당했다는 이야기가 전한다. 놀랍게도 실제로 멕시코에서 반출된 아즈텍 흑요석 원반 거울 한 점이 16세기 엘리자베스 1세 여왕의 궁정 마법사 존 디(John Dee) 손에 들어가 천사 소환 점술용 거울(‘Show-stone’)로 쓰이다 현재 대영박물관에 소장되어 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '대영박물관에 실존하는 ‘존 디의 아즈텍 흑요석 거울’ 사연이 얽히면서 오컬트 역사 다큐멘터리와 판타지 소설에서 가장 인기 있는 실존 마법 유물 중 하나가 됐으며, 게임 《사이버펑크 2077》·《페이트/그랜드 오더》 등에서도 미래와 파국을 비추는 검은 점술 거울 모티프로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mirrors in Mesoamerican culture', url: 'https://en.wikipedia.org/wiki/Mirrors_in_Mesoamerican_culture' },
+        { label: 'Wikipedia — Tezcatlipoca', url: 'https://en.wikipedia.org/wiki/Tezcatlipoca' },
+        { label: 'Wikimedia Commons — 《코덱스 보르기아》 검은 테스카틀리포카', url: 'https://commons.wikimedia.org/wiki/File:Black_Tezcatlipoca.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tablets-of-destiny',
+    no: 111,
+    nameKo: '운명의 서판',
+    nameEn: 'TABLETS OF DESTINY',
+    nameOrig: 'Ṭuppi Šīmāti',
+    region: 'middle-east',
+    regionLabel: 'MESOPOTAMIA',
+    caseType: 'artifact',
+    tags: ['중동', '유물', '신격', '금기'],
+    summary: '가슴에 품은 자에게 우주 질서와 모든 신들을 호령하는 절대 명령권을 부여해, 한 번 빼앗길 때마다 천지가 뒤집히는 내전이 벌어졌다는 메소포타미아의 점토 성판.',
+    culture: ['고대 수메르·바빌로니아·아시리아 《에누마 엘리시》 및 《안주 서사시》'],
+    origin: {
+      firstRecorded: '《안주 서사시》(기원전 2천년기) 및 바빌로니아 창세 서사시 《에누마 엘리시》 제1·4서판(대영박물관 K.3473 등)',
+      culture: '계약·왕령을 점토판과 원통 인장(ME)에 날인해 법적 효력을 부여하던 메소포타미아 문명관의 우주화',
+      spread: '수메르·아카드·신바빌로니아·아시리아 니네베 왕실 도서관 문헌군 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'tiamat', type: 'influenced_by', confidence: 'confirmed', note: '《에누마 엘리시》에서 원초 여신 티아마트가 사령관 킹구의 가슴에 ‘운명의 서판’을 직접 달아 주며 젊은 신들에 맞서 최고 통수권을 부여함' },
+      { targetId: 'anzu', type: 'influenced_by', confidence: 'confirmed', note: '《안주 서사시》에서 괴조 안주가 엔릴 신에게서 운명의 서판을 훔쳐 달아나 우주의 법도와 질서가 마비되는 직접 계기를 이룸' }
+    ],
+    relatedIds: ['tiamat', 'anzu'],
+    ready: true,
+    red: {
+      image: 'media/red/tablets-of-destiny.webp',
+      epigraph: '쐐기문자가 깊게 패인 점토판이 가슴에 닿은 자는 입을 여는 것만으로 별의 궤도와 신들의 숨결마저 고쳐 썼다.',
+      paragraphs: [
+        '고대 유물 연구실의 3D 반사변환(RTI) 광학 스캐너가 깨진 점토판 파편 위의 쐐기문자 요철을 비추는 동안, 점토 금 간 틈새에서 검붉은 봉인 밀랍 같은 점성 결정이 미세하게 번져 올랐다. 파편 해독 문자열이 스캔 파일 헤더에 저장되자 연구실 전체 단말기의 명령 줄이 알 수 없는 아카드어 음가 문자열로 덮어써지며 일제히 잠겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/tablets-of-destiny.webp',
+      caption: '마르두크와 티아마트의 대결 및 운명의 서판 회수가 기록된 아시리아 니네베 출토 《에누마 엘리시》 제4서판(대영박물관 K.3473, CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '운명의 서판(Tablet of Destinies, 아카드어 투피 시마티 Ṭuppi Šīmāti)은 고대 메소포타미아 신화에서 신들의 왕 엔릴이 소장하던 신성한 쐐기문자 점토판이자 원통 인장의 권능을 지닌 우주 최강의 유물이다. 이 서판을 가슴에 두른 자는 신과 인간의 운명을 기록하고 계절과 천체의 법도(‘메 ME’)를 다시 써 내려갈 수 있는 절대 지배권을 손에 넣었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '왕의 칙령이나 법적 재산 계약을 진흙 점토판에 적고 원통 인장을 굴려 도장을 찍는 순간 절대 권위를 갖는 메소포타미아 행정 문명에서 유래했다. 우주 또한 신들의 왕이 관리하는 거대한 관청 문서와 같다는 발상에서 탄생했으며, 흔히 ‘서판(단수 또는 복수)’이라 불려 창세와 권력 교체 서사마다 결정적 핵심 매개체로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '운명의 서판은 두 차례 신계를 뒤흔든 대사건의 발단이 됐다. 《에누마 엘리시》에서는 티아마트가 괴수 군단을 일으키며 새 지휘관 킹구의 가슴에 서판을 달아 주자 모든 젊은 신들이 공포에 떨었고, 마르두크가 티아마트를 쓰러뜨린 뒤 킹구에게서 서판을 떼어 자신의 가슴에 봉인함으로써 신들의 왕좌에 올랐다. 또한 《안주 서사시》에서는 문지기 괴조 안주가 엔릴의 빈틈을 노려 서판을 훔쳐 달아나자 날아오는 니누르타의 화살마저 서판의 명령 한마디에 깃털로 흩어져 무력화되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘누구든 손에 쥐면 세계 법칙을 고쳐 쓸 수 있는 원초의 신서(神書)’라는 설정이 현대 판타지와 게임에서 널리 재해석된다. 《페이트(Fate)》 시리즈와 《다크사이더스》·《에이지 오브 미쏠로지》 관련 매체, 성서고고학 모티프 픽션 등에서 세계 운명을 다시 쓰는 절대 아티팩트로 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tablet of Destinies', url: 'https://en.wikipedia.org/wiki/Tablet_of_Destinies' },
+        { label: 'Wikipedia — Enūma Eliš', url: 'https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1' },
+        { label: 'Wikimedia Commons — 대영박물관 《에누마 엘리시》 K.3473 서판', url: 'https://commons.wikimedia.org/wiki/File:Enuma_Elish_K.3473.jpg' }
       ]
     }
   }
