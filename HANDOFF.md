@@ -91,13 +91,13 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
     - `spread`: 전승이 확산된 지역
     - `certainty`: **항목 자체의 기원 고증에 대한 확실성** (`CERTAINTY_LEVELS`: `confirmed` 근거 명확 · `probable` 유력 추정 · `uncertain` 다설/불확실 · `unknown` 기원 미상)
   - `relations`: `[{ targetId, type, confidence, note }]` (`relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지)
-    - **50편 기준 강화 규칙 (`test.mjs` 자동 검증)**: 전 항목 **2~4개** 연결, 중복·자기참조 금지, **`note` 15자 이상 구체 근거 기재**, **100% 양방향 대칭**(`A→B` 시 `B→A` 필수 및 동일 `confidence`·유효 역관계 일치), `similar_to` 비율 `55%` 미만·`uncertain` 비율 `20%` 미만 유지
+    - **50편 기준 강화 규칙 (`test.mjs` 자동 검증)**: 항목당 **최대 4개**(`0~4개`, 독립 전승은 억지로 채우지 않고 `[]` 허용), 중복·자기참조 금지, **`note` 15자 이상 구체 근거 기재**, **100% 양방향 대칭**(`A→B` 시 `B→A` 필수 및 동일 `confidence`·유효 역관계 일치), `similar_to` 비율 `30%` 미만·`uncertain` 비율 `10%` 미만 유지
     - `RELATION_TYPES` (6종):
       - `origin`: **현재 항목(`entry`)이 대상(`targetId`)의 기원·선행 원형(`A is origin of B`, `origin_of` 방향)**임 (역관계: `derived_from` 또는 `influenced_by`)
       - `derived_from`: 현재 항목이 대상(`targetId`)에서 직접 파생됨 (역관계: `origin`)
       - `influenced_by`: 동일 문헌·문화권 내 직접 상호 작용 또는 대상(`targetId`)의 문화적·문헌적 영향을 받음 (역관계: `origin` 또는 `influenced_by`)
       - `variant_of`: 동일 존재의 지역적 변형 (양방향 대칭)
-      - `similar_to`: 직접 계보·동일 문헌권 공유 없이 독립적으로 나타나는 타 문화권 비교 모티프에 한정 (양방향 대칭)
+      - `similar_to`: 단순 크기·서식지(바다/숲)·유형(유물/언데드) 등 단일 속성 공통점은 금지하며, **행동 규칙·파훼법·금기 메커니즘까지 2가지 이상 구조가 정밀하게 겹치는 비교신화학 대응**에만 한정 (양방향 대칭)
       - `syncretized_with`: 서로 다른 전승이 역사적으로 결합·융합된 경우 (양방향 대칭)
     - `confidence`: **두 항목 간 연결 관계 자체의 근거 신뢰도**(항목 기원 고증인 `origin.certainty`와 대상이 구분되며, 코드상 4단계 상수 `CERTAINTY_LEVELS`를 공용함)
 

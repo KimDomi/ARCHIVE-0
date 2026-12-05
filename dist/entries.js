@@ -60,10 +60,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'pandoras-box', type: 'origin', confidence: 'confirmed', note: '인류를 시험하기 위해 봉인 용기를 내려보낸 주체로 동일 서사의 원천을 이룸' },
-      { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 올림포스 신화 계보 및 아이기스 상징을 공유함' },
-      { targetId: 'thunderbird', type: 'similar_to', confidence: 'probable', note: '하늘과 번개를 무기로 삼아 천공 질서를 주재하는 독립적 뇌신·맹금 모티프' }
+      { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 올림포스 신화 계보 및 아이기스 방패 상징을 공유함' }
     ],
-    relatedIds: ['pandoras-box', 'medusa', 'thunderbird'],
+    relatedIds: ['pandoras-box', 'medusa'],
     ready: true,
     red: {
       image: 'media/red/zeus.webp',
@@ -127,11 +126,8 @@ export const ENTRIES = [
       spread: '한반도 전역 및 동아시아',
       certainty: 'probable'
     },
-    relations: [
-      { targetId: 'taotie', type: 'influenced_by', confidence: 'probable', note: '고대 중국 《산해경》 계열 이물(異物) 문헌권을 공유하며 동아시아 괴수 계보로 이어짐' },
-      { targetId: 'kelpie', type: 'similar_to', confidence: 'probable', note: '매혹적 형상으로 둔갑해 길손을 유인·파멸시키는 변신 포식 괴이 모티프' }
-    ],
-    relatedIds: ['taotie', 'kelpie'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/gumiho.webp',
@@ -196,11 +192,8 @@ export const ENTRIES = [
       spread: '한반도 전역',
       certainty: 'probable'
     },
-    relations: [
-      { targetId: 'wendigo', type: 'similar_to', confidence: 'probable', note: '관찰자의 공포나 굶주림에 비례해 몸집이 비정상적으로 팽창하는 괴이 모티프' },
-      { targetId: 'leshy', type: 'similar_to', confidence: 'probable', note: '어둠과 숲 속에서 키와 척도를 자유자재로 늘이며 인간을 홀리는 변신 괴이' }
-    ],
-    relatedIds: ['wendigo', 'leshy'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/eoduksini.webp',
@@ -265,10 +258,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 야마타노오로치에서 꺼내 아마테라스에게 헌상한 삼종신기 신검의 원천 신격' },
-      { targetId: 'ra', type: 'similar_to', confidence: 'probable', note: '태양과 광명을 주재하며 빛의 소실·회복 순환을 관장하는 최고 주신격 모티프' }
+      { targetId: 'kusanagi', type: 'origin', confidence: 'confirmed', note: '스사노오가 야마타노오로치에서 꺼내 아마테라스에게 헌상한 삼종신기 신검의 원천 신격' }
     ],
-    relatedIds: ['kusanagi', 'ra'],
+    relatedIds: ['kusanagi'],
     ready: true,
     red: {
       image: 'media/red/amaterasu.webp',
@@ -332,13 +324,8 @@ export const ENTRIES = [
       spread: '오대호·캐나다 북부 삼림 및 현대 북미 괴담',
       certainty: 'confirmed'
     },
-    relations: [
-      { targetId: 'thunderbird', type: 'influenced_by', confidence: 'probable', note: '북미 원주민 신화권 내에서 하늘의 수호 권능과 겨울 기아 재앙의 대립 축을 이룸' },
-      { targetId: 'fafnir', type: 'similar_to', confidence: 'probable', note: '탐욕과 금기 위반으로 인간이 비인간적 포식 괴물로 변이하는 타락 서사' },
-      { targetId: 'eoduksini', type: 'similar_to', confidence: 'probable', note: '공포와 굶주림에 비례해 물리적 신장이 끝없이 커지는 괴이 모티프' },
-      { targetId: 'baba-yaga', type: 'similar_to', confidence: 'probable', note: '깊은 겨울 숲의 고립과 식인 금기를 체현하는 설화적 공포 모티프' }
-    ],
-    relatedIds: ['thunderbird', 'fafnir', 'eoduksini', 'baba-yaga'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/wendigo.webp',
@@ -404,11 +391,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'lamashtu', type: 'influenced_by', confidence: 'confirmed', note: '신아시리아·바빌로니아 청동 호부에서 라마슈투를 쫓기 위해 맞세워 불러내던 직접 대립 쌍' },
-      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자·전갈·맹금 등 이종 신체를 결합한 고대 근동-페르시아권 복합 괴수 도상 공유' },
-      { targetId: 'tower-of-babel', type: 'influenced_by', confidence: 'probable', note: '고대 바빌론·아시리아 등 동일 메소포타미아 도시·신전 문화권 배경을 공유함' }
+      { targetId: 'lamashtu', type: 'influenced_by', confidence: 'confirmed', note: '신아시리아·바빌로니아 청동 호부에서 라마슈투를 쫓기 위해 맞세워 불러내던 직접 대립 쌍' }
     ],
-    relatedIds: ['lamashtu', 'manticore', 'tower-of-babel'],
+    relatedIds: ['lamashtu'],
     ready: true,
     red: {
       image: 'media/red/pazuzu.webp',
@@ -473,10 +458,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》 문헌군 기반의 동일 북유럽 신화 우주관을 공유함' },
-      { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '동일 북유럽 에다·사가 전승권에 수록된 대표적 종말·파멸의 괴수 계보' },
-      { targetId: 'wendigo', type: 'similar_to', confidence: 'probable', note: '황금과 식욕 등 금기 위반으로 인간이 괴물로 변이·타락하는 서사' }
+      { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '동일 북유럽 에다·사가 전승권에 수록된 대표적 종말·파멸의 괴수 계보' }
     ],
-    relatedIds: ['ymir', 'fenrir', 'wendigo'],
+    relatedIds: ['ymir', 'fenrir'],
     ready: true,
     red: {
       image: 'media/red/fafnir.webp',
@@ -540,7 +524,7 @@ export const ENTRIES = [
       certainty: 'probable'
     },
     relations: [
-      { targetId: 'fafnir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》 문헌군 내 북유럽 신화 체계와 거인·괴수 전승 공유' },
+      { targetId: 'fafnir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》 문헌군 내 북유럽 신화 체계와 거인·괴수 전승을 공유함' },
       { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 문헌군 속 서리 거인 혈통과 라그나로크 종말 계보를 함께 이룸' },
       { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 우주론에서 세계 규모의 신체와 우주적 해체를 공유하는 원초적 계보' }
     ],
@@ -609,12 +593,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'basilisk', type: 'influenced_by', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 유럽 베스티아리 동일 문헌 계보를 공유함' },
       { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' },
-      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'probable', note: '사자·전갈·독침 등 이종 맹수 신체를 결합한 고대 근동-페르시아 괴수 도상 공유' },
-      { targetId: 'lamashtu', type: 'influenced_by', confidence: 'probable', note: '사자 머리와 여러 짐승의 신체 부위를 결합한 고대 근동 괴물 도상 전통 공유' }
+      { targetId: 'basilisk', type: 'influenced_by', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 유럽 베스티아리 동일 문헌 계보를 공유함' }
     ],
-    relatedIds: ['basilisk', 'sphinx', 'pazuzu', 'lamashtu'],
+    relatedIds: ['sphinx', 'basilisk'],
     ready: true,
     red: {
       image: 'media/red/manticore.webp',
@@ -678,13 +660,8 @@ export const ENTRIES = [
       spread: '태평양 북서부 연안·대평원·오대호',
       certainty: 'confirmed'
     },
-    relations: [
-      { targetId: 'wendigo', type: 'influenced_by', confidence: 'probable', note: '북미 원주민 신화권 내 하늘 수호와 지상 재앙의 대립 맥락을 공유함' },
-      { targetId: 'garuda', type: 'similar_to', confidence: 'probable', note: '폭풍과 하늘의 권능을 띠며 수생 뱀·괴수와 맞서는 거대 천공 맹금 모티프' },
-      { targetId: 'roc', type: 'similar_to', confidence: 'probable', note: '날갯짓으로 하늘을 뒤덮고 폭풍·우레를 동반하는 초대형 조류 전승' },
-      { targetId: 'zeus', type: 'similar_to', confidence: 'probable', note: '천둥과 번개를 다스려 하늘의 질서를 수호하는 초자연적 권능 모티프' }
-    ],
-    relatedIds: ['wendigo', 'garuda', 'roc', 'zeus'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/thunderbird.webp',
@@ -747,13 +724,8 @@ export const ENTRIES = [
       spread: '북대서양 및 근현대 서구 해양 문학',
       certainty: 'confirmed'
     },
-    relations: [
-      { targetId: 'flying-dutchman', type: 'influenced_by', confidence: 'probable', note: '17~18세기 근세 서구 원양 항해 민속에서 난파와 흉조의 전조로 함께 전승됨' },
-      { targetId: 'leviathan', type: 'similar_to', confidence: 'probable', note: '심해에서 솟구쳐 바다를 뒤흔들며 선박을 집어삼키는 초대형 해양 괴수' },
-      { targetId: 'siren', type: 'similar_to', confidence: 'probable', note: '항로와 암초에서 선원과 선박을 깊은 바다로 끌어들이는 해양 조난 전승' },
-      { targetId: 'roc', type: 'similar_to', confidence: 'probable', note: '중세·근세 항해기에서 압도적 몸집으로 선박을 위협하는 대양 괴수 모티프' }
-    ],
-    relatedIds: ['flying-dutchman', 'leviathan', 'siren', 'roc'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/kraken.webp',
@@ -817,12 +789,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함' },
-      { targetId: 'excalibur', type: 'influenced_by', confidence: 'probable', note: '도서 켈트(아일랜드·웨일스·브리튼) 문화권의 물의 정령·운명 예고 전승 공유' },
-      { targetId: 'siren', type: 'similar_to', confidence: 'probable', note: '거부할 수 없는 초자연적 울음·노랫소리로 죽음과 얽히는 여성 영물 모티프' },
-      { targetId: 'bloody-mary', type: 'similar_to', confidence: 'probable', note: '창백한 여성 원령의 현현과 불길한 죽음 전조가 결합된 서구 영적 괴담' }
+      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함' }
     ],
-    relatedIds: ['kelpie', 'excalibur', 'siren', 'bloody-mary'],
+    relatedIds: ['kelpie'],
     ready: true,
     red: {
       image: 'media/red/banshee.webp',
@@ -886,10 +855,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'gashadokuro', type: 'similar_to', confidence: 'probable', note: '매장되지 못한 망자의 시신·백골과 원념을 다룬 동아시아 언데드 괴담' },
-      { targetId: 'vetala', type: 'similar_to', confidence: 'probable', note: '부패 없는 시신에 외부 영혼·기운이 깃들어 밤중에 활동하는 아시아 시귀(屍鬼) 모티프' }
+      { targetId: 'vetala', type: 'similar_to', confidence: 'probable', note: '부패 없는 생시(生屍) 자체에 외부 영혼·기운이 깃들어 밤에 활동하고 주술로 다스려지는 시귀 구조' }
     ],
-    relatedIds: ['gashadokuro', 'vetala'],
+    relatedIds: ['vetala'],
     ready: true,
     red: {
       image: 'media/red/jiangshi.webp',
@@ -952,11 +920,8 @@ export const ENTRIES = [
       spread: '영국·북미 및 전 세계 현대 괴담',
       certainty: 'probable'
     },
-    relations: [
-      { targetId: 'banshee', type: 'similar_to', confidence: 'probable', note: '죽음과 재앙의 전조로 나타나는 창백한 여성 원령 현현 모티프' },
-      { targetId: 'medusa', type: 'similar_to', confidence: 'probable', note: '거울 반사면과 응시 금기를 매개로 치명적 파멸을 부르는 구조 유사' }
-    ],
-    relatedIds: ['banshee', 'medusa'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/bloody-mary.webp',
@@ -1021,10 +986,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'zeus', type: 'derived_from', confidence: 'confirmed', note: '제우스가 인류를 시험하기 위해 내려보낸 봉인 용기라는 직접 서사에서 파생됨' },
-      { targetId: 'wings-of-icarus', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화 문헌군 내 금기와 경계 침범의 비극 서사를 공유함' },
-      { targetId: 'philosophers-stone', type: 'similar_to', confidence: 'probable', note: '다루거나 열면 세상의 질서와 금기를 뒤흔드는 전설적 유물·장치 모티프' }
+      { targetId: 'wings-of-icarus', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화 문헌군 내 금기와 경계 침범의 비극 서사를 공유함' }
     ],
-    relatedIds: ['zeus', 'wings-of-icarus', 'philosophers-stone'],
+    relatedIds: ['zeus', 'wings-of-icarus'],
     ready: true,
     red: {
       image: 'media/red/pandoras-box.webp',
@@ -1088,11 +1052,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 해골 귀괴 전승 공유' },
-      { targetId: 'jiangshi', type: 'similar_to', confidence: 'probable', note: '미매장 망자의 시신과 원념을 다룬 동아시아 언데드 괴담' },
-      { targetId: 'xingtian', type: 'similar_to', confidence: 'uncertain', note: '전장에서 잘리고 흩어진 신체·백골이 원념을 품고 멈추지 않는 동아시아 거인 전승' }
+      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 해골 귀괴 전승을 공유함' }
     ],
-    relatedIds: ['hyakki-yagyo', 'jiangshi', 'xingtian'],
+    relatedIds: ['hyakki-yagyo'],
     ready: true,
     red: {
       image: 'media/red/gashadokuro.webp',
@@ -1156,10 +1118,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'kraken', type: 'influenced_by', confidence: 'probable', note: '근세 서구 대항해시대 선원 민속에서 바다의 흉조와 난파 전조로 짝을 이룸' },
-      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'probable', note: '폭풍 속에 나타나 멈추지 않고 방황하며 재앙을 예고하는 유령 행렬·유령선 모티프' }
+      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'probable', note: '폭풍 속에 나타나 멈추지 않고 영원히 방랑하며 재앙을 예고하는 저주받은 망령 행렬·유령선 모티프' }
     ],
-    relatedIds: ['kraken', 'wild-hunt'],
+    relatedIds: ['wild-hunt'],
     ready: true,
     red: {
       image: 'media/red/flying-dutchman.webp',
@@ -1223,12 +1184,9 @@ export const ENTRIES = [
       certainty: 'probable'
     },
     relations: [
-      { targetId: 'banshee', type: 'influenced_by', confidence: 'confirmed', note: '스코틀랜드·아일랜드 게일 민속권의 냇가·익사·죽음 예고 전승을 공유함' },
-      { targetId: 'kappa', type: 'similar_to', confidence: 'probable', note: '물가에 접근한 사람과 가축을 물속으로 끌어들이는 수변 익사 금기 괴이' },
-      { targetId: 'ahuizotl', type: 'similar_to', confidence: 'probable', note: '호수와 강가에서 희생자를 붙잡아 익사시키는 수생 포식 전승' },
-      { targetId: 'gumiho', type: 'similar_to', confidence: 'probable', note: '매혹적인 형상으로 둔갑해 상대를 유인·포식하는 변신 요괴 모티프' }
+      { targetId: 'banshee', type: 'influenced_by', confidence: 'confirmed', note: '스코틀랜드·아일랜드 게일 민속권의 냇가·익사·죽음 예고 전승을 공유함' }
     ],
-    relatedIds: ['banshee', 'kappa', 'ahuizotl', 'gumiho'],
+    relatedIds: ['banshee'],
     ready: true,
     red: {
       image: 'media/red/kelpie.webp',
@@ -1294,10 +1252,9 @@ export const ENTRIES = [
     relations: [
       { targetId: 'zeus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등 동일 그리스 올림포스 신화 및 아이기스 방패 계보를 공유함' },
       { targetId: 'sphinx', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 신화의 대표적 여성형·재앙 괴수 계보' },
-      { targetId: 'basilisk', type: 'similar_to', confidence: 'probable', note: '직시 시선의 치명성과 거울 반사 약점을 공유하는 시선 공포 모티프' },
-      { targetId: 'bloody-mary', type: 'similar_to', confidence: 'probable', note: '거울 반사면과 응시 금기가 파멸로 이어지는 구조 유사' }
+      { targetId: 'basilisk', type: 'similar_to', confidence: 'probable', note: '직시 시선으로 대상을 즉사·석화시키고 거울 반사면으로 역제압되는 치명적 시선·파훼 구조' }
     ],
-    relatedIds: ['zeus', 'sphinx', 'basilisk', 'bloody-mary'],
+    relatedIds: ['zeus', 'sphinx', 'basilisk'],
     ready: true,
     red: {
       image: 'media/red/medusa.webp',
@@ -1362,7 +1319,7 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'manticore', type: 'influenced_by', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 동물우화집 동일 문헌 계보를 함께 거침' },
-      { targetId: 'medusa', type: 'similar_to', confidence: 'probable', note: '직시만으로 치명적이며 거울 반사로 대처하는 시선 공포 모티프' }
+      { targetId: 'medusa', type: 'similar_to', confidence: 'probable', note: '직시 시선으로 생명을 끊고 거울 반사로 역이용되는 치명적 시선·파훼 구조' }
     ],
     relatedIds: ['manticore', 'medusa'],
     ready: true,
@@ -1429,11 +1386,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'ouroboros', type: 'influenced_by', confidence: 'confirmed', note: '헬레니즘·유럽 연금술 문헌에서 물질의 순환과 대업(Magnum Opus)을 뜻하는 핵심 도상으로 결합' },
-      { targetId: 'golem', type: 'influenced_by', confidence: 'probable', note: '중세~르네상스 프라하 유대 카발라의 생명 창조 비의와 유럽 연금술 사상이 교차함' },
-      { targetId: 'pandoras-box', type: 'similar_to', confidence: 'probable', note: '금단의 지식과 인간의 욕망·금기가 맞닿아 있는 전설적 유물 모티프' },
-      { targetId: 'excalibur', type: 'similar_to', confidence: 'uncertain', note: '중세 유럽 서사에서 자격 갖춘 자에게만 허락되는 전설적 유물 모티프' }
+      { targetId: 'golem', type: 'influenced_by', confidence: 'probable', note: '르네상스 프라하 등에서 유대 카발라의 질료 변성 비의와 유럽 연금술 사상이 교차함' }
     ],
-    relatedIds: ['ouroboros', 'golem', 'pandoras-box', 'excalibur'],
+    relatedIds: ['ouroboros', 'golem'],
     ready: true,
     red: {
       image: 'media/red/philosophers-stone.webp',
@@ -1497,12 +1452,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'tower-of-babel', type: 'influenced_by', confidence: 'confirmed', note: '동일 구약성경 문헌군에서 인간의 한계와 신적 권위를 대조하는 대표 전승' },
-      { targetId: 'kraken', type: 'similar_to', confidence: 'probable', note: '심해에서 솟아올라 바다를 뒤흔드는 초대형 해양 괴수 모티프' },
-      { targetId: 'apep', type: 'similar_to', confidence: 'probable', note: '고대 근동·이집트 신화권에서 심연과 혼돈을 체현하며 질서에 맞서는 거대 뱀/용 괴수' },
-      { targetId: 'jormungandr', type: 'similar_to', confidence: 'probable', note: '깊은 바다를 감싸며 종말과 심판의 때를 기다리는 우주적 해양 거수' }
+      { targetId: 'apep', type: 'similar_to', confidence: 'probable', note: '고대 근동·이집트 신화권에서 심연과 혼돈을 체현해 창조·태양 질서와 대결하는 거대 뱀·용 괴수' }
     ],
-    relatedIds: ['tower-of-babel', 'kraken', 'apep', 'jormungandr'],
+    relatedIds: ['apep'],
     ready: true,
     red: {
       image: 'media/red/leviathan.webp',
@@ -1566,11 +1518,11 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
       { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 지하세계 신화권을 함께 이룸' },
+      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
       { targetId: 'sphinx', type: 'origin', confidence: 'probable', note: '고대 이집트 무덤·신전 수호 신수 전통이 지중해 교류를 통해 그리스 스핑크스 도상에 선행 영향을 줌' }
     ],
-    relatedIds: ['ammit', 'ra', 'sphinx'],
+    relatedIds: ['ra', 'ammit', 'sphinx'],
     ready: true,
     red: {
       image: 'media/red/anubis.webp',
@@ -1634,12 +1586,12 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'philosophers-stone', type: 'origin', confidence: 'confirmed', note: '헬레니즘 연금술 도상에서 출발해 서양 연금술의 현자의 돌·대업 핵심 상징으로 계승됨' },
       { targetId: 'ra', type: 'influenced_by', confidence: 'probable', note: '투탕카멘 황금 사당 등 고대 이집트 태양신·내세 뱀 도상에서 선행 원형이 확인됨' },
       { targetId: 'apep', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 지하세계 문헌 속 경계와 혼돈의 거대 뱀 도상권의 문화적 영향을 받음' },
-      { targetId: 'jormungandr', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 세계를 한 바퀴 두르는 우주 뱀(World Serpent) 모티프' }
+      { targetId: 'philosophers-stone', type: 'origin', confidence: 'confirmed', note: '헬레니즘 연금술 도상에서 출발해 서양 연금술의 현자의 돌·대업 핵심 상징으로 계승됨' },
+      { targetId: 'jormungandr', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 우주 뱀(World Serpent) 구조' }
     ],
-    relatedIds: ['philosophers-stone', 'ra', 'apep', 'jormungandr'],
+    relatedIds: ['ra', 'apep', 'philosophers-stone', 'jormungandr'],
     ready: true,
     red: {
       image: 'media/red/ouroboros.webp',
@@ -1703,10 +1655,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'leshy', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 입문 시련을 체현하는 존재' },
-      { targetId: 'wendigo', type: 'similar_to', confidence: 'probable', note: '깊은 겨울 숲의 고립과 식인 금기를 다루는 설화적 공포 모티프' }
+      { targetId: 'leshy', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 입문 시련을 체현하는 존재' }
     ],
-    relatedIds: ['leshy', 'wendigo'],
+    relatedIds: ['leshy'],
     ready: true,
     red: {
       image: 'media/red/baba-yaga.webp',
@@ -1771,10 +1722,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'garuda', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》 등 힌두·베다 신화에서 비나타의 속박과 암리타를 두고 대립하는 숙적 쌍' },
-      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》 등 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' },
-      { targetId: 'kappa', type: 'similar_to', confidence: 'uncertain', note: '강과 호수의 물줄기를 다스리며 물가 금기와 얽히는 아시아 수생 영물' }
+      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》 등 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' }
     ],
-    relatedIds: ['garuda', 'vetala', 'kappa'],
+    relatedIds: ['garuda', 'vetala'],
     ready: true,
     red: {
       image: 'media/red/naga.webp',
@@ -1839,11 +1789,11 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'anubis', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 무덤·신전 수호상 전통이 지중해 교류를 거쳐 그리스 스핑크스 형성에 선행 영향을 줌' },
-      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' },
       { targetId: 'medusa', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 동일 고대 그리스 신화의 대표적 재앙 괴수 계보를 공유함' },
-      { targetId: 'siren', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 짐승·새의 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통 공유' }
+      { targetId: 'siren', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 짐승·새의 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' },
+      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' }
     ],
-    relatedIds: ['anubis', 'manticore', 'medusa', 'siren'],
+    relatedIds: ['anubis', 'medusa', 'siren', 'manticore'],
     ready: true,
     red: {
       image: 'media/red/sphinx.webp',
@@ -1908,11 +1858,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'probable', note: '에도 시대 도리야마 세키엔 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함' },
-      { targetId: 'kelpie', type: 'similar_to', confidence: 'probable', note: '물가에 선 사람과 가축을 물속으로 끌어들이는 수변 익사 금기 괴이' },
-      { targetId: 'ahuizotl', type: 'similar_to', confidence: 'probable', note: '물속으로 희생자를 끌어당겨 신체 부위나 간을 노리는 수생 포식 전승' },
-      { targetId: 'naga', type: 'similar_to', confidence: 'uncertain', note: '하천과 물을 관장하며 물가 경계 민속과 연결된 아시아 수생 존재' }
+      { targetId: 'ahuizotl', type: 'similar_to', confidence: 'probable', note: '물가에서 희생자를 물속으로 끌어들이고 익사자의 특정 신체 부위(시리코다마·눈·손톱)를 취하는 수변 금기 포식 구조' }
     ],
-    relatedIds: ['hyakki-yagyo', 'kelpie', 'ahuizotl', 'naga'],
+    relatedIds: ['hyakki-yagyo', 'ahuizotl'],
     ready: true,
     red: {
       image: 'media/red/kappa.webp',
@@ -1975,11 +1923,8 @@ export const ENTRIES = [
       spread: '한반도 및 동아시아',
       certainty: 'confirmed'
     },
-    relations: [
-      { targetId: 'taotie', type: 'influenced_by', confidence: 'probable', note: '고대 중국 청동기·신수 도상 계보(도철·해치)와 이어져 조선 궁궐 수호 신수로 정착함' },
-      { targetId: 'ammit', type: 'similar_to', confidence: 'uncertain', note: '선악을 가려 불의한 존재를 처단하거나 삼키는 신화적 심판 수호수 모티프' }
-    ],
-    relatedIds: ['taotie', 'ammit'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/haetae.webp',
@@ -2045,10 +1990,9 @@ export const ENTRIES = [
     relations: [
       { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 두아트를 항해하며 격돌하는 태양과 혼돈의 대립 쌍' },
       { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 내세 신화권의 핵심 주신격' },
-      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함' },
-      { targetId: 'amaterasu', type: 'similar_to', confidence: 'probable', note: '태양·광명의 최고 주신격이 암흑의 위협을 물리치고 빛의 질서를 주재하는 비교신화학 모티프' }
+      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함' }
     ],
-    relatedIds: ['apep', 'anubis', 'ouroboros', 'amaterasu'],
+    relatedIds: ['apep', 'anubis', 'ouroboros'],
     ready: true,
     red: {
       image: 'media/red/ra.webp',
@@ -2114,11 +2058,9 @@ export const ENTRIES = [
       certainty: 'uncertain'
     },
     relations: [
-      { targetId: 'garuda', type: 'similar_to', confidence: 'probable', note: '인도양·페르시아 설화권에서 코끼리 등 거대 동물을 낚아채는 초대형 신조 모티프' },
-      { targetId: 'thunderbird', type: 'similar_to', confidence: 'probable', note: '하늘을 뒤덮는 거대한 날개와 폭풍을 동반하는 초대형 맹금류 전승' },
-      { targetId: 'kraken', type: 'similar_to', confidence: 'probable', note: '중세·근세 항해기에서 거대한 실루엣으로 선박을 위협하는 대양 괴수 모티프' }
+      { targetId: 'garuda', type: 'similar_to', confidence: 'probable', note: '인도양·페르시아 설화권에서 코끼리 등 거대 동물을 발톱으로 낚아채 날아오르는 초대형 신조 모티프 교차' }
     ],
-    relatedIds: ['garuda', 'thunderbird', 'kraken'],
+    relatedIds: ['garuda'],
     ready: true,
     red: {
       image: 'media/red/roc.webp',
@@ -2182,11 +2124,9 @@ export const ENTRIES = [
       certainty: 'probable'
     },
     relations: [
-      { targetId: 'xingtian', type: 'influenced_by', confidence: 'confirmed', note: '동일한 고대 중국 문헌 《산해경》 계보에 수록된 대표적 기괴 신체 변형 존재' },
-      { targetId: 'gumiho', type: 'influenced_by', confidence: 'probable', note: '《산해경》 계열 고대 중국 괴수 문헌에서 이어진 동아시아 이물(異物) 전승 맥락' },
-      { targetId: 'haetae', type: 'influenced_by', confidence: 'probable', note: '고대 중국 청동기·신수 도상(도철/해치)이 동아시아 수호 신수로 전승된 계보' }
+      { targetId: 'xingtian', type: 'influenced_by', confidence: 'confirmed', note: '《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무신/무두)을 공유함' }
     ],
-    relatedIds: ['xingtian', 'gumiho', 'haetae'],
+    relatedIds: ['xingtian'],
     ready: true,
     red: {
       image: 'media/red/taotie.webp',
@@ -2252,10 +2192,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'naga', type: 'influenced_by', confidence: 'confirmed', note: '《마하바라타》에서 어머니 비나타의 속박과 암리타를 둘러싸고 대립하는 숙적 관계' },
-      { targetId: 'roc', type: 'similar_to', confidence: 'probable', note: '인도양·페르시아권에서 코끼리 등 거대 동물을 낚아채는 초대형 맹금 모티프' },
-      { targetId: 'thunderbird', type: 'similar_to', confidence: 'probable', note: '폭풍과 하늘의 권능을 띠며 수생 뱀·괴수와 맞서는 거대 천공 새 모티프' }
+      { targetId: 'roc', type: 'similar_to', confidence: 'probable', note: '인도양·페르시아 설화권에서 코끼리 등 거대 동물을 발톱으로 낚아채 날아오르는 초대형 신조 모티프 교차' }
     ],
-    relatedIds: ['naga', 'roc', 'thunderbird'],
+    relatedIds: ['naga', 'roc'],
     ready: true,
     red: {
       image: 'media/red/garuda.webp',
@@ -2320,10 +2259,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'philosophers-stone', type: 'influenced_by', confidence: 'probable', note: '르네상스 프라하 등에서 유대 카발라 생명 창조 비의와 유럽 연금술 사상이 교차함' },
-      { targetId: 'tower-of-babel', type: 'influenced_by', confidence: 'probable', note: '히브리 성서·탈무드 문헌 전통 안에서 언어의 힘과 인간 창조의 금기를 다룸' }
+      { targetId: 'philosophers-stone', type: 'influenced_by', confidence: 'probable', note: '르네상스 프라하 등에서 유대 카발라의 질료 변성 비의와 유럽 연금술 사상이 교차함' }
     ],
-    relatedIds: ['philosophers-stone', 'tower-of-babel'],
+    relatedIds: ['philosophers-stone'],
     ready: true,
     red: {
       image: 'media/red/golem.webp',
@@ -2388,10 +2326,9 @@ export const ENTRIES = [
       certainty: 'probable'
     },
     relations: [
-      { targetId: 'kelpie', type: 'similar_to', confidence: 'probable', note: '물가에 접근한 희생자를 물속으로 끌고 들어가 익사시키는 수생 포식 전승' },
-      { targetId: 'kappa', type: 'similar_to', confidence: 'probable', note: '익사자의 신체 부위를 취하며 물가 접근 금기를 경고하는 수생 괴이' }
+      { targetId: 'kappa', type: 'similar_to', confidence: 'probable', note: '물가에서 희생자를 물속으로 끌어들이고 익사자의 특정 신체 부위(시리코다마·눈·손톱)를 취하는 수변 금기 포식 구조' }
     ],
-    relatedIds: ['kelpie', 'kappa'],
+    relatedIds: ['kappa'],
     ready: true,
     red: {
       image: 'media/red/ahuizotl.webp',
@@ -2456,12 +2393,12 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크에서 나란히 신들과 맞서는 형제 흉수' },
       { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》 북유럽 우주론 및 거인·괴수 혈통 맥락을 공유함' },
       { targetId: 'fafnir', type: 'influenced_by', confidence: 'confirmed', note: '동일 북유럽 에다·사가 전승에 수록된 대표적 종말·파멸의 괴수 계보' },
+      { targetId: 'jormungandr', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크에서 나란히 신들과 맞서는 형제 흉수' },
       { targetId: 'wild-hunt', type: 'influenced_by', confidence: 'probable', note: '북유럽 오딘 신화와 폭풍 밤의 늑대·사냥 행렬 모티프를 공유함' }
     ],
-    relatedIds: ['jormungandr', 'ymir', 'fafnir', 'wild-hunt'],
+    relatedIds: ['ymir', 'fafnir', 'jormungandr', 'wild-hunt'],
     ready: true,
     red: {
       image: 'media/red/fenrir.webp',
@@ -2528,10 +2465,9 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
-      { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 두아트 문헌군에서 망자와 질서를 위협·소멸시키는 지하세계 괴수 계보' },
-      { targetId: 'haetae', type: 'similar_to', confidence: 'uncertain', note: '선악을 가려 불의한 존재를 처단하는 신화적 심판 수(獸) 모티프' }
+      { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 두아트 문헌군에서 망자와 질서를 위협·소멸시키는 지하세계 괴수 계보' }
     ],
-    relatedIds: ['anubis', 'apep', 'haetae'],
+    relatedIds: ['anubis', 'apep'],
     ready: true,
     red: {
       image: 'media/red/ammit.webp',
@@ -2597,7 +2533,7 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'naga', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' },
-      { targetId: 'jiangshi', type: 'similar_to', confidence: 'probable', note: '부패 없는 시신에 외부 영혼·기운이 깃들어 움직이는 아시아 시귀(屍鬼) 모티프' }
+      { targetId: 'jiangshi', type: 'similar_to', confidence: 'probable', note: '부패 없는 생시(生屍) 자체에 외부 영혼·기운이 깃들어 밤에 활동하고 주술로 다스려지는 시귀 구조' }
     ],
     relatedIds: ['naga', 'jiangshi'],
     ready: true,
@@ -2664,10 +2600,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'confirmed', note: '메소포타미아 청동 부적에서 라마슈투를 쫓기 위해 맞세워 불러내던 대립 악령 계보' },
-      { targetId: 'manticore', type: 'influenced_by', confidence: 'probable', note: '사자 머리와 여러 짐승의 신체가 결합된 고대 근동 괴물 도상 전통을 공유함' }
+      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'confirmed', note: '메소포타미아 청동 부적에서 라마슈투를 쫓기 위해 맞세워 불러내던 대립 악령 계보' }
     ],
-    relatedIds: ['pazuzu', 'manticore'],
+    relatedIds: ['pazuzu'],
     ready: true,
     red: {
       image: 'media/red/lamashtu.webp',
@@ -2732,10 +2667,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'baba-yaga', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 미지의 위험을 체현하는 존재' },
-      { targetId: 'eoduksini', type: 'similar_to', confidence: 'probable', note: '숲과 어둠 속에서 키와 척도를 자유자재로 키우며 인간을 홀리는 변신 괴이' }
+      { targetId: 'baba-yaga', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 미지의 위험을 체현하는 존재' }
     ],
-    relatedIds: ['baba-yaga', 'eoduksini'],
+    relatedIds: ['baba-yaga'],
     ready: true,
     red: {
       image: 'media/red/leshy.webp',
@@ -2800,12 +2734,11 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수' },
       { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 문헌군 내 북유럽 우주론과 거인·괴수 혈통 맥락을 공유함' },
-      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 세계를 한 바퀴 두르는 우주 뱀(World Serpent) 도상' },
-      { targetId: 'leviathan', type: 'similar_to', confidence: 'probable', note: '깊은 바다를 감싸며 종말과 심판의 때를 기다리는 초대형 해양 괴수' }
+      { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수' },
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 우주 뱀(World Serpent) 구조' }
     ],
-    relatedIds: ['fenrir', 'ymir', 'ouroboros', 'leviathan'],
+    relatedIds: ['ymir', 'fenrir', 'ouroboros'],
     ready: true,
     red: {
       image: 'media/red/jormungandr.webp',
@@ -2871,11 +2804,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 날개·짐승 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통 공유' },
-      { targetId: 'kraken', type: 'similar_to', confidence: 'probable', note: '암초와 바다에서 선원과 선박을 조난·침몰시키는 해상 전승' },
-      { targetId: 'banshee', type: 'similar_to', confidence: 'probable', note: '인간이 거부하기 힘든 초자연적 노랫소리·울음소리로 죽음과 얽히는 모티프' }
+      { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 날개·짐승 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' }
     ],
-    relatedIds: ['sphinx', 'kraken', 'banshee'],
+    relatedIds: ['sphinx'],
     ready: true,
     red: {
       image: 'media/red/siren.webp',
@@ -2941,11 +2872,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'banshee', type: 'influenced_by', confidence: 'probable', note: '도서 켈트(브리튼·웨일스·아일랜드) 문화권의 물의 정령·운명 예고 전승을 공유함' },
-      { targetId: 'kusanagi', type: 'similar_to', confidence: 'probable', note: '신화적 기원과 왕권의 정통성을 상징하는 대표적 성검 유물 모티프' },
-      { targetId: 'philosophers-stone', type: 'similar_to', confidence: 'uncertain', note: '중세 유럽 서사에서 자격 갖춘 자에게만 허락되는 전설적 유물 모티프' }
+      { targetId: 'kusanagi', type: 'similar_to', confidence: 'probable', note: '초자연적 영물로부터 도출되어 왕권의 정통성과 신성한 수호를 물리적으로 입증하는 성검 유물 구조' }
     ],
-    relatedIds: ['banshee', 'kusanagi', 'philosophers-stone'],
+    relatedIds: ['kusanagi'],
     ready: true,
     red: {
       image: 'media/red/excalibur.webp',
@@ -3012,7 +2941,7 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'amaterasu', type: 'derived_from', confidence: 'confirmed', note: '스사노오가 여덟 머리 뱀의 꼬리에서 얻어 누이 아마테라스에게 바친 삼종신기 신검에서 유래' },
-      { targetId: 'excalibur', type: 'similar_to', confidence: 'probable', note: '신화 속 왕권 수호와 초자연적 정통성을 상징하는 성검 유물 모티프' }
+      { targetId: 'excalibur', type: 'similar_to', confidence: 'probable', note: '초자연적 기원으로부터 왕권의 정통성과 신성한 수호를 입증하는 성검 유물 구조' }
     ],
     relatedIds: ['amaterasu', 'excalibur'],
     ready: true,
@@ -3080,12 +3009,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'leviathan', type: 'influenced_by', confidence: 'confirmed', note: '동일 구약성경 문헌군에서 인간의 오만과 신적 권능의 경계를 드러내는 핵심 모티프' },
-      { targetId: 'golem', type: 'influenced_by', confidence: 'probable', note: '히브리 성서·탈무드 전승권 안에서 인간의 월권과 언어의 힘을 다룸' },
-      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'probable', note: '고대 바빌론 에테메난키 지구라트 등 동일 메소포타미아 문화권 배경을 공유함' },
-      { targetId: 'wings-of-icarus', type: 'similar_to', confidence: 'probable', note: '하늘의 영역에 오르려다 추락과 파편만을 남긴 오만(휴브리스)의 잔해 비교' }
+      { targetId: 'wings-of-icarus', type: 'similar_to', confidence: 'probable', note: '인간의 기술·건축으로 하늘의 경계를 돌파하려다 추락·붕괴하고 잔해와 결과가 남는 휴브리스 서사' }
     ],
-    relatedIds: ['leviathan', 'golem', 'pazuzu', 'wings-of-icarus'],
+    relatedIds: ['wings-of-icarus'],
     ready: true,
     red: {
       image: 'media/red/tower-of-babel.webp',
@@ -3152,7 +3078,7 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'pandoras-box', type: 'influenced_by', confidence: 'confirmed', note: '동일 고대 그리스 신화권에서 인간의 경계 침범과 금기 위반이 비극을 부르는 모티프' },
-      { targetId: 'tower-of-babel', type: 'similar_to', confidence: 'probable', note: '하늘에 닿으려다 추락과 파편만을 남긴 오만(휴브리스)의 잔해 서사' }
+      { targetId: 'tower-of-babel', type: 'similar_to', confidence: 'probable', note: '인간의 기술·건축으로 하늘의 경계를 돌파하려다 추락·붕괴하고 잔해와 결과가 남는 휴브리스 서사' }
     ],
     relatedIds: ['pandoras-box', 'tower-of-babel'],
     ready: true,
@@ -3222,7 +3148,7 @@ export const ENTRIES = [
     relations: [
       { targetId: 'gashadokuro', type: 'influenced_by', confidence: 'confirmed', note: '일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 귀괴 전승을 공유함' },
       { targetId: 'kappa', type: 'influenced_by', confidence: 'probable', note: '에도 시대 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함' },
-      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 집단이 행렬을 지어 지나가며 목격자에게 대면 금기를 강요하는 현상' }
+      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 집단이 행렬을 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 구조' }
     ],
     relatedIds: ['gashadokuro', 'kappa', 'wild-hunt'],
     ready: true,
@@ -3290,8 +3216,8 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'fenrir', type: 'influenced_by', confidence: 'probable', note: '북유럽 오딘 신화 및 폭풍 밤의 종말 사냥 무리 모티프를 공유함' },
-      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'probable', note: '한밤중 집단을 이루어 지나가며 산 자의 시선을 금기시하는 야행 현상' },
-      { targetId: 'flying-dutchman', type: 'similar_to', confidence: 'probable', note: '폭풍 속에 나타나 멈추지 않고 방황하며 재앙을 예고하는 유령 현상' }
+      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 집단이 행렬을 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 구조' },
+      { targetId: 'flying-dutchman', type: 'similar_to', confidence: 'probable', note: '폭풍 속에 나타나 멈추지 않고 영원히 방랑하며 재앙을 예고하는 저주받은 망령 행렬·유령선 모티프' }
     ],
     relatedIds: ['fenrir', 'hyakki-yagyo', 'flying-dutchman'],
     ready: true,
@@ -3358,10 +3284,9 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'taotie', type: 'influenced_by', confidence: 'confirmed', note: '동일한 고대 중국 문헌 《산해경》 계보에 수록된 기괴한 신체 변형·무두/대두 존재' },
-      { targetId: 'gashadokuro', type: 'similar_to', confidence: 'uncertain', note: '전장에서 목숨을 잃은 망자·백골/무두 거인이 원한을 품고 싸움을 멈추지 않는 동아시아 전승' }
+      { targetId: 'taotie', type: 'influenced_by', confidence: 'confirmed', note: '《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무두/무신)을 공유함' }
     ],
-    relatedIds: ['taotie', 'gashadokuro'],
+    relatedIds: ['taotie'],
     ready: true,
     red: {
       image: 'media/red/xingtian.webp',
@@ -3430,7 +3355,7 @@ export const ENTRIES = [
       { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 라의 태양선을 습격해 빛의 질서(마아트)와 맞서는 숙적 관계' },
       { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 두아트 문헌군 속 공포·소멸을 체현하는 지하세계 괴수 계보' },
       { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '고대 이집트 내세 문헌의 거대 뱀 도상권이 헬레니즘 우로보로스 상징 형성에 선행 영향을 줌' },
-      { targetId: 'leviathan', type: 'similar_to', confidence: 'probable', note: '고대 근동·이집트 신화권에서 심연과 혼돈을 체현하며 신적 질서에 맞서는 거대 뱀/용 괴수' }
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'probable', note: '고대 근동·이집트 신화권에서 심연과 혼돈을 체현해 창조·태양 질서와 대결하는 거대 뱀·용 괴수' }
     ],
     relatedIds: ['ra', 'ammit', 'ouroboros', 'leviathan'],
     ready: true,
