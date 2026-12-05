@@ -14,7 +14,7 @@
   1. [HANDOFF.md](HANDOFF.md) 1절의 **신규 항목 선별 질문** 통과 여부 확인
   2. **블루 도판 선행 수집**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(jpg|png)`에 저장(검증된 고전 삽화가 없으면 `blue.image: null` + `blue.missingReason` 기재)
   3. **레드 이미지 생성**: 임의 프롬프트를 쓰지 말고 **[PROMPTS.md](PROMPTS.md)**의 관측 유형별 **1단계 묘사 추출 → 2단계 `[고정 스타일]` + `[매체별 색감·조명 분기]`** 레시피로 `resources/raw/red/<id>.png`(`4:3`, `1200×896`) 생성
-  4. **레드 서사 작성**: `epigraph` 1문장 + `paragraphs` 1문단(약 `160~210자`, 최대 `230자`). 한글 표제어·특정 날짜/연도·특정 지명/국가명·백과/구전 인용문 금지, 이미지와 촬영 매체 일치
+  4. **레드 서사 작성**: `epigraph` 1문장(**과거 시제 종결어미 `~였다`/`~었다` 체**, 백과/오역 해설 금지) + `paragraphs` 1문단(약 `160~210자`, 최대 `230자`). 한글 표제어·특정 날짜/연도·특정 지명/국가명·백과/구전 인용문 금지, 이미지와 촬영 매체 일치
   5. **`dist/entries.js` 및 문서 갱신**: `caseType`, `REGIONS`, 25종 통합 태그(3축) 검증 후 [HANDOFF.md](HANDOFF.md) 5절 표 업데이트
 - **형제 저장소 계약 유지**: `dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`과 정렬된 셸 DOM, CSS 클래스, `settings.js`·`backup.js`·`native.js` 시그니처, `test*.mjs` 계약을 깨뜨리지 않습니다.
 - **검증 절차**: 리소스나 `dist/` 수정 후 항상 아래 명령이 통과하는지 확인합니다.

@@ -27,6 +27,9 @@ for (const e of READY_ENTRIES) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
   }
   assert.ok(e.red?.image, `Missing red image on ${e.id}`);
+  const epi = (e.red?.epigraph || '').trim();
+  const stemCode = epi.length >= 3 ? epi.charCodeAt(epi.length - 3) : 0;
+  assert.ok(epi.endsWith('다.') && stemCode >= 0xAC00 && stemCode <= 0xD7A3 && (stemCode - 0xAC00) % 28 === 20, `Red epigraph must end in past tense (~였다/~었다) on ${e.id}: ${epi}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
   assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
   assert.equal([e.red.epigraph, ...e.red.paragraphs].join('\n').includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
