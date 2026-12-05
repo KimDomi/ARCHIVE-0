@@ -55,7 +55,7 @@
 ### 블루 모드 (`data-pill="blue"`, 객관 아카이브 도감)
 - **선행 수집 & 대중성 우선**: 위키미디어 공용(PD·CC)의 검증된 **고전·역사 판화·유물 도판**을 **레드 이미지보다 먼저 수집**해 원본 비율 그대로 수록(`dist/entries.js` 내 출처 URL 주석 표기). 마이너한 도판보다 가장 대표적이고 상징적인 고전 삽화 선정.
 - **테마 & 예외 규칙**: 설정에서 **페이퍼 라이트 / 미드나잇 다크(`#0d1321`) / 시스템** 전환 지원. 검증된 당사자 고전 삽화가 없으면 임의 대체하지 않고 **`blue.image: null` + `blue.missingReason` 명시**(`.blue-no-plate` 카드 및 도감 `.is-empty` 프레임 처리).
-- **구성**: 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → 연관 항목 칩 → 검증된 외부 참고 문헌 링크
+- **구성**: 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → **기원 및 전승 맥락(`origin`·`culture`)** → **연관 항목(`relations`: 유형·확실성·근거 1줄)** → 검증된 외부 참고 문헌 링크
 
 ---
 
@@ -68,14 +68,18 @@
 
 ---
 
-## 4. 확정된 태그·권역·관측 유형 체계 (`dist/entries.js`)
+## 4. 확정된 태그·권역·관측 유형·관계 체계 (`dist/entries.js`)
 
-- **3축 단일 단어 통합 태그 (25종, 사용자 UI 노출)**:
-  - **문화권 (`CULTURE_TAGS`, 9종)**: `한국`, `일본`, `중국`, `인도`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
+- **3축 단일 단어 통합 태그 (26종)**:
+  - **문화권 (`CULTURE_TAGS`, 10종)**: `한국`, `일본`, `중국`, `인도`, `이집트`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
   - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
   - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
-- **권역 필터 (`REGIONS`, 8종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
-- **관측 유형 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 25종 태그 및 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
+- **권역 필터 (`REGIONS`, 9종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
+- **관측 유형 메타 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 기존 형제 저장소 UI 계약은 유지하고 데이터 스키마·필터·제작 기준 메타로 관리
+- **비교민속학 메타 (블루 모드 전용, `culture` · `origin` · `relations`)**:
+  - `culture`: 실제 전승 문화권 배열(권역 `region`과 분리 관리, 유사 문화권 항목은 합치지 않고 독립 보존)
+  - `origin`: `{ firstRecorded, culture, spread, certainty }` (`confirmed` · `probable` · `uncertain` · `unknown`)
+  - `relations`: `[{ targetId, type, confidence, note }]` (`origin` · `derived_from` · `influenced_by` · `variant_of` · `similar_to` · `syncretized_with`), `relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지
 
 ---
 
@@ -84,7 +88,7 @@
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
 | `zeus` | 제우스 | `phenomenon` (현상) | `CASE / ZEUS / GREECE` | `그리스`, `신격`, `변신`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9A%B0%EC%8A%A4), [나무위키](https://namu.wiki/w/%EC%A0%9C%EC%9A%B0%EC%8A%A4) |
-| `gumiho` | 구미호 | `entity` (개체) | `CASE / GUMIHO / EAST ASIA` | `한국`, `중국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
+| `gumiho` | 구미호 | `entity` (개체) | `CASE / GUMIHO / KOREA` | `한국`, `괴수`, `변신` | [한국민속대백과사전](https://folkency.nfm.go.kr/topic/detail/5909), [위키백과](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8) |
 | `eoduksini` | 어둑시니 | `entity` (개체) | `CASE / EODUKSINI / KOREA` | `한국`, `괴수`, `금기` | [나무위키](https://namu.wiki/w/%EC%96%B4%EB%91%91%EC%8B%9C%EB%8B%88), [Folklore Bestiary](https://folklore-bestiary.vercel.app/ko/creatures/kr-eoduksini) |
 | `amaterasu` | 아마테라스 | `phenomenon` (현상) | `CASE / AMATERASU / JAPAN` | `일본`, `신격`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B4%EC%B9%B4%EB%AF%B8), [아마노이와토 신사](https://ko-62123.site-translation.com/sightseeing/6/) |
 | `wendigo` | 웬디고 | `entity` (개체) | `CASE / WENDIGO / NORTH AMERICA` | `아메리카`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9B%AC%EB%94%94%EA%B3%A0), [나무위키](https://namu.wiki/w/%EC%9B%AC%EB%94%94%EA%B3%A0) |
@@ -105,7 +109,7 @@
 | `basilisk` | 바실리스크 | `entity` (개체) | `CASE / BASILISK / EUROPE` | `유럽`, `드래곤`, `키메라`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EC%8B%A4%EB%A6%AC%EC%8A%A4%ED%81%AC), [영문 위키백과](https://en.wikipedia.org/wiki/Basilisk) |
 | `philosophers-stone` | 현자의 돌 | `artifact` (유물·금기) | `CASE / PHILOSOPHER'S STONE / EUROPE` | `유럽`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Philosopher%27s_stone) |
 | `leviathan` | 리바이어던 | `entity` (개체) | `CASE / LEVIATHAN / MIDDLE EAST` | `중동`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%8C%EC%95%BC%EB%8B%A8), [영문 위키백과](https://en.wikipedia.org/wiki/Leviathan) |
-| `anubis` | 아누비스 | `artifact` (유물·금기) | `CASE / ANUBIS / EGYPT` | `중동`, `신격`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
+| `anubis` | 아누비스 | `artifact` (유물·금기) | `CASE / ANUBIS / EGYPT` | `이집트`, `신격`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Anubis) |
 | `ouroboros` | 우로보로스 | `phenomenon` (현상) | `CASE / OUROBOROS / GREECE` | `그리스`, `드래곤`, `변신` | [위키백과](https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Ouroboros) |
 | `baba-yaga` | 바바 야가 | `entity` (개체) | `CASE / BABA YAGA / EASTERN EUROPE` | `유럽`, `괴수`, `금기`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EB%B0%94%EB%B0%94_%EC%95%BC%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/Baba_Yaga) |
 | `naga` | 나가 | `entity` (개체) | `CASE / NAGA / INDIA` | `인도`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/N%C4%81ga) |
@@ -113,7 +117,7 @@
 | `kappa` | 갓파 | `entity` (개체) | `CASE / KAPPA / JAPAN` | `일본`, `수생`, `괴수`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Kappa_(folklore)) |
 | `haetae` | 해태 | `artifact` (유물·금기) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `유물`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
 
-> **수록 현황**: 총 29편 모두 **25종 통합 태그 전량 사용 완료**, 29편 전량 `caseType` 분류, 관측 유형별 Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료.
+> **수록 현황**: 총 29편 모두 **26종 통합 태그 전량 사용 완료**, 29편 전량 `caseType` · `culture` · `origin` · `relations` 분류, 관측 유형별 Red 도판 및 검증된 Blue 도판(또는 미수록 사유) 정비 완료.
 
 ---
 

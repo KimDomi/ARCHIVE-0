@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
-  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
-  CASE_TYPES, VALID_CASE_TYPE_IDS, filterEntries
+  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
+  CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './dist/entries.js';
 import { PLATE_DIMS } from './dist/plate-dims.js';
 import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
@@ -12,6 +12,10 @@ import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
 assert.equal(VALID_ENTRY_IDS.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(CASE_TYPES.length, 4, 'Expected 4 canonical observation case types');
+assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
+assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
+assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types');
+assert.equal(Object.keys(CERTAINTY_LEVELS).length, 4, 'Expected 4 certainty levels');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
 assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should not exist');
 
@@ -21,6 +25,16 @@ assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.le
 for (const e of READY_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
+  assert.ok(Array.isArray(e.culture) && e.culture.length >= 1, `Missing culture array on ${e.id}`);
+  assert.ok(e.origin && e.origin.firstRecorded && e.origin.culture && e.origin.spread && CERTAINTY_LEVELS[e.origin.certainty], `Invalid origin metadata on ${e.id}`);
+  assert.ok(Array.isArray(e.relations) && e.relations.length >= 1, `Missing relations on ${e.id}`);
+  for (const rel of e.relations) {
+    assert.ok(VALID_ENTRY_IDS.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
+    assert.ok(RELATION_TYPES[rel.type], `Invalid relation type "${rel.type}" on ${e.id}`);
+    assert.ok(CERTAINTY_LEVELS[rel.confidence], `Invalid relation confidence "${rel.confidence}" on ${e.id}`);
+    assert.ok(rel.note && rel.note.trim().length >= 8, `Missing relation note on ${e.id} -> ${rel.targetId}`);
+  }
+  assert.deepEqual(e.relatedIds, e.relations.map((r) => r.targetId), `relatedIds must mirror relations on ${e.id}`);
   assert.ok(!/[\u{12000}-\u{123FF}]/u.test(e.nameOrig || ''), `Unsupported cuneiform glyph in nameOrig on ${e.id}`);
   assert.ok(Array.isArray(e.tags) && e.tags.length >= 2, `Missing tags on ${e.id}`);
   for (const t of e.tags) {
@@ -57,6 +71,9 @@ assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary witho
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
+assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'anubis'));
+assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'anubis'));
+assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
 assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'zeus'));
 assert.ok(filterEntries({ caseType: 'remnant' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
 assert.ok(filterEntries({ caseType: 'artifact' }).some((e) => e.id === 'pandoras-box'));

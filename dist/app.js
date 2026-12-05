@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
-  REGIONS, TYPE_TAGS, TRAIT_TAGS, filterEntries
-} from './entries.js?v=6c26405f2af8';
+  REGIONS, TYPE_TAGS, TRAIT_TAGS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
+} from './entries.js?v=4af0acdc4adc';
 import { PLATE_DIMS } from './plate-dims.js?v=3d5250c2caa9';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
@@ -644,7 +644,12 @@ function renderDetailView(main) {
       </section>
     `;
   } else {
-    const related = (entry.relatedIds || []).map((id) => ENTRY_MAP.get(id)).filter((e) => e && e.ready);
+    const relations = (
+      entry.relations?.length
+        ? entry.relations
+        : (entry.relatedIds || []).map((id) => ({ targetId: id, type: 'similar_to', confidence: 'uncertain', note: '' }))
+    ).map((r) => ({ ...r, target: ENTRY_MAP.get(r.targetId) })).filter((r) => r.target && r.target.ready);
+    const origin = entry.origin;
     const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
     const blueImg = entry.blue.image;
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
@@ -675,11 +680,53 @@ function renderDetailView(main) {
                 ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
               </section>
             `).join('')}
-            ${related.length ? `
+            ${origin ? `
+              <section class="blue-section">
+                <h2>기원 및 전승 맥락</h2>
+                <div class="blue-origin-card">
+                  ${entry.culture?.length ? `
+                    <div class="blue-origin-row">
+                      <span class="blue-origin-label">문화권</span>
+                      <span class="blue-origin-val">${escapeHtml(entry.culture.join(' · '))}</span>
+                    </div>
+                  ` : ''}
+                  <div class="blue-origin-row">
+                    <span class="blue-origin-label">기원 추정</span>
+                    <span class="blue-origin-val">
+                      ${escapeHtml(origin.culture)}
+                      ${CERTAINTY_LEVELS[origin.certainty] ? `<span class="blue-certainty-badge">${escapeHtml(CERTAINTY_LEVELS[origin.certainty])}</span>` : ''}
+                    </span>
+                  </div>
+                  <div class="blue-origin-row">
+                    <span class="blue-origin-label">최초 기록</span>
+                    <span class="blue-origin-val">${escapeHtml(origin.firstRecorded)}</span>
+                  </div>
+                  <div class="blue-origin-row">
+                    <span class="blue-origin-label">확산·전승</span>
+                    <span class="blue-origin-val">${escapeHtml(origin.spread)}</span>
+                  </div>
+                </div>
+              </section>
+            ` : ''}
+            ${relations.length ? `
               <section class="blue-section">
                 <h2>연관 항목</h2>
-                <div class="related-row">
-                  ${related.map((r) => `<button type="button" class="related-chip" data-action="open-entry" data-entry-id="${escapeHtml(r.id)}">${escapeHtml(r.nameKo)}</button>`).join('')}
+                <div class="relation-list">
+                  ${relations.map((r) => {
+                    const typeLabel = RELATION_TYPES[r.type] || '유사 모티프';
+                    const confLabel = CERTAINTY_LEVELS[r.confidence] || '';
+                    const lineageCls = r.type !== 'similar_to' ? ' is-lineage' : '';
+                    return `
+                      <button type="button" class="relation-card" data-action="open-entry" data-entry-id="${escapeHtml(r.target.id)}">
+                        <span class="relation-card-top">
+                          <span class="relation-target">${escapeHtml(r.target.nameKo)}</span>
+                          <span class="relation-badge${lineageCls}">${escapeHtml(typeLabel)}</span>
+                          ${confLabel ? `<span class="relation-confidence">${escapeHtml(confLabel)}</span>` : ''}
+                        </span>
+                        ${r.note ? `<span class="relation-note">${escapeHtml(r.note)}</span>` : ''}
+                      </button>
+                    `;
+                  }).join('')}
                 </div>
               </section>
             ` : ''}

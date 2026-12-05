@@ -539,6 +539,98 @@ main#main {
   color: var(--ink);
   background: var(--surface);
 }
+.blue-origin-card {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--plate-bg);
+  border: 1px solid var(--border);
+  display: grid;
+  gap: 8px;
+}
+.blue-origin-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.blue-origin-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.blue-origin-val {
+  color: var(--body);
+  word-break: keep-all;
+}
+.blue-certainty-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 11px;
+  color: var(--muted);
+  vertical-align: middle;
+}
+.relation-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+.relation-card {
+  width: 100%;
+  text-align: left;
+  padding: 11px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  display: grid;
+  gap: 5px;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .relation-card:hover { border-color: var(--muted); }
+}
+.relation-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.relation-target {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.relation-badge {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--plate-bg);
+  color: var(--body);
+}
+.relation-badge.is-lineage {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.relation-confidence {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--muted);
+}
+.relation-note {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
 .ref-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .ref-list a { font-size: 12.5px; }
 

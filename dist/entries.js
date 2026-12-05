@@ -1,4 +1,4 @@
-export const CULTURE_TAGS = ['한국', '일본', '중국', '인도', '그리스', '북유럽', '유럽', '중동', '아메리카'];
+export const CULTURE_TAGS = ['한국', '일본', '중국', '인도', '이집트', '그리스', '북유럽', '유럽', '중동', '아메리카'];
 export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '요정', '언데드', '유령', '유물'];
 export const TRAIT_TAGS = ['자연', '변신', '금기', '괴담'];
 export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
@@ -7,12 +7,29 @@ export const REGIONS = [
   { id: 'all', label: '전체' },
   { id: 'east-asia', label: '동아시아' },
   { id: 'south-asia', label: '인도' },
+  { id: 'egypt', label: '이집트' },
   { id: 'greco-roman', label: '그리스' },
   { id: 'nordic', label: '북유럽' },
   { id: 'europe', label: '유럽' },
   { id: 'middle-east', label: '중동' },
   { id: 'americas-other', label: '아메리카' }
 ];
+
+export const RELATION_TYPES = Object.freeze({
+  origin: '기원·원형',
+  derived_from: '직접 파생',
+  influenced_by: '문화·문헌 영향',
+  variant_of: '지역 변형',
+  similar_to: '유사 모티프',
+  syncretized_with: '전승 융합'
+});
+
+export const CERTAINTY_LEVELS = Object.freeze({
+  confirmed: '근거 명확',
+  probable: '유력 추정',
+  uncertain: '다설·불확실',
+  unknown: '기원 미상'
+});
 
 export const CASE_TYPES = [
   { id: 'entity', label: '개체' },
@@ -34,7 +51,18 @@ export const ENTRIES = [
     caseType: 'phenomenon',
     tags: ['그리스', '신격', '변신', '자연'],
     summary: '폭풍과 백조·황소의 형상으로 내려와 필멸자의 삶에 개입하는 천공의 신격.',
-    relatedIds: ['gumiho'],
+    culture: ['고대 그리스'],
+    origin: {
+      firstRecorded: '미케네 문명 선형문자 B (di-wo)',
+      culture: '인도유럽어족 천공신 계보 → 고대 그리스',
+      spread: '그리스·로마 지중해권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'pandoras-box', type: 'origin', confidence: 'confirmed', note: '인류를 시험하기 위해 봉인 용기를 내린 주체로 동일 서사에 연결됨' },
+      { targetId: 'thunderbird', type: 'similar_to', confidence: 'uncertain', note: '하늘과 번개를 다스리는 최고 신격 모티프를 공유하나 독립 전승임' }
+    ],
+    relatedIds: ['pandoras-box', 'thunderbird'],
     ready: true,
     red: {
       image: 'media/red/zeus.webp',
@@ -87,11 +115,22 @@ export const ENTRIES = [
     nameEn: 'GUMIHO',
     nameOrig: '九尾狐',
     region: 'east-asia',
-    regionLabel: 'EAST ASIA',
+    regionLabel: 'KOREA',
     caseType: 'entity',
-    tags: ['한국', '중국', '괴수', '변신'],
+    tags: ['한국', '괴수', '변신'],
     summary: '청구산에서 유래한 아홉 꼬리의 여우. 신수와 요호의 양면성을 지닌 동아시아 전승.',
-    relatedIds: ['eoduksini', 'zeus'],
+    culture: ['한국 민속', '동아시아 한자 문화권'],
+    origin: {
+      firstRecorded: '중국 《산해경》 구미호 문헌 / 한국 구전·야담',
+      culture: '동아시아 여우 설화권 내 한국 토착 민속',
+      spread: '한반도 전역 및 동아시아',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'kelpie', type: 'similar_to', confidence: 'uncertain', note: '아름다운 모습 등으로 둔갑해 상대를 유인하는 변신 괴이 모티프' },
+      { targetId: 'eoduksini', type: 'similar_to', confidence: 'uncertain', note: '밤길 조우와 유혹·시험을 다루는 한국 민속 괴이 맥락' }
+    ],
+    relatedIds: ['kelpie', 'eoduksini'],
     ready: true,
     red: {
       image: 'media/red/gumiho.webp',
@@ -149,7 +188,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['한국', '괴수', '금기'],
     summary: '어둠 속에서 올려다볼수록 끝없이 거대해지지만, 내려다보거나 외면하면 사라지는 괴이.',
-    relatedIds: ['gumiho'],
+    culture: ['한국 민속'],
+    origin: {
+      firstRecorded: '조선 후기 구전 민담 · 근현대 어휘 문헌',
+      culture: '한국 고유 구전 민속',
+      spread: '한반도 전역',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'uncertain', note: '관찰자의 공포나 탐욕에 비례해 몸집이 끝없이 자라는 속성 유사' },
+      { targetId: 'gumiho', type: 'similar_to', confidence: 'uncertain', note: '인간의 시선·태도로 대처하는 한국 야간 민속 전승' }
+    ],
+    relatedIds: ['wendigo', 'gumiho'],
     ready: true,
     red: {
       image: 'media/red/eoduksini.webp',
@@ -206,6 +256,17 @@ export const ENTRIES = [
     caseType: 'phenomenon',
     tags: ['일본', '신격', '자연'],
     summary: '바위 동굴 뒤로 숨는 순간 세상의 모든 빛을 거두어 암흑으로 가두는 태양의 주재신.',
+    culture: ['일본 신토'],
+    origin: {
+      firstRecorded: '《고사기》(712) · 《일본서기》(720)',
+      culture: '일본 야마토·신토 신화',
+      spread: '일본 열도 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'zeus', type: 'similar_to', confidence: 'uncertain', note: '하늘과 광명을 주재하는 최고 주신격이라는 구조적 유사성' },
+      { targetId: 'eoduksini', type: 'similar_to', confidence: 'uncertain', note: '빛의 소실과 암흑 확산이라는 어둠 대립 모티프' }
+    ],
     relatedIds: ['zeus', 'eoduksini'],
     ready: true,
     red: {
@@ -263,7 +324,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['아메리카', '괴수', '금기', '괴담'],
     summary: '끝없는 굶주림과 식인의 금기 속에서 태어나 겨울 숲을 배회하는 북미 원주민 전승의 기아 괴수.',
-    relatedIds: ['eoduksini', 'gumiho'],
+    culture: ['북미 알곤킨어족 원주민'],
+    origin: {
+      firstRecorded: '19세기 민속 채록 · 오지브와·크리족 구전',
+      culture: '북미 알곤킨어족 원주민 전승',
+      spread: '오대호·캐나다 북부 삼림 및 현대 북미 괴담',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'eoduksini', type: 'similar_to', confidence: 'uncertain', note: '공포나 굶주림을 먹으며 덩치가 끝없이 팽창하는 괴이 모티프' },
+      { targetId: 'gashadokuro', type: 'similar_to', confidence: 'uncertain', note: '극한의 기아와 아사가 불러온 거대한 식인 공포라는 공통 주제' }
+    ],
+    relatedIds: ['eoduksini', 'gashadokuro'],
     ready: true,
     red: {
       image: 'media/red/wendigo.webp',
@@ -321,7 +393,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['중동', '악마', '자연'],
     summary: '열병과 모래폭풍을 몰고 오면서도 더 흉악한 악귀를 쫓는 부적으로 숭배된 메소포타미아 바람의 악마.',
-    relatedIds: ['zeus', 'wendigo'],
+    culture: ['고대 메소포타미아 (아시리아·바빌로니아)'],
+    origin: {
+      firstRecorded: '기원전 1천년기 신아시리아 청동상 비문 (루브르 MNB 467)',
+      culture: '고대 메소포타미아',
+      spread: '아시리아·바빌로니아·레반트 일대',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'manticore', type: 'similar_to', confidence: 'probable', note: '사자·전갈·맹금 등 이종 신체를 결합한 고대 근동-페르시아권 도상' },
+      { targetId: 'anubis', type: 'similar_to', confidence: 'uncertain', note: '두려운 존재이면서 동시에 더 흉한 악을 막는 호부·수호 이중성' }
+    ],
+    relatedIds: ['manticore', 'anubis'],
     ready: true,
     red: {
       image: 'media/red/pazuzu.webp',
@@ -377,6 +460,17 @@ export const ENTRIES = [
     caseType: 'remnant',
     tags: ['북유럽', '드래곤', '변신', '금기'],
     summary: '저주받은 황금에 대한 탐욕 끝에 독을 품은 거대한 용으로 변모해 보물을 지키는 북유럽 신화의 악룡.',
+    culture: ['북유럽·게르만 신화'],
+    origin: {
+      firstRecorded: '《고 에다》 · 《볼숭 일족의 사가》(13세기)',
+      culture: '북유럽·게르만 영웅 사가',
+      spread: '아이슬란드·스칸디나비아·독일권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ymir', type: 'similar_to', confidence: 'confirmed', note: '《에다》 문헌군 기반의 동일 북유럽 신화 세계관 공유' },
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'uncertain', note: '탐욕과 금기 위반으로 인간이 비인간적 괴물로 변이하는 서사' }
+    ],
     relatedIds: ['ymir', 'wendigo'],
     ready: true,
     red: {
@@ -433,7 +527,18 @@ export const ENTRIES = [
     caseType: 'remnant',
     tags: ['북유럽', '거인', '자연'],
     summary: '얼음과 불의 틈새에서 태어나 죽음 이후 그 육신 자체가 대지와 바다, 하늘이 된 북유럽 신화의 태초 거인.',
-    relatedIds: ['zeus', 'fafnir'],
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》 · 스노리 《신 에다》(13세기)',
+      culture: '원시 인도유럽(*Yemo) 창세 계보 → 북유럽 신화',
+      spread: '아이슬란드·스칸디나비아 전역',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'fafnir', type: 'similar_to', confidence: 'confirmed', note: '《고 에다》 문헌군 내 북유럽 신화 체계 공유' },
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'uncertain', note: '태초의 혼돈과 거대한 육신이 세계·심연을 이루는 창세 모티프' }
+    ],
+    relatedIds: ['fafnir', 'leviathan'],
     ready: true,
     red: {
       image: 'media/red/ymir.webp',
@@ -490,7 +595,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['중동', '키메라', '괴수'],
     summary: '사자의 몸통에 사람의 얼굴과 전갈의 독침 꼬리를 결합한 페르시아 기원의 식인 괴수.',
-    relatedIds: ['pazuzu', 'gumiho'],
+    culture: ['고대 페르시아', '그리스·로마 박물지'],
+    origin: {
+      firstRecorded: '크테시아스 《인디카》(기원전 5~4세기)',
+      culture: '고대 페르시아 전승 → 그리스·로마 수용',
+      spread: '페르시아·그리스·중세 서유럽 동물우화집',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 근동·지중해권 키메라 도상' },
+      { targetId: 'basilisk', type: 'similar_to', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 베스티아리 동일 문헌 계보를 공유' }
+    ],
+    relatedIds: ['sphinx', 'basilisk'],
     ready: true,
     red: {
       image: 'media/red/manticore.webp',
@@ -547,6 +663,17 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['아메리카', '괴조', '자연'],
     summary: '거대한 날갯짓으로 천둥과 폭풍을 일으키며 하늘을 수호하는 북미 원주민 신화의 전설적 거대 맹금.',
+    culture: ['북미 원주민 공통 전승'],
+    origin: {
+      firstRecorded: '북미 원주민 구전 · 19세기 민족학국 도판 기록',
+      culture: '북아메리카 원주민 신화',
+      spread: '태평양 북서부 연안·대평원·오대호',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'zeus', type: 'similar_to', confidence: 'uncertain', note: '하늘·천둥·번개를 다스리는 거대 맹금 상징의 독립적 유사 모티프' },
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'probable', note: '북미 원주민 신화권 내 하늘 수호와 지상 재앙의 대립 맥락' }
+    ],
     relatedIds: ['zeus', 'wendigo'],
     ready: true,
     red: {
@@ -603,7 +730,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['북유럽', '수생', '괴수', '자연'],
     summary: '섬처럼 거대한 몸체와 수많은 촉수로 북대서양의 선박을 심해로 끌어내리는 북유럽 항해 전설의 바다 괴수.',
-    relatedIds: ['ymir', 'fafnir'],
+    culture: ['북유럽 항해 민속'],
+    origin: {
+      firstRecorded: '13세기 《왕의 거울》 · 폰토피단 《노르웨이 박물지》(1752)',
+      culture: '노르웨이·아이슬란드 선원 전승',
+      spread: '북대서양 및 근현대 서구 해양 문학',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'leviathan', type: 'similar_to', confidence: 'uncertain', note: '바다를 뒤흔들며 선박을 위협하는 초대형 심해 괴수 모티프' },
+      { targetId: 'flying-dutchman', type: 'similar_to', confidence: 'probable', note: '근세 서구 원양 항해 민속에서 형성된 바다의 흉조 전승' }
+    ],
+    relatedIds: ['leviathan', 'flying-dutchman'],
     ready: true,
     red: {
       image: 'media/red/kraken.webp',
@@ -659,7 +797,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['유럽', '요정', '괴담'],
     summary: '고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.',
-    relatedIds: ['kraken', 'fafnir'],
+    culture: ['아일랜드·스코틀랜드 게일(켈트) 민속'],
+    origin: {
+      firstRecorded: '아일랜드 곡비(bean chaointe) 장례 풍습 · 18~19세기 민속 채록',
+      culture: '게일·켈트 민속',
+      spread: '아일랜드·스코틀랜드 하이랜드',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'kelpie', type: 'similar_to', confidence: 'probable', note: '게일 문화권의 냇가·죽음 예고 전승 맥락을 공유' },
+      { targetId: 'bloody-mary', type: 'similar_to', confidence: 'uncertain', note: '창백한 여성 형상과 죽음의 징조가 겹치는 영적 괴담' }
+    ],
+    relatedIds: ['kelpie', 'bloody-mary'],
     ready: true,
     red: {
       image: 'media/red/banshee.webp',
@@ -715,7 +864,17 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['중국', '언데드', '금기', '괴담'],
     summary: '사후 넋(魄)이 육신에 남아 뻣뻣이 굳은 채 움직이며 산 자의 기운을 탐한다는 중국 민간의 시귀(屍鬼).',
-    relatedIds: ['eoduksini', 'gumiho'],
+    culture: ['중국 민간·필기소설 전승'],
+    origin: {
+      firstRecorded: '청대 원매 《자불어》 · 기윤 《열미초당필기》(18세기)',
+      culture: '명·청대 중국 설화 및 상서간시 운구 풍습',
+      spread: '중국 전역 및 동아시아 대중문화',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'gashadokuro', type: 'similar_to', confidence: 'uncertain', note: '미매장 시신과 넋·원념을 다룬 동아시아 언데드 괴담' }
+    ],
+    relatedIds: ['gashadokuro'],
     ready: true,
     red: {
       image: 'media/red/jiangshi.webp',
@@ -771,7 +930,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['아메리카', '유럽', '유령', '금기', '괴담'],
     summary: '불을 끈 방에서 촛불을 들고 어두운 거울을 향해 이름을 세 번 부르면 나타난다는 서양 거울 괴담의 원령.',
-    relatedIds: ['eoduksini', 'banshee'],
+    culture: ['영미권 도시전설', '유럽 거울 점술 민속'],
+    origin: {
+      firstRecorded: '20세기 중후반 영미권 구전 · 민속학 보고',
+      culture: '유럽 거울 점술 풍습 → 현대 북미 도시전설',
+      spread: '영국·북미 및 전 세계 현대 괴담',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '불길한 여성 원령의 현현이라는 공포 이미지 유사' },
+      { targetId: 'medusa', type: 'similar_to', confidence: 'uncertain', note: '거울 반사면과 응시 금기가 파멸을 부르는 구조 유사' }
+    ],
+    relatedIds: ['banshee', 'medusa'],
     ready: true,
     red: {
       image: 'media/red/bloody-mary.webp',
@@ -827,6 +997,17 @@ export const ENTRIES = [
     caseType: 'artifact',
     tags: ['그리스', '유물', '금기'],
     summary: '금기를 어기고 봉인을 여는 순간 세상의 온갖 재앙이 쏟아져 나왔다는 그리스 신화의 저주받은 용기.',
+    culture: ['고대 그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《일과 날》(기원전 700년경)',
+      culture: '고대 그리스 서사시 신화',
+      spread: '그리스·로마 및 르네상스 이후 서구 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'zeus', type: 'derived_from', confidence: 'confirmed', note: '제우스가 인간에게 보낸 봉인 용기라는 직접 서사 연결' },
+      { targetId: 'philosophers-stone', type: 'similar_to', confidence: 'uncertain', note: '다루면 세상의 질서를 뒤흔드는 금기 유물 모티프' }
+    ],
     relatedIds: ['zeus', 'philosophers-stone'],
     ready: true,
     red: {
@@ -883,7 +1064,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['일본', '거인', '언데드', '괴담'],
     summary: '매장되지 못한 아사자와 전사자의 백골·원념이 한데 뭉쳐 밤들판을 배회하는 거대한 해골 요괴.',
-    relatedIds: ['amaterasu', 'jiangshi'],
+    culture: ['일본 근현대 요괴 도감', '에도 우키요에 도상'],
+    origin: {
+      firstRecorded: '우타가와 구니요시 우키요에(1844) → 1960년대 일본 요괴 도감 정립',
+      culture: '일본 에도 회화 도상 + 전후 요괴 도감 창작 결합',
+      spread: '일본 전역 및 현대 대중문화',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'jiangshi', type: 'similar_to', confidence: 'uncertain', note: '매장되지 못한 망자의 시신·원념을 다룬 동아시아 괴이' },
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'uncertain', note: '굶주림(아사)이 거대한 공포로 응집되는 공통 모티프' }
+    ],
+    relatedIds: ['jiangshi', 'wendigo'],
     ready: true,
     red: {
       image: 'media/red/gashadokuro.webp',
@@ -939,7 +1131,17 @@ export const ENTRIES = [
     caseType: 'phenomenon',
     tags: ['유럽', '유령', '금기', '괴담'],
     summary: '폭풍 속 곶을 넘으려다 저주받아 끝내 기항하지 못한 채 대양을 영원히 떠도는 유령선 전설.',
-    relatedIds: ['kraken', 'banshee'],
+    culture: ['근세 유럽 해양 민속'],
+    origin: {
+      firstRecorded: '존 맥도널드 항해기(1790) · 조지 배링턴 저술(1795)',
+      culture: '17~18세기 희망봉 항해 선원 전설',
+      spread: '유럽 해상 전승 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'kraken', type: 'similar_to', confidence: 'probable', note: '근세 서구 대양 항해에서 난파 전조로 전승된 바다 괴담' }
+    ],
+    relatedIds: ['kraken'],
     ready: true,
     red: {
       image: 'media/red/flying-dutchman.webp',
@@ -995,7 +1197,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['유럽', '수생', '변신', '괴수'],
     summary: '호숫가에서 매혹적인 검은 말이나 인간으로 변신해 올라탄 자의 살을 붙인 채 물밑으로 끌고 가는 물의 정령.',
-    relatedIds: ['kraken', 'banshee'],
+    culture: ['스코틀랜드·게일 민속'],
+    origin: {
+      firstRecorded: '18세기 스코틀랜드 문헌·민속 채록 (게일어 수마 전승)',
+      culture: '스코틀랜드 게일(켈트)·북유럽 수마 전승 접점',
+      spread: '스코틀랜드 호수 지대 및 브리튼 제도',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'banshee', type: 'similar_to', confidence: 'probable', note: '게일 문화권의 냇가·익사/죽음 전승 맥락 공유' },
+      { targetId: 'kappa', type: 'similar_to', confidence: 'uncertain', note: '물가로 나그네를 끌어들여 익사시키는 수생 요괴 모티프' }
+    ],
+    relatedIds: ['banshee', 'kappa'],
     ready: true,
     red: {
       image: 'media/red/kelpie.webp',
@@ -1051,7 +1264,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['그리스', '키메라', '괴수', '금기'],
     summary: '무수한 독사의 머리카락과 상대를 돌로 굳게 만드는 시선을 지닌 그리스 신화 고르곤 세 자매 중 유일한 필멸자.',
-    relatedIds: ['zeus', 'pandoras-box'],
+    culture: ['고대 그리스 신화'],
+    origin: {
+      firstRecorded: '호메로스 · 헤시오도스 《신통기》(기원전 8~7세기)',
+      culture: '고대 지중해·그리스 신화',
+      spread: '그리스·로마 및 서양 미술 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'confirmed', note: '동일 고대 그리스 신화권의 대표적 여성형·키메라 괴수' },
+      { targetId: 'basilisk', type: 'similar_to', confidence: 'uncertain', note: '직시만으로 치명적이며 거울로 대처하는 시선 공포 모티프' }
+    ],
+    relatedIds: ['sphinx', 'basilisk'],
     ready: true,
     red: {
       image: 'media/red/medusa.webp',
@@ -1107,7 +1331,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['유럽', '드래곤', '키메라', '괴수'],
     summary: '시선과 숨결만으로 생명을 끊고 바위마저 부수지만 수탉 울음과 족제비·거울을 두려워하는 ‘뱀의 왕’.',
-    relatedIds: ['medusa', 'fafnir'],
+    culture: ['고대 로마 박물지', '중세 유럽 베스티아리'],
+    origin: {
+      firstRecorded: '대 플리니우스 《박물지》(기원후 1세기)',
+      culture: '고대 로마(북아프리카 독사 전승) → 중세 유럽 수탉-뱀 키메라 융합',
+      spread: '유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'manticore', type: 'similar_to', confidence: 'confirmed', note: '플리니우스 《박물지》와 중세 동물우화집 동일 문헌 계보 공유' },
+      { targetId: 'medusa', type: 'similar_to', confidence: 'uncertain', note: '응시 시선의 치명성과 거울 반사 약점을 공유하는 모티프' }
+    ],
+    relatedIds: ['manticore', 'medusa'],
     ready: true,
     red: {
       image: 'media/red/basilisk.webp',
@@ -1163,7 +1398,18 @@ export const ENTRIES = [
     caseType: 'artifact',
     tags: ['유럽', '유물', '금기'],
     summary: '비금속을 황금으로 바꾸고 불로장생의 영약을 만든다고 믿어진 서양 중세·르네상스 연금술의 궁극 물질.',
-    relatedIds: ['pandoras-box', 'fafnir'],
+    culture: ['헬레니즘·이슬람 연금술', '중세·르네상스 유럽 연금술'],
+    origin: {
+      firstRecorded: '알렉산드리아·이슬람 연금술(알익시르) → 12세기 라틴 유럽 문헌',
+      culture: '헬레니즘-이슬람-유럽 연금술 전통',
+      spread: '서유럽 전역 및 근대 화학사',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ouroboros', type: 'influenced_by', confidence: 'confirmed', note: '연금술 문헌에서 물질의 순환과 위대한 작업을 상징하는 핵심 도상 공유' },
+      { targetId: 'pandoras-box', type: 'similar_to', confidence: 'uncertain', note: '인간의 탐욕·금기와 맞닿아 있는 전설적 유물 모티프' }
+    ],
+    relatedIds: ['ouroboros', 'pandoras-box'],
     ready: true,
     red: {
       image: 'media/red/philosophers-stone.webp',
@@ -1219,7 +1465,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['중동', '수생', '괴수', '자연'],
     summary: '깊은 바다를 솥처럼 끓게 하는 고대 히브리 전승의 거대한 바다 뱀이자 혼돈의 수중 괴수.',
-    relatedIds: ['kraken', 'ymir'],
+    culture: ['고대 히브리·레반트 전승'],
+    origin: {
+      firstRecorded: '구약성경 《욥기》·《시편》·《이사야서》',
+      culture: '고대 근동·히브리 신화 (가나안 로타누 병행 전승)',
+      spread: '고대 근동 및 유대·기독교 문화권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'kraken', type: 'similar_to', confidence: 'uncertain', note: '심해에서 솟아올라 바다를 뒤흔드는 거대한 해양 괴수 모티프' },
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'uncertain', note: '세계를 두르거나 혼돈을 상징하는 거대한 뱀 도상 비교' }
+    ],
+    relatedIds: ['kraken', 'ouroboros'],
     ready: true,
     red: {
       image: 'media/red/leviathan.webp',
@@ -1270,12 +1527,23 @@ export const ENTRIES = [
     nameKo: '아누비스',
     nameEn: 'ANUBIS',
     nameOrig: 'Inpu / Ἄνουβις',
-    region: 'middle-east',
+    region: 'egypt',
     regionLabel: 'EGYPT',
     caseType: 'artifact',
-    tags: ['중동', '신격', '유물', '금기'],
+    tags: ['이집트', '신격', '유물', '금기'],
     summary: '죽은 자의 심장을 깃털과 저울에 달아 내세로 들일지 가리는 고대 이집트의 자칼 머리 장례·방부의 신.',
-    relatedIds: ['pandoras-box', 'philosophers-stone'],
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '고왕국 피라미드 텍스트 · 《사자의 서》 파피루스',
+      culture: '고대 이집트 장례·내세 신앙',
+      spread: '이집트 전역 및 헬레니즘 지중해권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '고대 이집트 《사자의 서》와 지하세계 서적 도상권에서 함께 확인됨' },
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'probable', note: '고대 이집트 무덤·신전 수호 도상 전통과 역사적으로 인접함' }
+    ],
+    relatedIds: ['ouroboros', 'sphinx'],
     ready: true,
     red: {
       image: 'media/red/anubis.webp',
@@ -1331,6 +1599,17 @@ export const ENTRIES = [
     caseType: 'phenomenon',
     tags: ['그리스', '드래곤', '변신'],
     summary: '자신의 꼬리를 삼키며 끝없는 순환과 재생을 상징하는 고대 그리스·이집트 연금술의 뱀.',
+    culture: ['고대 이집트', '헬레니즘 그리스 연금술'],
+    origin: {
+      firstRecorded: '투탕카멘 황금 사당(기원전 14세기) · 헬레니즘 《크리소포이아》',
+      culture: '고대 이집트 내세 도상 → 헬레니즘·그리스 연금술 정착',
+      spread: '이집트·지중해·유럽 연금술 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'anubis', type: 'influenced_by', confidence: 'probable', note: '투탕카멘 사당·《사자의 서》 계열 고대 이집트 지하세계 도상에서 초기 형태 확인' },
+      { targetId: 'philosophers-stone', type: 'influenced_by', confidence: 'confirmed', note: '서양 연금술에서 물질 순환을 뜻하는 핵심 상징으로 결합' }
+    ],
     relatedIds: ['anubis', 'philosophers-stone'],
     ready: true,
     red: {
@@ -1387,6 +1666,17 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['유럽', '괴수', '금기', '괴담'],
     summary: '닭다리 위에 선 오두막에 살며 절구를 타고 숲을 날아다니는 슬라브 민담의 마녀.',
+    culture: ['동슬라브 민담'],
+    origin: {
+      firstRecorded: '18~19세기 러시아·동슬라브 구전 민담 채록',
+      culture: '동슬라브 민속',
+      spread: '러시아·우크라이나·벨라루스 등 동유럽',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'wendigo', type: 'similar_to', confidence: 'uncertain', note: '깊은 겨울 숲의 고립과 식인 금기 모티프가 맞닿아 있음' },
+      { targetId: 'banshee', type: 'similar_to', confidence: 'uncertain', note: '죽음·경계의 문턱을 지키는 노파·여성 초자연 존재 모티프' }
+    ],
     relatedIds: ['wendigo', 'banshee'],
     ready: true,
     red: {
@@ -1443,7 +1733,18 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['인도', '수생', '괴수', '자연'],
     summary: '물속 보석 궁전에 살며 비와 강물을 다스리는 인도 신화의 다두(多頭) 코브라 종족.',
-    relatedIds: ['ouroboros', 'kraken'],
+    culture: ['인도 힌두·불교·자이나교 전승'],
+    origin: {
+      firstRecorded: '베다 후기 · 《마하바라타》 · 푸라나 문헌',
+      culture: '인도 아대륙 뱀 숭배 신앙',
+      spread: '인도·네팔·동남아시아 불교/힌두 문화권',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ouroboros', type: 'similar_to', confidence: 'uncertain', note: '우주를 지탱하거나 감싸는 신화적 거대 뱀 도상 비교' },
+      { targetId: 'kappa', type: 'similar_to', confidence: 'uncertain', note: '강·물과 비를 다스리며 물가 금기와 연결된 수생 영물 모티프' }
+    ],
+    relatedIds: ['ouroboros', 'kappa'],
     ready: true,
     red: {
       image: 'media/red/naga.webp',
@@ -1499,7 +1800,19 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['그리스', '키메라', '괴수', '금기'],
     summary: '사자의 몸과 날개, 여인의 얼굴로 길목에서 수수께끼를 내고 틀린 자를 삼키는 그리스 신화의 괴물.',
-    relatedIds: ['medusa', 'manticore'],
+    culture: ['고대 근동·이집트 수호상', '고대 그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》 (그리스) / 고대 이집트·근동 사자 수호상 선행',
+      culture: '고대 이집트·근동 도상 → 고대 그리스 괴물 서사 재편',
+      spread: '이집트·그리스·지중해 및 근대 유럽 미술',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'manticore', type: 'similar_to', confidence: 'probable', note: '사자 몸통과 인간 얼굴이 결합된 고대 근동-그리스 키메라 도상' },
+      { targetId: 'anubis', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 무덤·신전 수호상 전통이 그리스 전승에 선행 영향을 줌' },
+      { targetId: 'medusa', type: 'similar_to', confidence: 'confirmed', note: '동일 그리스 신화의 대표적 재앙 괴수 계보' }
+    ],
+    relatedIds: ['manticore', 'anubis', 'medusa'],
     ready: true,
     red: {
       image: 'media/red/sphinx.webp',
@@ -1555,6 +1868,17 @@ export const ENTRIES = [
     caseType: 'entity',
     tags: ['일본', '수생', '괴수', '괴담'],
     summary: '머리 위 접시의 물이 힘의 근원이며 강가에서 사람과 말을 물속으로 끌어들이는 일본 민담의 물귀신.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '에도 시대 문헌·도감 (도리야마 세키엔 1781 등)',
+      culture: '일본 수변·물의 신 신앙 및 익사 경계 민속',
+      spread: '일본 열도 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'kelpie', type: 'similar_to', confidence: 'uncertain', note: '물가에 선 사람과 가축을 물속으로 끌어들이는 전승 모티프 유사' },
+      { targetId: 'naga', type: 'similar_to', confidence: 'uncertain', note: '강과 물의 지배자·물에 대한 경계 민속 모티프' }
+    ],
     relatedIds: ['kelpie', 'naga'],
     ready: true,
     red: {
@@ -1611,7 +1935,18 @@ export const ENTRIES = [
     caseType: 'artifact',
     tags: ['한국', '괴수', '유물', '금기'],
     summary: '옳고 그름을 가려 악인을 들이받고 화재와 재앙을 막는다고 믿어 궁궐 앞에 세운 한국의 상상 속 수호 신수.',
-    relatedIds: ['gumiho', 'eoduksini'],
+    culture: ['한국 조선 민속', '중국 고대 《이물지》 신수 계보'],
+    origin: {
+      firstRecorded: '후한 《이물지》(중국 해치) → 조선 시대 궁궐 화기 방지 석상 정착',
+      culture: '중국 해치 전승 유래 · 조선 토착화',
+      spread: '한반도 및 동아시아',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'sphinx', type: 'similar_to', confidence: 'uncertain', note: '궁궐·문턱 앞에서 재앙을 막고 심판하는 사자형 석조 수호 신수 모티프' },
+      { targetId: 'gumiho', type: 'similar_to', confidence: 'uncertain', note: '중국 고대 문헌과 접속해 한국 고유 민속으로 토착화된 신수/요괴 맥락' }
+    ],
+    relatedIds: ['sphinx', 'gumiho'],
     ready: true,
     red: {
       image: 'media/red/haetae.webp',
