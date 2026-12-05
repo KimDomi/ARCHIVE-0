@@ -446,9 +446,8 @@ function renderRandomFilterModalContent() {
     { id: 'bookmarked', label: '즐겨찾기' }
   ];
   return `
-    <div class="modal-inner">
+    <div class="modal-inner filter-modal" role="dialog" aria-label="무작위 열람 필터">
       <div class="modal-top">
-        <h2>무작위 열람 필터 (${pool.length}편)</h2>
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
       <div class="modal-filter-group">
@@ -470,8 +469,8 @@ function renderRandomFilterModalContent() {
         </div>
       </div>
       <div class="modal-actions">
-        <button type="button" data-action="reset-random-filter"${hasActiveRandomFilter() ? '' : ' disabled'}>필터 초기화</button>
-        <button type="button" data-action="close">적용 후 닫기</button>
+        <button type="button" class="filter-reset-btn" data-action="reset-random-filter"${hasActiveRandomFilter() ? '' : ' disabled'}>초기화</button>
+        <button type="button" class="filter-apply-btn" data-action="apply-random-filter"${pool.length ? '' : ' disabled'}>${pool.length ? `열람 (${pool.length}편)` : '일치하는 항목 없음'}</button>
       </div>
     </div>
   `;
@@ -515,9 +514,8 @@ function renderIndexFilterModalContent() {
   const canReset = hasActiveIndexFilter() || Boolean(app.query.trim());
 
   return `
-    <div class="modal-inner">
+    <div class="modal-inner filter-modal" role="dialog" aria-label="사전 탐색 필터">
       <div class="modal-top">
-        <h2>탐색 필터 (${list.length}편)</h2>
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
       <div class="modal-filter-group">
@@ -551,8 +549,8 @@ function renderIndexFilterModalContent() {
         </div>
       </div>
       <div class="modal-actions">
-        <button type="button" data-action="clear-filters"${canReset ? '' : ' disabled'}>필터 초기화</button>
-        <button type="button" data-action="close">적용 후 닫기</button>
+        <button type="button" class="filter-reset-btn" data-action="clear-filters"${canReset ? '' : ' disabled'}>초기화</button>
+        <button type="button" class="filter-apply-btn" data-action="close">${list.length ? `보기 (${list.length}편)` : '일치하는 항목 없음'}</button>
       </div>
     </div>
   `;
@@ -1601,6 +1599,13 @@ document.addEventListener('click', (event) => {
     randomFilter.caseType = 'all';
     modalEl.innerHTML = renderRandomFilterModalContent();
     syncHeaderAndNav();
+  } else if (action === 'apply-random-filter') {
+    const pool = getRandomFilteredPool();
+    if (!pool.length) return;
+    closeModalWithZoom();
+    if (!app.activeEntryId || !pool.some((e) => e.id === app.currentId)) {
+      drawNextRandomEntry();
+    }
   } else if (action === 'set-theme') {
     const nextTheme = actionEl.dataset.themeOpt;
     if (settings.theme === nextTheme) return;
