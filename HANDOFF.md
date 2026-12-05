@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(34편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(36편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -102,7 +102,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (34편)
+## 5. 현재 수록된 항목 (36편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -140,5 +140,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `taotie` | 도철 | `entity` (개체) | `CASE / TAOTIE / CHINA` | `중국`, `괴수`, `금기` | [中國哲學書電子化計劃 《산해경》](https://ctext.org/shan-hai-jing/bei-shan-jing/zh), [Britannica](https://www.britannica.com/art/taotie), [영문 위키백과](https://en.wikipedia.org/wiki/Taotie) |
 | `garuda` | 가루다 | `entity` (개체) | `CASE / GARUDA / INDIA` | `인도`, `괴조`, `자연` | [V&A Museum](https://collections.vam.ac.uk/item/O68216/painting-garuda-returning-with-the-vase/), [Britannica](https://www.britannica.com/topic/Garuda), [영문 위키백과](https://en.wikipedia.org/wiki/Garuda) |
 | `golem` | 골렘 | `entity` (개체) | `CASE / GOLEM / EUROPE` | `유럽`, `거인`, `금기` | [Jewish Encyclopedia](https://jewishencyclopedia.com/articles/6777-golem), [Britannica](https://www.britannica.com/topic/golem-Jewish-folklore), [영문 위키백과](https://en.wikipedia.org/wiki/Golem) |
+| `ahuizotl` | 아후이조틀 | `entity` (개체) | `CASE / AHUIZOTL / MESOAMERICA` | `아메리카`, `수생`, `괴수`, `금기` | [Digital Florentine Codex (Getty)](https://florentinecodex.getty.edu/en/book/11/folio/72v), [Commons 부조](https://commons.wikimedia.org/wiki/File:AhuitzotlGlyphHarvard.jpg), [영문 위키백과](https://en.wikipedia.org/wiki/Ahuizotl_(mythology)) |
+| `fenrir` | 펜리르 | `entity` (개체) | `CASE / FENRIR / NORDIC` | `북유럽`, `괴수`, `금기` | [Wikisource 《산문 에다》](https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning), [MyNDIR (SÁM 66)](https://myndir.uvic.ca/SAM66-078v.html), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%8E%9C%EB%A6%AC%EB%A5%B4), [영문 위키백과](https://en.wikipedia.org/wiki/Fenrir) |
 
-> **수록 현황**: 총 34편 (`entity` 24편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: 총 36편 (`entity` 26편 · `phenomenon` 6편 · `remnant` 2편 · `artifact` 2편) 모두 **26종 통합 태그 전량 사용 완료**, 전량 `caseType` · `culture` · `origin` · `relations` 분류 및 Red 도판·Blue 도판(또는 미수록 사유) 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

@@ -2331,6 +2331,143 @@ export const ENTRIES = [
         { label: 'Wikipedia — Golem', url: 'https://en.wikipedia.org/wiki/Golem' }
       ]
     }
+  },
+  {
+    id: 'ahuizotl',
+    no: 46,
+    nameKo: '아후이조틀',
+    nameEn: 'AHUIZOTL',
+    nameOrig: 'Āhuitzotl',
+    region: 'americas-other',
+    regionLabel: 'MESOAMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '수생', '괴수', '금기'],
+    summary: '아기 울음소리로 행인을 물가로 유인한 뒤 꼬리 끝의 사람 손으로 붙잡아 물속으로 끌고 간다는 아즈텍 신화의 수생 괴수.',
+    culture: ['아즈텍·메소아메리카 나와(Nahua) 신화'],
+    origin: {
+      firstRecorded: '베르나르디노 데 사아군 《플로렌스 코덱스》(1577년 완간) 제11권 및 16세기 테포스틀란 부조',
+      culture: '고대 중앙 멕시코 아즈텍 수계·비의 신(틀랄록) 신앙',
+      spread: '멕시코 계곡 텍스코코 호수 일대 및 메소아메리카 전승',
+      certainty: 'probable'
+    },
+    relations: [
+      { targetId: 'kelpie', type: 'similar_to', confidence: 'uncertain', note: '물가에 다가온 희생자를 붙잡아 물속으로 끌고 들어가 익사시키는 수생 포식 전승' },
+      { targetId: 'kappa', type: 'similar_to', confidence: 'uncertain', note: '익사자의 신체 부위를 취하고 물가 접근을 경계하게 만드는 민속적 금기' }
+    ],
+    relatedIds: ['kelpie', 'kappa'],
+    ready: true,
+    red: {
+      image: 'media/red/ahuizotl.webp',
+      epigraph: '갈대 너머 울음소리를 따라 비추자 젖은 꼬리 끝의 다섯 손가락이 말뚝을 움켜쥐고 있었다.',
+      paragraphs: [
+        '야간 수로 순찰 중이던 방수 손전등 불빛이 갈대밭 뒤편의 탁한 수면을 비추던 찰나, 시커먼 거품이 솟으며 물결이 크게 일렁였다. 반쯤 가라앉은 몸체는 좀처럼 윤곽을 드러내지 않았으나, 미끄러운 털로 덮인 긴 꼬리 끝만은 솟아올라 사람과 똑같은 다섯 손가락을 펼친 채 이끼 낀 말뚝을 움켜쥐고는 이내 검은 물속으로 미끄러져 잠겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:AhuitzotlGlyphHarvard.jpg (Public domain)
+      image: 'media/blue/ahuizotl.webp',
+      caption: '테포스틀란 신전 석조 부조(약 1500년) 복제본의 아후이조틀 도상 — 말린 꼬리 끝의 사람 손과 물결 문양이 새겨져 있다, 하버드 피바디 박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아후이조틀(Āhuitzotl)은 아즈텍 신화에서 텍스코코 호수와 수로에 서식하며 물가로 다가온 사람을 익사시킨다고 전해진 수생 괴수다. 작은 개나 수달을 닮은 매끄러운 검은 몸체를 지녔으며, 무엇보다 길게 뻗은 꼬리 끝에 사람이나 원숭이와 흡사한 다섯 손가락의 손이 달려 있다는 기이한 외형으로 기록됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나와틀어 ‘아후이초틀(āhuitzotl)’은 ‘물(ātl)’과 ‘가시(huitztli)’가 결합해 ‘물의 가시 돋친 존재’라는 뜻을 지니며, 물에서 나와 몸을 털면 젖은 털이 가시처럼 뾰족하게 뭉친다고 묘사된 데서 비롯했다. 16세기 프란치스코회 수도사 베르나르디노 데 사아군이 나와족 원로들의 구술을 묶은 《플로렌스 코덱스》 제11권과 테포스틀란 석조 부조 등에 상세히 전하며, 아즈텍 제8대 황제 아우이초틀의 이름이자 상징 문장으로도 쓰였다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 아후이조틀은 비와 물의 신 틀랄록과 물의 여신 찰치우틀리쿠에의 사자로 여겨졌다. 아기 울음소리를 흉내 내거나 물고기와 개구리를 수면 위로 몰아 어부를 유인한 뒤 꼬리 끝의 손으로 발목을 낚아채 물속으로 끌고 갔다고 한다. 시신은 눈·치아·손톱만 사라진 채 떠올랐고 신들의 선택을 받아 틀랄로칸 낙원으로 갔다고 믿었기에 사제만 수습할 수 있었다는 금기가 따랐다. 현대 생물학에서는 열대 수달이나 물주머니쥐(야폭)의 특징이 구술 과정에서 과장·신화화됐다고 보기도 한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '메소아메리카를 대표하는 수생 괴수 도상으로서 판타지 소설과 테이블탑 RPG, 게임 등에서 독특한 신체 구조를 지닌 습지·강가 몬스터로 자주 차용된다. 《던전 앤 드래곤》과 《패스파인더》 RPG의 괴물 도감에 수록됐으며, 《마이 리틀 포니: 우정은 마법》과 《신비아파트》 등 애니메이션·창작물에서도 아즈텍 계통의 괴수나 캐릭터 모티프로 재해석됐다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Digital Florentine Codex (Getty) — Book 11 Folio 72v', url: 'https://florentinecodex.getty.edu/en/book/11/folio/72v' },
+        { label: 'Wikimedia Commons — Tepoztlán Ahuizotl Relief Cast', url: 'https://commons.wikimedia.org/wiki/File:AhuitzotlGlyphHarvard.jpg' },
+        { label: 'Wikipedia — Ahuizotl (mythology)', url: 'https://en.wikipedia.org/wiki/Ahuizotl_(mythology)' }
+      ]
+    }
+  },
+  {
+    id: 'fenrir',
+    no: 47,
+    nameKo: '펜리르',
+    nameEn: 'FENRIR',
+    nameOrig: 'Fenrir / Fenrisúlfr',
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '금기'],
+    summary: '신들의 기만으로 쇠사슬과 마법 끈에 묶였으나 라그나로크의 날 풀려나 최고신 오딘을 삼킨다는 북유럽 신화의 거대 늑대.',
+    culture: ['북유럽·노르드 에다(Edda) 신화 계보'],
+    origin: {
+      firstRecorded: '《고 에다》(무녀의 예언 등 9~13세기 전승) 및 스노리 스투를루손 《산문 에다》 〈길피의 속임수〉(약 1220년)',
+      culture: '중세 아이슬란드·스칸디나비아 게르만·노르드 종말 신화',
+      spread: '북유럽 전역 및 현대 게르만·영미권 문헌 전승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'ymir', type: 'similar_to', confidence: 'confirmed', note: '《에다》 문헌군 내 북유럽 신화 우주관과 서리 거인 혈통 맥락 공유' },
+      { targetId: 'fafnir', type: 'similar_to', confidence: 'confirmed', note: '동일한 북유럽 에다 전승에 수록된 대표적 종말·파멸의 괴수' }
+    ],
+    relatedIds: ['ymir', 'fafnir'],
+    ready: true,
+    red: {
+      image: 'media/red/fenrir.webp',
+      epigraph: '눈보라가 바위 틈새를 스치자 끊어진 쇠사슬 사이로 거대한 송곳니가 어둠을 갈랐다.',
+      paragraphs: [
+        '고산 빙하 협곡 초소의 서치라이트가 거센 눈보라를 가르고 찢어진 바위 틈을 비췄다. 매서운 눈발 아래 얼음층에 처박힌 채 두껍게 끊어진 고대 쇠사슬이 먼저 잡혔고, 암반 안쪽 칠흑 같은 어둠 끄트머리에서 서리가 엉킨 시커먼 늑대 주둥이와 사람의 팔뚝만 한 송곳니 윤곽만이 찰나의 빛을 받아 섬뜩하게 드러났다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_78v,_Fenrir_and_T%C3%BDr.jpg (Public domain)
+      image: 'media/blue/fenrir.webp',
+      caption: '아이슬란드 필사본 SÁM 66(78v, 1765~1766년, 야코프 시구르드손)에 묘사된 펜리르와 티르 — 늑대의 아가리에 오른손을 넣은 티르가 그려져 있다 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '펜리르(Fenrir) 또는 펜리스울프르(Fenrisúlfr)는 북유럽 신화에서 로키와 여거인 앙그르보다 사이에서 태어난 거대한 늑대다. 라그나로크(신들의 황혼)가 도래하면 속박을 끊고 해방되어 최고신 오딘을 삼킨 뒤, 오딘의 아들 비다르에게 죽임을 당하는 종말 서사의 핵심적 파멸수로 전승된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘펜리르’는 ‘늪(fen)에 사는 자’라는 뜻으로 해석되며, 문헌에서는 ‘명성 높은 늑대’를 뜻하는 흐로드비트니르(Hróðvitnir)나 ‘반(Ván) 강의 괴물’을 가리키는 바나간드르(Vánagandr)로도 불린다. 《고 에다》의 〈무녀의 예언〉과 〈바프스루드니르가 말하기를〉에 예언의 일부가 전하며, 스노리 스투를루손이 1220년경 집필한 《산문 에다》 〈길피의 속임수〉에서 포박과 최후가 가장 상세히 체계화됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아스가르드의 신들은 펜리르가 하루가 다르게 거대해지고 불길한 예언이 따르자, 힘겨루기 놀이로 속여 쇠사슬 레딩그와 드로미를 차례로 채웠으나 펜리르는 모두 손쉽게 끊어 버렸다. 결국 난쟁이들이 고양이 발소리·여자의 수염·산의 뿌리 등 존재하지 않는 여섯 가지 재료로 벼린 마법의 비단 끈 글레이프니르가 동원됐고, 의심을 품은 펜리르를 안심시키려 전쟁신 티르가 오른손을 입 안에 담보로 넣었다가 맹약이 깨지자 손목을 잃고 말았다. 입에 칼이 괴어진 채 바위 깊이 묶인 펜리르는 입에서 거품과 강물 ‘반’을 흘리다 라그나로크의 대지진과 함께 풀려나 오딘을 쓰러뜨린 뒤 비다르에게 턱이 찢겨 최후를 맞는다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '막강한 힘과 배신의 상처, 종말을 예고하는 속박된 야수라는 서사 덕분에 판타지 문학과 게임에서 가장 널리 재해석되는 신화 괴수 중 하나다. 《파이널 판타지》 시리즈의 소환수와 《갓 오브 워 라그나로크》의 거대 늑대, 마블 코믹스 및 《페이트》 시리즈의 영령·마수 설정 등 수많은 현대 매체에서 강렬한 원형으로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — The Prose Edda (Gylfaginning)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning' },
+        { label: 'MyNDIR (UVic) — SÁM 66, f. 78v The Binding of Fenrir', url: 'https://myndir.uvic.ca/SAM66-078v.html' },
+        { label: '위키백과 — 펜리르', url: 'https://ko.wikipedia.org/wiki/%ED%8E%9C%EB%A6%AC%EB%A5%B4' },
+        { label: 'Wikipedia — Fenrir', url: 'https://en.wikipedia.org/wiki/Fenrir' }
+      ]
+    }
   }
 ];
 
