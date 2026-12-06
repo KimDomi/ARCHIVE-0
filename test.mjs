@@ -23,7 +23,9 @@ assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should 
 const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
 
-for (const e of READY_ENTRIES) {
+const EPIGRAPH_MODERN_LEAK_RE = /(카메라|블랙박스|렌즈|모니터|화면|영상|녹화|필름|레이더|센서|음향|전조등|가로등|병동|맥박|셔터|트레일캠|헤드라이트|콘크리트|기온계|통신|정전기|시계|화소|등대|방위각|지진계|드론|액션캠|테이프|파형|타임랩스|열화상)/;
+
+for (const e of ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
   assert.ok(Array.isArray(e.culture) && e.culture.length >= 1, `Missing culture array on ${e.id}`);
@@ -71,6 +73,7 @@ for (const e of READY_ENTRIES) {
   const epi = (e.red?.epigraph || '').trim();
   const stemCode = epi.length >= 3 ? epi.charCodeAt(epi.length - 3) : 0;
   assert.ok(epi.endsWith('다.') && stemCode >= 0xAC00 && stemCode <= 0xD7A3 && (stemCode - 0xAC00) % 28 === 20, `Red epigraph must end in past tense (~였다/~었다) on ${e.id}: ${epi}`);
+  assert.equal(EPIGRAPH_MODERN_LEAK_RE.test(epi), false, `Red epigraph must not contain modern equipment terms on ${e.id}: ${epi}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
   assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
   const redJoined = [e.red.epigraph, ...e.red.paragraphs].join('\n');
