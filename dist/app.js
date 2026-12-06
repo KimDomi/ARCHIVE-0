@@ -1415,7 +1415,7 @@ function renderDictionaryResultsHtml(list) {
     const pageItems = accessible.slice(start, end);
     const cards = pageItems.map((e) => (
       mode === 'red'
-        ? { id: e.id, mode: 'red', name: `CASE / ${getCaseName(e)}`, tag: `${e.regionLabel}${e.hidden ? ' · 숨김' : ''}`, src: e.red?.image ? getThumbSrc(e, 'red') : null }
+        ? { id: e.id, mode: 'red', name: getCaseName(e), tag: `${e.regionLabel}${e.hidden ? ' · 숨김' : ''}`, src: e.red?.image ? getThumbSrc(e, 'red') : null }
         : { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null }
     ));
     const pageMeta = totalPages > 1 ? `<span class="summary-page-meta"> · ${page} / ${totalPages}쪽</span>` : '';
@@ -2120,12 +2120,45 @@ function switchTab(tab) {
   if (settings.pillMode === 'red') triggerVhsTransition();
 }
 
+function captureVisibleListAnchor() {
+  if (!mainEl || typeof mainEl.querySelectorAll !== 'function' || typeof window === 'undefined') return null;
+  const headerH = document.querySelector?.('header')?.getBoundingClientRect?.()?.height || 56;
+  const navH = document.querySelector?.('nav[aria-label="주 메뉴"]')?.getBoundingClientRect?.()?.height || 64;
+  const viewportH = window.innerHeight || 800;
+  const targetY = headerH + 36;
+  const cards = mainEl.querySelectorAll('.plate-tile, .entry-row');
+  let best = null;
+  let bestDist = Infinity;
+  for (const card of cards || []) {
+    const trigger = card.querySelector?.('[data-action="open-entry"]');
+    const entryId = trigger?.dataset?.entryId;
+    if (!entryId || typeof card.getBoundingClientRect !== 'function') continue;
+    const rect = card.getBoundingClientRect();
+    if (rect.bottom <= headerH + 8 || rect.top >= viewportH - navH - 8) continue;
+    const dist = Math.abs(rect.top - targetY);
+    if (dist < bestDist) {
+      bestDist = dist;
+      best = { entryId, top: rect.top };
+    }
+  }
+  return best;
+}
+
 function switchPill(mode) {
   if (settings.pillMode === mode) return;
   const keepY = window.scrollY || 0;
+  const inIndex = !app.activeEntryId && app.activeTab === 'index';
+  const anchor = inIndex && keepY > 2 ? captureVisibleListAnchor() : null;
   settings = saveSettings({ ...settings, pillMode: mode });
   applySettingsToDocument(settings);
-  render(keepY);
+  if (anchor) {
+    render(0, { skipScroll: true });
+    if (!scrollToListEntry(anchor.entryId, anchor.top)) {
+      window.scrollTo?.({ top: keepY, behavior: 'instant' });
+    }
+  } else {
+    render(keepY);
+  }
   triggerVhsTransition();
 }
 

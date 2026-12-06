@@ -1201,12 +1201,12 @@ main#main {
   text-align: left;
   contain: layout style;
   content-visibility: auto;
-  contain-intrinsic-size: auto 260px;
+  contain-intrinsic-size: auto 240px;
 }
 .plate-tile-img-btn {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--plate-bg);
   contain: layout paint style;
