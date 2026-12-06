@@ -1306,30 +1306,40 @@ main#main {
   margin: 2px 0 0;
 }
 
-/* Red Mode Evidence Polaroid Gallery (Lightweight SX-70 / 600 Darkroom Prints) */
+/* Red Mode Evidence Polaroid Gallery (Balanced SX-70 / 600 Darkroom Prints) */
 .gallery-grid.is-polaroid-grid {
-  gap: 20px 14px;
-  padding: 8px 4px 24px;
+  gap: 24px 16px;
+  padding: 10px 4px 24px;
 }
 .plate-tile.is-polaroid {
   position: relative;
-  background: #d8d2c5;
+  background: linear-gradient(172deg, #e1dcd1 0%, #d2ccc0 100%);
   border: 1px solid rgba(255, 250, 240, 0.24);
   border-radius: 2px;
   padding: 10px 10px 0;
   overflow: visible;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.42);
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
   contain-intrinsic-size: auto 280px;
+}
+.plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-1.35deg); }
+.plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(1.05deg); }
+.plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.75deg); }
+html[data-animations="off"] .plate-tile.is-polaroid:nth-child(n) {
+  transform: none;
 }
 @media (hover: hover) and (pointer: fine) {
   .plate-tile.is-polaroid {
-    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
   }
   .plate-tile.is-polaroid:hover,
   .plate-tile.is-polaroid:focus-visible {
-    transform: translateY(-3px);
+    transform: rotate(0deg) translateY(-3px) scale(1.01);
     z-index: 3;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.56);
+    box-shadow:
+      0 10px 20px rgba(0, 0, 0, 0.58),
+      inset 0 1px 0 rgba(255, 255, 255, 0.52);
   }
 }
 .plate-tile.is-polaroid .plate-tile-img-btn {
@@ -1338,6 +1348,7 @@ main#main {
   background: #060708;
   border-radius: 1px;
   border: 1px solid rgba(18, 16, 13, 0.55);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.38);
 }
 .plate-tile.is-polaroid .plate-tile-foot {
   min-height: 58px;
@@ -1392,6 +1403,12 @@ main#main {
 .gallery-grid.is-dense-grid .plate-tile.is-polaroid {
   padding: 6px 6px 0;
   contain-intrinsic-size: auto 210px;
+}
+.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-0.8deg); }
+.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(0.65deg); }
+.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.5deg); }
+html[data-animations="off"] .gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(n) {
+  transform: none;
 }
 .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-foot {
   min-height: 44px;
