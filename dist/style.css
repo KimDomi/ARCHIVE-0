@@ -1200,6 +1200,8 @@ main#main {
   flex-direction: column;
   text-align: left;
   contain: layout style;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
 }
 .plate-tile-img-btn {
   display: block;
@@ -1230,11 +1232,7 @@ main#main {
   object-fit: cover;
   display: block;
 }
-.plate-tile-img-btn img.is-red {
-  filter: contrast(1.07) saturate(0.82) brightness(0.95);
-}
-[data-img-loading="1"],
-.plate-tile.is-polaroid .plate-tile-img-btn[data-img-loading="1"] {
+[data-img-loading="1"] {
   background: linear-gradient(
     110deg,
     var(--plate-bg) 25%,
@@ -1243,6 +1241,12 @@ main#main {
   );
   background-size: 220% 100%;
   animation: imgLoadingShimmer 1.25s ease-in-out infinite;
+}
+.plate-tile-img-btn[data-img-loading="1"],
+.plate-tile.is-polaroid .plate-tile-img-btn[data-img-loading="1"] {
+  background: var(--plate-bg);
+  background-size: auto;
+  animation: none;
 }
 [data-img-loading="1"] img {
   opacity: 0;
@@ -1273,7 +1277,7 @@ main#main {
 }
 .plate-tile-foot {
   width: 100%;
-  padding: 8px 6px 8px 10px;
+  padding: 8px 10px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1301,49 +1305,31 @@ main#main {
   color: var(--muted);
   margin: 2px 0 0;
 }
-.plate-tile .card-icon-btn {
-  width: 26px;
-  height: 26px;
-}
-.plate-tile .card-icon-btn .ui-icon {
-  width: 15px;
-  height: 15px;
-}
 
 /* Red Mode Evidence Polaroid Gallery (Lightweight SX-70 / 600 Darkroom Prints) */
 .gallery-grid.is-polaroid-grid {
-  gap: 24px 16px;
-  padding: 10px 4px 24px;
+  gap: 20px 14px;
+  padding: 8px 4px 24px;
 }
 .plate-tile.is-polaroid {
   position: relative;
-  background-color: #d9d3c7;
-  background-image:
-    radial-gradient(ellipse at 22% 16%, rgba(255, 252, 244, 0.4) 0%, transparent 58%),
-    radial-gradient(ellipse at 85% 92%, rgba(92, 78, 58, 0.2) 0%, transparent 54%),
-    linear-gradient(170deg, #e2ddd2 0%, #d4cec1 58%, #c6bfb0 100%);
+  background: #d8d2c5;
   border: 1px solid rgba(255, 250, 240, 0.24);
   border-radius: 2px;
   padding: 10px 10px 0;
   overflow: visible;
-  box-shadow:
-    0 6px 14px rgba(0, 0, 0, 0.52),
-    inset 0 1px 0 rgba(255, 255, 255, 0.48);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.42);
+  contain-intrinsic-size: auto 280px;
 }
-.plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-1.5deg); }
-.plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(1.15deg); }
-.plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.8deg); }
 @media (hover: hover) and (pointer: fine) {
   .plate-tile.is-polaroid {
-    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
   }
   .plate-tile.is-polaroid:hover,
   .plate-tile.is-polaroid:focus-visible {
-    transform: rotate(0deg) translateY(-4px) scale(1.012);
+    transform: translateY(-3px);
     z-index: 3;
-    box-shadow:
-      0 14px 28px rgba(0, 0, 0, 0.68),
-      inset 0 1px 0 rgba(255, 255, 255, 0.58);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.56);
   }
 }
 .plate-tile.is-polaroid .plate-tile-img-btn {
@@ -1352,37 +1338,12 @@ main#main {
   background: #060708;
   border-radius: 1px;
   border: 1px solid rgba(18, 16, 13, 0.55);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.42);
-}
-.plate-tile.is-polaroid .plate-tile-img-btn::after {
-  content: "";
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.48) 100%),
-    linear-gradient(126deg, rgba(255, 255, 255, 0.11) 0%, transparent 40%, rgba(0, 0, 0, 0.16) 100%);
-}
-.plate-tile.is-polaroid .plate-tile-img-btn img.is-red {
-  filter: contrast(1.13) saturate(0.7) brightness(0.88) sepia(0.11);
 }
 .plate-tile.is-polaroid .plate-tile-foot {
   min-height: 58px;
-  padding: 14px 2px 18px 4px;
+  padding: 14px 4px 18px;
   align-items: flex-start;
   justify-content: space-between;
-}
-.plate-tile.is-polaroid .card-icon-btn {
-  color: rgba(58, 52, 44, 0.56);
-}
-@media (hover: hover) and (pointer: fine) {
-  .plate-tile.is-polaroid .card-icon-btn:hover {
-    color: rgba(30, 27, 23, 0.92);
-  }
-}
-.plate-tile.is-polaroid .card-read-btn.active,
-.plate-tile.is-polaroid .card-bookmark-btn.active {
-  color: #a62b28;
 }
 .plate-tile.is-polaroid .plate-tile-name {
   font-family: var(--font-mono);
@@ -1407,19 +1368,11 @@ main#main {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
 }
+.gallery-grid.is-dense-grid .plate-tile {
+  contain-intrinsic-size: auto 195px;
+}
 .gallery-grid.is-dense-grid .plate-tile-foot {
-  padding: 6px 4px 6px 7px;
-}
-.gallery-grid.is-dense-grid .card-quick-actions {
-  gap: 0;
-}
-.gallery-grid.is-dense-grid .card-icon-btn {
-  width: 22px;
-  height: 22px;
-}
-.gallery-grid.is-dense-grid .card-icon-btn .ui-icon {
-  width: 13px;
-  height: 13px;
+  padding: 6px 8px;
 }
 .gallery-grid.is-dense-grid .plate-tile-name {
   font-size: 0.72rem;
@@ -1438,13 +1391,11 @@ main#main {
 }
 .gallery-grid.is-dense-grid .plate-tile.is-polaroid {
   padding: 6px 6px 0;
+  contain-intrinsic-size: auto 210px;
 }
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-0.85deg); }
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(0.75deg); }
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.55deg); }
 .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-foot {
   min-height: 44px;
-  padding: 8px 1px 10px 2px;
+  padding: 8px 3px 10px;
 }
 .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-name {
   font-size: 0.62rem;
@@ -2088,9 +2039,5 @@ dialog#modal.is-lightbox::backdrop {
   .bottom-nav {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
-  }
-  .plate-tile-img-btn img.is-red,
-  .plate-tile.is-polaroid .plate-tile-img-btn img.is-red {
-    filter: none;
   }
 }

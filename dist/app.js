@@ -59,34 +59,16 @@ function handleImageError(img) {
   }
 }
 
-let imgFallbackTimer = null;
 function syncLoadedImages() {
   if (typeof document === 'undefined') return;
-  const pending = document.querySelectorAll('[data-img-loading] img[data-track-src]');
-  pending.forEach((img) => {
-    if (img.complete && img.naturalWidth > 0) {
-      markImageLoaded(img);
-    }
-  });
-  if (typeof requestAnimationFrame === 'function') {
-    requestAnimationFrame(() => {
-      document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
-        if (img.complete && img.naturalWidth > 0) markImageLoaded(img);
-      });
+  const checkReady = () => {
+    document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
+      if (img.complete && img.naturalWidth > 0) markImageLoaded(img);
     });
-  }
-  if (imgFallbackTimer) clearTimeout(imgFallbackTimer);
-  if (pending.length) {
-    imgFallbackTimer = setTimeout(() => {
-      document.querySelectorAll('[data-img-loading] img[data-track-src]').forEach((img) => {
-        if (img.complete) {
-          if (img.naturalWidth > 0) markImageLoaded(img);
-          else handleImageError(img);
-        } else {
-          img.closest?.('[data-img-loading]')?.removeAttribute?.('data-img-loading');
-        }
-      });
-    }, 1500);
+  };
+  checkReady();
+  if (typeof requestAnimationFrame === 'function') {
+    requestAnimationFrame(checkReady);
   }
 }
 
@@ -1400,7 +1382,6 @@ function renderDictionaryResultsHtml(list) {
                   <span class="plate-tile-name" style="display:block;">${escapeHtml(c.name)}</span>
                   ${c.tag ? `<span class="plate-tile-tag" style="display:block;">${escapeHtml(c.tag)}</span>` : ''}
                 </button>
-                ${renderCardQuickActionsHtml(c.id)}
               </div>
             </div>
           `;
