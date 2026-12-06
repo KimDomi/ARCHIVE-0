@@ -113,7 +113,7 @@ assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) =>
 assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
-assert.equal(koSorted[koSorted.length - 1].id, 'xingtian', 'Last Korean-sorted visible entry should be 형천');
+assert.equal(koSorted[koSorted.length - 1].id, 'hydra', 'Last Korean-sorted visible entry should be 히드라');
 const xiezhiEntry = ENTRY_MAP.get('xiezhi');
 assert.ok(xiezhiEntry.relations.some((r) => r.targetId === 'haetae' && r.type === 'origin'), 'xiezhi should reference haetae as origin');
 const kitsuneEntry = ENTRY_MAP.get('kitsune');
@@ -130,7 +130,7 @@ assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl'
 const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
-assert.equal(READY_ENTRIES.length, 72, 'Expected 72 visible entity+phenomenon entries');
+assert.equal(READY_ENTRIES.length, 100, 'Expected 100 visible entity+phenomenon entries');
 assert.equal(HIDDEN_ENTRIES.length, 39, 'Expected 39 hidden artifact+remnant entries');
 for (const e of ENTRIES) {
   const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant';
@@ -139,6 +139,13 @@ for (const e of ENTRIES) {
   assert.equal(filterEntries({}).some((x) => x.id === e.id), !shouldHide, `Visible filterEntries mismatch on ${e.id}`);
   assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), shouldHide, `Hidden filterEntries mismatch on ${e.id}`);
 }
+assert.equal(ENTRY_MAP.get('changgwi')?.blue?.image, null, 'changgwi without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('churel')?.blue?.image, null, 'churel without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('mapinguari')?.blue?.image, null, 'mapinguari without verified historical illustration must keep blue.image empty');
+assert.ok(ENTRY_MAP.get('tezcatlipoca').relations.some((r) => r.targetId === 'smoking-mirror' && r.type === 'origin'));
+assert.ok(ENTRY_MAP.get('hydra').relations.some((r) => r.targetId === 'typhon' && r.type === 'derived_from'));
+assert.ok(ENTRY_MAP.get('osiris').relations.some((r) => r.targetId === 'duat' && r.type === 'origin'));
+assert.ok(ENTRY_MAP.get('surtr').relations.some((r) => r.targetId === 'fimbulwinter' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('tamatebako').relations.some((r) => r.targetId === 'pandoras-box' && r.type === 'similar_to'));
 assert.ok(ENTRY_MAP.get('yomotsu-hirasaka').relations.some((r) => r.targetId === 'amaterasu' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('lake-avernus').relations.some((r) => r.targetId === 'cerberus' && r.type === 'influenced_by'));
