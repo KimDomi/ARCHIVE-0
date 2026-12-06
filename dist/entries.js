@@ -9419,21 +9419,48 @@ export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
 const koCollator = new Intl.Collator('ko');
 
-export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', sort = 'seq', hiddenMode = 'visible' } = {}) {
+export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
   const q = query.trim().toLowerCase();
+  const normalizedScope = scope === 'title' || scope === 'body' ? scope : 'all';
   const list = ENTRIES.filter((e) => {
     if (hiddenMode === 'visible' && e.hidden) return false;
     if (hiddenMode === 'only' && !e.hidden) return false;
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;
-    const qOk = !q
-      || e.nameKo.toLowerCase().includes(q)
-      || (e.nameEn || '').toLowerCase().includes(q)
-      || (e.nameOrig || '').toLowerCase().includes(q)
-      || (e.aliases || []).some((a) => a.toLowerCase().includes(q))
-      || (e.summary || '').toLowerCase().includes(q)
-      || (e.tags || []).some((t) => t.toLowerCase().includes(q));
+    let qOk = true;
+    if (q) {
+      const titleHit =
+        e.nameKo.toLowerCase().includes(q)
+        || (e.nameEn || '').toLowerCase().includes(q)
+        || (e.nameOrig || '').toLowerCase().includes(q)
+        || (e.aliases || []).some((a) => a.toLowerCase().includes(q));
+      if (normalizedScope === 'title') {
+        qOk = titleHit;
+      } else {
+        const bodyHit =
+          (e.summary || '').toLowerCase().includes(q)
+          || (e.tags || []).some((t) => t.toLowerCase().includes(q))
+          || (e.culture || []).some((c) => c.toLowerCase().includes(q))
+          || (e.origin?.culture || '').toLowerCase().includes(q)
+          || (e.origin?.firstRecorded || '').toLowerCase().includes(q)
+          || (e.origin?.spread || '').toLowerCase().includes(q)
+          || (e.red?.epigraph || '').toLowerCase().includes(q)
+          || (e.red?.paragraphs || []).some((p) => p.toLowerCase().includes(q))
+          || (e.blue?.sections || []).some((s) =>
+            (s.title || '').toLowerCase().includes(q)
+            || (s.paragraphs || []).some((p) => p.toLowerCase().includes(q))
+          )
+          || (e.traditions || []).some((tr) =>
+            (tr.culture || '').toLowerCase().includes(q)
+            || (tr.names || []).some((n) => n.toLowerCase().includes(q))
+            || (tr.appearance || '').toLowerCase().includes(q)
+            || (tr.characteristics || '').toLowerCase().includes(q)
+            || (tr.folklore || '').toLowerCase().includes(q)
+          );
+        qOk = normalizedScope === 'body' ? bodyHit : (titleHit || bodyHit);
+      }
+    }
     return regionOk && tagOk && caseTypeOk && qOk;
   });
   if (sort === 'ko') {
