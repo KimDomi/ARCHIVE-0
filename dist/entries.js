@@ -3826,6 +3826,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/will-o-the-wisp.webp',
       epigraph: '습지 안개 너머 등불처럼 일렁이며 나그네를 부르던 푸른 불꽃은, 발을 딛는 순간 수렁 깊은 곳으로 꺼졌다.',
@@ -4632,6 +4633,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/doppelganger.webp',
       epigraph: '숲길 황혼 속에서 자신을 빼닮은 또 하나의 그림자와 마주한 자는 머지않아 이승의 명줄을 거두게 되었다.',
@@ -4698,6 +4700,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['avalon'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/fata-morgana.webp',
       epigraph: '고요한 해협 수면 위로 솟아오른 수정 성채와 돛대는 손을 뻗는 찰나 깨져 뱃사람을 암초 위로 이끌었다.',
@@ -4765,6 +4768,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['naglfar', 'surtr'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/bifrost.webp',
       epigraph: '하늘과 땅 사이에 걸린 타오르는 삼색 무지개 다리는, 거인 무리의 발굽 무게에 끝내 무너질 운명이었다.',
@@ -5970,6 +5974,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['niflheim', 'surtr'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/fimbulwinter.webp',
       epigraph: '여름 없이 세 해를 내리 이어진 겨울 바람 속에서, 태양은 빛을 잃고 살아남은 자들은 서로에게 칼을 겨누었다.',
@@ -6102,6 +6107,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/walpurgisnacht.webp',
       epigraph: '오월의 문턱을 앞둔 그믐날 밤이면, 험준한 바위산 정상 안개 위로 인간의 것이 아닌 그림자 무리가 원을 그리며 솟아올랐다.',
@@ -6168,6 +6174,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['churel'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/nishir-dak.webp',
       epigraph: '한밤중 문밖에서 들려오는 가장 친숙한 이의 부름은, 세 번을 헤아리기 전에 문고리를 잡은 자의 숨을 거두었다.',

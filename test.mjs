@@ -165,10 +165,15 @@ assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl'
 const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
-assert.equal(READY_ENTRIES.length, 100, 'Expected 100 visible entity+phenomenon entries');
-assert.equal(HIDDEN_ENTRIES.length, 39, 'Expected 39 hidden artifact+remnant entries');
+const HIDDEN_PHENOMENON_IDS = new Set([
+  'will-o-the-wisp', 'doppelganger', 'fata-morgana', 'bifrost',
+  'fimbulwinter', 'walpurgisnacht', 'nishir-dak'
+]);
+assert.equal(READY_ENTRIES.length, 93, 'Expected 93 visible entries after hiding 7 non-entity phenomena');
+assert.equal(HIDDEN_ENTRIES.length, 46, 'Expected 46 hidden entries (artifact+remnant+7 phenomena)');
+assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
-  const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant';
+  const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant' || HIDDEN_PHENOMENON_IDS.has(e.id);
   assert.equal(Boolean(e.hidden), shouldHide, `Expected hidden=${shouldHide} on ${e.id} (${e.caseType})`);
   assert.equal(VALID_ENTRY_IDS.has(e.id), !shouldHide, `VALID_ENTRY_IDS mismatch on ${e.id}`);
   assert.equal(filterEntries({}).some((x) => x.id === e.id), !shouldHide, `Visible filterEntries mismatch on ${e.id}`);

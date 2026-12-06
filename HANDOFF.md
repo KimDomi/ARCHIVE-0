@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 100편 · 숨김 보류 39편 포함 총 139편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 93편 · 숨김 보류 46편 포함 총 139편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -111,7 +111,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 100편 · 숨김 보류 39편 포함 총 139편)
+## 5. 현재 수록된 항목 (정식 93편 · 숨김 보류 46편 포함 총 139편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -255,4 +255,4 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `tezcatlipoca` | 테스카틀리포카 | `phenomenon` (현상) | `CASE / TEZCATLIPOCA / MESOAMERICA` | `아메리카`, `신격`, `변신`, `자연` | [Wikipedia — Tezcatlipoca](https://en.wikipedia.org/wiki/Tezcatlipoca), [위키백과 — 테스카틀리포카](https://ko.wikipedia.org/wiki/%ED%85%8C%EC%8A%A4%EC%B9%B4%ED%8B%80%EB%A6%AC%ED%8F%AC%EC%B9%B4), [Wikimedia Commons — 《코덱스 보르기아》 17엽](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_17.jpg) |
 | `dullahan` | 듀라한 | `entity` (개체) | `CASE / DULLAHAN / IRELAND` | `유럽`, `요정`, `유령`, `괴담` | [Wikipedia — Dullahan](https://en.wikipedia.org/wiki/Dullahan), [위키백과 — 둘러한](https://ko.wikipedia.org/wiki/%EB%91%98%EB%9F%AC%ED%95%9C), [Wikimedia Commons — 크로커 《남아일랜드 요정 전설》(1834)](https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg) |
 
-> **수록 현황**: **정식 공개 100편** (`entity` 75편 · `phenomenon` 25편) + **숨김 보류(`hidden: true`) 39편** (`remnant` 18편 · `artifact` 21편 전량 — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 139편** (`#51~#151` 중 `#62·#92` 제외 98편[공개 63편 + 숨김 보류 35편]은 교체용 레드 더미 도판 연결 상태; 구 `xiezhi`는 `haetae`에 통합). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 93편** (`entity` 75편 · `phenomenon` 18편) + **숨김 보류(`hidden: true`) 46편** (`remnant` 18편 · `artifact` 21편 전량 + 비개체 순수 `phenomenon` 7편[`will-o-the-wisp`, `doppelganger`, `fata-morgana`, `bifrost`, `fimbulwinter`, `walpurgisnacht`, `nishir-dak`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 139편** (`#51~#151` 중 `#62·#92` 제외 98편[공개 56편 + 숨김 보류 42편]은 교체용 레드 더미 도판 연결 상태; 구 `xiezhi`는 `haetae`에 통합). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
