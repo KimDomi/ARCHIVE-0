@@ -646,7 +646,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/churel.webp": [
     960,
-    717
+    716
   ],
   "media/red/cipactli.webp": [
     960,
@@ -722,7 +722,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/ghoul.webp": [
     960,
-    717
+    716
   ],
   "media/red/golem.webp": [
     960,
@@ -882,7 +882,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/minotaur.webp": [
     960,
-    717
+    716
   ],
   "media/red/mishipeshu.webp": [
     960,
@@ -1030,7 +1030,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/tengu.webp": [
     960,
-    717
+    716
   ],
   "media/red/tezcatlipoca.webp": [
     960,
