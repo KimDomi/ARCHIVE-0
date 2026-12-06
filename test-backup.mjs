@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { VALID_ENTRY_IDS } from './dist/entries.js';
+import { VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from './dist/entries.js';
 import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/backup.js';
 
 const legacyMap = { 'old-zeus': 'zeus', 'old-gumiho': 'gumiho' };
@@ -11,6 +11,23 @@ const initial = {
 const clean = normalizeState(initial, VALID_ENTRY_IDS, legacyMap);
 assert.deepEqual(clean.bookmarks, ['zeus', 'gumiho']);
 assert.deepEqual(clean.readIds, ['zeus', 'eoduksini']);
+
+// Real migration check: unified xiezhi -> haetae without duplicate bookmarks/readIds
+const migrated = normalizeState(
+  { bookmarks: ['xiezhi', 'haetae'], readIds: ['xiezhi', 'dullahan'] },
+  VALID_ENTRY_IDS,
+  LEGACY_ENTRY_ID_MAP
+);
+assert.deepEqual(migrated.bookmarks, ['haetae']);
+assert.deepEqual(migrated.readIds, ['haetae', 'dullahan']);
+
+const legacyBackup = parseBackupPayload(
+  JSON.stringify({ app: 'archive-0', version: 1, state: { bookmarks: ['xiezhi'], readIds: ['xiezhi', 'haetae'] } }),
+  VALID_ENTRY_IDS,
+  LEGACY_ENTRY_ID_MAP
+);
+assert.deepEqual(legacyBackup.state.bookmarks, ['haetae']);
+assert.deepEqual(legacyBackup.state.readIds, ['haetae']);
 
 const payload = createBackupPayload(
   clean,

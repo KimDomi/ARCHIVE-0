@@ -624,6 +624,87 @@ main#main {
   color: var(--muted);
   vertical-align: middle;
 }
+.blue-traditions-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+.blue-tradition-card {
+  padding: 13px 14px;
+  border-radius: 8px;
+  background: var(--plate-bg);
+  border: 1px solid var(--border);
+  display: grid;
+  gap: 10px;
+}
+.blue-tradition-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.blue-tradition-culture {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.blue-tradition-names {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.blue-tradition-figure {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+.blue-tradition-plate {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: zoom-in;
+}
+.blue-tradition-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 3px;
+}
+.blue-tradition-caption {
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.blue-tradition-rows {
+  display: grid;
+  gap: 7px;
+}
+.blue-tradition-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.76rem;
+}
+.blue-tradition-refs a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .blue-tradition-refs a:hover { color: var(--ink); }
+}
 .relation-list {
   display: grid;
   gap: 8px;

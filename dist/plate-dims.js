@@ -108,6 +108,10 @@ export const PLATE_DIMS = {
     500,
     325
   ],
+  "media/blue/dullahan.webp": [
+    1200,
+    810
+  ],
   "media/blue/el-dorado.webp": [
     970,
     751
@@ -624,6 +628,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/dullahan.webp": [
+    960,
+    717
+  ],
   "media/red/el-dorado.webp": [
     960,
     717
@@ -1020,10 +1028,6 @@ export const PLATE_DIMS = {
     960,
     717
   ],
-  "media/red/xiezhi.webp": [
-    960,
-    717
-  ],
   "media/red/xingtian.webp": [
     960,
     717
@@ -1285,6 +1289,14 @@ export const PLATE_DIMS = {
     312
   ],
   "media/thumbs/duat-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/dullahan-blue.webp": [
+    480,
+    324
+  ],
+  "media/thumbs/dullahan-red.webp": [
     480,
     358
   ],
@@ -2047,10 +2059,6 @@ export const PLATE_DIMS = {
   "media/thumbs/xiezhi-blue.webp": [
     480,
     506
-  ],
-  "media/thumbs/xiezhi-red.webp": [
-    480,
-    358
   ],
   "media/thumbs/xingtian-blue.webp": [
     480,

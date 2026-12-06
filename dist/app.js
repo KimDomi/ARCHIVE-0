@@ -1,8 +1,8 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=9dca7dc0badf';
-import { PLATE_DIMS } from './plate-dims.js?v=c550c14ccaed';
+} from './entries.js?v=6d1e301d25c6';
+import { PLATE_DIMS } from './plate-dims.js?v=0e86e39e63a6';
 import { icon } from './icons.js?v=c311ac3c810c';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
@@ -64,12 +64,8 @@ function syncLoadedImages() {
   if (typeof document === 'undefined') return;
   const pending = document.querySelectorAll('[data-img-loading] img[data-track-src]');
   pending.forEach((img) => {
-    if (img.complete) {
-      if (img.naturalWidth > 0) {
-        markImageLoaded(img);
-      } else {
-        handleImageError(img);
-      }
+    if (img.complete && img.naturalWidth > 0) {
+      markImageLoaded(img);
     }
   });
   if (typeof requestAnimationFrame === 'function') {
@@ -897,10 +893,68 @@ function renderDetailView(main) {
                 ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
               </section>
             `).join('')}
+            ${entry.traditions?.length ? `
+              <section class="blue-section">
+                <h2>문화권별 전승</h2>
+                <div class="blue-traditions-list">
+                  ${entry.traditions.map((tr) => {
+                    const trImg = tr.image || '';
+                    const trCaption = `${tr.culture} 전승 — ${tr.caption || (tr.names || []).join(' · ')}`;
+                    return `
+                      <article class="blue-tradition-card">
+                        <div class="blue-tradition-head">
+                          <span class="blue-tradition-culture">${escapeHtml(tr.culture)}</span>
+                          ${tr.names?.length ? `<span class="blue-tradition-names">${escapeHtml(tr.names.join(' · '))}</span>` : ''}
+                        </div>
+                        ${trImg ? `
+                          <figure class="blue-tradition-figure">
+                            <button type="button" class="blue-tradition-plate" data-action="zoom-plate" data-src="${escapeHtml(trImg)}" data-caption="${escapeHtml(trCaption)}">
+                              <img src="${escapeHtml(trImg)}"${getImgDimAttrs(trImg)} alt="${escapeHtml(tr.caption || tr.culture)}" loading="lazy" decoding="async" />
+                            </button>
+                            ${tr.caption ? `<figcaption class="blue-tradition-caption">${escapeHtml(tr.caption)}</figcaption>` : ''}
+                          </figure>
+                        ` : ''}
+                        <div class="blue-tradition-rows">
+                          ${tr.appearance ? `
+                            <div class="blue-origin-row">
+                              <span class="blue-origin-label">외형</span>
+                              <span class="blue-origin-val">${escapeHtml(tr.appearance)}</span>
+                            </div>
+                          ` : ''}
+                          ${tr.characteristics ? `
+                            <div class="blue-origin-row">
+                              <span class="blue-origin-label">특징·역할</span>
+                              <span class="blue-origin-val">${escapeHtml(tr.characteristics)}</span>
+                            </div>
+                          ` : ''}
+                          ${tr.folklore ? `
+                            <div class="blue-origin-row">
+                              <span class="blue-origin-label">전승 기록</span>
+                              <span class="blue-origin-val">${escapeHtml(tr.folklore)}</span>
+                            </div>
+                          ` : ''}
+                        </div>
+                        ${tr.refs?.length ? `
+                          <div class="blue-tradition-refs">
+                            ${tr.refs.map((r) => `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)}</a>`).join('')}
+                          </div>
+                        ` : ''}
+                      </article>
+                    `;
+                  }).join('')}
+                </div>
+              </section>
+            ` : ''}
             ${origin ? `
               <section class="blue-section">
                 <h2>기원 및 전승 맥락</h2>
                 <div class="blue-origin-card">
+                  ${entry.aliases?.length ? `
+                    <div class="blue-origin-row">
+                      <span class="blue-origin-label">별칭</span>
+                      <span class="blue-origin-val">${escapeHtml(entry.aliases.join(' · '))}</span>
+                    </div>
+                  ` : ''}
                   ${entry.culture?.length ? `
                     <div class="blue-origin-row">
                       <span class="blue-origin-label">문화권</span>
@@ -1674,7 +1728,8 @@ document.addEventListener('click', (event) => {
     showToast(idx >= 0 ? '즐겨찾기 해제' : '즐겨찾기에 저장');
   } else if (action === 'open-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
-    const target = ENTRY_MAP.get(actionEl.dataset.entryId);
+    const rawId = actionEl.dataset.entryId;
+    const target = ENTRY_MAP.get(LEGACY_ENTRY_ID_MAP[rawId] || rawId);
     if (isEntryAccessible(target)) {
       if (app.activeTab === 'random') {
         if (randomHistoryIndex < randomHistory.length - 1) {

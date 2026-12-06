@@ -25,6 +25,11 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
   - **해태 (`haetae`)**: 레드 모드가 광장의 석상 받침을 다루나, 석상은 조형물 표현일 뿐 원전 본질이 선악을 가리고 재앙을 막는 **상상 속 수호 신수**이므로 `artifact`에서 **`entity`**로 재분류(`'유물'` 태그 제거).
   - **메두사 (`medusa`)**: '고르곤'이라는 종족 개념이 있으나, 전승과 대중 인식이 개별 인물 '메두사'에 집중되어 있으므로 현행 **`entity`**를 유지한다. (향후에도 종족 전체가 핵심인 전승은 종족명으로, 대표 고유 인물이 확고한 경우는 고유명사로 수록하되 블루 섹션에서 종족 계보를 함께 다룬다.)
   - **우로보로스 (`ouroboros`)**: 원전상 상징·도상이지만 영원한 순환과 재생 원리가 시공·자연 이상으로 발현되는 구조이므로 현행 **`phenomenon`**을 유지한다.
+- **존재 중심 계통 분류 체계 (개편 정본)**: ARCHIVE 0은 문화권보다 **존재 자체의 전승 연속성과 분화 과정**을 우선하여 개체를 식별한다.
+  - **A. 동일 개체 (Same Entity)**: 동일 존재가 언어·표기만 다르게 불리는 경우 별도 항목을 만들지 않고 대표 항목의 `aliases`로 통합한다.
+  - **B. 문화적 변종 (Cultural Variant)**: 동일 기원과 정체성을 유지한 채 문화권에 따라 외형·역할·신앙이 변용된 경우, 하나의 통합 항목을 유지하고 각 문화권 고유의 특징을 `traditions` 하위 기록과 다중 문화권 태그로 보존한다. *(대표 판례: 중국 `xiezhi`와 한국 `haetae`는 한자 `獬豸`·핵심 도상·전승 연속성이 직접적이므로 대표 ID `haetae` [`해치·해태`]로 통합하고 `LEGACY_ENTRY_ID_MAP`으로 `xiezhi → haetae` 호환을 보장한다.)*
+  - **C. 분화된 개체 (Divergent Entity)**: 공통 기원에서 출발했더라도 독자적 명칭·외형·설화·신앙 체계로 뚜렷이 분화한 경우 별도 항목을 유지하고 `origin`·`derived_from`·`variant_of` 계통 관계로 연결한다. *(대표 판례: `gumiho`[구미호]와 `kitsune`[키츠네]는 동아시아 여우 요괴 기원은 공유하나, 일본 키츠네는 이나리 신사 사자·살생석·백호 등 독자 신격·요괴 체계로 분화했으므로 독립 항목으로 유지한다.)*
+  - **비확정 원칙**: 공통 기원이 확인되지 않은 유사 존재는 억지로 통합하지 않으며, 근거가 불확실한 계통 관계는 확정하지 않고 `certainty`·`confidence` 등급으로 표시한다.
 - **신규 항목 선별 기준**: 새 신화·전승 항목을 추가할 때는 아래 질문 하나를 통과하는지 확인한다.
   > "이 신화 요소가 현대의 필름, 관측 장비, 혹은 목격자의 일지에 우연히 걸렸을 때 기이한 장면이 한 컷 떠오르는가?"
   - **수록**: 신격·괴수·유물·사건의 구분과 무관하게 현대 관측 기록으로 치환했을 때 선명한 장면과 서사가 나오는 항목
@@ -83,14 +88,17 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
   - **성질 (`TRAIT_TAGS`, 4종)**: `자연`, `변신`, `금기`, `괴담`
 - **권역 필터 (`REGIONS`, 9종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
 - **관측 유형 (`CASE_TYPES` / `caseType`, 4종)**: `entity`(개체) · `phenomenon`(현상) · `remnant`(변이·잔해) · `artifact`(유물·금기) — 원전 본질 기준 분류 및 `사전 탐색`·`무작위 열람 필터` UI 연동(기존 26종 태그 및 형제 저장소 코어 계약 유지)
-- **비교민속학 메타 (`culture` · `origin` · `relations`, 블루 모드 전용)**:
-  - `culture`: 실제 전승 문화권 배열(지리 권역 `region`과 분리 관리, 유사 문화권 항목은 합치지 않고 독립 보존)
+- **비교민속학 메타 (`aliases` · `traditions` · `culture` · `origin` · `relations`, 블루 모드 중심)**:
+  - `aliases` *(선택)*: 동일 존재의 다문화·다언어 별칭 배열(예: `['해태', '해치', 'Xiezhi', 'Haetae', '시에즈']`). `filterEntries`는 `nameKo`·`nameEn`·`nameOrig`·`aliases`·`summary`·`tags`를 모두 검색 대상으로 포함하며, 한글 별칭 역시 레드 본문 직접 노출 금지 대상이다.
+  - `traditions` *(선택)*: 동일 개체의 문화권별 변종 기록 배열 `[{ culture, names, image?, caption?, appearance, characteristics, folklore, refs? }]`. 기존 블루 4개 섹션을 대체하지 않고 `문화권별 전승` 카드 섹션으로 구분 표시하며, 각 문화권의 고유한 도판·설화·역할을 뭉개지 않고 보존한다.
+  - `LEGACY_ENTRY_ID_MAP`: 동일 개체 통합 등으로 기존 ID가 대표 ID에 흡수될 때(예: `{ xiezhi: 'haetae' }`) `backup.js`의 즐겨찾기·열람 이력·백업 복원 및 `app.js` 링크·해시 라우팅이 손실·중복 없이 대표 항목으로 이전되도록 매핑한다.
+  - `culture`: 실제 전승 문화권 배열(지리 권역 `region`과 분리 관리; 한 개체가 여러 문화권에 걸치면 다중 문화권 태그와 함께 병기)
   - `origin`: **항목 자체의 기원 정보 객체** `{ firstRecorded, culture, spread, certainty }`
     - `firstRecorded`: 최초 문헌·유물 기록
     - `culture`: 기원으로 추정되는 문화권
     - `spread`: 전승이 확산된 지역
     - `certainty`: **항목 자체의 기원 고증에 대한 확실성** (`CERTAINTY_LEVELS`: `confirmed` 근거 명확 · `probable` 유력 추정 · `uncertain` 다설/불확실 · `unknown` 기원 미상)
-  - `relations`: `[{ targetId, type, confidence, note }]` (`relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지)
+  - `relations`: `[{ targetId, type, confidence, note }]` (`relatedIds`는 하위 호환을 위해 `relations`와 동기화 유지; 장기적으로 `traditions`와 `origin`·`derived_from`·`variant_of` 데이터를 토대로 괴이 계통도 시각화를 확장할 수 있도록 설계)
     - **50편 기준 강화 규칙 (`test.mjs` 자동 검증)**: 항목당 **최대 4개**(`0~4개`, 독립 전승은 억지로 채우지 않고 `[]` 허용), 중복·자기참조 금지, **`note` 15자 이상 구체 근거 기재**, **100% 양방향 대칭**(`A→B` 시 `B→A` 필수 및 동일 `confidence`·유효 역관계 일치), `similar_to` 비율 `15%` 이하·`uncertain` 비율 `0%` 유지
     - `RELATION_TYPES` (6종):
       - `origin`: **현재 항목(`entry`)이 대상(`targetId`)의 기원·선행 원형(`A is origin of B`, `origin_of` 방향)**임 (역관계: `derived_from` 또는 `influenced_by`)
@@ -135,7 +143,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `naga` | 나가 | `entity` (개체) | `CASE / NAGA / INDIA` | `인도`, `수생`, `괴수`, `자연` | [위키백과](https://ko.wikipedia.org/wiki/%EB%82%98%EA%B0%80), [영문 위키백과](https://en.wikipedia.org/wiki/N%C4%81ga) |
 | `sphinx` | 스핑크스 | `entity` (개체) | `CASE / SPHINX / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%95%91%ED%81%AC%EC%8A%A4), [영문 위키백과](https://en.wikipedia.org/wiki/Sphinx) |
 | `kappa` | 갓파 | `entity` (개체) | `CASE / KAPPA / JAPAN` | `일본`, `수생`, `괴수`, `괴담` | [위키백과](https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C), [영문 위키백과](https://en.wikipedia.org/wiki/Kappa_(folklore)) |
-| `haetae` | 해태 | `entity` (개체) | `CASE / HAETAE / KOREA` | `한국`, `괴수`, `금기` | [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [영문 위키백과](https://en.wikipedia.org/wiki/Haetae) |
+| `haetae` | 해치·해태 | `entity` (개체) | `CASE / XIEZHI · HAETAE / EAST ASIA` | `중국`, `한국`, `괴수`, `금기` | [維基文庫 《山海經》](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93), [위키백과](https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C), [Wikipedia — Xiezhi](https://en.wikipedia.org/wiki/Xiezhi), [Wikipedia — Haetae](https://en.wikipedia.org/wiki/Haetae) *(구 `xiezhi` 통합)* |
 | `roc` | 로크 | `entity` (개체) | `CASE / ROC / MIDDLE EAST` | `중동`, `괴조`, `괴수` | [위키백과](https://ko.wikipedia.org/wiki/%EB%A1%9C%ED%81%AC_(%EC%8B%A0%ED%99%94)), [영문 위키백과](https://en.wikipedia.org/wiki/Roc_(mythology)) |
 | `ra` | 라 | `phenomenon` (현상) | `CASE / RA / EGYPT` | `이집트`, `신격`, `자연` | [Budge, The Gods of the Egyptians (1904)](https://archive.org/details/cu31924092320518), [Mercer, The Pyramid Texts](https://sacred-texts.com/egy/pyt/index.htm), [위키백과](https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)) |
 | `taotie` | 도철 | `entity` (개체) | `CASE / TAOTIE / CHINA` | `중국`, `괴수`, `금기` | [中國哲學書電子化計劃 《산해경》](https://ctext.org/shan-hai-jing/bei-shan-jing/zh), [Britannica](https://www.britannica.com/art/taotie), [영문 위키백과](https://en.wikipedia.org/wiki/Taotie) |
@@ -168,7 +176,6 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `eye-of-horus` | 호루스의 눈 | `artifact` (유물·금기) | `CASE / EYE OF HORUS / EGYPT` | `이집트`, `유물`, `신격`, `금기` | [Wikimedia Commons (MET 26.7.1032)](https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%98%B8%EB%A3%A8%EC%8A%A4%EC%9D%98_%EB%88%88), [영문 위키백과](https://en.wikipedia.org/wiki/Eye_of_Horus) |
 | `mjolnir` | 묠니르 | `artifact` (유물·금기) | `CASE / MJOLNIR / NORDIC` | `북유럽`, `유물`, `자연`, `금기` | [Wikisource 《산문 에다》](https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l), [스웨덴 역사박물관 SHM 9822:810](https://commons.wikimedia.org/wiki/File:Torshammare_fr_Sk%C3%A5ne_(KVHoA_Akademiens_M%C3%A5nadsblad_1895_s102_fig82)_vit_bakgr.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%AC%A0%EB%8B%88%EB%A5%B4) |
 | `dokkaebi` | 도깨비 | `entity` (개체) | `CASE / DOKKAEBI / KOREA` | `한국`, `요정`, `변신`, `괴담` | [국립중앙박물관 백제 산수귀문전](https://commons.wikimedia.org/wiki/File:%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EB%8F%84%EA%B9%A8%EB%B9%84), [영문 위키백과](https://en.wikipedia.org/wiki/Dokkaebi) |
-| `xiezhi` | 해치 | `entity` (개체) | `CASE / XIEZHI / CHINA` | `중국`, `괴수`, `금기` | [維基文庫 《山海經》](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93), [금몽도회 계통 목판(1875)](https://commons.wikimedia.org/wiki/File:Kaichi_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg), [영문 위키백과](https://en.wikipedia.org/wiki/Xiezhi) |
 | `kitsune` | 키츠네 | `entity` (개체) | `CASE / KITSUNE / JAPAN` | `일본`, `요정`, `변신`, `괴담` | [요슈 치카노부 〈타마모노마에〉(1886)](https://commons.wikimedia.org/wiki/File:Tamamonomae.jpg), [영문 위키백과](https://en.wikipedia.org/wiki/Kitsune), [한국어 위키백과](https://ko.wikipedia.org/wiki/%ED%82%A4%EC%B8%A0%EB%84%A4) |
 | `yaksha` | 야크샤 | `entity` (개체) | `CASE / YAKSHA / INDIA` | `인도`, `요정`, `자연`, `금기` | [마투라 파르캄 야크샤 마니바드라](https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg), [영문 위키백과](https://en.wikipedia.org/wiki/Yaksha), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%95%BC%ED%81%AC%EC%83%A4) |
 | `djinn` | 진 | `entity` (개체) | `CASE / DJINN / MIDDLE EAST` | `중동`, `악마`, `변신`, `금기` | [윌리엄 하비 〈어부와 마신〉(1838)](https://commons.wikimedia.org/wiki/File:Harvey_W,_1001_nights_(3).jpg), [영문 위키백과](https://en.wikipedia.org/wiki/Jinn), [한국어 위키백과](https://ko.wikipedia.org/wiki/%EC%A7%84_(%EC%8B%A0%ED%99%94)) |
@@ -246,5 +253,6 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `hecate` | 헤카테 | `phenomenon` (현상) | `CASE / HECATE / GREECE` | `그리스`, `신격`, `유령`, `금기` | [Wikisource — Theogony](https://en.wikisource.org/wiki/Theogony), [Wikipedia — Hecate](https://en.wikipedia.org/wiki/Hecate), [위키백과 — 헤카테](https://ko.wikipedia.org/wiki/%ED%97%A4%EC%B9%B4%ED%85%8C) |
 | `kali` | 칼리 | `phenomenon` (현상) | `CASE / KALI / INDIA` | `인도`, `신격`, `언데드`, `금기` | [Wikipedia — Kali](https://en.wikipedia.org/wiki/Kali), [위키백과 — 칼리](https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A6%AC), [Wikimedia Commons — 라비 바르마 〈칼리〉](https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg) |
 | `tezcatlipoca` | 테스카틀리포카 | `phenomenon` (현상) | `CASE / TEZCATLIPOCA / MESOAMERICA` | `아메리카`, `신격`, `변신`, `자연` | [Wikipedia — Tezcatlipoca](https://en.wikipedia.org/wiki/Tezcatlipoca), [위키백과 — 테스카틀리포카](https://ko.wikipedia.org/wiki/%ED%85%8C%EC%8A%A4%EC%B9%B4%ED%8B%80%EB%A6%AC%ED%8F%AC%EC%B9%B4), [Wikimedia Commons — 《코덱스 보르기아》 17엽](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_17.jpg) |
+| `dullahan` | 듀라한 | `entity` (개체) | `CASE / DULLAHAN / IRELAND` | `유럽`, `요정`, `유령`, `괴담` | [Wikipedia — Dullahan](https://en.wikipedia.org/wiki/Dullahan), [위키백과 — 둘러한](https://ko.wikipedia.org/wiki/%EB%91%98%EB%9F%AC%ED%95%9C), [Wikimedia Commons — 크로커 《남아일랜드 요정 전설》(1834)](https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg) |
 
-> **수록 현황**: **정식 공개 100편** (`entity` 75편 · `phenomenon` 25편) + **숨김 보류(`hidden: true`) 39편** (`remnant` 18편 · `artifact` 21편 전량 — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 139편** (`#51~#150` 중 `#62·#92` 제외 98편[공개 63편 + 숨김 보류 35편]은 교체용 레드 더미 도판 연결 상태). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 100편** (`entity` 75편 · `phenomenon` 25편) + **숨김 보류(`hidden: true`) 39편** (`remnant` 18편 · `artifact` 21편 전량 — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 139편** (`#51~#151` 중 `#62·#92` 제외 98편[공개 63편 + 숨김 보류 35편]은 교체용 레드 더미 도판 연결 상태; 구 `xiezhi`는 `haetae`에 통합). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

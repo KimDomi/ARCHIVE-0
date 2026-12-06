@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
+  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './dist/entries.js';
@@ -27,6 +27,19 @@ for (const e of READY_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
   assert.ok(Array.isArray(e.culture) && e.culture.length >= 1, `Missing culture array on ${e.id}`);
+  if (e.aliases !== undefined) {
+    assert.ok(Array.isArray(e.aliases) && e.aliases.every((a) => typeof a === 'string' && a.trim().length > 0), `Invalid aliases on ${e.id}`);
+  }
+  if (e.traditions !== undefined) {
+    assert.ok(Array.isArray(e.traditions) && e.traditions.length >= 1, `Invalid traditions array on ${e.id}`);
+    for (const tr of e.traditions) {
+      assert.ok(tr.culture && Array.isArray(tr.names) && tr.names.length >= 1, `Invalid tradition metadata on ${e.id}`);
+      assert.ok(tr.appearance || tr.characteristics || tr.folklore, `Empty tradition body on ${e.id} (${tr.culture})`);
+      if (tr.refs) {
+        for (const r of tr.refs) assert.match(r.url, /^https?:\/\//, `Invalid tradition ref URL on ${e.id}`);
+      }
+    }
+  }
   assert.ok(e.origin && e.origin.firstRecorded && e.origin.culture && e.origin.spread && CERTAINTY_LEVELS[e.origin.certainty], `Invalid origin metadata on ${e.id}`);
   assert.ok(Array.isArray(e.relations) && e.relations.length <= 4, `Expected 0-4 relations on ${e.id}, got ${e.relations?.length}`);
   const seenTargets = new Set();
@@ -60,7 +73,13 @@ for (const e of READY_ENTRIES) {
   assert.ok(epi.endsWith('다.') && stemCode >= 0xAC00 && stemCode <= 0xD7A3 && (stemCode - 0xAC00) % 28 === 20, `Red epigraph must end in past tense (~였다/~었다) on ${e.id}: ${epi}`);
   assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
   assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
-  assert.equal([e.red.epigraph, ...e.red.paragraphs].join('\n').includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
+  const redJoined = [e.red.epigraph, ...e.red.paragraphs].join('\n');
+  assert.equal(redJoined.includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
+  for (const alias of (e.aliases || [])) {
+    if (/[가-힣]/.test(alias)) {
+      assert.equal(redJoined.includes(alias), false, `Red mode must not expose Korean alias "${alias}" on ${e.id}`);
+    }
+  }
   assert.ok(Array.isArray(e.blue.sections) && e.blue.sections.length === 4, `Blue mode must have 4 sections on ${e.id}`);
   assert.ok(Array.isArray(e.blue.refs) && e.blue.refs.length >= 1, `Missing verified refs on ${e.id}`);
   for (const r of e.blue.refs) {
@@ -74,6 +93,9 @@ for (const e of ENTRIES) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
   } else {
     assert.ok(e.blue?.missingReason && e.blue.missingReason.trim().length >= 10, `Missing blue.missingReason on ${e.id}`);
+  }
+  for (const tr of (e.traditions || [])) {
+    if (tr.image) requiredMedia.push(tr.image);
   }
   for (const rel of requiredMedia) {
     assert.ok(fs.existsSync(path.join('dist', rel)), `Missing file dist/${rel}`);
@@ -114,8 +136,18 @@ assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) =
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
 assert.equal(koSorted[koSorted.length - 1].id, 'hydra', 'Last Korean-sorted visible entry should be 히드라');
-const xiezhiEntry = ENTRY_MAP.get('xiezhi');
-assert.ok(xiezhiEntry.relations.some((r) => r.targetId === 'haetae' && r.type === 'origin'), 'xiezhi should reference haetae as origin');
+assert.equal(ENTRY_MAP.has('xiezhi'), false, 'xiezhi should be unified into haetae');
+assert.equal(LEGACY_ENTRY_ID_MAP.xiezhi, 'haetae', 'LEGACY_ENTRY_ID_MAP must redirect xiezhi -> haetae');
+const haetaeEntry = ENTRY_MAP.get('haetae');
+assert.equal(haetaeEntry.traditions?.length, 2, 'haetae should preserve both 중국 and 한국 cultural traditions');
+assert.ok(haetaeEntry.tags.includes('중국') && haetaeEntry.tags.includes('한국'), 'haetae should carry both 중국 and 한국 tags');
+for (const q of ['해태', '해치', 'Xiezhi', 'Haetae', '시에즈']) {
+  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'haetae'), `Alias search "${q}" must match haetae`);
+}
+for (const q of ['듀라한', '둘라한', '둘러한', 'Gan Ceann']) {
+  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'dullahan'), `Alias search "${q}" must match dullahan`);
+}
+assert.ok(ENTRY_MAP.get('dullahan').relations.some((r) => r.targetId === 'banshee' && r.type === 'influenced_by'));
 const kitsuneEntry = ENTRY_MAP.get('kitsune');
 assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'gumiho' && r.type === 'variant_of'), 'kitsune should reference gumiho as variant_of');
 assert.ok(kitsuneEntry.relations.some((r) => r.targetId === 'sessho-seki' && r.type === 'origin'), 'kitsune should reference sessho-seki as origin');

@@ -803,9 +803,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함' }
+      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함' },
+      { targetId: 'dullahan', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드 민속에서 죽음이 임박한 개인이나 가문 앞에 밤중에 나타나 죽음을 고지하는 요정(아오스 시) 계보를 공유함' }
     ],
-    relatedIds: ['kelpie'],
+    relatedIds: ['kelpie', 'dullahan'],
     ready: true,
     red: {
       image: 'media/red/banshee.webp',
@@ -1919,66 +1920,97 @@ export const ENTRIES = [
   {
     id: 'haetae',
     no: 40,
-    nameKo: '해태',
-    nameEn: 'HAETAE',
-    nameOrig: '獬豸 / 해치',
+    nameKo: '해치·해태',
+    nameEn: 'XIEZHI · HAETAE',
+    nameOrig: '獬豸',
+    aliases: ['해태', '해치', 'Xiezhi', 'Haetae', '시에즈'],
     region: 'east-asia',
-    regionLabel: 'KOREA',
+    regionLabel: 'EAST ASIA',
     caseType: 'entity',
-    tags: ['한국', '괴수', '금기'],
-    summary: '옳고 그름을 가려 악인을 들이받고 화재와 재앙을 막는다고 믿어 궁궐 앞에 세운 한국의 상상 속 수호 신수.',
-    culture: ['한국 조선 민속', '중국 고대 《이물지》 신수 계보'],
+    tags: ['중국', '한국', '괴수', '금기'],
+    summary: '이마의 외뿔로 시비와 선악을 가려 부정한 자를 들이받고, 한반도로 전래되어 궁궐 수호와 화재 예방의 신수로 뿌리내린 동아시아의 상상 속 법수(法獸).',
+    culture: ['중국(춘추·한대 《이물지》·《논형》 사법 신수 전통)', '한국(조선 사헌부 관복 흉배 및 궁궐 화기 방지 수호 신앙)'],
     origin: {
-      firstRecorded: '후한 《이물지》(중국 해치) → 조선 시대 궁궐 화기 방지 석상 정착',
-      culture: '중국 해치 전승 유래 · 조선 토착화',
-      spread: '한반도 및 동아시아',
+      firstRecorded: '한대 《논형》 〈시응〉·《신이기》·《이물지》(중국 해치) → 조선 시대 사헌부 흉배·광화문 석상 정착(한국 해태)',
+      culture: '고대 중국 사법·감찰 신수 전승 유래 → 조선 궁궐 수호·방화 신앙으로 토착화',
+      spread: '중국(어사대·도찰원) · 한국(조선 사헌부·경복궁) · 일본(가이치) 등 동아시아 전역',
       certainty: 'confirmed'
     },
-    relations: [
-      { targetId: 'xiezhi', type: 'derived_from', confidence: 'confirmed', note: '고대 중국의 시비 분별 외뿔 신수 해치(獬豸) 도상과 관직 상징이 한반도로 유입되어 조선의 해태로 계승·변용됨' }
+    traditions: [
+      {
+        culture: '중국',
+        names: ['해치', '獬豸', '시에즈(Xièzhì)', '신양(神羊)'],
+        image: 'media/blue/xiezhi.webp',
+        caption: '일본 에도 시대 《금몽도회》 계통 1875년 프랑스판에 수록된 해치(獬豸) 목판 도판 (Public Domain)',
+        appearance: '산양·기린 또는 사자를 닮은 굵은 몸체에 이마 한가운데 날카로운 외뿔 하나가 솟아 있는 짐승.',
+        characteristics: '인간의 선악과 시비·곡직을 본능적으로 꿰뚫어 보고 거짓을 말하거나 불의한 자를 뿔로 들이받아 물고 삼키는 사법(司法)의 신수.',
+        folklore: '한대 왕충의 《논형》과 《신이기》에 요순 시대 대법관 고요(皐陶)가 옥사를 가릴 때 풀어 판결을 돕게 했다고 전해지며, 한대 어사의 ‘해치관(獬豸冠)’부터 명·청 도찰원 감찰 관리의 흉배까지 법과 감찰의 최고 상징으로 쓰였다.',
+        refs: [
+          { label: '維基文庫 — 山海經', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93' },
+          { label: 'Wikipedia — Xiezhi', url: 'https://en.wikipedia.org/wiki/Xiezhi' }
+        ]
+      },
+      {
+        culture: '한국',
+        names: ['해태', '해치', '獬豸'],
+        image: 'media/blue/haetae.webp',
+        caption: '조선 경복궁 광화문 앞 해태 석상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)',
+        appearance: '사자형 몸체에 온몸을 감싼 비늘 문양과 목의 방울 장식이 두드러지며, 조선 후기 석상에서는 외뿔이 퇴화하거나 둥근 갈기로 변용된 형태가 많다.',
+        characteristics: '사헌부 대관의 공정함을 상징하는 동시에, 불의 기운을 눌러 화재와 재앙을 막고 궁궐·도성을 수호하는 영물.',
+        folklore: '조선 시대 관원의 비리를 감찰하던 사헌부 대관의 관복 흉배에 수놓였으며, 경복궁 중건 당시 맞은편 관악산의 화기(火氣)를 누르기 위해 광화문 앞에 거대한 해태 석상 한 쌍을 세워 화재 예방과 수호의 상징으로 굳어졌다.',
+        refs: [
+          { label: '위키백과 — 해태', url: 'https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C' },
+          { label: 'Wikipedia — Haetae', url: 'https://en.wikipedia.org/wiki/Haetae' }
+        ]
+      }
     ],
-    relatedIds: ['xiezhi'],
+    relations: [],
+    relatedIds: [],
     ready: true,
     red: {
       image: 'media/red/haetae.webp',
-      epigraph: '궁궐 앞의 돌짐승은 선악을 가려 뿔로 들이받았고, 불의 재앙을 눌러 삼켰다.',
+      epigraph: '시비를 가려 죄인을 들이받던 외뿔 돌짐승은, 궁궐 앞 받침돌이 갈라지는 밤마다 불길까지 눌러 삼켰다.',
       paragraphs: [
         '폭우 속 석재 광장을 비추던 차량 블랙박스 앞쪽 프레임에는 상가 처마 너머로 붉은 불기둥이 솟구치는 장면이 잡혀 있었다. 그러나 빗줄기 사이로 받침돌 윗면이 안쪽에서 갈라지며 비늘 홈이 새겨진 파편을 튕겨 낸 직후, 포석 위로 번지려던 불길은 돌기둥 속으로 빨려 들듯 한순간에 멎어 짙은 그을음만 길게 남았다.'
       ]
     },
     blue: {
       // Source: https://commons.wikimedia.org/wiki/File:Haetae_In_Gyeongbokgung_Palace.JPG (CC BY-SA 3.0, 쉰지식인)
+      // Regional source (China): https://commons.wikimedia.org/wiki/File:Kaichi_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg (Public domain)
       image: 'media/blue/haetae.webp',
-      caption: '경복궁 해태상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)',
+      caption: '경복궁 광화문 앞 해태 석상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)',
       sections: [
         {
           title: '개요',
           paragraphs: [
-            '해태(해치)는 사자를 닮은 몸에 비늘과 뿔을 지닌 상상 속 신수로, 시비와 선악을 분별해 죄 있는 자를 뿔로 들이받는다고 믿었다. 조선 시대에는 사헌부 관원의 상징으로 삼았고, 화재를 막는 영물로 여겨 궁궐 앞에 석상을 세웠다.'
+            '해치·해태(獬豸)는 고대 중국 문헌에서 출발해 한국과 일본까지 전승된 동아시아의 상상 속 수호 신수(神獸)다. 사자나 산양을 닮은 몸에 비늘과 외뿔을 지니고 인간의 시비와 선악을 가려 부정한 자를 들이받는 법수(法獸)로 기록되었으며, 한반도에 수용된 뒤에는 사헌부 감찰의 표상이자 화재와 재앙을 막는 궁궐 수호신으로 독자적인 신앙 층위를 더했다.'
           ]
         },
         {
           title: '어원과 유래',
           paragraphs: [
-            '중국 고대의 외뿔 신수 ‘해치(獬豸)’에서 유래했으며 한국에서는 ‘해태’로 굳어졌다. 《이물지》 등 중국 문헌에 곡직을 가려 판결을 돕는 영물로 나오고, 조선에서는 불의 기운을 누르는 화기 방지의 의미가 더해졌다.'
+            '원래 한자 표기는 ‘해치(獬豸·獬廌)’ 또는 ‘신양(神羊)’이며 중국어로는 ‘시에즈(Xièzhì)’로 읽는다. 한대 왕충의 《논형(論衡)》과 《이물지》, 《신이기》에서는 요순 시대의 대법관 고요(皐陶)가 재판할 때 거짓된 자를 뿔로 가려내도록 도운 영물로 등장하며, 이 전승이 사법(法)의 고자 ‘灋’의 기원으로 풀이되기도 한다. 한국에서는 구개음화와 음운 변화를 거쳐 ‘해태’라는 표기가 널리 정착했다.'
           ]
         },
         {
           title: '전승',
           paragraphs: [
-            '경복궁 맞은편 관악산의 불기운을 누르기 위해 광화문 앞에 해태상을 세웠다는 이야기가 전해진다. 사헌부 대관은 해태 무늬를 단 관을 쓰고 흉배에 해태를 새겨 공정함의 상징으로 삼았다.'
+            '중국에서는 한대 어사(御史)들이 착용한 ‘해치관’부터 명·청 도찰원 문관의 흉배까지 부정을 감찰하는 사법 권위의 상징으로 이어졌다. 이 제도와 도상이 고려·조선으로 전래되면서 사헌부 대관의 흉배 무늬로 채택되었고, 조선 후기 경복궁 중건 시에는 관악산의 강한 화기를 다스리고 궁궐을 수호한다는 풍수·방화 신앙과 결합해 광화문 앞 석상으로 확고히 자리매김했다.'
           ]
         },
         {
           title: '현대 미디어에서의 변주',
           paragraphs: [
-            '서울시는 해치를 서울의 상징 캐릭터로 지정했고, 해태 제과·야구단 등 상호와 마스코트에도 쓰였다. 웹툰·게임에서는 정의와 수호를 상징하는 신수로 자주 등장한다.'
+            '중화권과 동아시아 법조계에서는 오늘날에도 법원·검찰청 정문 석상과 법조 배지 문양으로 쓰이며, 한국에서는 서울특별시 공식 상징 캐릭터 ‘해치’와 각종 기업·구단 마스코트로 친숙하다. 현대 웹툰·판타지·게임에서는 거짓을 간파하고 화마를 잠재우는 정의의 신수로 꾸준히 재해석된다.'
           ]
         }
       ],
       refs: [
+        { label: '維基文庫 — 山海經', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93' },
         { label: '위키백과 — 해태', url: 'https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C' },
-        { label: 'Wikipedia — Haetae', url: 'https://en.wikipedia.org/wiki/Haetae' }
+        { label: 'Wikipedia — Xiezhi', url: 'https://en.wikipedia.org/wiki/Xiezhi' },
+        { label: 'Wikipedia — Haetae', url: 'https://en.wikipedia.org/wiki/Haetae' },
+        { label: 'Wikimedia Commons — 해치(獬豸) 목판 도판(1875)', url: 'https://commons.wikimedia.org/wiki/File:Kaichi_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg' }
       ]
     }
   },
@@ -4177,73 +4209,6 @@ export const ENTRIES = [
         { label: '위키백과 — 도깨비', url: 'https://ko.wikipedia.org/wiki/%EB%8F%84%EA%B9%A8%EB%B9%84' },
         { label: 'Wikipedia — Dokkaebi', url: 'https://en.wikipedia.org/wiki/Dokkaebi' },
         { label: 'Wikimedia Commons — 백제 산수귀문전(국립중앙박물관)', url: 'https://commons.wikimedia.org/wiki/File:%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg' }
-      ]
-    }
-  },
-  {
-    id: 'xiezhi',
-    no: 73,
-    nameKo: '해치',
-    nameEn: 'XIEZHI',
-    nameOrig: '獬豸 (Xièzhì)',
-    region: 'east-asia',
-    regionLabel: 'CHINA',
-    caseType: 'entity',
-    tags: ['중국', '괴수', '금기'],
-    summary: '이마 한가운데 외뿔을 이고 시비와 곡직을 한눈에 꿰뚫어, 부정한 자를 뿔로 들이받아 물고 삼킨다는 고대 중국의 법수(法獸).',
-    culture: ['고대 중국 유교·법가 상징 및 황실 감찰 전통'],
-    origin: {
-      firstRecorded: '《이아익(爾雅翼)》·《논형(論衡)》 〈시응(是應)〉 및 동방삭 《신이기(神異經)》(한대)',
-      culture: '한대 이후 중국 어사대(御史臺) 사법·감찰 관복 표상과 사악 척결 신앙',
-      spread: '중국 전역(궁궐·법정 석상·보복 흉배) 및 한반도·일본(해태/가이치)으로 전파',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'haetae', type: 'origin', confidence: 'confirmed', note: '고대 중국의 시비 분별 외뿔 신수 해치(獬豸) 도상과 관직 상징이 한반도로 유입되어 조선의 해태로 계승·변용됨' }
-    ],
-    relatedIds: ['haetae'],
-    ready: true,
-    red: {
-      image: 'media/red/xiezhi.webp',
-      epigraph: '외뿔을 지닌 거대한 짐승은 두 사람이 다투는 자리에서 거짓을 말한 자의 심장을 꿰뚫었다.',
-      paragraphs: [
-        '오래된 석조 법정터 보존실의 천장 감시 CCTV가 묵직한 외뿔 돌짐승 부조 앞 조사 테이블과 녹음 장비를 비췄다. 위증 혐의 피의자의 진술 녹취를 재생할 때마다 사실을 말하던 대목은 멀쩡했으나, 거짓 대답이 나오는 정확한 초 단위 구간마다 화면이 찢어지며 거친 짐승의 콧김과 날카로운 발굽 긁는 소리가 오디오 트랙을 덮어썼다.'
-      ]
-    },
-    blue: {
-      image: 'media/blue/xiezhi.webp',
-      caption: '일본 에도 시대 계몽 백과 《금몽도회》 계통 1875년 프랑스판에 수록된 해치(獬豸) 목판 도판 (Public Domain)',
-      sections: [
-        {
-          title: '개요',
-          paragraphs: [
-            '해치(獬豸, 중국어 발음 시에즈)는 고대 중국 문헌에 등장하는 정의와 심판의 신수(神獸)다. 사자나 산양, 기린을 닮은 몸체에 이마 한가운데 외뿔 하나가 솟아 있으며, 인간의 선악과 시비·곡직을 본능적으로 판별해 불의한 쪽을 용서 없이 들이받는 성수로 여겨졌다.'
-          ]
-        },
-        {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 한자 표기로는 ‘해치(獬廌·解廌)’ 또는 ‘신양(神羊)’으로 기록되었다. 한대 왕충의 《논형(論衡)》과 후한대 《이아(爾雅)》 주석에 따르면, 요순 시대 천하의 대법관 고요(皐陶)가 옥사를 다스릴 때 판결이 모호한 피의자 앞에 이 신수를 풀어 부정한 자를 뿔로 들이받아 가려냈다고 전해지며 이에서 사법(法)의 고자 ‘灋’의 유래를 찾기도 한다.'
-          ]
-        },
-        {
-          title: '전승',
-          paragraphs: [
-            '《신이기(神異經)》에서는 동북방 황야에 살며 충신과 간신이 다투는 소리를 들으면 곧장 나타나 간신의 뿔을 찔러 죽인 뒤 씹어 삼킨다고 묘사된다. 이러한 권위 덕분에 한대 어사(御史)들이 해치 모양 관인 ‘해치관(獬豸冠)’을 쓴 이래 명·청 시대에 이르기까지 관리의 부정을 감찰하는 도찰원 문관들의 흉배(胸背) 무늬로 공식 사용되었고, 조선과 일본에도 전래되어 각각 ‘해태’와 ‘가이치(獬豸)’로 뿌리내렸다.'
-          ]
-        },
-        {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '오늘날에도 중화권과 동아시아 법조계에서는 법원과 검찰청 정문 석상, 법복 배지 등 사법 정의의 상징으로 흔히 찾아볼 수 있다. 판타지 소설과 《신비한 동물사전》 관련 매체, 동양풍 액션 게임에서는 거짓말을 탐지하고 부정한 기운을 불사르는 심판의 성수로 꾸준히 등장한다.'
-          ]
-        }
-      ],
-      refs: [
-        { label: '維基文庫 — 山海經', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93' },
-        { label: 'Wikipedia — Xiezhi', url: 'https://en.wikipedia.org/wiki/Xiezhi' },
-        { label: '위키백과 — 해태(해치)', url: 'https://ko.wikipedia.org/wiki/%ED%95%B4%ED%83%9C' },
-        { label: 'Wikimedia Commons — 해치(獬豸) 목판 도판(1875)', url: 'https://commons.wikimedia.org/wiki/File:Kaichi_encyclop%C3%A9die_japonaise_(1875),_illustration_from_kinm%C5%8D_zui.jpg' }
       ]
     }
   },
@@ -9376,6 +9341,74 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — 《코덱스 보르기아》 제17엽 테스카틀리포카(Public Domain)', url: 'https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_17.jpg' }
       ]
     }
+  },
+  {
+    id: 'dullahan',
+    no: 151,
+    nameKo: '듀라한',
+    nameEn: 'DULLAHAN',
+    nameOrig: 'Dullahan (Gan Ceann)',
+    aliases: ['둘라한', '둘러한', '간 켄', 'Gan Ceann', 'Headless Rider'],
+    region: 'europe',
+    regionLabel: 'IRELAND',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '유령', '괴담'],
+    summary: '잘린 자신의 머리를 옆구리에 낀 채 목 없는 검은 군마를 몰고 밤길을 질주하며, 멈춰 서서 이름을 부르는 자의 죽음을 고지한다는 아일랜드의 요정.',
+    culture: ['아일랜드 게일(켈트) 민속 아오스 시(Aos Sí) 및 죽음의 마차(코이슈터 보하르) 전승'],
+    origin: {
+      firstRecorded: '19세기 토머스 크로프턴 크로커 《남아일랜드 요정 전설과 전통》(1825·1834) 및 아일랜드 구전 민속',
+      culture: '고대 켈트족의 수급(머리) 신앙·크롬 두브(Crom Dubh) 풍습과 아일랜드 죽음 예고 요정 민담',
+      spread: '아일랜드 전역(슬라이고·다운주 등)에서 북미·유럽 목 없는 기사 설화 전반으로 확산',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'banshee', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드 민속에서 죽음이 임박한 개인이나 가문 앞에 밤중에 나타나 죽음을 고지하는 요정(아오스 시) 계보를 공유함' }
+    ],
+    relatedIds: ['banshee'],
+    ready: true,
+    red: {
+      image: 'media/red/dullahan.webp',
+      epigraph: '목 없는 검은 기수가 한밤중 문 앞에서 멈춰 서며 이름을 부른 순간, 그 집 안의 숨소리가 멎었다.',
+      paragraphs: [
+        '안개 낀 시골길 야간 차량 블랙박스가 전조등 끝 도로 저편을 질주하는 기이한 기마 형체를 포착했다. 전경의 빗물 젖은 와이퍼 너머 중거리 어둠 속에서 검은 말을 탄 기수는 어깨 위로 머리가 텅 비어 있었으며, 말안장 옆구리에 끼고 있는 잘린 두상이 녹색 인광을 띤 채 입을 크게 벌려 누군가의 이름을 외치자 차량 시동이 즉시 꺼졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg (Public domain)
+      image: 'media/blue/dullahan.webp',
+      caption: '토머스 크로프턴 크로커 《남아일랜드 요정 전설과 전통》(1834, p.239) 수록 목판 삽화 — 목 없는 말과 기수, 공중에 뜬 두상 묘사 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '듀라한(Dullahan, 아일랜드어 별칭 ‘간 켄 Gan Ceann’)은 아일랜드 민속에서 가장 두려운 죽음의 사자이자 요정(아오스 시)이다. 보통 자신의 잘린 머리를 한쪽 팔이나 안장 옆구리에 낀 채, 입에서 불꽃을 뿜는 검은 군마를 타거나 검은 말 여섯 필이 끄는 ‘소리 없는 죽음의 마차(코이슈터 보하르 Coiste Bodhar)’를 몰고 한밤중 아일랜드 시골길을 질주하는 모습으로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭 ‘둘러한/듀라한(Dullahan)’은 아일랜드어 ‘두브(dubh·어두운, 검은)’와 연관되거나 고대 아일랜드어 ‘간 켄(머리가 없는 자)’에서 유래했다. 일부 민속학자들은 이를 기독교 전래 이전 아일랜드의 수확·제사 신격 ‘크롬 두브(Crom Dubh)’에게 바치던 인신공양 기억의 잔재로 해석하며, 1825~1834년 토머스 크로프턴 크로커의 민속집에 목판 삽화와 함께 수록되며 서구권에 널리 알려졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승 속 듀라한이 품에 든 머리는 곰팡이 핀 치즈처럼 창백하고 기분 나쁜 인광을 내며, 귀까지 찢어진 입과 파리처럼 이리저리 굴러가는 두 눈을 지녔다. 인간의 척추 뼈로 만든 채찍을 휘두르며 지나갈 때 아무리 굳게 잠긴 대문이라도 저절로 열리고, 우연히 그 모습을 훔쳐본 이의 얼굴에는 피 한 대야를 끼얹거나 채찍으로 눈을 멀게 만든다. 말이 걸음을 멈추고 그가 특정인의 이름을 부르면 그 사람은 즉시 목숨을 잃으나, 유독 **순금(황금)**을 극도로 무서워해 작은 금핀이나 금반지 하나만 내밀어도 달아난다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '워싱턴 어빙의 소설 《슬리피 할로우의 전설》에 등장하는 목 없는 기수와 나란히 서구권 ‘목 없는 기사’ 원형의 양대 산맥을 이룬다. 현대에는 소설·애니메이션 《듀라라라!!》의 세르티 스툴루손, 《던전앤드래곤》, 《캐슬바니아》 등 수많은 판타지와 게임에서 목 없는 흑기사 캐릭터로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Dullahan', url: 'https://en.wikipedia.org/wiki/Dullahan' },
+        { label: '위키백과 — 둘러한', url: 'https://ko.wikipedia.org/wiki/%EB%91%98%EB%9F%AC%ED%95%9C' },
+        { label: 'Wikimedia Commons — 크로커 《남아일랜드 요정 전설》(1834) 듀라한 삽화', url: 'https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg' }
+      ]
+    }
   }
 ];
 
@@ -9396,7 +9429,9 @@ export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', q
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;
     const qOk = !q
       || e.nameKo.toLowerCase().includes(q)
+      || (e.nameEn || '').toLowerCase().includes(q)
       || (e.nameOrig || '').toLowerCase().includes(q)
+      || (e.aliases || []).some((a) => a.toLowerCase().includes(q))
       || (e.summary || '').toLowerCase().includes(q)
       || (e.tags || []).some((t) => t.toLowerCase().includes(q));
     return regionOk && tagOk && caseTypeOk && qOk;
@@ -9406,4 +9441,6 @@ export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', q
   }
   return list;
 }
-export const LEGACY_ENTRY_ID_MAP = Object.freeze({});
+export const LEGACY_ENTRY_ID_MAP = Object.freeze({
+  xiezhi: 'haetae'
+});
