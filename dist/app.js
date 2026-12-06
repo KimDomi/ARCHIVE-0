@@ -1,15 +1,15 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=ede511eb07df';
-import { PLATE_DIMS } from './plate-dims.js?v=660cada2accb';
-import { icon } from './icons.js?v=b3ac0e3c0d39';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
+} from './entries.js?v=94b7a09022ca';
+import { PLATE_DIMS } from './plate-dims.js?v=6315685b626b';
+import { icon } from './icons.js?v=b32d4ae9cab1';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=e15bb7594c7b';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=1ee319409b7d';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
-} from './native.js?v=882d3bd80c3a';
+} from './native.js?v=28f341fc6c39';
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
