@@ -246,6 +246,7 @@ function setDevMode(next) {
     }
     if (tabOpenedEntryIds.index && ENTRY_MAP.get(tabOpenedEntryIds.index)?.hidden) {
       tabOpenedEntryIds.index = null;
+      tabOpenedEntryContext.index = null;
     }
     randomHistory = randomHistory.filter((id) => !ENTRY_MAP.get(id)?.hidden);
     randomHistoryIndex = Math.min(randomHistoryIndex, randomHistory.length - 1);
@@ -282,6 +283,9 @@ const tabEntryIds = {
   index: null
 };
 const tabOpenedEntryIds = {
+  index: null
+};
+const tabOpenedEntryContext = {
   index: null
 };
 
@@ -1531,6 +1535,7 @@ function syncSortAndViewControls() {
 function updateDictionaryResults() {
   capturePillScrolls();
   tabOpenedEntryIds.index = null;
+  tabOpenedEntryContext.index = null;
   const { list } = getDictionaryFilteredLists();
   const resultsEl = document.getElementById('dict-results');
   const filterBarEl = document.getElementById('index-filter-bar');
@@ -1839,29 +1844,8 @@ function stepPrevRandomEntry() {
   return true;
 }
 
-function openEntry(id, withTransition = false, pushHistory = true) {
-  const resolvedId = LEGACY_ENTRY_ID_MAP[id] || id;
-  if (!isEntryAccessible(ENTRY_MAP.get(resolvedId))) return;
-  const wasInList = !app.activeEntryId && app.activeTab === 'index';
-  if (wasInList) capturePillScrolls();
-  if (!app.activeEntryId && app.activeTab in tabScrollY) {
-    tabScrollY[app.activeTab] = window.scrollY || 0;
-  }
-  app.activeEntryId = resolvedId;
-  app.currentId = resolvedId;
-  if (app.activeTab in tabEntryIds) {
-    tabEntryIds[app.activeTab] = resolvedId;
-    if (wasInList) tabOpenedEntryIds[app.activeTab] = resolvedId;
-  }
-  if (pushHistory && window.history?.pushState) {
-    try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', window.location.pathname + window.location.search); } catch {}
-  }
-  render(0);
-  if (withTransition) triggerVhsTransition();
-}
-
-function scrollToListEntry(entryId) {
-  if (!mainEl || typeof mainEl.querySelectorAll !== 'function' || !entryId) return false;
+function findListEntryCard(entryId) {
+  if (!mainEl || typeof mainEl.querySelectorAll !== 'function' || !entryId) return null;
   const triggers = mainEl.querySelectorAll('[data-action="open-entry"]');
   let targetEl = null;
   for (const el of triggers || []) {
@@ -1870,29 +1854,132 @@ function scrollToListEntry(entryId) {
       break;
     }
   }
-  const targetCard = targetEl?.closest?.('.entry-row, .plate-tile') || targetEl;
+  return targetEl?.closest?.('.entry-row, .plate-tile') || targetEl || null;
+}
+
+function openEntry(id, withTransition = false, pushHistory = true) {
+  const resolvedId = LEGACY_ENTRY_ID_MAP[id] || id;
+  if (!isEntryAccessible(ENTRY_MAP.get(resolvedId))) return;
+  const wasInList = !app.activeEntryId && app.activeTab === 'index';
+  if (wasInList) capturePillScrolls();
+  if (!app.activeEntryId && app.activeTab in tabScrollY) {
+    tabScrollY[app.activeTab] = window.scrollY || 0;
+  }
+  const sourceTop = wasInList ? findListEntryCard(resolvedId)?.getBoundingClientRect?.()?.top : null;
+  app.activeEntryId = resolvedId;
+  app.currentId = resolvedId;
+  if (app.activeTab in tabEntryIds) {
+    tabEntryIds[app.activeTab] = resolvedId;
+    if (wasInList) {
+      tabOpenedEntryIds[app.activeTab] = resolvedId;
+      tabOpenedEntryContext[app.activeTab] = {
+        id: resolvedId,
+        cardTop: Number.isFinite(sourceTop) ? sourceTop : null,
+        pillMode: settings.pillMode,
+        viewMode: dictionaryViewMode,
+        density: dictionaryGridDensity
+      };
+    }
+  }
+  if (pushHistory && window.history?.pushState) {
+    try { history.pushState({ entryId: resolvedId, tab: app.activeTab }, '', window.location.pathname + window.location.search); } catch {}
+  }
+  render(0);
+  if (withTransition) triggerVhsTransition();
+}
+
+let scrollRestoreToken = 0;
+let cancelScrollRestoreBound = false;
+
+function bindCancelScrollRestoreListeners() {
+  if (cancelScrollRestoreBound || typeof window === 'undefined' || typeof window.addEventListener !== 'function') return;
+  cancelScrollRestoreBound = true;
+  const cancel = () => { scrollRestoreToken += 1; };
+  window.addEventListener('wheel', cancel, { passive: true });
+  window.addEventListener('touchstart', cancel, { passive: true });
+  window.addEventListener('pointerdown', cancel, { passive: true });
+}
+
+function scrollToListEntry(entryId, desiredViewportTop = null) {
+  const targetCard = findListEntryCard(entryId);
   if (!targetCard || typeof targetCard.getBoundingClientRect !== 'function') return false;
   if (typeof window === 'undefined') return false;
-  const rect = targetCard.getBoundingClientRect();
-  const headerH = document.querySelector?.('header')?.getBoundingClientRect?.()?.height || 56;
-  const navH = document.querySelector?.('nav[aria-label="주 메뉴"]')?.getBoundingClientRect?.()?.height || 64;
-  const viewportH = window.innerHeight || 800;
-  const usableH = Math.max(200, viewportH - headerH - navH);
-  const currentScroll = window.scrollY ?? window.pageYOffset ?? 0;
-  const targetTop = Math.max(0, currentScroll + rect.top - headerH - Math.max(16, (usableH - rect.height) / 2));
-  window.scrollTo?.({ top: targetTop, behavior: 'instant' });
-  tabScrollY[app.activeTab] = window.scrollY ?? targetTop;
+  bindCancelScrollRestoreListeners();
+  const token = ++scrollRestoreToken;
+
+  const getDesiredTop = (rectHeight) => {
+    const headerH = document.querySelector?.('header')?.getBoundingClientRect?.()?.height || 56;
+    const navH = document.querySelector?.('nav[aria-label="주 메뉴"]')?.getBoundingClientRect?.()?.height || 64;
+    const viewportH = window.innerHeight || 800;
+    const usableH = Math.max(200, viewportH - headerH - navH);
+    const centeredTop = headerH + Math.max(16, (usableH - rectHeight) / 2);
+    if (!Number.isFinite(desiredViewportTop)) return centeredTop;
+    const minTop = headerH + 8;
+    const maxTop = Math.max(minTop, viewportH - navH - rectHeight - 8);
+    return Math.min(maxTop, Math.max(minTop, desiredViewportTop));
+  };
+
+  const alignStep = () => {
+    if (token !== scrollRestoreToken || app.activeEntryId || app.activeTab !== 'index' || !targetCard.isConnected) {
+      return false;
+    }
+    const rect = targetCard.getBoundingClientRect();
+    const desiredTop = getDesiredTop(rect.height || 0);
+    const delta = rect.top - desiredTop;
+    if (Math.abs(delta) <= 2) {
+      tabScrollY[app.activeTab] = window.scrollY ?? window.pageYOffset ?? 0;
+      return false;
+    }
+    const currentScroll = window.scrollY ?? window.pageYOffset ?? 0;
+    const targetTop = Math.max(0, currentScroll + delta);
+    window.scrollTo?.({ top: targetTop, behavior: 'instant' });
+    const afterScroll = window.scrollY ?? window.pageYOffset ?? targetTop;
+    tabScrollY[app.activeTab] = afterScroll;
+    return Math.abs(afterScroll - currentScroll) >= 0.5;
+  };
+
+  for (let i = 0; i < 4; i += 1) {
+    if (!alignStep()) break;
+  }
+
+  if (typeof requestAnimationFrame === 'function') {
+    let frameCount = 0;
+    const minFrames = 3;
+    const maxFrames = 8;
+    const settleFrame = () => {
+      if (token !== scrollRestoreToken || app.activeEntryId || app.activeTab !== 'index' || !targetCard.isConnected) {
+        return;
+      }
+      frameCount += 1;
+      const moved = alignStep();
+      if (frameCount < maxFrames && (moved || frameCount < minFrames)) {
+        requestAnimationFrame(settleFrame);
+      }
+    };
+    requestAnimationFrame(settleFrame);
+  }
   return true;
 }
 
-function renderAfterDetailClose(lastEntryId, openedEntryId) {
-  const movedEntry = Boolean(lastEntryId && (!openedEntryId || lastEntryId !== openedEntryId));
+function renderAfterDetailClose(lastEntryId, openedEntryId, openedContext = null) {
+  const viewChanged = Boolean(
+    openedContext && (
+      openedContext.pillMode !== settings.pillMode
+      || openedContext.viewMode !== dictionaryViewMode
+      || openedContext.density !== dictionaryGridDensity
+    )
+  );
+  const movedEntry = Boolean(lastEntryId && (!openedEntryId || lastEntryId !== openedEntryId || viewChanged));
   render(0, { skipScroll: true });
-  if (app.activeTab === 'index' && movedEntry && scrollToListEntry(lastEntryId)) {
-    return;
+  if (app.activeTab === 'index' && lastEntryId) {
+    if (movedEntry) {
+      if (scrollToListEntry(lastEntryId)) return;
+    } else if (scrollToListEntry(lastEntryId, openedContext?.cardTop ?? null)) {
+      return;
+    }
   }
   if (typeof window !== 'undefined') {
-    window.scrollTo?.({ top: tabScrollY[app.activeTab] || 0, behavior: 'auto' });
+    window.scrollTo?.({ top: tabScrollY[app.activeTab] || 0, behavior: 'instant' });
   }
 }
 
@@ -1902,10 +1989,14 @@ function closeEntryPage(fromPopState = false) {
   const openedEntryId = app.activeTab === 'random'
     ? null
     : (app.activeTab in tabOpenedEntryIds ? tabOpenedEntryIds[app.activeTab] : null);
+  const openedContext = app.activeTab === 'random'
+    ? null
+    : (app.activeTab in tabOpenedEntryContext ? tabOpenedEntryContext[app.activeTab] : null);
   app.activeEntryId = null;
   if (app.activeTab in tabEntryIds) {
     tabEntryIds[app.activeTab] = null;
     tabOpenedEntryIds[app.activeTab] = null;
+    tabOpenedEntryContext[app.activeTab] = null;
   }
   if (app.activeTab === 'random') {
     app.activeTab = 'index';
@@ -1913,7 +2004,7 @@ function closeEntryPage(fromPopState = false) {
   if (!fromPopState && window.history?.replaceState) {
     try { history.replaceState({ tab: app.activeTab }, '', window.location.pathname + window.location.search); } catch {}
   }
-  renderAfterDetailClose(lastEntryId, openedEntryId);
+  renderAfterDetailClose(lastEntryId, openedEntryId, openedContext);
   if (settings.pillMode === 'red') triggerVhsTransition();
 }
 
@@ -1975,6 +2066,7 @@ function switchPill(mode) {
 }
 
 function render(scrollTopTarget = 0, { skipScroll = false } = {}) {
+  scrollRestoreToken += 1;
   if (app.activeEntryId) renderDetailView(mainEl);
   else if (app.activeTab === 'index') renderIndexView(mainEl);
   else if (app.activeTab === 'settings') renderSettingsView(mainEl);
@@ -2048,11 +2140,15 @@ window.addEventListener('popstate', (event) => {
     const openedEntryId = prevTab === 'random'
       ? null
       : (state.tab in tabOpenedEntryIds ? tabOpenedEntryIds[state.tab] : null);
+    const openedContext = prevTab === 'random'
+      ? null
+      : (state.tab in tabOpenedEntryContext ? tabOpenedEntryContext[state.tab] : null);
     app.activeTab = state.tab;
     app.activeEntryId = null;
     if (state.tab in tabEntryIds) {
       tabEntryIds[state.tab] = null;
       tabOpenedEntryIds[state.tab] = null;
+      tabOpenedEntryContext[state.tab] = null;
     }
     if (state.tab === 'random' && randomHistoryIndex >= 0 && isEntryAccessible(ENTRY_MAP.get(randomHistory[randomHistoryIndex]))) {
       app.activeEntryId = randomHistory[randomHistoryIndex];
@@ -2062,7 +2158,7 @@ window.addEventListener('popstate', (event) => {
       return;
     }
     if (prevEntryId && state.tab === 'index') {
-      renderAfterDetailClose(prevEntryId, openedEntryId);
+      renderAfterDetailClose(prevEntryId, openedEntryId, openedContext);
     } else {
       render(tabScrollY[state.tab] || 0);
     }
@@ -2269,6 +2365,7 @@ document.addEventListener('click', (event) => {
     app.activeTab = 'index';
     tabEntryIds.index = null;
     tabOpenedEntryIds.index = null;
+    tabOpenedEntryContext.index = null;
     savedPillScrolls.indexFilter = 0;
     if (window.history?.pushState) {
       try { history.pushState({ tab: 'index' }, '', window.location.pathname + window.location.search); } catch {}
@@ -2316,6 +2413,7 @@ document.addEventListener('click', (event) => {
     app.tag = 'all';
     savedPillScrolls.indexFilter = 0;
     tabOpenedEntryIds.index = null;
+    tabOpenedEntryContext.index = null;
     searchScopeMenuOpen = false;
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     renderIndexView(mainEl);
@@ -2695,6 +2793,9 @@ document.addEventListener('keydown', (event) => {
 });
 
 // Boot
+if (typeof window !== 'undefined' && window.history && 'scrollRestoration' in window.history) {
+  try { window.history.scrollRestoration = 'manual'; } catch {}
+}
 const navEntry = window.performance?.getEntriesByType?.('navigation')?.[0];
 const isReloadNav = navEntry?.type === 'reload' || window.performance?.navigation?.type === 1;
 if (!isReloadNav) {
