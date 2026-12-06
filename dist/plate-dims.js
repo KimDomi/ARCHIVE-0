@@ -634,7 +634,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/changgwi.webp": [
     960,
-    717
+    716
   ],
   "media/red/charybdis.webp": [
     960,
@@ -666,7 +666,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/draugr.webp": [
     960,
-    717
+    716
   ],
   "media/red/duat.webp": [
     960,
@@ -866,7 +866,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/medjed.webp": [
     960,
-    717
+    716
   ],
   "media/red/medusa.webp": [
     960,
@@ -982,7 +982,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/sekhmet.webp": [
     960,
-    717
+    716
   ],
   "media/red/sessho-seki.webp": [
     960,
