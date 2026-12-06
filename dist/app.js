@@ -258,8 +258,7 @@ function setDevMode(next) {
 }
 
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
-const GALLERY_PAGE_SIZE_DEFAULT = 24;
-const GALLERY_PAGE_SIZE_COMPACT = 36;
+const GALLERY_PAGE_SIZE = 72;
 const SEARCH_SCOPE_LABELS = { all: '전체', title: '표제어', body: '본문' };
 const SEARCH_SCOPE_PLACEHOLDERS = { all: '신화·괴이 검색', title: '명칭·원어·별칭 검색', body: '개요·해설·태그 검색' };
 const app = {
@@ -1345,7 +1344,7 @@ function renderCardQuickActionsHtml(entryId) {
 }
 
 function getGalleryPageSize() {
-  return dictionaryGridDensity === 'compact' ? GALLERY_PAGE_SIZE_COMPACT : GALLERY_PAGE_SIZE_DEFAULT;
+  return GALLERY_PAGE_SIZE;
 }
 
 function getGalleryPageRange(totalItems, requestedPage = app.galleryPage, pageSize = getGalleryPageSize()) {
