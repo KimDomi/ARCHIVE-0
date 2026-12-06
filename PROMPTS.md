@@ -101,11 +101,11 @@
   - **D3. 근거리 대치·불시 포착 (`near`, ~2~5m · 면적 35~50% · 권장 비중 ~25%)**: `피사체는 바로 앞 수풀·골목 모퉁이·문틀·차창 너머 등 근거리(화면 면적 35~50%)에 가까이 붙어 있는 긴박한 거리다. 손전등·플래시 과노출과 얕은 초점·손떨림 블러로 황급히 찍힌 현장감을 살린다(close-range sudden encounter, harsh flashlight falloff, rushed handheld framing, strong motion blur).`
   - **D4. 초근접 접근·스침 (`imminent`, ~0.8~2m · 면적 50~70% · 권장 비중 ~15%)**: `피사체가 카메라 코앞을 스쳐 지나가거나 프레임 안으로 급격히 들이닥치는 찰나다(화면 면적 50~70%). 정면 대칭 포즈가 아니라 심하게 기울어진 카메라 각도(dutch tilt), 프레임 가장자리 치우침, 강한 플래시 백화·심한 모션 블러와 아웃포커싱으로 도망치며 우연히 셔터가 눌린 듯 포착한다(imminent passing/approaching subject right next to the lens, tilted chaotic handheld angle, blown-out flash, heavy motion blur, NOT a centered posed portrait).`
 
-- **방향·행동 순환표 (`[방향·행동 지정]`에 아래 4종 중 하나를 명시 — 4종을 고루 순환)**
-  - **O1. 옆모습·횡단 (`side profile`, 권장 ~30%)**: `피사체는 카메라를 의식하지 않은 채 옆모습(측면)으로 길·수면·숲·복도를 가로질러 걸어가거나 스쳐 지나간다(candid side profile walking across the frame, unaware of camera).`
-  - **O2. 뒷모습·멀어짐 (`back / three-quarter away`, 권장 ~25%)**: `피사체는 등과 뒤통수만 보인 채 어둠·안개·숲·복도 안쪽으로 멀어지거나 서 있다(seen from behind or three-quarter rear view, moving away into darkness/fog).`
+- **방향·행동 순환표 (`[방향·행동 지정]`에 아래 4종 중 하나를 명시 — 앞·옆·뒤·고개 숙임을 고루 순환)**
+  - **O1. 앞모습·대치 (`front / three-quarter facing`, 권장 ~30%)**: `피사체가 촬영자 방향(정면 또는 비스듬한 3/4 앞모습)으로 다가오거나 서서 마주 보고 있다. 원전의 얼굴·상반신 특징이 현장 조명과 흔들림 속에서 자연스럽게 담긴다(front or three-quarter view facing toward the camera naturally in the field, candid unposed stance).`
+  - **O2. 옆모습·횡단 (`side profile`, 권장 ~25%)**: `피사체는 옆모습(측면)으로 길·수면·숲·복도를 가로질러 걸어가거나 스쳐 지나간다(candid side profile moving across the frame).`
   - **O3. 고개 숙임·몰두 (`looking away / crouched`, 권장 ~25%)**: `피사체는 땅·물·벽·무언가를 향해 고개를 숙이거나 웅크린 채 다른 방향을 보고 있다(head turned away or lowered toward the ground/water, absorbed in its own movement).`
-  - **O4. 시선 마주침·대치 (`glancing / facing camera`, 권장 ~20%)**: `움직이던 중 촬영자 쪽으로 고개를 돌리거나 시선이 정면/비스듬히 마주친 긴박한 순간이다. 단, 스튜디오처럼 정자세로 서서 포즈를 취하지 않고 불규칙한 현장 자세를 유지한다(caught glancing or facing toward the camera mid-motion, unposed candid posture).`
+  - **O4. 뒷모습·멀어짐 (`back / three-quarter rear`, 권장 ~20%)**: `피사체는 등과 뒤통수만 보인 채 어둠·안개·숲·복도 안쪽으로 멀어지거나 서 있다(seen from behind or three-quarter rear view, moving away into darkness/fog).`
 
 ```text
 [대상/현상 묘사]
@@ -121,13 +121,13 @@
 (위 D1~D4 4단계 거리감 중 하나 — 연속 항목에 같은 거리감 반복 금지)
 
 [방향·행동 지정]
-(개체 항목은 위 O1~O4 중 하나를 고루 순환 / 비개체 항목은 생략)
+(개체 항목은 위 O1~O4 중 하나를 고루 순환 — 앞·옆·고개 숙임·뒤가 골고루 나오도록 선택 / 비개체 항목은 생략)
 
 위 [스토리]에서 장소·건축 구조·기상·빛·촬영 시점만 추출하고(촬영 장비나 카메라 본체 자체는 화면 안에 노출하지 않음), [대상/현상 묘사]의 장면을 반드시 [구도 지정], [거리 지정], [방향·행동 지정], 그리고 [고정 스타일]로 생성해 줘.
 
 [고정 스타일]
 [최우선 광학 한계] 2000년대 구형 디지털카메라·저사양 야간 스마트폰·구형 캠코더·일회용 필름·바디캠·블랙박스·무인 CCTV로 찍힌 **실제 열화 원본 스냅샷(240p~480p 체감 화질)**. 좁은 다이내믹 레인지(poor dynamic range), 가까운 지면·구조물만 하얗게 날아가는 거친 플래시/손전등 과노출(clipped white highlights), 디테일이 뭉개진 깊은 암부(crushed blacks), 미세하게 틀어진 수평과 손떨림 모션 블러(off-level horizon, handheld motion blur), 거친 고감도 입자(coarse grain), 암부 색 노이즈(chroma noise), 저화질 JPEG/VHS 압축 뭉개짐을 반드시 적용한다.
-[절대 금지] 발광 VFX(빛나는 붉은/주황 눈·발광 발자국·마법 오라·레이저 광선), 영화 스틸컷·시네마틱 색보정(teal-and-orange), 선명한 HDR 다큐멘터리 사진, 3D 게임·점토/고무 같은 매끈한 CGI 생물 피부, 제3자가 옆에서 찍은 영화 구도, 카메라 본체 노출, 스튜디오 정면 대칭 포스터, 배경 공기층과 어긋난 합성 외곽선, 모서리 워터마크(별·로고·타임스탬프)는 일절 금지한다(STRICTLY NO glowing eyes/aura/footprints/lasers, NO cinematic lighting/HDR, NO sharp documentary photography, NO smooth 3D clay/plastic creature skin, NO third-person movie framing, NO staged symmetrical studio portrait, NO corner watermark).
+[절대 금지] 발광 VFX(빛나는 붉은/주황 눈·발광 발자국·마법 오라·레이저 광선), 영화 스틸컷·시네마틱 색보정(teal-and-orange), 선명한 HDR 다큐멘터리 사진, 3D 게임·점토/고무 같은 매끈한 CGI 생물 피부, 제3자가 옆에서 찍은 영화 구도, 카메라 본체 노출, 스튜디오 화보 조명, 배경 공기층과 어긋난 합성 외곽선, 모서리 워터마크(별·로고·타임스탬프)는 일절 금지한다(STRICTLY NO glowing eyes/aura/footprints/lasers, NO cinematic lighting/HDR, NO sharp documentary photography, NO smooth 3D clay/plastic creature skin, NO third-person movie framing, NO studio photoshoot lighting, NO corner watermark).
 [초점·피사체 통합] 불완전한 자동초점과 손떨림 블러 속에서, [거리 지정]과 [방향·행동 지정]대로 자리한 피사체는 원전의 상징 실루엣과 기괴한 해부학적 특징이 한눈에 읽히되 **배경과 완전히 동일한 거친 센서 노이즈·저화질 압축 뭉개짐·안개/어둠 경계 번짐**을 공유한다(natural varied framing — both open views and organic foregrounds, subject shares exact same heavy sensor noise and low-res mush as background, edge bleeding into darkness/fog/flash).
 
 [매체별 색감·조명 분기 — 전부 흑백으로 고정하지 않음]
@@ -137,7 +137,7 @@
 
 ### 2단계 생성 및 반영 체크포인트
 - **화질·톤·질감 자가 점검**: ① 영화 스틸컷·HDR 다큐멘터리·발광 VFX가 들어가지 않았는지, ② 피사체 피부가 배경보다 유독 매끈한 3D 점토/고무처럼 뜨지 않고 배경과 똑같은 노이즈·압축 열화에 잠겼는지 확인합니다.
-- **시선·시야 다양성 점검**: ① 최근 이미지들이 정면 응시(O4)나 전경 소품(난간·울타리 등)으로만 쏠리지 않고 옆모습·뒷모습·고개 숙임·시선 마주침과 개방 시야·자연스러운 전경이 고루 섞여 있는지 확인합니다.
+- **시선·시야 다양성 점검**: ① 최근 이미지들이 앞모습(O1) 또는 뒷/옆모습(O2·O4) 한쪽으로만 쏠리지 않고 4방향이 고루 섞여 있는지, ② 개방 시야와 자연스러운 전경이 균형 있게 번갈아 나오는지 확인합니다.
 - **구도·거리·식별성·클리셰 점검**: ① 평범한 야생동물처럼 순화되지 않고 원전 고유의 기괴한 실루엣이 읽히는지, ② 최근 이미지들이 우측 1/3·중거리(D2)·차량 앞유리·동굴 아치·하늘 위 큰 새 구도로 겹치지 않고 `[구도 지정]`(A~E)·`[거리 지정]`(D1~D4)·`[방향·행동 지정]`(O1~O4)대로 분산되었는지, ③ 3인칭 인물 포즈·카메라 본체 노출·모서리 ✦ 워터마크/타임스탬프가 없는지 확인하고 어긋나면 재생성합니다.
 - **촬영 매체·색감 맞추기**: 스토리에 등장하는 촬영 매체(**야간 스마트폰, 구형 캠코더, 필름 카메라, 수색대 바디캠·헬멧캠, 차량 블랙박스, 방범·선교 CCTV, 야간 적외선 트레일캠, 타임랩스 등**)의 실제 눈높이·화각·색감(컬러 vs 흑백 IR)이 이미지 구도와 일치하도록 생성합니다.
 - **저장 및 반영**: `resources/raw/red/<id>.png`에 저장한 뒤, [AGENTS.md](AGENTS.md) 3절의 이미지 변경 검증 명령을 실행합니다.
