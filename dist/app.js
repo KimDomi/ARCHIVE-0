@@ -258,6 +258,8 @@ function setDevMode(next) {
 }
 
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
+const GALLERY_PAGE_SIZE_DEFAULT = 24;
+const GALLERY_PAGE_SIZE_COMPACT = 36;
 const SEARCH_SCOPE_LABELS = { all: '전체', title: '표제어', body: '본문' };
 const SEARCH_SCOPE_PLACEHOLDERS = { all: '신화·괴이 검색', title: '명칭·원어·별칭 검색', body: '개요·해설·태그 검색' };
 const app = {
@@ -270,7 +272,8 @@ const app = {
   tag: 'all',
   query: '',
   searchScope: 'all',         // 'all' | 'title' | 'body'
-  sort: 'seq'                 // 'seq' | 'ko'
+  sort: 'seq',                // 'seq' | 'ko'
+  galleryPage: 1
 };
 
 let dictionaryViewMode = loadDictionaryViewMode();
@@ -278,6 +281,7 @@ let dictionaryGridDensity = loadDictionaryGridDensity();
 let sortMenuOpen = false;
 let viewMenuOpen = false;
 let searchScopeMenuOpen = false;
+let searchDebounceTimer = 0;
 
 const tabEntryIds = {
   index: null
@@ -1340,38 +1344,82 @@ function renderCardQuickActionsHtml(entryId) {
   `;
 }
 
+function getGalleryPageSize() {
+  return dictionaryGridDensity === 'compact' ? GALLERY_PAGE_SIZE_COMPACT : GALLERY_PAGE_SIZE_DEFAULT;
+}
+
+function getGalleryPageRange(totalItems, requestedPage = app.galleryPage, pageSize = getGalleryPageSize()) {
+  const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
+  const page = Math.min(totalPages, Math.max(1, Math.floor(Number(requestedPage) || 1)));
+  const start = (page - 1) * pageSize;
+  const end = Math.min(totalItems, start + pageSize);
+  return { page, totalPages, pageSize, start, end };
+}
+
+function getPaginationSlots(current, total) {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  const slots = [1];
+  const left = Math.max(2, current - 1);
+  const right = Math.min(total - 1, current + 1);
+  if (left > 2) slots.push('ellipsis');
+  for (let p = left; p <= right; p += 1) slots.push(p);
+  if (right < total - 1) slots.push('ellipsis');
+  slots.push(total);
+  return slots;
+}
+
+function renderGalleryPaginationHtml(page, totalPages) {
+  if (totalPages <= 1) return '';
+  const slots = getPaginationSlots(page, totalPages);
+  return `
+    <nav class="gallery-pagination" aria-label="도감 페이지 이동">
+      <button type="button" class="page-nav-btn" data-action="set-gallery-page" data-page="${page - 1}" aria-label="이전 페이지" title="이전 페이지"${page <= 1 ? ' disabled' : ''}>${icon('chevron-left')}</button>
+      <div class="page-num-list">
+        ${slots.map((slot) => (
+          slot === 'ellipsis'
+            ? '<span class="page-ellipsis" aria-hidden="true">…</span>'
+            : `<button type="button" class="page-num-btn${slot === page ? ' active' : ''}" data-action="set-gallery-page" data-page="${slot}"${slot === page ? ' aria-current="page"' : ''}>${slot}</button>`
+        )).join('')}
+      </div>
+      <button type="button" class="page-nav-btn" data-action="set-gallery-page" data-page="${page + 1}" aria-label="다음 페이지" title="다음 페이지"${page >= totalPages ? ' disabled' : ''}>${icon('chevron-right')}</button>
+    </nav>
+  `;
+}
+
 function renderDictionaryResultsHtml(list) {
   const totalCount = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES.length : READY_ENTRIES.length;
   const hasFilter = hasAnyIndexResettable();
-  const summaryBarHtml = `
+  const buildSummaryBarHtml = (pageMeta = '') => `
     <div class="summary-bar">
-      <span id="dict-count" class="summary-count">일치 <strong>${list.length.toLocaleString()}</strong> / ${totalCount.toLocaleString()}편</span>
+      <span id="dict-count" class="summary-count">일치 <strong>${list.length.toLocaleString()}</strong> / ${totalCount.toLocaleString()}편${pageMeta}</span>
       ${hasFilter ? '<span class="summary-bar-right"><button type="button" class="summary-reset-btn" data-action="clear-filters" aria-label="필터 초기화">필터 초기화</button></span>' : ''}
     </div>
   `;
 
   if (dictionaryViewMode === 'grid') {
     const mode = settings.pillMode;
-    const cards = [];
-    for (const e of list) {
-      if (!isEntryAccessible(e)) continue;
-      if (mode === 'red') {
-        cards.push({ id: e.id, mode: 'red', name: `CASE / ${getCaseName(e)}`, tag: `${e.regionLabel}${e.hidden ? ' · 숨김' : ''}`, src: e.red?.image ? getThumbSrc(e, 'red') : null });
-      } else if (mode === 'blue') {
-        cards.push({ id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null });
-      }
-    }
-    if (!cards.length) {
+    const accessible = list.filter(isEntryAccessible);
+    if (!accessible.length) {
+      app.galleryPage = 1;
       return `
-        ${summaryBarHtml}
+        ${buildSummaryBarHtml()}
         <div class="empty-state">
           <p class="empty-msg">일치하는 삽화가 없습니다.</p>
           ${hasFilter ? '<button type="button" class="empty-reset-btn" data-action="clear-filters">필터 초기화</button>' : ''}
         </div>
       `;
     }
+    const { page, totalPages, start, end } = getGalleryPageRange(accessible.length);
+    app.galleryPage = page;
+    const pageItems = accessible.slice(start, end);
+    const cards = pageItems.map((e) => (
+      mode === 'red'
+        ? { id: e.id, mode: 'red', name: `CASE / ${getCaseName(e)}`, tag: `${e.regionLabel}${e.hidden ? ' · 숨김' : ''}`, src: e.red?.image ? getThumbSrc(e, 'red') : null }
+        : { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null }
+    ));
+    const pageMeta = totalPages > 1 ? `<span class="summary-page-meta"> · ${page} / ${totalPages}쪽</span>` : '';
     return `
-      ${summaryBarHtml}
+      ${buildSummaryBarHtml(pageMeta)}
       <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
         ${cards.map((c) => {
           const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
@@ -1391,8 +1439,11 @@ function renderDictionaryResultsHtml(list) {
           `;
         }).join('')}
       </div>
+      ${renderGalleryPaginationHtml(page, totalPages)}
     `;
   }
+
+  const summaryBarHtml = buildSummaryBarHtml();
 
   if (!list.length) {
     return `
@@ -1532,10 +1583,11 @@ function syncSortAndViewControls() {
   }
 }
 
-function updateDictionaryResults() {
+function updateDictionaryResults({ resetPage = true } = {}) {
   capturePillScrolls();
   tabOpenedEntryIds.index = null;
   tabOpenedEntryContext.index = null;
+  if (resetPage) app.galleryPage = 1;
   const { list } = getDictionaryFilteredLists();
   const resultsEl = document.getElementById('dict-results');
   const filterBarEl = document.getElementById('index-filter-bar');
@@ -1877,7 +1929,8 @@ function openEntry(id, withTransition = false, pushHistory = true) {
         cardTop: Number.isFinite(sourceTop) ? sourceTop : null,
         pillMode: settings.pillMode,
         viewMode: dictionaryViewMode,
-        density: dictionaryGridDensity
+        density: dictionaryGridDensity,
+        galleryPage: app.galleryPage
       };
     }
   }
@@ -1962,11 +2015,21 @@ function scrollToListEntry(entryId, desiredViewportTop = null) {
 }
 
 function renderAfterDetailClose(lastEntryId, openedEntryId, openedContext = null) {
+  let targetGalleryPage = app.galleryPage;
+  if (app.activeTab === 'index' && dictionaryViewMode === 'grid' && lastEntryId) {
+    const accessible = getDictionaryFilteredLists().list.filter(isEntryAccessible);
+    const idx = accessible.findIndex((e) => e.id === lastEntryId);
+    if (idx >= 0) {
+      targetGalleryPage = Math.floor(idx / getGalleryPageSize()) + 1;
+      app.galleryPage = targetGalleryPage;
+    }
+  }
   const viewChanged = Boolean(
     openedContext && (
       openedContext.pillMode !== settings.pillMode
       || openedContext.viewMode !== dictionaryViewMode
       || openedContext.density !== dictionaryGridDensity
+      || (dictionaryViewMode === 'grid' && openedContext.galleryPage !== targetGalleryPage)
     )
   );
   const movedEntry = Boolean(lastEntryId && (!openedEntryId || lastEntryId !== openedEntryId || viewChanged));
@@ -2361,6 +2424,9 @@ document.addEventListener('click', (event) => {
     app.caseType = 'all';
     app.readStatus = fromHidden ? 'hidden' : 'all';
     app.tag = tag;
+    app.galleryPage = 1;
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = 0;
     app.activeEntryId = null;
     app.activeTab = 'index';
     tabEntryIds.index = null;
@@ -2400,17 +2466,22 @@ document.addEventListener('click', (event) => {
     event.stopPropagation();
     closeModalWithZoom();
   } else if (action === 'clear-search') {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = 0;
     app.query = '';
     const input = document.getElementById('index-search');
     if (input) { input.value = ''; input.focus(); }
     updateDictionaryResults();
   } else if (action === 'clear-filters') {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = 0;
     app.query = '';
     app.searchScope = 'all';
     app.region = 'all';
     app.caseType = 'all';
     app.readStatus = 'all';
     app.tag = 'all';
+    app.galleryPage = 1;
     savedPillScrolls.indexFilter = 0;
     tabOpenedEntryIds.index = null;
     tabOpenedEntryContext.index = null;
@@ -2479,6 +2550,9 @@ document.addEventListener('click', (event) => {
     if (!viewMenuOpen && event.detail > 0) actionEl.blur();
   } else if (action === 'set-dict-view') {
     const viewOpt = actionEl.dataset.view;
+    const prevWasGrid = dictionaryViewMode === 'grid';
+    const prevPageSize = getGalleryPageSize();
+    const prevFirstIdx = Math.max(0, (app.galleryPage - 1) * prevPageSize);
     if (viewOpt === 'grid-compact') {
       dictionaryViewMode = 'grid';
       dictionaryGridDensity = 'compact';
@@ -2493,10 +2567,23 @@ document.addEventListener('click', (event) => {
       dictionaryViewMode = 'list';
       saveDictionaryViewMode('list');
     }
+    if (dictionaryViewMode === 'grid' && prevWasGrid) {
+      app.galleryPage = Math.floor(prevFirstIdx / getGalleryPageSize()) + 1;
+    } else {
+      app.galleryPage = 1;
+    }
     viewMenuOpen = false;
     sortMenuOpen = false;
-    updateDictionaryResults();
+    updateDictionaryResults({ resetPage: false });
     if (event.detail > 0) document.getElementById('view-mode-btn')?.blur();
+  } else if (action === 'set-gallery-page') {
+    if (actionEl.disabled) return;
+    const nextPage = Math.floor(Number(actionEl.dataset.page));
+    if (!Number.isFinite(nextPage) || nextPage < 1 || nextPage === app.galleryPage) return;
+    app.galleryPage = nextPage;
+    tabScrollY.index = 0;
+    updateDictionaryResults({ resetPage: false });
+    window.scrollTo?.({ top: 0, behavior: 'instant' });
   } else if (action === 'random-prev') {
     stepPrevRandomEntry();
   } else if (action === 'random-next') {
@@ -2620,7 +2707,13 @@ document.addEventListener('click', (event) => {
 document.addEventListener('input', (event) => {
   if (event.target?.id === 'index-search') {
     app.query = event.target.value || '';
-    updateDictionaryResults();
+    const clearBtn = document.querySelector('.search-clear-btn');
+    if (clearBtn) clearBtn.classList.toggle('hidden', !app.query);
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
+      searchDebounceTimer = 0;
+      updateDictionaryResults();
+    }, 120);
   }
 });
 
