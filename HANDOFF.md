@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 99편 · 숨김 보류 12편 포함 총 111편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 72편 · 숨김 보류 39편 포함 총 111편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -103,7 +103,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 99편 · 숨김 보류 12편 포함 총 111편)
+## 5. 현재 수록된 항목 (정식 72편 · 숨김 보류 39편 포함 총 111편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -219,4 +219,4 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `lake-avernus` | 아베르누스 호수 | `remnant` (변이·잔해) | `CASE / LAKE AVERNUS / ROME` | `그리스`, `유물`, `자연`, `금기` | [Wikipedia — Lake Avernus](https://en.wikipedia.org/wiki/Lake_Avernus), [Wikisource — Aeneid Book VI](https://en.wikisource.org/wiki/Aeneid_(Dryden)/Book_VI), [Wikimedia Commons — 터너 〈아베르누스 호수〉(1798)](https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Aeneas_and_the_Sibyl,_Lake_Avernus_-_N00463_-_National_Gallery.jpg) |
 | `gu-poison` | 고독 | `remnant` (변이·잔해) | `CASE / GU POISON / CHINA` | `중국`, `유물`, `괴담`, `금기` | [Wikipedia — Gu (poison)](https://en.wikipedia.org/wiki/Gu_(poison)), [위키백과 — 고독](https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%8F%85), [中文維基百科 — 蠱毒](https://zh.wikipedia.org/wiki/%E8%A0%B1%E6%AF%92) *(근대 이전 도판 부재)* |
 
-> **수록 현황**: **정식 공개 99편** (`entity` 54편 · `phenomenon` 18편 · `remnant` 13편 · `artifact` 14편) + **숨김 보류(`hidden: true`) 12편** (`excalibur`, `kusanagi`, `tower-of-babel`, `atlantis`, `mjolnir`, `avalon`, `el-dorado`, `canopic-jars`, `shambhala`, `nine-cauldrons`, `heart-scarab`, `tablets-of-destiny` — 데이터·이미지 보존, UI 전 영역 비노출) = **총 저장 111편** (`#51~#122` 중 `#62·#92` 제외 70편[공개 58편 + 숨김 보류 12편]은 교체용 레드 더미 도판 연결 상태). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 72편** (`entity` 54편 · `phenomenon` 18편) + **숨김 보류(`hidden: true`) 39편** (`remnant` 18편 · `artifact` 21편 전량 — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 111편** (`#51~#122` 중 `#62·#92` 제외 70편[공개 35편 + 숨김 보류 35편]은 교체용 레드 더미 도판 연결 상태). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

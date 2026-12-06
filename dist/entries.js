@@ -468,6 +468,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['ymir', 'fenrir', 'andvaranaut'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/fafnir.webp',
       epigraph: '저주받은 황금을 독차지하려 피붙이를 해친 자는 끝내 보물 위를 감싼 악룡이 되었다.',
@@ -537,6 +538,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['fafnir', 'fenrir', 'jormungandr', 'mjolnir'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/ymir.webp',
       epigraph: '태초의 서리 거인이 쓰러지자 살은 대지가, 피는 바다가, 두개골은 하늘이 되었다.',
@@ -998,6 +1000,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['zeus', 'wings-of-icarus', 'tamatebako'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/pandoras-box.webp',
       epigraph: '금기를 깨고 봉인된 용기를 열자 세상의 온갖 재앙이 터져 나왔고, 닫힌 바닥에는 오직 ‘희망’만이 남았다.',
@@ -1394,6 +1397,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['ouroboros'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/philosophers-stone.webp',
       epigraph: '검게 썩어 가던 도가니의 재가 희고 노란 빛을 거쳐 마침내 짙은 붉은빛으로 엉기자, 죽은 금속마저 살아 있는 살덩이처럼 맥동하기 시작했다.',
@@ -3086,6 +3090,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['pandoras-box', 'labyrinth'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/wings-of-icarus.webp',
       epigraph: '실과 밀랍으로 엮은 날개가 녹아내리자, 하늘과 바다 사이에 깃털 부스러기만 흩어졌다.',
@@ -3842,6 +3847,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['wings-of-icarus'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/labyrinth.webp',
       epigraph: '한 번 발을 들이면 빠져나올 수 없도록 엇갈리게 짠 돌벽의 미궁은, 중심부에 갇힌 괴수의 울음만 되울렸다.',
@@ -3980,6 +3986,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['ra', 'anubis', 'book-of-thoth', 'sekhmet'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/eye-of-horus.webp',
       epigraph: '싸움 속에서 여섯 조각으로 찢겨 흩어졌던 신의 왼쪽 눈은, 되찾아 맞춰진 뒤로도 산 자와 죽은 자를 내려다봤다.',
@@ -4911,6 +4918,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['kitsune'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/sessho-seki.webp',
       epigraph: '죽은 여우의 원한이 응결한 검은 바위는 곁을 스치는 새와 행인의 숨을 말없이 거두어 갔다.',
@@ -5047,6 +5055,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['bifrost'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/naglfar.webp',
       epigraph: '죽은 자의 깎이지 않은 손발톱으로 엮어 만든 거대한 배는, 해일이 닿는 날 망자와 괴물을 싣고 닻을 풀었다.',
@@ -5180,6 +5189,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['eye-of-horus'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/book-of-thoth.webp',
       epigraph: '쇠 상자 겹겹이 감춰진 두 줄의 주문을 읊은 자는 하늘의 새와 강바닥 물고기 말을 알아듣고도 산 채로 돌아오지 못했다.',
@@ -5317,6 +5327,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['fafnir', 'tyrfing'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/andvaranaut.webp',
       epigraph: '빼앗긴 황금을 돌릴 길 없던 난쟁이는 마지막 금반지에 그 어떤 주인도 살려 두지 않겠다는 저주를 걸었다.',
@@ -5383,6 +5394,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['djinn'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/solomons-ring.webp',
       epigraph: '오각별과 육각별이 교차된 인장 반지가 밀랍에 찍힐 때마다, 보이지 않는 영들은 이름을 불리며 무릎을 꿇었다.',
@@ -6299,6 +6311,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['apep'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/duat.webp',
       epigraph: '불 뿜는 뱀이 지키는 열두 관문을 지나지 못한 혼백은, 지하의 검은 강 너머 영원한 암흑 속에 갇혔다.',
@@ -6366,6 +6379,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['fimbulwinter', 'mimirs-head'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/niflheim.webp',
       epigraph: '태초부터 짙은 안개와 서리만 깔렸던 땅 아래에선, 뱀들이 우글거리는 차가운 샘이 끝없이 흘러내렸다.',
@@ -6432,6 +6446,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['tzitzimime'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/mictlan.webp',
       epigraph: '아홉 겹 어둠의 계곡에서 부는 흑요석 칼날 바람은, 검은 개를 따르지 못한 혼백의 살을 뼈만 남길 때까지 저며 냈다.',
@@ -6631,6 +6646,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['quetzalcoatl', 'cipactli'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/smoking-mirror.webp',
       epigraph: '검게 갈아 닦은 화산 유리 거울 속엔 들여다본 자의 얼굴이 아니라 이미 멸망한 앞날의 재와 연기가 먼저 비쳤다.',
@@ -6763,6 +6779,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/hand-of-glory.webp',
       epigraph: '교수대 아래서 잘려 나와 소금에 절여진 다섯 손가락 끝에 불을 붙이자 문밖의 모든 숨소리가 돌처럼 굳어 갔다.',
@@ -6828,6 +6845,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['niflheim'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/mimirs-head.webp',
       epigraph: '약초와 주술로 썩지 않게 봉인된 잘린 머리는 수백 년이 지나도 마른 입술을 열어 죽음 너머의 비밀만 속삭였다.',
@@ -6895,6 +6913,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['pandoras-box'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tamatebako.webp',
       epigraph: '어두운 바다에서 건져 올린 옻칠 상자의 끈을 풀자 고여 있던 세월의 연기가 한꺼번에 뿜어져 나왔다.',
@@ -6959,6 +6978,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/muramasa.webp',
       epigraph: '쇠를 버린 자리마다 유난히 검붉은 광택이 맴돌던 칼날은 주인의 손목을 타고 먼저 피의 맛을 기억했다.',
@@ -7025,6 +7045,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['andvaranaut'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tyrfing.webp',
       epigraph: '녹슬지 않는 황금 자루 검이 땅속 돌무덤에서 끌려 나온 뒤엔 산 자의 숨이 끊길 때까지 쇳소리가 멎지 않았다.',
@@ -7091,6 +7112,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['zeus'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/necklace-of-harmonia.webp',
       epigraph: '신부 목에 걸리던 황금 두 줄 매듭은 가문이 대를 이어 피를 부른 뒤에야 다른 손으로 뜯겨 나갔다.',
@@ -7154,6 +7176,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/mandrake.webp',
       epigraph: '사람 허벅지처럼 갈라진 뿌리 덩이가 흙을 벗어나자마자 공기 중으로 고막을 찢는 날카로운 비명이 번졌다.',
@@ -7221,6 +7244,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['amaterasu'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/yomotsu-hirasaka.webp',
       epigraph: '이끼 낀 거대한 바위 뒤편 비탈길 끝자락에선 매일 천 명의 숨을 거두겠다는 썩어 가는 여자의 목소리가 아직도 멈추지 않았다.',
@@ -7285,6 +7309,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/cave-of-trophonius.webp',
       epigraph: '지하 좁은 돌구멍 속 보이지 않는 물살에 발목이 잡혀 끌려갔다 나온 자들은 그날 이후 평생 입꼬리를 올리지 못했다.',
@@ -7350,6 +7375,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['cerberus'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/lake-avernus.webp',
       epigraph: '바람 한 점 없는 검푸른 화구호 수면 위를 가로지르던 철새 떼는 아무 소리도 내지 못한 채 수직으로 물속에 꽂혔다.',
@@ -7414,6 +7440,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/gu-poison.webp',
       epigraph: '밀봉된 질그릇 항아리 밑바닥에선 서로를 찢어 먹은 수백 마리의 껍질 위로 한 마리만의 굵은 기어 다니는 소리가 남았다.',
@@ -7460,15 +7487,17 @@ export const ENTRIES = [
 ];
 
 export const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);
+export const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden);
 export const ENTRY_MAP = new Map(ENTRIES.map((e) => [e.id, e]));
 export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
 const koCollator = new Intl.Collator('ko');
 
-export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', sort = 'seq' } = {}) {
+export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', sort = 'seq', hiddenMode = 'visible' } = {}) {
   const q = query.trim().toLowerCase();
   const list = ENTRIES.filter((e) => {
-    if (e.hidden) return false;
+    if (hiddenMode === 'visible' && e.hidden) return false;
+    if (hiddenMode === 'only' && !e.hidden) return false;
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;

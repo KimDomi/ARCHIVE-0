@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ENTRIES, READY_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
+  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './dist/entries.js';
@@ -100,17 +100,20 @@ assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without ver
 assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary without verified historical illustration must keep blue.image empty');
 
 assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
-assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'fafnir'));
+assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'yamata-no-orochi'));
+assert.ok(filterEntries({ tag: '드래곤', hiddenMode: 'only' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
 assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'anubis'));
 assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'anubis'));
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
 assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'zeus'));
-assert.ok(filterEntries({ caseType: 'remnant' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
-assert.ok(filterEntries({ caseType: 'artifact' }).some((e) => e.id === 'pandoras-box'));
+assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
+assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
+assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
+assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
-assert.equal(koSorted[koSorted.length - 1].id, 'eye-of-horus', 'Last Korean-sorted entry should be 호루스의 눈');
+assert.equal(koSorted[koSorted.length - 1].id, 'xingtian', 'Last Korean-sorted visible entry should be 형천');
 const xiezhiEntry = ENTRY_MAP.get('xiezhi');
 assert.ok(xiezhiEntry.relations.some((r) => r.targetId === 'haetae' && r.type === 'origin'), 'xiezhi should reference haetae as origin');
 const kitsuneEntry = ENTRY_MAP.get('kitsune');
@@ -127,17 +130,14 @@ assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl'
 const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
-const hiddenIds = [
-  'excalibur', 'kusanagi', 'tower-of-babel', 'atlantis', 'mjolnir', 'avalon',
-  'el-dorado', 'canopic-jars', 'shambhala', 'nine-cauldrons', 'heart-scarab', 'tablets-of-destiny'
-];
-for (const hid of hiddenIds) {
-  assert.equal(ENTRY_MAP.get(hid)?.hidden, true, `Expected ${hid} to be hidden`);
-  assert.equal(VALID_ENTRY_IDS.has(hid), false, `Hidden entry ${hid} must not be in VALID_ENTRY_IDS`);
-  assert.equal(filterEntries({}).some((e) => e.id === hid), false, `Hidden entry ${hid} must not appear in filterEntries`);
-}
-for (const nid of ['hand-of-glory', 'mimirs-head', 'tamatebako', 'muramasa', 'tyrfing', 'necklace-of-harmonia', 'mandrake', 'yomotsu-hirasaka', 'cave-of-trophonius', 'lake-avernus', 'gu-poison']) {
-  assert.equal(VALID_ENTRY_IDS.has(nid), true, `Expected new entry ${nid} in VALID_ENTRY_IDS`);
+assert.equal(READY_ENTRIES.length, 72, 'Expected 72 visible entity+phenomenon entries');
+assert.equal(HIDDEN_ENTRIES.length, 39, 'Expected 39 hidden artifact+remnant entries');
+for (const e of ENTRIES) {
+  const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant';
+  assert.equal(Boolean(e.hidden), shouldHide, `Expected hidden=${shouldHide} on ${e.id} (${e.caseType})`);
+  assert.equal(VALID_ENTRY_IDS.has(e.id), !shouldHide, `VALID_ENTRY_IDS mismatch on ${e.id}`);
+  assert.equal(filterEntries({}).some((x) => x.id === e.id), !shouldHide, `Visible filterEntries mismatch on ${e.id}`);
+  assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), shouldHide, `Hidden filterEntries mismatch on ${e.id}`);
 }
 assert.ok(ENTRY_MAP.get('tamatebako').relations.some((r) => r.targetId === 'pandoras-box' && r.type === 'similar_to'));
 assert.ok(ENTRY_MAP.get('yomotsu-hirasaka').relations.some((r) => r.targetId === 'amaterasu' && r.type === 'influenced_by'));
