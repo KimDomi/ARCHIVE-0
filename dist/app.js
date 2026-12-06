@@ -1024,12 +1024,14 @@ function syncHeaderAndNav() {
   const brandBtn = document.getElementById('btn-brand');
   brandBtn.innerHTML = `${app.activeEntryId ? icon('chevron-left') : ''}<span class="brand-wordmark">ARCHIVE 0</span>`;
 
-  const redBtn = document.getElementById('btn-pill-red');
-  const blueBtn = document.getElementById('btn-pill-blue');
-  redBtn.classList.toggle('active', settings.pillMode === 'red');
-  blueBtn.classList.toggle('active', settings.pillMode === 'blue');
-  redBtn.setAttribute('aria-pressed', String(settings.pillMode === 'red'));
-  blueBtn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
+  document.querySelectorAll('[data-pill-btn="red"]').forEach((btn) => {
+    btn.classList.toggle('active', settings.pillMode === 'red');
+    btn.setAttribute('aria-pressed', String(settings.pillMode === 'red'));
+  });
+  document.querySelectorAll('[data-pill-btn="blue"]').forEach((btn) => {
+    btn.classList.toggle('active', settings.pillMode === 'blue');
+    btn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
+  });
 
   const isDetail = Boolean(app.activeEntryId);
   const isRandom = app.activeTab === 'random';

@@ -32,7 +32,7 @@
     })();
   </script>
   <title>ARCHIVE 0</title>
-  <link rel="stylesheet" href="style.css?v=c1294a473496">
+  <link rel="stylesheet" href="style.css?v=d93e96e53d5f">
 </head>
 <body>
   <div id="vhs-overlay" aria-hidden="true"></div>
@@ -47,10 +47,10 @@
       <div class="header-center">
         <div class="mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
           <span class="mode-switch-thumb" aria-hidden="true"></span>
-          <button id="btn-pill-red" type="button" class="mode-switch-btn" aria-label="레드 모드 (몰입)" title="레드 모드">
+          <button id="btn-pill-red" type="button" class="mode-switch-btn" data-pill-btn="red" aria-label="레드 모드 (몰입)" title="레드 모드">
             <span class="mode-dot mode-dot-red" aria-hidden="true"></span>
           </button>
-          <button id="btn-pill-blue" type="button" class="mode-switch-btn" aria-label="블루 모드 (도감)" title="블루 모드">
+          <button id="btn-pill-blue" type="button" class="mode-switch-btn" data-pill-btn="blue" aria-label="블루 모드 (도감)" title="블루 모드">
             <span class="mode-dot mode-dot-blue" aria-hidden="true"></span>
           </button>
         </div>
@@ -74,6 +74,17 @@
       <button id="tab-dictionary" type="button" class="nav-tab" data-tab="index"></button>
       <button id="tab-daily" type="button" class="nav-tab" data-tab="random"></button>
       <button id="tab-settings" type="button" class="nav-tab" data-tab="settings"></button>
+      <div class="nav-mode-slot">
+        <div class="mode-switch nav-mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
+          <span class="mode-switch-thumb" aria-hidden="true"></span>
+          <button id="btn-nav-pill-red" type="button" class="mode-switch-btn" data-pill-btn="red" aria-label="레드 모드 (몰입)" title="레드 모드">
+            <span class="mode-dot mode-dot-red" aria-hidden="true"></span>
+          </button>
+          <button id="btn-nav-pill-blue" type="button" class="mode-switch-btn" data-pill-btn="blue" aria-label="블루 모드 (도감)" title="블루 모드">
+            <span class="mode-dot mode-dot-blue" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
     </nav>
   </div>
 
@@ -81,6 +92,6 @@
   <input type="file" id="backupfile" accept=".json,application/json" hidden>
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="app.js?v=68a681f51fd8"></script>
+  <script type="module" src="app.js?v=836fa56243bc"></script>
 </body>
 </html>
