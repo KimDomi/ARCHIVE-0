@@ -20,7 +20,7 @@
 1. **존재 중심 판별 & 관측 유형 결정**: [HANDOFF.md](HANDOFF.md) 1절의 **존재 중심 계통 분류 기준(A. 동일 개체 · B. 문화적 변종 · C. 분화된 개체)**과 신규 항목 선별 질문 통과 여부를 먼저 확인합니다. 동일 존재·문화적 변종이면 별도 항목을 늘리지 않고 기존 대표 항목의 `aliases`·`traditions`로 통합하며(기존 ID를 통합·제거할 때는 `LEGACY_ENTRY_ID_MAP` 매핑 필수), 독자적 분화가 명확할 때만 신규 ID와 `caseType`(`entity` · `phenomenon` · `remnant` · `artifact`)을 부여합니다.
 2. **블루 도판 선행 수집 & 출처 검토**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(png|jpg)`에 저장합니다(당사자 고전 삽화가 없으면 비워 두고 `blue.image: null` + `blue.missingReason` 기재). 참고 문헌은 [HANDOFF.md](HANDOFF.md) 2절의 출처 품질 기준을 따릅니다.
 3. **레드 이미지 생성**: 임의 프롬프트를 쓰지 않고 [PROMPTS.md](PROMPTS.md)의 2단계 레시피와 규격을 따라 `resources/raw/red/<id>.png`를 생성합니다.
-4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사 규칙·블루 4섹션)과 4절(26종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 작성합니다. 레드 본문에는 `nameKo`뿐 아니라 한글 `aliases`도 직접 노출하지 않습니다.
+4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사 규칙·블루 4섹션)과 4절(24종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 작성합니다. 레드 본문에는 `nameKo`뿐 아니라 한글 `aliases`도 직접 노출하지 않습니다.
 5. **데이터 등록 및 문서 갱신**: `dist/entries.js`의 `ENTRIES`(및 필요 시 `LEGACY_ENTRY_ID_MAP`)를 갱신하고, [HANDOFF.md](HANDOFF.md) 5절 수록 현황 표를 업데이트합니다.
 
 ---

@@ -19,9 +19,12 @@ assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types')
 assert.equal(Object.keys(CERTAINTY_LEVELS).length, 4, 'Expected 4 certainty levels');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
 assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should not exist');
+assert.equal(TRAIT_TAGS.includes('자연'), false, 'Deprecated tag 자연 should not exist');
+assert.equal(TRAIT_TAGS.includes('금기'), false, 'Deprecated tag 금기 should not exist');
 
 const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
+assert.equal(tagSet.size, 24, 'Expected 24 unified tags (10 culture + 12 type + 2 trait)');
 
 const EPIGRAPH_MODERN_LEAK_RE = /(카메라|블랙박스|렌즈|모니터|화면|영상|녹화|필름|레이더|센서|음향|전조등|가로등|병동|맥박|셔터|트레일캠|헤드라이트|콘크리트|기온계|통신|정전기|시계|화소|등대|방위각|지진계|드론|액션캠|테이프|파형|타임랩스|열화상)/;
 
