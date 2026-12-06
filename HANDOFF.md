@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 93편 · 숨김 보류 46편 포함 총 139편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 100편 · 숨김 보류 46편 포함 총 146편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -111,7 +111,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 93편 · 숨김 보류 46편 포함 총 139편)
+## 5. 현재 수록된 항목 (정식 100편 · 숨김 보류 46편 포함 총 146편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -254,5 +254,12 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `kali` | 칼리 | `phenomenon` (현상) | `CASE / KALI / INDIA` | `인도`, `신격`, `언데드`, `금기` | [Wikipedia — Kali](https://en.wikipedia.org/wiki/Kali), [위키백과 — 칼리](https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A6%AC), [Wikimedia Commons — 라비 바르마 〈칼리〉](https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg) |
 | `tezcatlipoca` | 테스카틀리포카 | `phenomenon` (현상) | `CASE / TEZCATLIPOCA / MESOAMERICA` | `아메리카`, `신격`, `변신`, `자연` | [Wikipedia — Tezcatlipoca](https://en.wikipedia.org/wiki/Tezcatlipoca), [위키백과 — 테스카틀리포카](https://ko.wikipedia.org/wiki/%ED%85%8C%EC%8A%A4%EC%B9%B4%ED%8B%80%EB%A6%AC%ED%8F%AC%EC%B9%B4), [Wikimedia Commons — 《코덱스 보르기아》 17엽](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_17.jpg) |
 | `dullahan` | 듀라한 | `entity` (개체) | `CASE / DULLAHAN / IRELAND` | `유럽`, `요정`, `유령`, `괴담` | [Wikipedia — Dullahan](https://en.wikipedia.org/wiki/Dullahan), [위키백과 — 둘러한](https://ko.wikipedia.org/wiki/%EB%91%98%EB%9F%AC%ED%95%9C), [Wikimedia Commons — 크로커 《남아일랜드 요정 전설》(1834)](https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg) |
+| `troll` | 트롤 | `entity` (개체) | `CASE / TROLL / NORDIC` | `북유럽`, `거인`, `요정`, `자연` | [Wikipedia — Troll](https://en.wikipedia.org/wiki/Troll), [Wikimedia Commons — 키텔센 〈숲의 트롤〉(1906)](https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| `mara` | 마라 | `entity` (개체) | `CASE / MARA / SCANDINAVIA` | `북유럽`, `유령`, `악마`, `괴담` | [Wikipedia — Mare (folklore)](https://en.wikipedia.org/wiki/Mare_(folklore)), [Wikipedia — The Nightmare](https://en.wikipedia.org/wiki/The_Nightmare), [Wikimedia Commons — 퓌슬리 〈악몽〉(1781)](https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG) |
+| `bai-ze` | 백택 | `entity` (개체) | `CASE / BAI ZE / EAST ASIA` | `중국`, `일본`, `괴수`, `신격` | [Wikipedia — Bai Ze](https://en.wikipedia.org/wiki/Bai_Ze), [위키백과 — 백택](https://ko.wikipedia.org/wiki/%EB%B0%B1%ED%83%9D), [Wikimedia Commons — 구스쿠마 〈백택지상〉](https://commons.wikimedia.org/wiki/File:Gusukuma_Portrait_of_the_Sacred_Beast_Baize.jpg), [Wikimedia Commons — 세키엔 백택](https://commons.wikimedia.org/wiki/File:SekienHakutaku.jpg) |
+| `jeoseung-saja` | 저승사자 | `entity` (개체) | `CASE / JEOSEUNG SAJA / KOREA` | `한국`, `유령`, `신격`, `금기` | [한국민속대백과사전 — 저승사자](https://folkency.nfm.go.kr/topic/detail/2252), [위키백과 — 저승사자](https://ko.wikipedia.org/wiki/%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90), [Wikimedia Commons — 〈직부사자〉](https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg) |
+| `behemoth` | 베헤모스 | `entity` (개체) | `CASE / BEHEMOTH / MIDDLE EAST` | `중동`, `괴수`, `거인`, `자연` | [Wikisource — Book of Job](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Job), [Wikipedia — Behemoth](https://en.wikipedia.org/wiki/Behemoth), [Wikimedia Commons — 블레이크 〈베헤모스와 리바이어던〉(1825)](https://commons.wikimedia.org/wiki/File:William_Blake,_Behemoth_and_Leviathan,_1825,_NGA_4975.jpg) |
+| `chimera` | 키메라 | `entity` (개체) | `CASE / CHIMERA / GREECE` | `그리스`, `키메라`, `괴수`, `금기` | [Wikipedia — Chimera](https://en.wikipedia.org/wiki/Chimera_(mythology)), [Wikipedia — Chimera of Arezzo](https://en.wikipedia.org/wiki/Chimera_of_Arezzo), [Wikimedia Commons — 아레초의 키메라](https://commons.wikimedia.org/wiki/File:Chimera_d%27arezzo,_fi,_04.JPG) |
+| `rusalka` | 루살카 | `entity` (개체) | `CASE / RUSALKA / SLAVIC` | `유럽`, `수생`, `유령`, `괴담` | [Britannica — Rusalka](https://www.britannica.com/topic/rusalka), [Wikipedia — Rusalka](https://en.wikipedia.org/wiki/Rusalka), [Wikimedia Commons — 크람스코이 〈인어들(루살키)〉(1871)](https://commons.wikimedia.org/wiki/File:Iwan_Nikolajewitsch_Kramskoj_002.jpg) |
 
-> **수록 현황**: **정식 공개 93편** (`entity` 75편 · `phenomenon` 18편) + **숨김 보류(`hidden: true`) 46편** (`remnant` 18편 · `artifact` 21편 전량 + 비개체 순수 `phenomenon` 7편[`will-o-the-wisp`, `doppelganger`, `fata-morgana`, `bifrost`, `fimbulwinter`, `walpurgisnacht`, `nishir-dak`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 139편** (`#51~#151` 중 `#62·#92` 제외 98편[공개 56편 + 숨김 보류 42편]은 교체용 레드 더미 도판 연결 상태; 구 `xiezhi`는 `haetae`에 통합). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 100편** (`entity` 82편 · `phenomenon` 18편) + **숨김 보류(`hidden: true`) 46편** (`remnant` 18편 · `artifact` 21편 전량 + 비개체 순수 `phenomenon` 7편[`will-o-the-wisp`, `doppelganger`, `fata-morgana`, `bifrost`, `fimbulwinter`, `walpurgisnacht`, `nishir-dak`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 146편** (`#51~#158` 중 `#62·#92` 제외 105편[공개 63편 + 숨김 보류 42편]은 교체용 레드 더미 도판 연결 상태; 구 `xiezhi`는 `haetae`에 통합). 모두 **26종 통합 태그 전량 사용 완료**, `caseType` · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

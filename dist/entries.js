@@ -1465,8 +1465,10 @@ export const ENTRIES = [
       spread: '고대 근동 및 유대·기독교 문화권',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'behemoth', type: 'influenced_by', confidence: 'confirmed', note: '구약성경 《욥기》 40~41장과 유대 묵시 문학에서 바다와 땅의 거대한 혼돈 괴수 한 쌍으로 함께 서술됨' }
+    ],
+    relatedIds: ['behemoth'],
     ready: true,
     red: {
       image: 'media/red/leviathan.webp',
@@ -2712,9 +2714,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'baba-yaga', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 미지의 위험을 체현하는 존재' }
+      { targetId: 'baba-yaga', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 삼림 민속권에서 숲의 경계와 미지의 위험을 체현하는 존재' },
+      { targetId: 'rusalka', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 민간 신앙권에서 숲과 물가를 각각 지배하며 인간의 길을 현혹하는 자연 정령 계보를 공유함' }
     ],
-    relatedIds: ['baba-yaga'],
+    relatedIds: ['baba-yaga', 'rusalka'],
     ready: true,
     red: {
       image: 'media/red/leshy.webp',
@@ -5772,9 +5775,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'cerberus', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보' },
-      { targetId: 'hydra', type: 'origin', confidence: 'confirmed', note: '헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나이자 헤라가 길러 낸 괴물' }
+      { targetId: 'hydra', type: 'origin', confidence: 'confirmed', note: '헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나이자 헤라가 길러 낸 괴물' },
+      { targetId: 'chimera', type: 'origin', confidence: 'confirmed', note: '헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어나 아미소다로스가 기른 불 뿜는 괴수' }
     ],
-    relatedIds: ['cerberus', 'hydra'],
+    relatedIds: ['cerberus', 'hydra', 'chimera'],
     ready: true,
     red: {
       image: 'media/red/typhon.webp',
@@ -8101,9 +8105,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'typhon', type: 'derived_from', confidence: 'confirmed', note: '헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나이자 헤라가 길러 낸 괴물' }
+      { targetId: 'typhon', type: 'derived_from', confidence: 'confirmed', note: '헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나이자 헤라가 길러 낸 괴물' },
+      { targetId: 'chimera', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나의 자녀로 함께 나열되어 영웅들에게 퇴치당한 그리스 괴수 혈통' }
     ],
-    relatedIds: ['typhon'],
+    relatedIds: ['typhon', 'chimera'],
     ready: true,
     red: {
       image: 'media/red/hydra.webp',
@@ -9414,6 +9419,503 @@ export const ENTRIES = [
         { label: 'Wikipedia — Dullahan', url: 'https://en.wikipedia.org/wiki/Dullahan' },
         { label: '위키백과 — 둘러한', url: 'https://ko.wikipedia.org/wiki/%EB%91%98%EB%9F%AC%ED%95%9C' },
         { label: 'Wikimedia Commons — 크로커 《남아일랜드 요정 전설》(1834) 듀라한 삽화', url: 'https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p0239-dullahan.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'troll',
+    no: 152,
+    nameKo: '트롤',
+    nameEn: 'TROLL',
+    nameOrig: 'Troll / Trǫll',
+    aliases: ['베르그트롤', '요툰', 'Bergtroll', 'Jötunn'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '거인', '요정', '자연'],
+    summary: '노르딕 숲과 바위산 동굴에 숨어 살며 괴력과 투박한 거구를 지녔으나 햇빛을 받으면 순식간에 돌로 굳어 버린다는 스칸디나비아의 야성적 괴수.',
+    culture: ['스칸디나비아(노르웨이·스웨덴·덴마크) 민간 설화 및 고대 노르드 전승'],
+    origin: {
+      firstRecorded: '13세기 스노리 《산문 에다》·고대 노르드 사가 및 19세기 아스비외른센·모에 《노르웨이 민담집》',
+      culture: '고대 노르드 신화의 거인(요툰)·마적 존재 개념이 스칸디나비아 기독교화 이후 산악·삼림 괴물로 민속화됨',
+      spread: '노르웨이·스웨덴·덴마크·아이슬란드 전역에서 유럽·영미 판타지 괴수 원형으로 확산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/troll.webp',
+      epigraph: '동이 트기 전 안개 낀 고갯길을 가로막던 바위 거인은, 첫 햇살이 닿자 이끼 낀 화강암 덩어리로 굳어 버렸다.',
+      paragraphs: [
+        '새벽 임도를 달리던 벌목 차량 블랙박스에, 전조등 너머 절벽을 따라 걸어 나오던 이끼 덮인 거대한 인간형 암괴가 포착되었다. 구부정한 어깨와 무릎까지 처진 돌덩이 팔을 늘어뜨린 채 길가로 다가서던 형체는, 산등성이 너머 첫 여명이 비친 순간 그 자리에서 미세한 균열음을 내고 거대한 바위 노두로 멈춰 섰다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art,_Architecture_and_Design.jpg (Public domain)
+      image: 'media/blue/troll.webp',
+      caption: '테오도르 키텔센 〈숲의 트롤(Skogtroll)〉(1906) 수채·목탄화 — 노르웨이 국립미술건축디자인박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '트롤(Troll)은 스칸디나비아와 북유럽 민간 신앙에서 바위산·깊은 숲·동굴·다리 밑에 거주하는 거칠고 위압적인 초자연 존재다. 덩치가 산만 한 산악 거인 ‘베르그트롤(Bergtroll)’부터 인간과 비슷한 체구의 ‘스코그트롤(Skogtroll)’까지 모습이 다양하며, 대체로 매부리코와 이끼 낀 거친 피부, 긴 꼬리, 극단적인 야성성을 지닌 것으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘트롤(Trǫll)’은 본래 초자연적 마법·괴력을 행사하는 이질적 존재나 거인(요툰·투르스)을 두루 가리키는 포괄적 단어였다. 이후 중세 스칸디나비아 기독교화 과정에서 이교 신화의 거인들이 교회의 종소리를 싫어하고 인간 농가와 격리된 황야에 숨어 사는 민속 괴수로 재편되었고, 19세기 아스비외른센·모에의 민담 채록과 테오도르 키텔센의 삽화가 오늘날의 전형적 도상을 확립했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '노르웨이·스웨덴 민담 속 트롤은 인간 아이를 훔쳐 자기 아이와 바꿔치기하거나(체인질링) 재물을 숨긴 바위 굴 속에 틀어박히지만, 덩치에 비해 어수룩해 영리한 인간에게 속아 넘어가는 일이 잦다. 가장 유명한 약점은 **태양빛(햇살)**으로, 해가 뜨기 전 동굴로 돌아가지 못하면 그 자리에서 돌바위나 바위산으로 석화하며, 북유럽의 기암괴석 지형에는 이 같은 트롤의 전설이 숱하게 붙어 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            'J.R.R. 톨킨의 《호빗》과 《반지의 제왕》을 기점으로 ‘햇빛에 돌로 변하는 거대 괴물’ 설정이 현대 판타지의 표준 규범이 되었고, 《던전앤드래곤》과 《워크래프트》 등에서는 상처를 순식간에 재생하거나 부족 문화를 이룬 전투 종족으로 분화했다. 노르웨이 영화 《트롤 헌터》(2010)와 《트롤의 습격》(2022) 역시 페이크 다큐멘터리·재난물 문법으로 트롤 민속을 계승했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Troll', url: 'https://en.wikipedia.org/wiki/Troll' },
+        { label: 'Wikimedia Commons — 테오도르 키텔센 〈숲의 트롤〉(1906)', url: 'https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art,_Architecture_and_Design.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mara',
+    no: 153,
+    nameKo: '마라',
+    nameEn: 'MARA',
+    nameOrig: 'Mara / Mare',
+    aliases: ['마레', '메어', '나이트메어', 'Mare', 'Nightmare'],
+    region: 'nordic',
+    regionLabel: 'SCANDINAVIA',
+    caseType: 'entity',
+    tags: ['북유럽', '유령', '악마', '괴담'],
+    summary: '밤마다 잠든 인간이나 가축의 가슴 위에 올라타 짓누르며 숨 막히는 가위눌림과 질식, 악몽을 불러일으킨다는 북유럽·게르만 민속의 야간 영체.',
+    culture: ['북유럽(스칸디나비아) 및 게르만·영미·슬라브 가위눌림 민속'],
+    origin: {
+      firstRecorded: '13세기 스노리 《윙글링가 사가》 13장(반란디 왕 질식사) 및 고대 영어·독일 의학·민속 기록',
+      culture: '수면 마비(가위눌림) 현상과 야간 질식 공포를 흉악한 영체의 압박으로 의인화한 게르만·북유럽 전승',
+      spread: '스칸디나비아(마라)·영미권(나이트메어)·독일(알프/마르)·슬라브(마라/키키모라) 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mara.webp',
+      epigraph: '깊은 잠에 빠진 이의 가슴 위로 창백한 뼈마디를 세우고 올라앉은 그림자는, 숨통이 조일 때까지 내려오지 않았다.',
+      paragraphs: [
+        '가정용 야간 적외선 감시 장치에 어두운 침실 문틈 너머 침대 위 기이한 형상이 잡혔다. 반듯하게 누워 미동도 못 하는 수면자의 흉부 한가운데, 젖은 긴 머리를 늘어뜨리고 비정상적으로 앙상한 사지를 접은 채 웅크린 창백한 인영이 올라타 있었으며, 심박 경보가 울리던 찰나 기이한 형체는 벽면 그늘 속으로 스며들듯 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG (Public domain)
+      image: 'media/blue/mara.webp',
+      caption: '요한 하인리히 퓌슬리 〈악몽(The Nightmare)〉(1781) 유화 — 디트로이트 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마라(Mara) 또는 마레(Mare)는 스칸디나비아와 게르만 민속에서 밤사이 잠든 사람의 가슴 위에 올라타 숨을 막고 끔찍한 악몽을 꾸게 만드는 악령적 존재다. 영어 단어 ‘나이트메어(Nightmare)’의 후반부 ‘메어(-mare)’가 암말(mare)이 아니라 바로 이 마라에서 유래했을 만큼 서구권 수면 공포의 원형을 이룬다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '원시 게르만어 ‘*marōn’에서 갈라진 고대 노르드어 ‘마라(mara)’는 13세기 아이슬란드 문헌 《윙글링가 사가》에서 스웨덴의 왕 반란디를 잠결에 밟아 질식사시킨 초자연 존재로 일찍이 기록되었다. 어원적으로는 ‘짓누르다, 부수다’라는 인도유럽어 어근과 연결되며, 현대 수면의학에서 REM 수면 중 각성으로 발생하는 **수면 마비(가위눌림)** 증상을 고대인이 외부 영체의 물리적 압박으로 해석한 데서 비롯됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승 속 마라는 쇠로 된 거울이나 열쇠 구멍, 지붕 틈새로도 스며들며 잠든 인간뿐 아니라 외양간 말의 갈기를 엉키게 만들고 숨을 헐떡이게 했다고 전해진다. 마라를 막기 위해 침대 머리맡에 강철 칼·가위·뒤집은 신발을 두거나 오망성(마라의 발자국, Marenfuß)을 문틀에 새기는 민간 주술이 널리 행해졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '요한 하인리히 퓌슬리의 1781년 명화 〈악몽〉이 잠든 여인의 가슴에 웅크린 임프(마라)와 말의 머리를 시각화하면서 서구 낭만주의와 고딕 호러의 대표 도상으로 각인됐다. 현대 공포 영화 《더 나이트메어》나 게임 《더 위쳐》·《엘더스크롤》 등에서도 수면 마비와 정신 침투를 상징하는 야간 악령으로 빈번히 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mare (folklore)', url: 'https://en.wikipedia.org/wiki/Mare_(folklore)' },
+        { label: 'Wikipedia — The Nightmare', url: 'https://en.wikipedia.org/wiki/The_Nightmare' },
+        { label: 'Wikimedia Commons — 퓌슬리 〈악몽〉(1781)', url: 'https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'bai-ze',
+    no: 154,
+    nameKo: '백택',
+    nameEn: 'BAI ZE',
+    nameOrig: '白澤 (Báizé / Hakutaku)',
+    aliases: ['하쿠타쿠', '백택도', 'Hakutaku', 'Baize'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['중국', '일본', '괴수', '신격'],
+    summary: '동해 바닷가에서 황제를 만나 천하 1만 1,520종 귀신의 이름과 물리치는 법을 일러주었다고 전해지는, 인간의 말을 이해하는 동아시아의 신성한 상서(祥瑞) 괴수.',
+    culture: ['중국(고대 황제 설화·《백택도》 벽사 전통)', '일본(에도 시대 《화한삼재도회》·《금석백귀습유》 하쿠타쿠 역병 부적 전통)'],
+    origin: {
+      firstRecorded: '갈홍 《포박자》(4세기) 인용 및 남북조 《운급칠첨》·당대 돈황 사본 《백택정괴도(白澤精怪圖)》',
+      culture: '중국 고대 성왕의 치세를 상징하는 지혜·벽사 신수 전승 유래 → 일본 에도 시대 역병 퇴치 부적·요괴 도감으로 정착',
+      spread: '중국(당·송 궁정 의장과 정괴 도감) · 일본(에도 민속과 도리야마 세키엔 도판) · 한반도(백택기 의장)',
+      certainty: 'confirmed'
+    },
+    traditions: [
+      {
+        culture: '중국',
+        names: ['백택', '白澤', '바이쩌(Báizé)'],
+        image: 'media/blue/bai-ze.webp',
+        caption: '오키나와 류큐 왕국 시절 구스쿠마 세이호 필 〈백택지상(白澤之像)〉 족자 — 중화권 양과 호랑이·사자 결합 도상 계통 (Public Domain)',
+        appearance: '눈처럼 희고 수염이 긴 상서로운 양·사자 또는 백호(白虎)를 닮은 몸체에 뿔이 돋아 있으며 사람의 말을 유창하게 구사하는 모습.',
+        characteristics: '세상 만물과 1만 1,520가지 정령·요괴의 정체 및 퇴치법을 모조리 꿰뚫어 보고, 덕이 높은 성군이 다스릴 때만 모습을 드러내는 지혜의 영수.',
+        folklore: '전설 속 황제(黃帝)가 동해 순행을 나갔다가 바닷가에서 백택을 만나 요괴들의 이름과 물리치는 비책을 받아 적어 《백택도》를 엮었으며, 당·송·명대 궁중 의장기와 집안 문에 백택 그림을 걸어 잡귀와 재앙을 쫓는 벽사 신수로 섬겼다.',
+        refs: [
+          { label: 'Wikipedia — Bai Ze', url: 'https://en.wikipedia.org/wiki/Bai_Ze' },
+          { label: 'Wikimedia Commons — 구스쿠마 세이호 〈백택지상〉', url: 'https://commons.wikimedia.org/wiki/File:Gusukuma_Portrait_of_the_Sacred_Beast_Baize.jpg' }
+        ]
+      },
+      {
+        culture: '일본',
+        names: ['하쿠타쿠', '白澤'],
+        image: 'media/blue/bai-ze-jp.webp',
+        caption: '도리야마 세키엔 《금석백귀습유》(1781) 수록 〈백택(하쿠타쿠)〉 목판화 — 인간 얼굴과 아홉 개의 눈이 특징 (Public Domain)',
+        appearance: '소 또는 사자의 몸에 굽은 뿔과 턱수염을 지닌 인간의 얼굴이 달려 있고, 얼굴에 세 개·양쪽 옆구리에 각 세 개씩 도합 아홉 개의 눈과 여섯 개의 뿔을 지닌 이형 도상.',
+        characteristics: '모든 재앙과 특히 전염병(역병)을 막아 주는 신수로 여겨져, 여행길이나 베개맡에 그림을 지니면 병마가 침범하지 못한다는 신앙이 강함.',
+        folklore: '《화한삼재도회》(1712)와 도리야마 세키엔의 《금석백귀습유》(1781)를 통해 ‘아홉 눈의 소형 신수’ 도상이 고정되었으며, 에도 시대에는 백택 그림을 역병 부적(護符)으로 찍어 배포하거나 역병을 예언하는 ‘쿠다베’·‘아마비에’ 계보와도 호응했다.',
+        refs: [
+          { label: 'Wikimedia Commons — 도리야마 세키엔 《금석백귀습유》 백택', url: 'https://commons.wikimedia.org/wiki/File:SekienHakutaku.jpg' }
+        ]
+      }
+    ],
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/bai-ze.webp',
+      epigraph: '만 천 오백여 요괴의 이름과 형상을 꿰던 흰 신수는, 안개 낀 산마루에서 아홉 눈으로 렌즈를 돌아보았다.',
+      paragraphs: [
+        '해발 고지대 소나무 능선의 무인 야생동물 감시 렌즈에 사자 같은 갈기와 굽은 뿔을 지닌 거대한 흰 소 형체가 기록되었다. 안개 사이로 고개를 돌리는 찰나, 짙은 눈보라 속 짐승의 이마 한가운데와 양 옆구리에서 여섯 개가 넘는 추가 안구가 희미한 야광 반사를 띠며 일제히 렌즈 쪽으로 초점을 맞춘 뒤 능선 너머로 걸어 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Gusukuma_Portrait_of_the_Sacred_Beast_Baize.jpg (Public domain)
+      // Regional source (Japan): https://commons.wikimedia.org/wiki/File:SekienHakutaku.jpg (Public domain)
+      image: 'media/blue/bai-ze.webp',
+      caption: '구스쿠마 세이호 필 〈백택지상(白澤之像)〉 족자 — 동아시아 백택 벽사 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '백택(白澤)은 중국 고대 전설에서 출발해 한국·일본 등 동아시아 전역에 전승된 지혜와 벽사(辟邪)의 신수다. 온몸이 희며 사람의 말을 알아듣고 구사할 줄 알며, 천하에 존재하는 온갖 정령과 귀신 1만 1,520종의 정체와 퇴치법을 모두 알고 있어 왕도의 성덕을 증명하고 사악한 기운을 물리치는 영물로 추앙받았다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘백택’은 ‘흰(白) 늪/은택(澤)’을 뜻하며, 육조 시대의 《포박자》·《서징기》와 돈황에서 출토된 당대 《백택정괴도(白澤精怪圖)》 사본에서 구체적인 기록이 확인된다. 황제(黃帝)가 동해의 환산(桓山)에 올랐을 때 백택이 나타나 귀신들의 도감과 대처법을 일러주었고, 이를 그림과 글로 정리한 책이 훗날 《백택도》라 불리게 되었다는 전승이 핵심 기원이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '중화권과 한국(조선 궁정 의장기 ‘백택기’)에서는 주로 사자나 산양을 닮은 위엄 있는 흰 짐승의 모습으로 그려져 왕실 의장과 문방 벽사 부적에 쓰였다. 반면 일본으로 건너가 에도 시대 백과전서 《화한삼재도회》와 도리야마 세키엔의 요괴 화집을 거치면서, 인간 얼굴과 6개의 뿔, 얼굴·옆구리에 도합 9개의 눈을 지닌 소형 신수 ‘하쿠타쿠’로 독특한 도상 변용을 이루며 역병 부적으로 크게 유행했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오늘날 일본 애니메이션·게임 《호오즈키의 냉철》, 《게게게의 기타로》, 《메가미 텐세이》 시리즈 등에서는 도리야마 세키엔의 ‘9안(九眼) 하쿠타쿠’ 도상을 바탕으로 박식하고 능글맞은 약사·정보상 혹은 요괴 백과사전의 화신으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Bai Ze', url: 'https://en.wikipedia.org/wiki/Bai_Ze' },
+        { label: '위키백과 — 백택', url: 'https://ko.wikipedia.org/wiki/%EB%B0%B1%ED%83%9D' },
+        { label: 'Wikimedia Commons — 구스쿠마 세이호 〈백택지상〉', url: 'https://commons.wikimedia.org/wiki/File:Gusukuma_Portrait_of_the_Sacred_Beast_Baize.jpg' },
+        { label: 'Wikimedia Commons — 도리야마 세키엔 《금석백귀습유》 백택', url: 'https://commons.wikimedia.org/wiki/File:SekienHakutaku.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'jeoseung-saja',
+    no: 155,
+    nameKo: '저승사자',
+    nameEn: 'JEOSEUNG SAJA',
+    nameOrig: '저승使者 / 陰差',
+    aliases: ['사자', '차사', '명부사자', '강림도령', 'Chasa'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '유령', '신격', '금기'],
+    summary: '염라대왕과 명부의 명을 받아 임종을 앞둔 이의 넋을 이름 적힌 적패지(명부)대로 불러내어 저승으로 압송해 가는 한국 무속·불교·민간의 죽음 인도자.',
+    culture: ['한국(조선 후기 사자도·무속 차사본풀이·민속 저승관)'],
+    origin: {
+      firstRecorded: '조선 시대 시왕도·감로도 및 제주 무속 본풀이 〈차사본풀이(강림도령)〉·야담 문헌',
+      culture: '불교의 지장·시왕(十王) 신앙, 도교 명부관(무상귀), 한국 전통 무속의 사령(死靈) 인도 의례가 결합함',
+      spread: '한반도 전역 무속 굿(‘사자삼성’)·민간 장례 풍속(‘사잣밥’) 및 현대 K-오컬트 전반',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/jeoseung-saja.webp',
+      epigraph: '비 젖은 검은 두루마기와 갓을 쓴 사내가 뜰 끝에서 명부를 펼친 밤, 병동 복도의 맥박계가 일제히 멎었다.',
+      paragraphs: [
+        '새벽 빗물이 흘러내리는 요양원 현관 유리문 바깥 감시 화면에 낯선 인물이 서 있는 모습이 잡혔다. 가로등 불빛 아래 젖은 검은 도포와 둥근 검은 갓을 눌러쓴 장신의 사내는 물웅덩이 위에서도 그림자조차 남기지 않았으며, 고개를 숙여 낡은 종이 두루마리 끄트머리를 한 번 넘긴 뒤 빗줄기 사이로 흔적 없이 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg (CC BY 4.0)
+      image: 'media/blue/jeoseung-saja.webp',
+      caption: '조선 후기 불화 〈직부사자(直符使者)〉 — 국립중앙박물관 소장 (CC BY 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '저승사자(使者) 또는 차사(差使)는 한국 민간 신앙과 무속, 불교 명부 설화에서 수명이 다한 인간의 혼백을 저승으로 데려가는 저승의 관리이자 죽음의 인도자다. 서구권의 낫을 든 해골 사신과 달리, 관청의 포졸·역졸처럼 붉거나 검은 문서를 쥐고 죽을 이의 이름을 세 번 불러 넋을 거두는 엄격한 공무 집행자 성격을 띤다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘사자(使者)’는 본래 임금이나 관청의 명을 받들어 파견되는 사신을 뜻하며, 불교의 시왕 신앙과 도교의 명부(음간) 관념이 조선 사회에 토착화되면서 저승 관청의 하급 관리인 일직사자·월직사자·감재사자 등으로 구체화되었다. 제주도의 대표적인 서사 무가 〈차사본풀이〉에서는 본래 인간 이방이던 ‘강림도령’이 지혜와 시련 끝에 염라대왕에게 발탁되어 최초의 저승 차사가 된 내력이 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '옛 불화 속 사자들은 깃털 달린 전립을 쓰거나 붉은 관복과 갑옷 차림에 창·칼과 명패를 든 무인 형상이 많았으나, 조선 후기 민담과 현대 구술에서는 검은 갓과 검은 두루마기 차림의 창백하고 냉혹한 모습으로 굳어졌다. 전통 장례에서는 죽은 이의 혼을 데리러 온 사자들이 먼 길을 오느라 시장하고 노여울까 봐 대문 밖이나 마당에 세 그릇의 **사잣밥**과 짚신 세 켤레, 노잣돈을 놓아 잘 대접해 보내는 풍속이 오늘날까지도 지역에 따라 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '1970년대 KBS 《전설의 고향》에서 확정된 ‘검은 갓·검은 두루마기·창백한 안색’ 이미지가 이후 《도깨비》, 《신과함께》, 웹툰 《아홉수 우리들》·《차사강림》 등 현대 한국 드라마·영화·웹툰에서 K-오컬트 저승사자의 압도적인 표준 도상으로 자리매김했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민속대백과사전 — 저승사자', url: 'https://folkency.nfm.go.kr/topic/detail/2252' },
+        { label: '위키백과 — 저승사자', url: 'https://ko.wikipedia.org/wiki/%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90' },
+        { label: 'Wikimedia Commons — 조선 후기 〈직부사자〉 (국립중앙박물관)', url: 'https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'behemoth',
+    no: 156,
+    nameKo: '베헤모스',
+    nameEn: 'BEHEMOTH',
+    nameOrig: 'בְּהֵמוֹת / Behemoth',
+    aliases: ['베히모스', '베헤못', '바하무트', 'Behemot'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '괴수', '거인', '자연'],
+    summary: '소처럼 풀을 뜯으나 청동 튜브 같은 뼈대와 쇠몽둥이 같은 근육을 지니고 백향목처럼 거대한 꼬리를 흔든다는 구약성경 《욥기》 속 대지의 초대형 괴수.',
+    culture: ['고대 히브리·유대교 묵시 문학 및 기독교 구약성경 전승'],
+    origin: {
+      firstRecorded: '구약성경 《욥기(Job)》 40장 15~24절 및 《에녹 1서》 60장·《에즈라 2서》 6장',
+      culture: '고대 근동 나일강·요르단강의 하마·들소 관측 경험이 창조주의 권능을 드러내는 거대 육상 괴수 상징으로 승화됨',
+      spread: '유대·기독교 문화권과 중세 동물지·아랍 우주론(바하무트 전승 변용) 전반',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'leviathan', type: 'influenced_by', confidence: 'confirmed', note: '구약성경 《욥기》 40~41장과 유대 묵시 문학에서 땅과 바다의 거대한 혼돈 괴수 한 쌍으로 함께 서술됨' }
+    ],
+    relatedIds: ['leviathan'],
+    ready: true,
+    red: {
+      image: 'media/red/behemoth.webp',
+      epigraph: '놋쇠 튜브 같은 뼈대와 백향목처럼 흔들리는 꼬리를 지닌 대지의 거수는, 범람한 강바닥에서도 물러서지 않았다.',
+      paragraphs: [
+        '황혼 무렵 범람원 갈대숲 생태 감시 렌즈에 지반을 울리는 저주파 진동과 함께 거대한 암갈색 등줄기가 잡혔다. 하마와 코끼리를 합쳐 수십 배 키운 듯 주름진 가죽 거구가 짓밟힌 갈대밭 너머에서 느릿하게 고개를 들었으며, 통나무처럼 굵은 꼬리가 한 번 휘둘릴 때마다 주변 물줄기와 진흙 둑이 무너져 내렸다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:William_Blake,_Behemoth_and_Leviathan,_1825,_NGA_4975.jpg (CC0)
+      image: 'media/blue/behemoth.webp',
+      caption: '윌리엄 블레이크 《욥기 삽화》 〈베헤모스와 리바이어던(Behemoth and Leviathan)〉(1825) — 미국 국립미술관 소장 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '베헤모스(Behemoth)는 구약성경 《욥기》 40장에서 야훼가 욥에게 인간 지성의 한계와 창조 세계의 압도적 위엄을 일깨우기 위해 바다 괴수 리바이어던과 나란히 제시한 태초의 육상 거수다. 땅 위에서 가장 거대하고 견고한 힘의 화신으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '히브리어 ‘베헤모트(בְּהֵמוֹת)’는 원래 ‘짐승’을 뜻하는 여성 명사 ‘베헤마(בְּהֵמָה)’의 장엄 복수형으로, ‘압도적으로 거대한 짐승(짐승 중의 짐승)’이라는 뉘앙스를 지닌다. 고대 성서 주석가들은 갈대숲과 요르단강 급류 사이에 엎드리는 생태 묘사를 근거로 **하마**나 야생 물소(아우록스)·코끼리를 원형 모델로 추정해 왔으며, 이슬람 우주론으로 건너가 지구를 받치는 거대 어류·괴수 ‘바하무트(Bahamut)’라는 명칭 분화에도 영향을 주었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《욥기》는 베헤모스를 두고 “뼈대는 놋쇠 튜브 같고 갈비뼈는 쇠몽둥이 같으며, 꼬리는 백향목처럼 꼿꼿하고 강물이 범람해 입까지 들이쳐도 두려워하지 않는다”고 찬탄한다. 후대 유대 외경 《에녹 1서》와 《에즈라 2서》, 탈무드 전승에서는 천지창조 다섯째 날에 암컷과 수컷 없이 홀로 지어진 뒤, 베헤모스는 메마른 천 개의 산에서 풀을 뜯고 리바이어던은 심해에 머물다가 종말의 날 의인들의 잔칫상에 오르게 된다는 종말론적 짝을 이루었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오늘날 영어권에서는 육중하고 파괴적인 거대 기업·체제·무기를 비유하는 보통명사로 쓰이며, 토머스 홉스가 잉글랜드 내전을 다룬 저서 제목으로 차용하기도 했다. 《파이널 판타지》 시리즈의 보라색 뿔 달린 야수, 《몬스터 헌터》 콜라보 보스, 마블·판타지 게임 등에서는 압도적 체격과 땅을 가르는 근력을 지닌 최상위 짐승형 몬스터의 대명사로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — Book of Job (Douay-Rheims)', url: 'https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Job' },
+        { label: 'Wikipedia — Behemoth', url: 'https://en.wikipedia.org/wiki/Behemoth' },
+        { label: 'Wikimedia Commons — 윌리엄 블레이크 〈베헤모스와 리바이어던〉(1825)', url: 'https://commons.wikimedia.org/wiki/File:William_Blake,_Behemoth_and_Leviathan,_1825,_NGA_4975.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'chimera',
+    no: 157,
+    nameKo: '키메라',
+    nameEn: 'CHIMERA',
+    nameOrig: 'Χίμαιρα (Chímaira)',
+    aliases: ['키마이라', '카이미라', 'Chimaera'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '키메라', '괴수', '금기'],
+    summary: '앞모습은 불 뿜는 사자, 등 한가운데는 뿔 달린 염소 머리, 꼬리는 맹독을 띤 뱀으로 이루어진 기괴한 합체 괴수이자 ‘이종 결합’ 개념의 어원적 원형.',
+    culture: ['고대 그리스(호메로스 《일리아스》·헤시오도스 《신통기》)·에트루리아·로마 신화'],
+    origin: {
+      firstRecorded: '호메로스 《일리아스》 6권 179~183행 및 헤시오도스 《신통기》 319~325행(기원전 8~7세기)',
+      culture: '소아시아 리키아 지방의 영원히 꺼지지 않는 화산 가스 분출구(야나르타슈) 현상과 근동 사자·염소·뱀 도상의 융합',
+      spread: '그리스·아나톨리아·에트루리아 청동 조각 미술 및 서구 과학·문화 전반의 합성 개념 원형',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'typhon', type: 'derived_from', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나로 직접 기록됨' },
+      { targetId: 'hydra', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나의 자녀로 함께 나열되어 영웅들에게 퇴치당한 그리스 괴수 혈통' }
+    ],
+    relatedIds: ['typhon', 'hydra'],
+    ready: true,
+    red: {
+      image: 'media/red/chimera.webp',
+      epigraph: '사자의 등과 염소의 뿔, 뱀의 꼬리가 한 몸에서 불꽃을 뿜어 대자 마른 바위산 전체가 밤새 불타올랐다.',
+      paragraphs: [
+        '건조한 석회암 산악 지대의 야간 산불 감시 렌즈가 잿더미 능선 아래에서 움직이는 이질적인 맹수 윤곽을 포착했다. 전경의 탄 덤불 너머 사자 같은 체구 등줄기 한가운데서 뿔 달린 염소 머리가 비틀어져 솟아 있었고 뒤쪽 꼬리 끝이 독사처럼 똬리를 틀며 붉은 불티와 열기를 뿜어내는 직후 주변 관목이 다시 발화했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Chimera_d%27arezzo,_fi,_04.JPG (CC BY-SA 3.0)
+      image: 'media/blue/chimera.webp',
+      caption: '에트루리아 청동 조각 〈아레초의 키메라(Chimera d\'Arezzo)〉(기원전 400년경) — 피렌체 국립고고학박물관 소장 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '키메라(Chimera, 고대 그리스어 원음 ‘키마이라’)는 그리스 신화에서 앞부분은 사자, 중간 등은 암염소, 뒷부분은 뱀이나 용으로 이루어진 불을 뿜는 합성 괴수다. 오늘날 생물학·철학·일상에서 서로 다른 종의 결합이나 비현실적 망상을 일컫는 보통명사 ‘키메라’의 직접적인 어원이 된 존재다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘키마이라(χίμαιρα)’는 본래 ‘한 살(한 겨울) 난 어린 암염소’를 뜻하는 말에서 유래했다. 호메로스는 이를 두고 “앞은 사자, 뒤는 뱀, 가운데는 염소로서 무서운 불길을 뿜었다”고 묘사했으며, 헤시오도스의 《신통기》에서는 거인 티폰과 반인반사 에키드나 사이에서 태어난 괴물 중 하나로 계보를 정리했다. 일부 학자들은 키메라가 서식했다는 아나톨리아 리키아의 ‘키마이라 산(야나르타슈)’ 바위 틈에서 천년 넘게 솟아오르는 천연 메탄 가스 불꽃이 불 뿜는 괴수 설화의 자연적 모티프가 되었을 것으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아미소다로스 왕이 기르다 날뛰며 리키아 지방을 불바다로 만든 키메라를 퇴치하기 위해, 영웅 **벨레로폰**이 날개 달린 천마 페가수스를 타고 출격한다. 지상에서 접근하면 맹렬한 화염에 타 죽으므로 벨레로폰은 하늘에서 내려다보며 납 덩어리를 창 끝에 꽂아 키메라의 아가리 속으로 던져 넣었고, 괴수가 내뿜은 불꽃에 녹아내린 뜨거운 납이 목구멍과 장기를 태우며 키메라를 질식시켜 쓰러뜨렸다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아레초에서 출토된 기원전 400년경 에트루리아 청동상이 후대 도상의 규범이 되었다. 현대에는 생물학의 ‘키메라 유전자·세포(단일 개체 내 이질적 유전자 공존)’ 용어는 물론, 《강철의 연금술사》의 합성수, 《던전앤드래곤》, 《갓 오브 워》 등에서 사자·염소·용이 합쳐진 고난도 보스 몬스터로 끊임없이 재창조된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Chimera (mythology)', url: 'https://en.wikipedia.org/wiki/Chimera_(mythology)' },
+        { label: 'Wikipedia — Chimera of Arezzo', url: 'https://en.wikipedia.org/wiki/Chimera_of_Arezzo' },
+        { label: 'Wikimedia Commons — 아레초의 키메라 청동상', url: 'https://commons.wikimedia.org/wiki/File:Chimera_d%27arezzo,_fi,_04.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'rusalka',
+    no: 158,
+    nameKo: '루살카',
+    nameEn: 'RUSALKA',
+    nameOrig: 'Русалка / Rusalka',
+    aliases: ['루살키', '마프카', 'Rusalki', 'Mavka'],
+    region: 'europe',
+    regionLabel: 'SLAVIC',
+    caseType: 'entity',
+    tags: ['유럽', '수생', '유령', '괴담'],
+    summary: '물에서 비명횡사하거나 억울하게 죽은 젊은 여인의 혼이 강과 호수의 요정·원귀로 변해, 여름 밤 물가에서 남성을 간지럽혀 물밑으로 끌고 간다는 슬라브의 수생 원령.',
+    culture: ['동슬라브(러시아·우크라이나·벨라루스) 및 남슬라브 민간 물가 정령·망자 신앙'],
+    origin: {
+      firstRecorded: '19세기 동슬라브 민족지·민속 채록집 및 고대 슬라브 ‘루살리아(Rusalii)’ 망자 위령 축제',
+      culture: '고대 로마 장미 축제 ‘로살리아(Rosalia)’ 어원과 슬라브의 비명횡사자(잘로주니예 망자)·수생 정령 신앙이 결합됨',
+      spread: '러시아·우크라이나(마프카 변종 포함)·벨라루스·폴란드·발칸반도 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'leshy', type: 'influenced_by', confidence: 'confirmed', note: '동일 동슬라브 민간 신앙권에서 숲과 물가를 각각 지배하며 인간의 길을 현혹하는 자연 정령 계보를 공유함' }
+    ],
+    relatedIds: ['leshy'],
+    ready: true,
+    red: {
+      image: 'media/red/rusalka.webp',
+      epigraph: '달빛 어린 강안 버드나무 아래에서 물에 젖은 긴 머리를 빗던 창백한 그림자는, 다가선 나그네를 물밑으로 끌어당겼다.',
+      paragraphs: [
+        '새벽 안개가 낮게 깔린 낚시터 낡은 선착장에서 녹화된 휴대용 방수 영상 끝에 맞은편 버드나무 아래 수면이 잡혔다. 썩은 말뚝 너머 검은 물결 속에 쇄골까지 잠긴 창백한 여성 인영이 수면 위로 젖은 긴 머리카락을 길게 풀어헤친 채 꼼짝도 않고 정면을 응시하고 있었으며, 웃음소리 비슷한 물결 파문이 밀려오자 화면이 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Iwan_Nikolajewitsch_Kramskoj_002.jpg (Public domain)
+      image: 'media/blue/rusalka.webp',
+      caption: '이반 크람스코이 〈인어들(루살키, The Mermaids)〉(1871) 유화 — 트레티야코프 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '루살카(Rusalka, 복수형 루살키 Rusalki)는 러시아·우크라이나·벨라루스를 비롯한 슬라브 민속에서 강, 호수, 늪지, 혹은 수양버들 가지와 밀밭 근처에 출몰하는 초자연적 여성 정령이자 원혼이다. 19세기 이후 낭만주의 문학과 회화에서는 아름다운 인어처럼 그려지기도 했으나, 본래 민속에서는 비정상적인 죽음을 맞아 저승으로 가지 못한 위험한 불길의 존재였다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭 ‘루살카’는 고대 로마에서 무덤에 장미를 바치던 망자 추모 축제 ‘로살리아(Rosalia)’가 발칸반도와 동슬라브권에 유입되어 형성된 봄철 영혼 위령제 ‘루살리아(Rusalii)’에서 유래했다. 동슬라브 민간에서는 세례를 받지 못한 아이나 물에 빠져 자살·살해된 젊은 여성처럼 ‘자연 수명을 다하지 못한 망자’가 생전의 한을 품고 물가의 정령으로 머무른다는 믿음과 결합했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '지역에 따라 창백한 피부에 길고 젖은 초록빛 또는 금빛 머리카락을 늘어뜨린 모습으로 나타나며, 머리카락이 완전히 마르면 죽는다는 전승이 있어 쇠빗이나 물고기 뼈로 끊임없이 머리를 빗는다. 특히 성령강림절 전후인 ‘루살카 주간(루살나야 네델랴)’에는 물 밖으로 나와 버드나무 가지 위에서 그네를 타거나 젊은 남성을 아름다운 노랫소리로 꾀어, 온몸을 웃음 나게 간지럽혀 기력을 빼앗은 뒤 물속으로 끌고 들어가 익사시킨다고 전해졌다. 이 주간에는 강물에 들어가는 것이 엄격한 금기였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '푸시킨의 미완성 희곡과 안토닌 드보르자크의 오페라 《루살카》, 니콜라이 고골의 《5월의 밤》, 이반 크람스코이의 회화 〈루살키〉를 거치며 슬라브 예술의 대표적 비극·환상 모티프로 승화되었다. 현대 판타지 《더 위쳐》 시리즈의 ‘눈의 눈물/정오 악령’ 계보, 영화 《루살카: 악마의 호수》, 각종 게임과 웹툰에서도 매혹적인 수생 원령의 대명사로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Britannica — Rusalka', url: 'https://www.britannica.com/topic/rusalka' },
+        { label: 'Wikipedia — Rusalka', url: 'https://en.wikipedia.org/wiki/Rusalka' },
+        { label: 'Wikimedia Commons — 이반 크람스코이 〈인어들(루살키)〉(1871)', url: 'https://commons.wikimedia.org/wiki/File:Iwan_Nikolajewitsch_Kramskoj_002.jpg' }
       ]
     }
   }

@@ -44,6 +44,14 @@ export const PLATE_DIMS = {
     937,
     1200
   ],
+  "media/blue/bai-ze-jp.webp": [
+    378,
+    474
+  ],
+  "media/blue/bai-ze.webp": [
+    525,
+    1200
+  ],
   "media/blue/banshee.webp": [
     1200,
     820
@@ -51,6 +59,10 @@ export const PLATE_DIMS = {
   "media/blue/basilisk.webp": [
     1200,
     598
+  ],
+  "media/blue/behemoth.webp": [
+    937,
+    1200
   ],
   "media/blue/bennu.webp": [
     389,
@@ -83,6 +95,10 @@ export const PLATE_DIMS = {
   "media/blue/charybdis.webp": [
     546,
     726
+  ],
+  "media/blue/chimera.webp": [
+    1200,
+    867
   ],
   "media/blue/cipactli.webp": [
     301,
@@ -200,6 +216,10 @@ export const PLATE_DIMS = {
     1200,
     900
   ],
+  "media/blue/jeoseung-saja.webp": [
+    725,
+    1200
+  ],
   "media/blue/jormungandr.webp": [
     936,
     1153
@@ -267,6 +287,10 @@ export const PLATE_DIMS = {
   "media/blue/manticore.webp": [
     1200,
     749
+  ],
+  "media/blue/mara.webp": [
+    1200,
+    972
   ],
   "media/blue/medjed.webp": [
     543,
@@ -368,6 +392,10 @@ export const PLATE_DIMS = {
     763,
     1024
   ],
+  "media/blue/rusalka.webp": [
+    1200,
+    800
+  ],
   "media/blue/samjogo.webp": [
     500,
     210
@@ -439,6 +467,10 @@ export const PLATE_DIMS = {
   "media/blue/tower-of-babel.webp": [
     1200,
     878
+  ],
+  "media/blue/troll.webp": [
+    839,
+    1200
   ],
   "media/blue/typhon.webp": [
     1200,
@@ -544,6 +576,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/bai-ze.webp": [
+    960,
+    720
+  ],
   "media/red/balor.webp": [
     960,
     717
@@ -555,6 +591,10 @@ export const PLATE_DIMS = {
   "media/red/basilisk.webp": [
     960,
     717
+  ],
+  "media/red/behemoth.webp": [
+    960,
+    720
   ],
   "media/red/bennu.webp": [
     960,
@@ -599,6 +639,10 @@ export const PLATE_DIMS = {
   "media/red/charybdis.webp": [
     960,
     717
+  ],
+  "media/red/chimera.webp": [
+    960,
+    720
   ],
   "media/red/churel.webp": [
     960,
@@ -732,6 +776,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/jeoseung-saja.webp": [
+    960,
+    720
+  ],
   "media/red/jiangshi.webp": [
     960,
     717
@@ -811,6 +859,10 @@ export const PLATE_DIMS = {
   "media/red/mapinguari.webp": [
     960,
     717
+  ],
+  "media/red/mara.webp": [
+    960,
+    720
   ],
   "media/red/medjed.webp": [
     960,
@@ -920,6 +972,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/rusalka.webp": [
+    960,
+    720
+  ],
   "media/red/samjogo.webp": [
     960,
     717
@@ -991,6 +1047,10 @@ export const PLATE_DIMS = {
   "media/red/tower-of-babel.webp": [
     960,
     717
+  ],
+  "media/red/troll.webp": [
+    960,
+    720
   ],
   "media/red/typhon.webp": [
     960,
@@ -1144,6 +1204,18 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/bai-ze-blue.webp": [
+    280,
+    640
+  ],
+  "media/thumbs/bai-ze-jp-blue.webp": [
+    378,
+    474
+  ],
+  "media/thumbs/bai-ze-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/balor-red.webp": [
     480,
     358
@@ -1163,6 +1235,14 @@ export const PLATE_DIMS = {
   "media/thumbs/basilisk-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/behemoth-blue.webp": [
+    480,
+    615
+  ],
+  "media/thumbs/behemoth-red.webp": [
+    480,
+    360
   ],
   "media/thumbs/bennu-blue.webp": [
     389,
@@ -1239,6 +1319,14 @@ export const PLATE_DIMS = {
   "media/thumbs/charybdis-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/chimera-blue.webp": [
+    480,
+    347
+  ],
+  "media/thumbs/chimera-red.webp": [
+    480,
+    360
   ],
   "media/thumbs/churel-red.webp": [
     480,
@@ -1488,6 +1576,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/jeoseung-saja-blue.webp": [
+    387,
+    640
+  ],
+  "media/thumbs/jeoseung-saja-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/jiangshi-red.webp": [
     480,
     358
@@ -1635,6 +1731,14 @@ export const PLATE_DIMS = {
   "media/thumbs/mapinguari-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/mara-blue.webp": [
+    480,
+    389
+  ],
+  "media/thumbs/mara-red.webp": [
+    480,
+    360
   ],
   "media/thumbs/medjed-blue.webp": [
     480,
@@ -1844,6 +1948,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/rusalka-blue.webp": [
+    480,
+    320
+  ],
+  "media/thumbs/rusalka-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/samjogo-blue.webp": [
     480,
     202
@@ -1987,6 +2099,14 @@ export const PLATE_DIMS = {
   "media/thumbs/tower-of-babel-red.webp": [
     480,
     358
+  ],
+  "media/thumbs/troll-blue.webp": [
+    447,
+    640
+  ],
+  "media/thumbs/troll-red.webp": [
+    480,
+    360
   ],
   "media/thumbs/typhon-blue.webp": [
     480,

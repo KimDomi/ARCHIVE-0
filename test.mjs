@@ -169,7 +169,7 @@ const HIDDEN_PHENOMENON_IDS = new Set([
   'will-o-the-wisp', 'doppelganger', 'fata-morgana', 'bifrost',
   'fimbulwinter', 'walpurgisnacht', 'nishir-dak'
 ]);
-assert.equal(READY_ENTRIES.length, 93, 'Expected 93 visible entries after hiding 7 non-entity phenomena');
+assert.equal(READY_ENTRIES.length, 100, 'Expected 100 visible entries after adding 7 entity entries');
 assert.equal(HIDDEN_ENTRIES.length, 46, 'Expected 46 hidden entries (artifact+remnant+7 phenomena)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
@@ -190,6 +190,20 @@ assert.ok(ENTRY_MAP.get('tamatebako').relations.some((r) => r.targetId === 'pand
 assert.ok(ENTRY_MAP.get('yomotsu-hirasaka').relations.some((r) => r.targetId === 'amaterasu' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('lake-avernus').relations.some((r) => r.targetId === 'cerberus' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('tyrfing').relations.some((r) => r.targetId === 'andvaranaut' && r.type === 'influenced_by'));
+assert.equal(ENTRY_MAP.get('bai-ze')?.traditions?.length, 2, 'bai-ze should preserve both 중국 and 일본 cultural traditions');
+for (const q of ['하쿠타쿠', 'Hakutaku', '백택도']) {
+  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'bai-ze'), `Alias search "${q}" must match bai-ze`);
+}
+for (const q of ['베르그트롤', 'Bergtroll']) {
+  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'troll'), `Alias search "${q}" must match troll`);
+}
+for (const q of ['강림도령', '명부사자']) {
+  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'jeoseung-saja'), `Alias search "${q}" must match jeoseung-saja`);
+}
+assert.ok(ENTRY_MAP.get('behemoth').relations.some((r) => r.targetId === 'leviathan' && r.type === 'influenced_by'));
+assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'typhon' && r.type === 'derived_from'));
+assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'hydra' && r.type === 'influenced_by'));
+assert.ok(ENTRY_MAP.get('rusalka').relations.some((r) => r.targetId === 'leshy' && r.type === 'influenced_by'));
 
 // Verify sibling-aligned settings contract (fontSize normal/large & string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
