@@ -609,9 +609,15 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '사자 몸통과 인간 얼굴을 결합한 고대 근동-지중해권 키메라 도상 교류' },
-      { targetId: 'basilisk', type: 'influenced_by', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 유럽 베스티아리 동일 문헌 계보를 공유함' }
+      { targetId: 'basilisk', type: 'influenced_by', confidence: 'confirmed', note: '대 플리니우스 《박물지》와 중세 유럽 베스티아리 동일 문헌 계보를 공유함' },
+      {
+        targetId: 'griffin',
+        type: 'influenced_by',
+        confidence: 'probable',
+        note: '고대 그리스 문헌(크테시아스·헤로도토스)과 중세 베스티아리에서 동방·인도 변방의 사자형 합성 맹수로 나란히 수록됨'
+      }
     ],
-    relatedIds: ['sphinx', 'basilisk'],
+    relatedIds: ['sphinx', 'basilisk', 'griffin'],
     ready: true,
     red: {
       image: 'media/red/manticore.webp',
@@ -2516,9 +2522,15 @@ export const ENTRIES = [
     relations: [
       { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
       { targetId: 'heart-scarab', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부' },
-      { targetId: 'osiris', type: 'influenced_by', confidence: 'confirmed', note: '두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함' }
+      { targetId: 'osiris', type: 'influenced_by', confidence: 'confirmed', note: '두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함' },
+      {
+        targetId: 'taweret',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함'
+      }
     ],
-    relatedIds: ['anubis', 'heart-scarab', 'osiris'],
+    relatedIds: ['anubis', 'heart-scarab', 'osiris', 'taweret'],
     ready: true,
     red: {
       image: 'media/red/ammit.webp',
@@ -2860,9 +2872,15 @@ export const ENTRIES = [
     relations: [
       { targetId: 'sphinx', type: 'influenced_by', confidence: 'probable', note: '여인의 머리와 날개·짐승 신체가 결합돼 인간을 시험·파멸시키는 그리스 도상 전통을 공유함' },
       { targetId: 'charybdis', type: 'influenced_by', confidence: 'confirmed', note: '호메로스 《오디세이아》 제12권에서 키르케의 예언에 따라 오디세우스가 세이렌의 바다를 벗어난 직후 마주해야 하는 연쇄 해양 관문 재앙' },
-      { targetId: 'harpy', type: 'similar_to', confidence: 'confirmed', note: '여인의 머리에 맹금·새의 날개와 발톱이 결합된 고대 그리스·로마의 조류형 반인반수 괴조 도상을 직접 공유함' }
+      { targetId: 'harpy', type: 'similar_to', confidence: 'confirmed', note: '여인의 머리에 맹금·새의 날개와 발톱이 결합된 고대 그리스·로마의 조류형 반인반수 괴조 도상을 직접 공유함' },
+      {
+        targetId: 'mami-wata',
+        type: 'syncretized_with',
+        confidence: 'confirmed',
+        note: '대서양 항해기 유럽 선박의 인어·세이렌 선수상 도상이 서아프리카 토착 물의 영령 신앙과 결합해 현대 마미 와타의 반인반어 이미지를 형성함'
+      }
     ],
-    relatedIds: ['sphinx', 'charybdis', 'harpy'],
+    relatedIds: ['sphinx', 'charybdis', 'harpy', 'mami-wata'],
     ready: true,
     red: {
       image: 'media/red/siren.webp',
@@ -6049,9 +6067,15 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'siren', type: 'influenced_by', confidence: 'confirmed', note: '호메로스 《오디세이아》 제12권에서 키르케의 예언에 따라 오디세우스가 세이렌의 바다를 벗어난 직후 마주해야 하는 연쇄 해양 관문 재앙' }
+      { targetId: 'siren', type: 'influenced_by', confidence: 'confirmed', note: '호메로스 《오디세이아》 제12권에서 키르케의 예언에 따라 오디세우스가 세이렌의 바다를 벗어난 직후 마주해야 하는 연쇄 해양 관문 재앙' },
+      {
+        targetId: 'scylla',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '《오디세이아》 제12권에서 좁은 해협 양쪽을 맞대고 지키며 항해자를 진퇴양난에 빠뜨리는 대표 해협 괴수 쌍을 이룸'
+      }
     ],
-    relatedIds: ['siren'],
+    relatedIds: ['siren', 'scylla'],
     ready: true,
     red: {
       image: 'media/red/charybdis.webp',
@@ -7709,9 +7733,15 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음' }
+      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음' },
+      {
+        targetId: 'rokurokubi',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함'
+      }
     ],
-    relatedIds: ['hyakki-yagyo'],
+    relatedIds: ['hyakki-yagyo', 'rokurokubi'],
     ready: true,
     red: {
       image: 'media/red/tengu.webp',
@@ -7978,9 +8008,15 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'niflheim', type: 'influenced_by', confidence: 'confirmed', note: '오딘이 로키의 딸 헬을 아홉 세계 지하의 극한 암흑지 니플헤임으로 던져 늙음·병사한 망자들을 다스리게 한 에다 서사' },
-      { targetId: 'draugr', type: 'influenced_by', confidence: 'confirmed', note: '북유럽 사후 세계관에서 죽음의 여신 헬의 지배 영역과 현세 고분에 남는 시신 언데드(드라우그) 계보가 맞닿아 있음' }
+      { targetId: 'draugr', type: 'influenced_by', confidence: 'confirmed', note: '북유럽 사후 세계관에서 죽음의 여신 헬의 지배 영역과 현세 고분에 남는 시신 언데드(드라우그) 계보가 맞닿아 있음' },
+      {
+        targetId: 'sleipnir',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '《신 에다》에서 동일하게 로키의 소생으로 기록되며, 헤르모드가 헬헤임으로 발드르를 찾으러 올 때 타고 온 군마와 직접 연결됨'
+      }
     ],
-    relatedIds: ['niflheim', 'draugr'],
+    relatedIds: ['niflheim', 'draugr', 'sleipnir'],
     ready: true,
     red: {
       image: 'media/red/hel.webp',
@@ -8313,8 +8349,15 @@ export const ENTRIES = [
       spread: '남아시아·크메르·자바 보로부두르 사원을 거쳐 중국·한국·일본 지붕 장식(치미/샤치호코)으로 전파',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      {
+        targetId: 'yali',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '인도 힌두 사원 건축에서 입구 아치(토라나)와 기둥을 함께 수호하는 대표 합성 괴수 쌍을 이룸'
+      }
+    ],
+    relatedIds: ['yali'],
     ready: true,
     red: {
       image: 'media/red/makara.webp',
@@ -9455,8 +9498,15 @@ export const ENTRIES = [
       spread: '노르웨이·스웨덴·덴마크·아이슬란드 전역에서 유럽·영미 판타지 괴수 원형으로 확산',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      {
+        targetId: 'huldra',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '동일 스칸디나비아 산림 민간 전승에서 깊은 숲과 바위산에 살며 인간을 유혹하거나 시험하는 자연 정령 계보를 공유함'
+      }
+    ],
+    relatedIds: ['huldra'],
     ready: true,
     red: {
       image: 'media/red/troll.webp',
@@ -9817,9 +9867,15 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'typhon', type: 'derived_from', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나로 직접 기록됨' },
-      { targetId: 'hydra', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나의 자녀로 함께 나열되어 영웅들에게 퇴치당한 그리스 괴수 혈통' }
+      { targetId: 'hydra', type: 'influenced_by', confidence: 'confirmed', note: '헤시오도스 《신통기》에서 티폰과 에키드나의 자녀로 함께 나열되어 영웅들에게 퇴치당한 그리스 괴수 혈통' },
+      {
+        targetId: 'griffin',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '고대 근동과 지중해권에서 사자 몸체를 기반으로 서로 다른 맹수의 해부학을 결합한 대표 합성 괴수 도상 계보를 공유함'
+      }
     ],
-    relatedIds: ['typhon', 'hydra'],
+    relatedIds: ['typhon', 'hydra', 'griffin'],
     ready: true,
     red: {
       image: 'media/red/chimera.webp',
@@ -9930,6 +9986,1073 @@ export const ENTRIES = [
         { label: 'Britannica — Rusalka', url: 'https://www.britannica.com/topic/rusalka' },
         { label: 'Wikipedia — Rusalka', url: 'https://en.wikipedia.org/wiki/Rusalka' },
         { label: 'Wikimedia Commons — 이반 크람스코이 〈인어들(루살키)〉(1871)', url: 'https://commons.wikimedia.org/wiki/File:Iwan_Nikolajewitsch_Kramskoj_002.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'serpopard',
+    no: 159,
+    nameKo: '세르포파르드',
+    nameEn: 'SERPOPARD',
+    nameOrig: 'Serpopard (고대 이집트·메소포타미아 도상)',
+    aliases: ['서포파드', '뱀목표범', '장경사자'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '괴수', '키메라'],
+    summary: '암사자나 표범의 몸통에 뱀처럼 비정상적으로 길고 유연한 목이 달린 고대 이집트·메소포타미아의 합성 맹수.',
+    culture: [
+      '고대 이집트 선왕조·초기 왕조 석판·상아 부적 및 고대 메소포타미아(우루크·엘람) 원통 인장 도상'
+    ],
+    origin: {
+      firstRecorded: '기원전 3100년경 고대 이집트 〈나르메르 팔레트〉 및 우루크 후기 메소포타미아 원통 인장',
+      culture: '초기 나일강 유역과 메소포타미아 사이 교역로를 통해 공유된 왕권·혼돈 제압 상징 맹수 도상',
+      spread: '이집트 히에라콘폴리스·아비도스 유적과 수메르·엘람 초기 도시국가 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'taweret',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '고대 이집트 상아 마술 지팡이와 수호 부적 도상에서 악령을 물리치는 합성 맹수 계보를 함께 이룸'
+      }
+    ],
+    relatedIds: ['taweret'],
+    ready: true,
+    red: {
+      image: 'media/red/serpopard.webp',
+      epigraph: '모래 언덕 너머 맹수의 어깨 위로 뱀처럼 길게 늘어진 목이 꺾여 내려오며 어둠 속 사냥감을 훑었다.',
+      paragraphs: [
+        '상부 이집트 고분 발굴지 외곽의 야간 방범 CCTV에 투광기 빛 끝자락을 스친 기이한 맹수가 찍혔다. 발굴 도랑 너머 사막 경사면에 선 네 발 짐승은 체격이 소형 트럭만 한 암사자였으나, 목만 몸길이보다 길게 뱀처럼 뻗어 S자로 꺾인 채 바닥을 훑다가 모래바람 속으로 물러났다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/serpopard.webp',
+      caption: '〈나르메르 팔레트(Narmer Palette)〉 앞면 중앙의 목이 얽힌 두 마리 세르포파르드 부조(기원전 3100년경) — 이집트 박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '세르포파르드(Serpopard)는 고대 이집트 선왕조·초기 왕조 시대와 고대 메소포타미아의 유물에 반복적으로 등장하는 신화적 합성 맹수다. 암사자 또는 표범의 날렵한 몸통에 뱀처럼 가늘고 극도로 긴 목을 지닌 모습으로 묘사되며, 두 마리가 서로 목을 둥글게 얽고 있는 구도가 가장 잘 알려져 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 원칭은 전해지지 않으며, ‘세르포파르드’라는 이름은 현대 고고학자들이 뱀(Serpent)과 표범(Leopard)을 합쳐 만든 조어다. 기원전 4천년기 후반 메소포타미아 우루크기와 엘람의 원통 인장에서 먼저 나타나 이집트로 유입된 것으로 보이며, 초기 상·하 이집트 통일기 예술에서 가장 인상적인 외래 융합 도상으로 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '기원전 3100년경의 〈나르메르 팔레트〉에서는 두 명의 수염 난 남성이 밧줄로 두 마리 세르포파르드의 긴 목을 단단히 묶어 제압하고 있으며, 서로 얽힌 목 안쪽의 원형 공간은 안료를 갈던 오목한 접시로 쓰였다. 이는 통제되지 않은 혼돈과 야생의 힘을 파라오가 길들여 상·하 이집트를 통합했다는 정치적·주술적 상징으로 해석된다. 이후 중왕국 시대의 상아 마술 지팡이(아포트로파이크 완드)에서도 뱀을 물어뜯거나 악령을 쫓는 수호 괴수로 그려졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '릭 라이어던의 소설 《케인 연대기》와 각종 신화 기반 TRPG, 카드 게임, 고대 이집트 배경 판타지에서 사막 유적을 지키는 기괴한 수호수로 등장한다. 사자와 뱀이 기형적으로 결합된 독특한 실루엣 덕분에 현대 크리처 디자인에서도 고대 오리엔트 괴수의 대표 원형으로 자주 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Serpopard',
+          url: 'https://en.wikipedia.org/wiki/Serpopard'
+        },
+        {
+          label: 'Wikipedia — Narmer Palette',
+          url: 'https://en.wikipedia.org/wiki/Narmer_Palette'
+        },
+        {
+          label: 'Wikimedia Commons — 〈나르메르 팔레트〉 세르포파르드 면',
+          url: 'https://commons.wikimedia.org/wiki/File:Narmer_Palette_serpopard_side.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'taweret',
+    no: 160,
+    nameKo: '타웨레트',
+    nameEn: 'TAWERET',
+    nameOrig: 'tꜣ-wrt / Ταυέρετ',
+    aliases: ['타우에르트', '토에리스', 'Thoeris', 'Taurt'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수', '키메라', '수생'],
+    summary: '임신한 하마의 몸통에 악어의 등판과 꼬리, 사자의 앞뒷발을 지닌 채 두 발로 직립해 악령을 위협하는 고대 이집트의 수호 괴수 여신.',
+    culture: [
+      '고대 이집트 고왕국~프톨레마이오스 왕조 가정 수호·출산 보호 신앙'
+    ],
+    origin: {
+      firstRecorded: '기원전 2400년경 고대 이집트 피라미드 텍스트 및 중왕국 상아 마술 지팡이·부적',
+      culture: '나일강에서 가장 위험한 맹수인 하마·악어·사자의 형상을 결합해 역으로 악령을 쫓아내는 벽사(僻邪) 신앙',
+      spread: '이집트 전역의 가정 부적과 신전 부조, 크레타 미노스 문명 인장 도상까지 전파',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'ammit',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함'
+      },
+      {
+        targetId: 'serpopard',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '고대 이집트 상아 마술 지팡이와 수호 부적 도상에서 악령을 물리치는 합성 맹수 계보를 함께 이룸'
+      }
+    ],
+    relatedIds: ['ammit', 'serpopard'],
+    ready: true,
+    red: {
+      image: 'media/red/taweret.webp',
+      epigraph: '탁한 강변 수문 너머로 하마처럼 부푼 몸뚱이가 두 발로 일어서자 등줄기의 악어 비늘이 달빛에 번뜩였다.',
+      paragraphs: [
+        '나일강 지류의 낡은 콘크리트 배수문을 감시하던 야간 CCTV에 수면 위로 기어 오른 거대한 직립 형체가 포착됐다. 제방 난간보다 머리 하나가 더 큰 체구는 부푼 하마의 배와 사자 발톱을 지닌 채 두 다리로 비틀거리며 걷고 있었고, 등 뒤로 굵은 파충류 꼬리가 젖은 시멘트를 쓸고 지나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/taweret.webp',
+      caption: '고대 이집트 각력암(Breccia) 타웨레트 석상 — 대영박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '타웨레트(Taweret)는 고대 이집트에서 산모와 신생아, 가정을 악령으로부터 수호하는 여신이자 가장 강렬한 합성 괴수 도상을 지닌 존재다. 임신한 듯 배가 불룩한 하마의 몸통으로 두 발로 서 있으며, 사자의 네 다리와 발톱, 등줄기부터 길게 이어진 악어의 비늘과 꼬리, 인간의 유방과 가발을 결합한 기괴한 외형을 하고 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘타웨레트(tꜣ-wrt)’는 고대 이집트어로 ‘위대한 여성(The Great One)’을 뜻한다. 고대 이집트인들은 나일강의 암컷 하마가 새끼를 지킬 때 보여주는 극도로 포악한 방어 본능과 악어·사자의 살상력을 결합해, 더 무서운 형상으로 악령과 질병을 쫓아내는 이독제독(以毒制毒)의 수호신으로 숭배했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '고왕국 시대 피라미드 텍스트에서 이미 등장하며, 중왕국과 신왕국 시대에는 거의 모든 가정의 침대 머리맡과 출산실에 부적·조각상·상아 마술 지팡이 형태로 비치되었다. 주로 보호의 상징인 ‘사(Sa)’ 매듭이나 칼·횃불을 쥔 모습으로 그려졌으며, 북쪽 밤하늘의 별자리(용자리 부근)를 지배하며 혼돈의 신 세트의 별자리를 묶어 두는 천문 수호자의 역할도 맡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '미국 드라마 《로스트》에서 섬의 거대한 네 발가락 고대 석상으로 등장해 널리 알려졌으며, 마블 드라마 《문 나이트》에서는 내세로 인도하는 하마 여신으로 재해석되었다. 기괴한 외형과 모성적 수호라는 이중성 때문에 현대 신화 창작물에서도 자주 재조명된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Taweret',
+          url: 'https://www.britannica.com/topic/Taweret'
+        },
+        {
+          label: 'Wikipedia — Taweret',
+          url: 'https://en.wikipedia.org/wiki/Taweret'
+        },
+        {
+          label: 'Wikimedia Commons — 대영박물관 각력암 타웨레트 석상',
+          url: 'https://commons.wikimedia.org/wiki/File:Breccia_statue_of_the_goddess_Taweret,_British_Museum.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'krasue',
+    no: 161,
+    nameKo: '크라수',
+    nameEn: 'KRASUE',
+    nameOrig: 'กระสือ / Penanggalan',
+    aliases: ['페낭갈란', '마나낭갈', 'Penanggalan', 'Manananggal', 'Kasu'],
+    region: 'south-asia',
+    regionLabel: 'SOUTHEAST ASIA',
+    caseType: 'entity',
+    tags: ['인도', '유령', '언데드', '괴담'],
+    summary: '낮에는 평범한 여인으로 지내다 밤이 되면 목에서 머리만 분리되어 심장과 폐·창자를 길게 매단 채 허공을 떠다니며 피와 오물을 탐한다는 동남아시아의 야행성 괴이.',
+    culture: [
+      '태국·라오스·캄보디아·말레이시아·인도네시아·필리핀 동남아시아 전역의 야행성 분리 신체 괴담'
+    ],
+    traditions: [
+      {
+        culture: '태국·캄보디아·라오스',
+        names: ['크라수(กระสือ)', '아프(អាប)', '카수(ກະສື)'],
+        appearance: '여인의 목 아래로 붉은 심장·폐·위·창자가 그대로 매달려 밤하늘을 낮게 떠다니며 희미한 인광을 띤다.',
+        folklore: '출산 직후의 산모나 가축의 피, 오물을 찾아다니며 빨랫줄에 걸린 옷에 입을 닦아 핏자국을 남긴다고 전해진다.'
+      },
+      {
+        culture: '말레이시아·인도네시아',
+        names: ['페낭갈란(Penanggalan)', '레약(Leyak)', '쿠양(Kuyang)'],
+        appearance: '머리와 매달린 내장 다발이 식초 냄새를 풍기며 날아다니고, 새벽이 되면 부풀어 오른 내장을 식초 통에 담가 수축시킨 뒤 본래 몸통에 다시 끼워 맞춘다.',
+        folklore: '산모가 있는 집 처마 아래에 가시덤불이나 판다누스 잎을 매달아 매달린 창자가 엉키게 해 침입을 막았다.'
+      }
+    ],
+    origin: {
+      firstRecorded: '19세기 말~1900년 월터 윌리엄 스키트 《말레이 주술(Malay Magic)》 및 동남아 구비 민속 채록',
+      culture: '동남아시아 도서·대륙부 전역에 퍼진 출산 금기, 저주받은 흑주술, 분리 영혼 신앙이 결합되어 형성됨',
+      spread: '태국·라오스·캄보디아·말레이시아·인도네시아·필리핀 등 동남아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/krasue.webp',
+      epigraph: '가시덤불을 두른 초가 처마 너머 어둠 속으로 젖은 내장을 길게 늘어뜨린 창백한 두상이 소리 없이 미끄러졌다.',
+      paragraphs: [
+        '열대 농촌 외곽의 축사 마당 방범 CCTV에 짙은 습기 속을 낮게 가로지르는 기이한 물체가 잡혔다. 빨랫줄 높이로 떠 있던 것은 어깨와 몸통이 전혀 없는 여성의 머리였으며, 찢어진 목 단면 아래로 검붉고 젖은 관 다발이 1미터 가까이 늘어진 채 흔들리다 바나나 숲 어둠으로 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/krasue.webp',
+      caption: '월터 윌리엄 스키트 《말레이 주술(Malay Magic)》(1900)에 수록된 페낭갈란(좌)과 랑수이르(우) 민속 모형 사진 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '크라수(Krasue)는 태국을 비롯한 인도차이나 반도와 말레이 세계 전역에 널리 퍼진 야행성 여성 괴이다. 낮에는 마을의 평범한 여성으로 살아가지만 밤이 되면 머리만 목에서 떨어져 나와, 심장·폐·창자 등 내장을 길게 매단 채 허공을 떠다니며 사냥을 나선다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '태국어 ‘크라수(กระสือ)’, 캄보디아어 ‘아프(អាប)’, 말레이어 ‘페낭갈란(Penanggalan, ‘분리된 자’라는 뜻)’ 등 지역마다 이름은 다르지만 동일한 핵심 모티프를 공유한다. 월터 윌리엄 스키트의 1900년 민족지 《말레이 주술》에 상세히 채록되었으며, 고대 동남아시아의 출산·산욕기 사망에 대한 공포와 금기된 흑주술 전승이 결합해 형성된 것으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '밤에 떠다니며 주로 갓 출산한 산모의 피나 가축의 생살, 오물을 탐하며, 사냥 뒤에는 집 밖에 널어 둔 빨래에 입을 닦아 원인 모를 핏자국과 악취를 남긴다고 전해진다. 말레이 전승에서는 동트기 전 몸통으로 돌아올 때 부풀어 오른 내장을 식초 항아리에 담가 줄인 뒤 끼워 맞춘다고 하며, 사람들은 처마와 창가에 가시 돋친 판다누스 잎이나 대나무 가시를 매달아 늘어진 내장이 걸리게 함으로써 침입을 막았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '태국과 말레이시아의 공포 영화 《인휴먼 키스(Krasue: Inhuman Kiss)》, 《미스틱 인 발리》 등의 단골 소재이며, 게임 《아이즈: 더 호러 게임》, 《데드 바이 데이라이트》의 괴이 디자인에도 직접적인 영감을 주었다. 동남아시아 호러를 상징하는 가장 독창적인 신체 훼손 괴담 원형으로 꼽힌다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Krasue',
+          url: 'https://en.wikipedia.org/wiki/Krasue'
+        },
+        {
+          label: 'Wikipedia — Penanggalan',
+          url: 'https://en.wikipedia.org/wiki/Penanggalan'
+        },
+        {
+          label: 'Wikimedia Commons — 스키트 《말레이 주술》(1900) 페낭갈란 모형',
+          url: 'https://commons.wikimedia.org/wiki/File:Penanggalan_and_Langsuir.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'yali',
+    no: 162,
+    nameKo: '얄리',
+    nameEn: 'YALI',
+    nameOrig: 'யாழி / Vyāla',
+    aliases: ['뱌알라', '비알라', '야지', 'Vyala', 'Yazhi', 'Leogryph'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴수', '키메라'],
+    summary: '사자의 몸통에 코끼리의 코와 엄니, 말의 갈기, 뱀의 꼬리가 뒤섞인 채 남인도 석조 사원 회랑을 지키는 거대 합성 수호 괴수.',
+    culture: [
+      '남인도 타밀·비자야나가라·나야카 왕조 힌두 사원 건축 수호 괴수 전승'
+    ],
+    origin: {
+      firstRecorded: '기원전 3세기~기원후 6세기 상감 문학(Sangam literature) 및 팔라바·촐라·비자야나가라 사원 조각',
+      culture: '인도 산스크리트어 ‘뱌알라(Vyāla, 사나운 짐승)’ 전통과 남인도 타밀 사원 건축의 수호수 도상이 결합됨',
+      spread: '남인도 타밀나두·카르나타카·케랄라 전역의 대규모 힌두 사원 만다파(열주 회랑)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'makara',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '인도 힌두 사원 건축에서 입구 아치(토라나)와 기둥을 함께 수호하는 대표 합성 괴수 쌍을 이룸'
+      }
+    ],
+    relatedIds: ['makara'],
+    ready: true,
+    red: {
+      image: 'media/red/yali.webp',
+      epigraph: '열대림에 잠긴 석조 회랑 기둥 사이로 사자의 어깨와 코끼리의 코를 지닌 거대한 짐승이 발톱을 세웠다.',
+      paragraphs: [
+        '밀림에 반쯤 파묻힌 남인도 폐사원 열주 회랑을 점검하던 조사원의 손전등 바디캠에 기둥 뒤를 가로지른 대형 괴수가 찍혔다. 돌기둥 절반 높이에 달하는 사자형 몸체 앞쪽으로 코끼리처럼 긴 코와 굽은 엄니가 돌출돼 있었고, 젖은 석조 바닥을 긁으며 옆모습으로 어둠 속을 빠져나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/yali.webp',
+      caption: '인도 마두라이 미낙시 암만 사원(Meenakshi Temple)의 얄리 석조 기둥 조각 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '얄리(Yali, 산스크리트어 뱌알라 Vyāla)는 남인도 힌두 사원의 거대한 석조 기둥과 계단 난간마다 앞발을 치켜든 모습으로 조각된 신화적 수호 괴수다. 사자의 몸통을 기본으로 코끼리의 코와 상아, 말의 얼굴이나 갈기, 염소의 뿔, 뱀의 꼬리 등이 복합적으로 결합된 기괴한 키메라 형태를 띤다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '타밀어 ‘야지(யாழி, Yāḻi)’와 산스크리트어 ‘뱌알라(Vyāla)’는 본래 ‘사납고 길들여지지 않은 짐승’을 뜻했다. 고대 타밀 상감 문학에서부터 사자와 코끼리보다도 강한 상상의 맹수로 언급되었으며, 14~17세기 비자야나가라 제국과 나야카 왕조 시대에 사원 열주(만다파) 조각의 정점으로 발전했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '머리 형태에 따라 사자형(심하 얄리), 코끼리형(가자 얄리), 말형(아슈바 얄리) 등으로 나뉘며, 사원 안팎의 신성한 경계를 지켜 악령과 자연의 혼돈을 억누르는 존재로 여겨졌다. 특히 마두라이의 미낙시 사원 등에서는 얄리의 벌어진 입 안에 돌을 깎아 만든 구슬이 들어 있어 손으로 굴릴 수는 있지만 꺼낼 수 없게 조각된 것이 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '남인도 전통 무용과 영화, 인도 신화 기반 그래픽 노블과 판타지 게임에서 고대 사원을 수호하는 석상·괴수 캐릭터로 꾸준히 등장한다. 코끼리 코와 사자 몸이 결합된 독자적 조형미 때문에 동아시아의 해태·사자상과 비교되는 남아시아 대표 수호수로 연구된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Yali (mythology)',
+          url: 'https://en.wikipedia.org/wiki/Yali_(mythology)'
+        },
+        {
+          label: 'Wikimedia Commons — 마두라이 미낙시 사원 얄리 기둥',
+          url: 'https://commons.wikimedia.org/wiki/File:Yali_pillar_in_the_Meenakshi_temple_at_Madurai.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'sleipnir',
+    no: 163,
+    nameKo: '슬레이프니르',
+    nameEn: 'SLEIPNIR',
+    nameOrig: 'Sleipnir',
+    aliases: ['슬레이프니르', '팔족마', 'Odin\'s Steed'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '신격'],
+    summary: '여덟 개의 다리를 지닌 채 하늘과 바다, 저승 헬헤임까지 거침없이 질주한다는 북유럽 신화 오딘의 거대한 회색 군마.',
+    culture: [
+      '북유럽(아이슬란드·스칸디나비아) 고대 에다 신화 및 바이킹 시대 그림돌 도상'
+    ],
+    origin: {
+      firstRecorded: '8세기 스웨덴 고틀란드 〈쳉비데 그림돌〉 및 13세기 《고 에다》·《신 에다》',
+      culture: '오딘과 로키 신화, 그리고 샤먼이 여덟 다리 말을 타고 저승을 오가는 북방 유라시아 샤머니즘 모티프가 결합됨',
+      spread: '아이슬란드·노르웨이·스웨덴·덴마크 전역의 바이킹 시대 유물 및 중세 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'hel',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '《신 에다》에서 동일하게 로키의 소생으로 기록되며, 헤르모드가 헬헤임의 헬에게 발드르를 데려오러 갈 때 타고 간 군마로 직접 연결됨'
+      }
+    ],
+    relatedIds: ['hel'],
+    ready: true,
+    red: {
+      image: 'media/red/sleipnir.webp',
+      epigraph: '눈보라가 몰아치는 북방 설원 위로 여덟 개의 발굽이 동시에 지면을 차며 어둠 속으로 솟구쳤다.',
+      paragraphs: [
+        '노르웨이 북부 산간 2차선 도로를 달리던 화물차 블랙박스에 폭설을 뚫고 도로를 횡단한 거대한 회색 짐승이 찍혔다. 전조등 불빛에 드러난 실루엣은 대형 SUV 지붕보다 높은 거대한 말이었으나, 앞다리와 뒷다리 자리에 각각 네 개씩 총 여덟 개의 다리가 기괴하게 엇갈리며 눈밭을 박차고 지나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/sleipnir.webp',
+      caption: '8세기 스웨덴 고틀란드 〈쳉비데 그림돌(Tjängvide image stone)〉에 새겨진 여덟 다리 말 슬레이프니르 — 스웨덴 역사박물관 소장 (CC BY 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '슬레이프니르(Sleipnir)는 북유럽 신화에서 최고신 오딘이 타고 다니는 회색의 여덟 다리 말이다. 모든 말 가운데 가장 뛰어나고 빠르며, 대지뿐 아니라 허공과 바다 위, 심지어 죽은 자들의 세계인 헬헤임까지 자유로이 넘나들 수 있는 존재로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘슬레이프니르(Sleipnir)’는 ‘미끄러지듯 달리는 자(The Slippy / The Glider)’를 뜻한다. 13세기 문헌보다 훨씬 앞선 8세기 스웨덴 고틀란드 섬의 〈쳉비데 그림돌〉과 〈아르드레 그림돌〉에 이미 여덟 다리 말을 탄 기사가 선명하게 새겨져 있으며, 학계에서는 시베리아·북방 샤머니즘의 영혼 운반자나 장례 시 네 명이 메는 관(여덟 개의 다리)의 상징과도 연결 짓는다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《신 에다》 〈길피의 속임수〉에 따르면, 한 거인이 아스가르드 성벽을 기한 안에 쌓는 대가로 태양과 달, 프레이야를 요구하자 신들은 로키에게 방해를 맡겼다. 로키가 암말로 변신해 거인의 종마 스바딜파리를 유인해 임신한 끝에 낳은 회색 망아지가 바로 여덟 다리의 슬레이프니르다. 이후 오딘에게 바쳐졌으며, 발드르가 죽었을 때 헤르모드가 이 말을 타고 9일 밤낮을 달려 저승 헬헤임의 높은 성문을 뛰어넘었다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《파이널 판타지》 시리즈의 오딘의 군마, 《갓 오브 워》, 《여신전생》 시리즈와 마블 영화 《토르》 등 북유럽 신화를 차용한 거의 모든 작품에서 상징적인 팔족마로 등장한다. 여덟 다리가 교차하는 초현실적 실루엣 덕분에 현대 크리처 아트에서도 독보적 위치를 차지한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Sleipnir',
+          url: 'https://www.britannica.com/topic/Sleipnir'
+        },
+        {
+          label: 'Wikipedia — Sleipnir',
+          url: 'https://en.wikipedia.org/wiki/Sleipnir'
+        },
+        {
+          label: 'Wikimedia Commons — 〈쳉비데 그림돌〉 슬레이프니르 부조',
+          url: 'https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide_bildsten_-_Historiska_museet_-_108203_HST_-_14081.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'huldra',
+    no: 164,
+    nameKo: '훌드라',
+    nameEn: 'HULDRA',
+    nameOrig: 'Huldra / Skogsrå',
+    aliases: ['훌데르', '스코그스로', 'Hulder', 'Skogsrå', 'Skogsfru'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '요정', '괴담'],
+    summary: '앞모습은 아름다운 숲속 여인이지만 등 뒤로 소의 꼬리가 달려 있고, 등이 썩은 나무껍질처럼 텅 비어 있다는 스칸디나비아의 숲 요정.',
+    culture: ['노르웨이·스웨덴·덴마크 스칸디나비아 산림 민간 신앙'],
+    origin: {
+      firstRecorded: '19세기 노르웨이 아스뵤른센·모에 민담집 및 스웨덴 스코그스로 민속 채록',
+      culture: '고대 노르드어 ‘숨겨진 자(hylja)’ 계보의 지하·산림 정령 신앙(훌두폴크)에서 파생됨',
+      spread: '노르웨이(훌드라)·스웨덴(스코그스로)·덴마크(엘레피게) 등 스칸디나비아 산림 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'troll',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '동일 스칸디나비아 산림 민간 전승에서 깊은 숲과 바위산에 살며 인간을 유혹하거나 시험하는 자연 정령 계보를 공유함'
+      }
+    ],
+    relatedIds: ['troll'],
+    ready: true,
+    red: {
+      image: 'media/red/huldra.webp',
+      epigraph: '안개 낀 가문비나무 숲길에서 등을 돌린 여인의 흰 치마 아래로 긴 소 꼬리가 스르륵 미끄러져 나왔다.',
+      paragraphs: [
+        '노르웨이 산악 임도를 홀로 걷던 벌목공이 안개 틈새를 찍은 구형 스마트폰 사진에 등을 보인 여성 인영이 담겼다. 젖은 소나무 줄기 사이로 서 있는 여인은 앞모습 없이 낡은 옷 뒤쪽이 썩은 나무 구멍처럼 검게 텅 비어 있었고, 치마 끝 아래로 털 달린 짐승 꼬리가 땅에 끌리고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/huldra.webp',
+      caption: '테오도르 키텔센 〈훌드라(Huldra)〉(1892) — 노르웨이 국립미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '훌드라(Huldra, 스웨덴어 스코그스로 Skogsrå)는 노르웨이와 스웨덴의 깊은 침엽수림에 산다고 전해지는 매혹적이면서도 섬뜩한 숲의 요정이다. 앞모습은 긴 금발을 지닌 아름다운 여인의 형상이지만, 뒤를 돌아보면 치마 아래로 소나 여우의 꼬리가 나와 있거나 등 전체가 썩은 고목 속처럼 텅 비어 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 고대 노르드어로 ‘가리다·숨기다’를 뜻하는 동사 ‘휠랴(hylja)’에서 유래했으며, ‘감춰진 존재’라는 의미를 지닌다. 아이슬란드의 ‘숨겨진 백성(훌두폴크 Huldufólk)’ 신앙과 뿌리를 같이하며, 19세기 노르웨이 민담 수집가 아스뵤른센과 모에의 채록 및 화가 테오도르 키텔센의 삽화를 통해 스칸디나비아 대표 숲 정령으로 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '주로 깊은 숲속의 사냥꾼이나 숯 굽는 사람, 산간 목동 앞에 나타나 고운 노랫소리로 유혹한다. 전승에 따라 숲의 동물을 함부로 해치거나 무례하게 굴면 길을 잃게 만들어 영원히 숲에 가두지만, 반대로 그녀의 정체를 눈치채고도 예의를 지키면 사냥감을 몰아 주거나 큰 행운을 안겨 주기도 한다. 인간 남성과 결혼해 교회 축복을 받으면 꼬리가 떨어져 나가 평범한 인간이 된다는 이야기도 널리 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '노르웨이 영화 《탈레(Thale)》를 비롯해 게임 《브램블: 더 마운틴 킹》, 《이어 워크(Year Walk)》, 《더 위쳐》 시리즈 등에서 ‘아름다운 앞모습과 기괴하게 텅 빈 뒷모습’이라는 시각적 반전을 극대화한 공포·판타지 캐릭터로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Hulder',
+          url: 'https://en.wikipedia.org/wiki/Hulder'
+        },
+        {
+          label: 'Wikimedia Commons — 테오도르 키텔센 〈훌드라〉(1892)',
+          url: 'https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Huldra_-_The_Wood_Nymph_-_NG.K%26H.B.06921_-_National_Museum_of_Art,_Architecture_and_Design_(cropped).jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'bunyip',
+    no: 165,
+    nameKo: '버닙',
+    nameEn: 'BUNYIP',
+    nameOrig: 'Bunyip (Wemba-Wemba어)',
+    aliases: ['번입', '버니프', 'Kianpraty'],
+    region: 'americas-other',
+    regionLabel: 'OCEANIA',
+    caseType: 'entity',
+    tags: ['아메리카', '괴수', '수생', '괴담'],
+    summary: '호주 내륙의 늪과 빌라봉(우각호) 깊은 물속에 숨어 밤마다 울부짖으며 물가에 다가온 사람과 가축을 끌어당긴다는 호주 원주민 전승의 대형 수생 괴수.',
+    culture: [
+      '호주 남동부 원주민(웸바웸바·응아린제리 등) 드림타임 구비 전승 및 19세기 식민지 시대 목격담'
+    ],
+    origin: {
+      firstRecorded: '1845년 호주 《질롱 애드버타이저(Geelong Advertiser)》 신문 기사 및 1840~1890년대 원주민 구술 채록',
+      culture: '호주 남동부 원주민 언어 ‘버닙(악령·괴수)’ 전승이 19세기 유럽인 정착민의 미확인 수생 동물 목격담과 결합됨',
+      spread: '호주 빅토리아·뉴사우스웨일스·사우스오스트레일리아 머레이-달링 강 유역 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/bunyip.webp',
+      epigraph: '안개 낀 내륙 늪지 수면 위로 검은 털과 긴 송곳니를 드러낸 거대한 짐승이 밤공기를 찢는 포효를 토했다.',
+      paragraphs: [
+        '호주 남동부 습지 수질 관측용 야간 트레일캠에 흙탕물 위로 절반쯤 몸을 일으킨 정체불명의 수생 괴수가 포착됐다. 쓰러진 유칼립투스 통나무보다 굵은 검은 몸통은 거대한 물개와 사냥개를 섞어 놓은 듯한 두상에 두꺼운 엄니와 물갈퀴 앞발을 지니고 있었으며, 셔터 직후 큰 물보라와 함께 잠수했다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/bunyip.webp',
+      caption: '1890년 호주 신문에 실린 버닙 목판 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '버닙(Bunyip)은 호주 남동부 원주민 전승에 등장하는 거대한 수생 괴수로, 강가의 늪과 수렁, 빌라봉(강이 굽이치다 남겨진 초승달 모양 호수) 깊은 물밑에 숨어 산다고 전해진다. 개나 물개 같은 머리, 검은 털이나 비늘, 긴 송곳니·엄니, 물갈퀴와 말꼬리 등 지역마다 복합적이고 기괴한 외형으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 빅토리아주 웸바웸바(Wemba-Wemba)족 언어로 ‘악마’ 또는 ‘악령’을 뜻하는 단어에서 유래했다. 1845년 호주 《질롱 애드버타이저》 지면에 화석 뼈와 함께 처음 보도된 뒤, 19세기 후반까지 유럽인 정착민들 사이에서도 미지의 대형 수생 생물 목격담이 잇따르며 호주를 대표하는 괴수로 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '원주민 구술 전승에서 버닙은 밤이 되면 물속에서 천둥처럼 낮고 기괴한 울음소리를 내며, 어둠 속 물가에 함부로 다가온 사람이나 가축을 물밑으로 끌고 들어가 삼킨다고 경고되었다. 현대 고생물학계에서는 이 전승이 멸종한 거대 유대류 디프로토돈(Diprotodon)의 집단 기억이나, 강을 거슬러 내륙까지 올라온 남방코끼리물범·물개에 대한 목격 경험에서 비롯되었을 가능성도 제기한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '호주 아동 문학과 동화 《버닙의 이야기》를 시작으로, 《던전 앤 드래곤》, 《포켓몬스터》, 《여신전생》 시리즈 등 세계 각지의 판타지·크립티드 매체에서 오세아니아를 대표하는 늪지 수생 괴수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Bunyip',
+          url: 'https://www.britannica.com/topic/bunyip'
+        },
+        {
+          label: 'Wikipedia — Bunyip',
+          url: 'https://en.wikipedia.org/wiki/Bunyip'
+        },
+        {
+          label: 'Wikimedia Commons — 1890년 버닙 목판 삽화',
+          url: 'https://commons.wikimedia.org/wiki/File:Bunyip_1890_(cropped).jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'mami-wata',
+    no: 166,
+    nameKo: '마미 와타',
+    nameEn: 'MAMI WATA',
+    nameOrig: 'Mami Wata',
+    aliases: ['마미와타', '물의 어머니', 'Mammy Water'],
+    region: 'americas-other',
+    regionLabel: 'AFRICA',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '수생', '요정'],
+    summary: '어깨와 목에 거대한 비단뱀을 휘감고 거울과 빗을 든 채 바다와 강에서 나타나, 신봉자에게 막대한 부를 주는 대신 엄격한 금기와 헌신을 요구하는 서·중앙아프리카의 수생 영령.',
+    culture: [
+      '서아프리카·중앙아프리카 해안(나이지리아·가나·토고·베냉·카메룬·콩고) 및 카리브해 디아스포라 수생 정령 신앙'
+    ],
+    origin: {
+      firstRecorded: '15세기 이후 서아프리카 해안 교역 기록 및 1880년대 독일 함부르크 뱀 조련사 석판화(1955년 슐라이징거 포스터)',
+      culture: '서·중앙아프리카 토착 물의 정령 신앙에 대서양 교역기 유럽 선박의 인어 선수상과 19세기 석판화 도상이 습합됨',
+      spread: '서·중앙아프리카 대서양 연안 전역 및 대서양 횡단 디아스포라(카리브해·남미 수리남 등)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'siren',
+        type: 'syncretized_with',
+        confidence: 'confirmed',
+        note: '대서양 항해기 유럽 선박의 인어·세이렌 선수상 도상이 서아프리카 토착 물의 영령 신앙과 결합해 현대 마미 와타의 반인반어 이미지를 형성함'
+      }
+    ],
+    relatedIds: ['siren'],
+    ready: true,
+    red: {
+      image: 'media/red/mami-wata.webp',
+      epigraph: '밀물이 차오르는 석호 암초 위에서 거대한 비단뱀을 어깨에 감은 창백한 여인이 수면 너머를 내려다보았다.',
+      paragraphs: [
+        '서아프리카 연안 석호를 야간 순찰하던 소형 어선의 갑판 작업등 캠코더에 썰물 암초 위 기이한 인영이 담겼다. 젖은 긴 머리를 늘어뜨린 여인의 목과 양팔 위로 사람 허벅지 굵기의 거대한 뱀이 살아 움직이듯 휘감겨 있었고, 배가 접근하자 하반신이 물살 속으로 미끄러지며 자취를 감췄다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/mami-wata.webp',
+      caption: '1955년 슐라이징거(Schleisinger) 판화사 〈마미 와타〉 석판화 포스터 — 서아프리카 전역에 확산된 대표 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마미 와타(Mami Wata)는 서아프리카와 중앙아프리카 대서양 연안, 그리고 카리브해와 남미 일부 디아스포라 공동체에서 널리 숭배되고 경외되는 강력한 물의 영령이자 여신이다. 종종 하반신이 물고기 꼬리인 반인반어이거나, 목과 어깨에 거대한 비단뱀을 휘감고 거울과 빗을 든 매혹적이면서도 위험한 여성으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 서아프리카 피진 영어로 ‘물의 어머니(Mother Water)’를 뜻하지만, 그 뿌리는 대서양 교역 이전부터 존재하던 토착 강·바다 정령 신앙에 닿아 있다. 15세기 이후 유럽 상선의 인어 선수상 이미지와 1880년대 독일 함부르크에서 제작된 뱀 조련사 석판화(후일 1955년 봄베이 슐라이징거 판화로 대량 보급)가 토착 신앙과 결합하면서 오늘날의 상징적인 시각 도상이 완성되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '마미 와타는 물가에서 수영하거나 항해하는 사람을 수중 궁전으로 데려간 뒤, 계약을 맺고 돌아온 자에게 막대한 부와 치유력, 예술적 영감을 선사한다고 전해진다. 그러나 계약에 따른 철저한 정결과 금기, 때로는 독신이나 비밀 유지를 어길 경우 모든 재산을 앗아가거나 광기와 익사로 파멸시키는 양면적이고 가혹한 존재로 두려움의 대상이 된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '나이지리아·가나 등 서아프리카 영화 산업(놀리우드)과 2023년 선댄스 영화제 수상작 《마미 와타》, 은네디 오코라포르의 아프리카 판타지 소설, 그래픽 노블과 현대 미술 전반에서 아프리카 신화와 탈식민주의적 상징을 대표하는 핵심 아이콘으로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Mami Wata',
+          url: 'https://www.britannica.com/topic/Mami-Wata'
+        },
+        {
+          label: 'Wikipedia — Mami Wata',
+          url: 'https://en.wikipedia.org/wiki/Mami_Wata'
+        },
+        {
+          label: 'Wikimedia Commons — 1955년 슐라이징거 〈마미 와타〉 석판화',
+          url: 'https://commons.wikimedia.org/wiki/File:Mami_Wata_poster.png'
+        }
+      ]
+    }
+  },
+  {
+    id: 'jersey-devil',
+    no: 167,
+    nameKo: '저지 데블',
+    nameEn: 'JERSEY DEVIL',
+    nameOrig: 'Jersey Devil / Leeds Devil',
+    aliases: ['리즈 데블', 'Leeds Devil'],
+    region: 'americas-other',
+    regionLabel: 'NORTH AMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '악마', '괴수', '키메라', '괴담'],
+    summary: '말이나 염소의 머리에 박쥐 같은 가죽 날개, 굽 달린 뒷다리, 갈라진 꼬리를 지닌 채 미국 뉴저지 파인 배런스 숲에 출몰한다는 북미 대표 민속 괴수.',
+    culture: [
+      '미국 뉴저지 남부 파인 배런스(Pine Barrens)·필라델피아 일대 18~20세기 민속 괴담'
+    ],
+    origin: {
+      firstRecorded: '1735년 리즈 부인 13번째 아이 전승 및 1909년 1월 필라델피아·뉴저지 일대 대규모 신문 목격 보도',
+      culture: '18세기 식민지 시대 퀘이커·영국계 이주민의 ‘리즈 가문’ 정치·종교 풍자에서 출발해 북미 대표 숲 괴담으로 발전함',
+      spread: '미국 뉴저지 남부 파인 배런스 삼림지대 및 펜실베이니아·델라웨어 일대',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/jersey-devil.webp',
+      epigraph: '소나무 숲 눈밭 위로 말발굽 자국이 지붕까지 이어진 밤, 가죽 날개를 접은 기형 짐승이 어둠을 찢고 날아올랐다.',
+      paragraphs: [
+        '뉴저지 남부 소나무 숲 비포장길의 야간 트레일캠에 덤불 너머로 두 뒷발로 선 기형 생물체가 포착됐다. 승용차 높이의 마른 몸체 위로 길쭉한 말 두개골 같은 머리와 찢어진 가죽 박쥐 날개가 비대칭으로 접혀 있었으며, 눈 덮인 지면엔 발굽이 찍힌 채 다음 프레임에서 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/jersey-devil.webp',
+      caption: '1909년 1월 《필라델피아 포스트(Philadelphia Post)》에 게재된 저지 데블 신문 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '저지 데블(Jersey Devil, 옛 명칭 리즈 데블 Leeds Devil)은 미국 뉴저지 남부의 광활한 소나무 황무지 파인 배런스(Pine Barrens)에 출몰한다고 전해지는 북미의 대표적인 전설적 괴수다. 말이나 염소·개를 닮은 머리에 두 뿔, 박쥐처럼 찢어진 가죽 날개, 짧은 앞팔, 발굽 달린 캥거루형 뒷다리, 끝이 갈라진 긴 꼬리를 지닌 기괴한 합성 외형으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '전승에 따르면 1735년경 파인 배런스에 살던 제인 리즈(Mother Leeds)가 열세 번째 아이를 임신하자 “이번 아이는 악마가 되라”고 저주했고, 태어난 아기가 곧바로 날개와 발굽을 지닌 괴물로 변해 굴뚝으로 날아갔다고 한다. 역사학자들은 18세기 초 벤저민 프랭클린과 경쟁하던 연감 출판인 대니얼·타이탄 리즈 가문을 겨냥한 정치·종교적 풍자(‘리즈의 악마’)가 지역 민담으로 굳어진 것으로 본다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '1909년 1월 16일부터 23일까지 일주일간 뉴저지와 필라델피아 일대 수십 개 마을에서 지붕과 눈밭 위에 말발굽 자국이 이어지고 정체불명의 날개 달린 괴수를 보았다는 목격담이 쏟아지면서 학교와 공장이 임시 휴교·휴업하는 대소동이 벌어졌다. 당시 신문에 실린 삽화가 오늘날 저지 데블의 표준 이미지로 정착했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            'NHL 아이스하키 팀 ‘뉴저지 데블스’의 구단명 유래가 되었으며, 드라마 《엑스파일》, 게임 《더 울프 어몽 어스》, 《폴아웃 76》, 《여신전생》 시리즈 등에서 북미를 대표하는 크립티드·민속 괴수로 빈번히 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Jersey Devil',
+          url: 'https://www.britannica.com/topic/Jersey-Devil'
+        },
+        {
+          label: 'Wikipedia — Jersey Devil',
+          url: 'https://en.wikipedia.org/wiki/Jersey_Devil'
+        },
+        {
+          label: 'Wikimedia Commons — 1909년 《필라델피아 포스트》 저지 데블 삽화',
+          url: 'https://commons.wikimedia.org/wiki/File:Jersey_Devil_Philadelphia_Post_1909.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'scylla',
+    no: 168,
+    nameKo: '스킬라',
+    nameEn: 'SCYLLA',
+    nameOrig: 'Σκύλλα / Scylla',
+    aliases: ['스퀼라', 'Skilla'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '키메라', '수생'],
+    summary: '좁은 해협 절벽의 해식 동굴에 숨어 있다가, 여섯 개의 긴 목과 세 줄 이빨이 박힌 개 머리, 열두 개의 다리를 뻗어 지나가는 배의 선원을 낚아채는 그리스 신화의 해협 괴수.',
+    culture: [
+      '고대 그리스·로마 서사시(호메로스·오비디우스) 및 지중해 항해 신화'
+    ],
+    origin: {
+      firstRecorded: '기원전 8세기경 호메로스 《오디세이아》 제12권 및 기원전 5세기 그리스 적회식 도기·테라코타 부조',
+      culture: '이탈리아 본토와 시칠리아 사이 메시나 해협의 험준한 암초·조류 위험을 의인화한 고대 지중해 항해 괴수 신화',
+      spread: '그리스·로마 지중해 전역 및 서구 문학의 ‘진퇴양난(스킬라와 카리브디스 사이)’ 관용구',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'charybdis',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '《오디세이아》 제12권에서 좁은 해협 양쪽을 맞대고 지키며 항해자를 진퇴양난에 빠뜨리는 대표 해협 괴수 쌍을 이룸'
+      }
+    ],
+    relatedIds: ['charybdis'],
+    ready: true,
+    red: {
+      image: 'media/red/scylla.webp',
+      epigraph: '해식 절벽의 검은 동굴 틈에서 여섯 갈래 목이 한꺼번에 뻗어 내려오며 갑판 위 선원들을 허공으로 낚아챘다.',
+      paragraphs: [
+        '메시나 해협 절벽 아래를 야간 항해하던 어선 선미 CCTV에 해식 동굴 어둠에서 뻗어 나온 기이한 실루엣이 잡혔다. 선체 높이 세 배에 달하는 암벽 틈에서 창백하고 매끈한 긴 목 여섯 가닥이 뱀처럼 휘어져 내려왔고, 끝마다 맹견의 턱을 닮은 머리가 갑판을 스치자마자 통신이 두절됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/scylla.webp',
+      caption: '기원전 5세기 보이오티아 적회식 도기에 그려진 스킬라(Louvre CA1341) — 루브르 박물관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스킬라(Scylla)는 그리스 신화에서 좁은 해협(전통적으로 메시나 해협) 한쪽의 깎아지른 절벽 동굴에 서식하는 거대한 바다 괴수다. 맞은편의 카리브디스와 함께 항해자들을 위협하며, 두 위험 사이에서 이러지도 저러지도 못하는 상황을 뜻하는 서구 관용구 ‘스킬라와 카리브디스 사이(Between Scylla and Charybdis)’의 기원이 되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘스킬라(Σκύλλα)’는 ‘찢어발기는 자’를 뜻하는 동사 ‘스킬로(σκύλλω)’ 또는 ‘강아지·개’를 뜻하는 ‘스킬락스(σκύλαξ)’와 연관된 것으로 해석된다. 호메로스의 《오디세이아》에서는 갓 태어난 강아지처럼 찢어지는 울음소리를 내며 열두 개의 기형적 발과 여섯 개의 극도로 긴 목, 각 머리에 세 줄의 날카로운 이빨을 가진 순수 괴수로 묘사되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오디세우스가 트로이 전쟁 후 귀향길에 해협을 지날 때, 배 전체를 삼키는 카리브디스를 피하려 스킬라 쪽 절벽에 바짝 붙어 항해하다가 순식간에 여섯 명의 부하를 여섯 머리에 낚아채여 잃었다. 후대 로마 시인 오비디우스의 《변신 이야기》에서는 본래 아름다운 바다 님프였으나 바다신 글라우코스의 구애를 질투한 마녀 키르케가 목욕물에 독약을 타 허리 아래가 짖어대는 여섯 마리 사나운 개와 뱀 꼬리로 변했다는 비극적 기원담이 덧붙여졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《하데스 II》, 《갓 오브 워》, 《스마이트》, 《에이지 오브 미쏠로지》와 영화·소설 《퍼시 잭슨》 시리즈 등에서 지중해 최악의 해협 괴수로 단골 등장하며, 현대 크리처 디자인에서는 다중 목·사냥개 머리·촉수 하반신이 결합된 보스 몬스터의 원형으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Scylla and Charybdis',
+          url: 'https://www.britannica.com/topic/Scylla-and-Charybdis'
+        },
+        {
+          label: 'Wikipedia — Scylla',
+          url: 'https://en.wikipedia.org/wiki/Scylla'
+        },
+        {
+          label: 'Wikimedia Commons — 루브르 박물관 보이오티아 적회식 도기 스킬라(CA1341)',
+          url: 'https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'griffin',
+    no: 169,
+    nameKo: '그리핀',
+    nameEn: 'GRIFFIN',
+    nameOrig: 'Γρύψ / Gryphus',
+    aliases: ['그리폰', '그리프', 'Gryphon', 'Griffon'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE / NEAR EAST',
+    caseType: 'entity',
+    tags: ['그리스', '중동', '괴수', '키메라', '괴조'],
+    summary: '사자의 몸통·뒷다리·꼬리에 독수리의 머리와 거대한 날개, 갈고리 앞발톱을 지닌 채 중앙아시아와 북방 고산의 황금을 수호한다는 고대 지중해·근동의 대표 키메라.',
+    culture: [
+      '고대 이집트·메소포타미아·페르시아·미노스 크레타·고대 그리스 및 중세 유럽 문장학'
+    ],
+    origin: {
+      firstRecorded: '기원전 3300년경 고대 이집트·엘람 도상 및 기원전 7세기 아리스테아스·헤로도토스 《역사》 기록',
+      culture: '고대 근동과 이집트의 왕권 수호 맹수 도상이 크레타·그리스 문헌과 결합해 황금 수호 괴수로 정립됨',
+      spread: '지중해·근동·중앙아시아 스키타이 초원에서 중세 유럽 전역의 문장학·성당 조각까지 확산',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'chimera',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '고대 근동과 지중해권에서 사자 몸체를 기반으로 서로 다른 맹수의 해부학을 결합한 대표 합성 괴수 도상 계보를 공유함'
+      },
+      {
+        targetId: 'manticore',
+        type: 'influenced_by',
+        confidence: 'probable',
+        note: '고대 그리스 문헌(크테시아스·헤로도토스)과 중세 베스티아리에서 동방·인도 변방의 사자형 합성 맹수로 나란히 수록됨'
+      }
+    ],
+    relatedIds: ['chimera', 'manticore'],
+    ready: true,
+    red: {
+      image: 'media/red/griffin.webp',
+      epigraph: '고산 절벽 바위 틈에서 독수리 부리와 사자의 등뼈를 지닌 거대한 짐승이 날개를 접고 아래를 내려다보았다.',
+      paragraphs: [
+        '중앙아시아 고산 폐금광 인근을 점검하던 측량 드론의 저화질 광학 카메라에 바위 능선 위 거대한 짐승이 잡혔다. SUV 크기만 한 황갈색 사자 몸통 앞쪽으로 굵은 맹금류 부리와 깃털 덮인 날개, 날카로운 앞발톱이 솟아 있었으며, 프로펠러 소리에 고개를 돌린 직후 계곡 안개 너머로 활강했다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/griffin.webp',
+      caption: '고대 그리스 로도스 고고학 박물관 소장 그리핀 자갈 모자이크(Rhodes Archaeological Museum) (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '그리핀(Griffin, 그리폰 Gryphon)은 사자의 몸통·뒷다리·꼬리에 독수리의 머리·부리·날개·앞발톱을 결합한 고대 근동과 지중해 세계의 대표적 키메라 괴수다. 땅의 왕인 사자와 하늘의 왕인 독수리가 합쳐진 존재로 여겨져 고대부터 왕권, 신성한 보물, 성역의 수호자로 널리 묘사되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘그륍스(γρύψ)’는 ‘굽은 부리’를 뜻하거나 아카드어 ‘쿠리부(kurību, 날개 달린 수호 존재)’에서 유래한 것으로 추정된다. 기원전 3300년경 고대 이집트와 엘람의 유물에서 이미 초기 도상이 나타나며, 크레타 섬 크노소스 궁전의 왕좌실 벽화, 페르세폴리스의 석조 기둥 머리를 거쳐 그리스와 로마 세계로 확산되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤로도토스의 《역사》와 아이스킬로스, 플리니우스의 《박물지》 등 고대 문헌에서는 스키타이 너머 북방 고산지대의 금광에 둥지를 틀고 황금을 지키며, 외눈박이 아리마스포이족과 끊임없이 싸우는 사나운 괴수로 기록되었다. 중세 유럽의 동물지(베스티아리)에서는 그리스도의 신성(독수리)과 인성(사자)을 상징하는 동시에, 말을 극도로 혐오하고 발톱으로 독을 감지한다는 전승이 더해져 귀족 문장의 핵심 도안이 되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《해리 포터》, 《더 위쳐》, 《던전 앤 드래곤》, 《워크래프트》 등 현대 판타지 문학과 게임 전반에서 드래곤과 나란히 가장 널리 쓰이는 고전 환수 중 하나다. 고생물학자 에이드리엔 메이어가 프로토케라톱스 공룡 화석과의 연관성을 가설로 제기하며 과학 교양서에서도 자주 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Griffin',
+          url: 'https://www.britannica.com/topic/griffin-mythological-creature'
+        },
+        {
+          label: 'Wikipedia — Griffin',
+          url: 'https://en.wikipedia.org/wiki/Griffin'
+        },
+        {
+          label: 'Wikimedia Commons — 로도스 고고학 박물관 그리핀 모자이크',
+          url: 'https://commons.wikimedia.org/wiki/File:Griffin_mosaic_Rhodes_museum.jpg'
+        }
+      ]
+    }
+  },
+  {
+    id: 'werewolf',
+    no: 170,
+    nameKo: '늑대인간',
+    nameEn: 'WEREWOLF',
+    nameOrig: 'Werewolf / Λυκάνθρωπος',
+    aliases: ['웨어울프', '라이칸스로프', '루가루', 'Lycanthrope', 'Loup-garou'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '변신', '괴담'],
+    summary: '저주나 주술, 물림을 통해 인간이 거대한 늑대 또는 반인반수 맹수로 변신해 밤마다 가축과 사람을 습격한다는 유럽 전역의 대표 변신 괴이.',
+    culture: [
+      '고대 그리스(리카온)·로마(페트로니우스) 및 중세·근세 유럽(독일·프랑스·발트·슬라브) 늑대 변신 전승'
+    ],
+    origin: {
+      firstRecorded: '기원전 5세기 헤로도토스 《역사》(네우리족)·기원후 1세기 오비디우스 《변신 이야기》 및 16세기 유럽 마녀·늑대인간 재판 기록',
+      culture: '고대 지중해의 리카온 저주 신화와 북·중부 유럽의 전사 변신(울프헤드나르)·근세 마녀사냥 공포가 결합됨',
+      spread: '영국·프랑스(루가루)·독일(베어볼프)·동유럽(볼코들라크) 등 유럽 전역과 아메리카 대륙까지 확산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/werewolf.webp',
+      epigraph: '안개 낀 숲길 한복판에서 찢긴 옷을 걸친 사내의 등뼈가 꺾이며 거대한 늑대의 턱과 뒷다리로 치솟았다.',
+      paragraphs: [
+        '동유럽 산간 국도를 달리던 야간 차량 블랙박스에 갓길 도랑에서 기어 올라온 반직립 괴수가 찍혔다. 헤드라이트 빛에 잡힌 형체는 키가 2미터를 훌쩍 넘는 늑대 머리와 긴 팔을 지녔으나 관절이 사람처럼 꺾인 채 두 뒷발로 엉거주춤 서 있었고, 찢어진 천 조각을 매단 채 숲으로 뛰어 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/werewolf.webp',
+      caption: '루카스 크라나흐 〈늑대인간(The Werewolf)〉(1512) 목판화 — 근세 유럽 늑대인간 공포를 대표하는 고전 판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '늑대인간(Werewolf, 라이칸스로프 Lycanthrope)은 인간이 저주, 흑주술, 혹은 늑대의 가죽 띠나 연고를 통해 늑대나 거대한 반인반수 맹수로 변신한다는 유럽 전역의 가장 널리 알려진 변신 괴이다. 고대 지중해 문헌에서부터 근세 유럽의 실제 형사 재판 기록에 이르기까지 수천 년간 이어진 공포의 원형이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '영어 ‘웨어울프(Werewolf)’는 고대 영어에서 ‘남자·인간’을 뜻하는 ‘wer’와 늑대 ‘wulf’가 합쳐진 말이며, 그리스어 ‘리칸트로포스(λυκάνθρωπος)’ 역시 ‘늑대(lykos) + 인간(anthropos)’을 의미한다. 오비디우스의 《변신 이야기》 속 제우스의 저주로 늑대가 된 아르카디아 왕 리카온과 페트로니우스의 《사티리콘》 속 옷을 벗어 돌로 바꾼 뒤 늑대로 변하는 병사 일화가 가장 이른 문학적 원형으로 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '16~17세기 프랑스와 독일에서는 늑대인간으로 지목된 인물들을 대상으로 한 실제 재판(페터 슈툼프, 질 가르니에 사건 등)이 빈번하게 열렸으며, 루카스 크라나흐의 1512년 목판화처럼 네 발로 기어 아이를 습격하는 광기 어린 인간의 모습으로 그려지기도 했다. 전통 민속에서는 보름달보다 늑대 가죽 허리띠, 특정 연고, 가문의 저주가 변신의 원인으로 더 자주 언급되었고, 늑대인간을 처치하는 은탄환과 보름달 설정은 19~20세기 근대 문학과 영화를 거치며 표준화되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '1941년 유니버설 호러 영화 《울프맨》과 《런던의 늑대인간》 이후 뱀파이어와 함께 서구 고딕·호러 대중문화의 양대 축을 이루었다. 《해리 포터》, 《언더월드》, 《블러드본》, 《더 위쳐》 등 수많은 현대 영화·문학·게임에서 야성과 인간성 사이의 분열을 상징하는 괴수로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Britannica — Werewolf',
+          url: 'https://www.britannica.com/art/werewolf'
+        },
+        {
+          label: 'Wikipedia — Werewolf',
+          url: 'https://en.wikipedia.org/wiki/Werewolf'
+        },
+        {
+          label: 'Wikimedia Commons — 루카스 크라나흐 〈늑대인간〉(1512) 목판화',
+          url: 'https://commons.wikimedia.org/wiki/File:Werwolf.png'
+        }
+      ]
+    }
+  },
+  {
+    id: 'rokurokubi',
+    no: 171,
+    nameKo: '로쿠로쿠비',
+    nameEn: 'ROKUROKUBI',
+    nameOrig: 'ろくろ首 / 轆轤首',
+    aliases: ['녹로수', '비두만', '누케쿠비', 'Nukekubi', '장경요괴'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '괴수', '변신', '괴담'],
+    summary: '낮에는 평범한 인간의 모습으로 지내지만 밤이 되면 잠든 몸통을 그대로 둔 채 목만 뱀처럼 길게 늘어나 집 안팎을 기어 다닌다는 일본의 대표 요괴.',
+    culture: [
+      '일본 에도 시대 괴담집·우키요에 및 중국 《수신기》 ‘낙두민(落頭民)’ 전승의 영향'
+    ],
+    origin: {
+      firstRecorded: '17세기 에도 시대 괴담집 《쇼코쿠 햐쿠모노가타리》 및 1776년 도리야마 세키엔 《화도 백귀야행》',
+      culture: '중국 육조시대 《수신기》의 머리가 분리되는 ‘비두만·낙두민’ 전승이 일본 에도 시대 도자기 물레(로쿠로) 비유와 결합해 장경 요괴로 정립됨',
+      spread: '일본 전역의 에도·메이지 시대 괴담, 가부키, 구경거리(미세모노) 문화',
+      certainty: 'confirmed'
+    },
+    relations: [
+      {
+        targetId: 'tengu',
+        type: 'influenced_by',
+        confidence: 'confirmed',
+        note: '에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함'
+      }
+    ],
+    relatedIds: ['tengu'],
+    ready: true,
+    red: {
+      image: 'media/red/rokurokubi.webp',
+      epigraph: '미닫이문 틈새 너머로 고요히 잠든 어깨에서 빠져나온 창백한 목이 천장 들보를 감으며 복도 끝을 엿보았다.',
+      paragraphs: [
+        '오래된 일본 산간 목조 여관의 심야 복도 CCTV에 미닫이문 틈으로 뻗어 나온 기이한 그림자가 찍혔다. 문지방 안쪽엔 사람 몸통이 미동 없이 누워 있었으나, 창백한 목만 2미터 넘게 뱀처럼 늘어나 천장 모서리를 꺾어 돈 채 복도 끝 비상등 아래에서 고개를 기울이고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/rokurokubi.webp',
+      caption: '도리야마 세키엔 《화도 백귀야행(画図百鬼夜行)》(1776)에 수록된 로쿠로쿠비 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '로쿠로쿠비(ろくろ首, 轆轤首)는 일본 에도 시대 이후 가장 널리 알려진 인간형 요괴 중 하나다. 평상시에는 일반인과 전혀 구별되지 않지만, 밤이 되어 잠이 들거나 경계가 풀리면 몸통은 제자리에 둔 채 목만 비정상적으로 길게 늘어나 방 안과 처마 밑을 기어 다니며 행등의 기름을 핥거나 사람을 놀라게 한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름의 ‘로쿠로(轆轤)’는 도자기를 빚는 물레나 우물 두레박의 도르래, 또는 접이식 우산의 목 부품을 가리키며, 줄이 길게 풀려 나오듯 목이 늘어나는 모습에서 유래했다. 본래는 중국 육조시대 《수신기》에 등장하는, 밤마다 머리가 몸에서 떨어져 날아다니는 ‘낙두민(落頭民)’·‘비두만(飛頭蠻)’ 전승에서 영향을 받았으며, 에도 시대에 들어 머리가 분리되는 ‘누케쿠비(抜け首)’보다 목이 가늘게 연결된 채 늘어나는 ‘로쿠로쿠비’ 도상이 우키요에를 통해 대중화되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '도리야마 세키엔의 《화도 백귀야행》(1776)과 가쓰시카 호쿠사이의 판화 등에서는 대개 여성의 모습으로 그려지며, 당사자 스스로도 자신이 밤마다 목이 늘어난다는 사실을 모른 채 악몽으로만 여기는 경우도 많다. 19세기 말 라프카디오 헌의 《괴담(Kwaidan)》에 수록된 누케쿠비 일화에서는 무사 출신 승려가 밤중에 몸과 떨어진 머리들의 몸통을 숨겨 버림으로써 요괴들을 물리치는 이야기가 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '만화 《게게게의 기타로》, 《지옥선생 누베》, 게임 《인왕》, 《요괴워치》, 《리틀 나이트메어》 계열의 기괴한 장경 캐릭터에 이르기까지, 일상적인 인체 비율이 깨지는 불쾌한 골짜기(Uncanny) 연출의 대표적 원형으로 끊임없이 재해석되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Rokurokubi',
+          url: 'https://en.wikipedia.org/wiki/Rokurokubi'
+        },
+        {
+          label: '위키백과 — 로쿠로쿠비',
+          url: 'https://ko.wikipedia.org/wiki/%EB%A1%9C%EC%BF%A0%EB%A1%9C%EC%BF%A0%EB%B9%84'
+        },
+        {
+          label: 'Wikimedia Commons — 도리야마 세키엔 《화도 백귀야행》(1776) 로쿠로쿠비',
+          url: 'https://commons.wikimedia.org/wiki/File:SekienRokurokubi.jpg'
+        }
       ]
     }
   }
