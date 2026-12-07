@@ -12,7 +12,7 @@ import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
 assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
-assert.equal(CASE_TYPES.length, 4, 'Expected 4 canonical observation case types');
+assert.equal(CASE_TYPES.length, 5, 'Expected 5 canonical observation case types');
 assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
 assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
 assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types');
@@ -140,9 +140,11 @@ assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'sekhmet'));
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
 assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'flying-dutchman'));
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
+assert.equal(filterEntries({ caseType: 'site' }).length, 0, 'All site entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
-assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
+assert.ok(filterEntries({ caseType: 'site', hiddenMode: 'only' }).some((e) => e.id === 'avalon' && e.caseType === 'site'));
+assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'ymir' && e.caseType === 'remnant'));
 assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
@@ -179,11 +181,17 @@ const HIDDEN_PHENOMENON_IDS = new Set([
   'zeus', 'amaterasu', 'ra', 'rahu', 'zhulong', 'set', 'surtr', 'tzitzimime',
   'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
 ]);
+const HIDDEN_ENTITY_IDS = new Set(['fafnir', 'mandrake']);
 assert.equal(READY_ENTRIES.length, 87, 'Expected 87 visible entries after hiding 13 phenomenon deity entries');
-assert.equal(HIDDEN_ENTRIES.length, 59, 'Expected 59 hidden entries (artifact+remnant+20 phenomena)');
+assert.equal(HIDDEN_ENTRIES.length, 59, 'Expected 59 hidden entries (site+artifact+remnant+20 phenomena+2 entities)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
-  const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant' || HIDDEN_PHENOMENON_IDS.has(e.id);
+  const shouldHide =
+    e.caseType === 'site' ||
+    e.caseType === 'artifact' ||
+    e.caseType === 'remnant' ||
+    HIDDEN_PHENOMENON_IDS.has(e.id) ||
+    HIDDEN_ENTITY_IDS.has(e.id);
   assert.equal(Boolean(e.hidden), shouldHide, `Expected hidden=${shouldHide} on ${e.id} (${e.caseType})`);
   assert.equal(VALID_ENTRY_IDS.has(e.id), !shouldHide, `VALID_ENTRY_IDS mismatch on ${e.id}`);
   assert.equal(filterEntries({}).some((x) => x.id === e.id), !shouldHide, `Visible filterEntries mismatch on ${e.id}`);
