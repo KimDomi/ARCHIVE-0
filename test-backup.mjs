@@ -2,15 +2,15 @@ import assert from 'node:assert/strict';
 import { VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from './dist/entries.js';
 import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/backup.js';
 
-const legacyMap = { 'old-zeus': 'zeus', 'old-gumiho': 'gumiho' };
+const legacyMap = { 'old-manticore': 'manticore', 'old-gumiho': 'gumiho' };
 const initial = {
-  bookmarks: ['zeus', 'old-gumiho', 'zeus', 'unknown-id'],
-  readIds: ['old-zeus', 'eoduksini', '  ']
+  bookmarks: ['manticore', 'old-gumiho', 'manticore', 'unknown-id'],
+  readIds: ['old-manticore', 'eoduksini', '  ']
 };
 
 const clean = normalizeState(initial, VALID_ENTRY_IDS, legacyMap);
-assert.deepEqual(clean.bookmarks, ['zeus', 'gumiho']);
-assert.deepEqual(clean.readIds, ['zeus', 'eoduksini']);
+assert.deepEqual(clean.bookmarks, ['manticore', 'gumiho']);
+assert.deepEqual(clean.readIds, ['manticore', 'eoduksini']);
 
 // Real migration check: unified xiezhi -> haetae without duplicate bookmarks/readIds
 const migrated = normalizeState(

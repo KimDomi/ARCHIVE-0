@@ -65,6 +65,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['pandoras-box', 'medusa', 'necklace-of-harmonia'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/zeus.webp',
       epigraph: '짐승의 탈을 벗고 진신(眞身)을 드러낸 하늘의 주인을 마주한 자는 단번에 재가 되었다.',
@@ -268,6 +269,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['kusanagi', 'yamata-no-orochi', 'yomotsu-hirasaka', 'samjogo'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/amaterasu.webp',
       epigraph: '빛의 주인이 바위 동굴로 숨자 천지가 암흑에 잠겼고, 문틈 너머 거울을 보고서야 나왔다.',
@@ -1539,6 +1541,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['ra', 'ammit', 'eye-of-horus', 'canopic-jars'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/anubis.webp',
       epigraph: '죽은 자의 심장은 깃털과 함께 저울에 올랐고, 가벼워야만 문턱을 넘을 수 있었다.',
@@ -2042,6 +2045,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['apep', 'anubis', 'ouroboros', 'eye-of-horus'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/ra.webp',
       epigraph: '정오의 태양은 하늘의 뱃길을 좇아 나아갔으나, 지평선 아래 뱀의 그림자가 그 빛을 감아 끌어내렸다.',
@@ -3763,6 +3767,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['garuda', 'naga', 'asura'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/rahu.webp',
       epigraph: '불멸의 방울을 삼킨 채 베여 나간 목 없는 머리가 하늘을 떠돌며 해와 달을 번갈아 입 안에 가두었다.',
@@ -4841,6 +4846,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['quetzalcoatl', 'mictlan', 'tezcatlipoca'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tzitzimime.webp',
       epigraph: '해가 가려져 낮이 밤으로 변할 때마다 별들의 뼈로 이루어진 여성 악령들은 어둠을 뚫고 지상으로 내려오려 했다.',
@@ -8901,6 +8907,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['xingtian'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/zhulong.webp',
       epigraph: '천 리에 뻗은 붉은 비늘이 눈꺼풀을 내리면 온 세상에 밤이 내렸고, 숨을 한 번 들이쉴 때마다 계곡에도 눈보라가 쳤다.',
@@ -8971,6 +8978,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['duat', 'ammit', 'bennu', 'set'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/osiris.webp',
       epigraph: '갈가리 흩어진 육신이 검은 땅에 스며들고서야 죽은 이들의 들판 위로 첫 푸른 싹이 돋아났다.',
@@ -9039,6 +9047,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['osiris', 'apep'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/set.webp',
       epigraph: '구름 한 점 없던 대낮의 사막 하늘을 삼킨 붉은 모래 벽 뒤편에서 짐승 머리의 그림자가 천둥을 몰고 왔다.',
@@ -9107,6 +9116,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['fimbulwinter', 'bifrost'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/surtr.webp',
       epigraph: '태초부터 숨어 있던 남쪽의 불기둥이 칼끝을 따라 솟아오르니 하늘도 바위산도 버티지 못하고 흘러내렸다.',
@@ -9174,6 +9184,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['medusa'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/hecate.webp',
       epigraph: '횃불 세 자루가 그믐밤 세 갈래 길목을 비추며 어둠 속 검은 개들의 짖음 너머로 보이지 않는 문을 열었다.',
@@ -9241,6 +9252,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['rakshasa'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/kali.webp',
       epigraph: '잘린 목과 해골 목걸이를 매단 검은 여신의 발걸음이 빨라질수록 피에 젖은 땅 위에서는 시간마저 멈춰 섰다.',
@@ -9310,6 +9322,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['smoking-mirror', 'quetzalcoatl', 'tzitzimime'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/tezcatlipoca.webp',
       epigraph: '흑요석 거울에서 피어오른 검은 연기는 보이지 않는 재규어의 발자국을 남기며 밤의 운명을 뒤바꾸었다.',

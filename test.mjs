@@ -127,17 +127,19 @@ assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without v
 assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary without verified historical illustration must keep blue.image empty');
 
-assert.ok(filterEntries({ query: '제우스' }).some((e) => e.id === 'zeus'));
-assert.ok(filterEntries({ query: '제우스', scope: 'title' }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ query: '구미호' }).some((e) => e.id === 'gumiho'));
+assert.ok(filterEntries({ query: '구미호', scope: 'title' }).some((e) => e.id === 'gumiho'));
+assert.ok(filterEntries({ query: '제우스', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
 assert.equal(filterEntries({ query: '사헌부', scope: 'title' }).some((e) => e.id === 'haetae'), false, 'Title scope should ignore body-only keyword');
 assert.ok(filterEntries({ query: '사헌부', scope: 'body' }).some((e) => e.id === 'haetae'), 'Body scope should match tradition/folklore prose');
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'yamata-no-orochi'));
 assert.ok(filterEntries({ tag: '드래곤', hiddenMode: 'only' }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
-assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'anubis'));
-assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'anubis'));
+assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'sekhmet'));
+assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'sekhmet'));
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
-assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'flying-dutchman'));
+assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
 assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
 assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'fafnir' && e.caseType === 'remnant'));
@@ -173,10 +175,12 @@ assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r
 
 const HIDDEN_PHENOMENON_IDS = new Set([
   'will-o-the-wisp', 'doppelganger', 'fata-morgana', 'bifrost',
-  'fimbulwinter', 'walpurgisnacht', 'nishir-dak'
+  'fimbulwinter', 'walpurgisnacht', 'nishir-dak',
+  'zeus', 'amaterasu', 'ra', 'rahu', 'zhulong', 'set', 'surtr', 'tzitzimime',
+  'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
 ]);
-assert.equal(READY_ENTRIES.length, 100, 'Expected 100 visible entries after adding 7 entity entries');
-assert.equal(HIDDEN_ENTRIES.length, 46, 'Expected 46 hidden entries (artifact+remnant+7 phenomena)');
+assert.equal(READY_ENTRIES.length, 87, 'Expected 87 visible entries after hiding 13 phenomenon deity entries');
+assert.equal(HIDDEN_ENTRIES.length, 59, 'Expected 59 hidden entries (artifact+remnant+20 phenomena)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
   const shouldHide = e.caseType === 'artifact' || e.caseType === 'remnant' || HIDDEN_PHENOMENON_IDS.has(e.id);
