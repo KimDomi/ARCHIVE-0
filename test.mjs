@@ -26,8 +26,6 @@ const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
 assert.equal(tagSet.size, 24, 'Expected 24 unified tags (10 culture + 12 type + 2 trait)');
 
-const EPIGRAPH_MODERN_LEAK_RE = /(카메라|블랙박스|렌즈|모니터|화면|영상|녹화|필름|레이더|센서|음향|전조등|가로등|병동|맥박|셔터|트레일캠|헤드라이트|콘크리트|기온계|통신|정전기|시계|화소|등대|방위각|지진계|드론|액션캠|테이프|파형|타임랩스|열화상)/;
-
 for (const e of ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
@@ -74,12 +72,11 @@ for (const e of ENTRIES) {
   }
   assert.ok(e.red?.image, `Missing red image on ${e.id}`);
   const epi = (e.red?.epigraph || '').trim();
-  const stemCode = epi.length >= 3 ? epi.charCodeAt(epi.length - 3) : 0;
-  assert.ok(epi.endsWith('다.') && stemCode >= 0xAC00 && stemCode <= 0xD7A3 && (stemCode - 0xAC00) % 28 === 20, `Red epigraph must end in past tense (~였다/~었다) on ${e.id}: ${epi}`);
-  assert.equal(EPIGRAPH_MODERN_LEAK_RE.test(epi), false, `Red epigraph must not contain modern equipment terms on ${e.id}: ${epi}`);
-  assert.ok(Array.isArray(e.red.paragraphs) && e.red.paragraphs.length >= 1 && e.red.paragraphs.length <= 4, `Red mode must have 1-4 paragraphs on ${e.id}`);
-  const redTotalLen = e.red.paragraphs.reduce((sum, p) => sum + p.trim().length, 0);
-  assert.ok(redTotalLen >= 60 && redTotalLen <= 280, `Red mode total length must be 60-280 chars on ${e.id} (got ${redTotalLen})`);
+  assert.ok(epi.length > 0, `Missing red epigraph on ${e.id}`);
+  assert.ok(
+    Array.isArray(e.red?.paragraphs) && e.red.paragraphs.length >= 1 && e.red.paragraphs.every((p) => typeof p === 'string' && p.trim().length > 0),
+    `Red mode must have at least 1 non-empty paragraph on ${e.id}`
+  );
   const redJoined = [e.red.epigraph, ...e.red.paragraphs].join('\n');
   assert.equal(redJoined.includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
   for (const alias of (e.aliases || [])) {

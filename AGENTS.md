@@ -1,9 +1,13 @@
 # AGENTS.md — ARCHIVE 0 작업 지침
 
-이 저장소에서 작업을 시작하기 전에 **아래 두 문서를 먼저 읽고 규칙과 규격을 확인하세요.**
+매 작업마다 모든 문서를 통독하지 않고 **작업 유형에 맞는 정본 절만 선택 참조**하세요.
 
-1. **[HANDOFF.md](HANDOFF.md)** — 확정된 기획(5대 관측 유형, 레드/블루 서사·출처 규칙, UI·형제 저장소 계약, 데이터 스키마, 수록 현황)
-2. **[PROMPTS.md](PROMPTS.md)** — 레드/블루 시각 방향, 이미지 규격 및 2단계 프롬프트 레시피
+| 작업 유형 | 필수 참조 위치 |
+|---|---|
+| UI · 탐색 · 설정 · 백업 · 네이티브 수정 | [HANDOFF.md](HANDOFF.md) 3절(UI/UX·코어 계약) |
+| 신규 항목 기획 · 텍스트 · 메타 작성 | [HANDOFF.md](HANDOFF.md) 1절(분류·선별), 2절(레드/블루 편집 원칙), 4절(스키마·태그·관계) + 최근 작성 5~10편 비교 |
+| 레드/블루 이미지 수집 · 생성 · 변환 | [PROMPTS.md](PROMPTS.md) (시각 방향 · 규격 · 2단계 레시피) |
+| 프로젝트 개요 · 실행 스크립트 확인 | [README.md](README.md) |
 
 ---
 
@@ -19,9 +23,10 @@
 
 1. **존재 중심 판별 & 관측 유형 결정**: [HANDOFF.md](HANDOFF.md) 1절의 **존재 중심 계통 분류 기준(A. 동일 개체 · B. 문화적 변종 · C. 분화된 개체)**과 신규 항목 선별 질문 통과 여부를 먼저 확인합니다. 동일 존재·문화적 변종이면 별도 항목을 늘리지 않고 기존 대표 항목의 `aliases`·`traditions`로 통합하며(기존 ID를 통합·제거할 때는 `LEGACY_ENTRY_ID_MAP` 매핑 필수), 독자적 분화가 명확할 때만 신규 ID와 `caseType`(`entity` · `phenomenon` · `site` · `artifact` · `remnant`)을 부여합니다.
 2. **블루 도판 선행 수집 & 출처 검토**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(png|jpg)`에 저장합니다(당사자 고전 삽화가 없으면 비워 두고 `blue.image: null` + `blue.missingReason` 기재). 참고 문헌은 [HANDOFF.md](HANDOFF.md) 2절의 출처 품질 기준을 따릅니다.
-3. **레드 이미지 생성**: 임의 프롬프트를 쓰지 않고 [PROMPTS.md](PROMPTS.md)의 2단계 레시피와 규격을 따라 `resources/raw/red/<id>.png`를 생성합니다.
-4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사 규칙·블루 4섹션)과 4절(24종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 작성합니다. 레드 본문에는 `nameKo`뿐 아니라 한글 `aliases`도 직접 노출하지 않습니다.
-5. **데이터 등록 및 문서 갱신**: `dist/entries.js`의 `ENTRIES`(및 필요 시 `LEGACY_ENTRY_ID_MAP`)를 갱신하고, [HANDOFF.md](HANDOFF.md) 5절 수록 현황 표를 업데이트합니다.
+3. **레드 이미지 생성**: [PROMPTS.md](PROMPTS.md)의 규격과 2단계 레시피를 따라 `resources/raw/red/<id>.png`를 생성하되, 구도와 매체는 스토리·원전 적합성을 최우선으로 결정합니다.
+4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사·편집 원칙, 블루 4섹션)과 4절(24종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 작성합니다. 레드 본문과 에피그래프에는 `nameKo`와 한글 `aliases`를 직접 노출하지 않습니다.
+5. **신규 RED PAGE 비교 검수**: 최근 작성된 5~10편과 나란히 대조해 ① 이야기의 진입점, ② 기록자의 관점·태도, ③ 정보 전달 방식, ④ 시간 순서, ⑤ 문장·문단 호흡, ⑥ 공포 원인, ⑦ 결말 형태가 기존 문서와 동일한 조합으로 반복되지 않는지 확인합니다(고정 순환표로 만들지 않고 원전 특성에 맞춰 자연스럽게 선택).
+6. **데이터 등록 및 문서 갱신**: `dist/entries.js`의 `ENTRIES`(및 필요 시 `LEGACY_ENTRY_ID_MAP`)를 갱신하고, [HANDOFF.md](HANDOFF.md) 5절 수록 현황 표를 업데이트합니다.
 
 ---
 
