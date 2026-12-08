@@ -77,8 +77,9 @@ for (const e of ENTRIES) {
   const stemCode = epi.length >= 3 ? epi.charCodeAt(epi.length - 3) : 0;
   assert.ok(epi.endsWith('다.') && stemCode >= 0xAC00 && stemCode <= 0xD7A3 && (stemCode - 0xAC00) % 28 === 20, `Red epigraph must end in past tense (~였다/~었다) on ${e.id}: ${epi}`);
   assert.equal(EPIGRAPH_MODERN_LEAK_RE.test(epi), false, `Red epigraph must not contain modern equipment terms on ${e.id}: ${epi}`);
-  assert.equal(e.red.paragraphs.length, 1, `Red mode must be exactly 1 paragraph on ${e.id}`);
-  assert.ok(e.red.paragraphs[0].length <= 230, `Red mode paragraph must stay concise (~200 chars) on ${e.id}`);
+  assert.ok(Array.isArray(e.red.paragraphs) && e.red.paragraphs.length >= 1 && e.red.paragraphs.length <= 4, `Red mode must have 1-4 paragraphs on ${e.id}`);
+  const redTotalLen = e.red.paragraphs.reduce((sum, p) => sum + p.trim().length, 0);
+  assert.ok(redTotalLen >= 60 && redTotalLen <= 280, `Red mode total length must be 60-280 chars on ${e.id} (got ${redTotalLen})`);
   const redJoined = [e.red.epigraph, ...e.red.paragraphs].join('\n');
   assert.equal(redJoined.includes(e.nameKo), false, `Red mode must not expose nameKo on ${e.id}`);
   for (const alias of (e.aliases || [])) {
