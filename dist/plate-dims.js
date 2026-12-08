@@ -609,8 +609,8 @@ export const PLATE_DIMS = {
     1200
   ],
   "media/blue/taniwha.webp": [
-    1200,
-    900
+    900,
+    1200
   ],
   "media/blue/taotie.webp": [
     1200,
@@ -2882,7 +2882,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/taniwha-blue.webp": [
     480,
-    360
+    640
   ],
   "media/thumbs/taniwha-red.webp": [
     480,

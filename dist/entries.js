@@ -12591,7 +12591,7 @@ export const ENTRIES = [
     },
     blue: {
       image: 'media/blue/taniwha.webp',
-      caption: '뉴질랜드 탕고아오 마라에(Tangoao Marae)에 새겨진 전통 마오리 타니화 목조 조각 (CC0)',
+      caption: '1878년 호투누이(Hotunui) 회합당 기둥에 새겨진 수호 타니화 우레이아(Ureia) 목조 조각 — 오클랜드 전쟁기념박물관 소장 (퍼블릭 도메인)',
       sections: [
         {
           title: '개요',
@@ -12620,8 +12620,8 @@ export const ENTRIES = [
       ],
       refs: [
         {
-          label: 'Wikimedia Commons — Taniwha Carving, Tangoao Marae',
-          url: 'https://commons.wikimedia.org/wiki/File:Taniwha-Tangoao_Marae.jpg'
+          label: 'Wikimedia Commons — Ureia (Guardian Taniwha carving, Hotunui, 1878)',
+          url: 'https://commons.wikimedia.org/wiki/File:Ureia.jpg'
         },
         {
           label: 'Te Ara (Encyclopedia of New Zealand) — Taniwha',
