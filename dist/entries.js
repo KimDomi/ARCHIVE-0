@@ -11055,6 +11055,3618 @@ export const ENTRIES = [
         }
       ]
     }
+  },
+  {
+    id: 'imugi',
+    no: 172,
+    nameKo: '이무기',
+    nameEn: 'IMUGI',
+    nameOrig: '이무기 / 螭龍',
+    aliases: ['이시미', '깡철이', '강철이', 'Imoogi'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '드래곤', '수생', '괴수'],
+    summary: '천 년을 물속에서 수행하며 여의주를 기다리다 승천에 실패하면 늪과 저수지에 머물며 비바람과 가뭄을 부른다는 한국 전승의 거대 뱀형 괴수.',
+    culture: ['한국 민속·구비 전승'],
+    origin: {
+      firstRecorded: '조선 후기 야담·읍지 및 구비 민담(《어우야담》·《청구야담》 계열 뱀·용 승천 설화)',
+      culture: '한국 전통 농경·수신(水神) 신앙 및 용 승천 민담',
+      spread: '한반도 전역의 늪·저수지·바위 지명 전설',
+      certainty: 'probable'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/imugi.webp',
+      epigraph: '천 년을 늪 바닥에서 버틴 비늘은 끝내 하늘로 오르지 못한 채 가뭄만 남겼다.',
+      paragraphs: [
+        '저수지 준설 공사 야간 경비원의 낡은 스마트폰 영상이 수몰 직전 회수됐다. 흙탕물이 소용돌이치는 둑 너머, 굴삭기 붐대보다 굵은 검녹색 비늘 몸통이 뿔 없는 납작한 머리를 치켜든 채 둑방 전체를 가로질러 미끄러졌고, 이튿날 새벽 저수지 수위는 이유 없이 바닥을 드러낸 채 갈라져 있었다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '이무기(이시미)는 한국 구비 민담과 지명 전설을 중심으로 전승된 존재로, 일반 용(龍) 도상과 구분되는 검증된 고전 단독 삽화가 위키미디어 공용에 남아 있지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '이무기(이시미)는 한국 민속에서 아직 용(龍)이 되지 못한 채 물속이나 깊은 굴에 머물며 승천의 때를 기다리는 거대한 뱀 형태의 상상 동물이다. 용처럼 뿔과 발톱이 완성되지 않은 반쯤 미완의 존재로 묘사되며, 때로는 여의주를 얻어 하늘로 오르거나 반대로 부정을 타 승천에 실패해 원한을 품은 괴수로 변모한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 옛 문헌의 ‘이시미’·‘이무기’에서 비롯하며, 한자어로는 뿔 없는 용을 뜻하는 ‘이룡(螭龍)’이나 ‘교룡(蛟龍)’과 대응해 표기되곤 했다. 지역에 따라서는 승천에 실패해 불을 뿜고 농작물을 태우는 악룡형 변종을 ‘깡철이(강철이)’라 부르며 가뭄과 흉년의 원인으로 경계했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전국 각지의 늪·못·바위 지명 전설에 따르면, 이무기가 천 년을 묵어 먹구름과 함께 승천하려는 순간 지나가던 사람이 “큰 구렁이가 올라간다”고 부르거나 부정 탄 말을 내뱉으면 주술이 깨져 땅으로 추락한다. 떨어진 자리에는 깊은 소(沼)가 생기거나 바위가 갈라졌다고 전해지며, 반대로 착한 이무기가 가뭄 든 마을에 비를 내려 주고 승천했다는 보은담도 공존한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영화 《디 워》(2007)를 통해 해외에도 ‘Imoogi’라는 명칭이 널리 알려졌으며, 드라마 《구미호뎐》·《귀궁》과 웹툰·게임 등 현대 한국 판타지에서는 승천을 갈망하는 비극적 영수 혹은 재앙을 몰고 오는 거대 파충류 괴수로 다채롭게 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: '한국민속대백과사전 — 이무기',
+          url: 'https://folkency.nfm.go.kr/topic/detail/5912'
+        },
+        {
+          label: '위키백과 — 이무기',
+          url: 'https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%AC%B4%EA%B8%B0'
+        },
+        {
+          label: 'Wikipedia — Korean dragon (Imugi)',
+          url: 'https://en.wikipedia.org/wiki/Korean_dragon'
+        }
+      ]
+    }
+  },
+  {
+    id: 'yuki-onna',
+    no: 173,
+    nameKo: '유키온나',
+    nameEn: 'YUKI-ONNA',
+    nameOrig: '雪女',
+    aliases: ['설녀', '유키온바', 'Yuki-onba', 'Snow Woman'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '유령', '요정', '괴담'],
+    summary: '폭설이 몰아치는 산길이나 오두막에 흰 기모노 차림으로 나타나 차가운 입김으로 나그네를 얼려 죽인다는 일본의 설녀 요괴.',
+    culture: ['일본 민속·에도 괴담 전승'],
+    origin: {
+      firstRecorded: '무로마치 시대 소기(宗祇) 《소기쇼코쿠모노가타리》(15세기) 및 에도 시대 사와키 스우시 《백괴도권》(1737)',
+      culture: '일본 설국(도호쿠·호쿠리쿠 등) 한파·폭설 민속',
+      spread: '일본 전역 및 라프카디오 헌 《괴담》(1904)을 통한 해외 확산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/yuki-onna.webp',
+      epigraph: '눈보라 속 흰 소매가 문틈을 스친 밤, 오두막 난로 불씨까지 서리로 굳어 버렸다.',
+      paragraphs: [
+        '폭설로 고립된 산악 대피소에서 동사한 등산객의 구형 디지털카메라가 수습됐다. 마지막 컷에는 눈발이 들이치는 나무 문틀 너머, 맨발로 눈 위에 발자국조차 남기지 않은 채 창백한 얼굴로 고개를 숙인 흰 옷차림의 여인이 흔들린 플래시에 걸려 있었고, 시신의 입술과 속눈썹에는 실내인데도 두꺼운 성에가 끼어 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/yuki-onna.webp',
+      caption: '사와키 스우시 《백괴도권》(1737)에 그려진 유키온나 — 눈보라 속에 떠 있는 흰 소복의 설녀 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '유키온나(雪女, 설녀)는 일본의 눈 많은 산간 지방에서 폭설이 내리는 밤에 출몰한다고 전해지는 여성형 요괴다. 창백한 피부와 긴 흑발, 흰 기모노 차림으로 눈 위를 미끄러지듯 걸으며, 발자국을 남기지 않고 차가운 숨결을 불어넣어 사람을 얼어 죽게 만든다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '문헌상 가장 이른 기록은 무로마치 시대 연가 시인 소기(宗祇)의 《소기쇼코쿠모노가타리》로, 에치고 지방의 눈 속에서 키가 세 길에 달하는 흰 여인을 목격한 일화가 전한다. 이후 사와키 스우시의 《백괴도권》(1737)과 도리야마 세키엔의 《화도 백귀야행》(1776)을 거치며 에도 시대 대표 겨울 요괴 도상으로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '지역에 따라 아기를 안고 지나가며 “아이를 안아 달라”고 청한 뒤 아이가 바위처럼 무거워져 사람을 눈 속에 파묻는 전승도 있고, 산속 오두막에서 노인을 얼려 죽이고 젊은 나무꾼에게는 비밀을 지킬 것을 조건으로 목숨을 살려 준 뒤 아내로 찾아온다는 라프카디오 헌의 《괴담》(1904) 판본이 가장 유명하다. 남편이 금기를 깨고 그날의 일을 발설하는 순간 유키온나는 흰 안개가 되어 사라진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고바야시 마사키의 영화 《괴담》(1964)을 비롯해 만화 《지옥선생 누베》·《유유백서》·《게게게의 기타로》, 게임 《인왕》·《포켓몬스터》(눈여아) 등에서 얼음 속성의 신비롭고도 치명적인 설녀 캐릭터의 원형으로 폭넓게 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — 사와키 스우시 《백괴도권》(1737) 유키온나',
+          url: 'https://commons.wikimedia.org/wiki/File:Suushi_Yuki-onna.jpg'
+        },
+        {
+          label: 'Wikipedia — Yuki-onna',
+          url: 'https://en.wikipedia.org/wiki/Yuki-onna'
+        },
+        {
+          label: '위키백과 — 유키온나',
+          url: 'https://ko.wikipedia.org/wiki/%EC%9C%A0%ED%82%A4%EC%98%A8%EB%82%98'
+        }
+      ]
+    }
+  },
+  {
+    id: 'jorogumo',
+    no: 174,
+    nameKo: '조로구모',
+    nameEn: 'JOROGUMO',
+    nameOrig: '絡新婦 / 女郎蜘蛛',
+    aliases: ['무당거미 요괴', '여랑거미', 'Jorōgumo'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '키메라', '변신', '괴담'],
+    summary: '아름다운 여인의 모습으로 남자를 유혹하거나 폭포 아래에 숨어 있다가 거대한 거미 다리와 거미줄로 휘감아 삼킨다는 일본의 거미 요괴.',
+    culture: ['일본 에도 괴담·민속 전승'],
+    origin: {
+      firstRecorded: '에도 시대 《태평백물어》(1732) 및 도리야마 세키엔 《화도 백귀야행》(1776)',
+      culture: '일본 에도 시대 괴담집 및 폭포·폐가 민속',
+      spread: '일본 전역(특히 이즈 조렌 폭포 등 지명 전설)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/jorogumo.webp',
+      epigraph: '폭포 물보라 너머 비파 소리를 따라간 나무꾼은 끝내 줄에 감긴 빈 옷만 남겼다.',
+      paragraphs: [
+        '폐쇄된 산간 여관 철거 전 안전 점검에 나선 작업자의 헬멧캠에 대들보 어둠이 담겼다. 먼지 낀 천장 보 아래로 기모노 소매가 늘어진 여인의 상반신이 거꾸로 매달려 있었으나, 허리 아래로는 마디 굵은 여덟 개의 검은 절지 다리가 서까래를 움켜쥐고 있었고, 렌즈가 흔들리는 사이 두꺼운 명주실 같은 점액 줄이 화면 앞을 가로질렀다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/jorogumo.webp',
+      caption: '도리야마 세키엔 《화도 백귀야행》(1776)의 조로구모 — 불을 뿜는 새끼 거미들을 거느린 여인 형상의 거미 요괴 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '조로구모(絡新婦, 女郎蜘蛛)는 일본 전승에서 400년 이상 묵은 무당거미가 요력을 얻어 매혹적인 여인으로 변신하거나, 여인의 상반신과 거대한 거미의 하반신이 결합된 모습으로 나타나는 요괴다. 주로 인적 드문 폭포나 낡은 숙소에서 지나가는 남자를 유혹해 거미줄로 묶어 잡아먹는다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '한자 표기 ‘여랑지주(女郎蜘蛛)’는 실제 곤충인 무당거미(Trichonephila clavata)의 일본명에서 유래했으며, 도리야마 세키엔은 《화도 백귀야행》(1776)에서 ‘얽어매는 신부’라는 뜻의 ‘락신부(絡新婦)’라는 한자를 붙였다. 에도 시대의 괴담집 《태평백물어》(1732)에는 19세 가량의 여인이 아기를 안고 무사에게 접근했다가 칼을 맞고 거대 거미로 정체를 드러낸 일화가 실려 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '시즈오카현 이즈의 조렌 폭포(浄蓮の滝) 전설에서는 폭포수에 도끼를 빠뜨린 나무꾼에게 아름다운 여인이 나타나 도끼를 돌려주며 자신의 존재를 비밀로 해 달라고 당부한다. 그러나 술에 취해 비밀을 발설한 나무꾼은 잠든 사이 거미줄에 감겨 폭포 아래로 끌려갔다고 한다. 반면 폭포에 빠진 사람을 구해 주는 수호신적 면모를 띤 지역 전승도 일부 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '동양 요괴물과 판타지 게임에서 아라크네(Arachne)와 맞먹는 대표적 거미 여성 괴수로 자리 잡았다. 만화 《XXX홀릭》·《귀멸의 칼날》, 게임 《인왕》·《페르소나》 시리즈 등에서 유혹과 포박의 상징으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — 도리야마 세키엔 《화도 백귀야행》(1776) 조로구모',
+          url: 'https://commons.wikimedia.org/wiki/File:SekienJorogumo.jpg'
+        },
+        {
+          label: 'Wikipedia — Jorōgumo',
+          url: 'https://en.wikipedia.org/wiki/Jor%C5%8Dgumo'
+        },
+        {
+          label: '위키백과 — 조로구모',
+          url: 'https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%A1%9C%EA%B5%AC%EB%AA%A8'
+        }
+      ]
+    }
+  },
+  {
+    id: 'bes',
+    no: 175,
+    nameKo: '베스',
+    nameEn: 'BES',
+    nameOrig: 'Bs / Bes',
+    aliases: ['베수', '아하', 'Bisu', 'Aha'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '요정', '괴수'],
+    summary: '사자 갈기와 왜소한 다리, 길게 내민 혀와 험상궂은 정면 얼굴로 악령과 뱀을 쫓으며 가정과 산모를 지켰다는 고대 이집트의 수호 정령.',
+    culture: ['고대 이집트 민간 신앙', '누비아·지중해 전승'],
+    origin: {
+      firstRecorded: '고대 이집트 중왕국 시대(기원전 2000년경) 상아 주술 지팡이 및 신왕국 사카라·덴데라 부조',
+      culture: '고대 이집트·누비아 가정 수호 신앙',
+      spread: '이집트 전역 및 페니키아·지중해(이비사섬 등) 일대',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/bes.webp',
+      epigraph: '방 문턱에 쭈그린 작은 털북숭이가 혀를 내밀어 으르렁거리자 밤의 독사들이 일제히 물러났다.',
+      paragraphs: [
+        '고대 유적지 인근 구시가지 민가의 영아실 베이비모니터 녹화본이 의뢰됐다. 침대 발치 어둠 속, 성인 무릎에도 못 미치는 휘어진 다리의 왜소한 개체가 사자 갈기 같은 텁수룩한 수염 사이로 긴 혀를 늘어뜨린 채 정면으로 문 쪽을 노려보고 있었고, 그 밤 집 안으로 기어들었던 전갈 세 마리는 모두 문턱 앞에서 짓눌린 채 발견됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/bes.webp',
+      caption: '사카라 세라페움 출토 베스 석회암 입상 — 사자 귀·갈기와 굽은 다리, 정면 응시 도상이 뚜렷하다, 루브르 박물관 소장 N 437 (CC BY 2.5)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '베스(Bes)는 고대 이집트 전역에서 가장 대중적으로 숭배된 가정·출산·수면의 수호 정령이다. 다른 이집트 신들이 엄숙한 측면상(프로필)으로 그려진 것과 달리, 베스는 거의 항상 짧은 다리와 불룩한 배, 사자 귀와 수염, 길게 내민 혀를 드러낸 채 보는 이를 똑바로 쳐다보는 정면상으로 표현됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 고대 이집트어에서 ‘사자’ 혹은 ‘모피’를 가리키는 어근과 연결되며, 중왕국 초기에는 ‘싸우는 자’라는 뜻의 ‘아하(Aha)’라는 이름의 수호령 도상으로 상아 주술 지팡이에 새겨졌다. 누비아 남부 기원설과 이집트 토착 사자 정령 기원설이 함께 논의되며, 신왕국 이후 단독 신격으로 확고히 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '베스는 험상궂은 얼굴로 악귀·독사·전갈을 쫓아내고 북과 탬버린을 울려 출산 중인 산모와 갓난아기를 지킨다고 믿어졌다. 이 때문에 고대 이집트인들은 침대 머리판, 화장품 용기, 거울 손잡이, 부적에 베스의 얼굴을 새겼으며, 타웨레트와 함께 출산실 벽면을 지키는 단골 수호 존재로 등장한다. 프톨레마이오스 왕조 이후에는 지중해 전역으로 퍼져 이비사(Ibiza) 섬 지명의 유래가 되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 이집트 특유의 유쾌하면서도 기괴한 도상 덕분에 역사 다큐멘터리와 판타지 소설 《케인 연대기》, 드라마 《문나이트》, 여러 RPG 게임에서 가정 수호령이나 난쟁이 전사형 신령으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Louvre N437 Bes Statue from Saqqara',
+          url: 'https://commons.wikimedia.org/wiki/File:Bes_Serapeum_of_Saqqara_Louvre_N437.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Bes',
+          url: 'https://www.britannica.com/topic/Bes'
+        },
+        {
+          label: 'Wikipedia — Bes',
+          url: 'https://en.wikipedia.org/wiki/Bes'
+        }
+      ]
+    }
+  },
+  {
+    id: 'khepri',
+    no: 176,
+    nameKo: '케프리',
+    nameEn: 'KHEPRI',
+    nameOrig: 'Ḫprj / Khepri',
+    aliases: ['케페르', '케페라', 'Kheper', 'Khepera'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '키메라'],
+    summary: '인간의 몸통 위에 거대한 쇠똥구리 한 마리가 머리째 얹혀 있으며, 동틀 녘 태양을 굴려 올린다는 고대 이집트의 재생·여명 존재.',
+    culture: ['고대 이집트 신화·장례 문헌'],
+    origin: {
+      firstRecorded: '고왕국 시대 《피라미드 텍스트》(기원전 24세기경) 및 신왕국 네페르타리 무덤(QV66) 벽화',
+      culture: '고대 이집트 헬리오폴리스 태양·재생 신앙',
+      spread: '이집트 전역 및 지중해권 스카라베 부적 문화',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/khepri.webp',
+      epigraph: '여명 직전 석실 그림자는 어깨 위에 갑충의 등껍질을 얹고 있었다.',
+      paragraphs: [
+        '사막 지하 분묘 발굴팀이 여명 직전 회수한 작업용 액션캠 영상이 보고됐다. 먼지 낀 석실 통로 끝에 마른 인간 체형의 몸통이 비스듬히 서 있었는데, 목 위에는 사람의 머리 대신 광택이 죽은 검은 갑충의 몸통과 접힌 다리가 통째로 얹혀 미세하게 떨리고 있었고, 일출 시각과 동시에 통로 안쪽 온도가 급격히 치솟았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/khepri.webp',
+      caption: '왕비들의 계곡 네페르타리 무덤(QV66) 벽화의 케프리 — 인간 신체 위에 스카라베(쇠똥구리)가 머리째 결합된 도상, 토리노 이집트 박물관 아카이브 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '케프리(Khepri)는 고대 이집트 신화에서 아침에 떠오르는 태양과 창조·재생을 상징하는 존재다. 주로 거대한 쇠똥구리(스카라베) 자체로 묘사되거나, 네페르타리 무덤 벽화처럼 인간의 몸통 위에 쇠똥구리 한 마리가 머리 대신 통째로 얹힌 극도로 이질적인 해부학 도상으로 그려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 ‘케페르(ḫpr)’는 ‘존재하게 되다’, ‘변화하다’, ‘태어나다’라는 동사이자 쇠똥구리를 가리키는 명사이기도 했다. 고대 이집트인들은 쇠똥구리가 둥근 쇠똥을 굴리는 모습을 하늘을 가로지르는 태양에 비유했고, 쇠똥 속에서 유충이 저절로 태어나는 듯 보이는 생태를 죽음 뒤의 부활과 자생적 창조의 징표로 해석했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《피라미드 텍스트》와 《암두아트》 등에서 케프리는 밤사이 명계(두아트)를 통과한 태양이 동쪽 지평선으로 다시 솟아오르는 여명의 위상으로 등장한다. 장례 의식에서는 망자의 심장 자리에 심장 스카라베를 놓아 영혼이 다시 태어나기를 기원했으며, 단독 신전보다는 태양신 라의 아침 형상이나 호신 부적의 중심 도상으로 널리 쓰였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '곤충 자체가 머리를 대체한 파격적인 외형 덕분에 차이나 미에빌의 소설 《퍼디도 스트리트 스테이션》의 케프리 종족, 게임 《스마이트》·《어쌔신 크리드 오리진》, 《유희왕》 등 현대 SF·판타지 창작물에서 강렬한 이형(異形) 도상으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — QV66 Tomb of Nefertari Khepri (Museo Egizio)',
+          url: 'https://commons.wikimedia.org/wiki/File:Theban_region,_Valley_of_the_Queens,_QV_66,_Tomb_of_Nefertari,_1904-1935,_photo_73_of_227_-_Archivio_fotografico_Museo_Egizio,_Turin_C01697.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Khepri',
+          url: 'https://www.britannica.com/topic/Khepri'
+        },
+        {
+          label: 'Wikipedia — Khepri',
+          url: 'https://en.wikipedia.org/wiki/Khepri'
+        }
+      ]
+    }
+  },
+  {
+    id: 'rangda',
+    no: 177,
+    nameKo: '랑다',
+    nameEn: 'RANGDA',
+    nameOrig: 'Rangda',
+    aliases: ['칼론 아랑', 'Calon Arang'],
+    region: 'south-asia',
+    regionLabel: 'INDONESIA',
+    caseType: 'entity',
+    tags: ['인도', '악마', '괴담'],
+    summary: '길게 늘어진 혀와 휘어진 송곳니, 헝클어진 백발로 묘지와 숲에서 흑마술 악령 군단을 이끈다는 발리 힌두 신화의 마녀 여왕.',
+    culture: ['인도네시아 발리 힌두 신화·민속'],
+    origin: {
+      firstRecorded: '11세기 자바 아이를랑가 왕 시대 《칼론 아랑》 설화 및 발리 전통 바롱·랑다 가면극',
+      culture: '인도네시아 자바·발리 힌두 민속',
+      spread: '발리 전역의 사원 의례 및 인도네시아 민간 전승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'barong', type: 'influenced_by', confidence: 'confirmed', note: '발리 힌두 가면극의 르와 비네다 이원 균형에서 대립하는 쌍벽' }
+    ],
+    relatedIds: ['barong'],
+    ready: true,
+    red: {
+      image: 'media/red/rangda.webp',
+      epigraph: '묘지 담장 너머로 흰 머리카락과 길게 늘어진 혀가 흔들린 밤, 마을 우물이 모두 썩어 버렸다.',
+      paragraphs: [
+        '열대 우림 외곽 사원 묘지를 조사하던 민속학자의 핸드헬드 캠코더가 실종 현장 나무 뿌리 사이에서 회수됐다. 어두운 반얀나무 아래, 헝클어진 백발이 발목까지 늘어진 마른 노파가 턱 아래로 비정상적으로 긴 혀와 휘어진 어금니를 드러낸 채 허공에 손을 휘젓는 순간 영상이 심하게 흔들리며 끊겼고, 이튿날 인근 가축 떼가 원인 불명의 고열로 폐사했다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/rangda.webp',
+      caption: '발리 우붓 세티아 다르마 가면 박물관 소장 전통 랑다 가면 — 튀어나온 눈, 굽은 송곳니, 길게 늘어진 혀가 특징이다 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '랑다(Rangda)는 인도네시아 발리 힌두 신화에서 어둠과 흑마술, 역병을 주관하는 악령 여왕이자 악귀 군단 ‘레약(Leyak)’의 우두머리다. 튀어나온 붉은 눈, 입 밖으로 굽어 나온 거대한 송곳니, 가슴까지 길게 늘어진 혀와 바닥에 끌리는 백발, 긴 손톱을 지닌 노파의 형상으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 자바어·발리어에서 ‘랑다(Rangda)’는 본래 ‘과부’를 뜻한다. 11세기 동자바 카후리판 왕국의 아일랑가 왕 치세에 전해지는 《칼론 아랑(Calon Arang)》 설화에서, 딸의 혼사가 막히자 여신 두르가에게 흑마술을 빌어 나라에 역병을 퍼뜨린 과부 마녀의 이야기가 발리의 사원 의례와 결합하며 현재의 도상으로 확립됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '발리 전통 가면극에서 랑다는 선과 숲의 수호 영수인 바롱(Barong)과 끝없는 싸움을 벌인다. 흥미로운 점은 발리 힌두 세계관의 ‘르와 비네다(Rwa Bhineda, 이원적 균형)’ 원리에 따라 랑다가 완전히 소멸되는 악이 아니라 파괴와 재생의 한 축으로 존중받으며, 사원의 신성한 랑다 가면 자체에도 영력이 깃든다고 믿어 함부로 다루지 않는 금기가 따른다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '발리 전통 예술의 가장 강렬한 시각 아이콘으로서 《여신전생》·《페르소나》 시리즈의 물리 반사 악마, 《파이널 판타지》·《던전 앤 드래곤》 계열 작품과 동남아 공포 영화에서 흑마술과 저주를 상징하는 존재로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Rangda Mask, Setia Darma House, Ubud',
+          url: 'https://commons.wikimedia.org/wiki/File:078_Rangda,_Widow,_Setia_Darma_Mask_and_Puppet_House,_Ubud,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Rangda',
+          url: 'https://www.britannica.com/topic/Rangda'
+        },
+        {
+          label: 'Wikipedia — Rangda',
+          url: 'https://en.wikipedia.org/wiki/Rangda'
+        }
+      ]
+    }
+  },
+  {
+    id: 'lamassu',
+    no: 178,
+    nameKo: '라마수',
+    nameEn: 'LAMASSU',
+    nameOrig: 'Lamassu / Šēdu',
+    aliases: ['셰두', '알라드', 'Shedu', 'Alad'],
+    region: 'middle-east',
+    regionLabel: 'MESOPOTAMIA',
+    caseType: 'entity',
+    tags: ['중동', '키메라', '괴수'],
+    summary: '수염 난 인간의 머리에 거대한 황소나 사자의 몸통, 독수리의 날개를 결합한 채 성문과 궁궐을 수호한다는 고대 메소포타미아의 영수.',
+    culture: ['메소포타미아·수메르·아시리아 신화'],
+    origin: {
+      firstRecorded: '기원전 3000년경 수메르 ‘람마(Lamma)’ 기록 및 기원전 9~7세기 신아시리아 님루드·코르사바드 궁전 석조 부조',
+      culture: '고대 메소포타미아(수메르·아카드·아시리아) 수호 정령 신앙',
+      spread: '메소포타미아 전역 및 페르시아 페르세폴리스 궁전 조형',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'mushussu', type: 'influenced_by', confidence: 'confirmed', note: '고대 메소포타미아 왕궁·성문 수호 부조 도상을 대표하는 바빌로니아·아시리아 신수 계보' }
+    ],
+    relatedIds: ['mushussu'],
+    ready: true,
+    red: {
+      image: 'media/red/lamassu.webp',
+      epigraph: '무너진 성문 어둠 속에서 다섯 번째 발굽이 흙을 디디자 도굴꾼들의 발소리가 뚝 멈췄다.',
+      paragraphs: [
+        '고대 성채 유적 야간 도굴 단속에 투입된 경비대의 바디캠 영상이 압수됐다. 무너진 석문 틈새 먼지 안개 너머, 화물 트럭 높이만 한 검은 황소 몸통에 접힌 거대 날개와 턱수염이 엉킨 무표정한 인면이 어둠 속에 반쯤 잠겨 있었고, 정면과 측면 어느 각도에서도 다섯 개의 발굽이 바닥을 딛고 있는 기이한 형상이 2초간 찍힌 뒤 장비 전원이 꺼졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/lamassu.webp',
+      caption: '님루드 북서 궁전 왕좌의 방 출토 아시리아 라마수 석조 부조(기원전 9세기) — 대영박물관 소장 (CC BY 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라마수(Lamassu) 또는 셰두(Šēdu)는 고대 메소포타미아에서 왕궁과 도시의 성문을 지키는 거대한 수호 정령이다. 인간의 지혜를 상징하는 수염 난 머리, 힘과 풍요를 상징하는 황소 또는 사자의 몸통, 기동성과 천상성을 뜻하는 독수리의 날개를 한 몸에 결합한 대표적인 고대 근동 키메라 도상이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '수메르어 ‘람마(Lamma)’는 본래 개인이나 도시를 신들 앞에서 중재하는 여성 수호 정령을 뜻했으나, 아카드·신아시리아 시대에 이르러 남성 수호령 ‘셰두’와 결합하며 님루드·니네베·두르샤루킨(코르사바드) 궁전 입구에 세워진 4~5미터급 거대 날개 달린 인면우신(人面牛身) 조형으로 발전했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아시리아의 라마수 부조는 정면에서 보면 두 앞다리를 모아 서 있고, 측면에서 보면 네 다리로 성큼성큼 걷는 것처럼 보이도록 일부러 다섯 개의 다리를 조각한 독특한 착시 기법으로 유명하다. 악령과 적군의 침입을 막아 주며, 기원전 6세기 아케메네스 왕조 페르시아의 페르세폴리스 ‘만국의 문’에도 계승되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 근동 문명의 상징적 수호수로서 《던전 앤 드래곤》·《워해머 판타지》·《매직 더 개더링》 등 테이블탑 게임과 《페이트》 시리즈 등에서 성역의 파수꾼이나 신성·혼돈의 날개 달린 황소 괴수로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Lamassu from Nimrud, British Museum',
+          url: 'https://commons.wikimedia.org/wiki/File:Lamassu_from_the_Throne_Room,_North-West_Palace_at_Nimrud,_British_Museum.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Lamassu',
+          url: 'https://www.britannica.com/topic/lamassu'
+        },
+        {
+          label: 'Wikipedia — Lamassu',
+          url: 'https://en.wikipedia.org/wiki/Lamassu'
+        }
+      ]
+    }
+  },
+  {
+    id: 'cyclops',
+    no: 179,
+    nameKo: '키클롭스',
+    nameEn: 'CYCLOPS',
+    nameOrig: 'Κύκλωψ / Kyklōps',
+    aliases: ['사이클롭스', '폴리페모스', 'Polyphemus'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '괴수'],
+    summary: '이마 한가운데 거대한 외눈 하나만을 지닌 채 동굴에서 양 떼를 치며 표류한 선원들을 산 채로 잡아먹는다는 그리스 신화의 거인족.',
+    culture: ['고대 그리스·로마 신화'],
+    origin: {
+      firstRecorded: '호메로스 《오디세이아》 제9권 및 헤시오도스 《신통기》(기원전 8~7세기)',
+      culture: '고대 그리스 서사시 및 지중해 화산·동굴 민속',
+      spread: '그리스·로마 고전 문학 및 서구 판타지 전반',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/cyclops.webp',
+      epigraph: '동굴 바위가 굴러간 뒤, 이마 한가운데 거대한 외눈이 열렸다.',
+      paragraphs: [
+        '해안 석회암 동굴 탐사 중 연락이 두절된 동굴 다이버의 방수 액션캠이 해류에 밀려 회수됐다. 좁은 바위 틈 너머, 동굴 천장에 등이 닿을 만큼 거대한 인간의 상반신이 웅크려 양 뼈를 씹고 있었고, 양쪽 눈구멍이 비어 매끈하게 닫힌 얼굴 한가운데에서 거칠게 흉터 진 거대 외눈 하나가 손전등 빛을 받아 찌푸려지는 찰나 영상이 끊겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/cyclops.webp',
+      caption: '오딜롱 르동 〈키클롭스〉(약 1914년) — 바위 능선 너머로 거대한 외눈을 드러낸 키클롭스 도상, 크뢸러-뮐러 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '키클롭스(Κύκλωψ, 복수형 키클로페스)는 그리스 신화에 등장하는 거대한 외눈박이 거인 종족이다. 신들의 무기를 벼린 원초적 대장장이 거인들과, 호메로스 《오디세이아》에 나오는 야만적이고 식인 풍습을 지닌 목동 거인 폴리페모스 계통으로 크게 나뉜다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘키클롭스(Κύκλωψ)’는 ‘둥근(kyklos)’과 ‘눈(ōps)’의 합성어로 ‘둥근 눈을 가진 자’를 뜻한다. 현대 고생물학에서는 지중해 시칠리아·크레타·키프로스 등지의 동굴에서 발견된 멸종 난쟁이코끼리(Palaeoloxodon)의 두개골 가운데에 뚫린 거대한 비강(코 구멍)을 고대인들이 외눈 거인의 안와로 오인한 데서 신화가 싹텄다는 가설이 유력하게 제시된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤시오도스 《신통기》의 브론테스·스테로페스·아르게스 삼형제는 우라노스와 가이아의 자식으로, 제우스의 벼락과 포세이돈의 삼지창, 하데스의 투구를 벼려 주었다. 반면 《오디세이아》 제9권의 폴리페모스는 포세이돈의 아들로, 동굴에 갇힌 오디세우스의 부하들을 잡아먹다 스스로를 ‘아무도 아닌 자(우티스)’라 칭한 오디세우스에게 불타는 올리브 나무 말뚝으로 외눈을 찔려 실명한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '레이 해리하우젠의 《신밧드의 7번째 모험》(1958) 속 스톱모션 거인을 비롯해 《던전 앤 드래곤》, 《갓 오브 워》, 《드래곤즈 도그마》 등 수많은 영화와 게임에서 압도적인 완력과 외눈이라는 취약점을 동시에 지닌 고전적 거인 괴수로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikisource — Homer, Odyssey Book 9 (Cyclops)',
+          url: 'https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_IX'
+        },
+        {
+          label: 'Wikimedia Commons — Odilon Redon, The Cyclops (c. 1914)',
+          url: 'https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg'
+        },
+        {
+          label: 'Wikipedia — Cyclopes',
+          url: 'https://en.wikipedia.org/wiki/Cyclopes'
+        }
+      ]
+    }
+  },
+  {
+    id: 'lindworm',
+    no: 180,
+    nameKo: '린트부름',
+    nameEn: 'LINDWORM',
+    nameOrig: 'Lindorm / Lindwurm',
+    aliases: ['린드웜', '린도름', 'Lindorm', 'Lindwurm'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '유럽', '드래곤', '괴수'],
+    summary: '날개 없이 길게 늘어진 뱀 몸통에 튼튼한 앞다리 두 개만 달린 채 숲과 강가, 무덤터를 기어 다니는 북유럽·게르만 전승의 용.',
+    culture: ['스칸디나비아·노르드 민속', '게르만·알프스 전승'],
+    origin: {
+      firstRecorded: '11세기 스웨덴 룬석(람순드 암각 등) 및 중세 독일·북유럽 연대기·문장 도상(15세기 쉴트베르거 사본 등)',
+      culture: '스칸디나비아 및 중부 게르만 용 전승',
+      spread: '스웨덴·덴마크·노르웨이 및 독일·오스트리아(클라겐푸르트 등)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/lindworm.webp',
+      epigraph: '날개 없는 긴 비늘 몸통이 두 앞발로 눈밭을 긁고 지나간 자리마다 가축 떼가 통째로 사라졌다.',
+      paragraphs: [
+        '북부 침엽수림 임도를 달리던 목재 운반 트럭의 야간 블랙박스에 기이한 물체가 찍혔다. 2차선 비포장도로를 가로질러 미끄러지는 전봇대 길이의 칙칙한 녹갈색 뱀 몸통에는 날개가 전혀 없었고, 목 아래 굵게 튀어나온 두 개의 발톱 달린 앞다리만으로 젖은 자갈밭을 파헤치며 어두운 숲속으로 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/lindworm.webp',
+      caption: '요하네스 쉴트베르거 여행기 필사본(약 1477년)에 그려진 린트부름과 유니콘 — 날개 없이 길게 뻗은 뱀형 용의 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '린트부름(Lindworm, 스칸디나비아어 Lindorm)은 북유럽과 게르만 권역에 널리 전해지는 날개 없는 용(또는 거대 뱀형 괴수)이다. 서유럽의 네 다리·날개 달린 드래곤과 달리, 기다란 뱀의 몸통에 굵은 앞다리 두 개만 달려 있거나 아예 다리가 없는 모습으로 묘사되는 것이 특징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘린드오름르(linnormr)’와 고대 고지독일어 ‘린트부름(lintwurm)’은 ‘구불구불한 뱀(lind)’과 ‘벌레·뱀(ormr/wurm)’이 결합된 말로, 중세에는 피나무(Linde) 숲에 숨어 사는 용으로 민간 어원화되기도 했다. 11세기 스웨덴의 룬석 조각에서부터 15세기 독일 사본과 오스트리아 클라겐푸르트의 도시 문장·분수 조형에 이르기까지 뚜렷한 시각 계보를 남겼다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '스칸디나비아 민담에서 린트부름은 꼬리를 입에 물고 바퀴처럼 굴러 추적한다는 기괴한 습성으로 공포의 대상이 되었으며, 19세기 스웨덴 남부 스몰란드 지방에서는 실제 목격담과 현상금이 걸릴 정도로 민속적 실재감이 강했다. 덴마크 민담 〈린트부름 왕자〉에서는 뱀 허물을 벗지 못한 저주받은 왕자를 신부가 일곱 겹의 옷을 벗기며 구원하는 서사로도 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '서양 판타지 문학과 RPG에서 와이번·드레이크와 구별되는 ‘날개 없는 이족(二足) 장사형 용’ 분류로 정착했다. 《던전 앤 드래곤》·《패스파인더》·《배틀 브라더스》·《엘든 링》 등 다양한 게임에서 숲과 습지를 누비는 원시적 용족으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Schiltberger Manuscript (c. 1477), Lindwurm',
+          url: 'https://commons.wikimedia.org/wiki/File:Schiltberger_Lindwurm_vnd_einhiren.jpg'
+        },
+        {
+          label: 'Wikipedia — Lindworm',
+          url: 'https://en.wikipedia.org/wiki/Lindworm'
+        },
+        {
+          label: '위키백과 — 린트부름',
+          url: 'https://ko.wikipedia.org/wiki/%EB%A6%B0%ED%8A%B8%EB%B6%80%EB%A6%84'
+        }
+      ]
+    }
+  },
+  {
+    id: 'vampire',
+    no: 181,
+    nameKo: '뱀파이어',
+    nameEn: 'VAMPIRE',
+    nameOrig: 'Вампир / Strigoi',
+    aliases: ['흡혈귀', '스트리고이', '우피르', 'Strigoi', 'Upir'],
+    region: 'europe',
+    regionLabel: 'EASTERN EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '언데드', '변신', '괴담'],
+    summary: '무덤 속에서 썩지 않고 부풀어 오른 채 밤마다 걸어 나와 산 자와 가축의 피를 빨아들이는 동유럽·발칸 민속의 흡혈 시귀.',
+    culture: ['슬라브·발칸·동유럽 민속', '서구 고딕 문학'],
+    origin: {
+      firstRecorded: '11세기 고대 러시아 ‘우피르(Upir)’ 기록 및 1725~1732년 세르비아 페타르 블라고예비치·아르놀트 파올레 오스트리아 군의관 공식 보고서',
+      culture: '동유럽 슬라브·발칸(세르비아·루마니아·불가리아) 장례 민속',
+      spread: '18세기 서유럽 계몽기 논쟁 및 전 세계 대중문화',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/vampire.webp',
+      epigraph: '봉분이 파헤쳐진 무덤에서 걸어 나온 시신은 썩기는커녕 입가에 붉은 핏기만 더 짙어져 있었다.',
+      paragraphs: [
+        '산간 마을 공동묘지 훼손 신고를 받고 출동한 야간 순찰대의 바디캠 영상이 봉인됐다. 파헤쳐진 흙무덤 옆, 흙 묻은 수의를 걸친 채 비정상적으로 부풀어 오른 검붉은 얼굴의 남자가 목덜미가 찢어진 염소 사체 위로 고개를 숙이고 있었고, 손전등이 비추자 굳은 관절을 꺾으며 어두운 묘비 뒤로 황급히 물러났다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/vampire.webp',
+      caption: '르네 드 모렌 〈뱀파이어의 처형〉(1851) — 무덤에서 꺼낸 흡혈 시귀의 가슴에 말뚝을 박는 동유럽 민속 의식을 묘사한 판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '뱀파이어(Vampire)는 죽은 자가 무덤에서 되살아나 밤중에 산 사람이나 가축의 피와 생기를 빨아먹는다고 믿어진 동유럽·발칸 민속의 불사(언데드) 존재다. 19세기 고딕 문학이 빚어낸 창백한 귀족 이미지와 달리, 원전 민속의 흡혈 시귀는 피를 머금어 얼굴이 검붉고 배가 부푼 채 흙 묻은 수의를 입은 투박한 시신에 가까웠다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '어원은 슬라브어 ‘우피르(upyr)’와 발칸·세르비아어 ‘밤피르(vampir)’에서 유래했으며, 루마니아에서는 ‘스트리고이(strigoi)’, 그리스에서는 ‘브리콜라카스(vrykolakas)’로 불렸다. 1725년 세르비아의 페타르 블라고예비치와 1732년 아르놀트 파올레 사건에서 오스트리아 제국 군의관들이 직접 무덤을 파헤쳐 작성한 공식 검시 보고서가 서유럽에 번역되며 ‘뱀파이어’라는 단어가 전 유럽으로 확산됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '발칸 민속에서는 매장 의식이 어긋나거나 고양이가 시신을 뛰어넘는 경우, 혹은 생전에 마술을 부리거나 비명횡사한 이가 시귀로 되살아난다고 여겼다. 이를 막기 위해 관 속에 마늘·겨자씨·철못을 넣거나, 부패하지 않고 입가에 피가 고인 시신을 발견하면 산사나무·물푸레나무 말뚝으로 심장을 꿰뚫고 목을 베어 화장하는 제령 의식을 치렀다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '존 폴리도리의 《뱀파이어》(1819), 셰리든 르 파뉴의 《카르밀라》(1872), 브램 스토커의 《드라큘라》(1897)를 거치며 매혹적이고 귀족적인 밤의 지배자 원형이 확립됐다. 이후 영화 《노스페라투》, 《뱀파이어와의 인터뷰》, 게임 《캐슬바니아》 등 전 세계 호러·판타지 문화의 핵심 축이 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Execution of the Vampire by René de Moraine (1851)',
+          url: 'https://commons.wikimedia.org/wiki/File:Execution_of_the_Vampire_by_Ren%C3%A9_de_Moraine.png'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Vampire',
+          url: 'https://www.britannica.com/topic/vampire'
+        },
+        {
+          label: 'Wikipedia — Vampire',
+          url: 'https://en.wikipedia.org/wiki/Vampire'
+        }
+      ]
+    }
+  },
+  {
+    id: 'oni',
+    no: 182,
+    nameKo: '오니',
+    nameEn: 'ONI',
+    nameOrig: '鬼',
+    aliases: ['슈텐도지', '적귀', '청귀', 'Shuten-dōji'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '악마', '거인', '괴담'],
+    summary: '이마에 굵은 뿔과 날카로운 송곳니를 지니고 쇠몽둥이를 휘두르며 산악과 지옥에서 인간을 탐식한다는 일본의 대표 악귀.',
+    culture: ['일본 민속·불교 지옥도·에마키 전승'],
+    origin: {
+      firstRecorded: '헤이안 시대 《일본영이기》(9세기) 및 《곤자쿠모노가타리슈》(12세기) · 《오에야마 에마키》',
+      culture: '일본 고대 음양도·불교 나찰/옥졸 관념과 산악 악령 신앙의 결합',
+      spread: '일본 전역의 절분(세쓰분) 의례 및 민담',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/oni.webp',
+      epigraph: '산속 폐사찰 처마 아래 붉은 어깨가 일어서자 쇠붙이 끌리는 소리가 골짜기를 울렸다.',
+      paragraphs: [
+        '폭우로 산사태가 난 산간 폐사찰을 수색하던 구조대원의 바디캠에 기괴한 정지 컷이 남았다. 무너진 목조 대문 안쪽 어둠 속에 문틀을 압도하는 검붉은 근육질 거구가 굽은 뿔과 튀어나온 송곳니를 드러낸 채 녹슨 철봉을 끌며 측면으로 지나갔고, 현장에선 볶은 콩이 흩뿌려진 부적 주머니만 발견됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/oni.webp',
+      caption: '에도 시대 판화 〈콩을 맞는 오니〉 — 절분(세쓰분) 의례에서 볶은 콩을 피해 달아나는 뿔 달린 악귀 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '오니(鬼)는 일본 민속과 문학, 불교 설화에서 가장 널리 알려진 악귀이자 요괴다. 주로 붉거나 푸른 피부에 험상궂은 얼굴, 이마에 돋은 한두 개의 뿔, 호랑이 가죽 훈도시와 철제 몽둥이(가나보)를 든 거구의 형상으로 그려진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '일본어 ‘오니’는 본래 ‘숨어 보이지 않는 존재’를 뜻하는 고어 ‘오누(隠)’에서 비롯했다는 설이 유력하다. 헤이안 시대 초기에는 정체를 알 수 없는 역병이나 원령을 가리켰으나, 불교의 지옥 옥졸(나찰)과 음양도의 귀문(북동쪽, 축·인 방위 — 소의 뿔과 호랑이 가죽) 관념이 결합하면서 현재의 시각적 도상이 완성됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오에야마의 두목 슈텐도지와 라쇼몬의 이바라키도지 설화처럼 산성에 거처를 두고 사람을 납치해 잡아먹는 포악한 괴물로 전승되며, 입춘 전날인 절분(세쓰분)에는 “귀신은 밖으로, 복은 안으로”를 외치며 볶은 콩을 뿌려 쫓아내는 풍습이 오늘날까지 이어진다. 반면 아키타현의 나마하게처럼 액운을 쫓고 마을을 수호하는 방문신 성격의 변주도 존재한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《모모타로》 같은 전래동화부터 만화 《귀멸의 칼날》·《이누야샤》·《우루세이 야츠라》, 게임 《인왕》·《데드 바이 데이라이트》에 이르기까지 일본 대중문화 전반에서 가장 빈번히 변주되는 악귀 원형이다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Oni pelted by beans (Edo print)',
+          url: 'https://commons.wikimedia.org/wiki/File:Oni_pelted_by_beans.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Oni',
+          url: 'https://www.britannica.com/topic/oni'
+        },
+        {
+          label: 'Wikipedia — Oni',
+          url: 'https://en.wikipedia.org/wiki/Oni'
+        }
+      ]
+    }
+  },
+  {
+    id: 'qilin',
+    no: 183,
+    nameKo: '기린',
+    nameEn: 'QILIN',
+    nameOrig: '麒麟',
+    aliases: ['키린', '인수', 'Kirin', 'Kylin'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['중국', '한국', '일본', '괴수'],
+    summary: '사슴의 몸과 소의 꼬리, 비늘 덮인 가죽과 살로 감싼 외뿔을 지니고 성인이 나타날 때만 모습을 드러낸다는 동아시아의 영수.',
+    culture: ['중국 고대 유가·서수 전승', '한국·일본 동아시아 전승'],
+    origin: {
+      firstRecorded: '《시경》 〈인지지〉 · 《춘추좌씨전》(애공 14년) 및 《설문해자》(후한)',
+      culture: '중국 선진(先秦) 시대 사령(四靈) 신앙',
+      spread: '중국·한국·일본·베트남 등 동아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/qilin.webp',
+      epigraph: '풀잎 하나 밟지 않고 안개 숲을 건넌 비늘 사슴이 사라진 자리에 마른 이끼만 되살아났다.',
+      paragraphs: [
+        '고산 보호구역의 무인 야간 트레일캠 메모리가 정기 점검 중 회수됐다. 짙은 안개가 깔린 임도 끝자락에서 사슴보다 훨씬 크고 등줄기에 두꺼운 비늘이 겹친 사족 개체가 이마 한가운데 뭉툭한 외뿔을 드러낸 채 풀잎을 피해 조심스레 발굽을 옮기고 있었으며, 이튿날 그 발자국 주변의 고사목 가지마다 풋눈이 돋아나 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/qilin.webp',
+      caption: '18~19세기 청대 화첩 〈공자가 사냥터에서 기린을 알아보다〉 — 비늘과 뿔을 지닌 동아시아 고전 기린 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '기린(麒麟)은 용·봉황·거북과 함께 동아시아 ‘사령(四靈)’으로 꼽히는 상서로운 상상 동물이다. 수컷을 기(麒), 암컷을 린(麟)이라 하며, 사슴의 몸체에 소의 꼬리, 말의 발굽, 용과 닮은 머리와 이마의 외뿔, 온몸을 덮은 비늘을 지닌 모습으로 전승된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《시경》과 《춘추》, 후한 허신의 《설문해자》에서 ‘인수(仁獸, 어진 짐승)’로 정의됐으며, 뿔 끝에 부드러운 살이 덮여 있어 다른 생물을 찌르지 않는다고 기록됐다. 15세기 명나라 정화의 원정대가 동아프리카에서 실제 기린(Giraffe)을 데려오자 이를 전설의 기린으로 여겼고, 이 때문에 한국어·일본어에서는 지금도 그 동물을 기린이라 부른다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '살아 있는 풀을 밟지 않고 산 벌레를 먹지 않을 만큼 살생을 피하며, 오직 덕이 높은 성군이나 성인이 세상에 나타날 때만 모습을 드러낸다고 믿어졌다. 공자가 태어날 때 기린이 옥서를 물고 나타났고, 노나라 사냥터에서 다친 기린이 잡히자 공자가 자신의 도가 다했음을 탄식하며 《춘추》 집필을 멈췄다는 ‘획린절필(獲麟絕筆)’ 고사가 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '동아시아 건축 조각과 문장 도상으로 널리 쓰이며, 게임 《몬스터 헌터》의 고룡 키린, 《포켓몬스터》, 《십이국기》 등 현대 판타지에서는 번개나 신성력을 다루는 고고한 영수로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Confucius identifying a qilin (18th–19th c.)',
+          url: 'https://commons.wikimedia.org/wiki/File:Confucius_identifying_a_qilin_during_a_hunt_(18th-19th_century)_-_%27Anedoctes_from_the_life_of_Confucius%27,_after_Qiu_Ying_(1494-1554)_and_Wen_Zhengming_(1470-1559).jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Qilin',
+          url: 'https://www.britannica.com/topic/qilin'
+        },
+        {
+          label: 'Wikipedia — Qilin',
+          url: 'https://en.wikipedia.org/wiki/Qilin'
+        }
+      ]
+    }
+  },
+  {
+    id: 'nehebkau',
+    no: 184,
+    nameKo: '네헤브카우',
+    nameEn: 'NEHEBKAU',
+    nameOrig: 'Nḥb-kꜣw / Nehebkau',
+    aliases: ['네헤브카', 'Nehebu-Kau'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '키메라', '드래곤'],
+    summary: '두 개의 뱀 머리와 비늘 진 몸통에 인간의 팔다리가 돋아난 채 명계의 입구를 지키며 영혼과 육체를 잇는다는 고대 이집트의 뱀 정령.',
+    culture: ['고대 이집트 장례·명계 신화'],
+    origin: {
+      firstRecorded: '고왕국 《피라미드 텍스트》(기원전 24세기경) 및 신왕국 《사자의 서》 제87장 파피루스',
+      culture: '고대 이집트 원초 뱀 신앙 및 명계 수호 전승',
+      spread: '이집트 전역의 장례 파피루스 및 파이앙스 부적',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nehebkau.webp',
+      epigraph: '어둠 속 석관을 감고 있던 두 머리 뱀이 사람의 손가락으로 봉인을 짚고 일어서 있었다.',
+      paragraphs: [
+        '고대 지하 묘실 보존 점검 중 수거된 엔지니어의 구형 디지털카메라에 섬뜩한 컷이 남아 있었다. 무너진 석관 옆 어둠 속에서 굵은 비늘 뱀의 몸통이 허리를 세우고 있었는데, 몸통 양옆으로 마른 인간의 팔과 다리가 기형적으로 뻗어 나와 석벽을 짚고 있었고, 두 갈래로 나뉜 목 끝의 뱀 머리가 플래시 빛을 향해 천천히 고개를 틀었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/nehebkau.webp',
+      caption: '이집트 제19왕조 《사자의 서》 제87장 파피루스 삽화 — 인간의 팔다리를 지닌 뱀 정령 네헤브카우 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '네헤브카우(Nehebkau)는 고대 이집트 신화에서 죽은 자의 영혼(바)과 생명력(카)을 결합시키고 명계(두아트)의 입구를 지키는 원초적 뱀 신령이다. 때로는 평범한 거대 뱀으로, 때로는 꼬리 끝에도 머리가 달린 쌍두 뱀이나 뱀 몸통에 인간의 팔다리가 돋아난 극도로 기이한 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘네헤브카우(Nḥb-kꜣw)’는 ‘카(영혼·생명력)를 엮어 주는 자’라는 뜻을 지닌다. 초기 《피라미드 텍스트》에서는 통제하기 어려운 위험한 독사 정령으로 경계받았으나, 아툼(Atum)에게 제압된 뒤부터는 태양신 라의 밤 배를 호위하고 파라오와 망자에게 생명력을 공급하는 강력한 수호 존재로 자리매김했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《사자의 서》 제87장에는 망자가 네헤브카우의 형상으로 변신해 영원한 재생을 얻는 주문이 실려 있으며, 이집트인들은 뱀과 전갈의 독을 막아 주는 파이앙스 부적으로 네헤브카우가 손에 제물 그릇을 든 작은 입상을 지니고 다녔다. 해마다 나일강 범람이 끝나고 파종기가 시작되는 날에는 그의 이름을 딴 축제가 열렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인간의 팔다리가 달린 뱀이라는 독특한 해부학적 도상 덕분에 고대 이집트 신화 연구서와 보드게임, 《유희왕》·《여신전생》 계열 크리처 디자인에서 이질적인 파충류 신령 모티프로 참고된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Nehebkau, Spell 87, Book of the Dead',
+          url: 'https://commons.wikimedia.org/wiki/File:Nehebkau_-_Spell-87_-Book_of_the_Dead.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Nehebkau',
+          url: 'https://www.britannica.com/topic/Nehebkau'
+        },
+        {
+          label: 'Wikipedia — Nehebkau',
+          url: 'https://en.wikipedia.org/wiki/Nehebkau'
+        }
+      ]
+    }
+  },
+  {
+    id: 'gandaberunda',
+    no: 185,
+    nameKo: '간다베룬다',
+    nameEn: 'GANDABERUNDA',
+    nameOrig: 'गण्डभेरुण्ड / Gaṇḍabheruṇḍa',
+    aliases: ['베룬다', '쌍두수리', 'Berunda', 'Bherunda'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴조', '괴수'],
+    summary: '두 개의 맹금 머리와 압도적인 날개로 코끼리와 사자를 양 발톱에 하나씩 낚아채 날아오른다는 인도 신화의 거대 쌍두 괴조.',
+    culture: ['남인도 힌두 신화·사원 조각 전승'],
+    origin: {
+      firstRecorded: '중세 힌두 푸라나 문헌 및 11~16세기 남인도 호이살라·비자야나가라·켈라디 사원 석조 부조',
+      culture: '인도 비슈누파·남인도(카르나타카) 왕권 상징 신화',
+      spread: '인도 남부 전역(마이소르 왕국 및 카르나타카주 공식 문장)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'sharabha', type: 'influenced_by', confidence: 'confirmed', note: '힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽' }
+    ],
+    relatedIds: ['sharabha'],
+    ready: true,
+    red: {
+      image: 'media/red/gandaberunda.webp',
+      epigraph: '두 부리가 구름을 가른 순간, 강가의 거수마저 공중으로 들려 올라갔다.',
+      paragraphs: [
+        '몬순 폭우 직전 산악 협곡을 정찰하던 산림청 소형 드론이 강풍에 추락하며 마지막 프레임을 전송했다. 낮게 깔린 비구름 틈새로 송전탑 폭을 넘는 시커먼 깃털 날개가 스쳐 지나갔는데, 굵은 목이 둘로 갈라져 각각 구부러진 맹금 머리를 단 거대 조류가 두 발톱에 커다란 가축 사체를 쥔 채 절벽 너머로 사라지는 찰나였다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/gandaberunda.webp',
+      caption: '인도 카르나타카주 켈라디 라메슈와라 사원 천장의 간다베룬다 석조 부조 — 양 발톱과 부리에 코끼리·사자를 움켜쥔 쌍두 괴조 도상 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '간다베룬다(Gaṇḍabheruṇḍa)는 인도 힌두 신화에 등장하는 두 개의 머리를 지닌 초대형 맹금 괴수다. 엄청난 완력과 마력을 지녀 양쪽 발톱에 거대한 코끼리나 사자를 한 마리씩 움켜쥔 채 하늘로 솟구치는 압도적인 도상으로 유명하다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘간다(gaṇḍa, 강력한·거대한)’와 ‘베룬다(bheruṇḍa, 무시무시한 맹금)’가 합쳐진 이름이다. 비슈누파와 시바파 사이의 신화적 우위 경쟁 속에서, 시바의 분신인 여덟 다리 괴수 샤라바(Sharabha)를 제압하기 위해 비슈누(나라심하)가 현현한 궁극의 쌍두 맹금 형상으로 체계화됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에서 간다베룬다는 샤라바와 18일간 격전을 벌인 끝에 승리했다고 전해지며, 무적의 힘과 왕권을 상징하는 도상으로 찰루키아·호이살라·비자야나가라 제국과 마이소르 왕국의 금화·사원 천장 부조·군기에 널리 새겨졌다. 오늘날에도 인도 카르나타카주의 공식 주 문장으로 사용되고 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도 남부의 전통 건축과 문장학에서 살아 있는 상징으로 이어지며, 현대 판타지 게임과 《여신전생》 계열 신화 도감, 인도 서사 판타지 소설에서 최상위 거대 괴조로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Gandaberunda Relief, Rameshwara Temple, Keladi',
+          url: 'https://commons.wikimedia.org/wiki/File:Relief_of_Gandaberunda_bird_(two_headed)_in_the_Rameshwara_temple_at_Keladi.jpg'
+        },
+        {
+          label: 'Wikipedia — Gandaberunda',
+          url: 'https://en.wikipedia.org/wiki/Gandaberunda'
+        }
+      ]
+    }
+  },
+  {
+    id: 'mushussu',
+    no: 186,
+    nameKo: '무슈후슈',
+    nameEn: 'MUSHUSSU',
+    nameOrig: 'Mušḫuššu',
+    aliases: ['시루슈', '무쉬후쉬', '바빌론의 용', 'Sirrush'],
+    region: 'middle-east',
+    regionLabel: 'MESOPOTAMIA',
+    caseType: 'entity',
+    tags: ['중동', '드래곤', '키메라', '괴수'],
+    summary: '뿔 달린 뱀의 머리와 비늘 몸통, 사자의 앞발, 독수리의 뒷발, 전갈의 침을 단 꼬리를 지닌 고대 바빌로니아의 신성 용수.',
+    culture: ['고대 바빌로니아·메소포타미아 신화'],
+    origin: {
+      firstRecorded: '기원전 22세기 수메르·에쉬눈나 기록 및 기원전 575년경 바빌론 이슈타르의 문 유약 벽돌 부조',
+      culture: '고대 메소포타미아 마르두크 신앙 및 바빌론 성문 도상',
+      spread: '메소포타미아 전역 및 구약 외경 〈벨과 용〉 전승',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'lamassu', type: 'influenced_by', confidence: 'confirmed', note: '고대 메소포타미아 왕궁·성문 수호 부조 도상을 대표하는 바빌로니아·아시리아 신수 계보' }
+    ],
+    relatedIds: ['lamassu'],
+    ready: true,
+    red: {
+      image: 'media/red/mushussu.webp',
+      epigraph: '푸른 벽돌 폐허를 밟고 지나간 발자국은 앞발이 사자였고 뒷발은 날카로운 맹금의 발톱이었다.',
+      paragraphs: [
+        '건조 지대 고대 성벽 유적 외곽의 도로를 주행하던 현장 조사 차량의 야간 블랙박스에 괴이한 사족 동물이 잡혔다. 전조등 끝자락 먼지 속에서 긴 뱀 목과 뿔 달린 파충류 머리를 쳐든 개체가 도로를 가로질렀는데, 모래밭에 찍힌 발자국은 앞쪽이 둥근 맹수 발바닥이었고 뒤쪽은 갈고리 같은 세 발가락 맹금 자국으로 엇갈려 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/mushussu.webp',
+      caption: '기원전 575년경 바빌론 이슈타르의 문 유약 벽돌 부조의 무슈후슈 — 뱀 머리·사자 앞발·독수리 뒷발을 갖춘 바빌론 용 도상, 페르가몬 박물관 소장 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '무슈후슈(Mušḫuššu)는 고대 바빌론의 수호신 마르두크를 섬기는 신성한 용형 키메라 괴수다. 가늘고 긴 목 위에 뿔과 갈라진 혀를 지닌 뱀의 머리가 달렸고, 온몸은 비늘로 덮여 있으며 앞다리는 사자, 뒷다리는 독수리 발톱, 꼬리 끝은 전갈의 독침으로 이루어진 정교한 합성 생물이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '수메르어 ‘무슈후슈(muš-ḫuš)’는 ‘붉은 뱀’ 또는 ‘사납고 광채 나는 뱀’을 뜻한다. 초기에는 에쉬눈나의 신 티슈파크와 닌아주·닌기슈지다의 상징 짐승이었으나, 바빌론이 메소포타미아의 패권을 장악하면서 최고신 마르두크와 그의 아들 나부의 성수로 흡수됐다. 과거 고고학계에서는 쐐기문자 오독으로 ‘시루슈(Sirrush)’라고도 불렀다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '기원전 6세기 네부카드네자르 2세가 세운 바빌론 이슈타르의 문에 황소(아다드의 상징)와 번갈아 수십 마리가 유약 벽돌 부조로 장식되었다. 19세기 말 페르가몬 박물관 발굴단장 로베르트 콜데바이가 부조의 해부학적 일관성에 주목하면서, 20세기 초 미확인동물학계에서는 실존 미확인 파충류로 추측되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 메소포타미아 문명을 대표하는 용 도상으로서 《여신전생》·《페이트》·《문명》·《파이널 판타지》 등 다양한 게임과 역사 창작물에서 바빌론의 수호 용으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Mušḫuššu, Ishtar Gate (Pergamon Museum)',
+          url: 'https://commons.wikimedia.org/wiki/File:Mushussu-Ishtar-Gate.png'
+        },
+        {
+          label: 'Wikipedia — Mušḫuššu',
+          url: 'https://en.wikipedia.org/wiki/Mu%C5%A1%E1%B8%ABu%C5%A1%C5%A1u'
+        }
+      ]
+    }
+  },
+  {
+    id: 'centaur',
+    no: 187,
+    nameKo: '켄타우로스',
+    nameEn: 'CENTAUR',
+    nameOrig: 'Κένταυρος / Kentauros',
+    aliases: ['센타우르', '센타우로스', '케이론', 'Chiron'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '키메라', '괴수'],
+    summary: '허리 위는 거친 인간의 상반신, 허리 아래는 야생마의 네 다리와 몸통이 결합되어 산악과 숲을 질주한다는 그리스 신화의 반인반마.',
+    culture: ['고대 그리스·로마 신화'],
+    origin: {
+      firstRecorded: '호메로스 《일리아스》·《오디세이아》(기원전 8세기) 및 기원전 5세기 파르테논 신전 남쪽 메토프 조각',
+      culture: '고대 그리스 테살리아 산악 민속 및 고전 서사시',
+      spread: '그리스·로마 전역 및 서구 천문학(궁수자리)·판타지 문화',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/centaur.webp',
+      epigraph: '절벽 안개 너머로 솟은 것은 기수가 아니라 말과 이어진 인간의 등이었다.',
+      paragraphs: [
+        '산악 지대 야간 밀렵 감시용 무인 트레일캠에 2초짜리 흑백 적외선 영상이 남았다. 젖은 소나무 숲길을 가로질러 달리는 대형 말의 몸통 앞부분에 말의 목 대신 털이 덥수룩한 인간의 상반신과 양팔이 비정상적으로 이어져 있었고, 술 취한 듯 거친 콧김을 내뿜으며 어둠 속 바위 능선 너머로 급격히 튕겨 나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/centaur.webp',
+      caption: '아테네 파르테논 신전 남쪽 메토프 대리석 부조(기원전 5세기) — 라피타이족 전사와 격투하는 켄타우로스 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '켄타우로스(Κένταυρος)는 그리스 신화에서 허리 위는 인간 남성, 허리 아래는 말의 몸통과 네 다리를 지닌 반인반마(半人半馬) 종족이다. 현명한 스승 케이론과 폴로스를 제외한 대다수는 테살리아 펠리온산 일대에 살며 술에 취하면 통제를 잃는 난폭하고 야만적인 존재로 그려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '어원은 ‘황소를 찌르는 자(몰이꾼)’ 또는 ‘공기를 가르는 자’ 등 여러 설이 전한다. 고대 그리스인들이 말 타는 문화에 익숙하지 않았던 청동기~초기 철기 시대에, 북방 테살리아나 스텝 지역에서 말을 타고 질주하는 기마 민족을 처음 목격하고 사람과 말이 한 몸인 존재로 신화화했다는 해석이 널리 알려져 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '가장 유명한 일화는 라피타이족 왕 페이리토오스의 결혼식에 초대받은 켄타우로스들이 포도주에 취해 신부와 여인들을 납치하려다 벌어진 ‘켄타우로마키아(켄타우로스 전쟁)’다. 아테네 파르테논 신전 메토프에 새겨질 만큼 그리스인들에게는 문명과 야만의 충돌을 상징하는 핵심 신화였다. 한편 헤라클레스의 아내 데이아네이라를 속여 독 묻은 피로 헤라클레스를 죽음에 이르게 한 네소스 역시 악명 높은 켄타우로스다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '밤하늘의 궁수자리·센타우루스자리 유래가 되었으며, 《나니아 연대기》·《해리 포터》·《던전 앤 드래곤》·《워크래프트》 등 현대 판타지에서는 숲의 현자이자 용맹한 궁수 부족으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Parthenon South Metope, Centaur and Lapith',
+          url: 'https://commons.wikimedia.org/wiki/File:Marble_metope_of_a_Centaur_and_a_Lapith.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Centaur',
+          url: 'https://www.britannica.com/topic/Centaur-Greek-mythology'
+        },
+        {
+          label: 'Wikipedia — Centaur',
+          url: 'https://en.wikipedia.org/wiki/Centaur'
+        }
+      ]
+    }
+  },
+  {
+    id: 'nacken',
+    no: 188,
+    nameKo: '네켄',
+    nameEn: 'NACKEN',
+    nameOrig: 'Näcken / Nøkken',
+    aliases: ['뇌켄', '포세그림', '스트룀카를', 'Nøkken', 'Fossegrim', 'Neck'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '요정', '수생', '변신'],
+    summary: '안개 낀 호수와 폭포 바위 위에서 홀리는 바이올린 선율을 연주해 사람과 아이들을 깊은 물속으로 끌어들인다는 스칸디나비아의 수중 정령.',
+    culture: ['스칸디나비아·노르웨이·스웨덴 민속'],
+    origin: {
+      firstRecorded: '중세 게르만·노르드어 ‘니크르(nykr)’ 기록 및 19세기 스칸디나비아 민속 채록·테오도르 키텔센 회화(1887~1892)',
+      culture: '스칸디나비아·게르만 담수(호수·폭포·강) 수령 신앙',
+      spread: '노르웨이·스웨덴·덴마크·아이슬란드 및 독일(닉스)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nacken.webp',
+      epigraph: '폭포 물보라 속에서 현악기 소리가 들려온 밤, 호숫가에 벗어 둔 장화만 나란히 남아 있었다.',
+      paragraphs: [
+        '북부 삼림 호수에서 실종된 낚시객의 구형 캠코더가 물가 이끼 바위에서 발견됐다. 해 질 녘 안개가 낮게 깔린 검은 수면 위로 젖은 수초와 진흙을 머리에 뒤집어쓴 창백한 나체의 남자가 가슴까지 잠긴 채 물바위에 기대어 있었고, 화면이 물속으로 급격히 기울기 직전 젖은 손가락으로 나무 현악기를 쥔 윤곽이 흐릿하게 스쳤다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/nacken.webp',
+      caption: '테오도르 키텔센 〈뇌켄(물의 정령)〉(1887~1892) — 수련 잎과 검은 호수 수면 위로 두 눈만 내민 스칸디나비아 수령 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '네켄(스웨덴어 Näcken, 노르웨이어 Nøkken)은 스칸디나비아 전역의 호수·강·폭포에 깃든다고 전해지는 남성형 수중 정령이다. 때로는 물바위에 앉아 바이올린을 연주하는 나체의 청년으로, 때로는 수련 잎과 수초 사이로 퀭한 두 눈만 내민 흉측한 물괴물이나 백마(배크헤스트)로 변신해 행인을 익사시킨다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘니크르(nykr, 물의 괴물)’에서 유래했으며, 독일의 ‘닉스(Nix)’, 영국의 ‘니커(Knucker)’와 어원을 공유한다. 노르웨이에서는 폭포 아래 살며 제물을 바치는 음악가에게 신들린 피들 연주법을 가르쳐 준다는 ‘포세그림(Fossegrim)’ 전승과 깊이 맞물려 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민담에서 네켄의 바이올린 소리를 들은 사람은 황홀경에 빠져 저도 모르게 강물이나 폭포 속으로 걸어 들어가 익사한다. 이를 막기 위해서는 주머니에 강철 조각(칼이나 바늘)을 지니거나 네켄의 이름을 소리 내어 부르면 주술이 풀린다고 전해졌다. 노르웨이 화가 테오도르 키텔센의 연작 회화는 어두운 숲 호수에 잠긴 네켄의 음산한 이미지를 결정적으로 각인시켰다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '디즈니 애니메이션 《겨울왕국 2》에서 물로 이루어진 말 ‘노크(Nokk)’로 재해석됐으며, 북유럽 공포 게임 《브램블: 산의 왕》과 《위쳐》·스칸디나비아 민속 호러 영화에서 치명적인 물의 정령으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Theodor Kittelsen, Nøkken (1887–92)',
+          url: 'https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_N%C3%B8kken,_1887-92_(The_Water_Sprite).jpg'
+        },
+        {
+          label: 'Wikipedia — Nixie (folklore) / Näcken',
+          url: 'https://en.wikipedia.org/wiki/Nixie_(folklore)'
+        }
+      ]
+    }
+  },
+  {
+    id: 'vodyanoy',
+    no: 189,
+    nameKo: '보댜노이',
+    nameEn: 'VODYANOY',
+    nameOrig: 'Водяной',
+    aliases: ['보디아노이', '보디야노이', 'Vodyanoi', 'Vodník'],
+    region: 'europe',
+    regionLabel: 'SLAVIC',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '수생', '괴담'],
+    summary: '이끼와 물풀로 뒤덮인 부푼 노인의 모습으로 늪과 물레방아 아래 숨어 살며, 어부와 방앗간 주인의 제물이 끊기면 둑을 무너뜨리고 사람을 익사시킨다는 슬라브의 수령.',
+    culture: ['동슬라브·러시아·체코 민속'],
+    origin: {
+      firstRecorded: '18~19세기 러시아·슬라브 민속 채록(알렉산드르 아파나시예프 등) 및 이반 빌리빈 삽화(1934)',
+      culture: '슬라브 전통 하천·늪·물레방아 수령 신앙',
+      spread: '러시아·우크라이나·벨라루스 및 체코·슬로바키아(보드니크)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'domovoy', type: 'influenced_by', confidence: 'confirmed', note: '슬라브 자연·가택 정령 체계에서 물과 집안을 각각 관장하는 대응 정령' }
+    ],
+    relatedIds: ['domovoy'],
+    ready: true,
+    red: {
+      image: 'media/red/vodyanoy.webp',
+      epigraph: '물레방아 수문 아래 거품이 솟구친 밤, 늪의 주인은 젖은 수염을 끌며 제방으로 기어 올라왔다.',
+      paragraphs: [
+        '낡은 강변 제방 수문을 점검하던 야간 관리인의 스마트폰 영상이 수문 통제실 바닥에서 수습됐다. 물이끼가 엉긴 콘크리트 수로 벽면 아래, 배가 비정상적으로 부풀어 오른 검녹색 피부의 늙은 남자가 진흙과 수초가 엉킨 긴 수염을 늘어뜨린 채 물갈퀴 달린 손으로 쇠사슬을 잡아당기고 있었고, 직후 수문 빗장이 통째로 뜯겨 나갔다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/vodyanoy.webp',
+      caption: '이반 빌리빈 〈보댜노이〉(1934) — 수초와 물고기들에 둘러싸여 강바닥에 앉은 슬라브 물의 정령 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '보댜노이(Водяной, 체코어 Vodník)는 슬라브 민속에서 강·연못·늪·물레방아 아래의 깊은 소(沼)를 다스리는 남성 물 정령이다. 주로 진흙과 이끼로 뒤덮인 부푼 몸뚱이에 초록빛 긴 수염, 물갈퀴 달린 손발, 때로는 물고기 꼬리나 작은 뿔을 지닌 험상궂은 노인의 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '슬라브어로 ‘물’을 뜻하는 ‘보다(вода)’에서 직접 파생된 이름으로, 숲의 정령 레시(Leshy), 가택 정령 도모보이(Domovoy)와 함께 슬라브 자연 정령 체계의 핵심 축을 이룬다. 체코와 슬로바키아에서는 초록 외투 자락에서 끊임없이 물이 떨어지며 익사한 영혼을 도자기 컵에 가두어 둔다는 ‘보드니크(Vodník)’ 전승으로 분화했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '보댜노이는 특히 물레방아 밑의 소용돌이를 좋아해, 방앗간 주인이나 어부들이 버터·빵·담배나 검은 동물을 바치며 비위를 맞추지 않으면 방아 둑을 허물고 그물을 찢거나 사람을 물속으로 끌어내려 하인으로 삼는다고 믿어졌다. 일몰 후나 정오에 수영하는 것, 십자가 없이 강에 들어가는 것이 대표적 금기였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '안토닌 드보르자크의 교향시 《물의 요정(Vodník)》과 오페라 《루살카》에 등장하며, 《위쳐》 시리즈와 《던전 앤 드래곤》·슬라브 판타지 문학에서 강과 늪을 지배하는 음산한 수중 정령으로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Ivan Bilibin, Vodyanoy (1934)',
+          url: 'https://commons.wikimedia.org/wiki/File:Vodyanoy.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Vodyanoy',
+          url: 'https://www.britannica.com/topic/vodyanoy'
+        },
+        {
+          label: 'Wikipedia — Vodyanoy',
+          url: 'https://en.wikipedia.org/wiki/Vodyanoy'
+        }
+      ]
+    }
+  },
+  {
+    id: 'curupira',
+    no: 190,
+    nameKo: '쿠루피라',
+    nameEn: 'CURUPIRA',
+    nameOrig: 'Curupira / Kurupira',
+    aliases: ['쿠루피라', '카이포라', 'Kurupira'],
+    region: 'americas-other',
+    regionLabel: 'SOUTH AMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '요정', '괴담'],
+    summary: '두 발이 정반대 뒤쪽으로 완전히 돌아가 있어 추적자들을 밀림 깊은 곳으로 미혹하고 밀렵꾼을 응징한다는 브라질 아마존의 숲 수호 괴이.',
+    culture: ['브라질 투피(Tupi) 원주민·아마존 민속'],
+    origin: {
+      firstRecorded: '1560년 예수회 선교사 조제 지 안시에타(José de Anchieta) 서한 기록',
+      culture: '브라질 투피-과라니 원주민 열대우림 수호 신앙',
+      spread: '브라질 아마존 및 남미 열대우림 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/curupira.webp',
+      epigraph: '진흙 길에 찍힌 발자국을 따라갔을 때, 발끝은 내내 뒤를 가리킨 채 사냥꾼을 늪으로 이끌었다.',
+      paragraphs: [
+        '열대우림 불법 벌목 구역에서 실종된 밀렵꾼의 소형 액션캠이 늪 가장자리에서 회수됐다. 젖은 양치식물 사이 진흙밭에 발뒤꿈치가 앞을 향하고 발가락이 뒤로 완전히 꺾인 기이한 맨발 자국이 이어져 있었고, 나무 기둥 뒤편 어둠에서 작은 아이 키만 한 붉은 머리 개체가 뒤돌아선 발로 숲속을 향해 성큼 달아나는 찰나가 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '쿠루피라는 1560년 안시에타 선교사의 문헌 기록과 아마존 구비 민속으로 전승되었으나, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 확보되지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '쿠루피라(Curupira)는 브라질 아마존 열대우림의 동식물을 수호하는 전승 속 숲의 정령이자 괴이다. 주로 작은 체구에 불타는 듯한 붉은 머리칼, 무엇보다 두 발이 발목에서 180도 뒤로 돌아가 발가락이 뒤쪽을 향하는 극도로 기이한 해부학적 특징으로 알려져 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '브라질 원주민 투피(Tupi)어에서 비롯했으며, ‘물집으로 덮인 몸’ 또는 ‘소년의 몸’을 뜻한다는 설이 전한다. 1560년 5월 예수회 선교사 조제 지 안시에타가 상비센치에서 보낸 서한에 원주민들이 숲속에서 사람을 때리고 미치게 만드는 악령 ‘코루피라(Corupira)’를 두려워해 깃털과 화살을 바친다는 최초의 문헌 기록이 남아 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '쿠루피라는 뒤로 돌아간 발로 발자국을 남겨 밀렵꾼이나 벌목꾼이 발자국을 따라가면 정반대 방향의 밀림 미로 속으로 빠져 영영 길을 잃게 만든다. 또한 날카로운 휘파람 소리로 방향 감각을 교란하고, 필요 이상으로 짐승을 사냥하거나 어미와 새끼를 해치는 자에게는 가혹한 저주를 내린다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '브라질에서 환경 보호와 생태계의 상징적 민속 캐릭터로 사랑받으며, 넷플릭스 시리즈 《인비저블 시티(Cidade Invisível)》를 비롯해 남미 판타지 문학·애니메이션·게임에서 열대우림의 수호 괴이로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Curupira',
+          url: 'https://en.wikipedia.org/wiki/Curupira'
+        },
+        {
+          label: 'Wikipédia (PT) — Curupira',
+          url: 'https://pt.wikipedia.org/wiki/Curupira'
+        }
+      ]
+    }
+  },
+  {
+    id: 'taniwha',
+    no: 191,
+    nameKo: '타니화',
+    nameEn: 'TANIWHA',
+    nameOrig: 'Taniwha',
+    aliases: ['타니와', '카이티아키'],
+    region: 'americas-other',
+    regionLabel: 'OCEANIA',
+    caseType: 'entity',
+    tags: ['아메리카', '수생', '드래곤', '괴수'],
+    summary: '강어귀와 암초, 깊은 동굴에 깃들어 부족을 수호하기도 하고 금기를 어긴 침입자의 배를 뒤집어 삼키기도 한다는 마오리 전승의 거대 수생 괴수.',
+    culture: ['뉴질랜드 마오리(Māori) 신화·민속'],
+    origin: {
+      firstRecorded: '마오리 구비 전승(와카파파) 및 전통 목조 조각(마라에)·19세기 뉴질랜드 민족지 채록(조지 그레이 《폴리네시아 신화》 1855)',
+      culture: '폴리네시아·뉴질랜드 마오리 수계 수호(카이티아키) 신앙',
+      spread: '뉴질랜드 북섬·남섬 전역의 강·호수·해안 지명 전승',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/taniwha.webp',
+      epigraph: '암초 사이로 솟아오른 것은 바위가 아니라 거대한 비늘 등줄기였다.',
+      paragraphs: [
+        '외해 암초 해협을 지나던 소형 어선의 선미 캠코더 영상이 구조대에 인계됐다. 거친 파도와 물보라 사이로 어선 선체보다 훨씬 긴 검푸른 파충류형 등줄기와 굵은 가시 지느러미가 수면 위로 반쯤 솟구쳐 배 옆을 스쳐 지나갔고, 조타실 나침반이 미친 듯이 회전하는 동안 배 바닥에 거대한 비늘 긁힌 자국이 남았다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/taniwha.webp',
+      caption: '뉴질랜드 탕고아오 마라에(Tangoao Marae)에 새겨진 전통 마오리 타니화 목조 조각 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '타니화(Taniwha)는 뉴질랜드 마오리(Māori) 전승에서 강어귀, 깊은 소용돌이, 해안 동굴, 암초 지대에 서식하는 거대한 초자연적 수생 존재다. 때로는 거대한 도마뱀(투아타라)이나 용, 때로는 상어·고래·통나무의 모습으로 나타나며, 부족의 수호자(카이티아키)인 동시에 금기를 어긴 자를 삼키는 치명적 괴수의 양면성을 지닌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘타니화’라는 어휘는 폴리네시아 어군에서 본래 거대한 상어나 바다 괴물을 가리키던 말(통가·사모아어 ‘타니파’)에서 기원했다. 마오리족이 아오테아로아(뉴질랜드)에 정착한 뒤 각 부족(이위)의 카누(와카)를 인도한 수호령과 위험한 물길·지형을 설명하는 구비 전승으로 발전했으며, 1855년 조지 그레이의 《폴리네시아 신화》 등을 통해 문헌에 채록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '타니화가 머무는 물길이나 굴은 ‘타푸(신성한 금기 구역)’로 여겨져 함부로 낚시하거나 오염시켜서는 안 되며, 부족을 해치는 포악한 타니화는 영웅들이 덫이나 불로 퇴치했다는 설화가 곳곳에 전한다. 오늘날에도 뉴질랜드에서는 고속도로나 댐 건설 시 마오리 공동체가 타니화의 서식 경로를 근거로 노선 변경을 협의할 만큼 살아 있는 문화적 실재로 존중받는다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '뉴질랜드 문학과 예술, 조각에서 가장 상징적인 신화 모티프이며, 판타지 게임 《패스 오브 엑자일》·《매직 더 개더링》·《던전 앤 드래곤》 등에서 오세아니아 계통의 거대 수룡·해양 괴수로 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Taniwha Carving, Tangoao Marae',
+          url: 'https://commons.wikimedia.org/wiki/File:Taniwha-Tangoao_Marae.jpg'
+        },
+        {
+          label: 'Te Ara (Encyclopedia of New Zealand) — Taniwha',
+          url: 'https://teara.govt.nz/en/taniwha'
+        },
+        {
+          label: 'Wikipedia — Taniwha',
+          url: 'https://en.wikipedia.org/wiki/Taniwha'
+        }
+      ]
+    }
+  },
+  {
+    id: 'qiongqi',
+    no: 192,
+    nameKo: '궁기',
+    nameEn: 'QIONGQI',
+    nameOrig: '窮奇',
+    aliases: ['사흉', 'Qiongji'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '키메라', '괴수'],
+    summary: '호랑이나 소의 몸에 날개와 고슴도치 같은 뻣뻣한 가시털을 지니고, 선한 자를 찢어 먹고 악인을 편든다는 중국 신화의 사흉(四凶) 괴수.',
+    culture: ['중국 고대 《산해경》·사흉(四凶) 신화'],
+    origin: {
+      firstRecorded: '《산해경》 〈서산경〉·〈해내북경〉 및 《춘추좌씨전》·《신이경》',
+      culture: '중국 선진~한대 사흉(도철·혼돈·궁기·도올) 괴수 신화',
+      spread: '중국 전역 및 일본(가마이타치 표기 차용 등) 동아시아 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/qiongqi.webp',
+      epigraph: '거친 가시털과 날개를 펼친 짐승은 다투는 둘 가운데 옳은 쪽의 코를 먼저 물어뜯었다.',
+      paragraphs: [
+        '고원 지대 방목장 야간 보안 카메라에 처참한 습격 직전의 1프레임이 남았다. 울타리를 뛰어넘은 송아지 크기의 호랑이형 짐승은 등줄기에 바늘처럼 뻣뻣한 검은 털과 찢어진 가죽 날개가 돋아 있었으며, 목동이 도망친 방향을 무시한 채 묶여 있던 사냥개 쪽으로 낮게 몸을 숙여 덤벼드는 찰나 화면이 끊겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/qiongqi.webp',
+      caption: '명·청대 《산해경》 목판화 삽화의 궁기 — 날개 달린 호랑이 형상의 사흉 괴수 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '궁기(窮奇)는 중국 고대 신화에서 도철(饕餮)·혼돈(渾沌)·도올(檮杌)과 함께 ‘사흉(四凶)’으로 꼽히는 악수다. 《산해경》 판본에 따라 고슴도치처럼 뻣뻣한 가시털이 돋은 소의 모습으로도, 혹은 등에 커다란 날개가 달린 호랑이의 모습으로도 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 〈서산경〉 규산(邽山) 조에는 “소처럼 생겼고 고슴도치 털이 났으며 개처럼 짖고 사람을 잡아먹는다”고 기록됐고, 〈해내북경〉에는 “호랑이처럼 생겼고 날개가 있다”고 전한다. 《춘추좌씨전》에서는 소호씨의 불초한 아들이자 신의를 어기고 참언을 일삼는 악신으로 의인화됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '한대 《신이경(神異經)》에 따르면 궁기는 사람의 말을 알아들어 두 사람이 다투면 일부러 정직하고 선한 쪽을 먼저 물어뜯어 먹고, 악하고 거짓말을 일삼는 자에게는 사냥한 짐승을 물어다 주는 극단적 반도덕의 괴수로 전해진다. 한편 《후한서》 등에서는 궁기가 오히려 악귀를 잡아먹는 대나(大儺) 축귀 의식의 열두 신수 중 하나로 포함되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '일본 에도 시대에는 회오리바람 요괴 가마이타치(鎌鼬)를 한자로 ‘窮奇’라 표기하기도 했으며, 현대 판타지 소설과 《여신전생》·《원신》·《명일방주》 등 게임에서 날개 달린 호랑이형 사흉 마수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Shan Hai Jing Qiongqi Woodblock',
+          url: 'https://commons.wikimedia.org/wiki/File:Shan_Hai_Jing_Qiongji.jpg'
+        },
+        {
+          label: '中國哲學書電子化計劃 — 《산해경》 해내북경',
+          url: 'https://ctext.org/shan-hai-jing/hai-nei-bei-jing/zh'
+        },
+        {
+          label: 'Wikipedia — Qiongqi',
+          url: 'https://en.wikipedia.org/wiki/Qiongqi'
+        }
+      ]
+    }
+  },
+  {
+    id: 'set-animal',
+    no: 193,
+    nameKo: '샤',
+    nameEn: 'SET ANIMAL',
+    nameOrig: 'Sha / Typhonian Beast',
+    aliases: ['세트 동물', '세트의 짐승', '티폰의 짐승', 'Sha', 'Salawa'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '괴수', '키메라'],
+    summary: '아래로 굽은 긴 주둥이, 끝이 네모나게 잘린 두 직립 귀, 화살처럼 갈라진 뻣뻣한 꼬리를 지녀 현존 어떤 동물과도 일치하지 않는 고대 이집트의 미확인 사족수.',
+    culture: ['고대 이집트 왕조 신화·상형문자 도상'],
+    origin: {
+      firstRecorded: '이집트 선왕조 나카다 문화(기원전 3200년경) 토기·팔레트 및 고왕국~중왕국 베니 하산 무덤 벽화',
+      culture: '고대 이집트 상이집트 사막 신앙 및 상형문자(E20/E21) 동물 도상',
+      spread: '이집트 전역의 신전 부조·무덤 벽화·호신부',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/set-animal.webp',
+      epigraph: '사막의 마른 짐승은 네모난 두 귀와 아래로 굽은 주둥이를 지니고 있었다.',
+      paragraphs: [
+        '건조 고원 야간 생태 조사팀이 설치한 적외선 트레일캠에 정체불명의 사족 동물이 잡혔다. 대형 사냥개 체격의 마른 검은 짐승이 아래로 길게 휘어진 주둥이를 바닥에 댄 채 서 있었는데, 곧게 선 두 귀 끝이 기형적으로 평평하게 잘려 있었고 뻣뻣하게 치켜든 꼬리 끝은 두 갈래로 선명하게 갈라져 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/set-animal.webp',
+      caption: '고대 이집트 석조 부조에 새겨진 샤(세트 동물) — 아래로 굽은 주둥이, 네모난 직립 귀, 갈라진 꼬리가 뚜렷하다 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '샤(Sha) 또는 ‘세트 동물(Set animal)’은 고대 이집트 신화에서 폭풍과 사막의 신 세트의 머리이자 화신으로 그려진 미확인 사족 괴수다. 날렵한 사냥개나 자칼을 닮은 몸통에 아래로 굽은 긴 주둥이, 끝이 평평하게 각진 두 개의 직립 귀, 끝이 화살촉이나 두 갈래로 갈라진 뻣뻣한 꼬리를 지니고 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트 상형문자에서 ‘샤(šꜣ)’라는 음가로 읽혔으며, 베니 하산의 중왕국 시대 무덤 벽화에서는 사막의 영양·오릭스 같은 실제 야생동물들 사이에 나란히 그려져 고대 이집트인들이 이 존재를 사막 깊은 곳에 실존하는 짐승 혹은 영수로 인식했음을 보여 준다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '현대 이집트학자와 동물학자들은 100년 넘게 이 동물의 실제 모델을 땅돼지(아드바크), 오카피, 아프리카들개, 살루키 사냥개, 당나귀, 멸종된 개과 동물 등으로 추정해 왔으나 어느 하나도 네모난 귀와 갈라진 꼬리, 굽은 주둥이를 동시에 설명하지 못했다. 결국 세트의 혼돈과 사막의 이질성을 응축한 복합 신화수라는 견해가 가장 유력하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '실존 생물과 신화 괴수의 경계에 선 독특한 미스터리 덕분에 고고학·미확인동물학 서적과 《어쌔신 크리드 오리진》·《여신전생》·고대 이집트 배경 판타지 창작물에서 신비로운 사막 짐승으로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Ancient Egyptian Relief of Sha (Set Animal)',
+          url: 'https://commons.wikimedia.org/wiki/File:Sha_(animal).jpg'
+        },
+        {
+          label: 'Wikipedia — Set animal',
+          url: 'https://en.wikipedia.org/wiki/Set_animal'
+        }
+      ]
+    }
+  },
+  {
+    id: 'sharabha',
+    no: 194,
+    nameKo: '샤라바',
+    nameEn: 'SHARABHA',
+    nameOrig: 'शरभ / Śarabha',
+    aliases: ['사라바', '샤라베슈와라', 'Sarabha', 'Sharabheshwara'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '키메라', '괴수'],
+    summary: '여덟 개의 다리와 사자의 몸통, 맹금의 날개와 부리를 지니고 코끼리와 사자마저 단숨에 제압한다는 인도 신화의 최상위 포식 괴수.',
+    culture: ['인도 힌두·불교·자이나 문헌 전승'],
+    origin: {
+      firstRecorded: '《마하바라타》 및 《시바 푸라나》·《링가 푸라나》, 8~12세기 인도 사원 석조 부조',
+      culture: '고대 인도 산악 맹수 설화 및 시바파 신화',
+      spread: '인도 전역(특히 타밀나두·카르나타카 사원 조각) 및 티베트 불교',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'gandaberunda', type: 'influenced_by', confidence: 'confirmed', note: '힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽' }
+    ],
+    relatedIds: ['gandaberunda'],
+    ready: true,
+    red: {
+      image: 'media/red/sharabha.webp',
+      epigraph: '여덟 개의 발톱이 바위 능선을 딛고 날개가 펼쳐지자 골짜기의 맹수 울음이 일제히 끊겼다.',
+      paragraphs: [
+        '고산 국립공원 산악 도로를 달리던 순찰 차량의 야간 블랙박스에 기괴한 도약 장면이 남았다. 안개 낀 절벽 위에서 대형 사자 체격의 짐승이 찢어진 깃털 날개를 반쯤 펼친 채 도로를 건너뛰었는데, 전조등 빛에 드러난 배 아래쪽에는 네 개가 아닌 여덟 개의 발톱 달린 다리가 뒤엉켜 움직이고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/sharabha.webp',
+      caption: '19세기 인도 전통 회화에 묘사된 샤라바 — 여덟 다리와 날개, 사자·맹금이 결합된 시바의 화신 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '샤라바(Śarabha)는 인도 힌두 신화와 고전 문헌에 등장하는 여덟 다리의 반인반수·반사자·반조(半鳥) 괴수다. 사자와 코끼리보다 훨씬 강하며 단 한 번의 도약으로 깊은 계곡을 뛰어넘는다고 기록된 인도 신화 최강의 맹수 중 하나다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '초기 베다와 서사시 《마하바라타》에서는 히말라야 산악 지대에 서식하며 사자를 잡아먹는 여덟 다리 사슴·야수로 묘사됐다. 이후 중세 시바파 푸라나 문헌(《시바 푸라나》·《링가 푸라나》)에서 폭주하는 비슈누의 화신 나라심하(사자 머리 신)를 진정시키기 위해 시바 신이 변신한 날개 달린 여덟 다리 사자·맹금 괴수 ‘샤라베슈와라’로 격상됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '시바파 전승에서는 샤라바가 날카로운 부리와 발톱으로 나라심하의 분노를 가라앉혔다고 전하며, 이에 맞선 비슈누파 전승에서는 나라심하가 다시 쌍두 맹금 간다베룬다로 변해 샤라바와 맞섰다는 대결 서사가 이어졌다. 불교 자타카(본생담)에서는 자비로운 여덟 다리 사슴으로 등장해 사냥꾼 왕을 구해 주는 전승도 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['남인도 촐라 왕조 사원의 화려한 조각 예술로 남아 있으며, 현대 판타지 RPG와 인도 신화 기반 웹툰·게임에서 다지(多肢) 맹수 괴수의 원형으로 참고된다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Sharabha (19th-century Indian painting)',
+          url: 'https://commons.wikimedia.org/wiki/File:Sharabha.jpg'
+        },
+        {
+          label: 'Wikipedia — Sharabha',
+          url: 'https://en.wikipedia.org/wiki/Sharabha'
+        }
+      ]
+    }
+  },
+  {
+    id: 'simurgh',
+    no: 195,
+    nameKo: '시무르그',
+    nameEn: 'SIMURGH',
+    nameOrig: 'سیمرغ / Sīmurgh',
+    aliases: ['시무르그', '세무르브', '사에나', 'Simurg', 'Senmurv'],
+    region: 'middle-east',
+    regionLabel: 'PERSIA',
+    caseType: 'entity',
+    tags: ['중동', '괴조', '키메라'],
+    summary: '고산 엘부르즈 정상의 둥지에서 세 번의 세상 멸망을 지켜보았으며, 맹금의 날개와 공작의 꼬리, 개의 머리를 지닌 페르시아의 영조.',
+    culture: ['고대 페르시아 조로아스터교·《샤나메》 신화'],
+    origin: {
+      firstRecorded: '조로아스터교 경전 《아베스타》(사에나 메레가) 및 페르도시 《샤나메》(1010년경)',
+      culture: '고대 이란·페르시아 신화 및 사산 왕조 도상',
+      spread: '이란·중앙아시아·코카서스·이슬람 수피 문학 전반',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/simurgh.webp',
+      epigraph: '설산 절벽을 덮은 거대한 깃털 그림자가 스친 뒤, 타 버린 깃털 하나가 얼음 위에 떨어졌다.',
+      paragraphs: [
+        '고산 지대 기상 관측소로 향하던 산악 구조대의 헬멧캠에 믿기 힘든 비행체가 포착됐다. 설산 능선 위로 대형 수송기 날개폭에 맞먹는 길고 헝클어진 깃털 꼬리와 맹금 날개가 눈보라를 가르며 낮게 활강했는데, 망원 줌 끝에 걸린 머리 윤곽은 새의 부리가 아니라 긴 주둥이의 맹수 머리에 가까웠다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/simurgh.webp',
+      caption: '사파비 왕조 《샤나메》 세밀화(1576~1577년) 〈이스판디야르가 시무르그를 쓰러뜨리다〉 — 길고 화려한 꼬리깃을 지닌 페르시아 영조 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '시무르그(Sīmurgh)는 페르시아 신화와 문학에서 가장 숭고한 초거대 영조(靈鳥)다. 시대에 따라 사산 왕조 미술에서는 개의 머리와 사자 앞발, 공작의 꼬리를 지닌 날개 달린 괴수(센무르브)로, 이슬람 시대 《샤나메》 세밀화에서는 봉황을 닮은 장대한 꼬리깃의 거대 신조로 묘사됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 아베스타어 ‘메레고 사에노(mərəγō saēnō, 사에나의 새)’에서 팔라비어 ‘센무르브(Sēnmurw)’를 거쳐 근세 페르시아어 ‘시무르그’가 되었다. 《아베스타》에서는 모든 식물의 씨앗이 맺히는 세계수 ‘가오케레나’ 꼭대기에 앉아 날갯짓으로 대지에 씨앗을 흩뿌리는 풍요와 치유의 새로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '페르도시의 대서사시 《샤나메(왕서)》에서 시무르그는 백발로 태어나 알보르즈 산에 버려진 영웅 잘(Zal)을 둥지로 데려와 길러 주고, 위급할 때 태우면 자신을 부를 수 있는 깃털을 건네준다. 이 깃털의 도움으로 영웅 로스탐의 난산이 무사히 끝나기도 했다. 12세기 수피 시인 아타르의 《새들의 회의》에서는 신성한 진리 그 자체를 상징하는 궁극의 존재로 승화됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '페르시아·이란 문화의 대표적 신화 존재로서 《페르시아의 왕자》·《파이널 판타지》·《유희왕》·《웜(Worm)》 등 현대 게임과 웹소설에서 신비롭고 압도적인 거대 영조 모티프로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Shahnameh (1576–77), Isfandiyar kills the Simurgh',
+          url: 'https://commons.wikimedia.org/wiki/File:Isfandiyar_kills_the_Simurgh.jpg'
+        },
+        {
+          label: 'Encyclopaedia Iranica — Simorḡ',
+          url: 'https://www.iranicaonline.org/articles/simorg'
+        },
+        {
+          label: 'Wikipedia — Simurgh',
+          url: 'https://en.wikipedia.org/wiki/Simurgh'
+        }
+      ]
+    }
+  },
+  {
+    id: 'satyr',
+    no: 196,
+    nameKo: '사티로스',
+    nameEn: 'SATYR',
+    nameOrig: 'Σάτυρος / Satyros',
+    aliases: ['파우누스', '실레노스', 'Faun', 'Silenus'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '키메라', '요정'],
+    summary: '뾰족한 귀와 작은 뿔, 털북숭이 염소 다리와 발굽을 지니고 야밤의 숲속에서 피리를 불며 광란의 무리를 이룬다는 그리스의 야생 반인반수.',
+    culture: ['고대 그리스·로마 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 단편(기원전 7세기) 및 기원전 6~1세기 그리스 도기화·보르게세 항아리 부조',
+      culture: '고대 그리스 디오니소스 제의 및 산림 정령 신앙',
+      spread: '그리스·로마(파우누스 습합) 및 중세 유럽 악마 도상 형성에 영향',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/satyr.webp',
+      epigraph: '어두운 올리브 숲에서 갈대 피리 소리가 끊긴 뒤, 젖은 흙길엔 두 갈래 발굽 자국만 맴돌았다.',
+      paragraphs: [
+        '산간 올리브 숲에서 야간 캠핑 중이던 여행객의 구형 필름 카메라에 흔들린 사진 한 장이 남았다. 손전등 빛이 닿은 나무 기둥 사이, 마른 인간의 상반신에 작은 뿔과 뾰족한 귀가 돋은 존재가 역관절로 꺾인 털북숭이 염소 다리로 비틀거리며 숲 안쪽으로 돌아서고 있었고, 야영지 주변에선 강한 야생 염소 악취와 깨진 포도주병만 발견됐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/satyr.webp',
+      caption: '보르게세 항아리(기원전 40~30년경, 루브르 박물관 Ma 86) 부조의 사티로스 — 디오니소스 행렬 속 반인반수 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '사티로스(Σάτυρος)는 그리스 신화에서 술과 광란의 신 디오니소스를 수행하는 남성형 숲의 정령이자 반인반수 종족이다. 초기 그리스 도기화에서는 말의 귀와 꼬리를 지닌 야성적 인간으로 그려졌으나, 헬레니즘과 로마 시대를 거치며 판(Pan) 및 로마의 파우누스(Faunus)와 결합해 염소의 뿔·털 다리·발굽을 지닌 현재의 도상으로 정착했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '어원은 불확실하나 그리스 산악 목축 문화의 풍요·다산 정령에서 기원했으며, 고대 아테네 디오니소스 축제에서는 비극 3부작 뒤에 사티로스 합창단이 등장하는 해학극 ‘사티로스극’이 반드시 상연됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사티로스들은 아울로스(쌍피리)를 불고 포도주를 마시며 숲속 님프들을 쫓아다니는 쾌락적이고 통제 불능의 존재로 묘사된다. 음악의 신 아폴론에게 피리 대결을 걸었다가 패배해 산 채로 가죽이 벗겨진 마르시아스가 가장 유명한 사티로스다. 훗날 초기 기독교 미술에서 사티로스와 판의 염소 뿔·발굽 도상은 중세 악마의 외형을 형성하는 데 결정적인 영향을 미쳤다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《나니아 연대기》의 툼누스, 《퍼시 잭슨》 시리즈의 그로버, 영화 《판의 미로》의 기괴한 파운 등 선량한 숲의 안내자부터 기괴한 이교도적 공포 존재까지 폭넓은 스펙트럼으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Borghese Vase, Louvre Ma 86 (Satyr)',
+          url: 'https://commons.wikimedia.org/wiki/File:Borghese_Vase_Louvre_Ma86_n2.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Satyr',
+          url: 'https://www.britannica.com/topic/satyr'
+        },
+        {
+          label: 'Wikipedia — Satyr',
+          url: 'https://en.wikipedia.org/wiki/Satyr'
+        }
+      ]
+    }
+  },
+  {
+    id: 'garmr',
+    no: 197,
+    nameKo: '가르므',
+    nameEn: 'GARMR',
+    nameOrig: 'Garmr',
+    aliases: ['가름', '헬하운드', 'Garm'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '언데드'],
+    summary: '피로 흥건히 젖은 가슴을 드러낸 채 헬헤임의 동굴 그니파헬리르 앞에 묶여 짖다가 라그나로크에 풀려나 티르와 동귀어진한다는 북유럽의 명계 늑대.',
+    culture: ['북유럽·노르드 에다(Edda) 신화'],
+    origin: {
+      firstRecorded: '《고 에다》 〈무녀의 예언〉·〈발드르의 꿈〉 및 스노리 스투를루손 《산문 에다》(약 1220년)',
+      culture: '중세 아이슬란드·스칸디나비아 노르드 명계·종말 신화',
+      spread: '북유럽 전역 및 현대 판타지·게임 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/garmr.webp',
+      epigraph: '동굴 사슬을 끊은 검은 사냥개의 앞가슴은 마르지 않는 피로 젖어 있었다.',
+      paragraphs: [
+        '극지 폐광 갱도 진입로를 감시하던 무인 방범 CCTV에 이상 개체가 잡혔다. 짙은 서리가 낀 암반 굴 입구에서 송아지만 한 검은 대형 사냥개가 끊어진 녹슨 사슬을 목에 감은 채 앞발을 내딛고 있었는데, 턱 아래부터 앞가슴 털 전체가 검붉게 흥건히 젖어 있었고 짖는 진동에 카메라 화각이 거칠게 흔들렸다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/garmr.webp',
+      caption: '요하네스 게르츠 〈헬〉(1889) — 저승의 여신 헬의 발치에서 명계 입구를 지키는 거대 사냥개 가르므 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '가르므(Garmr)는 북유럽 신화에서 저승 헬헤임(Helheim)으로 통하는 동굴 그니파헬리르(Gnipahellir) 앞을 지키는 거대한 명계의 사냥개이자 늑대다. 앞가슴이 피로 흠뻑 젖어 있으며, 라그나로크의 날 속박을 끊고 해방되어 전쟁신 티르(Týr)와 서로를 찔러 동귀어진하는 최후의 흉수로 전승된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》 〈무녀의 예언(Völuspá)〉에서 “가르므가 그니파헬리르 앞에서 사납게 짖는다 / 족쇄가 끊어지고 늑대가 달린다”는 후렴구가 반복되며 종말의 임박을 알린다. 〈발드르의 꿈〉에서는 오딘이 헬헤임으로 내려갈 때 피 묻은 가슴의 개가 앞길을 가로막으며 짖어 댔다는 장면이 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '일부 신화학자들은 〈무녀의 예언〉의 문맥을 근거로 가르므가 본래 펜리르의 또 다른 이름이었을 가능성을 제기하기도 하지만, 스노리 스투를루손의 《산문 에다》에서는 펜리르(오딘과 대결)와 가르므(티르와 대결)를 명확히 분리된 별개의 괴수로 기록해 두 계보가 확고히 나뉘었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '그리스 신화의 케르베로스에 대응하는 북유럽 명계의 번견으로서 《갓 오브 워 라그나로크》, 《헬블레이드: 세누아의 희생》, 《라그나로크 온라인》, 《페이트》 시리즈 등에서 압도적인 명계 마수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Johannes Gehrts, Hel (1889, with Garmr)',
+          url: 'https://commons.wikimedia.org/wiki/File:Hel_(1889)_by_Johannes_Gehrts.jpg'
+        },
+        {
+          label: 'Wikisource — The Prose Edda (Gylfaginning)',
+          url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning'
+        },
+        {
+          label: 'Wikipedia — Garmr',
+          url: 'https://en.wikipedia.org/wiki/Garmr'
+        }
+      ]
+    }
+  },
+  {
+    id: 'tarasque',
+    no: 198,
+    nameKo: '타라스크',
+    nameEn: 'TARASQUE',
+    nameOrig: 'Tarasque',
+    aliases: ['타라스콩의 용', 'Tarascon Dragon'],
+    region: 'europe',
+    regionLabel: 'FRANCE',
+    caseType: 'entity',
+    tags: ['유럽', '드래곤', '키메라', '괴수'],
+    summary: '사자의 머리와 가시 돋친 거북 등껍질, 여섯 개의 곰 다리와 전갈 꼬리를 지닌 채 론강 변의 배를 뒤집고 사람을 삼켰다는 프랑스 전승의 용.',
+    culture: ['프랑스 프로방스 중세 성인전·민속'],
+    origin: {
+      firstRecorded: '12세기 말 《성녀 마르타전》 및 야코부스 데 보라기네 《황금 전설》(1260년경)',
+      culture: '중세 남프랑스(프로방스 타라스콩) 기독교 성인전 및 용 퇴치 민속',
+      spread: '프랑스·스페인·벨기에의 전통 행렬 축제 및 서구 판타지',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tarasque.webp',
+      epigraph: '가시 등껍질과 여섯 곰 발이 강둑을 밟자 나룻배가 그대로 뒤집혔다.',
+      paragraphs: [
+        '하류 강변 갈대숲을 야간 순찰하던 하천 감시원의 스마트폰 영상이 강둑 진흙탕에서 회수됐다. 플래시 불빛 너머, 소형 승합차 크기의 거친 가시 등껍질을 짊어진 짐승이 뭉툭한 곰 같은 다리 여섯 개로 물가를 기어오르고 있었고, 뒤로 길게 뻗은 비늘 꼬리 끝이 전갈처럼 말려 올라가는 순간 화면이 흔들리며 꺼졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/tarasque.webp',
+      caption: '《헨리 8세의 기도서》(약 1500년) 채식 필사본 — 성녀 마르타가 허리띠로 묶어 길들인 타라스크 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '타라스크(Tarasque)는 프랑스 남부 프로방스 지방의 타라스콩(Tarascon) 마을 전승에 등장하는 기괴한 합성 용(드래곤)이다. 사자의 머리, 칼날 같은 가시가 솟은 거북 등껍질, 여섯 개의 굵은 곰 다리, 뱀과 전갈의 독침이 달린 꼬리를 지닌 모습으로 기록됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '13세기 야코부스 데 보라기네의 《황금 전설》 〈성녀 마르타전〉에 따르면, 타라스크는 갈라티아 지방의 전설 속 괴수 오나쿠스(Onachus)와 바다 괴물 리바이어던 사이에서 태어나 론강 유역 네를뤼크(현 타라스콩) 숲에 숨어 살며 지나가는 배를 뒤집고 행인을 잡아먹었다고 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '무장한 기사단마저 접근하지 못하던 괴수를 성녀 마르타가 성수를 뿌리고 십자가를 들어 온순하게 만든 뒤, 자신의 허리띠로 목을 묶어 마을로 끌고 왔다. 그러나 공포에 질린 마을 사람들이 창과 돌로 타라스크를 때려죽였고, 성녀의 설교를 듣고 뉘우친 주민들이 마을 이름을 ‘타라스콩’으로 바꾸었다고 한다. 매년 열리는 타라스콩의 타라스크 행렬은 유네스코 인류무형문화유산에 등재됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《던전 앤 드래곤》에서 세계를 멸망시킬 수 있는 최강급 거대 괴수 ‘타라스크(Tarrasque)’로 재창조되면서 현대 판타지 RPG와 《패스파인더》·《스타크래프트》·《페이트》 등에서 불사신급 파괴 괴수의 대명사가 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Taming the Tarasque, Hours of Henry VIII',
+          url: 'https://commons.wikimedia.org/wiki/File:Taming_the_Tarasque,_from_Hours_of_Henry_VIII.jpg'
+        },
+        {
+          label: 'Wikipedia — Tarasque',
+          url: 'https://en.wikipedia.org/wiki/Tarasque'
+        }
+      ]
+    }
+  },
+  {
+    id: 'domovoy',
+    no: 199,
+    nameKo: '도모보이',
+    nameEn: 'DOMOVOY',
+    nameOrig: 'Домовой',
+    aliases: ['도모비크', '데두슈카', 'Domovoi', 'Domovik'],
+    region: 'europe',
+    regionLabel: 'SLAVIC',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '변신', '괴담'],
+    summary: '난로 뒤와 문지방, 다락방 어둠 속에 숨어 살며 집안을 돌보기도 하고 화가 나면 가구를 두드리고 잠든 이의 가슴을 누른다는 슬라브의 가택 정령.',
+    culture: ['동슬라브·러시아·우크라이나 민속'],
+    origin: {
+      firstRecorded: '17~19세기 러시아 민속 채록(블라디미르 달·알렉산드르 아파나시예프) 및 이반 빌리빈 삽화(1934)',
+      culture: '슬라브 조상령·화덕 수호 가택 신앙',
+      spread: '러시아·우크라이나·벨라루스 및 동유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'vodyanoy', type: 'influenced_by', confidence: 'confirmed', note: '슬라브 자연·가택 정령 체계에서 물과 집안을 각각 관장하는 대응 정령' }
+    ],
+    relatedIds: ['vodyanoy'],
+    ready: true,
+    red: {
+      image: 'media/red/domovoy.webp',
+      epigraph: '이사 전날 밤 난로 뒤에서 들린 낮은 한숨 소리가 멈추자, 찬장 그릇들이 이유 없이 쏟아졌다.',
+      paragraphs: [
+        '철거 예정인 오래된 목조 농가의 빈 부엌에 남겨진 움직임 감지 카메라에 기이한 컷이 기록됐다. 벽돌 난로 뒤편 좁은 그늘에서 무릎 높이도 안 되는 털북숭이 노인 형상의 작은 개체가 재투성이 손으로 아궁이 문고리를 움켜쥔 채 웅크리고 있었고, 이튿날 철거 인부들이 난로를 헐자 원인을 알 수 없는 화재가 잇따랐다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/domovoy.webp',
+      caption: '이반 빌리빈 〈도모보이〉(1934) — 집안 어둠 속 촛불 곁에 나타난 털북숭이 가택 정령 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '도모보이(Домовой)는 동슬라브 민속에서 집안의 화덕(난로) 뒤나 문지방 아래, 다락방에 거주하며 가족과 가축을 수호하는 작은 가택 정령이다. 주로 온몸이 부드럽거나 덥수룩한 털로 덮인 작은 늙은 남자의 모습으로 묘사되며, 때로는 집주인의 얼굴을 닮거나 고양이·개의 형상으로 변신하기도 한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '슬라브어로 ‘집’을 뜻하는 ‘돔(дом)’에서 유래했으며, 친근하게는 ‘할아버지(데두슈카)’나 ‘집주인(호자인)’이라 불렸다. 고대 슬라브의 조상 숭배와 화덕 신앙에서 비롯되어, 집을 새로 짓거나 이사를 갈 때는 반드시 빗자루나 숯불을 옮기며 도모보이를 새집으로 정중히 초대하는 의식을 치렀다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '집안이 청결하고 가족이 화목하면 가축을 돌보고 위험을 미리 알려 주지만, 집을 어지럽히거나 욕설을 일삼으면 밤마다 그릇을 깨뜨리고 잠든 사람의 가슴을 짓눌러 가위눌림을 일으킨다. 잠결에 부드러운 털손으로 쓰다듬으면 길조, 차갑고 거친 손으로 누르면 집안에 불행이나 죽음이 닥칠 흉조로 해석됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '스코틀랜드의 브라우니(Brownie)나 북유럽의 니스(Nisse)와 함께 유럽 대표 가택 요정으로 꼽히며, 러시아 애니메이션 《도모뵤노크 쿠쟈》와 《위쳐》·《던전 앤 드래곤》·슬라브 판타지 소설에서 친숙하면서도 까다로운 집안 수호령으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Ivan Bilibin, Domovoi (1934)',
+          url: 'https://commons.wikimedia.org/wiki/File:Domovoi_Bilibin.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Domovoy',
+          url: 'https://www.britannica.com/topic/domovoy'
+        },
+        {
+          label: 'Wikipedia — Domovoy',
+          url: 'https://en.wikipedia.org/wiki/Domovoy'
+        }
+      ]
+    }
+  },
+  {
+    id: 'chupacabra',
+    no: 200,
+    nameKo: '추파카브라',
+    nameEn: 'CHUPACABRA',
+    nameOrig: 'El Chupacabra',
+    aliases: ['추파카브라스', '염소 흡혈귀', 'Chupacabras'],
+    region: 'americas-other',
+    regionLabel: 'LATIN AMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '괴수', '괴담'],
+    summary: '목덜미에 두세 개의 작은 구멍만 남긴 채 염소와 가축의 피를 송두리째 빨아들이고, 등줄기 가시와 큰 붉은 눈으로 목격된다는 라틴아메리카의 흡혈 괴수.',
+    culture: ['푸에르토리코·라틴아메리카 현대 민속'],
+    origin: {
+      firstRecorded: '1995년 3월 푸에르토리코 카노바나스(Canóvanas) 가축 떼죽음 사건 및 목격자 마델린 톨렌티노 증언',
+      culture: '카리브해·라틴아메리카 및 미국 남서부 현대 도시전설·크립티드 민속',
+      spread: '멕시코·중남미 전역 및 북미 남부',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/chupacabra.webp',
+      epigraph: '새벽 축사에 쓰러진 염소들은 목의 작은 구멍 두 개뿐 피 한 방울 없었다.',
+      paragraphs: [
+        '아열대 농장 외곽 가축 우리에서 잇따른 폐사 신고를 조사하던 목장주의 구형 캠코더 영상이 제보됐다. 철조망 너머 축사 어둠 속, 뼈가 드러날 만큼 마른 회갈색 무모(無毛) 사족 개체가 등줄기에 솟은 거친 돌기를 드러낸 채 염소 목덜미에 주둥이를 박고 있다가 플래시에 놀라 캥거루처럼 뒷발로 튀어 어둠 속으로 사라졌다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '추파카브라는 1995년 푸에르토리코에서 처음 보고된 현대 민속·미확인 생물 전설로, 고전·역사 판화나 유물 도판이 존재하지 않아 블루 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '추파카브라(Chupacabra)는 1995년 푸에르토리코에서 처음 보고된 뒤 멕시코·중남미·미국 남서부 전역으로 급속히 퍼진 현대 민속의 흡혈 괴수다. 초기 푸에르토리코 목격담에서는 회녹색 비늘 피부에 등줄기 가시, 큰 눈을 지닌 이족 보행 파충류형 괴물로, 이후 멕시코·텍사스에서는 털이 빠지고 피부가 검게 굳은 기형 개과 동물로 묘사되는 두 계통이 공존한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스페인어 ‘추파르(chupar, 빨다)’와 ‘카브라(cabra, 염소)’가 합쳐져 ‘염소의 피를 빠는 자’라는 뜻을 지닌다. 1995년 3월 푸에르토리코 카노바나스 지역에서 양과 염소 여덟 마리가 가슴에 작은 천공 자국만 남긴 채 피가 빠진 듯 발견되며 폭발적인 언론 보도를 탔고, 코미디언 실베리오 페레스가 붙인 별명이 공식 명칭으로 굳어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '목격담마다 가축의 사체에 뜯긴 상처 없이 작은 구멍만 남고 피가 완전히 사라졌다는 공통 모티프가 반복된다. 생물학자와 회의론자 벤저민 래드퍼드의 조사에서는, 초기 외계·파충류형 묘사가 같은 해 개봉한 SF 영화 《스피시즈》의 영향과 겹쳤으며 텍사스·멕시코에서 포획된 사체들은 모두 심각한 옴(개선충)에 걸려 털이 빠진 코요테·들개였음이 DNA 분석으로 확인됐다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '20세기 말에 탄생해 전 세계적 인지도를 얻은 드문 현대 신화 괴수로, 《X파일》·《그람》·《스쿠비 두》·《레드 데드 리뎀션: 언데드 나이트메어》 등 수많은 드라마와 게임에 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Encyclopaedia Britannica — Chupacabra',
+          url: 'https://www.britannica.com/topic/chupacabra'
+        },
+        {
+          label: 'Wikipedia — Chupacabra',
+          url: 'https://en.wikipedia.org/wiki/Chupacabra'
+        }
+      ]
+    }
+  },
+  {
+    id: 'tokoloshe',
+    no: 201,
+    nameKo: '토콜로시',
+    nameEn: 'TOKOLOSHE',
+    nameOrig: 'Tikoloshe / Hili',
+    aliases: ['티콜로시', '힐리', 'Tikoloshe', 'Thokolosi'],
+    region: 'americas-other',
+    regionLabel: 'SOUTHERN AFRICA',
+    caseType: 'entity',
+    tags: ['아메리카', '악마', '요정', '괴담'],
+    summary: '입에 자갈을 물면 모습을 감추고 밤마다 침대 밑으로 기어들어 잠든 사람의 숨을 조르거나 저주를 퍼뜨린다는 남아프리카 줄루·코사 전승의 소형 악령.',
+    culture: ['남아프리카 줄루(Zulu)·코사(Xhosa) 민속'],
+    origin: {
+      firstRecorded: '19세기 남아프리카 식민지 민족지 채록(헨리 캘러웨이 등) 및 줄루·코사 구비 전승',
+      culture: '남아프리카 응구니(Nguni)계 수령·주술 악령 신앙',
+      spread: '남아프리카공화국·레소토·에스와티니·짐바브웨 등 남부 아프리카 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tokoloshe.webp',
+      epigraph: '침대 다리를 벽돌로 높여 두지 않은 방에선, 어둠 속 마루 밑에서 젖은 발소리가 기어 나왔다.',
+      paragraphs: [
+        '고원 농촌 가옥의 야간 방범 카메라 영상이 지역 민속 기록관에 기탁됐다. 벽돌을 괴어 올린 낡은 침대 아래 그늘에서 무릎 높이의 털북숭이 검은 소형 개체가 웅크린 채 길게 뻗은 손가락으로 침대 틀을 더듬고 있었으며, 입을 열자 젖은 조약돌 하나가 마루로 굴러떨어진 직후 어둠 속으로 자취를 감췄다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '토콜로시는 남아프리카 줄루·코사족의 구비 민속과 생활 금기로 전승된 존재로, 위키미디어 공용에 검증된 고전 단독 삽화가 존재하지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '토콜로시(Tokoloshe, 코사어 Thikoloshe)는 남아프리카 줄루족과 코사족 전승에서 가장 널리 두려움의 대상이 되는 털북숭이 소형 물의 정령이자 악령이다. 대개 어린아이 무릎 높이의 왜소한 원숭이나 난쟁이 같은 모습으로 묘사되며, 질투심 많은 주술사가 시신을 되살려 부리거나 강가 갈대밭에서 출몰해 사람에게 해코지를 한다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '코사어·줄루어에서 ‘티콜로시(Thikoloshe)’ 또는 ‘힐리(Hili)’로 불리며, 본래 강과 습지에 사는 장난기 많고 변덕스러운 물의 정령이었다가 19세기 이후 주술과 저주를 수행하는 위험한 사역령 성격이 강해졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 토콜로시는 입에 마법의 조약돌을 물면 어른의 눈에는 보이지 않게 되며, 오직 어린아이의 눈에만 그 모습이 비친다. 키가 작기 때문에 잠든 사람의 목을 조르거나 숨을 빼앗지 못하도록 남아프리카 곳곳에서는 지금도 침대 다리 밑에 벽돌을 여러 장 괴어 잠자리를 높이는 생활 풍습이 널리 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '남아프리카 공포 영화 《더 토콜로시》(2018)를 비롯해 다큐멘터리, 소설, 《던전 앤 드래곤》 계열 아프리카 신화 자료집에서 남부 아프리카 민속 호러의 대표 존재로 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Tikoloshe',
+          url: 'https://en.wikipedia.org/wiki/Tikoloshe'
+        },
+        {
+          label: 'South African History Online — Tokoloshe Folklore',
+          url: 'https://www.sahistory.org.za/'
+        }
+      ]
+    }
+  },
+  {
+    id: 'mulgwisin',
+    no: 202,
+    nameKo: '물귀신',
+    nameEn: 'MULGWISIN',
+    nameOrig: '물귀신 / 水鬼',
+    aliases: ['수귀', '익사귀', 'Su-gwi', 'Water Ghost'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '유령', '수생', '괴담'],
+    summary: '강과 저수지, 깊은 소(沼)에서 익사한 원혼이 물속에 머물며 산 사람의 발목을 붙잡아 대신 물속으로 끌어내린다는 한국의 수변 원령.',
+    culture: ['한국 민속·수변 구비 괴담'],
+    origin: {
+      firstRecorded: '조선 시대 야담 및 한국 민간 수살(水殺)·용왕굿 구비 전승',
+      culture: '한국 전통 원귀(冤鬼)·수변 금기 민속',
+      spread: '한반도 전역의 저수지·강·바닷가 민간 괴담',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mulgwisin.webp',
+      epigraph: '잔잔한 저수지 수면 아래서 뻗어 나온 창백한 손목은 기어이 산 자의 발목을 놓지 않았다.',
+      paragraphs: [
+        '야간 저수지 낚시터에서 실종된 낚시객의 스마트폰이 좌대 위에서 발견됐다. 흔들린 플래시 빛이 비춘 검은 수면 바로 아래, 젖은 긴 머리카락이 수초처럼 풀어헤쳐진 부푼 얼굴이 입을 반쯤 벌린 채 떠 있었고, 얕은 물가로 뻗어 나온 시퍼런 손가락이 좌대 다리를 움켜쥐는 순간 화면이 물보라와 함께 뒤집혔다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '물귀신(수귀)은 한국 구비 민담과 무속 의례를 중심으로 전승된 존재로, 위키미디어 공용에 검증된 한국 고전 단독 삽화가 존재하지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '물귀신(수귀, 水鬼)은 한국 민속에서 강·연못·저수지·바다에 빠져 숨진 사람의 영혼이 이승을 떠나지 못하고 물속에 머무르며 나타나는 원령이다. 흔히 물에 불어 창백하고 부푼 피부, 길게 엉킨 젖은 머리카락을 지닌 채 헤엄치거나 물가를 지나는 사람의 발목을 붙잡아 물속으로 끌어내리는 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '한자어 ‘수귀(水鬼)’와 고유어 ‘물귀신’이 함께 쓰였으며, 동아시아 전반의 익사 원령(중국의 수귀·대체귀[替死鬼] 관념)과도 맞닿아 있다. 특히 한국어 관용구 ‘물귀신 작전’은 자신이 빠져나오기 위해 남을 대신 물속으로 끌어들인다는 민속 관념에서 직접 유래했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 물에 빠져 죽은 혼령은 자기 대신 물속에 남을 산 사람을 끌어들여야만 비로소 물에서 벗어나 저승으로 갈 수 있다고 믿어졌다. 이 때문에 해마다 익사 사고가 반복되는 웅덩이나 여울에서는 무당을 불러 넋을 건지는 ‘수살굿’이나 ‘씻김굿’을 치러 원혼을 달랬다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '여름철 납량 특집 드라마 《전설의 고향》과 공포 영화·웹툰에서 가장 친숙한 한국형 수변 귀신 원형으로 자리 잡았으며, 저수지·폐수영장·바닷가 괴담의 단골 소재로 꾸준히 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: '한국민속대백과사전 — 물귀신',
+          url: 'https://folkency.nfm.go.kr/topic/detail/1319'
+        },
+        {
+          label: '위키백과 — 물귀신',
+          url: 'https://ko.wikipedia.org/wiki/%EB%AC%BC%EA%B7%80%EC%8B%A0'
+        }
+      ]
+    }
+  },
+  {
+    id: 'am-heh',
+    no: 203,
+    nameKo: '암헤흐',
+    nameEn: 'AM-HEH',
+    nameOrig: 'ꜥm-ḥḥ / Am-heh',
+    aliases: ['암헤', '영원의 포식자', 'Amheh'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '악마', '키메라', '괴수'],
+    summary: '사납게 짖는 사냥개의 머리와 인간의 몸을 지니고 명계의 불의 호수에 살며 수백만의 영혼을 삼킨다는 고대 이집트의 명계 포식자.',
+    culture: ['고대 이집트 명계·장례 문헌'],
+    origin: {
+      firstRecorded: '신왕국 시대 《사자의 서》 제175장 및 왕들의 계곡 호렘헤브 무덤(KV57) 벽화',
+      culture: '고대 이집트 명계(두아트) 심판·처벌 신앙',
+      spread: '이집트 테베·왕들의 계곡 장례 문헌 및 파피루스',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'babi', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 《사자의 서》 불의 호수에서 악인의 영혼을 탐식하는 명계 포식자 계보' }
+    ],
+    relatedIds: ['babi'],
+    ready: true,
+    red: {
+      image: 'media/red/am-heh.webp',
+      epigraph: '불길이 일렁이는 지하 수로 가에서 개 머리를 한 그림자가 어둠 속으로 고개를 틀었다.',
+      paragraphs: [
+        '사막 지하 온천 동굴의 유독가스 누출을 점검하던 탐사 대원의 방열 헬멧캠에 짧은 장면이 담겼다. 붉은 수증기가 피어오르는 뜨거운 지하 못 가장자리에 마른 인간의 몸통과 시커먼 사냥개 머리가 결합된 개체가 웅크린 채 물가를 내려다보고 있었고, 렌즈 열화 직전 거칠게 벌어지는 턱 윤곽만 남긴 채 통신이 끊겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/am-heh.webp',
+      caption: '왕들의 계곡 호렘헤브 무덤(KV57) 벽화에 묘사된 사냥개 머리의 명계 수호·포식 존재 암헤흐 (CC BY 2.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '암헤흐(Am-heh)는 고대 이집트 명계(두아트)의 ‘불의 호수’에 서식하며 죄지은 영혼이나 수백만의 망자를 삼킨다고 전해지는 위험한 명계 악령이다. 인간의 신체에 사나운 사냥개(또는 자칼)의 머리를 지닌 모습으로 묘사되며, 오직 창조신 아툼(Atum)만이 그를 제압할 수 있다고 기록됐다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 ‘암-헤흐(ꜥm-ḥḥ)’는 ‘수백만을 삼키는 자’ 또는 ‘영원을 집어삼키는 자’라는 뜻이다. 신왕국 시대의 《사자의 서》 제175장과 《관문의 서》 등 장례 문헌에서 망자가 명계를 통과할 때 반드시 주문을 외워 피해야 하는 공포의 포식자로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에서 암헤흐는 명계의 심판을 통과하지 못한 영혼들을 불의 호수로 끌어들이는 존재로, 심장을 삼키는 아미트(Ammit)와 함께 고대 이집트인들이 내세에서 가장 두려워한 ‘완전한 소멸(두 번째 죽음)’을 상징했다. 호렘헤브의 무덤(KV57) 벽화에도 명계의 위험한 문지기 중 하나로 그려져 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['이집트 신화 전문 백과와 오컬트·판타지 테이블탑 게임에서 아미트와 나란히 명계의 불타는 호수를 지키는 개 머리 악령으로 간간이 차용된다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Tomb of Horemheb (KV57), Am-heh',
+          url: 'https://commons.wikimedia.org/wiki/File:La_Tombe_de_Horemheb_cropped.jpg'
+        },
+        {
+          label: 'Wikipedia — Am-heh',
+          url: 'https://en.wikipedia.org/wiki/Am-heh'
+        }
+      ]
+    }
+  },
+  {
+    id: 'babi',
+    no: 204,
+    nameKo: '바비',
+    nameEn: 'BABI',
+    nameOrig: 'Bꜣbj / Babi',
+    aliases: ['바바', '바바비', 'Baba', 'Bebon'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '괴수', '악마'],
+    summary: '붉은 귀와 푸른 엉덩이를 지닌 난폭한 거대 개코원숭이 형상으로, 명계의 뱃사공 옆에 앉아 불의한 망자의 내장을 탐식한다는 고대 이집트의 괴수.',
+    culture: ['고대 이집트 장례 문헌·명계 신화'],
+    origin: {
+      firstRecorded: '고왕국 《피라미드 텍스트》(기원전 24세기경) 및 신왕국 《사자의 서》 제125장',
+      culture: '고대 이집트 하마드리아스 개코원숭이 신격화 및 명계 포식 전승',
+      spread: '이집트 전역의 장례 문헌 및 그리스·로마기 전승(베본)',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'am-heh', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 《사자의 서》 불의 호수에서 악인의 영혼을 탐식하는 명계 포식자 계보' }
+    ],
+    relatedIds: ['am-heh'],
+    ready: true,
+    red: {
+      image: 'media/red/babi.webp',
+      epigraph: '나루터 어둠 속 거대한 송곳니가 드러난 밤, 강을 건넌 자는 돌아오지 못했다.',
+      paragraphs: [
+        '고대 신전 터 인근 강변 폐허에서 야간 순찰대가 회수한 구형 스마트폰에 짧은 영상이 남아 있었다. 무너진 돌기둥 위에 성인보다 훨씬 큰 텁수룩한 회갈색 개코원숭이 형상의 거수가 웅크린 채 붉게 찢어진 입가로 짐승의 내장을 뜯어 먹고 있었고, 발소리에 고개를 돌리며 길게 송곳니를 드러낸 순간 화면이 꺼졌다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '바비는 《피라미드 텍스트》와 《사자의 서》에 기록된 고대 이집트 개코원숭이 신령이나, 위키미디어 공용에 현대 벡터 그림 외 검증된 고대 파피루스·유물 단독 사진이 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바비(Babi, 또는 바바)는 고대 이집트 신화에서 하마드리아스 개코원숭이(망토개코원숭이)가 신격화된 난폭하고 피에 굶주린 명계의 존재다. 붉은 귀와 푸른 엉덩이, 날카로운 송곳니를 지닌 거대한 개코원숭이 모습으로 묘사되며, 명계의 불의 호수 가에 앉아 의롭지 못한 망자들의 내장을 잡아먹는다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘바비(Bꜣbj)’는 ‘개코원숭이들의 황소(우두머리)’라는 뜻으로 해석된다. 《피라미드 텍스트》에서부터 강력한 남성적 생명력과 폭력성을 동시에 지닌 존재로 등장했으며, 지혜의 신 토트의 차분한 개코원숭이 도상과 뚜렷한 대조를 이루었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《사자의 서》 제125장 ‘심장의 무게 달기’ 심판에서 바비는 불의 호수 곁을 지키며 심판에 떨어진 악인의 창자를 탐식하는 포식자로 언급된다. 망자들은 바비에게 잡아먹히지 않기 위해 특별한 보호 주문을 외워야 했으며, 한편으로는 그 강력한 생명력 덕분에 사후 세계에서도 기력을 잃지 않게 해 달라는 기원의 대상이 되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 이집트 신화의 잘 알려지지 않은 잔혹한 괴수로서 신화 백과, 소설 《케인 연대기》, 인디 호러·판타지 RPG에서 명계의 광포한 영장류 괴수로 간간이 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Babi (mythology)',
+          url: 'https://en.wikipedia.org/wiki/Babi_(mythology)'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Egyptian religion (Underworld)',
+          url: 'https://www.britannica.com/topic/ancient-Egyptian-religion'
+        }
+      ]
+    }
+  },
+  {
+    id: 'pishacha',
+    no: 205,
+    nameKo: '피샤차',
+    nameEn: 'PISHACHA',
+    nameOrig: 'पिशाच / Piśāca',
+    aliases: ['비사차', '비사자', 'Pisacha'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '악마', '언데드', '변신'],
+    summary: '화장터와 어두운 폐허를 배회하며 시신의 살점을 탐식하고 산 사람의 몸에 빙의해 광기와 병을 일으킨다는 인도 신화의 식인 악귀.',
+    culture: ['인도 힌두·불교·자이나 문헌 전승'],
+    origin: {
+      firstRecorded: '《아타르바베다》(기원전 1000년경) · 《마하바라타》 및 11세기 소마데바 《카타사리트사가라》',
+      culture: '고대 인도 베다·서사시 화장터 악귀 신앙',
+      spread: '인도 전역 및 동남아시아·동아시아 불교(비사차/비사자) 전파',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/pishacha.webp',
+      epigraph: '화장터 재가 식어 갈 무렵, 검게 여윈 그림자가 어둠 속에서 뼈를 씹으며 낄낄거렸다.',
+      paragraphs: [
+        '강변 야외 화장터 외곽을 비추던 야간 방범 카메라에 섬뜩한 1프레임이 걸렸다. 꺼져 가는 장작더미 연기 너머, 가죽이 뼈에 달라붙을 만큼 앙상하고 혈관이 시퍼렇게 불거진 검붉은 인체가 네 발로 기어 다가와 탄화된 뼈를 물어뜯고 있었고, 경비원 손전등이 비추자 안개 속으로 흐릿하게 녹아들듯 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/pishacha.webp',
+      caption: '16세기 무굴 시대 《카타사리트사가라》 사본 삽화 — 앙상하고 기괴한 모습으로 묘사된 인도 전승의 피샤차(식인 악귀) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '피샤차(Piśāca, 한역 비사차·毘舍遮)는 힌두교와 불교 신화에서 어둠을 좋아하고 화장터·전장·교차로를 배회하며 인간의 살점과 정기를 탐식하는 하급 식인 악귀다. 붉고 튀어나온 눈, 불거진 핏줄, 검게 여윈 몸을 지니며 자유자재로 모습을 감추거나 변신할 수 있다고 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어 ‘피샤차’는 ‘날고기를 먹는 자’라는 뜻으로 해석되며, 이미 기원전 1000년경의 《아타르바베다》에 피샤차를 쫓는 주술 찬가가 수록되어 있을 만큼 역사가 깊다. 라크샤사(나찰)·베탈라와 함께 인도 3대 야행 악귀 계보를 이룬다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '피샤차는 산 사람의 몸에 들어가 정신을 교란하고 광기나 원인을 알 수 없는 열병을 일으킨다고 믿어졌으며, 이를 쫓기 위해 아유르베다 의학과 힌두 의례에서는 특정 만트라와 약초 훈증을 사용했다. 불교에서는 사천왕 중 지국천왕의 권속인 ‘비사자(毘舍遮)’로 편입되어 불법을 수호하는 역할도 맡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['인도 공포 영화와 드라마, 《여신전생》·《페르소나》 시리즈, 《던전 앤 드래곤》 등에서 화장터와 빙의를 상징하는 대표적 인도계 악귀로 등장한다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Folio from Kathasaritsagara (Pishacha)',
+          url: 'https://commons.wikimedia.org/wiki/File:Folio_from_Kathasaritsagara.JPG'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Pishacha',
+          url: 'https://www.britannica.com/topic/pishacha'
+        },
+        {
+          label: 'Wikipedia — Pishacha',
+          url: 'https://en.wikipedia.org/wiki/Pishacha'
+        }
+      ]
+    }
+  },
+  {
+    id: 'barong',
+    no: 206,
+    nameKo: '바롱',
+    nameEn: 'BARONG',
+    nameOrig: 'Barong',
+    aliases: ['바롱 케트', '바롱 마찬', 'Barong Ket'],
+    region: 'south-asia',
+    regionLabel: 'INDONESIA',
+    caseType: 'entity',
+    tags: ['인도', '괴수', '요정'],
+    summary: '두꺼운 털갈기와 붉은 얼굴, 튀어나온 눈과 턱수염을 지닌 사자·호랑이 형상으로 숲의 정령들을 이끌고 흑마술 여왕 랑다와 맞선다는 발리의 수호 영수.',
+    culture: ['인도네시아 발리 힌두 신화·민속'],
+    origin: {
+      firstRecorded: '발리 전통 힌두 사원 의례 및 바롱·랑다 가면극(19~20세기 트로펜 박물관 민족지 소장품)',
+      culture: '인도네시아 발리 고대 애니미즘과 힌두 신앙의 결합',
+      spread: '발리 전역 및 인도네시아·자바 민속 공연',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'rangda', type: 'influenced_by', confidence: 'confirmed', note: '발리 힌두 가면극의 르와 비네다 이원 균형에서 대립하는 쌍벽' }
+    ],
+    relatedIds: ['rangda'],
+    ready: true,
+    red: {
+      image: 'media/red/barong.webp',
+      epigraph: '밀림 안개 속에서 붉은 얼굴의 거대한 털짐승이 포효하자 마을을 덮치던 역병 바람이 멎었다.',
+      paragraphs: [
+        '열대 고원 마을 외곽 사원 숲길에 설치된 야간 야생동물 감시 카메라에 기괴한 대형 개체가 포착됐다. 두꺼운 백발 갈기와 검은 털로 덮인 소형 트럭 크기의 사족 짐승이 붉게 달아오른 짧은 주둥이와 둥근 눈을 번뜩이며 숲길을 가로막고 서 있었고, 그날 밤 마을로 번지던 원인 불명의 가축 폐사가 거짓말처럼 멈췄다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/barong.webp',
+      caption: '트로펜 박물관 소장 발리 전통 바롱 마찬(호랑이 바롱) 목조 가면(TMnr 5572-32) — 붉은 얼굴과 굵은 눈·송곳니 도상 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바롱(Barong)은 인도네시아 발리 힌두 신화에서 선과 숲의 수호 정령(바나스파티 라자)을 이끄는 사자·호랑이·멧돼지 형상의 영수다. 가장 대표적인 ‘바롱 케트(Barong Ket)’는 사자·호랑이·소·용의 특징이 섞인 장엄하고도 기괴한 붉은 얼굴과 턱수염, 길게 늘어진 갈기 털을 지닌 모습으로 표현된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '발리 고대 토착 정령 신앙의 숲의 왕 ‘바나스파티 라자(Banaspati Raja)’와 힌두교·중국 사자춤 양식이 오랜 세월에 걸쳐 융합하며 형성됐다. 지역과 마을에 따라 사자형(바롱 케트), 멧돼지형(바롱 방칼), 호랑이형(바롱 마찬), 거인형(바롱 란둥) 등 다양한 변종이 수호신으로 모셔진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전통 의례극에서 바롱은 흑마술 악령 여왕 랑다(Rangda)의 저주에 걸려 스스로를 찌르려 하는 마을 전사들을 영력으로 지켜 내며 끝없는 균형 싸움을 벌인다. 마을에 역병이나 흉사가 돌면 사원에 보관된 신성한 바롱을 꺼내어 마을 골목을 행진시키며 액운을 쫓아낸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '발리 전통 문화의 상징으로 세계 각국에 소개되었으며, 《여신전생》·《페르소나》 시리즈에서 번개 속성의 신수 바롱으로, 《파이널 판타지》와 보드게임·판타지 창작물에서도 랑다와 짝을 이루는 수호 괴수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Tropenmuseum Barong Macan Mask (TMnr 5572-32)',
+          url: 'https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Houten_masker_voorstellende_Barong_Macan_TMnr_5572-32.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Barong',
+          url: 'https://www.britannica.com/topic/Barong'
+        },
+        {
+          label: 'Wikipedia — Barong (mythology)',
+          url: 'https://en.wikipedia.org/wiki/Barong_(mythology)'
+        }
+      ]
+    }
+  },
+  {
+    id: 'nasnas',
+    no: 207,
+    nameKo: '나스나스',
+    nameEn: 'NASNAS',
+    nameOrig: 'نسناس / Nasnās',
+    aliases: ['니스나스', '반신괴인', 'Nisnas'],
+    region: 'middle-east',
+    regionLabel: 'ARABIA',
+    caseType: 'entity',
+    tags: ['중동', '악마', '괴수'],
+    summary: '마치 칼로 세로로 반을 가른 듯 반쪽 머리, 한쪽 눈, 팔 하나, 다리 하나만 지닌 채 사막을 놀라운 속도로 뛰어다닌다는 아라비아의 기형 반신 괴물.',
+    culture: ['아라비아 이슬람 중세 박물지·《천일야화》 전승'],
+    origin: {
+      firstRecorded: '9세기 알자히즈 《동물지》 · 13세기 알카즈위니 《피조물의 경이》 및 《천일야화》',
+      culture: '중세 아라비아·예멘(하드라마우트) 사막 민속 및 박물지 전승',
+      spread: '아라비아 반도·이집트·페르시아 및 《천일야화》 번역권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nasnas.webp',
+      epigraph: '사막 밤길을 한 발로 튀어 가로지른 그림자는 정확히 세로로 반쪽만 남아 있었다.',
+      paragraphs: [
+        '건조 사막 고속도로를 야간 주행하던 화물차 운전사의 블랙박스 영상이 신고됐다. 전조등 불빛이 비춘 모래 둔덕 위로 사람 키만 한 기형 인체가 외다리 하나로 껑충껑충 뛰어 도로를 건넜는데, 정지 컷을 확인하자 몸통 오른쪽 절반이 아예 없이 왼쪽 눈·팔·다리 반쪽만 매끈하게 닫힌 채 움직이고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/nasnas.webp',
+      caption: '알카즈위니 《피조물의 경이》(1717년 필사본, 월터스 미술관 W.659) — 한쪽 팔과 한쪽 다리만 지닌 반신 존재 나스나스 세 마리 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '나스나스(Nasnās, نسناس)는 아라비아 민속과 중세 이슬람 박물지에 기록된 극도로 기괴한 반신(半身) 괴물이다. 마치 인간의 몸을 세로로 정확히 반으로 쪼갠 것처럼 머리 반쪽, 눈 하나, 팔 하나, 다리 하나만을 지니고 있으며, 그 외다리 하나로 놀라운 속도와 민첩성으로 뛰어다닌다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '9세기 아랍 문호 알자히즈의 《동물지》와 13세기 학자 자카리야 알카즈위니의 《피조물의 경이(Ajā\'ib al-makhlūqāt)》에 상세히 수록됐다. 전승에서는 악마적 진(Jinn)의 하위 종족인 ‘시크(Shiq)’와 인간 사이에서 태어난 후손으로 여겨졌으며, 주로 예멘의 하드라마우트 사막과 오만 일대에 서식한다고 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《천일야화》의 〈현자와 나스나스〉 일화에서는 사람의 말을 유창하게 구사하고 시를 읊을 줄 알며, 사막의 베두인족에게 사냥당해 식용으로 쓰였다는 기이한 이야기도 전한다. 반면 19세기 영국의 동양학자 에드워드 윌리엄 레인이 채록한 판본에서는 접촉하는 것만으로 사람의 살을 녹여 버리는 치명적 괴물로 묘사되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '호르헤 루이스 보르헤스의 《상상동물사전》에 수록되면서 서구 문학계에 널리 알려졌으며, 중동 신화 기반 게임과 《던전 앤 드래곤》·인디 호러 창작물에서 불완전한 반신 괴이의 대표 원형으로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Walters W.659, Qazwini Manuscript (Nasnas)',
+          url: 'https://commons.wikimedia.org/wiki/File:Muhammad_ibn_Muhammad_Shakir_Ruzmah-%27i_Nathani_-_A_Camel_and_Three_Strange_Single-handed_and_Single-legged_Creatures_-_Walters_W659143A_-_Full_Page.jpg'
+        },
+        {
+          label: 'Wikipedia — Nasnas',
+          url: 'https://en.wikipedia.org/wiki/Nasnas'
+        }
+      ]
+    }
+  },
+  {
+    id: 'orthrus',
+    no: 208,
+    nameKo: '오르트로스',
+    nameEn: 'ORTHRUS',
+    nameOrig: 'Ὄρθρος / Orthros',
+    aliases: ['오르토스', '오르투스', 'Orthos'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '키메라'],
+    summary: '두 개의 사나운 개 머리와 뱀이 꿈틀거리는 꼬리를 지니고 거인 게리온의 붉은 소 떼를 지키다 헤라클레스에게 쓰러진 그리스 신화의 쌍두 번견.',
+    culture: ['고대 그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》(기원전 7세기) 및 기원전 6세기 아티카 적회식 도기(에우프로니오스 킬릭스)',
+      culture: '고대 그리스 헤라클레스 12과업 및 티폰·에키드나 괴수 계보',
+      spread: '그리스·로마 고전 문학 및 서구 판타지 도감',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/orthrus.webp',
+      epigraph: '붉은 소 떼 너머, 하나의 목에서 두 개의 사냥개 주둥이가 동시에 짖었다.',
+      paragraphs: [
+        '해안 목초지 외곽의 가축 습격 현장을 수색하던 농장주의 야간 스마트폰 영상이 제출됐다. 안개 낀 목책 너머로 대형 맹견 체격의 어두운 개과 짐승이 목에서 두 갈래로 갈라진 머리를 낮게 숙여 으르렁거리고 있었으며, 등 뒤로 뻗은 길고 매끈한 꼬리 끝이 뱀처럼 고개를 쳐든 채 흔들리는 모습이 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/orthrus.webp',
+      caption: '기원전 500년경 에우프로니오스 작 아티카 적회식 도기(뮌헨 고대유물박물관 2620) — 헤라클레스에게 쓰러진 쌍두 번견 오르트로스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '오르트로스(Ὄρθρος, 또는 오르토스)는 그리스 신화에서 티폰과 에키드나 사이에서 태어난 두 머리의 거대한 사냥개다. 저승을 지키는 세 머리 개 케르베로스의 형제이며, 두 개의 개 머리와 뱀으로 이루어진 꼬리를 지닌 모습으로 고대 그리스 도기화에 생생히 그려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 고대 그리스어로 ‘이른 새벽’을 뜻하는 ‘오르트로스(ὄρθρος)’와 연결되며, 비교신화학에서는 인도 《리그베다》의 폭풍 악마 브리트라(Vṛtra)와 어원을 공유한다는 설도 제기된다. 헤시오도스의 《신통기》에서 스핑크스와 네메아의 사자의 아비로도 언급된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오르트로스는 세상의 서쪽 끝 에리테이아 섬에서 세 몸의 거인 게리온의 붉은 소 떼를 지키는 번견이었다. 헤라클레스의 열 번째 과업 때 소 떼를 훔치러 온 헤라클레스에게 덤벼들었으나, 올리브 나무 몽둥이에 두 머리를 강타당해 목동 에우리티온과 함께 최후를 맞았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '케르베로스의 동생이자 쌍두 사냥개라는 선명한 특징 덕분에 《여신전생》·《페르소나》·《파이널 판타지》·《던전 앤 드래곤》 등 수많은 RPG 게임에서 화염이나 명계 속성의 쌍두 마수로 꾸준히 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Euphronios Cup, Orthrus (Staatliche Antikensammlungen 2620)',
+          url: 'https://commons.wikimedia.org/wiki/File:Orthos_Staatliche_Antikensammlungen_2620.jpg'
+        },
+        {
+          label: 'Wikisource — Hesiod, Theogony',
+          url: 'https://en.wikisource.org/wiki/Theogony'
+        },
+        {
+          label: 'Wikipedia — Orthrus',
+          url: 'https://en.wikipedia.org/wiki/Orthrus'
+        }
+      ]
+    }
+  },
+  {
+    id: 'myling',
+    no: 209,
+    nameKo: '밀링',
+    nameEn: 'MYLING',
+    nameOrig: 'Myling / Utburd',
+    aliases: ['우트부르드', '밀링겐', 'Utburd', 'Utbörding'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '유령', '괴담'],
+    summary: '이름 없이 숲속에 버려진 영아의 원혼으로, 밤길 나그네의 등에 올라타 무덤까지 업어 달라고 보채며 걸을수록 바위처럼 무거워진다는 북유럽의 괴이.',
+    culture: ['스칸디나비아(스웨덴·노르웨이·핀란드) 민속'],
+    origin: {
+      firstRecorded: '17~19세기 스웨덴·노르웨이 민속 채록(《스웨덴 민담집》 및 노르웨이 우트부르드 전승)',
+      culture: '스칸디나비아 미세례 영아 유기 금기 및 매장 민속',
+      spread: '스웨덴·노르웨이·덴마크·핀란드·아이슬란드(우트부르두르)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/myling.webp',
+      epigraph: '숲길의 아기 울음이 멎은 직후, 나그네의 어깨가 바위처럼 짓눌렸다.',
+      paragraphs: [
+        '북부 침엽수림 야간 트레킹 중 탈진해 구조된 등산객의 소형 바디캠 영상이 회수됐다. 흙과 낙엽으로 뒤덮인 비탈길에서 창백하고 왜소한 어린아이 형상이 젖은 흙덩이처럼 웅크린 채 울부짖다가, 촬영자가 돌아서는 찰나 시야 가장자리로 매달리듯 뛰어오르며 화면이 급격히 지면 쪽으로 짓눌렸다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '밀링(우트부르드)은 스칸디나비아 구비 민담으로 전승된 영아 원혼으로, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '밀링(스웨덴어 Myling, 노르웨이어 Utburd)은 스칸디나비아 민속에서 세례를 받거나 정식으로 매장되지 못한 채 숲속이나 마루 밑에 버려져 죽은 영아의 원혼이다. 밤중에 숲길을 지나는 나그네를 따라다니며 구슬프게 울거나, 등에 올라타 교회 묘지까지 데려다 달라고 요구하는 음산한 존재로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스웨덴어 ‘밀링(Myling)’은 고대어 ‘미르딩(myrding, 살해된 자)’에서, 노르웨이어 ‘우트부르드(Utburd)’는 ‘밖으로 내다 버려진 아이’에서 각각 유래했다. 기독교화 이전 북유럽의 영아 유기 관습과 기독교화 이후의 미세례 영아 매장 금기가 겹치면서 깊은 죄책감과 공포의 민담으로 굳어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 밀링을 등에 업고 교회 묘지로 걸어가는 동안 아이의 몸무게가 한 걸음마다 바위처럼 무거워져, 끝내 묘지 담장에 닿기 전에 사람이 땅속으로 짓눌려 죽고 만다. 유일하게 원혼을 달래는 방법은 묘지 안으로 밀어 넣어 주거나 그 자리에서 즉석으로 이름을 지어 불러 주는 것이었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '북유럽 민속 호러 게임 《브램블: 산의 왕》과 《파스모포비아》, 《위쳐 3》의 보츨링(Botchling) 등 현대 공포·다크 판타지 작품에서 비극적이고 섬뜩한 영아 원령 모티프로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Myling',
+          url: 'https://en.wikipedia.org/wiki/Myling'
+        },
+        {
+          label: 'Wikipedia — Utburd',
+          url: 'https://en.wikipedia.org/wiki/Utburd'
+        }
+      ]
+    }
+  },
+  {
+    id: 'redcap',
+    no: 210,
+    nameKo: '레드캡',
+    nameEn: 'REDCAP',
+    nameOrig: 'Redcap / Powrie',
+    aliases: ['파우리', '던터', '붉은 모자', 'Powrie', 'Dunter'],
+    region: 'europe',
+    regionLabel: 'SCOTLAND',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '악마', '괴담'],
+    summary: '잉글랜드와 스코틀랜드 국경의 폐허 성채에 살며, 모자의 핏빛이 마르면 죽기 때문에 여행자를 습격해 피로 모자를 적신다는 쇠부츠 난쟁이 악귀.',
+    culture: ['스코틀랜드·잉글랜드 국경(보더스) 민속'],
+    origin: {
+      firstRecorded: '1802년 월터 스콧 《스코틀랜드 국경의 음유시》 및 19세기 존 라이든·윌리엄 헨더슨 민속 채록',
+      culture: '스코틀랜드·잉글랜드 국경 지대 폐성채·유혈 역사 민속',
+      spread: '영국 북부 보더스 지역 및 영미권 판타지 전반',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/redcap.webp',
+      epigraph: '폐허 성채 돌계단에 쇠구두 소리가 울릴 때마다, 젖은 천 모자 끝에서 검은 핏방울이 떨어졌다.',
+      paragraphs: [
+        '오래된 석조 폐성채를 야간 탐험하던 도시 탐험가의 핸드헬드 캠코더가 탑 아래 잔해에서 회수됐다. 곰팡이 낀 아치 통로 어둠 속, 허리 높이의 구부정한 왜소한 노인이 녹슨 쇠장화를 끌며 쇠창을 쥔 채 서 있었는데, 머리에 눌러쓴 천 모자가 검붉은 액체로 흥건히 젖어 반짝이는 순간 카메라가 바닥으로 굴러떨어졌다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '레드캡은 19세기 스코틀랜드 국경 민속 채록 문헌으로 전해진 존재이나, 위키미디어 공용에 당사자를 묘사한 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '레드캡(Redcap, 또는 파우리·던터)은 스코틀랜드와 잉글랜드 국경 지대의 무너진 성채와 망루에 서식한다고 전해지는 흉포한 난쟁이 요정(고블린)이다. 땅딸막하지만 굵은 근육질의 늙은 남자 모습에 길게 드러난 이빨, 쇠로 만든 무거운 장화, 손에 든 미늘창(파이크), 그리고 희생자의 피로 물들인 붉은 모자가 상징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '중세부터 근세까지 끊임없이 약탈과 학살이 벌어졌던 스코틀랜드·잉글랜드 국경(보더스) 지대의 피비린내 나는 성채 역사에서 비롯했다. 1802년 월터 스콧의 《스코틀랜드 국경의 음유시》와 19세기 민속학자들의 채록집에 허미티지 성의 ‘레드캡 슬라이(Redcap Sly)’ 같은 악명 높은 전승이 기록됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '레드캡은 모자에 묻은 사람의 피가 말라 버리면 스스로 죽기 때문에, 폐성에 비를 피하러 들어온 여행자에게 바위를 굴려 떨어뜨리거나 창으로 찔러 끊임없이 피를 적셔야 한다. 무거운 쇠장화를 신고도 사람보다 훨씬 빠르게 달리며 물리적 힘으로는 제압할 수 없으나, 성경 구절을 소리 내어 읽거나 십자가를 내밀면 비명을 지르며 이빨 하나만 남기고 사라진다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《던전 앤 드래곤》·《패스파인더》·《발더스 게이트 3》·《해리 포터》·《스파이더위크가의 비밀》 등에서 유혈에 집착하는 살인 요정(페이)의 대표 원형으로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Redcap',
+          url: 'https://en.wikipedia.org/wiki/Redcap'
+        },
+        {
+          label: 'Wikisource — Walter Scott, Minstrelsy of the Scottish Border',
+          url: 'https://en.wikisource.org/wiki/Minstrelsy_of_the_Scottish_Border'
+        }
+      ]
+    }
+  },
+  {
+    id: 'cadejo',
+    no: 211,
+    nameKo: '카데호',
+    nameEn: 'CADEJO',
+    nameOrig: 'El Cadejo',
+    aliases: ['엘 카데호', '카데호스', 'El Cadejo', 'Cadejos'],
+    region: 'americas-other',
+    regionLabel: 'CENTRAL AMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '괴수', '유령', '괴담'],
+    summary: '밤늦게 홀로 걷는 나그네 뒤를 쇠사슬 끌리는 소리와 함께 조용히 따라붙으며, 흰 개는 지켜 주고 검은 개는 영혼을 빼앗아 간다는 중앙아메리카의 쌍둥이 영견.',
+    culture: ['중앙아메리카(과테말라·엘살바도르·온두라스·멕시코 남부) 민속'],
+    origin: {
+      firstRecorded: '중앙아메리카 마야 수호령(나우알) 신앙과 식민지기 스페인 민속의 결합(19~20세기 구비 채록)',
+      culture: '중앙아메리카 메스티소·마야 야간 수호/재앙 영견 전승',
+      spread: '멕시코 남부·과테말라·엘살바도르·니카라과·코스타리카 전역',
+      certainty: 'probable'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/cadejo.webp',
+      epigraph: '자정 골목 쇠사슬 소리가 멎자, 염소 발굽의 검은 개가 등 뒤를 맴돌았다.',
+      paragraphs: [
+        '산간 마을 외곽 골목을 귀가하던 주민의 야간 스마트폰 영상이 파출소에 접수됐다. 희미한 가로등 불빛 아래 젖은 돌길 끝자락에서 송아지만 한 털북숭이 검은 개가 목에 녹슨 사슬을 감은 채 앞발의 갈라진 염소 발굽으로 흙을 긁으며 촬영자의 뒤를 묵묵히 따라오고 있었고, 골목 모퉁이를 돌자 발소리째 감쪽같이 사라졌다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '카데호는 중앙아메리카 구비 민담으로 전승된 야간 영견으로, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '카데호(El Cadejo)는 과테말라·엘살바도르·온두라스·코스타리카·멕시코 남부 등 중앙아메리카 전역에 전해지는 초자연적인 대형 개 형상의 정령이다. 대개 선한 흰 카데호와 사악한 검은 카데호 한 쌍으로 나뉘며, 붉게 충혈된 눈, 염소의 발굽, 목에 감긴 쇠사슬을 끌고 밤길 나그네 뒤를 따라다니는 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스페인어 ‘카데호(cadejo, 엉킨 털뭉치·실타래)’에서 이름이 유래했다는 설이 있으며, 마야·나와 원주민의 동물 수호령(나우알) 신앙과 식민지 시대 스페인의 검은 개(블랙 독) 전설이 결합하면서 중앙아메리카 특유의 이원적 민속 존재로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '흰 카데호는 밤늦게 귀가하는 취객이나 길을 잃은 나그네의 뒤를 묵묵히 따라가며 도적과 검은 카데호로부터 지켜 준다. 반면 검은 카데호는 술에 취해 방황하는 이에게 다가가 최면을 걸고 정신을 빼앗거나 영혼을 끌고 간다고 믿어졌다. 뒤를 따라오는 카데호에게 등을 돌리거나 말을 걸어서는 안 된다는 금기가 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '과테말라의 노벨문학상 수상 작가 미겔 앙헬 아스투리아스의 《과테말라 전설집》(1930)에 수록되며 문학적 명성을 얻었고, 중남미 공포 영화와 애니메이션·게임에서 밤길의 기이한 추적자 모티프로 꾸준히 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Cadejo',
+          url: 'https://en.wikipedia.org/wiki/Cadejo'
+        },
+        {
+          label: 'Wikipedia (ES) — Cadejo',
+          url: 'https://es.wikipedia.org/wiki/Cadejo'
+        }
+      ]
+    }
+  },
+  {
+    id: 'aswang',
+    no: 212,
+    nameKo: '아스왕',
+    nameEn: 'ASWANG',
+    nameOrig: 'Aswang',
+    aliases: ['티크티크', '왁왁', 'Tiktik', 'Wakwak'],
+    region: 'south-asia',
+    regionLabel: 'PHILIPPINES',
+    caseType: 'entity',
+    tags: ['인도', '악마', '변신', '괴담'],
+    summary: '낮에는 평범한 이웃으로 지내다 밤이 되면 거대한 들개나 기형 야수로 변해 지붕 위로 올라가 임산부와 병자의 피·내장을 노린다는 필리핀의 변신 식인귀.',
+    culture: ['필리핀 비사야·타갈로그 민속'],
+    origin: {
+      firstRecorded: '16세기 스페인 식민지 선교사 후안 데 플라센시아(Juan de Plasencia, 1589) 민족지 보고서',
+      culture: '필리핀 군도 원주민 야행 변신 식인귀·주술 신앙',
+      spread: '필리핀 전역(특히 파나이·네그로스·비콜·비사야 제도)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/aswang.webp',
+      epigraph: '지붕 위에서 새 울음이 멀어질수록, 창문 너머의 포식자는 오히려 코앞까지 다가와 있었다.',
+      paragraphs: [
+        '열대 농촌 가옥 뒤편 양철 지붕 위를 비춘 주민의 야간 스마트폰 영상이 경찰에 제출됐다. 젖은 야자나무 그늘 아래, 사람의 팔다리 관절이 들개처럼 뒤틀린 채 네 발로 지붕 마루를 기어가는 여인이 길고 가느다란 검은 혀를 틈새로 밀어 넣고 있었고, 손전등 불빛이 닿자 기괴한 짖는 소리를 내며 어둠 속으로 뛰어내렸다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '아스왕은 16세기 스페인 선교사 보고서와 필리핀 구비 민속으로 전승된 존재이나, 위키미디어 공용에 현대 창작 스케치 외 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아스왕(Aswang)은 필리핀 민속에서 가장 두려운 존재로 꼽히는 야행성 변신 식인귀이자 흡혈 괴이다. 낮에는 수줍고 조용한 마을 주민으로 생활하다가 밤이 되면 거대한 검은 개·멧돼지·박쥐 혹은 기형적인 야수로 변해 임산부의 태아나 병든 이의 간과 심장을 노린다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1589년 스페인 프란치스코회 선교사 후안 데 플라센시아가 필리핀 원주민의 신앙을 기록한 보고서에 ‘오수앙(Osuang)’이라는 이름으로 처음 문헌화됐으며, 비사야 지역에서 특히 공포의 대상이었다고 전해진다. 필리핀 민속학에서는 흡혈귀(틱틱)·변신수·구울·마녀 등 여러 야행 괴이를 아우르는 포괄 명칭으로도 쓰인다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 아스왕이 접근할 때 나는 ‘틱틱’ 소리는 멀리서 들릴수록 오히려 바로 가까이 와 있다는 뜻이다. 지붕에 올라가 실처럼 가늘고 긴 혀를 천장 틈으로 내려 잠든 임산부의 피를 빨아들이며, 이를 막기 위해 필리핀 농촌에서는 창가에 마늘·소금·가오리 꼬리 채찍(분톳 파기)을 걸어 두는 풍습이 이어져 왔다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '필리핀 공포 영화와 TV 드라마의 핵심 소재이며, 미국 드라마 《그림(Grimm)》·넷플릭스 애니메이션 《트레세(Trese)》·《던전 앤 드래곤》 등을 통해 동남아 대표 민속 호러 괴수로 세계에 알려졌다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Aswang',
+          url: 'https://en.wikipedia.org/wiki/Aswang'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Philippine folklore',
+          url: 'https://www.britannica.com/place/Philippines'
+        }
+      ]
+    }
+  },
+  {
+    id: 'pontianak',
+    no: 213,
+    nameKo: '폰티아낙',
+    nameEn: 'PONTIANAK',
+    nameOrig: 'Pontianak / Kuntilanak',
+    aliases: ['쿤틸라낙', '마티아낙', 'Kuntilanak', 'Matianak'],
+    region: 'south-asia',
+    regionLabel: 'SOUTHEAST ASIA',
+    caseType: 'entity',
+    tags: ['인도', '유령', '언데드', '괴담'],
+    summary: '출산 중 숨진 여인의 원혼으로, 보름달 아래 바나나나무 숲에서 달콤한 꽃향기 뒤에 썩은 악취를 풍기며 긴 손톱으로 남성을 습격한다는 말레이·인도네시아의 원령.',
+    culture: ['말레이시아·인도네시아·싱가포르 말레이 민속'],
+    origin: {
+      firstRecorded: '말레이·자바 구비 민속 및 19세기 영국·네덜란드 식민지 민족지 기록(월터 윌리엄 스킷 《말레이 주술》 1900)',
+      culture: '동남아시아 도서부(말레이 반도·보르네오·자바) 출산 원귀 민속',
+      spread: '말레이시아·인도네시아·싱가포르·브루나이 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/pontianak.webp',
+      epigraph: '밤꽃 향기가 썩은 냄새로 바뀐 순간, 잎사귀 너머로 웃음소리가 떨어졌다.',
+      paragraphs: [
+        '열대 외곽 국도를 주행하던 야간 택시의 블랙박스 영상이 경찰서로 넘어왔다. 빗줄기가 쏟아지는 도로 옆 바나나나무 숲 그늘 아래, 피 얼룩이 밴 흰 천을 걸친 긴 흑발의 여인이 고개를 뒤로 꺾은 채 맨발로 서 있었고, 전조등이 스치자 날카로운 손톱을 치켜들며 차창 쪽으로 급격히 튀어 올랐다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '폰티아낙(쿤틸라낙)은 말레이·인도네시아 구비 민담으로 전승된 원령으로, 위키미디어 공용에 검증된 고전 단독 삽화가 존재하지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '폰티아낙(말레이시아어 Pontianak) 또는 쿤틸라낙(인도네시아어 Kuntilanak)은 동남아시아 말레이 문화권에서 가장 유명한 여성 원령이다. 출산 도중 숨진 여인의 한(恨)이 서려 생겨난다고 믿어지며, 창백한 얼굴에 긴 검은 머리카락, 피가 묻은 흰 옷을 입고 바나나나무 근처에 나타난다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '말레이어 ‘페렘푸안 마티 베라낙(perempuan mati beranak, 출산 중 죽은 여자)’이 줄어든 말로 해석된다. 1900년 월터 윌리엄 스킷의 《말레이 주술(Malay Magic)》에 상세히 채록됐으며, 인도네시아 서칼리만탄의 주도 ‘폰티아낙(Pontianak)’ 시의 지명 전설과도 깊이 얽혀 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 폰티아낙이 나타날 때는 먼저 진한 프랑지파니(플루메리아) 꽃향기가 퍼졌다가 곧바로 시체 썩는 악취로 바뀐다. 아기 울음소리나 날카로운 웃음소리로 사람을 유인해 긴 손톱으로 배를 갈라 내장을 꺼내 먹으며, 뒷목의 구멍에 쇠못을 박으면 평범한 여인으로 묶어 둘 수 있다는 기이한 퇴치법이 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '1950년대 싱가포르·말레이시아의 고전 《폰티아낙》 영화 시리즈를 시작으로 인도네시아 《쿤틸라낙》 공포 영화, 게임 《드레드아웃》 등 동남아 호러 대중문화의 간판 아이콘으로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Pontianak (folklore)',
+          url: 'https://en.wikipedia.org/wiki/Pontianak_(folklore)'
+        },
+        {
+          label: 'Archive.org — W. W. Skeat, Malay Magic (1900)',
+          url: 'https://archive.org/details/malaymagicbeingi00skea'
+        }
+      ]
+    }
+  },
+  {
+    id: 'al',
+    no: 214,
+    nameKo: '알',
+    nameEn: 'AL',
+    nameOrig: 'آل / Ալ / Albasty',
+    aliases: ['알바스티', '알크', 'Albasty', 'Alk'],
+    region: 'middle-east',
+    regionLabel: 'PERSIA · CENTRAL ASIA',
+    caseType: 'entity',
+    tags: ['중동', '악마', '괴담'],
+    summary: '헝클어진 붉은 머리와 놋쇠 이빨, 흙투성이 손톱을 지닌 채 산모의 방에 숨어들어 간과 폐를 빼내 강물에 씻어 먹으려 한다는 페르시아·중앙아시아의 고대 악령.',
+    culture: ['페르시아·아르메니아·중앙아시아 민속'],
+    origin: {
+      firstRecorded: '페르시아·아르메니아·튀르크 구비 민속 및 19세기 이란·코카서스 민족지 채록',
+      culture: '서아시아·페르시아·중앙아시아 산후열·출산 금기 악령 신앙',
+      spread: '이란·아르메니아·아프가니스탄·중앙아시아(알바스티) 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/al.webp',
+      epigraph: '산모의 방 문틈으로 흙냄새와 쇠비린내가 스며든 밤, 베개 밑의 쇠칼이 새까맣게 녹슬어 있었다.',
+      paragraphs: [
+        '고원 외곽 흙벽돌 민가의 출산 직후 산실을 비추던 야간 감시 카메라에 섬뜩한 침입자가 찍혔다. 열린 창틀 너머 어둠 속, 흙먼지가 엉긴 붉은 머리카락을 늘어뜨린 마른 노파가 놋쇠빛 송곳니를 드러낸 채 침대 곁으로 몸을 숙이고 있었고, 집주인이 총을 쏘며 뛰어들자 피 묻은 천 보따리를 떨어뜨린 채 냇가 쪽으로 달아났다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '알(알바스티·알크)은 페르시아·아르메니아·중앙아시아 구비 민속과 출산 금기 주술로 전승된 존재로, 위키미디어 공용에 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '알(페르시아어 Āl, 아르메니아어 Alk, 중앙아시아 튀르크어 Albasty)은 이란·코카서스·중앙아시아 전역에 널리 퍼진 고대 악령이다. 주로 흙과 진흙으로 뒤덮인 야윈 노파나 붉은 머리의 기괴한 여성 모습에 놋쇠 이빨과 쇠 손톱을 지닌 채 출산 직후의 산모와 신생아를 노린다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭 ‘알(Āl)’은 페르시아어·튀르크어에서 ‘진홍색·붉은빛’을 뜻하며, 산후 출혈과 산욕열에 대한 고대의 공포가 인격화된 존재로 분석된다. 고대 메소포타미아의 라마슈투(Lamashtu)와 유대 민속의 릴리트(Lilith)와 유사한 출산 악령 계보를 공유하면서도 페르시아·중앙아시아 독자의 민속으로 분화했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 알은 산모가 잠든 틈을 타 몰래 들어가 간(또는 폐)을 꺼내 바구니에 담은 뒤 강물에 씻으러 달려간다. 만약 물에 닿기 전에 가족이 뒤쫓아가 되찾으면 산모가 살아나지만, 물에 닿는 순간 산모는 숨을 거둔다. 이를 막기 위해 출산 후 40일 동안 산모 머리맡에 쇠칼·총·양파·검은 밧줄을 두는 풍습이 이어졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['이란·중앙아시아 민속학 연구서와 공포 소설, 지역 민담 기반 독립 영화에서 산후 금기와 악몽을 상징하는 토착 악령으로 다뤄진다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Encyclopaedia Iranica — Āl (Folkloric Being)',
+          url: 'https://www.iranicaonline.org/articles/al-folkloric-being-that-personifies-puerperal-fever'
+        },
+        {
+          label: 'Wikipedia — Al (folklore)',
+          url: 'https://en.wikipedia.org/wiki/Al_(folklore)'
+        }
+      ]
+    }
+  },
+  {
+    id: 'karkadann',
+    no: 215,
+    nameKo: '카르카단',
+    nameEn: 'KARKADANN',
+    nameOrig: 'کرگدن / Karkadann',
+    aliases: ['카르카잔', '페르시아 외뿔수', 'Karkadan', 'Kargadan'],
+    region: 'middle-east',
+    regionLabel: 'PERSIA · ARABIA',
+    caseType: 'entity',
+    tags: ['중동', '괴수', '키메라'],
+    summary: '이마에 솟은 거대한 검은 외뿔 하나로 코끼리를 들이받아 꿰고 다니다가 기름이 눈에 흘러내려야 비로소 멈춘다는 페르시아·아라비아의 흉포한 거수.',
+    culture: ['페르시아·아라비아·인도 이슬람 중세 박물지 전승'],
+    origin: {
+      firstRecorded: '10세기 이븐 파들란 여행기 · 11세기 알비루니 《인도지》 및 13세기 알카즈위니 《피조물의 경이》',
+      culture: '중세 페르시아·아라비아 박물지 및 《천일야화》 외뿔 거수 전승',
+      spread: '페르시아·아라비아·무굴 인도 및 유럽 유니콘 전설 형성에 영향',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/karkadann.webp',
+      epigraph: '초원 안개 속에서 검은 외뿔 하나가 솟구치자, 거대한 들소 떼가 일제히 흩어져 달아났다.',
+      paragraphs: [
+        '건조 초원 보호구역을 순찰하던 야생동물 감시 차량의 야간 블랙박스에 거대한 외뿔 짐승이 포착됐다. 대형 SUV 차체보다 높은 어두운 가죽 몸통의 사족 거수가 이마 앞쪽으로 길고 굽은 검은 뿔 하나를 곧게 뻗은 채 흙먼지를 일으키며 비포장도로를 가로질러 질주했고, 도로변 철제 표지판이 뿔에 스쳐 두 동강 나 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/karkadann.webp',
+      caption: '알카즈위니 《피조물의 경이》(1717년 필사본, 월터스 미술관 W.659) — 이마에 긴 외뿔을 지닌 카르카단 세밀화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '카르카단(Karkadann, کرگدن)은 중세 페르시아·아라비아와 인도 문헌에 등장하는 흉포한 외뿔 괴수다. 서유럽의 온순한 백마형 유니콘과 달리, 코뿔소·물소·사자·영양의 특징이 섞인 거대하고 난폭한 야수로 묘사되며, 자신의 영역에 들어오는 모든 맹수와 코끼리마저 뿔로 들이받아 쓰러뜨린다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '명칭은 산스크리트어 ‘카르가(khaḍga, 코뿔소·검)’와 페르시아어 ‘카르그(karg)’에서 유래했으며, 현대 페르시아어에서도 코뿔소를 뜻한다. 실제 인도코뿔소(Rhinoceros unicornis)에 대한 목격담이 이븐 파들란, 알비루니, 알카즈위니의 박물지와 《천일야화》 〈신드바드의 두 번째 항해〉를 거치며 신화적 괴수로 증폭됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《천일야화》에서는 카르카단이 거대한 코끼리를 뿔에 꿰어 머리에 이고 다니다가, 뜨거운 햇볕에 코끼리의 기름이 녹아 눈을 덮어 앞이 보이지 않게 되면 하늘에서 내려온 거대 괴조 로크(Roc)에게 둘째 채로 낚아채여 둥지로 끌려간다는 장대한 생태 사슬이 묘사된다. 반면 비둘기의 울음소리를 들으면 흉포함이 가라앉는다는 기이한 약점도 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중세 이슬람 세밀화의 대표적 신화수로 미술사 연구에 자주 인용되며, 《던전 앤 드래곤》·《매직 더 개더링》·《파이널 판타지》 등 게임에서 페르시아계 외뿔 거수로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Walters W.659, Qazwini Manuscript (Karkadann)',
+          url: 'https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_A_Rhinoceros_-_Walters_W659112A_-_Full_Page.jpg'
+        },
+        {
+          label: 'Wikipedia — Karkadann',
+          url: 'https://en.wikipedia.org/wiki/Karkadann'
+        }
+      ]
+    }
+  },
+  {
+    id: 'empusa',
+    no: 216,
+    nameKo: '엠푸사',
+    nameEn: 'EMPUSA',
+    nameOrig: 'Ἔμπουσα / Empousa',
+    aliases: ['엠푸사', '엠포우사', 'Empousa'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '악마', '변신', '괴담'],
+    summary: '한쪽 다리는 차가운 청동, 다른 쪽 다리는 당나귀의 발굽을 지닌 채 불꽃 머리칼을 흩날리며 밤길 여행자를 유혹해 피와 살을 빨아먹는다는 그리스의 변신 요괴.',
+    culture: ['고대 그리스 신화·민속'],
+    origin: {
+      firstRecorded: '아리스토파네스 희극 《개구리》(기원전 405년) 및 필로스트라토스 《티아나의 아폴로니오스전》(3세기)',
+      culture: '고대 그리스 헤카테(Hecate) 수하 야행 악령 신앙',
+      spread: '그리스·로마 고전 문학 및 현대 판타지·호러',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/empusa.webp',
+      epigraph: '밤길 여인의 치마 아래, 당나귀 발굽과 검푸른 청동 다리가 나란히 드러났다.',
+      paragraphs: [
+        '해안 외곽 국도변 쉼터에서 실종된 여행객의 구형 디지털카메라가 배낭 속에서 회수됐다. 희미한 가로등 아래 홀로 서 있던 여인의 하반신이 플래시에 잡혔는데, 왼쪽 발은 털 덮인 당나귀 발굽이었고 오른쪽 다리는 산화된 청동 금속처럼 검푸르게 굳어 비정상적으로 꺾여 있었다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '엠푸사는 아리스토파네스의 《개구리》와 필로스트라토스의 문헌으로 전해진 그리스 야행 악령이나, 위키미디어 공용에 당사자를 묘사한 검증된 고대 유물·고전 단독 삽화가 없어 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '엠푸사(Ἔμπουσα, 복수형 엠푸사이)는 고대 그리스 신화에서 어둠과 주술의 여신 헤카테를 섬기는 야행성 변신 악령이다. 아름다운 여인이나 짐승으로 자유롭게 모습을 바꾸지만, 본래 모습은 한쪽 다리가 청동이고 다른 쪽 다리가 당나귀 발굽이며 불타는 듯한 붉은 머리칼을 지닌 기괴한 외형으로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원전 405년 아리스토파네스의 희극 《개구리》에서 저승으로 내려가는 디오니소스를 겁주는 변신 괴물로 처음 뚜렷이 등장하며, 고대 그리스어로 ‘외다리’를 뜻하는 ‘오노스켈리스(당나귀 다리)’ 전승과 밀접하게 연결된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '3세기 필로스트라토스의 《티아나의 아폴로니오스전》에 따르면, 엠푸사는 코린토스의 젊은 철학자 메니포스를 부유한 여인으로 속여 결혼하려다 현자 아폴로니오스에게 정체가 탄로 나고 만다. 엠푸사는 주로 젊고 건강한 남성의 피와 살을 탐식하지만, 호되게 욕설을 퍼붓고 꾸짖으면 비명을 지르며 도망친다는 독특한 약점이 기록되어 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '릭 라이어던의 소설 《퍼시 잭슨과 올림포스의 신들》, 닐 게이먼의 《스타더스트》, 게임 《페르소나》·《어쌔신 크리드 오디세이》 등에서 그리스 신화 고유의 흡혈·변신 마녀로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikisource — Aristophanes, The Frogs',
+          url: 'https://en.wikisource.org/wiki/The_Frogs'
+        },
+        {
+          label: 'Wikipedia — Empusa',
+          url: 'https://en.wikipedia.org/wiki/Empusa'
+        }
+      ]
+    }
+  },
+  {
+    id: 'talos',
+    no: 217,
+    nameKo: '탈로스',
+    nameEn: 'TALOS',
+    nameOrig: 'Τάλως / Talōs',
+    aliases: ['청동 거인', '크레타의 거인', 'Talon'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '괴수'],
+    summary: '하루 세 번 크레타 해안을 순찰하며 침입하는 배에 거대한 바위를 던지거나 몸을 달궈 껴안아 태워 죽였다는 고대 그리스 신화의 거대 청동 자동인형.',
+    culture: ['고대 그리스·크레타 신화'],
+    origin: {
+      firstRecorded: '기원전 5세기 말 루보 디 풀리아 ‘탈로스 크라테르’ 도기화 및 아폴로니오스 《아르고나우티카》(기원전 3세기)',
+      culture: '고대 크레타(미노스)·그리스 청동 자동인형(오토마타) 신화',
+      spread: '그리스·로마 고전 문학 및 현대 로봇공학·SF 원형',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/talos.webp',
+      epigraph: '녹슨 청동 발목의 못이 뽑히자, 뜨거운 검은 체액이 바위 위로 쏟아졌다.',
+      paragraphs: [
+        '무인 암초 해안을 야간 항해하던 소형 요트의 선상 캠코더가 해안 경비대에 인계됐다. 짙은 해무 너머 절벽 위에 등대 높이만 한 검푸른 산화 금속 거구가 삐걱거리는 관절로 거대한 암석을 들어 올리고 있었고, 발목 뒤쪽 굵은 금속 마개 틈새에서 시커먼 액체가 흘러내리는 순간 배가 암초 쪽으로 거칠게 요동쳤다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/talos.webp',
+      caption: '기원전 400년경 ‘탈로스 화가’의 아티카 적회식 크라테르(루보 디 풀리아 야타 국립고고학박물관) — 쓰러지는 청동 거인 탈로스 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '탈로스(Τάλως)는 대장장이 신 헤파이스토스가 제우스나 미노스 왕의 명을 받아 청동으로 벼려 낸 고대 그리스 신화의 거대한 인공 거인(오토마타)이다. 크레타 섬을 하루 세 번씩 돌며 해적과 침입자의 배를 향해 거대한 바위를 던져 침몰시키고, 상륙한 자는 자신의 청동 몸체를 불에 달군 뒤 끌어안아 태워 죽였다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원전 400년경 아티카 도기 ‘탈로스 크라테르’와 기원전 4세기 파이스토스 은화에 날개 달린 청동 거인으로 새겨졌으며, 기원전 3세기 로도스의 아폴로니오스가 쓴 서사시 《아르고나우티카》 제4권에서 서사가 완성됐다. 인류 문학사에서 ‘인공지능·로봇’ 개념의 가장 오래된 신화적 원형 중 하나로 평가받는다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '탈로스의 몸속에는 목에서 발목까지 이어지는 단 하나의 혈관이 있었고, 그 안에는 신들의 피인 ‘이코르(ichor)’가 흐르며 발목 끝이 단 하나의 청동 못으로 막혀 있었다. 아르고 호 원정대가 크레타에 접근했을 때, 마녀 메데이아가 환각과 주술로 탈로스를 미혹해 발목의 못이 바위에 부딪혀 빠지게 만들자 이코르가 모두 쏟아져 나와 거대한 청동 몸체가 무너져 내렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '레이 해리하우젠의 고전 영화 《아르고 황금 대탐험》(1963)의 명장면으로 불멸의 인상을 남겼으며, 게임 《탈로스 법칙(The Talos Principle)》·《엘더 스크롤》·《갓 오브 워》 등 현대 SF와 판타지에서 거대 청동 자동인형의 대명사가 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Talos Krater, Ruvo di Puglia',
+          url: 'https://commons.wikimedia.org/wiki/File:Vase_de_Talos_%C3%A0_Ruvo_di_Puglia.jpg'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Talos',
+          url: 'https://www.britannica.com/topic/Talos'
+        },
+        {
+          label: 'Wikipedia — Talos',
+          url: 'https://en.wikipedia.org/wiki/Talos'
+        }
+      ]
+    }
+  },
+  {
+    id: 'ratatoskr',
+    no: 218,
+    nameKo: '라타토스크',
+    nameEn: 'RATATOSKR',
+    nameOrig: 'Ratatoskr',
+    aliases: ['라타토스크르', '세계수 다람쥐'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '요정'],
+    summary: '세계수 위그드라실의 줄기를 쉴 새 없이 오르내리며 꼭대기의 독수리와 뿌리 아래 용 니드호그 사이에 험담과 저주를 옮긴다는 북유럽 신화의 기형 다람쥐.',
+    culture: ['북유럽·노르드 에다(Edda) 신화'],
+    origin: {
+      firstRecorded: '《고 에다》 〈그림니르가 말하기를〉(32연) 및 스노리 스투를루손 《산문 에다》(약 1220년) · 17세기 아이슬란드 사본 AM 738 4to',
+      culture: '중세 아이슬란드·스칸디나비아 노르드 우주수 신화',
+      spread: '북유럽 전역 및 현대 신화·게임 문화',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ratatoskr.webp',
+      epigraph: '고목을 오르내리던 뿔 달린 다람쥐가 짖자, 짐승들이 서로를 물어뜯기 시작했다.',
+      paragraphs: [
+        '북부 원시림 거대 물푸레나무 고목을 관찰하던 생태 조사원의 구형 필름 카메라에 기괴한 소형 동물이 찍혔다. 성인 신발보다 약간 큰 잿빛 다람쥐가 이끼 낀 수피를 거꾸로 타고 내려오고 있었는데, 이마 한가운데 송곳 같은 작은 뿔이 솟아 있었고 턱 아래가 비정상적으로 부풀어 사람 속삭임 같은 소음을 내며 가지 위로 사라졌다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/ratatoskr.webp',
+      caption: '17세기 아이슬란드 필사본 AM 738 4to에 그려진 라타토스크 — 이마에 작은 뿔을 지닌 채 묘사된 세계수의 다람쥐 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라타토스크(Ratatoskr)는 북유럽 신화에서 거대한 물푸레나무 세계수 위그드라실(Yggdrasil)의 줄기를 위아래로 오르내리는 다람쥐다. 나무 꼭대기에 앉은 이름 없는 거대 독수리와 뿌리를 갉아먹는 독룡 니드호그(Níðhöggr) 사이를 오가며 서로를 향한 모욕과 악의적인 말을 전하는 불화의 메신저로 등장한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 노르드어 ‘라타토스크르(Ratatoskr)’는 ‘송곳 이빨(drill-tooth)’ 또는 ‘구멍을 뚫는 어금니’라는 뜻으로 해석된다. 《고 에다》 〈그림니르가 말하기를〉 제32연과 스노리 스투를루손의 《산문 에다》에 짧지만 강렬한 존재로 기록됐으며, 17세기 아이슬란드 필사본 AM 738 4to에는 이마에 작은 뿔이 달린 기이한 다람쥐로 그려져 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '라타토스크는 단순히 소식을 전달하는 데 그치지 않고 일부러 독수리와 니드호그 사이의 증오를 부추겨, 세계수의 최상단(천상)과 최하단(지하)이 영원한 긴장과 갈등 속에 놓이게 만든다. 신화학에서는 소문과 이간질의 파괴적 힘을 작은 동물에 투영한 상징적 존재로 해석한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['《갓 오브 워 라그나로크》, 《어쌔신 크리드 발할라》, 《스마이트》, 마블 코믹스 등에서 세계수의 안내자이자 독설가 다람쥐로 친숙하게 재해석된다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Icelandic Manuscript AM 738 4to, Ratatoskr',
+          url: 'https://commons.wikimedia.org/wiki/File:AM_738_4to_Ratatoskr.png'
+        },
+        {
+          label: 'Wikisource — Poetic Edda, Grímnismál',
+          url: 'https://en.wikisource.org/wiki/The_Poetic_Edda_(Bellows)/Grimnismol'
+        },
+        {
+          label: 'Wikipedia — Ratatoskr',
+          url: 'https://en.wikipedia.org/wiki/Ratatoskr'
+        }
+      ]
+    }
+  },
+  {
+    id: 'stallo',
+    no: 219,
+    nameKo: '스탈로',
+    nameEn: 'STALLO',
+    nameOrig: 'Stállu / Stalo',
+    aliases: ['스탈루', '스탈로', 'Stállu', 'Stalo'],
+    region: 'nordic',
+    regionLabel: 'NORDIC · SÁPMI',
+    caseType: 'entity',
+    tags: ['북유럽', '거인', '괴수', '괴담'],
+    summary: '북극권 설원과 자작나무 숲을 검은 개를 데리고 배회하며, 마주친 나그네에게 목숨을 건 씨름을 걸어 패배한 자를 산 채로 잡아먹는다는 사미족 전승의 식인 거인.',
+    culture: ['북유럽 사미(Sámi) 원주민 민속'],
+    origin: {
+      firstRecorded: '사미 구비 민담 및 18~19세기 스칸디나비아·라플란드 민족지 채록 · 욘 바우에르 삽화(1908)',
+      culture: '북극권 사미(Sápmi) 설원 식인 거인·겨울 금기 전승',
+      spread: '노르웨이·스웨덴·핀란드 북부 및 콜라 반도 사미 문화권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/stallo.webp',
+      epigraph: '설원의 거대한 발자국 옆에 검은 개 발자국이 찍히면 밤길은 거기서 끝이었다.',
+      paragraphs: [
+        '극야 기간 고위도 순록 방목지를 이동하던 목동의 헬멧 액션캠이 눈더미 속에서 회수됐다. 희미한 헤드램프 불빛 너머, 낡은 짐승 가죽을 두른 전봇대 절반 높이의 거대한 노인이 앙상한 검은 개 한 마리를 옆에 세운 채 눈밭 한가운데서 양팔을 벌리고 길을 막아섰고, 카메라가 거칠게 뒤로 넘어지며 녹화가 끊겼다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/stallo.webp',
+      caption: '욘 바우에르 〈스탈로〉(1908) — 북극 설원의 기괴한 거인 스탈로를 묘사한 스웨덴 고전 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스탈로(Stállu, 스웨덴어 Stalo)는 노르웨이·스웨덴·핀란드 북부에 사는 원주민 사미(Sámi)족 민속에서 가장 악명 높은 인간형 식인 거인이다. 엄청난 완력과 흉측한 외모, 검은 털옷을 지녔으며 언제나 충직한 검은 개를 데리고 설원을 떠돌며 사람—특히 어린아이—을 잡아먹는다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '어원은 고대 노르드어 ‘스탈(stál, 강철)’에서 왔다는 설이 유력하며, 역사적으로는 중세에 사미족 지역을 약탈하거나 세금을 징수하던 무장한 노르드 바이킹 침입자들의 공포가 식인 거인 전승으로 응축됐다는 해석도 널리 받아들여진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '스탈로는 힘은 막강하지만 매우 어리석고 자존심이 강해, 마주친 사람에게 공정한 씨름 대결을 신청하는 습성이 있다. 민담에서는 영리한 사미족 주인공이 얼음 구멍이나 끓는 솥, 거짓말로 스탈로를 속여 물리치며, 쓰러뜨린 뒤에도 스탈로의 개가 주인의 피를 핥으면 되살아나기 때문에 반드시 개까지 함께 처리해야 한다는 금기가 뒤따른다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '스웨덴 화가 욘 바우에르(John Bauer)의 동화 삽화로 북유럽 전역에 널리 알려졌으며, 현대 스칸디나비아 판타지 소설과 북유럽 민속 호러 게임에서 극지 설원의 공포 존재로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — John Bauer, Stalo (1908)',
+          url: 'https://commons.wikimedia.org/wiki/File:Bauer-Stalo.png'
+        },
+        {
+          label: 'Wikipedia — Stallo',
+          url: 'https://en.wikipedia.org/wiki/Stallo'
+        }
+      ]
+    }
+  },
+  {
+    id: 'selkie',
+    no: 220,
+    nameKo: '셀키',
+    nameEn: 'SELKIE',
+    nameOrig: 'Selkie / Kópakonan',
+    aliases: ['실키', '로안', '코파코난', 'Silkie', 'Roane', 'Kópakonan'],
+    region: 'europe',
+    regionLabel: 'SCOTLAND · FAROE',
+    caseType: 'entity',
+    tags: ['유럽', '북유럽', '수생', '변신'],
+    summary: '바다에서는 물개로 헤엄치다 달밤 해안 바위에 올라 가죽을 벗으면 인간의 모습을 드러내며, 가죽을 빼앗기면 육지에 묶여 살다 되찾는 날 바다로 돌아간다는 북대서양의 해양 변신 존재.',
+    culture: ['스코틀랜드(오크니·셰틀랜드)·아일랜드·페로 제도 민속'],
+    origin: {
+      firstRecorded: '스코틀랜드 오크니·셰틀랜드 제도 및 페로 제도 구비 민담(19세기 발라드 〈더 그레이트 실키 오브 술 스케리〉 채록)',
+      culture: '북대서양 켈트·노르드 해안 물개 변신 민속',
+      spread: '스코틀랜드·아일랜드·페로 제도·아이슬란드 해안 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/selkie.webp',
+      epigraph: '바위 위 물개 가죽이 사라진 밤, 여인은 말없이 파도 속으로 걸어 들어갔다.',
+      paragraphs: [
+        '외딴 현무암 갯바위 해안을 관찰하던 해양 생물학자의 야간 필름 카메라에 설명 불가한 장면이 남았다. 안개 낀 검은 현무암 바위 위에 벗겨진 젖은 회색 물개 가죽이 축 늘어져 있었고, 그 바로 옆에서 창백한 나체의 여인이 바닷물이 뚝뚝 떨어지는 어깨를 움츠린 채 짙은 파도 안쪽으로 천천히 등을 돌리고 있었다.'
+      ]
+    },
+    blue: {
+      image: 'media/blue/selkie.webp',
+      caption: '페로 제도 공식 우표(585호) 〈물개 여인(Kópakonan)〉 — 벗어 둔 물개 가죽 곁에 선 북대서양 셀키 전승 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '셀키(Selkie, 스코틀랜드어 Selch, 페로어 Kópakonan)는 스코틀랜드 북부의 오크니·셰틀랜드 제도와 아일랜드, 페로 제도, 아이슬란드 해안에 전해지는 물개 변신 존재다. 바다에서는 매끈한 물개의 모습으로 살지만, 육지 바위에 올라와 물개 가죽을 벗어 놓으면 아름다운 인간 남녀의 모습으로 변한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스코틀랜드어에서 물개를 뜻하는 ‘셀크(selch)’에서 유래했다. 19세기 오크니 제도에서 채록된 전통 발라드 〈술 스케리의 위대한 실키(The Great Silkie of Sule Skerry)〉와 페로 제도 칼소이 섬의 〈물개 여인(Kópakonan)〉 전설이 가장 대표적이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '가장 흔한 서사에서는 어부가 바위 위에 벗어 둔 셀키의 물개 가죽을 몰래 숨겨 그녀를 아내로 삼는다. 셀키는 육지에서 아이를 낳고 살면서도 늘 바다를 그리워하다가, 수년 뒤 숨겨 둔 가죽을 찾아내는 즉시 가죽을 뒤집어쓰고 미련 없이 바다로 돌아간다. 페로 제도 판본에서는 어부들이 그녀의 물개 남편과 새끼들을 죽이자 칼소이 섬에 저주를 내리는 비극적 복수담으로 이어진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '톰 무어 감독의 애니메이션 《바다의 노래: 벤과 셀키요정의 비밀》(2014)과 영화 《온딘》(2009), 소설·게임 전반에서 바다에 대한 그리움과 상실을 상징하는 서정적이면서도 서늘한 해양 요정으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikimedia Commons — Faroese Stamp 585, The Seal Woman (Kópakonan)',
+          url: 'https://commons.wikimedia.org/wiki/File:Faroese_stamp_585_the_seal_woman.jpg'
+        },
+        {
+          label: 'Wikipedia — Selkie',
+          url: 'https://en.wikipedia.org/wiki/Selkie'
+        }
+      ]
+    }
+  },
+  {
+    id: 'skinwalker',
+    no: 221,
+    nameKo: '스킨워커',
+    nameEn: 'SKINWALKER',
+    nameOrig: 'Yee Naaldlooshii',
+    aliases: ['예 날들로시', '가죽을 걷는 자', 'Yee Naaldlooshii'],
+    region: 'americas-other',
+    regionLabel: 'NORTH AMERICA',
+    caseType: 'entity',
+    tags: ['아메리카', '악마', '변신', '괴담'],
+    summary: '금기된 주술로 짐승의 가죽을 뒤집어쓰고 코요테나 늑대, 뒤틀린 사족 인체로 변신해 한밤중 사막 도로의 차량을 따라잡는다는 나바호 전승의 주술 괴이.',
+    culture: ['북미 나바호(Navajo) 원주민 민속'],
+    origin: {
+      firstRecorded: '나바호 구비 금기 전승(클라이드 클럭혼 《나바호 마술》 1944 민족지 연구)',
+      culture: '미국 남서부 나바호(Diné) 전통 주술·변신 금기 문화',
+      spread: '미국 남서부(애리조나·뉴멕시코·유타) 및 현대 북미 호러 괴담',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/skinwalker.webp',
+      epigraph: '밤길 차창 옆으로, 코요테 가죽을 두른 인간의 관절이 네 발로 따라붙었다.',
+      paragraphs: [
+        '황무지 야간 국도를 주행하던 순찰 차량의 측면 블랙박스에 섬뜩한 추격 장면이 남았다. 시속 수십 킬로미터로 달리는 차 옆 갓길 먼지 속을 거대한 코요테 가죽을 걸친 야윈 인간형 개체가 기형적으로 꺾인 팔다리로 네 발 질주하며 창문 높이에 맞춰 쫓아오다, 차가 급제동하자 어두운 협곡 아래로 튕겨 나갔다.'
+      ]
+    },
+    blue: {
+      image: null,
+      missingReason: '스킨워커(예 날들로시)는 나바호 문화권에서 이름을 입에 올리는 것조차 금기시되는 구비 전승으로, 검증된 고전 단독 삽화가 존재하지 않아 도판을 비워 두었다.',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스킨워커(Skin-walker, 나바호어 Yee Naaldlooshii)는 북미 원주민 나바호(Diné) 문화권에서 가장 두려운 금기의 대상인 변신 주술사(마녀)다. 동물의 가죽을 몸에 두름으로써 코요테·늑대·곰·까마귀 등의 모습으로 변신하거나 기형적인 반인반수 형태로 야밤에 활동하며 사람에게 병과 저주를 내린다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나바호어 ‘예 날들로시(Yee Naaldlooshii)’는 직역하면 ‘그것과 함께 네 발로 걸어 다니는 자’라는 뜻이다. 인류학자 클라이드 클럭혼의 1944년 저서 《나바호 마술(Navajo Witchcraft)》 등을 통해 외부 학계에 체계적으로 소개됐으며, 나바호 공동체 내부에서는 그 이름을 말하거나 외부인에게 이야기하는 것 자체가 불행을 부르는 엄격한 금기로 여겨진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전승에 따르면 스킨워커가 되려면 가까운 혈육을 살해하는 등 극단적인 금기를 깨뜨려야 한다. 밤중에 지붕 위를 두드리거나 사람의 목소리를 흉내 내어 집 밖으로 유인하고, 사막 도로를 달리는 자동차와 같은 속도로 옆을 따라 달린다는 현대적 목격담도 널리 회자된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: ['북미 인터넷 괴담과 팟캐스트, 영화, 《폴아웃》·《드레스덴 파일》 등 현대 오컬트·호러 작품에서 사막과 야간 도로의 공포를 상징하는 변신 괴이로 자주 차용된다.']
+        }
+      ],
+      refs: [
+        {
+          label: 'Wikipedia — Skin-walker',
+          url: 'https://en.wikipedia.org/wiki/Skin-walker'
+        },
+        {
+          label: 'Encyclopaedia Britannica — Navajo',
+          url: 'https://www.britannica.com/topic/Navajo-people'
+        }
+      ]
+    }
   }
 ];
 
