@@ -665,8 +665,8 @@ export const PLATE_DIMS = {
     1200
   ],
   "media/blue/vetala.webp": [
-    367,
-    604
+    629,
+    1200
   ],
   "media/blue/vodyanoy.webp": [
     923,
@@ -2997,8 +2997,8 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/vetala-blue.webp": [
-    367,
-    604
+    335,
+    640
   ],
   "media/thumbs/vetala-red.webp": [
     480,

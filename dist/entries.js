@@ -2636,7 +2636,7 @@ export const ENTRIES = [
     blue: {
       // Source: https://commons.wikimedia.org/wiki/File:RF_Burton_Vikram_and_the_Vampire_(1870)_Illustrated_by_Ernest_Griset_page048.png (Public domain)
       image: 'media/blue/vetala.webp',
-      caption: '어니스트 그리세 삽화 〈다시 베탈라의 머리카락을 붙잡은 비크람〉 — 리처드 버턴 《비크람과 뱀파이어》(1870) (Public Domain)',
+      caption: '인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)',
       sections: [
         {
           title: '개요',
@@ -2664,6 +2664,7 @@ export const ENTRIES = [
         }
       ],
       refs: [
+        { label: 'Wikimedia Commons — Medieval Vetal sculpture from Sarzora, Goa', url: 'https://commons.wikimedia.org/wiki/File:Vetal,_epoca_medievale,_da_sarzora,_goa.jpg' },
         { label: 'Project Gutenberg — Vikram and the Vampire (Burton, 1870)', url: 'https://www.gutenberg.org/files/2400/2400-h/2400-h.htm' },
         { label: 'Wikipedia — Vetala', url: 'https://en.wikipedia.org/wiki/Vetala' },
         { label: 'Wikipedia — Vetala Panchavimshati', url: 'https://en.wikipedia.org/wiki/Vetala_Panchavimshati' }
