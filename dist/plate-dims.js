@@ -1218,7 +1218,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/naga.webp": [
     960,
-    717
+    720
   ],
   "media/red/naglfar.webp": [
     960,
@@ -2466,7 +2466,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/naga-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/naglfar-blue.webp": [
     480,
