@@ -1709,7 +1709,7 @@ export const ENTRIES = [
     blue: {
       // Source: https://commons.wikimedia.org/wiki/File:Bilibin._Baba_Yaga.jpg (Public domain)
       image: 'media/blue/baba-yaga.webp',
-      caption: '이반 빌리빈 《아름다운 바실리사》(1900) 삽화 〈바바 야가〉 (Public Domain)',
+      caption: '이반 빌리빈 《아름다운 바실리사》(1899) 삽화 〈바바 야가의 오두막과 해골 울타리〉 (Public Domain)',
       sections: [
         {
           title: '개요',

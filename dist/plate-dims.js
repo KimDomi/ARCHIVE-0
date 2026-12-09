@@ -45,7 +45,7 @@ export const PLATE_DIMS = {
     505
   ],
   "media/blue/baba-yaga.webp": [
-    937,
+    948,
     1200
   ],
   "media/blue/bai-ze-jp.webp": [
@@ -1662,7 +1662,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/baba-yaga-blue.webp": [
     480,
-    615
+    607
   ],
   "media/thumbs/baba-yaga-red.webp": [
     480,
