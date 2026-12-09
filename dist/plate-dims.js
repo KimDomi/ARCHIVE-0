@@ -782,7 +782,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/baba-yaga.webp": [
     960,
-    717
+    720
   ],
   "media/red/babi.webp": [
     960,
@@ -962,7 +962,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/flying-dutchman.webp": [
     960,
-    717
+    720
   ],
   "media/red/gandaberunda.webp": [
     960,
@@ -1414,7 +1414,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/sphinx.webp": [
     960,
-    717
+    720
   ],
   "media/red/stallo.webp": [
     960,
@@ -1666,7 +1666,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/baba-yaga-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/babi-red.webp": [
     480,
@@ -1982,7 +1982,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/flying-dutchman-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/gandaberunda-blue.webp": [
     465,
@@ -2838,7 +2838,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/sphinx-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/stallo-blue.webp": [
     480,
