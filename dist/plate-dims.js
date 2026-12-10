@@ -730,7 +730,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/ahuizotl.webp": [
     960,
-    717
+    720
   ],
   "media/red/al.webp": [
     960,
@@ -746,7 +746,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/ammit.webp": [
     960,
-    717
+    720
   ],
   "media/red/andvaranaut.webp": [
     960,
@@ -762,7 +762,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/apep.webp": [
     960,
-    717
+    720
   ],
   "media/red/asura.webp": [
     960,
@@ -826,7 +826,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/bloody-mary.webp": [
     960,
-    717
+    720
   ],
   "media/red/book-of-thoth.webp": [
     960,
@@ -954,7 +954,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/fenrir.webp": [
     960,
-    717
+    720
   ],
   "media/red/fimbulwinter.webp": [
     960,
@@ -1002,7 +1002,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/haetae.webp": [
     960,
-    717
+    720
   ],
   "media/red/hand-of-glory.webp": [
     960,
@@ -1074,7 +1074,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/kappa.webp": [
     960,
-    717
+    720
   ],
   "media/red/karkadann.webp": [
     960,
@@ -1122,7 +1122,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/lamashtu.webp": [
     960,
-    717
+    720
   ],
   "media/red/lamassu.webp": [
     960,
@@ -1334,7 +1334,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/roc.webp": [
     960,
-    717
+    720
   ],
   "media/red/rokurokubi.webp": [
     960,
@@ -1394,7 +1394,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/siren.webp": [
     960,
-    717
+    720
   ],
   "media/red/skinwalker.webp": [
     960,
@@ -1442,7 +1442,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/taotie.webp": [
     960,
-    717
+    720
   ],
   "media/red/tarasque.webp": [
     960,
@@ -1498,7 +1498,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/vetala.webp": [
     960,
-    717
+    720
   ],
   "media/red/vodyanoy.webp": [
     960,
@@ -1542,7 +1542,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/yamata-no-orochi.webp": [
     960,
-    717
+    720
   ],
   "media/red/ymir.webp": [
     960,
@@ -1570,7 +1570,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/ahuizotl-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/al-red.webp": [
     480,
@@ -1598,7 +1598,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/ammit-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/andvaranaut-blue.webp": [
     480,
@@ -1630,7 +1630,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/apep-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/asura-blue.webp": [
     480,
@@ -1746,7 +1746,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/bloody-mary-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/book-of-thoth-blue.webp": [
     480,
@@ -1970,7 +1970,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/fenrir-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/fimbulwinter-red.webp": [
     480,
@@ -2058,7 +2058,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/haetae-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/hand-of-glory-blue.webp": [
     459,
@@ -2194,7 +2194,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/kappa-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/karkadann-blue.webp": [
     415,
@@ -2286,7 +2286,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/lamashtu-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/lamassu-blue.webp": [
     480,
@@ -2682,7 +2682,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/roc-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/rokurokubi-blue.webp": [
     400,
@@ -2802,7 +2802,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/siren-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/skinwalker-red.webp": [
     480,
@@ -2894,7 +2894,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/taotie-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/tarasque-blue.webp": [
     480,
@@ -3002,7 +3002,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/vetala-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/vodyanoy-blue.webp": [
     480,
@@ -3090,7 +3090,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/yamata-no-orochi-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/ymir-blue.webp": [
     480,
