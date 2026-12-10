@@ -1776,9 +1776,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Vishnu_reclining_on_the_cosmic_serpent_Shesha,_with_Brahma_emerging_from_his_navel.jpg (Public domain)
+      // Source: https://commons.wikimedia.org/wiki/File:Maninaga_and_Svastika._Kushan_period,_2nd_century_CE,_Rajgir.jpg (CC0)
       image: 'media/blue/naga.webp',
-      caption: '19세기 초 인도 세밀화 〈우주의 뱀 셰샤 위에 누운 비슈누, 배꼽에서 솟은 연꽃 위의 브라흐마〉 (Public Domain)',
+      caption: '인도 라지기르 출토 2세기 쿠샨 왕조 〈마니나가(Maninaga)〉 사암 부조 — 머리 뒤로 일곱 갈래 코브라 두건을 펼친 인도 원전 나가 도상, 인도 국립박물관 소장 (CC0)',
       sections: [
         {
           title: '개요',
@@ -4244,8 +4244,8 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      image: 'media/blue/dokkaebi.webp',
-      caption: '충남 부여 외리 출토 7세기 백제 ‘산수귀문전’(국립중앙박물관 소장, 공공누리 제1유형)',
+      image: null,
+      missingReason: '한국 구비 민속의 도깨비 당사자를 독립 묘사한 검증된 조선 이전 고전 단독 삽화가 확인되지 않으며, 흔히 인용되는 백제 ‘산수귀문전’은 귀면 벽사 문양 기와로 한국 민속 도깨비와 직접 일치하지 않아 도판을 비워 두었습니다.',
       sections: [
         {
           title: '개요',
@@ -4516,8 +4516,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Myths_and_legends_of_Babylonia_and_Assyria_(1916)_(14759101646).jpg (Public domain)
       image: 'media/blue/tiamat.webp',
-      caption: '오스틴 헨리 레야드(Austen Henry Layard) 《니네베와 바빌론의 기념물》(1853)에 실린 아시리아 ‘혼돈 괴수와 폭풍신’ 석판 도판 (Public Domain)',
+      caption: '루이스 스펜스 《바빌로니아와 아시리아의 신화와 전설》(1916) 에블린 폴 삽화 — 마르두크가 폭풍 바람으로 거대 바다 용 티아마트를 쓰러뜨리는 장면 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -5660,8 +5661,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Devi_defeats_Mahasura_Folio_from_a_Dispersed_Devi_Mahatmya_Series.jpg (Public domain)
       image: 'media/blue/asura.webp',
-      caption: '8세기 일본 나라 고후쿠지(興福寺) 탈활건칠 삼면육비 아수라 상의 고아카이브 도판(1930년대, Public Domain)',
+      caption: '18세기 인도 파하리 양식 《데비 마하트먀》 채색 세밀화 — 여신 데비와 격돌하는 인도 신화 원전의 아수라 군세, 브루클린 미술관 소장 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -6138,8 +6140,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:F%C3%BCssli_-_Odysseus_zwischen_Skylla_und_Charybdis,_1794_-_1796,_884.jpg (Public domain)
       image: 'media/blue/charybdis.webp',
-      caption: '헨리 퓨젤리 원화 · 윌리엄 브롬리(William Bromley) 판각 《스킬라와 카리브디스 사이의 오디세우스》(1806년 동판화, Public Domain)',
+      caption: '요한 하인리히 퓌슬리 〈스킬라와 카리브디스 사이의 오디세우스〉(1794~1796) 유화 — 아라우 시립미술관 소장, 해협을 삼키는 거대 소용돌이 카리브디스 묘사 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -8011,9 +8014,8 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Draugen.jpg
-      image: 'media/blue/draugr.webp',
-      caption: '노르웨이 화가 테오도르 키텔센의 펜화 〈드라우겐(Draugen)〉(1887, 해골 얼굴과 비옷 차림의 북유럽 바다 망자 묘사) (Public Domain)',
+      image: null,
+      missingReason: '고대 북유럽 사가에 전해지는 고분 수호 언데드 드라우그(Draugr)를 단독 묘사한 중세·고전 삽화가 남아 있지 않으며, 널리 인용되는 키텔센의 〈드라우겐〉(1887)은 19세기 노르웨이 바다 유령을 그린 후대 민속 도상이라 원전 불일치로 도판을 비워 두었습니다.',
       sections: [
         {
           title: '개요',
@@ -8633,9 +8635,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg
+      // Source: https://commons.wikimedia.org/wiki/File:Incantation_bowl_demon_Met_L1999.83.3.jpg (Public domain)
       image: 'media/blue/lilith.webp',
-      caption: '고대 바빌로니아 〈밤의 여왕(버니 부조)〉 테라코타(대영박물관 소장, 기원전 1800년경) — 올빼미 날개와 맹금 발톱을 지닌 밤의 여신·릴리투 계보 (CC0)',
+      caption: '기원후 6~7세기 메소포타미아 니푸르 출토 아람어 주술 사발(L.1999.83.3) — 릴리트(릴리투) 등 밤의 악령을 봉인하는 고대 퇴마 주문과 악령 도상, 메트로폴리탄 미술관 소장 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -11702,8 +11704,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Funerary_proto-Attic_amphora_by_Polyphemos_painter_depicting_Odysseus_and_his_men_blinding_the_cyclops_Polyphemus_from_xxx_flickr_8706777442_b4db371a26_o.jpg (CC BY-SA 2.0)
       image: 'media/blue/cyclops.webp',
-      caption: '오딜롱 르동 〈키클롭스〉(약 1914년) — 바위 능선 너머로 거대한 외눈을 드러낸 키클롭스 도상, 크뢸러-뮐러 미술관 소장 (Public Domain)',
+      caption: '기원전 650년경 ‘폴리페모스 화가’의 엘레우시스 원아티카 암포라 — 오디세우스 일행이 외눈 거인 폴리페모스의 눈을 찌르는 《오디세이아》 원전 도기, 엘레우시스 고고학박물관 소장 (CC BY-SA 2.0)',
       sections: [
         {
           title: '개요',
@@ -11851,8 +11854,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Legends_of_Terror!_(illustration,_page_129).jpg (Public domain)
       image: 'media/blue/vampire.webp',
-      caption: '르네 드 모렌 〈뱀파이어의 처형〉(1851) — 무덤에서 꺼낸 흡혈 시귀의 가슴에 말뚝을 박는 동유럽 민속 의식을 묘사한 판화 (Public Domain)',
+      caption: '로버트 시모어 《공포의 전설(Legends of Terror!)》(1826, p.129) 〈죽은 자를 깨우지 말라〉 목판화 — 무덤에서 창백한 모습으로 일어서는 고전 흡혈귀 도상 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -13033,8 +13037,9 @@ export const ENTRIES = [
       ]
     },
     blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:V%C3%B6lva,_Odin,_Sleipnir_and_Helhound_by_Fr%C3%B8lich.jpg (Public domain)
       image: 'media/blue/garmr.webp',
-      caption: '요하네스 게르츠 〈헬〉(1889) — 저승의 여신 헬의 발치에서 명계 입구를 지키는 거대 사냥개 가르므 도상 (Public Domain)',
+      caption: '로렌츠 프뢸리히 《고 에다》 〈발드르의 꿈〉 목판 삽화(1895) — 오딘·슬레이프니르와 마주한 명계의 지옥견 가르므(Helhund) 도상 (Public Domain)',
       sections: [
         {
           title: '개요',
@@ -14694,8 +14699,8 @@ export const ENTRIES = [
       ]
     },
     blue: {
-      image: 'media/blue/selkie.webp',
-      caption: '페로 제도 공식 우표(585호) 〈물개 여인(Kópakonan)〉 — 벗어 둔 물개 가죽 곁에 선 북대서양 셀키 전승 도상 (Public Domain)',
+      image: null,
+      missingReason: '스코틀랜드 오크니·셰틀랜드 및 페로 제도의 구비 민담으로 전승된 존재로, 위키미디어 공용에 2007년 현대 우표 외 검증된 퍼블릭 도메인 고전 단독 삽화가 없어 도판을 비워 두었습니다.',
       sections: [
         {
           title: '개요',
