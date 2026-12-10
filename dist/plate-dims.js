@@ -1066,7 +1066,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/jorogumo.webp": [
     960,
-    717
+    720
   ],
   "media/red/kali.webp": [
     960,
@@ -1554,7 +1554,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/yuki-onna.webp": [
     960,
-    717
+    720
   ],
   "media/red/zeus.webp": [
     960,
@@ -2178,7 +2178,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/jorogumo-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/kali-blue.webp": [
     461,
@@ -3110,7 +3110,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/yuki-onna-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/zeus-blue.webp": [
     480,
