@@ -80,6 +80,10 @@ export const PLATE_DIMS = {
     617,
     822
   ],
+  "media/blue/bifang.webp": [
+    926,
+    1200
+  ],
   "media/blue/bifrost.webp": [
     862,
     1200
@@ -167,6 +171,14 @@ export const PLATE_DIMS = {
   "media/blue/fata-morgana.webp": [
     500,
     294
+  ],
+  "media/blue/feilian.webp": [
+    800,
+    600
+  ],
+  "media/blue/fenghuang.webp": [
+    800,
+    1200
   ],
   "media/blue/fenrir.webp": [
     943,
@@ -260,6 +272,10 @@ export const PLATE_DIMS = {
     614,
     863
   ],
+  "media/blue/jingwei.webp": [
+    1062,
+    1200
+  ],
   "media/blue/jormungandr.webp": [
     936,
     1153
@@ -303,6 +319,10 @@ export const PLATE_DIMS = {
   "media/blue/krasue.webp": [
     225,
     296
+  ],
+  "media/blue/kui.webp": [
+    799,
+    1200
   ],
   "media/blue/kusanagi.webp": [
     1200,
@@ -428,6 +448,10 @@ export const PLATE_DIMS = {
     1200,
     614
   ],
+  "media/blue/niutou-mamian.webp": [
+    450,
+    291
+  ],
   "media/blue/nuckelavee.webp": [
     800,
     1200
@@ -460,6 +484,10 @@ export const PLATE_DIMS = {
     800,
     1200
   ],
+  "media/blue/peng.webp": [
+    368,
+    506
+  ],
   "media/blue/philosophers-stone.webp": [
     925,
     1200
@@ -467,6 +495,10 @@ export const PLATE_DIMS = {
   "media/blue/pishacha.webp": [
     727,
     1200
+  ],
+  "media/blue/pixiu.webp": [
+    1200,
+    940
   ],
   "media/blue/qilin.webp": [
     407,
@@ -604,6 +636,10 @@ export const PLATE_DIMS = {
     1200,
     800
   ],
+  "media/blue/taowu.webp": [
+    280,
+    398
+  ],
   "media/blue/tarasque.webp": [
     1200,
     869
@@ -680,6 +716,10 @@ export const PLATE_DIMS = {
     1200,
     783
   ],
+  "media/blue/xiangliu.webp": [
+    540,
+    346
+  ],
   "media/blue/xiezhi.webp": [
     1139,
     1200
@@ -700,6 +740,10 @@ export const PLATE_DIMS = {
     1200,
     578
   ],
+  "media/blue/yinglong.webp": [
+    340,
+    412
+  ],
   "media/blue/ymir.webp": [
     1200,
     982
@@ -715,6 +759,10 @@ export const PLATE_DIMS = {
   "media/blue/zhulong.webp": [
     360,
     270
+  ],
+  "media/blue/zhuyan.webp": [
+    795,
+    1200
   ],
   "media/red/ahuizotl.webp": [
     960,
@@ -805,6 +853,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/bes.webp": [
+    960,
+    717
+  ],
+  "media/red/bifang.webp": [
     960,
     717
   ],
@@ -940,6 +992,14 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/feilian.webp": [
+    960,
+    717
+  ],
+  "media/red/fenghuang.webp": [
+    960,
+    717
+  ],
   "media/red/fenrir.webp": [
     960,
     720
@@ -1048,6 +1108,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/jingwei.webp": [
+    960,
+    717
+  ],
   "media/red/jormungandr.webp": [
     960,
     717
@@ -1089,6 +1153,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/krasue.webp": [
+    960,
+    717
+  ],
+  "media/red/kui.webp": [
     960,
     717
   ],
@@ -1240,6 +1308,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/niutou-mamian.webp": [
+    960,
+    717
+  ],
   "media/red/nuckelavee.webp": [
     960,
     717
@@ -1272,11 +1344,19 @@ export const PLATE_DIMS = {
     960,
     716
   ],
+  "media/red/peng.webp": [
+    960,
+    717
+  ],
   "media/red/philosophers-stone.webp": [
     960,
     717
   ],
   "media/red/pishacha.webp": [
+    960,
+    717
+  ],
+  "media/red/pixiu.webp": [
     960,
     717
   ],
@@ -1432,6 +1512,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/taowu.webp": [
+    960,
+    717
+  ],
   "media/red/tarasque.webp": [
     960,
     717
@@ -1516,6 +1600,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/xiangliu.webp": [
+    960,
+    717
+  ],
   "media/red/xingtian.webp": [
     960,
     717
@@ -1531,6 +1619,10 @@ export const PLATE_DIMS = {
   "media/red/yamata-no-orochi.webp": [
     960,
     720
+  ],
+  "media/red/yinglong.webp": [
+    960,
+    717
   ],
   "media/red/ymir.webp": [
     960,
@@ -1549,6 +1641,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/zhulong.webp": [
+    960,
+    717
+  ],
+  "media/red/zhuyan.webp": [
     960,
     717
   ],
@@ -1721,6 +1817,14 @@ export const PLATE_DIMS = {
     639
   ],
   "media/thumbs/bes-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/bifang-blue.webp": [
+    480,
+    622
+  ],
+  "media/thumbs/bifang-red.webp": [
     480,
     358
   ],
@@ -1944,6 +2048,22 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/feilian-blue.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/feilian-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/fenghuang-blue.webp": [
+    427,
+    640
+  ],
+  "media/thumbs/fenghuang-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/fenrir-blue.webp": [
     480,
     594
@@ -2144,6 +2264,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/jingwei-blue.webp": [
+    480,
+    543
+  ],
+  "media/thumbs/jingwei-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/jormungandr-blue.webp": [
     480,
     591
@@ -2229,6 +2357,14 @@ export const PLATE_DIMS = {
     296
   ],
   "media/thumbs/krasue-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kui-blue.webp": [
+    426,
+    640
+  ],
+  "media/thumbs/kui-red.webp": [
     480,
     358
   ],
@@ -2504,6 +2640,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/niutou-mamian-blue.webp": [
+    450,
+    291
+  ],
+  "media/thumbs/niutou-mamian-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/nuckelavee-blue.webp": [
     427,
     640
@@ -2568,6 +2712,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/peng-blue.webp": [
+    368,
+    506
+  ],
+  "media/thumbs/peng-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/philosophers-stone-blue.webp": [
     480,
     622
@@ -2581,6 +2733,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/pishacha-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/pixiu-blue.webp": [
+    480,
+    376
+  ],
+  "media/thumbs/pixiu-red.webp": [
     480,
     358
   ],
@@ -2872,6 +3032,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/taowu-blue.webp": [
+    280,
+    398
+  ],
+  "media/thumbs/taowu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/tarasque-blue.webp": [
     480,
     348
@@ -3032,6 +3200,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/xiangliu-blue.webp": [
+    480,
+    308
+  ],
+  "media/thumbs/xiangliu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/xiezhi-blue.webp": [
     480,
     506
@@ -3068,6 +3244,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/yinglong-blue.webp": [
+    340,
+    412
+  ],
+  "media/thumbs/yinglong-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/ymir-blue.webp": [
     480,
     393
@@ -3101,6 +3285,14 @@ export const PLATE_DIMS = {
     270
   ],
   "media/thumbs/zhulong-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/zhuyan-blue.webp": [
+    424,
+    640
+  ],
+  "media/thumbs/zhuyan-red.webp": [
     480,
     358
   ]

@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 150편 · 숨김 보류 59편 포함 총 209편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 162편 · 숨김 보류 59편 포함 총 221편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 150편 · 숨김 보류 59편 포함 총 209편)
+## 5. 현재 수록된 항목 (정식 162편 · 숨김 보류 59편 포함 총 221편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -331,5 +331,17 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `stallo` | 스탈로 | `entity` (개체) | `CASE / STALLO / NORDIC · SÁPMI` | `북유럽`, `거인`, `괴수`, `괴담` | [Wikimedia Commons — John Bauer, Stalo (1908)](https://commons.wikimedia.org/wiki/File:Bauer-Stalo.png), [Wikipedia — Stallo](https://en.wikipedia.org/wiki/Stallo) |
 | `selkie` | 셀키 | `entity` (개체) | `CASE / SELKIE / SCOTLAND · FAROE` | `유럽`, `북유럽`, `수생`, `변신` | [Wikimedia Commons — Faroese Stamp 585, The Seal Woman (Kópakonan)](https://commons.wikimedia.org/wiki/File:Faroese_stamp_585_the_seal_woman.jpg), [Wikipedia — Selkie](https://en.wikipedia.org/wiki/Selkie) |
 | `skinwalker` | 스킨워커 | `entity` (개체) | `CASE / SKINWALKER / NORTH AMERICA` | `아메리카`, `악마`, `변신`, `괴담` | [Wikipedia — Skin-walker](https://en.wikipedia.org/wiki/Skin-walker), [Encyclopaedia Britannica — Navajo](https://www.britannica.com/topic/Navajo-people) |
+| `taowu` | 도올 | `entity` (개체) | `CASE / TAOWU / CHINA` | `중국`, `괴수`, `키메라` | [Wikisource — 신이경(神異經) 서황경](https://zh.wikisource.org/wiki/%E7%A5%9E%E7%95%B0%E7%B6%93), [Wikipedia — Taowu](https://en.wikipedia.org/wiki/Taowu) |
+| `yinglong` | 응룡 | `entity` (개체) | `CASE / YINGLONG / CHINA` | `중국`, `드래곤`, `수생` | [Wikisource — 산해경(山海經) 대황북경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E5%8C%97%E7%B6%93), [Wikipedia — Yinglong](https://en.wikipedia.org/wiki/Yinglong) |
+| `pixiu` | 비휴 | `entity` (개체) | `CASE / PIXIU / CHINA` | `중국`, `괴수`, `키메라` | [LACMA Collections — Funerary Sculpture of a Chimera (Bixie)](https://collections.lacma.org/node/183677), [Wikipedia — Pixiu](https://en.wikipedia.org/wiki/Pixiu) |
+| `fenghuang` | 봉황 | `entity` (개체) | `CASE / FENGHUANG / EAST ASIA` | `중국`, `한국`, `괴조` | [Wikisource — 산해경(山海經) 남산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8D%97%E5%B1%B1%E7%B6%93), [Wikipedia — Fenghuang](https://en.wikipedia.org/wiki/Fenghuang) |
+| `jingwei` | 정위 | `entity` (개체) | `CASE / JINGWEI / CHINA` | `중국`, `괴조`, `변신` | [Wikisource — 산해경(山海經) 북산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8C%97%E5%B1%B1%E7%B6%93), [Wikipedia — Jingwei](https://en.wikipedia.org/wiki/Jingwei) |
+| `kui` | 기수 | `entity` (개체) | `CASE / KUI / CHINA` | `중국`, `괴수`, `신격` | [Wikisource — 산해경(山海經) 대황동경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E6%9D%B1%E7%B6%93), [Wikipedia — Kui (Chinese mythology)](https://en.wikipedia.org/wiki/Kui_(Chinese_mythology)) |
+| `xiangliu` | 상류 | `entity` (개체) | `CASE / XIANGLIU / CHINA` | `중국`, `드래곤`, `수생` | [Wikisource — 산해경(山海經) 해외북경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%A4%96%E5%8C%97%E7%B6%93), [Wikipedia — Xiangliu](https://en.wikipedia.org/wiki/Xiangliu) |
+| `feilian` | 비렴 | `entity` (개체) | `CASE / FEILIAN / CHINA` | `중국`, `괴조`, `키메라` | [Wikisource — 초사(楚辭) 이소](https://zh.wikisource.org/wiki/%E6%A5%9A%E8%BE%AD/%E9%9B%A2%E9%A8%B7), [Wikipedia — Feilian](https://en.wikipedia.org/wiki/Feilian) |
+| `peng` | 대붕 | `entity` (개체) | `CASE / PENG / CHINA` | `중국`, `괴조`, `거인` | [Wikisource — 장자(莊子) 소요유](https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%80%8D%E9%81%99%E9%81%8A), [Wikipedia — Peng (mythology)](https://en.wikipedia.org/wiki/Peng_(mythology)) |
+| `zhuyan` | 주염 | `entity` (개체) | `CASE / ZHUYAN / CHINA` | `중국`, `괴수` | [Wikisource — 산해경(山海經) 서산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93), [Wikimedia Commons — 고금도서집성 주염도](https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic248_-_%E6%9C%B1%E5%8E%AD%E5%9C%96.png) |
+| `niutou-mamian` | 우두마면 | `entity` (개체) | `CASE / NIUTOU MAMIAN / CHINA` | `중국`, `악마`, `유령` | [Wikipedia — Ox-Head and Horse-Face](https://en.wikipedia.org/wiki/Ox-Head_and_Horse-Face), [Wikimedia Commons — Horse-Face of the Underworld](https://commons.wikimedia.org/wiki/File:Horse-Face_of_the_Underworld.jpg) |
+| `bifang` | 필방 | `entity` (개체) | `CASE / BIFANG / CHINA` | `중국`, `괴조` | [Wikisource — 산해경(山海經) 서산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93), [Wikimedia Commons — 고금도서집성 필방도](https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_%E7%95%A2%E6%96%B9%E5%9C%96.png) |
 
-> **수록 현황**: **정식 공개 150편** (`entity` 146편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 209편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 162편** (`entity` 158편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 221편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

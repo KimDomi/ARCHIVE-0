@@ -12658,8 +12658,10 @@ export const ENTRIES = [
       spread: '중국 전역 및 일본(가마이타치 표기 차용 등) 동아시아 문헌',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'taowu', type: 'influenced_by', confidence: 'confirmed', note: '《춘추좌씨전》에서 사흉(四凶)의 일원으로 함께 기록된 중국 고대 흉수 계보' }
+    ],
+    relatedIds: ['taowu'],
     ready: true,
     red: {
       image: 'media/red/qiongqi.webp',
@@ -14805,6 +14807,800 @@ export const ENTRIES = [
           label: 'Encyclopaedia Britannica — Navajo',
           url: 'https://www.britannica.com/topic/Navajo-people'
         }
+      ]
+    }
+  },
+  {
+    id: 'taowu',
+    no: 222,
+    nameKo: '도올',
+    nameEn: 'TAOWU',
+    nameOrig: '檮杌 / Taowu',
+    aliases: ['도올수', '사흉', 'Tokotsu'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴수', '키메라'],
+    summary: '사람 얼굴에 호랑이 발과 멧돼지 송곳니, 한 길 넘는 꼬리를 지니고 끝없이 싸움을 거는 중국 사흉의 괴수.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《춘추좌씨전》 문공 18년 및 《신이경》(神異經) 서황경',
+      culture: '고대 중국 사흉(四凶) 전승',
+      spread: '중국·한국·일본 동아시아 유교·박물학 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'qiongqi', type: 'influenced_by', confidence: 'confirmed', note: '《춘추좌씨전》에서 사흉(四凶)의 일원으로 함께 기록된 중국 고대 흉수 계보' }
+    ],
+    relatedIds: ['qiongqi'],
+    ready: true,
+    red: {
+      image: 'media/red/taowu.webp',
+      epigraph: '쓰러져도 물러서지 않는 짐승 앞에서는 도망칠 길부터 먼저 끊긴다.',
+      paragraphs: [
+        '고원 절벽 도로의 낙석 감시 카메라가 새벽 세 시경 방호벽 위로 뛰어오른 짐승을 잡았다.',
+        '호랑이 체격에 멧돼지 송곳니가 턱 위로 길게 솟아 있었고, 사람 이목구비처럼 납작한 얼굴로 철제 표지판을 몇 분째 들이받다 이마가 찢어진 채로도 뒤로 물러서지 않았다. 이튿날 표지판 기둥은 뿌리째 휘어 있었고, 바위 틈에는 거친 긴 털과 부러진 송곳니 조각만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wakan_Sansai_Zue_-_Tokotsu.jpg (Public domain)
+      image: 'media/blue/taowu.webp',
+      caption: '데라지마 료안 《화한삼재도회(和漢三才圖會)》(1712)에 수록된 도올(檮杌) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '도올(檮杌)은 중국 고대 전승에서 혼돈·궁기·도철과 함께 천하의 사흉(四凶)으로 꼽히는 흉수이다. 서쪽 황야에 살며 호랑이 몸과 사람 얼굴, 멧돼지 송곳니, 지나치게 긴 꼬리를 지닌 난폭한 괴수로 그려진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘도올’은 본래 가지가 잘려 뭉툭하게 남은 나무 그루터기를 뜻하는 말로, 완고하고 교화되지 않는 성정을 비유했다. 《춘추좌씨전》에서는 전욱의 어리석고 사나운 아들을 가리키는 이름으로 등장하고, 《신이경》에서 구체적인 괴수 외형이 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《신이경》 서황경에 따르면 털 길이가 두 자에 달하고 꼬리는 한 장 여덟 자나 되며, 싸움을 걸어오면 죽을 때까지 물러서지 않는 성질 때문에 ‘난훈(難訓, 가르치기 어려운 자)’이라고도 불렸다. 초나라의 역사서 이름 역시 악행을 경계한다는 뜻에서 《도올》이라 지었다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '사흉을 다루는 동아시아 판타지 소설과 게임에서 꺾이지 않는 투지와 광폭함을 상징하는 짐승형 보스나 수호수로 자주 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 신이경(神異經) 서황경', url: 'https://zh.wikisource.org/wiki/%E7%A5%9E%E7%95%B0%E7%B6%93' },
+        { label: 'Wikipedia — Taowu', url: 'https://en.wikipedia.org/wiki/Taowu' }
+      ]
+    }
+  },
+  {
+    id: 'yinglong',
+    no: 223,
+    nameKo: '응룡',
+    nameEn: 'YINGLONG',
+    nameOrig: '應龍 / Yinglong',
+    aliases: ['익룡신', '천년룡'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '드래곤', '수생'],
+    summary: '천 년을 묵어 날개를 얻고 비와 홍수를 부리며 황제와 우임금을 도왔다는 중국 고대의 날개 달린 용.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《산해경》 대황동경·대황북경 및 《초사》 천문(天問)',
+      culture: '고대 중국 황하·장강 용 신앙',
+      spread: '중국·한국·일본 동아시아 용 전승',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/yinglong.webp',
+      epigraph: '날개 돋친 용이 꼬리를 한 번 끄는 곳마다 마른 땅이 강바닥으로 갈라졌다.',
+      paragraphs: [
+        '장마철 수위 감시 드론이 범람 직전의 댐 상공에서 촬영한 저화질 항공 영상이다. 폭우로 갈라진 먹구름 틈 사이로 배수문 너비보다 긴 젖은 비늘 몸통과 박쥐 피막 같은 두 날개가 몇 초간 스쳐 지나갔다.',
+        '기체가 강풍에 밀려 추락한 뒤 수로 바닥을 점검하자, 콘크리트 방수로 한가운데에 거대한 꼬리가 끌고 간 듯한 깊은 홈이 수백 미터 이어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Shan_Hai_Jing_Yinglong.jpg (Public domain)
+      image: 'media/blue/yinglong.webp',
+      caption: '명·청대 《산해경》 목판 삽화에 묘사된 날개 달린 용 응룡(應龍) 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '응룡(應龍)은 중국 고대 신화에서 날개를 지닌 최상위 용으로, 비와 구름을 모으고 천둥과 홍수를 다스리는 존재이다. 일반적인 동아시아 용이 날개 없이 승천하는 것과 달리 두 날개가 뚜렷하게 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 대황동경과 대황북경, 《초사》 천문 편 등 선진·한대 문헌에 일찍이 등장한다. 《술이기》에서는 물뱀이 오백 년을 묵으면 교룡이 되고, 다시 천 년을 묵으면 용, 오백 년 뒤 각룡, 다시 천 년을 지나 날개 달린 응룡이 된다고 적었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '황제가 치우 및 과보와 싸울 때 응룡이 내려와 이들을 베었으나, 살생의 기운 탓에 하늘로 돌아가지 못하고 남방에 머물러 그곳에 비가 잦아졌다고 한다. 우임금이 치수 사업을 할 때는 꼬리로 땅을 그어 물길을 열었다는 전승이 《초사》에 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '동아시아 신화 기반 게임과 만화에서 날개 달린 고대 신룡이나 기우·치수의 수호룡으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 대황북경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E5%8C%97%E7%B6%93' },
+        { label: 'Wikipedia — Yinglong', url: 'https://en.wikipedia.org/wiki/Yinglong' }
+      ]
+    }
+  },
+  {
+    id: 'pixiu',
+    no: 224,
+    nameKo: '비휴',
+    nameEn: 'PIXIU',
+    nameOrig: '貔貅 / Pixiu',
+    aliases: ['벽사', '천록', 'Bixie'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴수', '키메라'],
+    summary: '사자 몸에 날개를 달고 금은보화와 악귀를 삼키되 항문이 없어 내보내지 않는다는 중국의 벽사 신수.',
+    culture: ['중국 신화', '중국 민속'],
+    origin: {
+      firstRecorded: '《한서》 서역전 및 한대 석조 벽사(辟邪) 유물',
+      culture: '고대 중국 한대 벽사·진묘수 신앙',
+      spread: '중국·대만·동남아 화교권 민속',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/pixiu.webp',
+      epigraph: '삼키기만 하고 내뱉지 못하는 짐승을 문턱 안에 들이면 방 안의 쇠붙이가 먼저 사라진다.',
+      paragraphs: [
+        '고미술품 수장고 야간 동작 감지 CCTV에 포착된 정지 화면이다. 진열장 앞 바닥에 사자 체구의 잿빛 짐승이 어깨의 짧은 날개를 접은 채 엎드려 금화와 청동 조각들을 혀로 쓸어 삼키고 있다.',
+        '경비원이 문을 열고 들어갔을 때 진열장 유리는 깨지지 않은 채 내부 금속 유물만 모두 비어 있었고, 문지방에는 젖은 석회 가루 발자국 네 개가 안쪽으로만 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Funerary_Sculpture_of_a_Chimera_(Bixie)_LACMA_AC1997.1.1.jpg (Public domain)
+      image: 'media/blue/pixiu.webp',
+      caption: '중국 육조 시대 채색 토기 벽사(비휴) 진묘수 조각(LACMA AC1997.1.1) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '비휴(貔貅)는 사자나 표범의 몸체에 날개와 뿔을 지닌 중국의 상서로운 괴수로, 악귀를 물리치는 벽사(辟邪)이자 재물을 불러들이고 지키며 밖으로 새지 않게 하는 수호수로 숭배된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '선진 문헌에서 ‘비휴’는 원래 맹수를 가리키는 말이었으나, 한대 이후 서역에서 유입된 날개 달린 사자 도상과 결합해 능묘를 지키는 석조 진묘수 ‘천록(天祿)·벽사(辟邪)’로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '후대 민간 전승에서는 옥황상제의 법을 어긴 벌로 항문이 막혀 오직 금은보화와 사악한 기운만 먹고 배설하지 못하게 되었다고 전해진다. 이 때문에 재물을 모으는 부적과 조각으로 널리 쓰인다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '풍수 장식품과 옥 펜던트로 현대까지 살아 있는 민속 도상이며, 동아시아 판타지 게임에서 보물 수호수나 탐욕 계열 괴수로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'LACMA Collections — Funerary Sculpture of a Chimera (Bixie)', url: 'https://collections.lacma.org/node/183677' },
+        { label: 'Wikipedia — Pixiu', url: 'https://en.wikipedia.org/wiki/Pixiu' }
+      ]
+    }
+  },
+  {
+    id: 'fenghuang',
+    no: 225,
+    nameKo: '봉황',
+    nameEn: 'FENGHUANG',
+    nameOrig: '鳳凰 / Fenghuang',
+    aliases: ['봉황새', '붕황'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['중국', '한국', '괴조'],
+    summary: '오동나무에만 깃들고 대나무 열매만 먹으며 성군이 날 때 나타난다는 동아시아의 오색 영조.',
+    culture: ['중국 신화', '한국 민속', '일본 민속'],
+    origin: {
+      firstRecorded: '상대 갑골문(鳳) 및 《산해경》 남산경',
+      culture: '고대 중국 상·주대 영조 신앙',
+      spread: '중국·한국·일본·베트남 동아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/fenghuang.webp',
+      epigraph: '오동나무 숲에 깃털 하나가 내려앉자, 그해 산속의 모든 새가 울음을 멈추고 머리를 숙였다.',
+      paragraphs: [
+        '대형 산불이 휩쓸고 간 오동나무 군락지 능선에서 산림청 감시 카메라가 새벽녘 역광 속 거대한 새를 포착했다. 꼬리깃만 소나무 한 그루 길이에 달했고, 날개를 접은 채 탄화된 가지 위에 내려앉자 주변 까마귀와 매 수백 마리가 일제히 날개를 접고 지면에 엎드렸다.',
+        '이튿날 현장에서는 불에 타지 않은 채 금속처럼 무지갯빛이 도는 깃대 한 개만 수거됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic001_-_鳳凰圖.png (Public domain)
+      image: 'media/blue/fenghuang.webp',
+      caption: '청대 《고금도서집성》(1726) 금충전에 수록된 〈봉황도(鳳凰圖)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '봉황(鳳凰)은 용·기린·거북과 함께 사령(四靈)으로 꼽히는 동아시아 최고의 영조로, 수컷을 봉(鳳), 암컷을 황(凰)이라 부른다. 오색 깃털과 긴 꼬리를 지니며 태평성대와 덕치의 징조로 여겨졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '상대 갑골문에서 ‘봉(鳳)’은 바람의 신을 가리키는 글자와 같은 계열로 쓰였다. 《산해경》 남산경은 단혈산에 사는 오색 무늬의 새가 스스로 노래하고 춤추며 천하의 평안을 알린다고 기록한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오동나무가 아니면 앉지 않고, 대나무 열매가 아니면 먹지 않으며, 단샘물이 아니면 마시지 않는다는 고결한 습성이 전해진다. 서양의 피닉스(불사조)와 자주 혼동되나, 불에 타 부활하는 모티프는 본래 봉황 원전에는 없다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '한국 대통령 표장과 동아시아 궁궐·도자기 문양에 널리 쓰이며, 현대 판타지에서는 종종 서양 피닉스와 결합된 불꽃 영조로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 남산경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8D%97%E5%B1%B1%E7%B6%93' },
+        { label: 'Wikipedia — Fenghuang', url: 'https://en.wikipedia.org/wiki/Fenghuang' }
+      ]
+    }
+  },
+  {
+    id: 'jingwei',
+    no: 226,
+    nameKo: '정위',
+    nameEn: 'JINGWEI',
+    nameOrig: '精衛 / Jingwei',
+    aliases: ['여와조', '원금'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴조', '변신'],
+    summary: '동해에 빠져 죽은 염제의 딸이 새로 변해 서산의 나뭇가지와 돌을 물어 바다를 메우려 한다는 중국 신화의 새.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《산해경》 북산경(北山經)',
+      culture: '고대 중국 염제 신화 계보',
+      spread: '중국 및 동아시아 한문학권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/jingwei.webp',
+      epigraph: '바다가 삼킨 것을 돌려줄 때까지 작은 부리는 쉬지 않고 돌을 날랐다.',
+      paragraphs: [
+        '겨울철 무인 방파제 타임랩스 기록이다. 붉은 발과 흰 부리를 가진 까마귀 크기의 새 한 마리가 사흘 밤낮 쉬지 않고 내륙 쪽에서 자갈과 마른 가지를 물어 와 방파제 너머 검은 바다에 떨어뜨렸다.',
+        '나흘째 아침, 해안 경비정이 투하 지점의 수심을 측정하자 수심 40미터였던 해저가 정체불명의 내륙 화강암 자갈더미로 수면 아래 2미터까지 솟아올라 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic130_-_精衛圖.png (Public domain)
+      image: 'media/blue/jingwei.webp',
+      caption: '청대 《고금도서집성》(1726) 금충전에 수록된 〈정위도(精衛圖)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '정위(精衛)는 《산해경》에 등장하는 신화 속 새로, 무늬 있는 머리와 흰 부리, 붉은 발을 지녔으며 제 이름처럼 “정위, 정위” 하고 운다. 끝내 이룰 수 없어 보이는 일에 매달리는 집념의 상징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 북산경에 발구산(發鳩山)에 사는 새로 처음 기록되었다. 본래 염제 신농의 막내딸 여와(女娃)가 동해에서 놀다 익사해 돌아오지 못하자 그 혼이 변한 존재라 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '정위는 자신을 삼킨 동해에 대한 원한으로 매일 서산의 나뭇가지와 작은 돌을 부리에 물어 동해에 던져 바다를 메우려 한다. 이 이야기에서 ‘정위전해(精衛塡海)’라는 고사성어가 유래했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중국 문학과 현대 애니메이션·게임에서 꺾이지 않는 원한과 집념, 혹은 바다와 대립하는 소녀 변신형 영조로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 북산경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8C%97%E5%B1%B1%E7%B6%93' },
+        { label: 'Wikipedia — Jingwei', url: 'https://en.wikipedia.org/wiki/Jingwei' }
+      ]
+    }
+  },
+  {
+    id: 'kui',
+    no: 227,
+    nameKo: '기수',
+    nameEn: 'KUI',
+    nameOrig: '夔 / Kui',
+    aliases: ['기룡', '일족우', 'Kui'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴수', '신격'],
+    summary: '뿔 없는 푸른 소의 몸에 다리가 하나뿐이며 물에 드나들 때마다 폭풍과 천둥소리를 일으키는 중국 고대 신수.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '상·주대 청동기 기룡문(夔龍紋) 및 《산해경》 대황동경',
+      culture: '고대 중국 상·주대 뇌우·음악 신앙',
+      spread: '중국 및 동아시아 고전 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kui.webp',
+      epigraph: '외다리 짐승이 파도를 밟고 올라서는 순간, 하늘이 아니라 땅 밑에서 먼저 북소리가 터졌다.',
+      paragraphs: [
+        '해안 절벽 지진계와 연동된 야간 광학 카메라가 정전 직전 1.4초를 기록했다. 파도가 들이치는 갯바위 위에 뿔 없는 검푸른 소 형상이 굵은 외다리 하나만으로 버티고 서 있었고, 몸통 둘레로 정전기 방전 같은 푸른 섬광이 감돌았다.',
+        '그 발굽이 바위를 한 번 내딛자 반경 20킬로미터 창문이 일제히 깨졌으며, 녹음된 저주파 파형은 북가죽을 두드린 음향과 정확히 일치했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wu-Renchen-Shanhai-jing-guangzhu-Kui.jpg (Public domain)
+      image: 'media/blue/kui.webp',
+      caption: '청대 오임신 《산해경광주(山海經廣注)》(1667)에 수록된 외다리 신수 기(夔) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '기(夔)는 《산해경》에 기록된 중국 고대의 외다리 괴수로, 뿔이 없는 푸른 소처럼 생겼으며 해와 달처럼 빛을 뿜고 우레 같은 소리를 낸다. 상·주대 청동기의 대표 문양인 기룡문과도 깊이 연결된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 대황동경은 동해 유파산(流波山)에 사는 기가 물에 드나들 때마다 반드시 비바람이 인다고 적었다. 한편 《서경》과 《여씨춘추》에서는 순임금 때 음악을 관장한 외다리 악관 ‘기’로 인격화되기도 했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '황제가 기를 잡아 그 가죽으로 북을 만들고 뇌수(雷獸)의 뼈로 두드리자, 그 소리가 오백 리 밖까지 울려 퍼져 천하를 진동시켰다는 신화가 《산해경》에 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 중국 청동기 모티프와 뇌우 괴수 설정을 바탕으로 동아시아 게임·소설에서 천둥을 부르는 외다리 신수로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 대황동경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E6%9D%B1%E7%B6%93' },
+        { label: 'Wikipedia — Kui (Chinese mythology)', url: 'https://en.wikipedia.org/wiki/Kui_(Chinese_mythology)' }
+      ]
+    }
+  },
+  {
+    id: 'xiangliu',
+    no: 228,
+    nameKo: '상류',
+    nameEn: 'XIANGLIU',
+    nameOrig: '相柳 / Xiangliu',
+    aliases: ['상요', '구두사', 'Xiangyao'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '드래곤', '수생'],
+    summary: '아홉 개의 사람 머리와 푸른 뱀의 몸을 지니고 지나간 땅마다 독성 늪지로 썩게 만드는 공공의 신하 괴수.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《산해경》 해외북경·대황북경',
+      culture: '고대 중국 치수·홍수 신화',
+      spread: '중국·일본 동아시아 괴이 도감',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/xiangliu.webp',
+      epigraph: '아홉 입이 동시에 흙을 핥고 지나간 자리는 백 년이 지나도 풀 한 포기 돋지 않았다.',
+      paragraphs: [
+        '원인 불명의 토양 산성화가 번진 내륙 습지 위로 환경 감시 드론을 띄웠다가 회수한 메모리 카드다.',
+        '검은 진흙탕 한가운데서 녹색 비늘이 덮인 굵은 뱀 몸통이 똬리를 틀고 있었고, 그 목 끝에서 사람 얼굴을 닮은 창백한 머리 아홉 개가 제각기 다른 방향으로 늪물을 들이켜고 있었다. 드론이 접근하자 아홉 고개가 일제히 렌즈를 올려다봤고, 그 직후 기체 하부 알루미늄이 부식되며 추락했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kaiki-choju_Xiang-liu.jpg (Public domain)
+      image: 'media/blue/xiangliu.webp',
+      caption: '에도 시대 채색 화권 《괴기조수(怪奇鳥獣)》 계열 도상에 묘사된 아홉 사람 머리의 뱀 상류(相柳) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '상류(相柳, 또는 상요 相繇)는 《산해경》에 등장하는 아홉 머리의 독사 괴수로, 물의 신 공공(共工)의 신하이다. 아홉 개의 사람 머리가 하나의 거대한 뱀 몸통에 붙어 있으며, 지나간 땅을 모두 유독한 늪으로 만든다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 해외북경에서는 ‘상류씨(相柳氏)’, 대황북경에서는 ‘상요(相繇)’로 기록된다. 고대 황하 유역의 잦은 범람과 범람 후 남는 악취 나는 저습지·역병을 괴수화한 치수 신화로 해석된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아홉 산의 곡식을 한꺼번에 먹어 치우고 그 피와 침이 닿은 곳은 쓰고 매워 오곡이 자라지 않았다고 한다. 우임금이 상류를 베었으나 피가 흘러내린 땅이 계속 썩어 들어가자, 흙을 세 번이나 파내어 제단을 쌓고서야 겨우 진정시켰다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아홉 머리 독사라는 강렬한 도상 덕분에 중국 드라마·판타지 소설과 게임에서 독과 재앙을 부르는 다두 뱀 요괴로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 해외북경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%A4%96%E5%8C%97%E7%B6%93' },
+        { label: 'Wikipedia — Xiangliu', url: 'https://en.wikipedia.org/wiki/Xiangliu' }
+      ]
+    }
+  },
+  {
+    id: 'feilian',
+    no: 229,
+    nameKo: '비렴',
+    nameEn: 'FEILIAN',
+    nameOrig: '飛廉 / Feilian',
+    aliases: ['풍백', '비렴신수'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴조', '키메라'],
+    summary: '사슴의 몸에 참새 머리, 뿔과 뱀 꼬리, 표범 무늬를 지니고 바람을 일으키는 중국 고대의 풍신 괴수.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《초사》 이소(離騷) 및 한대 《삼보황도》·화상석',
+      culture: '고대 중국 초·한대 바람 신앙',
+      spread: '중국 고대 미술 및 동아시아 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/feilian.webp',
+      epigraph: '바람의 짐승이 날개를 한 번 털면 골짜기의 모든 풍향계가 반대로 꺾였다.',
+      paragraphs: [
+        '고산 풍력 발전 단지의 3호기 터빈이 무풍 경보 상태에서 돌연 역회전하며 파손됐다. 점검 탑승구 CCTV에는 날개 끝 소용돌이 너머로 사슴 체격에 긴 날개와 뱀처럼 휘어지는 꼬리를 지닌 짐승이 능선 바위 위에 내려앉는 장면이 잡혔다.',
+        '그 작은 새 부리 같은 입이 벌어지자마자 초속 60미터 돌풍이 한 방향으로만 쏟아지며 철탑 볼트가 통째로 뜯겨 나갔다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Gilt_hexagonal_silver_plate_with_a_feilian_beast_pattern.jpg (CC BY-SA 3.0)
+      image: 'media/blue/feilian.webp',
+      caption: '당대 비렴(飛廉) 신수 문양이 새겨진 육화형 도금 은반 — 날개와 뿔을 지닌 고대 풍신 도상 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '비렴(飛廉)은 중국 고대 신화에서 바람을 관장하는 풍백(風伯)이자, 사슴의 몸에 참새의 머리, 뿔과 뱀의 꼬리, 표범의 무늬를 결합한 신수이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《초사》 이소에 “비렴을 뒤에 따르게 하고”라는 구절로 등장하며, 한대 응소(應劭)와 곽박(郭璞)의 주석에서 구체적인 합성수 외형이 정리되었다. 한 무제는 장안에 비렴관(飛廉館)을 세우고 구리 비렴상을 놓았다고 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '치우가 황제와 싸울 때 비렴이 바람을 일으켜 황제의 군대를 어지럽혔다는 전승이 있으며, 한·당대에는 사악한 기운을 쫓고 영혼을 하늘로 인도하는 날개 달린 서수로도 널리 조각되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중국 신화 기반 판타지 게임과 소설에서 폭풍을 다루는 날개 달린 사슴·키메라형 신수로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 초사(楚辭) 이소', url: 'https://zh.wikisource.org/wiki/%E6%A5%9A%E8%BE%AD/%E9%9B%A2%E9%A8%B7' },
+        { label: 'Wikipedia — Feilian', url: 'https://en.wikipedia.org/wiki/Feilian' }
+      ]
+    }
+  },
+  {
+    id: 'peng',
+    no: 230,
+    nameKo: '대붕',
+    nameEn: 'PENG',
+    nameOrig: '鵬 / Peng',
+    aliases: ['곤붕', 'Dapeng', 'Peng'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴조', '거인'],
+    summary: '북쪽 바다의 거대한 물고기 곤이 변해 등 너비만 수천 리에 달하며 날개를 펴면 하늘을 가리는 중국 고대의 초대형 괴조.',
+    culture: ['중국 신화', '도가 전승'],
+    origin: {
+      firstRecorded: '《장자(莊子)》 내편 소요유(逍遙遊)',
+      culture: '고대 중국 도가·선진 신화',
+      spread: '중국·한국·일본 동아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/peng.webp',
+      epigraph: '수평선 끝까지 덮은 그림자가 구름이 아니라는 걸 깨달았을 때 바다는 이미 소용돌이치고 있었다.',
+      paragraphs: [
+        '원양 화물선 갑판에서 촬영된 낮 시간대 휴대폰 영상이다. 맑던 하늘이 일식처럼 순식간에 어두워지자 선원들이 위를 올려다봤고, 구름층을 찢고 내려온 거대한 깃털 끝단 하나가 수평선 양끝을 가로지르며 천천히 지나갔다.',
+        '기상 위성 적외선 영상에는 같은 시각 해수면 위로 길이 80킬로미터에 달하는 비정상적 나선형 해류와 기압 골이 단 3분 만에 형성됐다 사라진 기록이 남아 있다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Masasumi_Dapeng.jpg (Public domain)
+      image: 'media/blue/peng.webp',
+      caption: '에도 시대 마사스미 〈대붕(大鵬)〉 우키요에 목판화 — 거대한 날개 끝이 바다 위 선박들을 통째로 덮은 모습 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '붕(鵬, 대붕)은 《장자》 소요유 편에 등장하는 상상 초월의 거대 괴조로, 북쪽 바다(북명)의 거대한 물고기 곤(鯤)이 변한 존재이다. 날개를 펴면 하늘에 드리운 구름과 같다고 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘붕(鵬)’은 본래 갑골문에서 봉황(鳳)과 같은 글자에서 분화했으나, 《장자》에서 광대한 시공과 자유로운 경지를 비유하는 독자적 거대 괴조로 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《장자》에 따르면 붕이 남쪽 바다(남명)로 옮겨 갈 때 날개로 물을 치면 삼천 리에 물결이 일고, 회오리바람을 타고 구만 리 상공으로 솟구쳐 여섯 달을 날아간다고 한다. 후대 불교 수용 과정에서는 인도의 가루다(금시조)와 습합되어 ‘대붕금시조’로 불리기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘붕정만리(鵬程萬里)’ 등 관용어로 일상 언어에 남아 있으며, 동아시아 판타지와 게임에서 하늘을 뒤덮는 초거대 영조로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 장자(莊子) 소요유', url: 'https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%80%8D%E9%81%99%E9%81%8A' },
+        { label: 'Wikipedia — Peng (mythology)', url: 'https://en.wikipedia.org/wiki/Peng_(mythology)' }
+      ]
+    }
+  },
+  {
+    id: 'zhuyan',
+    no: 231,
+    nameKo: '주염',
+    nameEn: 'ZHUYAN',
+    nameOrig: '朱厭 / Zhuyan',
+    aliases: ['주염수', '적족원'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴수'],
+    summary: '흰 머리에 붉은 발을 지닌 원숭이 모습의 괴수로, 모습을 드러내면 반드시 천하에 큰 전쟁이 일어난다는 중국 신화의 흉조.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《산해경》 서산경(西山經)',
+      culture: '고대 중국 《산해경》 재앙 징조 전승',
+      spread: '중국·일본 동아시아 박물학 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/zhuyan.webp',
+      epigraph: '흰 머리에 붉은 발을 한 원숭이가 능선에 앉는 날, 산 아래 초소에서는 총성부터 울렸다.',
+      paragraphs: [
+        '접경 산악 지대 무인 적외선 트레일캠이 새벽 안개 속 바위 위에 웅크린 원숭이형 거수를 촬영했다. 성인 남자보다 큰 체구에 머리털만 하얗게 세어 있었고, 두 발바닥은 피에 잠긴 듯 시뻘겋게 물들어 있었다.',
+        '영상 파일이 본부 서버에 전송된 지 열두 시간도 지나지 않아, 수십 년간 휴전 상태였던 인접 계곡 양측 초소에서 원인 불명의 오발 교전이 벌어졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic248_-_朱厭圖.png (Public domain)
+      image: 'media/blue/zhuyan.webp',
+      caption: '청대 《고금도서집성》(1726) 금충전에 수록된 〈주염도(朱厭圖)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '주염(朱厭)은 《산해경》 서산경에 기록된 원숭이 형상의 괴수로, 흰 머리와 붉은 발을 지녔으며 세상에 모습을 드러내면 반드시 큰 병란(전쟁)이 일어난다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 서산경은 소차산(小次山)에 원숭이처럼 생겼으되 머리가 희고 발이 붉은 짐승이 사는데 이름을 주염이라 하며, 이것이 보이면 천하에 큰 전쟁이 난다고 간결히 적고 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '청대 《고금도서집성》과 에도 시대 일본 박물학 서적에도 전란의 징조를 알리는 흉수로 반복 수록되었다. 붉은 발은 전장의 피를, 흰 머리는 재앙과 백골을 상징하는 것으로 흔히 풀이된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '현대 중국 판타지 소설·드라마와 동아시아 신화 게임에서 전쟁과 광기를 부르는 원숭이형 흉수로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 서산경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93' },
+        { label: 'Wikimedia Commons — 고금도서집성 주염도', url: 'https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic248_-_%E6%9C%B1%E5%8E%AD%E5%9C%96.png' }
+      ]
+    }
+  },
+  {
+    id: 'niutou-mamian',
+    no: 232,
+    nameKo: '우두마면',
+    nameEn: 'NIUTOU MAMIAN',
+    nameOrig: '牛頭馬面 / Niutou Mamian',
+    aliases: ['우두', '마면', '우두아방', '마면나찰', 'Ox-Head and Horse-Face'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '악마', '유령'],
+    summary: '소 머리와 말 머리를 한 채 철창과 쇠사슬을 들고 죽은 자의 혼을 명부로 끌어가는 중국 저승의 두 옥졸.',
+    culture: ['중국 민속', '불교 전승', '도교 전승'],
+    origin: {
+      firstRecorded: '불교 지옥 경전(《능엄경》 등) 및 송·명대 중국 십왕도·민간 명부 신앙',
+      culture: '인도 불교 지옥 옥졸 전승이 중국 도교·민간 명부 체계와 결합',
+      spread: '중국·한국·일본·동남아 화교권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/niutou-mamian.webp',
+      epigraph: '숨이 멎기 직전 병실 복도에서 쇠사슬 끌리는 소리가 들리면, 그 두 문지기가 이미 문 밖에 선 것이다.',
+      paragraphs: [
+        '대형 병원 지하 영안실 복도 CCTV에 심야 정전 직후 4초간 찍힌 영상이다. 비상등의 붉은 불빛 아래 문턱을 통과한 두 거구의 그림자는 어깨 너비가 복도 절반을 채웠고, 한쪽은 굵은 뿔이 돋은 소 머리, 다른 쪽은 길게 뻗은 말 머리 윤곽을 하고 있었다.',
+        '그들이 지나간 직후 중환자실 4호 병상 환자의 심전도가 일직선으로 떨어졌으며, 복도 타일에는 무거운 쇠사슬이 끌린 긁힘 자국 두 줄이 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Horse-Face_of_the_Underworld.jpg (Public domain)
+      image: 'media/blue/niutou-mamian.webp',
+      caption: '고전 지옥도 두루마리에 묘사된 말 머리와 소 머리의 명부 옥졸 우두마면(牛頭馬面) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '우두마면(牛頭馬面)은 중국 민간 신앙과 불교·도교의 명부(저승) 체계에서 망자의 영혼을 포박해 염라대왕 앞으로 끌고 가고 지옥 형벌을 집행하는 두 옥졸이다. 각각 소 머리와 말 머리를 한 인간 형상으로 그려진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '소 머리 옥졸 ‘우두(아방, 阿傍)’는 인도 불교 경전의 지옥 수졸에서 유래했고, 여기에 중국 특유의 짝맞춤 관념이 더해지며 말 머리 옥졸 ‘마면(나찰)’이 결합해 송·명대 이후 한 쌍의 대표 저승 사자로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사람이 죽으면 가장 먼저 마주치는 저승 사자로 여겨지며, 생전 악업을 지은 자를 쇠사슬과 강철 갈고리로 엮어 지옥으로 압송한다. 《서유기》에서도 손오공의 혼을 잡으러 온 명부 사자로 등장한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중화권 괴담 영화·웹소설과 동아시아 판타지 게임에서 저승 문지기나 지옥 옥졸 듀오로 꾸준히 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ox-Head and Horse-Face', url: 'https://en.wikipedia.org/wiki/Ox-Head_and_Horse-Face' },
+        { label: 'Wikimedia Commons — Horse-Face of the Underworld', url: 'https://commons.wikimedia.org/wiki/File:Horse-Face_of_the_Underworld.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'bifang',
+    no: 233,
+    nameKo: '필방',
+    nameEn: 'BIFANG',
+    nameOrig: '畢方 / Bifang',
+    aliases: ['필방조', '목정화조'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '괴조'],
+    summary: '푸른 깃털에 붉은 무늬와 흰 부리를 지닌 외다리 학 모습의 새로, 나타나면 원인 모를 큰 불이 난다는 중국 신화의 화조.',
+    culture: ['중국 신화'],
+    origin: {
+      firstRecorded: '《산해경》 서산경(西山經) 및 《회남자》 범론훈',
+      culture: '고대 중국 《산해경》 화재 징조·목정(木精) 전승',
+      spread: '중국 및 동아시아 박물학 문헌',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/bifang.webp',
+      epigraph: '외다리 학이 지붕 마루에 내려앉아 제 이름을 부르는 밤, 불씨 없는 곳에서 불이 먼저 솟았다.',
+      paragraphs: [
+        '원인 미상의 연쇄 화재가 발생한 목조 창고 단지에서 회수된 소방대원 바디캠이다. 연기가 차오른 처마 끝에 다리가 하나뿐인 푸른빛 큰 새가 흰 부리를 벌린 채 미동도 없이 서 있었다.',
+        '대원이 방수포를 겨누는 순간 새가 날개를 접고 날아올랐고, 물줄기가 닿았던 젖은 목재 기둥 안쪽에서 거꾸로 시뻘건 불길이 터져 나왔다. 감식 결과 외부 발화원은 끝내 발견되지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_畢方圖.png (Public domain)
+      image: 'media/blue/bifang.webp',
+      caption: '청대 《고금도서집성》(1726) 금충전에 수록된 외다리 화조 〈필방도(畢方圖)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '필방(畢方)은 《산해경》에 기록된 중국 고대의 외다리 괴조로, 학과 비슷한 체형에 푸른 바탕과 붉은 무늬, 흰 부리를 지녔다. 모습을 드러내는 고을마다 원인 모를 괴화(怪火)가 일어난다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《산해경》 서산경은 장아산(章莪山)에 외다리 새 필방이 살며 제 이름을 부르듯 울고, 그것이 보이는 고을에는 괴이한 불이 난다고 적었다. 《회남자》에서는 나무의 정령(木精)으로 풀이한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '곡식을 먹지 않고 오직 불꽃만 삼킨다는 전승이 있으며, 《한비자》에서는 황제가 태산에 올라 귀신들을 모을 때 필방이 수레 곁을 호위했다는 기록도 남아 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '중국 신화 기반 애니메이션·게임에서 화재와 재앙을 부르는 외다리 불새 요괴로 널리 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikisource — 산해경(山海經) 서산경', url: 'https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93' },
+        { label: 'Wikimedia Commons — 고금도서집성 필방도', url: 'https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_%E7%95%A2%E6%96%B9%E5%9C%96.png' }
       ]
     }
   }
