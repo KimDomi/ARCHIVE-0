@@ -30,6 +30,7 @@
 }
 
 :root {
+  --shell-max-w: 960px;
   --font-sans: "Pretendard Variable", "Noto Sans KR", "Noto Sans Devanagari", "Noto Sans Arabic", "Kohinoor Devanagari", "Geeza Pro", "Nirmala UI", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Gowun Batang", "Noto Serif KR", "Noto Sans Devanagari", "Noto Sans Arabic", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, "Noto Sans Devanagari", "Noto Sans Arabic", "Kohinoor Devanagari", "Geeza Pro", "Nirmala UI", monospace, sans-serif;
@@ -136,7 +137,7 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
 /* App Shell (sibling .app 960px responsive container) */
 .app {
   width: 100%;
-  max-width: 960px;
+  max-width: var(--shell-max-w);
   min-width: 0;
   min-height: 100dvh;
   margin: 0 auto;
@@ -380,7 +381,7 @@ html[data-pill="red"] {
 
 .red-term-shell {
   width: 100%;
-  max-width: 900px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 14px 16px 14px;
   display: flex;
@@ -1809,7 +1810,7 @@ nav[aria-label="주 메뉴"] {
   right: 0;
   margin: 0 auto;
   width: 100%;
-  max-width: 960px;
+  max-width: var(--shell-max-w);
   height: 64px;
   z-index: 40;
   display: grid;
@@ -1911,7 +1912,7 @@ nav[aria-label="주 메뉴"] {
 .detail-fab-stack {
   position: fixed;
   bottom: calc(74px + env(safe-area-inset-bottom, 0px));
-  right: max(14px, calc(50% - 466px));
+  right: max(14px, calc(50% - var(--shell-max-w) / 2 + 14px));
   z-index: 45;
   display: flex;
   flex-direction: column;
@@ -2303,6 +2304,23 @@ dialog#modal.is-lightbox::backdrop {
     gap: 16px;
   }
   .tape-code { font-size: 16.5px; }
+}
+
+@media (min-width: 1024px) {
+  :root { --shell-max-w: 1320px; }
+  header { padding: 0 36px; }
+  .page-pad { padding: 24px 36px 52px; }
+  .red-term-shell { padding: 26px 36px 24px; gap: 22px; }
+  .red-term-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: 18px 32px;
+  }
+  .red-term-frame { padding: 16px; }
+  .red-epigraph-panel { padding: 20px 26px; }
+  .red-log-box { padding: 18px 22px 24px; }
+  .tape-code { font-size: 18px; }
+  .gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .gallery-grid.is-dense-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 @media (hover: none), (pointer: coarse) {
