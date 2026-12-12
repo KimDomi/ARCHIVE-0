@@ -56,6 +56,10 @@ export const PLATE_DIMS = {
     525,
     1200
   ],
+  "media/blue/baihu.webp": [
+    1200,
+    895
+  ],
   "media/blue/banshee.webp": [
     1200,
     820
@@ -119,6 +123,10 @@ export const PLATE_DIMS = {
   "media/blue/charybdis.webp": [
     814,
     1024
+  ],
+  "media/blue/cheonma.webp": [
+    661,
+    453
   ],
   "media/blue/chimera.webp": [
     1200,
@@ -263,6 +271,10 @@ export const PLATE_DIMS = {
   "media/blue/hydra.webp": [
     1200,
     900
+  ],
+  "media/blue/inmyeonjo.webp": [
+    250,
+    130
   ],
   "media/blue/jeoseung-saja.webp": [
     725,
@@ -504,6 +516,10 @@ export const PLATE_DIMS = {
     407,
     895
   ],
+  "media/blue/qinglong.webp": [
+    1200,
+    868
+  ],
   "media/blue/qiongqi.webp": [
     300,
     384
@@ -547,6 +563,10 @@ export const PLATE_DIMS = {
   "media/blue/samjogo.webp": [
     500,
     210
+  ],
+  "media/blue/sansin.webp": [
+    579,
+    768
   ],
   "media/blue/satyr.webp": [
     800,
@@ -728,6 +748,10 @@ export const PLATE_DIMS = {
     687,
     556
   ],
+  "media/blue/xuanwu.webp": [
+    1200,
+    958
+  ],
   "media/blue/yaksha.webp": [
     660,
     1200
@@ -759,6 +783,10 @@ export const PLATE_DIMS = {
   "media/blue/zhulong.webp": [
     360,
     270
+  ],
+  "media/blue/zhuque.webp": [
+    947,
+    1200
   ],
   "media/blue/zhuyan.webp": [
     795,
@@ -825,6 +853,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/bai-ze.webp": [
+    960,
+    717
+  ],
+  "media/red/baihu.webp": [
     960,
     717
   ],
@@ -909,6 +941,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/charybdis.webp": [
+    960,
+    717
+  ],
+  "media/red/cheonma.webp": [
     960,
     717
   ],
@@ -1093,6 +1129,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/imugi.webp": [
+    960,
+    717
+  ],
+  "media/red/inmyeonjo.webp": [
     960,
     717
   ],
@@ -1368,6 +1408,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/qinglong.webp": [
+    960,
+    717
+  ],
   "media/red/qiongqi.webp": [
     960,
     717
@@ -1413,6 +1457,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/samjogo.webp": [
+    960,
+    717
+  ],
+  "media/red/sansin.webp": [
     960,
     717
   ],
@@ -1608,6 +1656,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/xuanwu.webp": [
+    960,
+    717
+  ],
   "media/red/yaksha.webp": [
     960,
     717
@@ -1641,6 +1693,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/zhulong.webp": [
+    960,
+    717
+  ],
+  "media/red/zhuque.webp": [
     960,
     717
   ],
@@ -1765,6 +1821,14 @@ export const PLATE_DIMS = {
     474
   ],
   "media/thumbs/bai-ze-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/baihu-blue.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/baihu-red.webp": [
     480,
     358
   ],
@@ -1913,6 +1977,14 @@ export const PLATE_DIMS = {
     604
   ],
   "media/thumbs/charybdis-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/cheonma-blue.webp": [
+    480,
+    329
+  ],
+  "media/thumbs/cheonma-red.webp": [
     480,
     358
   ],
@@ -2241,6 +2313,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/imugi-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/inmyeonjo-blue.webp": [
+    250,
+    130
+  ],
+  "media/thumbs/inmyeonjo-red.webp": [
     480,
     358
   ],
@@ -2756,6 +2836,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/qinglong-blue.webp": [
+    480,
+    347
+  ],
+  "media/thumbs/qinglong-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/qiongqi-blue.webp": [
     300,
     384
@@ -2845,6 +2933,14 @@ export const PLATE_DIMS = {
     202
   ],
   "media/thumbs/samjogo-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/sansin-blue.webp": [
+    480,
+    637
+  ],
+  "media/thumbs/sansin-red.webp": [
     480,
     358
   ],
@@ -3220,6 +3316,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/xuanwu-blue.webp": [
+    480,
+    383
+  ],
+  "media/thumbs/xuanwu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/yaksha-blue.webp": [
     352,
     640
@@ -3285,6 +3389,14 @@ export const PLATE_DIMS = {
     270
   ],
   "media/thumbs/zhulong-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/zhuque-blue.webp": [
+    480,
+    608
+  ],
+  "media/thumbs/zhuque-red.webp": [
     480,
     358
   ],

@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 162편 · 숨김 보류 59편 포함 총 221편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 169편 · 숨김 보류 59편 포함 총 228편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 162편 · 숨김 보류 59편 포함 총 221편)
+## 5. 현재 수록된 항목 (정식 169편 · 숨김 보류 59편 포함 총 228편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -343,5 +343,12 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `zhuyan` | 주염 | `entity` (개체) | `CASE / ZHUYAN / CHINA` | `중국`, `괴수` | [Wikisource — 산해경(山海經) 서산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93), [Wikimedia Commons — 고금도서집성 주염도](https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic248_-_%E6%9C%B1%E5%8E%AD%E5%9C%96.png) |
 | `niutou-mamian` | 우두마면 | `entity` (개체) | `CASE / NIUTOU MAMIAN / CHINA` | `중국`, `악마`, `유령` | [Wikipedia — Ox-Head and Horse-Face](https://en.wikipedia.org/wiki/Ox-Head_and_Horse-Face), [Wikimedia Commons — Horse-Face of the Underworld](https://commons.wikimedia.org/wiki/File:Horse-Face_of_the_Underworld.jpg) |
 | `bifang` | 필방 | `entity` (개체) | `CASE / BIFANG / CHINA` | `중국`, `괴조` | [Wikisource — 산해경(山海經) 서산경](https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93), [Wikimedia Commons — 고금도서집성 필방도](https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_%E7%95%A2%E6%96%B9%E5%9C%96.png) |
+| `qinglong` | 청룡 | `entity` (개체) | `CASE / QINGLONG / EAST ASIA` | `한국`, `중국`, `드래곤` | [한국민족문화대백과사전 — 사신도(四神圖)](https://encykorea.aks.ac.kr/Article/E0025799), [Wikipedia — Azure Dragon](https://en.wikipedia.org/wiki/Azure_Dragon) |
+| `baihu` | 백호 | `entity` (개체) | `CASE / BAIHU / EAST ASIA` | `한국`, `중국`, `괴수` | [한국민족문화대백과사전 — 사신도(四神圖)](https://encykorea.aks.ac.kr/Article/E0025799), [Wikipedia — White Tiger (mythology)](https://en.wikipedia.org/wiki/White_Tiger_(mythology)) |
+| `zhuque` | 주작 | `entity` (개체) | `CASE / ZHUQUE / EAST ASIA` | `한국`, `중국`, `괴조` | [한국민족문화대백과사전 — 사신도(四神圖)](https://encykorea.aks.ac.kr/Article/E0025799), [Wikipedia — Vermilion Bird](https://en.wikipedia.org/wiki/Vermilion_Bird) |
+| `xuanwu` | 현무 | `entity` (개체) | `CASE / XUANWU / EAST ASIA` | `한국`, `중국`, `수생` | [한국민족문화대백과사전 — 사신도(四神圖)](https://encykorea.aks.ac.kr/Article/E0025799), [Wikipedia — Black Tortoise](https://en.wikipedia.org/wiki/Black_Tortoise) |
+| `inmyeonjo` | 인면조 | `entity` (개체) | `CASE / INMYEONJO / KOREA` | `한국`, `괴조`, `키메라` | [한국민족문화대백과사전 — 가릉빈가(迦陵頻伽)](https://encykorea.aks.ac.kr/Article/E0000148), [위키백과 — 인면조](https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%A9%B4%EC%A1%B0) |
+| `sansin` | 산신 | `entity` (개체) | `CASE / SANSIN / KOREA` | `한국`, `신격`, `괴수` | [한국민속대백과사전 — 산신(山神)](https://folkency.nfm.go.kr/topic/detail/1394), [Brooklyn Museum — Mountain Spirit (Sanshin)](https://www.brooklynmuseum.org/opencollection/objects/119125) |
+| `cheonma` | 천마 | `entity` (개체) | `CASE / CHEONMA / KOREA` | `한국`, `괴수` | [한국민족문화대백과사전 — 천마도(天馬圖)](https://encykorea.aks.ac.kr/Article/E0055863), [Wikipedia — Cheonmado](https://en.wikipedia.org/wiki/Cheonmado) |
 
-> **수록 현황**: **정식 공개 162편** (`entity` 158편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 221편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 169편** (`entity` 165편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 228편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

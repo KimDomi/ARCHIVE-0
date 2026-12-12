@@ -15603,6 +15603,476 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — 고금도서집성 필방도', url: 'https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_%E7%95%A2%E6%96%B9%E5%9C%96.png' }
       ]
     }
+  },
+  {
+    id: 'qinglong',
+    no: 234,
+    nameKo: '청룡',
+    nameEn: 'QINGLONG',
+    nameOrig: '靑龍 / Qinglong',
+    aliases: ['창룡', '동방신수', 'Azure Dragon', 'Seiryu'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['한국', '중국', '드래곤'],
+    summary: '동쪽 방위와 봄·나무의 기운을 관장하며 비구름을 몰고 승천하는 동아시아 사신(四神)의 푸른 용.',
+    culture: ['한국 민속', '중국 신화', '일본 민속'],
+    origin: {
+      firstRecorded: '전국시대 천문 성수(동방칠수) 및 한대·고구려 강서대묘 사신도 벽화',
+      culture: '동아시아 사방신·천문 오행 신앙',
+      spread: '한국·중국·일본·베트남 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'baihu', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 사신(四神) 체계에서 동쪽과 서쪽 방위를 짝지어 수호하는 핵심 방위신수' }
+    ],
+    relatedIds: ['baihu'],
+    ready: true,
+    red: {
+      image: 'media/red/qinglong.webp',
+      epigraph: '동쪽 수평선이 먹구름으로 닫히면, 바닷물이 하늘로 거꾸로 솟았다.',
+      paragraphs: [
+        '새벽 출항 어선의 선교 전방 카메라가 해무 한가운데서 수직으로 솟아오른 용오름을 찍었다. 물기둥 안쪽에서 짙은 청록빛 비늘을 두른 긴 몸통과 사슴뿔 같은 윤곽이 천천히 고개를 들며 구름 속으로 사라졌다.',
+        '나침반 바늘이 10분 가까이 동쪽 90도에 고정된 채 풀리지 않았고, 갑판 위로 떨어진 빗물에서는 짙은 소나무 수지 냄새가 났다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EB%A3%A1_%EC%A1%B0%EC%84%A0%EA%B3%A0%EC%A0%81%EB%8F%84%EB%B3%B4.jpg (Public domain)
+      image: 'media/blue/qinglong.webp',
+      caption: '고구려 강서대묘 동벽 〈청룡도〉 모사 도판(《조선고적도보》, 1915, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '청룡(靑龍)은 백호·주작·현무와 함께 동아시아의 사신(四神)을 이루는 동방 수호신수로, 오행 중 목(木)과 봄, 푸른빛을 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 천문학에서 동쪽 하늘의 일곱 별자리(동방칠수)를 이어 그린 용 형상에서 비롯되었다. 한대 와당과 고구려 강서대묘·진파리 고분 벽화에서 날렵하게 도약하는 고전 도상이 완성되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '풍수지리에서 명당의 왼쪽을 감싸는 산줄기를 ‘좌청룡’이라 부르며, 왕실과 무덤의 동쪽을 지켜 사악한 기운을 막고 비와 풍년을 내리는 영수로 숭배되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '동아시아 판타지 소설·게임·애니메이션에서 사방신의 필두이자 번개·바람·물을 다루는 푸른 신룡으로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 사신도(四神圖)', url: 'https://encykorea.aks.ac.kr/Article/E0025799' },
+        { label: 'Wikipedia — Azure Dragon', url: 'https://en.wikipedia.org/wiki/Azure_Dragon' }
+      ]
+    }
+  },
+  {
+    id: 'baihu',
+    no: 235,
+    nameKo: '백호',
+    nameEn: 'BAIHU',
+    nameOrig: '白虎 / Baihu',
+    aliases: ['서방신수', 'White Tiger', 'Byakko'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['한국', '중국', '괴수'],
+    summary: '서쪽 방위와 가을·쇠의 기운을 다스리며 사악한 기운을 물리치는 동아시아 사신(四神)의 흰 호랑이.',
+    culture: ['한국 민속', '중국 신화', '일본 민속'],
+    origin: {
+      firstRecorded: '전국시대 천문 성수(서방칠수) 및 한대·고구려 강서대묘 사신도 벽화',
+      culture: '동아시아 사방신·천문 오행 신앙',
+      spread: '한국·중국·일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'qinglong', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 사신(四神) 체계에서 서쪽과 동쪽 방위를 짝지어 수호하는 핵심 방위신수' }
+    ],
+    relatedIds: ['qinglong'],
+    ready: true,
+    red: {
+      image: 'media/red/baihu.webp',
+      epigraph: '눈보라 속에 흰 털이 섞여 들면, 총구가 먼저 얼어붙는다.',
+      paragraphs: [
+        '겨울철 고산 능선 야생동물 조사대가 설치한 적외선 트레일캠 사진이다. 무릎 높이 눈밭 너머로 길고 가느다란 허리에 긴 꼬리를 세운 거대한 흰 맹수가 서쪽 능선을 따라 미끄러지듯 걸어가고 있다.',
+        '그 발자국을 따라가던 조사원 두 명은 바위 그늘에서 발자국이 허공으로 끊긴 지점을 발견했고, 장비 가방 속 쇠붙이들이 모두 강한 자성을 띤 채 달라붙어 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:%EB%B0%B1%ED%98%B8_%EC%A1%B0%EC%84%A0%EA%B3%A0%EC%A0%81%EB%8F%84%EB%B3%B4.jpg (Public domain)
+      image: 'media/blue/baihu.webp',
+      caption: '고구려 강서대묘 서벽 〈백호도〉 모사 도판(《조선고적도보》, 1915, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '백호(白虎)는 동아시아 사신(四神) 중 서쪽 방위를 맡는 신수로, 오행의 금(金)과 가을, 살벌하고 강직한 무위(武威)를 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '서쪽 밤하늘의 일곱 별자리(서방칠수)에서 유래했으며, 고구려 강서대묘 서벽 벽화에서는 일반 호랑이보다 목과 몸통이 길고 날개 같은 갈기가 휘날리는 신령한 모습으로 그려졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '풍수지리의 ‘우백호’로 명당의 오른쪽을 수호하며, 민간에서는 도둑과 역병, 악귀를 쫓는 강력한 벽사(辟邪)의 영수로 여겨 대문이나 무덤 서벽에 새겼다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '사방신 계열 작품과 게임에서 강철·바람·무력을 관장하는 흰 영수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 사신도(四神圖)', url: 'https://encykorea.aks.ac.kr/Article/E0025799' },
+        { label: 'Wikipedia — White Tiger (mythology)', url: 'https://en.wikipedia.org/wiki/White_Tiger_(mythology)' }
+      ]
+    }
+  },
+  {
+    id: 'zhuque',
+    no: 236,
+    nameKo: '주작',
+    nameEn: 'ZHUQUE',
+    nameOrig: '朱雀 / Zhuque',
+    aliases: ['남방신수', '붉은 새', 'Vermilion Bird', 'Suzaku'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['한국', '중국', '괴조'],
+    summary: '남쪽 방위와 여름·불의 기운을 관장하며 붉은 깃털을 펼치고 날아오르는 동아시아 사신(四神)의 영조.',
+    culture: ['한국 민속', '중국 신화', '일본 민속'],
+    origin: {
+      firstRecorded: '전국시대 천문 성수(남방칠수) 및 한대·고구려 강서대묘 사신도 벽화',
+      culture: '동아시아 사방신·천문 오행 신앙',
+      spread: '한국·중국·일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'xuanwu', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 사신(四神) 체계에서 남쪽(불)과 북쪽(물) 방위를 대칭 수호하는 방위신수' }
+    ],
+    relatedIds: ['xuanwu'],
+    ready: true,
+    red: {
+      image: 'media/red/zhuque.webp',
+      epigraph: '한여름 남쪽 능선 위로 붉은 꼬리깃이 스친 밤에는 재가 떨어지기 전에 풀부터 말라비틀어졌다.',
+      paragraphs: [
+        '산불 감시탑 남향 카메라가 열대야 자정 무렵 녹화한 타임랩스다. 불씨가 전혀 없던 능선 위로 긴 붉은 벼슬과 갈라진 꼬리깃을 지닌 거대한 새 한 마리가 날개를 펴고 선회하자, 화면 하단 적외선 온도계가 단 8초 만에 섭씨 72도까지 치솟았다.',
+        '날이 밝았을 때 능선 소나무들은 불에 탄 흔적 없이 바늘잎만 붉게 말라 죽어 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:%EC%A3%BC%EC%9E%91_%EC%A1%B0%EC%84%A0%EA%B3%A0%EC%A0%81%EB%8F%84%EB%B3%B4.jpg (Public domain)
+      image: 'media/blue/zhuque.webp',
+      caption: '고구려 강서대묘 남벽 〈주작도〉 모사 도판(《조선고적도보》, 1915, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '주작(朱雀)은 동아시아 사신(四神) 중 남쪽 방위를 수호하는 붉은 영조로, 오행의 화(火)와 여름, 생명과 광명을 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '남쪽 하늘의 일곱 별자리(남방칠수)를 새 형상으로 엮은 데서 유래했다. 고구려 고분 벽화에서는 붉은 벼슬과 화려한 꼬리를 펼친 암수 한 쌍이 남벽 입구 좌우를 지키는 구도로 자주 그려진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '풍수지리의 ‘남주작’으로 집터나 도읍의 남쪽을 지키며, 궁궐 정문(주작문)과 군기(軍旗)에 그려져 액운을 태우고 길한 기운을 부른다고 믿었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '봉황·피닉스와 함께 불꽃을 다루는 동아시아 영조로 게임과 애니메이션에서 널리 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 사신도(四神圖)', url: 'https://encykorea.aks.ac.kr/Article/E0025799' },
+        { label: 'Wikipedia — Vermilion Bird', url: 'https://en.wikipedia.org/wiki/Vermilion_Bird' }
+      ]
+    }
+  },
+  {
+    id: 'xuanwu',
+    no: 237,
+    nameKo: '현무',
+    nameEn: 'XUANWU',
+    nameOrig: '玄武 / Xuanwu',
+    aliases: ['북방신수', '구사합체', 'Black Tortoise', 'Genbu'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['한국', '중국', '수생'],
+    summary: '북쪽 방위와 겨울·물의 기운을 관장하며 거대한 검은 거북과 뱀이 한 몸처럼 휘감긴 동아시아 사신(四神)의 수호수.',
+    culture: ['한국 민속', '중국 신화', '일본 민속'],
+    origin: {
+      firstRecorded: '전국시대 천문 성수(북방칠수) 및 한대·고구려 강서대묘 사신도 벽화',
+      culture: '동아시아 사방신·천문 오행 신앙',
+      spread: '한국·중국·일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'zhuque', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 사신(四神) 체계에서 북쪽(물)과 남쪽(불) 방위를 대칭 수호하는 방위신수' }
+    ],
+    relatedIds: ['zhuque'],
+    ready: true,
+    red: {
+      image: 'media/red/xuanwu.webp',
+      epigraph: '얼음 밑에서 거북의 등과 뱀의 입이 마주 보는 날, 저수지 수문은 밖에서 열 수 없었다.',
+      paragraphs: [
+        '한겨울 빙판 아래 취수구 점검에 투입된 수중 로봇 카메라 영상이다. 탁한 어둠 속에서 승용차 크기의 육각 등껍질이 천천히 돌아섰고, 그 둘레를 휘감은 긴 독사의 머리가 거북의 주둥이와 마주 본 채 혀를 날름거렸다.',
+        '탐조등이 꺼지면서 수온 센서가 영하 4도를 찍었고, 인양된 케이블 표면에는 거북 등딱지 무늬처럼 갈라진 검은 얼음층이 두껍게 엉겨 붙어 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:%ED%98%84%EB%AC%B4_%EC%A1%B0%EC%84%A0%EA%B3%A0%EC%A0%81%EB%8F%84%EB%B3%B4.jpg (Public domain)
+      image: 'media/blue/xuanwu.webp',
+      caption: '고구려 강서대묘 북벽 〈현무도〉 모사 도판(《조선고적도보》, 1915, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '현무(玄武)는 동아시아 사신(四神) 중 북쪽 방위를 맡는 영수로, 오행의 수(水)와 겨울, 죽음과 장수를 상징한다. 검은 거북의 몸에 뱀이 휘감겨 서로 마주 보는 독특한 도상을 지닌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '북쪽 밤하늘의 일곱 별자리(북방칠수)에서 비롯되었으며, ‘현(玄)’은 북방의 검은빛을, ‘무(武)’는 단단한 거북 등껍질의 갑옷을 뜻한다. 고구려 강서대묘 북벽의 〈현무도〉는 동아시아 사신도 중 백미로 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '풍수지리의 ‘북현무’로 뒤편의 주산을 상징하며, 음양의 조화와 굳건한 방어를 뜻한다. 도교에서는 송대 이후 인격신인 현천상제(진무대제)로 발전하기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '사방신 기반 게임과 판타지 작품에서 철벽 방어와 냉기·물의 힘을 지닌 거북-뱀 합성 신수로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 사신도(四神圖)', url: 'https://encykorea.aks.ac.kr/Article/E0025799' },
+        { label: 'Wikipedia — Black Tortoise', url: 'https://en.wikipedia.org/wiki/Black_Tortoise' }
+      ]
+    }
+  },
+  {
+    id: 'inmyeonjo',
+    no: 238,
+    nameKo: '인면조',
+    nameEn: 'INMYEONJO',
+    nameOrig: '人面鳥 / Kalavinka',
+    aliases: ['가릉빈가', '천추만세조', 'Karyobinga'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '괴조', '키메라'],
+    summary: '고구려 고분 벽화와 불교 미술에 등장하는 사람의 얼굴과 새의 몸을 지닌 신비로운 영조.',
+    culture: ['한국 민속', '동아시아 불교 전승'],
+    origin: {
+      firstRecorded: '고구려 덕흥리 고분(408년)·무용총 벽화 및 불교 경전의 가릉빈가(迦陵頻伽)',
+      culture: '고대 한국 고구려 도교·불교 영조 도상',
+      spread: '한국·중국·일본 동아시아 고분 및 사찰 미술',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/inmyeonjo.webp',
+      epigraph: '사람의 얼굴을 단 새가 가지 위에서 눈을 깜박이면, 노래가 끝나기 전엔 발이 떨어지지 않았다.',
+      paragraphs: [
+        '고분군 야간 보수 현장 감시 카메라에 3분간 멈춰 서 있던 야간 경비원의 뒷모습이 찍혔다. 화면 구석 소나무 가지 위에 붉은 깃털을 접은 큰 새 한 마리가 앉아 있었는데, 고개를 돌린 얼굴에는 부리 대신 짙은 눈썹과 사람 입매가 뚜렷했다.',
+        '경비원은 다음 날 아침까지도 자신이 무언가 아름다운 합창을 들었다고만 되풀이하며, 그날 밤 3시간의 기억을 통째로 잃었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Amidakyohenso_Karyobinga.jpg (Public domain)
+      image: 'media/blue/inmyeonjo.webp',
+      caption: '동아시아 불화 〈아미타경변상도〉 속 사람 얼굴과 새 몸을 지닌 가릉빈가(인면조) 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '인면조(人面鳥)는 사람의 머리에 새의 날개와 몸통을 지닌 신화적 존재로, 한국에서는 고구려 덕흥리 고분과 무용총·각저총 벽화의 ‘천추(千秋)·만세(萬歲)’ 영조 및 불교의 가릉빈가(迦陵頻伽) 도상으로 잘 알려져 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 인도의 아름다운 목소리를 내는 새 ‘칼라빈카(Kalavinka)’가 불교와 함께 동아시아로 전해지며, 중국 《산해경》의 사람 얼굴 새 도상 및 고구려의 신선·장수 신앙과 결합해 하늘과 땅을 잇는 길조로 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '고구려 덕흥리 고분 천장 벽화에는 ‘만세지상(萬歲之象)’·‘천추지상(千秋之象)’이라는 묵서와 함께 인면조가 그려져 있어, 무덤 주인의 영혼을 하늘로 인도하고 영생을 기원하는 존재였음을 보여 준다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '2018년 평창 동계올림픽 개막식에서 고구려 고분 벽화 기반의 대형 인면조 인형이 등장해 국내외에서 큰 화제를 모았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 가릉빈가(迦陵頻伽)', url: 'https://encykorea.aks.ac.kr/Article/E0000148' },
+        { label: '위키백과 — 인면조', url: 'https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%A9%B4%EC%A1%B0' }
+      ]
+    }
+  },
+  {
+    id: 'sansin',
+    no: 239,
+    nameKo: '산신',
+    nameEn: 'SANSIN',
+    nameOrig: '山神 / Sansin',
+    aliases: ['산령', '산신령', '산왕대신'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '신격', '괴수'],
+    summary: '깊은 산을 다스리며 거대한 호랑이를 사자로 부리거나 스스로 호랑이로 화현한다는 한국 민간 신앙의 산악 신격.',
+    culture: ['한국 민속'],
+    origin: {
+      firstRecorded: '《삼국유사》 단군 신화(산신 화현) 및 조선 시대 사찰 산신각 〈산신도〉',
+      culture: '한국 고대 산악 숭배 및 무속·불교 습합 신앙',
+      spread: '한반도 전역 사찰 산신각·마을 당산',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/sansin.webp',
+      epigraph: '금줄을 넘어 소나무를 베려던 톱날이 멈춘 자리에, 백발 노인과 호랑이 발자국이 나란히 찍혀 있었다.',
+      paragraphs: [
+        '심산 벌목 예정지에 설치했던 현장 감시 카메라가 새벽녘 안개 속에서 멎었다. 마지막 프레임에는 붉은 도포를 걸친 백발 노인이 바위 위에 앉아 카메라를 내려다보고 있고, 그 무릎 옆 어둠 속에서 덩치 큰 호랑이의 두 눈이 나란히 빛나고 있었다.',
+        '철수한 인부들이 남긴 전기톱 날은 모두 안쪽으로 휘어 있었고, 그날 이후 그 능선으로는 어떤 짐승도 접근하지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Mountain_Spirit_(Sanshin).jpg (Public domain)
+      image: 'media/blue/sansin.webp',
+      caption: '조선 후기 〈산신도(山神圖)〉 — 호랑이를 곁에 두고 소나무 아래 앉은 한국 전통 산신 도상, 브루클린 미술관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '산신(山神)은 한국 민간 신앙과 불교 습합 전통에서 산의 모든 생명과 지맥을 관장하는 신격이다. 흔히 백발의 도사 모습으로 호랑이를 거느리거나, 호랑이 자체가 산신의 화현·사자로 여겨진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《삼국유사》 고조선 조에서 단군이 아사달에 숨어 산신이 되었다는 기록에서 보듯, 한국의 산신 신앙은 고대 국조 신화와 산악 숭배에 뿌리를 두고 있다. 조선 후기에는 사찰 산신각에 봉안되는 〈산신도〉로 도상이 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '산에 들어가 나무를 베거나 사냥할 때 산신에게 제를 올리지 않으면 길을 잃거나 호환(虎患)을 당한다는 금기가 전국에 전승된다. 마을의 안녕과 풍년을 비는 산신제 역시 오래 이어져 왔다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '한국 민담과 웹툰·판타지 드라마에서 인간 세계와 자연의 경계를 지키는 위엄 있고 엄격한 산악 수호신으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민속대백과사전 — 산신(山神)', url: 'https://folkency.nfm.go.kr/topic/detail/1394' },
+        { label: 'Brooklyn Museum — Mountain Spirit (Sanshin)', url: 'https://www.brooklynmuseum.org/opencollection/objects/119125' }
+      ]
+    }
+  },
+  {
+    id: 'cheonma',
+    no: 240,
+    nameKo: '천마',
+    nameEn: 'CHEONMA',
+    nameOrig: '天馬 / Cheonma',
+    aliases: ['신라 천마', '하늘말', 'Heavenly Horse'],
+    region: 'east-asia',
+    regionLabel: 'KOREA',
+    caseType: 'entity',
+    tags: ['한국', '괴수'],
+    summary: '구름을 밟고 하늘을 달리며 망자의 영혼을 천상으로 실어 나른다는 신라 고분 벽화 속 백마 신수.',
+    culture: ['한국 민속', '고대 신라 신앙'],
+    origin: {
+      firstRecorded: '5~6세기 경주 천마총 출토 자작나무 껍질 장니 〈천마도〉(국보 제207호)',
+      culture: '고대 신라 천손·백마 승천 신앙',
+      spread: '한반도 신라권 고분 미술 및 한국 민속',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/cheonma.webp',
+      epigraph: '안개 낀 고갯길 위로 발굽 소리 없이 흰 갈기가 스쳐 가면, 그날 밤 마을에서 한 사람이 떠났다.',
+      paragraphs: [
+        '산간 터널 출구 야간 블랙박스에 찍힌 2초 분량의 클립이다. 짙은 안개 속 중앙선 위를 가로지른 흰 말은 네 발굽이 아스팔트에서 한 뼘 넘게 떠 있었고, 발목 뒤쪽마다 깃털처럼 말려 올라간 흰 돌기가 휘날리고 있었다.',
+        '운전자가 급정거해 뒤돌아보았을 때 도로에는 말발굽 자국 하나 없었고, 차량 보닛 위에만 자작나무 껍질 조각처럼 마른 하얀 털 몇 올이 내려앉아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Korea-Silla-Cheonmado-02.jpg (Public domain)
+      image: 'media/blue/cheonma.webp',
+      caption: '5~6세기 신라 천마총 출토 자작나무 껍질 장니 〈천마도(天馬圖)〉(국보 제207호, 국립경주박물관 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '천마(天馬)는 고대 신라의 천마총에서 출토된 장니(말다래) 그림 〈천마도〉에 묘사된 상상의 흰 말로, 입에서 신령한 기운을 뿜으며 구름 위를 박차고 하늘로 치솟는 영수이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《삼국사기》·《삼국유사》 박혁거세 신화에서 알 곁에 꿇어앉아 울다가 하늘로 올라간 흰 말(백마) 전승과 맞닿아 있다. 일부 학자는 뿔 흔적을 근거로 기린(麒麟) 도상으로 해석하기도 한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신라 왕족의 무덤에 천마를 그려 넣은 것은 죽은 왕의 영혼을 하늘로 안전하게 인도하는 승천의 매개체이자, 왕권의 신성함을 드러내는 상징으로 믿었기 때문이다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '한국 고대사를 대표하는 상징 도상으로 문화유산·문학·게임 곳곳에서 동아시아 천마의 원형으로 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: '한국민족문화대백과사전 — 천마도(天馬圖)', url: 'https://encykorea.aks.ac.kr/Article/E0055863' },
+        { label: 'Wikipedia — Cheonmado', url: 'https://en.wikipedia.org/wiki/Cheonmado' }
+      ]
+    }
   }
 ];
 
