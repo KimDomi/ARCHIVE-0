@@ -19439,6 +19439,600 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Eucharides Painter Hermes and Argos (Würzburg)', url: 'https://commons.wikimedia.org/wiki/File:Eucharides_Painter_-_ARV_229_39extra_-_Hermes_liberating_Io_from_Argos_-_W%C3%BCrzburg_MvWM_Z_A_48_-_07.jpg' }
       ]
     }
+  },
+  {
+    id: 'valkyrie',
+    no: 292,
+    nameKo: '발키리',
+    nameEn: 'VALKYRIE',
+    nameOrig: 'Valkyrja / Valkyrie',
+    aliases: ['발퀴레', '전사 선택자'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '신격', '유령'],
+    summary: '전장 상공을 날며 쓰러질 영웅을 선택해 오딘의 전당 발할라로 인도하는 북유럽 신화의 여전사들.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》·《신 에다》(13세기) 및 로렌츠 프뢸리히 삽화(1895)',
+      culture: '고대 북유럽 전사 사후세계(발할라·에인헤랴르) 신앙',
+      spread: '스칸디나비아·아이슬란드·게르만 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/valkyrie.webp',
+      epigraph: '포화가 멎은 설원 위로 날개 달린 투구의 그림자가 드리우면, 그 자리에서 숨진 자의 이름은 이미 천상의 명부에 올라 있었다.',
+      paragraphs: [
+        '극지 산악 수색대의 야간 헬기 열화상 영상이다. 조난된 대원 한 명이 마지막 숨을 거둔 직후, 영하 30도의 눈보라 속에서 창과 날개 달린 투구를 쓴 세 여성의 창백한 실루엣이 공중에 머문 채 쓰러진 대원 위로 손을 뻗었다.',
+        '헬기가 착륙했을 때 시신 위 눈밭에는 말발굽도 발자국도 없었고, 얼어붙은 대원의 표정만 전장에 나서는 이처럼 담담하게 풀려 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Hild,_Thrud_and_Hl%C3%B8kk_by_Fr%C3%B8lich.jpg (Public domain)
+      image: 'media/blue/valkyrie.webp',
+      caption: '로렌츠 프뢸리히(Lorenz Frølich)의 1895년 삽화 〈발키리 힐드·스루드·흘뢰크〉 — 날개와 투구를 쓰고 발할라의 술잔을 나르는 발키리들 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '발키리(Valkyrie, 고대 노르드어 발키랴·Valkyrja)는 ‘전사자를 선택하는 자’라는 뜻으로, 전장에서 용감하게 싸우다 죽을 운명의 전사를 가려내어 발할라로 데려가는 북유럽 신화의 여성 영적 존재들이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》와 스노리 스투를루손의 《신 에다》에 힐드, 스루드, 브륀힐드, 군느 등 다양한 이름으로 기록되었다. 초기 게르만 전승에서는 전장의 운명을 짜는 무서운 존재였으나 점차 고귀한 여전사상으로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '라그나로크 최후의 전투에 대비해 오딘의 군대(에인헤랴르)를 모으며, 발할라에서는 영웅들에게 봉밀주를 따라 주는 역할도 맡는다. 백조 깃털 옷을 입거나 하늘을 달리는 말을 탄 모습으로 그려진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '바그너의 오페라 《발퀴레》를 거쳐 현대 판타지 문학·만화·게임에서 가장 널리 알려진 북유럽 여전사 원형이 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Valkyrie', url: 'https://en.wikipedia.org/wiki/Valkyrie' },
+        { label: 'Wikimedia Commons — Hild, Thrud and Hløkk by Frølich (1895)', url: 'https://commons.wikimedia.org/wiki/File:Hild,_Thrud_and_Hl%C3%B8kk_by_Fr%C3%B8lich.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'huginn-muninn',
+    no: 293,
+    nameKo: '후긴과 무닌',
+    nameEn: 'HUGINN AND MUNINN',
+    nameOrig: 'Huginn ok Muninn',
+    aliases: ['생각과 기억', '오딘의 까마귀'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴조', '신격'],
+    summary: '매일 새벽 아홉 세계를 날아다니며 모든 소식을 듣고 돌아와 오딘의 양어깨에 앉아 속삭이는 ‘생각’과 ‘기억’이라는 이름의 두 까마귀.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》(그림니르가 말하기를)·《신 에다》 및 18세기 아이슬란드 필사본(NKS 1867 4to)',
+      culture: '고대 북유럽 오딘 신앙·전령 까마귀 전승',
+      spread: '스칸디나비아·아이슬란드·북유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/huginn-muninn.webp',
+      epigraph: '새벽에 날아간 생각은 돌아오지 않을까 두렵지만, 기억이 돌아오지 않는 것이야말로 가장 큰 두려움이다.',
+      paragraphs: [
+        '북극권 기상 관측소 옥상 CCTV가 백야 새벽에 기록한 기이한 장면이다. 창틀에 나란히 내려앉은 칠흑 같은 큰까마귀 두 마리가 고개를 꺾어 안테나를 향해 번갈아 울더니, 그 순간 관측소 내부 녹음 장치에 전 세계 여러 도시의 낯선 대화 소리 수백 갈래가 10초간 압축되어 녹음됐다.',
+        '녹음이 끊기자 두 까마귀는 동시에 북쪽 지평선으로 날아올랐고, 그날 관측소의 모든 디지털 저장 장치에서 직전 24시간의 기록만 깔끔하게 사라져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Odin_hrafnar.jpg (Public domain)
+      image: 'media/blue/huginn-muninn.webp',
+      caption: '18세기 아이슬란드 필사본(NKS 1867 4to) 삽화 — 외눈의 신 오딘의 양어깨에 앉아 소식을 전하는 두 까마귀 후긴과 무닌 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '후긴(Huginn, ‘생각’)과 무닌(Muninn, ‘기억’)은 북유럽 신화의 최고신 오딘의 양어깨에 앉아 세상을 살피는 한 쌍의 신성한 큰까마귀이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》의 〈그림니르가 말하기를〉과 《신 에다》에 기록되어 있으며, 스웨덴 벤델 시대(6~8세기) 투구 장식에서도 오딘과 두 새의 도상이 확인된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '매일 동이 틀 때 미드가르드와 아홉 세계로 날아가 세상에서 벌어지는 모든 일을 보고 들은 뒤 저녁이면 아스가르드로 돌아와 오딘의 귓가에 속삭인다. 오딘은 “생각이 돌아오지 않을까 걱정하지만, 기억을 잃는 것을 더 두려워한다”고 읊었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '지혜와 정보, 정찰의 상징으로 북유럽 신화 기반 게임과 판타지 소설에서 한 쌍의 영물 까마귀로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Huginn and Muninn', url: 'https://en.wikipedia.org/wiki/Huginn_and_Muninn' },
+        { label: 'Icelandic MS NKS 1867 4to / Commons — Odin hrafnar', url: 'https://commons.wikimedia.org/wiki/File:Odin_hrafnar.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'norns',
+    no: 294,
+    nameKo: '노른',
+    nameEn: 'NORNS',
+    nameOrig: 'Nornir / Norns',
+    aliases: ['운명의 세 여신', '우르드 베르단디 스쿨드'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '신격', '요정'],
+    summary: '세계수 이그드라실의 뿌리 아래 우르드의 샘에 앉아 신과 인간 모두의 운명의 실을 잣고 새기는 북유럽 신화의 운명 여신들.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》(무녀의 예언)·《신 에다》 및 요하네스 게르츠 판화(1889)',
+      culture: '고대 북유럽 숙명(외를뢰그)·세계수 신앙',
+      spread: '스칸디나비아·아이슬란드·게르만 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/norns.webp',
+      epigraph: '요람 곁에 세 여인이 내려와 보이지 않는 실을 매듭지은 순간, 그 아이의 마지막 날도 이미 나무껍질에 새겨졌다.',
+      paragraphs: [
+        '오래된 산간 목조 가옥의 아기 방 모니터링 카메라에 녹화된 정적 영상이다. 자정 직후 창가 그림자 속에서 베일을 두른 세 여인이 차례로 요람 곁에 서더니, 두 여인은 허공에서 빛나는 가는 실을 뽑아 늘렸고 마지막 여인은 은빛 칼날 같은 손끝으로 실 끝을 단호하게 끊어 냈다.',
+        '다음 날 아침 집주인은 현관 앞 물푸레나무 줄기에서 어젯밤 새로 새겨진 듯 선명한 룬 문자 세 줄을 발견했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Die_Nornen_(1889)_by_Johannes_Gehrts.jpg (Public domain)
+      image: 'media/blue/norns.webp',
+      caption: '요하네스 게르츠(Johannes Gehrts)의 1889년 판화 〈노른(Die Nornen)〉 — 요람 곁에서 아기의 운명을 잣고 정하는 세 여신 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '노른(Norns, 고대 노르드어 노르니르·Nornir)은 북유럽 신화에서 인간뿐 아니라 신들의 운명까지도 관장하는 여성 존재들로, 가장 유명한 세 자매는 우르드(과거), 베르단디(현재), 스쿨드(미래)이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》의 〈무녀의 예언〉과 《신 에다》에 등장하며, 그리스의 모이라이(파르카이)와 마찬가지로 인도유럽 신화의 운명의 실 잣는 세 여신 원형을 공유한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '세계수 이그드라실의 뿌리 아래 ‘우르드의 샘’ 곁에 거주하며 매일 샘물과 흰 진흙을 나무에 끼얹어 썩지 않게 돌본다. 아이가 태어날 때 찾아와 그 일생의 운명(외를뢰그)을 실로 짜거나 나무에 새기며, 신들조차 이들이 정한 라그나로크를 거스를 수 없다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '만화 《오! 나의 여신님》과 게임 《갓 오브 워: 라그나로크》 등 현대 창작물에서 과거·현재·미래의 세 여신으로 널리 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Norns', url: 'https://en.wikipedia.org/wiki/Norns' },
+        { label: 'Wikimedia Commons — Die Nornen (1889) by Johannes Gehrts', url: 'https://commons.wikimedia.org/wiki/File:Die_Nornen_(1889)_by_Johannes_Gehrts.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'gullinbursti',
+    no: 295,
+    nameKo: '굴린부르스티',
+    nameEn: 'GULLINBURSTI',
+    nameOrig: 'Gullinbursti',
+    aliases: ['황금갈기 멧돼지', '슬리드룩탄니'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '신격'],
+    summary: '드워프 브로크와 신드리가 용광로에서 벼려 낸 황금 털의 멧돼지로, 칠흑 같은 밤에도 대낮처럼 빛나며 하늘과 바다를 말보다 빠르게 달리는 프레이르의 신수.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '스노리 스투를루손 《신 에다》(시어법) 및 요하네스 게르츠 판화(1901)',
+      culture: '고대 북유럽 바니르 신족(프레이르)·드워프 대장장이 신화',
+      spread: '스칸디나비아·아이슬란드·게르만 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/gullinbursti.webp',
+      epigraph: '칠흑 같은 극야의 설원이 한낮처럼 환해졌을 때, 눈보라를 가르며 달려온 것은 붉게 달군 쇠처럼 빛나는 황금 멧돼지였다.',
+      paragraphs: [
+        '북유럽 외곽 국도의 야간 블랙박스 영상이다. 가로등 하나 없는 짙은 안개 속 눈길 위로 갑자기 태양처럼 눈부신 황금빛 광원이 시속 160킬로미터 넘는 속도로 차량 옆을 스쳐 지나갔다.',
+        '역광 속 짧은 프레임에 포착된 것은 강모 하나하나가 순금처럼 빛나는 거대한 멧돼지였고, 그 발굽이 밟고 지나간 빙판 위 눈은 녹아내린 대신 황금빛 금속 가루처럼 반짝이고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Freyr_by_Johannes_Gehrts.jpg (Public domain)
+      image: 'media/blue/gullinbursti.webp',
+      caption: '요하네스 게르츠(Johannes Gehrts)의 1901년 삽화 〈프레이르와 굴린부르스티〉 — 태양빛을 배경으로 황금 멧돼지와 함께 선 풍요의 신 프레이르 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '굴린부르스티(Gullinbursti, ‘황금 털’·별칭 슬리드룩탄니)는 북유럽 신화에서 풍요와 태양의 신 프레이르의 전차를 끄는 거대한 황금 멧돼지이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《신 에다》의 〈시어법〉에 따르면 로키가 시프의 머리카락을 잘라 벌어진 대장장이 내기에서, 드워프 형제 브로크와 신드리가 돼지 가죽을 용광로에 넣고 풀무질해 만들어 낸 신보(神寶) 중 하나이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '어떤 말보다도 빠르게 하늘과 바다, 땅을 가리지 않고 달릴 수 있으며, 등의 황금 강모가 스스로 찬란한 빛을 발해 아무리 어두운 밤이나 지하 세계에서도 대낮처럼 길을 밝힌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 게르만·바이킹 전사들의 멧돼지 문양 투구(수호 상징)와 연결되며, 현대 판타지 게임의 황금 신수 소환수로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Gullinbursti', url: 'https://en.wikipedia.org/wiki/Gullinbursti' },
+        { label: 'Wikimedia Commons — Freyr by Johannes Gehrts (1901)', url: 'https://commons.wikimedia.org/wiki/File:Freyr_by_Johannes_Gehrts.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'audhumla',
+    no: 296,
+    nameKo: '아우둠블라',
+    nameEn: 'AUDHUMLA',
+    nameOrig: 'Auðumbla / Auðhumla',
+    aliases: ['태초의 암소', '아우둠라'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '신격'],
+    summary: '태초의 얼음이 녹으며 생겨나 젖 네 줄기로 거인 이미르를 기르고, 소금기 서린 얼음 바위를 핥아 신들의 조상 부리를 탄생시킨 북유럽 창세의 암소.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '스노리 스투를루손 《신 에다》(길피의 속임수) 및 18세기 아이슬란드 필사본(SÁM 66)',
+      culture: '고대 북유럽 창세(긴눙가가프)·신족 기원 신화',
+      spread: '스칸디나비아·아이슬란드',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/audhumla.webp',
+      epigraph: '만년설의 짠 얼음 절벽을 거대한 혀가 사흘 밤낮으로 핥아 내자, 얼음 속에서 낯선 인간의 이마가 먼저 드러났다.',
+      paragraphs: [
+        '빙하 동굴 시추 조사대가 붕괴 직전의 푸른 빙벽 안쪽에서 촬영한 기록 사진이다. 사람의 손이 닿지 않은 수만 년 된 소금 빙층 표면이 거대한 짐승의 혀로 매끈하게 핥아낸 듯 움푹 패여 있었고, 그 투명한 얼음 안쪽에는 머리칼과 눈썹을 갖춘 거대한 인간의 두상 윤곽이 비쳐 보였다.',
+        '동굴 바닥에는 빙하수가 아닌 따뜻하고 진한 우윳빛 액체가 네 갈래 시내를 이루어 흘러내리고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_74r,_Au%C3%B0umbla_and_B%C3%BAri.jpg (Public domain)
+      image: 'media/blue/audhumla.webp',
+      caption: '18세기 아이슬란드 필사본(SÁM 66, 74r) 채색 삽화 — 네 줄기 젖의 강을 흘리며 얼음 속에서 부리(Búri)를 핥아내는 태초의 암소 아우둠블라 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아우둠블라(Auðumbla)는 북유럽 창세 신화에서 태초의 거인 이미르(Ymir) 직후에 얼음이 녹아 탄생한 거대한 태초의 암소이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '스노리 스투를루손의 《신 에다》 〈길피의 속임수〉에 상세히 전해지며, 이름은 ‘풍요로운(auðr) 뿔 없는 암소’ 혹은 ‘젖이 풍부한 암소’로 풀이된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '젖꼭지에서 네 줄기의 강처럼 젖이 흘러나와 태초의 서리 거인 이미르를 먹여 살렸다. 자신은 서리가 낀 소금 얼음 바위를 핥으며 연명했는데, 첫날 저녁 얼음 속에서 머리카락이, 둘째 날 머리가, 셋째 날 완전한 인간 남자가 드러났으니 그가 바로 오딘의 할아버지인 신들의 조상 부리(Búri)이다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '세계의 시작과 생명의 양육을 상징하는 창세 모티프로 북유럽 신화 문학과 예술 작품에서 꾸준히 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Auðumbla', url: 'https://en.wikipedia.org/wiki/Au%C3%B0umbla' },
+        { label: 'Árni Magnússon Institute / Commons — SÁM 66 Auðumbla and Búri', url: 'https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_74r,_Au%C3%B0umbla_and_B%C3%BAri.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'skoll-hati',
+    no: 297,
+    nameKo: '스콜과 하티',
+    nameEn: 'SKOLL AND HATI',
+    nameOrig: 'Sköll ok Hati Hróðvitnisson',
+    aliases: ['태양과 달의 늑대', '스콜 하티'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '거인'],
+    summary: '하늘을 가로지르는 태양 마차(솔)와 달 마차(마니)를 영원히 추격하다 라그나로크가 도래하면 둘을 삼켜 세상을 어둠에 잠기게 하는 두 거대 늑대.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》(그림니르가 말하기를)·《신 에다》 및 존 찰스 돌먼 삽화(1909)',
+      culture: '고대 북유럽 일식·월식 및 라그나로크 종말 신화',
+      spread: '스칸디나비아·아이슬란드',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/skoll-hati.webp',
+      epigraph: '해와 달이 쉬지 않고 하늘을 달리는 까닭은, 등 뒤에서 검은 턱을 벌린 두 늑대가 숨결을 뿜으며 쫓아오기 때문이다.',
+      paragraphs: [
+        '극지방 개기일식 관측 중 고속 천체망원경이 포착한 비정상 코로나 영상이다. 태양 원반이 어둠에 잠기기 직전, 태양의 서쪽 가장자리를 따라 거대한 늑대의 아가리처럼 솟구친 검은 플라스마 그림자가 빛을 통째로 물고 늘어지는 형상이 4초간 찍혔다.',
+        '그 직후 반대편 하늘의 희미한 달 주변에서도 똑같은 송곳니 모양의 암흑 띠가 스쳐 지나갔으며, 관측소 지자기 센서는 일식 종료 때까지 극심한 난조를 보였다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:The_Wolves_Pursuing_Sol_and_Mani.jpg (Public domain)
+      image: 'media/blue/skoll-hati.webp',
+      caption: '존 찰스 돌먼(J. C. Dollman)의 1909년 삽화 〈솔과 마니를 쫓는 늑대들〉 — 태양과 달의 마차를 추격하는 스콜과 하티 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스콜(Sköll, ‘조롱’·‘배신’)과 하티 흐로드비트니손(Hati, ‘증오’)은 북유럽 신화에서 각각 태양(솔)과 달(마니)을 하늘 끝까지 뒤쫓는 한 쌍의 거대한 늑대이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》의 〈그림니르가 말하기를〉과 《신 에다》에 기록되었으며, 늑대 괴수 펜리르(흐로드비트니르)의 혈통 혹은 철의 숲(야른비드)의 거녀가 낳은 자식들로 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '이들이 해와 달을 바짝 추격하기 때문에 낮과 밤이 멈추지 않고 순환하며, 일식과 월식은 늑대가 해와 달을 잠시 물어뜯을 때 일어나는 현상으로 여겨졌다. 라그나로크가 시작되면 마침내 두 늑대가 해와 달을 완전히 삼켜 하늘에서 별들이 떨어지게 된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《갓 오브 워: 라그나로크》와 판타지 게임·소설에서 낮과 밤, 종말의 징조를 상징하는 쌍둥이 거대 늑대로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Sköll', url: 'https://en.wikipedia.org/wiki/Sk%C3%B6ll' },
+        { label: 'Wikimedia Commons — The Wolves Pursuing Sol and Mani (1909)', url: 'https://commons.wikimedia.org/wiki/File:The_Wolves_Pursuing_Sol_and_Mani.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'eikthyrnir',
+    no: 298,
+    nameKo: '에이크쉬르니르',
+    nameEn: 'EIKTHYRNIR',
+    nameOrig: 'Eikþyrnir',
+    aliases: ['참나무 뿔 사슴', '발할라의 사슴'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '신격'],
+    summary: '발할라 지붕 위에 서서 세계수의 잎을 뜯어 먹으며, 그 거대한 뿔에서 떨어지는 물방울이 지하의 샘 흐베르겔미르와 세상의 모든 강을 이룬다는 북유럽 신화의 거대 사슴.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》(그림니르가 말하기를)·《신 에다》 및 17세기 아이슬란드 필사본(AM 738 4to)',
+      culture: '고대 북유럽 발할라·세계수·수원(水源) 우주론',
+      spread: '스칸디나비아·아이슬란드',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/eikthyrnir.webp',
+      epigraph: '참나무처럼 뻗은 거대한 사슴 뿔 끝에서 떨어지는 물방울이, 마른 계곡의 모든 강물을 다시 채웠다.',
+      paragraphs: [
+        '극심한 가뭄으로 바닥을 드러낸 북유럽 고원 지대의 무인 수위 관측 카메라 기록이다. 비 한 방울 내리지 않은 밤, 절벽 위 고목 가지 사이에 거대한 수사슴 한 마리가 올라서서 잎을 뜯어 먹기 시작했다.',
+        '그 사슴의 참나무처럼 넓게 갈라진 뿔 끝에서 맑은 물줄기가 폭포처럼 쏟아져 내리자, 불과 두 시간 만에 말라붙었던 협곡 아래로 얼음처럼 차가운 강물이 넘쳐흘렀다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:AM_738_4to_Eikthyrnir_Heidrun.jpg (Public domain)
+      image: 'media/blue/eikthyrnir.webp',
+      caption: '17세기 아이슬란드 필사본(AM 738 4to) 삽화 — 발할라 지붕 위에서 나무 잎을 뜯는 사슴 에이크쉬르니르(좌)와 산양 헤이드룬(우) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '에이크쉬르니르(Eikþyrnir, ‘참나무 가시 뿔’)는 북유럽 신화에서 발할라의 지붕 위에 서서 레라드(이그드라실) 나무의 잎을 뜯어 먹는 신성한 거대 사슴이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고 에다》의 〈그림니르가 말하기를〉과 《신 에다》에 발할라의 산양 헤이드룬과 나란히 기록되어 있으며, 17세기 아이슬란드 필사본 AM 738 4to에 고전 도상이 남아 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '에이크쉬르니르의 거대한 뿔에서는 끊임없이 맑은 물방울이 흘러내려 니플헤임의 태초 샘 흐베르겔미르(Hvergelmir)로 떨어지며, 거기서 세상의 모든 신성한 강과 지하 수맥이 뻗어 나간다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《발헤임(Valheim)》의 첫 보스 에이크쉬르와 북유럽 판타지 작품의 신성한 거대 사슴 원형으로 널리 알려져 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Eikþyrnir', url: 'https://en.wikipedia.org/wiki/Eik%C3%BEyrnir' },
+        { label: 'Icelandic MS AM 738 4to / Commons — Eikthyrnir & Heidrun', url: 'https://commons.wikimedia.org/wiki/File:AM_738_4to_Eikthyrnir_Heidrun.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tanngrisnir-tanngnjostr',
+    no: 299,
+    nameKo: '탕그리스니르와 탕그뇨스트',
+    nameEn: 'TANNGRISNIR AND TANNGNJOSTR',
+    nameOrig: 'Tanngrisnir ok Tanngnjóstr',
+    aliases: ['토르의 염소', '천둥전차 산양'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '괴수', '신격'],
+    summary: '천둥의 신 토르의 전차를 끌며, 밤에 잡아먹은 뒤 가죽 위에 뼈만 온전히 모아 묠니르로 축복하면 다음 날 아침 멀쩡히 되살아나는 두 신수 염소.',
+    culture: ['북유럽 신화'],
+    origin: {
+      firstRecorded: '《고 에다》(히미르의 노래)·《신 에다》(길피의 속임수) 및 로렌츠 프뢸리히 삽화(1895)',
+      culture: '고대 북유럽 토르 신앙·부활 희생제 전승',
+      spread: '스칸디나비아·아이슬란드',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tanngrisnir-tanngnjostr.webp',
+      epigraph: '살점은 얼마든지 먹어도 좋다. 다만 뼈 하나라도 부러뜨린 채 가죽 위에 올려놓으면, 새벽에 깨어난 짐승은 다리를 절 것이다.',
+      paragraphs: [
+        '산악 목축 지대의 농가 마당에서 벌어진 기이한 가축 소생 사건의 수의사 소견서다. 폭풍우 치던 밤 늑대 떼에게 뜯겨 뼈와 가죽만 남은 산양 두 마리를 농부가 천막에 덮어 두었는데, 새벽녘 마당에 강한 낙뢰가 한 차례 내리쳤다.',
+        '동이 튼 뒤 천막을 걷어 보니 뼈만 남았던 두 산양이 멀쩡히 살아 숨 쉬고 있었고, 그중 한 마리만 뒷다리 골절 흔적 때문에 미세하게 발을 절고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Tanngrisnir_and_Tanngnj%C3%B3str_by_Fr%C3%B8lich.jpg (Public domain)
+      image: 'media/blue/tanngrisnir-tanngnjostr.webp',
+      caption: '로렌츠 프뢸리히(Lorenz Frølich)의 1895년 삽화 〈탕그리스니르와 탕그뇨스트〉 — 천둥 전차 앞에 선 토르의 두 산양 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '탕그리스니르(‘이빨을 드러내는 자’)와 탕그뇨스트(‘이빨을 가는 자’)는 북유럽 신화에서 천둥의 신 토르의 전차를 끄는 한 쌍의 마법 숫염소이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《신 에다》의 〈길피의 속임수〉에 상세히 등장하며, 이 두 염소가 끄는 전차 바퀴 소리가 바로 천둥소리라고 여겨졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '토르가 여행 중 배가 고프면 두 염소를 잡아 구워 먹은 뒤, 뼈를 모두 가죽 위에 모아 놓고 망치 묠니르로 축복하면 다음 날 아침 온전한 모습으로 부활한다. 어느 농가 소년 탼피가 골수를 먹으려 넓적다리뼈를 깨뜨리는 바람에 염소 한 마리가 절뚝이게 되었고, 그 대가로 소년은 토르의 종자가 되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영화 《토르: 러브 앤 썬더》와 북유럽 신화 기반 게임·소설에서 토르의 상징적 동반자 염소로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tanngrisnir and Tanngnjóstr', url: 'https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str' },
+        { label: 'Wikimedia Commons — Tanngrisnir and Tanngnjóstr by Frølich', url: 'https://commons.wikimedia.org/wiki/File:Tanngrisnir_and_Tanngnj%C3%B3str_by_Fr%C3%B8lich.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tomte',
+    no: 300,
+    nameKo: '톰테',
+    nameEn: 'TOMTE',
+    nameOrig: 'Tomte / Nisse',
+    aliases: ['니세', '농장 수호요정'],
+    region: 'nordic',
+    regionLabel: 'NORDIC',
+    caseType: 'entity',
+    tags: ['북유럽', '요정', '괴담'],
+    summary: '고깔모자를 쓴 작은 노인 모습으로 농장과 마구간을 돌봐 주지만, 동짓날 버터 얹은 죽을 잊거나 홀대하면 끔찍한 앙갚음을 하는 북유럽의 가택 요정.',
+    culture: ['북유럽 민속'],
+    origin: {
+      firstRecorded: '올라우스 마그누스 《북방 민족사》(1555) 및 요한 토마스 룬드뷔 삽화(1842)',
+      culture: '스칸디나비아(스웨덴·노르웨이·덴마크) 농가 수호정령 민속',
+      spread: '스웨덴·노르웨이·덴마크·핀란드 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tomte.webp',
+      epigraph: '동짓밤 헛간 문턱에 버터 얹은 귀리죽 한 그릇을 잊지 마라. 그 작은 노인은 은혜만큼이나 모욕도 오래 기억한다.',
+      paragraphs: [
+        '오래된 스칸디나비아 목조 마구간의 야간 적외선 감시 영상이다. 자정 무렵 건초더미 위에서 키 60센티미터 남짓의 회색 털옷과 뾰족한 모자를 쓴 수염 난 작은 노인이 내려와 말의 갈기를 정성스럽게 빗겨 주었다.',
+        '그러나 새 농장주가 “미신”이라며 동짓날 죽 그릇을 치워 버린 그 주 주말, 잠긴 마구간 안의 모든 농기구가 천장 들보에 매달려 있었고 제일 튼튼하던 젖소 한 마리가 원인 모를 경련으로 쓰러졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Lundby_nissen_1842.jpg (Public domain)
+      image: 'media/blue/tomte.webp',
+      caption: '덴마크 화가 요한 토마스 룬드뷔(Johan Thomas Lundbye)의 1842년 펜화 〈마구간의 니세(톰테)〉 — 뾰족한 모자를 쓰고 말을 돌보는 농장 요정 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '톰테(Tomte, 덴마크·노르웨이명 니세·Nisse, 핀란드명 톤투·Tonttu)는 스칸디나비아 민속에서 농가와 마구간, 가축을 몰래 보살펴 주는 작은 노인 모습의 가택 수호 요정이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘톰테’는 ‘집터·농지(tomt)’에서 유래했으며, 고대 북유럽에서 그 땅을 처음 개간한 조상령 신앙이 가택 요정으로 변모한 것으로 본다. 1555년 올라우스 마그누스의 《북방 민족사》에 이미 마구간을 돌보는 정령으로 기록되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '회색 농부 옷과 붉은 고깔모자를 쓰고 밤마다 말과 소를 돌보며 농장을 번창시켜 준다. 하지만 성미가 매우 까다로워 동지·성탄절 밤에 버터를 얹은 죽을 바치지 않거나 무례하게 대하면 가축을 해치거나 농장을 떠나 재앙을 부른다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '19세기 예니 뉘스트룀의 크리스마스 카드 삽화를 통해 현대 북유럽의 ‘산타 요정(율톰테)’ 이미지로 자리 잡았으며, 동화와 판타지 작품에 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nisse (folklore)', url: 'https://en.wikipedia.org/wiki/Nisse_(folklore)' },
+        { label: 'Wikimedia Commons — Johan Thomas Lundbye Nissen (1842)', url: 'https://commons.wikimedia.org/wiki/File:Lundby_nissen_1842.jpg' }
+      ]
+    }
   }
 ];
 

@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 220편 · 숨김 보류 59편 포함 총 279편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 229편 · 숨김 보류 59편 포함 총 288편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 220편 · 숨김 보류 59편 포함 총 279편)
+## 5. 현재 수록된 항목 (정식 229편 · 숨김 보류 59편 포함 총 288편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -401,5 +401,14 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `nemean-lion` | 네메아 사자 | `entity` (개체) | `CASE / NEMEAN LION / GREECE` | `그리스`, `괴수` | [Wikipedia — Nemean lion](https://en.wikipedia.org/wiki/Nemean_lion), [Louvre / Commons — Herakles and the Nemean Lion (L31)](https://commons.wikimedia.org/wiki/File:Herakles_Nemean_lion_Louvre_L31.jpg) |
 | `python` | 피톤 | `entity` (개체) | `CASE / PYTHON / GREECE` | `그리스`, `드래곤`, `괴수` | [Wikipedia — Python (mythology)](https://en.wikipedia.org/wiki/Python_(mythology)), [Wikimedia Commons — Virgil Solis Apollo and Python (1563)](https://commons.wikimedia.org/wiki/File:Apollo_dan_Pithon.jpg) |
 | `argus-panoptes` | 아르고스 파놉테스 | `entity` (개체) | `CASE / ARGUS PANOPTES / GREECE` | `그리스`, `거인`, `괴수` | [Wikipedia — Argus Panoptes](https://en.wikipedia.org/wiki/Argus_Panoptes), [Wikimedia Commons — Eucharides Painter Hermes and Argos (Würzburg)](https://commons.wikimedia.org/wiki/File:Eucharides_Painter_-_ARV_229_39extra_-_Hermes_liberating_Io_from_Argos_-_W%C3%BCrzburg_MvWM_Z_A_48_-_07.jpg) |
+| `valkyrie` | 발키리 | `entity` (개체) | `CASE / VALKYRIE / NORDIC` | `북유럽`, `신격`, `유령` | [Wikipedia — Valkyrie](https://en.wikipedia.org/wiki/Valkyrie), [Wikimedia Commons — Hild, Thrud and Hløkk by Frølich (1895)](https://commons.wikimedia.org/wiki/File:Hild,_Thrud_and_Hl%C3%B8kk_by_Fr%C3%B8lich.jpg) |
+| `huginn-muninn` | 후긴과 무닌 | `entity` (개체) | `CASE / HUGINN AND MUNINN / NORDIC` | `북유럽`, `괴조`, `신격` | [Wikipedia — Huginn and Muninn](https://en.wikipedia.org/wiki/Huginn_and_Muninn), [Icelandic MS NKS 1867 4to / Commons — Odin hrafnar](https://commons.wikimedia.org/wiki/File:Odin_hrafnar.jpg) |
+| `norns` | 노른 | `entity` (개체) | `CASE / NORNS / NORDIC` | `북유럽`, `신격`, `요정` | [Wikipedia — Norns](https://en.wikipedia.org/wiki/Norns), [Wikimedia Commons — Die Nornen (1889) by Johannes Gehrts](https://commons.wikimedia.org/wiki/File:Die_Nornen_(1889)_by_Johannes_Gehrts.jpg) |
+| `gullinbursti` | 굴린부르스티 | `entity` (개체) | `CASE / GULLINBURSTI / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Gullinbursti](https://en.wikipedia.org/wiki/Gullinbursti), [Wikimedia Commons — Freyr by Johannes Gehrts (1901)](https://commons.wikimedia.org/wiki/File:Freyr_by_Johannes_Gehrts.jpg) |
+| `audhumla` | 아우둠블라 | `entity` (개체) | `CASE / AUDHUMLA / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Auðumbla](https://en.wikipedia.org/wiki/Au%C3%B0umbla), [Árni Magnússon Institute / Commons — SÁM 66 Auðumbla and Búri](https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_74r,_Au%C3%B0umbla_and_B%C3%BAri.jpg) |
+| `skoll-hati` | 스콜과 하티 | `entity` (개체) | `CASE / SKOLL AND HATI / NORDIC` | `북유럽`, `괴수`, `거인` | [Wikipedia — Sköll](https://en.wikipedia.org/wiki/Sk%C3%B6ll), [Wikimedia Commons — The Wolves Pursuing Sol and Mani (1909)](https://commons.wikimedia.org/wiki/File:The_Wolves_Pursuing_Sol_and_Mani.jpg) |
+| `eikthyrnir` | 에이크쉬르니르 | `entity` (개체) | `CASE / EIKTHYRNIR / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Eikþyrnir](https://en.wikipedia.org/wiki/Eik%C3%BEyrnir), [Icelandic MS AM 738 4to / Commons — Eikthyrnir & Heidrun](https://commons.wikimedia.org/wiki/File:AM_738_4to_Eikthyrnir_Heidrun.jpg) |
+| `tanngrisnir-tanngnjostr` | 탕그리스니르와 탕그뇨스트 | `entity` (개체) | `CASE / TANNGRISNIR AND TANNGNJOSTR / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Tanngrisnir and Tanngnjóstr](https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str), [Wikimedia Commons — Tanngrisnir and Tanngnjóstr by Frølich](https://commons.wikimedia.org/wiki/File:Tanngrisnir_and_Tanngnj%C3%B3str_by_Fr%C3%B8lich.jpg) |
+| `tomte` | 톰테 | `entity` (개체) | `CASE / TOMTE / NORDIC` | `북유럽`, `요정`, `괴담` | [Wikipedia — Nisse (folklore)](https://en.wikipedia.org/wiki/Nisse_(folklore)), [Wikimedia Commons — Johan Thomas Lundbye Nissen (1842)](https://commons.wikimedia.org/wiki/File:Lundby_nissen_1842.jpg) |
 
-> **수록 현황**: **정식 공개 220편** (`entity` 216편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 279편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 229편** (`entity` 225편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 288편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
