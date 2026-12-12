@@ -52,6 +52,10 @@ export const PLATE_DIMS = {
     1200,
     505
   ],
+  "media/blue/azhdaha.webp": [
+    1200,
+    839
+  ],
   "media/blue/ba-bird.webp": [
     1200,
     782
@@ -116,6 +120,10 @@ export const PLATE_DIMS = {
     447,
     451
   ],
+  "media/blue/buraq.webp": [
+    1200,
+    805
+  ],
   "media/blue/camazotz.webp": [
     1200,
     779
@@ -159,6 +167,10 @@ export const PLATE_DIMS = {
   "media/blue/dakini.webp": [
     900,
     1200
+  ],
+  "media/blue/div.webp": [
+    477,
+    600
   ],
   "media/blue/djinn.webp": [
     946,
@@ -240,6 +252,10 @@ export const PLATE_DIMS = {
     712,
     1031
   ],
+  "media/blue/girtablilu.webp": [
+    405,
+    717
+  ],
   "media/blue/golem.webp": [
     835,
     1200
@@ -307,6 +323,10 @@ export const PLATE_DIMS = {
   "media/blue/hydra.webp": [
     1200,
     900
+  ],
+  "media/blue/ifrit.webp": [
+    606,
+    910
   ],
   "media/blue/inmyeonjo.webp": [
     250,
@@ -391,6 +411,10 @@ export const PLATE_DIMS = {
   "media/blue/kui.webp": [
     799,
     1200
+  ],
+  "media/blue/kulullu.webp": [
+    270,
+    266
   ],
   "media/blue/kumbhakarna.webp": [
     1200,
@@ -700,6 +724,10 @@ export const PLATE_DIMS = {
     1007,
     1200
   ],
+  "media/blue/shedim.webp": [
+    914,
+    1200
+  ],
   "media/blue/simurgh.webp": [
     896,
     1200
@@ -816,6 +844,10 @@ export const PLATE_DIMS = {
     523,
     686
   ],
+  "media/blue/ugallu.webp": [
+    1200,
+    1116
+  ],
   "media/blue/umibozu.webp": [
     795,
     1200
@@ -920,6 +952,10 @@ export const PLATE_DIMS = {
     795,
     1200
   ],
+  "media/blue/ziz.webp": [
+    1068,
+    679
+  ],
   "media/red/ahuizotl.webp": [
     960,
     720
@@ -977,6 +1013,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/avalon.webp": [
+    960,
+    717
+  ],
+  "media/red/azhdaha.webp": [
     960,
     717
   ],
@@ -1056,6 +1096,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/buraq.webp": [
+    960,
+    717
+  ],
   "media/red/cadejo.webp": [
     960,
     717
@@ -1117,6 +1161,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/dakini.webp": [
+    960,
+    717
+  ],
+  "media/red/div.webp": [
     960,
     717
   ],
@@ -1220,6 +1268,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/girtablilu.webp": [
+    960,
+    717
+  ],
   "media/red/golem.webp": [
     960,
     717
@@ -1289,6 +1341,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/hydra.webp": [
+    960,
+    717
+  ],
+  "media/red/ifrit.webp": [
     960,
     717
   ],
@@ -1381,6 +1437,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/kui.webp": [
+    960,
+    717
+  ],
+  "media/red/kulullu.webp": [
     960,
     717
   ],
@@ -1728,6 +1788,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/shedim.webp": [
+    960,
+    717
+  ],
   "media/red/simurgh.webp": [
     960,
     717
@@ -1852,6 +1916,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/ugallu.webp": [
+    960,
+    717
+  ],
   "media/red/umibozu.webp": [
     960,
     717
@@ -1957,6 +2025,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/zhuyan.webp": [
+    960,
+    717
+  ],
+  "media/red/ziz.webp": [
     960,
     717
   ],
@@ -2069,6 +2141,14 @@ export const PLATE_DIMS = {
     202
   ],
   "media/thumbs/avalon-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/azhdaha-blue.webp": [
+    480,
+    336
+  ],
+  "media/thumbs/azhdaha-red.webp": [
     480,
     358
   ],
@@ -2212,6 +2292,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/buraq-blue.webp": [
+    480,
+    322
+  ],
+  "media/thumbs/buraq-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/cadejo-red.webp": [
     480,
     358
@@ -2317,6 +2405,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/dakini-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/div-blue.webp": [
+    477,
+    600
+  ],
+  "media/thumbs/div-red.webp": [
     480,
     358
   ],
@@ -2500,6 +2596,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/girtablilu-blue.webp": [
+    362,
+    640
+  ],
+  "media/thumbs/girtablilu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/golem-blue.webp": [
     445,
     640
@@ -2637,6 +2741,14 @@ export const PLATE_DIMS = {
     360
   ],
   "media/thumbs/hydra-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ifrit-blue.webp": [
+    426,
+    640
+  ],
+  "media/thumbs/ifrit-red.webp": [
     480,
     358
   ],
@@ -2813,6 +2925,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/kui-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kulullu-blue.webp": [
+    270,
+    266
+  ],
+  "media/thumbs/kulullu-red.webp": [
     480,
     358
   ],
@@ -3468,6 +3588,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/shedim-blue.webp": [
+    480,
+    630
+  ],
+  "media/thumbs/shedim-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/simurgh-blue.webp": [
     478,
     640
@@ -3708,6 +3836,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/ugallu-blue.webp": [
+    480,
+    446
+  ],
+  "media/thumbs/ugallu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/umibozu-blue.webp": [
     424,
     640
@@ -3917,6 +4053,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/zhuyan-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ziz-blue.webp": [
+    480,
+    305
+  ],
+  "media/thumbs/ziz-red.webp": [
     480,
     358
   ]

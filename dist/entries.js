@@ -18185,6 +18185,600 @@ export const ENTRIES = [
         { label: 'British Library / Commons — Waking up Kumbhakarna (Mewar Ramayana)', url: 'https://commons.wikimedia.org/wiki/File:Waking_up_Kumbhakarna.jpg' }
       ]
     }
+  },
+  {
+    id: 'ifrit',
+    no: 273,
+    nameKo: '이프리트',
+    nameEn: 'IFRIT',
+    nameOrig: 'عفريت / ʿIfrīt',
+    aliases: ['에프리트', '불의 진'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '악마', '변신'],
+    summary: '연기 없는 불과 검은 연기에서 태어나 교활하고 막강한 화염의 힘을 휘두르는 아랍·이슬람 전승의 지하 마령.',
+    culture: ['아랍 민속', '이슬람 전승'],
+    origin: {
+      firstRecorded: '《쿠란》 수라 27:39 및 《천일야화》·《키탑 알불한》(14세기 사본)',
+      culture: '아랍·이슬람 진(Jinn) 및 지하 화령 전승',
+      spread: '아라비아반도·중동·북아프리카 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ifrit.webp',
+      epigraph: '폐허의 모래 아래에서 연기 없는 불꽃이 소용돌이치며 솟으면, 뿔 달린 그림자가 먼저 계약의 값을 묻는다.',
+      paragraphs: [
+        '사막 유전 시추 현장의 열화상 카메라가 폭파 사고 직전 잡아낸 3초짜리 영상이다. 시추공에서 솟구친 주황빛 불기둥 한가운데로, 검은 숯빛 피부에 굽은 뿔 두 개를 단 거대한 상반신이 입에서 붉은 화염 줄기를 뿜으며 떠올랐다.',
+        '현장 작업자 전원이 화상 없이 대피했으나, 시추 파이프 안쪽 강철 벽면에는 손가락 다섯 개가 쇠를 움켜쥔 채 녹여 낸 자국이 깊게 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kitab_al-Bulhan_---_devils_talking.jpg (Public domain)
+      image: 'media/blue/ifrit.webp',
+      caption: '14세기 아랍 필사본 《키탑 알불한(경이의 서)》 세밀화 — 뿔을 달고 입에서 불길을 뿜는 검은 마령(이프리트·진) 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '이프리트(ʿIfrīt)는 아랍과 이슬람 전승에 등장하는 강력한 초자연적 존재로, 진(Jinn) 가운데서도 특히 거대하고 교활하며 불의 성질을 강하게 띤 지하·폐허의 마령이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《쿠란》 27장 39절에서 솔로몬 왕에게 시바 여왕의 옥좌를 눈 깜짝할 사이에 가져오겠다고 나선 ‘진 가운데 이프리트’로 처음 문헌에 기록되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《천일야화》에서는 구리 항아리에 봉인된 거대한 연기 거인이나 지하 궁전에 사는 강력한 마령으로 등장한다. 자유자재로 변신하며 마법 반지나 주술로 속박할 수 있으나, 맹세의 빈틈을 노려 복수하는 성격으로 그려진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《파이널 판타지》의 화염 소환수와 《던전 앤 드래곤》의 불의 정령계 군주 등 현대 판타지 화염 마신의 대표적 원형이 되었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ifrit', url: 'https://en.wikipedia.org/wiki/Ifrit' },
+        { label: 'Bodleian Library / Commons — Kitab al-Bulhan', url: 'https://commons.wikimedia.org/wiki/File:Kitab_al-Bulhan_---_devils_talking.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'azhdaha',
+    no: 274,
+    nameKo: '아즈다하',
+    nameEn: 'AZHDAHA',
+    nameOrig: 'اژدها / Aždahā',
+    aliases: ['아지 다하카', '페르시아 용'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '드래곤', '괴수'],
+    summary: '고대 조로아스터교의 세 머리 사룡 아지 다하카에서 유래해, 산맥과 사막을 불태우며 영웅들의 시험대가 된 페르시아 신화의 거대한 용.',
+    culture: ['페르시아 신화', '조로아스터교 전승'],
+    origin: {
+      firstRecorded: '조로아스터교 경전 《아베스타》(아지 다하카) 및 피르다우시 《샤나메》(1010)',
+      culture: '고대 이란·페르시아 조로아스터교 및 영웅 서사시 용 전승',
+      spread: '이란·중앙아시아·코카서스·아나톨리아',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/azhdaha.webp',
+      epigraph: '고개 너머에서 불탄 유황 바람이 불어올 때, 바위 능선인 줄 알았던 푸른 비늘이 통째로 몸을 일으켰다.',
+      paragraphs: [
+        '고산 협곡 송유관 감시 드론이 야간 순찰 중 송신한 마지막 열영상이다. 좁은 협곡 바닥을 따라 30미터가 넘는 검푸른 비늘 몸통이 똬리를 푼 채 기어올랐고, 아가리 안쪽에서 뿜어진 고열 기류가 드론의 기압 센서를 순식간에 망가뜨렸다.',
+        '이튿날 현장 수색대가 발견한 것은 화염에 유리처럼 녹아내린 바위 벽면과, 굽은 발톱 네 개가 암반을 긁고 지나간 깊은 홈뿐이었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Chah-nameh_-_Bahram_V_kill_the_dragon.png (CC BY-SA 4.0)
+      image: 'media/blue/azhdaha.webp',
+      caption: '페르시아 대서사시 《샤나메(왕서)》 세밀화 〈용 아즈다하를 활로 쏘는 바흐람 구르〉 — 불꽃 갈기와 푸른 비늘을 지닌 페르시아 용 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아즈다하(Aždahā)는 이란·페르시아 신화와 중앙아시아 민속에 등장하는 거대한 용으로, 불을 뿜고 독기를 내뿜으며 보물이나 수원을 차지하고 나라를 위협하는 재앙의 괴수이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 조로아스터교 경전 《아베스타》에서 악신 앙그라 마이뉴가 창조한 세 머리·여섯 눈의 거대 뱀 ‘아지 다하카(Aži Dahāka)’에서 이름이 유래했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '피르다우시의 대서사시 《샤나메》에서는 폭군 자하크(어깨에서 두 마리 뱀이 자란 왕)로 인간화되기도 하고, 로스탐·이스판디야르·바흐람 구르 같은 영웅들이 맞서 쓰러뜨리는 거대한 사룡(蛇龍)으로도 반복해 등장한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '페르시아 세밀화의 화염 갈기 용 도상은 동아시아 용과 유럽 드래곤을 잇는 실크로드 용 미술의 핵심 고리로 평가되며, 현대 판타지 게임의 고룡 모티프로도 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Azhdaha', url: 'https://en.wikipedia.org/wiki/Azhdaha' },
+        { label: 'Wikimedia Commons — Shahnameh Bahram V kills the dragon', url: 'https://commons.wikimedia.org/wiki/File:Chah-nameh_-_Bahram_V_kill_the_dragon.png' }
+      ]
+    }
+  },
+  {
+    id: 'girtablilu',
+    no: 275,
+    nameKo: '기르타블릴루',
+    nameEn: 'GIRTABLILU',
+    nameOrig: 'Girtablullû / Scorpion Man',
+    aliases: ['전갈인간', '아크라부아멜루'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '키메라', '괴수'],
+    summary: '인간의 상반신과 전갈의 하반신·독침 꼬리를 지니고 태양이 뜨고 지는 마슈 산의 관문을 지키는 고대 메소포타미아 신화의 수호자.',
+    culture: ['메소포타미아 신화'],
+    origin: {
+      firstRecorded: '우르 왕실 묘지 수금(기원전 약 2550년) 상감 장식 및 《길가메시 서사시》 제9토판',
+      culture: '고대 수메르·아카드·바빌로니아 태양 관문 수호 신앙',
+      spread: '메소포타미아 전역(수메르·아시리아·바빌로니아)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/girtablilu.webp',
+      epigraph: '태양이 잠드는 쌍둥이 산의 문 앞에 섰을 때, 그 시선만으로도 필멸자의 피가 얼어붙었다.',
+      paragraphs: [
+        '고대 지하 갱도 발굴팀이 무너진 암반 틈새 너머로 투입한 내시경 카메라 기록이다. 빛이 전혀 들지 않는 동굴 문턱 양옆에, 수염 난 인간의 상반신을 하고 허리 아래로는 갑각으로 덮인 거대한 전갈 꼬리를 치켜든 두 실루엣이 마주 보고 서 있었다.',
+        '카메라 조명이 그들의 눈높이에 닿은 순간 장비 배터리가 100퍼센트에서 즉시 방전되었고, 굴 입구에서 대기하던 조사원 세 명은 이유 없는 심한 현기증과 오한으로 작업을 중단했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Lyre_detail_(Royal_Cemetery_of_Ur).jpg (CC BY 2.0)
+      image: 'media/blue/girtablilu.webp',
+      caption: '우르 왕실 묘지 출토 황소 머리 수금(기원전 약 2550년) 조개 상감 장식 — 최하단 칸에 묘사된 전갈 꼬리를 지닌 기르타블릴루 (CC BY 2.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '기르타블릴루(Girtablullû, 아카드어 전갈인간)는 고대 메소포타미아 신화에서 인간의 머리·팔·상반신과 거대한 전갈의 하반신 및 독침 꼬리(때로는 새의 발과 날개)를 지닌 반인반수 존재이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원전 2550년경 수메르 우르 왕실 묘지의 수금 상감 장식에 이미 등장하며, 바빌로니아 창조 서사시 《에누마 엘리시》에서는 티아마트가 신들과 싸우기 위해 낳은 열한 괴수 중 하나로 기록되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《길가메시 서사시》 제9토판에서 부부 한 쌍이 태양신 샤마시가 매일 드나드는 마슈(Mashu) 산의 관문을 지키는 존재로 등장한다. 그 눈빛은 죽음을 부를 만큼 두려우나, 길가메시의 반신 혈통을 알아보고 어둠의 통로를 열어 주었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영화 《미이라 2》의 스콜피온 킹과 각종 판타지 게임의 전갈인간(스콜피온맨) 종족의 가장 오래된 역사적 원형이다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Scorpion man', url: 'https://en.wikipedia.org/wiki/Scorpion_man' },
+        { label: 'Wikimedia Commons — Lyre detail (Royal Cemetery of Ur)', url: 'https://commons.wikimedia.org/wiki/File:Lyre_detail_(Royal_Cemetery_of_Ur).jpg' }
+      ]
+    }
+  },
+  {
+    id: 'ugallu',
+    no: 276,
+    nameKo: '우갈루',
+    nameEn: 'UGALLU',
+    nameOrig: 'Ugallu / Great Weather-Beast',
+    aliases: ['거대 폭풍짐승', '사자머리 수호령'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '키메라', '신격'],
+    summary: '사자의 머리와 당나귀 귀, 맹금류의 발톱을 지니고 단검과 철퇴를 치켜들어 악령과 역병으로부터 궁전과 인간을 지키는 메소포타미아의 폭풍 수호령.',
+    culture: ['메소포타미아 신화'],
+    origin: {
+      firstRecorded: '신아시리아 니네베 궁전 석조 부조(기원전 7세기, 대영박물관) 및 바빌로니아 주술 토판',
+      culture: '고대 아시리아·바빌로니아 궁전 벽사(아프칼루) 신앙',
+      spread: '메소포타미아 전역(니네베·님루드·바빌론)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ugallu.webp',
+      epigraph: '단검을 치켜든 사자 머리가 문설주 앞에 서 있는 한, 어떤 열병도 그 문턱을 넘지 못했다.',
+      paragraphs: [
+        '중동 지역 야전 병원의 격리 병동 입구에서 근무하던 당직 의사의 야간 메모다. 정체불명의 출혈열이 인근 마을을 휩쓸던 밤, 비상 발전기가 꺼진 복도 끝 문설주 양옆에 사자 머리에 독수리 발톱을 한 두 거구가 단검을 든 채 부동자세로 서 있는 그림자가 비쳤다.',
+        '그 밤 이후 병원 안에서는 단 한 건의 추가 감염도 발생하지 않았으며, 복도 대리석 바닥에는 거대한 맹금류 발톱이 스친 듯한 긁힌 자국 두 쌍만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Assyriska_palatsvakter.jpg (CC0)
+      image: 'media/blue/ugallu.webp',
+      caption: '대영박물관 소장 신아시리아 니네베 궁전 석조 부조 — 사자 머리와 맹금류 발톱을 지니고 단검과 철퇴를 든 수호령 우갈루(좌측) (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '우갈루(Ugallu, ‘거대한 폭풍 짐승’)는 사자의 머리에 쫑긋 선 당나귀 귀, 인간의 몸통, 맹금류의 발톱을 지닌 고대 메소포타미아의 수호 정령이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '본래 《에누마 엘리시》에서 티아마트가 낳은 열한 폭풍 괴수 중 하나였으나, 신아시리아 시대에 이르러 궁전 문설주 부조와 테라코타 부적으로 제작되는 강력한 벽사(辟邪) 수호자로 자리 잡았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '오른손에 단검을 높이 쳐들고 왼손에 철퇴를 쥔 자세로 악령·역병·불행을 쫓아내며, 흔히 인간형 수호신 룰랄(Lulal)과 짝을 이루어 왕궁과 병자의 침상을 지켰다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 아시리아 미술의 상징적 수호 괴수로서 고고학 다큐멘터리와 고대 근동 배경 판타지 작품의 가디언 원형으로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ugallu', url: 'https://en.wikipedia.org/wiki/Ugallu' },
+        { label: 'British Museum / Commons — Assyrian Palace Relief (Ugallu)', url: 'https://commons.wikimedia.org/wiki/File:Assyriska_palatsvakter.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'kulullu',
+    no: 277,
+    nameKo: '쿨룰루',
+    nameEn: 'KULULLU',
+    nameOrig: 'Kulullû / Fish-Man',
+    aliases: ['어인 수호령', '바빌로니아 인어'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '수생', '키메라'],
+    summary: '뿔 달린 신관을 쓴 수염 난 인간의 상반신에 잉어 비늘의 물고기 하반신을 지니고 물과 지혜의 신 에아를 보좌하는 메소포타미아의 어인 수호령.',
+    culture: ['메소포타미아 신화'],
+    origin: {
+      firstRecorded: '고대 바빌로니아·신아시리아 코르사바드(두르샤루킨) 궁전 부조 및 주술 인형',
+      culture: '고대 메소포타미아 엔키·에아(Ea) 심연의 물 신앙',
+      spread: '메소포타미아 전역(바빌로니아·아시리아)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kulullu.webp',
+      epigraph: '지하 수로의 낡은 수문이 열릴 때, 뿔 달린 관을 쓴 수염 난 상반신이 비늘 꼬리를 치며 어둠 속에서 손을 들었다.',
+      paragraphs: [
+        '고대 운하 유적 지하 배수로를 점검하던 수중 로봇의 광학 카메라 기록이다. 탁한 지하수 속에서 굵은 잉어 비늘을 반짝이는 하반신 위로, 길게 땋은 수염과 원뿔형 관을 쓴 인간 상반신이 두 팔을 들어 수문을 가리키는 장면이 2초간 선명하게 잡혔다.',
+        '조종 팀이 로봇을 회수한 직후 그 수로에서 유독 가스가 분출되었으나, 로봇이 안내받은 우회 통로 덕분에 현장 인원은 전원 무사히 대피했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Fig39dagon_knecht.png (Public domain)
+      image: 'media/blue/kulullu.webp',
+      caption: '고대 아시리아 궁전 부조를 모사한 19세기 고전 판화 〈쿨룰루(Kulullû)〉 — 뿔 달린 신관을 쓴 수염 난 어인 수호령 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '쿨룰루(Kulullû, 여성형 쿨릴투·Kuliltu)는 고대 바빌로니아와 아시리아 신화에 등장하는 반인반어(半人半魚) 수호 존재로, 수염 난 인간의 상반신과 거대한 물고기의 하반신을 지녔다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원전 2천년기 바빌로니아 문헌과 신아시리아 사르곤 2세의 코르사바드(두르샤루킨) 궁전 해상 수송 부조에 선명하게 새겨져 있으며, 후대 유럽 인어(머맨) 도상의 가장 이른 조상 중 하나로 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '지혜와 심연의 물(압수)을 관장하는 신 에아(수메르어 엔키)의 수행원으로, 악령을 막고 집안과 항해에 번영과 평안을 가져다주는 벽사 수호령으로 숭배되어 점토 소상을 집 바닥에 묻는 의례가 행해졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '초기 고고학계에서 서셈족의 신 ‘다곤(Dagon)’과 혼동되며 러브크래프트 신화의 심해 어인 모티프에도 간접적인 영향을 주었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kulullû', url: 'https://en.wikipedia.org/wiki/Kulull%C3%BB' },
+        { label: 'Wikimedia Commons — Fig39dagon knecht.png', url: 'https://commons.wikimedia.org/wiki/File:Fig39dagon_knecht.png' }
+      ]
+    }
+  },
+  {
+    id: 'ziz',
+    no: 278,
+    nameKo: '지즈',
+    nameEn: 'ZIZ',
+    nameOrig: 'זִיז / Ziz',
+    aliases: ['천공의 거조', '지즈 괴조'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '괴조', '거인'],
+    summary: '바다의 리바이어던, 땅의 베헤모스와 함께 하늘을 지배하며 두 날개를 펼치면 태양마저 가린다는 유대 신화의 태초 거대 괴조.',
+    culture: ['유대 신화'],
+    origin: {
+      firstRecorded: '구약성경 《시편》 50:11·80:13, 바빌로니아 탈무드(바바 바트라) 및 13세기 《암브로시아 성경》 채색 사본',
+      culture: '고대 유대교 아가다(Aggadah) 종말론·삼대 거수 전승',
+      spread: '고대 레반트·중동 및 유럽 유대 공동체',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ziz.webp',
+      epigraph: '남풍이 대지를 불태우려 몰려올 때, 구름 위로 펼쳐진 거대한 두 날개가 정오의 태양을 통째로 가려 주었다.',
+      paragraphs: [
+        '고고도 기상 관측 위성이 적도 상공에서 포착한 미확인 일식 현상 보고서다. 천체 궤도상 어떤 행성이나 구름층도 없던 정오의 상공에서, 폭 수십 킬로미터에 달하는 거대한 깃털 날개 모양의 그림자가 지표를 9분간 완전히 덮었다.',
+        '그 직후 상층부를 강타하던 초대형 열풍 전선이 기적처럼 꺾였고, 지상 관측자들은 하늘 끝에서 맹금류의 울음처럼 길게 울린 저주파 굉음만 들었다고 증언했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Lev-Beh-Ziz.jpg (Public domain)
+      image: 'media/blue/ziz.webp',
+      caption: '13세기 유대 필사본 《암브로시아 성경》 채색 삽화 — 하늘의 거조 지즈(좌상단), 땅의 베헤모스(좌하단), 바다의 리바이어던(우측) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '지즈(Ziz)는 유대교 아가다(전승 문학)에 등장하는 상상을 초월하는 크기의 그리핀형 거대 괴조로, 바다의 리바이어던, 육지의 베헤모스와 함께 하늘을 대표하는 태초의 삼대 거수 중 하나이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '구약성경 《시편》 50편 11절과 80편 13절에 언급된 히브리어 ‘지즈 사다이(들의 짐승/움직이는 것)’를 후대 랍비 문헌과 탈무드·미드라시가 하늘의 거대 새로 해석하며 서사가 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '발목은 깊은 바다 바닥에 닿고 머리는 하늘에 닿을 만큼 거대하며, 날개를 펼치면 태양을 가려 파괴적인 남풍으로부터 대지를 지킨다. 세상의 끝날에는 리바이어던·베헤모스와 함께 의인들의 잔치에 올려진다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '베헤모스·리바이어던과 짝을 이루는 하늘의 최강 괴수 원형으로 현대 판타지 소설과 게임의 전설급 거조 보스로 자주 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ziz', url: 'https://en.wikipedia.org/wiki/Ziz' },
+        { label: 'Ambrosian Bible (13th c.) / Commons — Leviathan, Behemoth and Ziz', url: 'https://commons.wikimedia.org/wiki/File:Lev-Beh-Ziz.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'shedim',
+    no: 279,
+    nameKo: '셰딤',
+    nameEn: 'SHEDIM',
+    nameOrig: 'שֵׁדִים / Shedim',
+    aliases: ['셰드', '황야의 악령'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '악마', '유령'],
+    summary: '천사처럼 날개와 예지력을 지니고 인간처럼 먹고 번식하지만, 발바닥에 수탉의 발자국을 남긴다는 고대 유대 전승의 영적 존재.',
+    culture: ['유대 신화', '메소포타미아 신화'],
+    origin: {
+      firstRecorded: '구약성경 《신명기》 32:17·《시편》 106:37, 바빌로니아 탈무드(하기가 16a) 및 18세기 마법 필사본',
+      culture: '고대 유대교 탈무드·민속 영령 전승(아카드어 셰두와 어원 공유)',
+      spread: '고대 레반트·바빌로니아 및 유대 디아스포라',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/shedim.webp',
+      epigraph: '밤사이 침대 곁에 재를 뿌려 두어라. 아침에 수탉의 발자국이 찍혀 있다면, 방 안에 있던 것은 사람이 아니다.',
+      paragraphs: [
+        '오래된 석조 주택의 침실 바닥에 고운 목탄 재를 뿌려 두고 밤새 촬영한 실내 감시 영상이다. 창문과 방문이 모두 잠겨 있었는데도 새벽 두 시경 천장에서 바람 소리가 일더니, 아무것도 보이지 않는 허공 아래 재 위로 발자국이 차례로 찍히기 시작했다.',
+        '그 발자국은 사람의 발이 아니라 세 갈래 발톱이 선명한 거대한 수탉의 발자국이었고, 침대 머리맡 앞에서 잠시 멈췄다가 천장 쪽으로 자취를 감췄다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Compendium_rarissimum_totius_Artis_Magicae._Wellcome_L0027769.jpg (CC BY 4.0)
+      image: 'media/blue/shedim.webp',
+      caption: '웰컴 컬렉션 소장 18세기 마법 필사본 《Compendium rarissimum》 도판 — 탈무드에서 셰딤의 왕으로 불리는 아스모다이(날개와 발톱 달린 다리) (CC BY 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '셰딤(Shedim, 단수 셰드·Shed)은 유대교 경전과 탈무드에 등장하는 영적 존재이자 악령 집단으로, 날개를 지녀 천사처럼 하늘을 오가면서도 인간처럼 먹고 마시며 죽음을 맞는 중간적 존재로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '어원은 고대 메소포타미아의 수호령 ‘셰두(Shedu, 라마수)’와 연결되나, 《신명기》 32장 17절과 《시편》 106편 37절에서 이방 신·악령을 가리키는 말로 쓰이면서 유대 전승에 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '바빌로니아 탈무드에 따르면 셰딤은 평소 눈에 보이지 않으나 침대 주위에 재를 뿌려 두면 아침에 수탉 발자국이 남아 존재를 확인할 수 있다고 하며, 아스모다이(아슈메다이)가 이들의 왕으로 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '서양 악마학과 오컬트 문학, 판타지 게임에서 보이지 않는 중간계 정령·악령의 고전적 원형으로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Shedim', url: 'https://en.wikipedia.org/wiki/Shedim' },
+        { label: 'Wellcome Collection — Compendium rarissimum (Asmodai)', url: 'https://commons.wikimedia.org/wiki/File:Compendium_rarissimum_totius_Artis_Magicae._Wellcome_L0027769.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'buraq',
+    no: 280,
+    nameKo: '부라크',
+    nameEn: 'BURAQ',
+    nameOrig: 'البراق / al-Burāq',
+    aliases: ['알부라크', '번개 천마'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '키메라', '신격'],
+    summary: '번개처럼 빠른 속도로 시선이 닿는 지평선 끝까지 한 걸음에 도약하며, 인간의 얼굴과 날개, 공작 꼬리를 지닌 이슬람 전승의 천마.',
+    culture: ['이슬람 전승', '페르시아·무굴 미술'],
+    origin: {
+      firstRecorded: '이슬람 하디스(사히 알부하리·이스라와 미라즈 전승) 및 18세기 데칸 세밀화(메트로폴리탄 미술관)',
+      culture: '이슬람교 야간 여행(이스라) 및 승천(미라즈) 신앙·페르시아 세밀화',
+      spread: '중동·페르시아·인도·동남아시아 이슬람권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/buraq.webp',
+      epigraph: '눈길이 닿는 지평선 끝에 발굽을 내려놓는 짐승은, 번개가 채 스러지기도 전에 밤하늘의 일곱 문을 건넜다.',
+      paragraphs: [
+        '사막 천문대의 전천(全天) 광각 카메라가 무월광의 밤에 포착한 이상 발광 궤적이다. 지평선에서 천정까지 단 한 번의 도약처럼 이어진 푸른 백광의 호선 끝자락에, 왕관을 쓴 고요한 얼굴과 양옆으로 펼쳐진 흰 날개의 윤곽이 0.08초간 맺혔다.',
+        '그 궤적이 스쳐 간 직후 관측소 일대의 정전기가 순식간에 사라졌고, 다음 날 아침 암반 위에는 말발굽보다 작고 단아한 자국 한 쌍이 백 미터 간격으로 두 번만 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Al_Buraq_-_1770-75.jpg (Public domain)
+      image: 'media/blue/buraq.webp',
+      caption: '1770~1775년경 인도 데칸 지방 세밀화 〈알부라크(Al-Buraq)〉 — 왕관을 쓴 인간의 얼굴과 날개, 합성수 몸체로 장식된 천마 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '부라크(al-Burāq, ‘번개’·‘섬광’)는 이슬람 전승에서 노새보다 작고 당나귀보다 큰 눈부신 흰 천마로, 페르시아와 무굴 미술에서는 왕관을 쓴 인간의 얼굴과 날개, 공작 꼬리를 지닌 우아한 신수로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아랍어 ‘바르크(barq, 번개)’에서 이름이 비롯되었으며, 《사히 알부하리》 등 정통 하디스에 선지자 무함마드의 야간 여행(이스라)과 승천(미라즈)을 실어 나른 탈것으로 기록되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '한 걸음을 내디딜 때마다 시선이 닿는 지평선 끝까지 도달할 만큼 빠르며, 하룻밤 사이에 메카에서 예루살렘(성전산)을 거쳐 천국으로 올라갔다 돌아왔다고 전해진다. 이전의 아브라함 등 예언자들도 탔다는 전승이 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '이슬람 세밀화 예술의 대표적 환수 도상으로, 중동·남아시아 미술사와 신화 백과에서 날개 달린 천마의 상징으로 널리 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Buraq', url: 'https://en.wikipedia.org/wiki/Buraq' },
+        { label: 'Wikimedia Commons — Al Buraq (1770-75 Deccan miniature)', url: 'https://commons.wikimedia.org/wiki/File:Al_Buraq_-_1770-75.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'div',
+    no: 281,
+    nameKo: '디브',
+    nameEn: 'DIV',
+    nameOrig: 'دیو / Dīv',
+    aliases: ['다에바', '백색 마왕 디브'],
+    region: 'middle-east',
+    regionLabel: 'MIDDLE EAST',
+    caseType: 'entity',
+    tags: ['중동', '악마', '거인'],
+    summary: '뿔과 엄니, 얼룩무늬 거구를 지니고 어두운 동굴과 황야에 숨어 살며 요술과 괴력으로 영웅들과 맞서는 페르시아 신화의 악마 거인.',
+    culture: ['페르시아 신화', '조로아스터교 전승'],
+    origin: {
+      firstRecorded: '조로아스터교 경전 《아베스타》(다에바) 및 피르다우시 《샤나메》(1010, 백색 디브)',
+      culture: '고대 이란 조로아스터교 및 페르시아 영웅 서사시 악마 전승',
+      spread: '이란·코카서스·중앙아시아·터키',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/div.webp',
+      epigraph: '칠흑 같은 동굴 바닥에서 눈처럼 하얀 털과 굽은 뿔이 일어설 때, 산을 들어 올리는 괴력이 함께 깨어났다.',
+      paragraphs: [
+        '고산 지대 석회암 동굴 탐사대가 회수한 방수 플래시 사진이다. 좁은 입구를 지나 거대한 지하 공동에 다다른 순간, 플래시 빛에 노출된 것은 검은 바위 한가운데 몸을 말고 잠들어 있던 흰 점박이 털의 거대한 뿔 달린 거구였다.',
+        '셔터 소리에 반응해 두 눈을 뜬 그 존재가 동굴 기둥을 움켜쥐자 천장에서 암석이 무너져 내렸고, 탐사대는 장비 가방만 버려둔 채 겨우 지상으로 탈출했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Rostam_killing_the_White_Demon.jpg (Public domain)
+      image: 'media/blue/div.webp',
+      caption: '페르시아 서사시 《샤나메》 세밀화 〈백색 디브(Div-e Sepid)를 쓰러뜨리는 로스탐〉 — 검은 동굴 안에서 뿔 달린 백색 거인 마왕과 격투하는 장면 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '디브(Dīv, 고대 이란어 다에바·Daeva)는 페르시아 신화와 중앙아시아·코카서스 민속에 등장하는 거대한 뿔과 엄니, 긴 꼬리를 지닌 악마 거인이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '인도-이란어군에서 본래 신을 뜻하던 말(산스크리트어 ‘데바’)이었으나, 조로아스터교 개혁을 거치며 거짓과 혼돈을 따르는 악신 ‘다에바’로 반전되었고 페르시아 서사시에서 요술과 괴력의 마왕 ‘디브’로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《샤나메》에서 영웅 로스탐이 일곱 시련 끝에 마잔다란의 어두운 동굴로 들어가 맹인이 된 왕의 눈을 고칠 피를 얻기 위해 쓰러뜨린 ‘백색 디브(Div-e Sepid)’와, 로스탐을 바다에 던진 ‘아크완 디브’가 가장 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '페르시아 세밀화의 대표적 마왕 도상으로, 판타지 게임 《페르시아의 왕자》와 《여신전생》 등에서 사막과 동굴의 거대 악마로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Daeva / Div', url: 'https://en.wikipedia.org/wiki/Daeva' },
+        { label: 'Wikimedia Commons — Rostam killing the White Demon', url: 'https://commons.wikimedia.org/wiki/File:Rostam_killing_the_White_Demon.jpg' }
+      ]
+    }
   }
 ];
 

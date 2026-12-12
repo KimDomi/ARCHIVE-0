@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 201편 · 숨김 보류 59편 포함 총 260편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 210편 · 숨김 보류 59편 포함 총 269편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 201편 · 숨김 보류 59편 포함 총 260편)
+## 5. 현재 수록된 항목 (정식 210편 · 숨김 보류 59편 포함 총 269편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -382,5 +382,14 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `hayagriva` | 하야그리바 | `entity` (개체) | `CASE / HAYAGRIVA / INDIA` | `인도`, `신격`, `괴수` | [Wikipedia — Hayagriva](https://en.wikipedia.org/wiki/Hayagriva), [Wikimedia Commons — Hayagreeva.jpg](https://commons.wikimedia.org/wiki/File:Hayagreeva.jpg) |
 | `dakini` | 다키니 | `entity` (개체) | `CASE / DAKINI / INDIA` | `인도`, `신격`, `요정` | [Wikipedia — Dakini](https://en.wikipedia.org/wiki/Dakini), [LACMA — Dakini on a Gray Dog (M.88.59.2)](https://commons.wikimedia.org/wiki/File:Dakini_on_a_Gray_Dog,_Nyingmapa_Buddhist_or_Bon_Ritual_Card_LACMA_M.88.59.2.jpg) |
 | `kumbhakarna` | 쿰바카르나 | `entity` (개체) | `CASE / KUMBHAKARNA / INDIA` | `인도`, `거인`, `악마` | [Wikipedia — Kumbhakarna](https://en.wikipedia.org/wiki/Kumbhakarna), [British Library / Commons — Waking up Kumbhakarna (Mewar Ramayana)](https://commons.wikimedia.org/wiki/File:Waking_up_Kumbhakarna.jpg) |
+| `ifrit` | 이프리트 | `entity` (개체) | `CASE / IFRIT / MIDDLE EAST` | `중동`, `악마`, `변신` | [Wikipedia — Ifrit](https://en.wikipedia.org/wiki/Ifrit), [Bodleian Library / Commons — Kitab al-Bulhan](https://commons.wikimedia.org/wiki/File:Kitab_al-Bulhan_---_devils_talking.jpg) |
+| `azhdaha` | 아즈다하 | `entity` (개체) | `CASE / AZHDAHA / MIDDLE EAST` | `중동`, `드래곤`, `괴수` | [Wikipedia — Azhdaha](https://en.wikipedia.org/wiki/Azhdaha), [Wikimedia Commons — Shahnameh Bahram V kills the dragon](https://commons.wikimedia.org/wiki/File:Chah-nameh_-_Bahram_V_kill_the_dragon.png) |
+| `girtablilu` | 기르타블릴루 | `entity` (개체) | `CASE / GIRTABLILU / MIDDLE EAST` | `중동`, `키메라`, `괴수` | [Wikipedia — Scorpion man](https://en.wikipedia.org/wiki/Scorpion_man), [Wikimedia Commons — Lyre detail (Royal Cemetery of Ur)](https://commons.wikimedia.org/wiki/File:Lyre_detail_(Royal_Cemetery_of_Ur).jpg) |
+| `ugallu` | 우갈루 | `entity` (개체) | `CASE / UGALLU / MIDDLE EAST` | `중동`, `키메라`, `신격` | [Wikipedia — Ugallu](https://en.wikipedia.org/wiki/Ugallu), [British Museum / Commons — Assyrian Palace Relief (Ugallu)](https://commons.wikimedia.org/wiki/File:Assyriska_palatsvakter.jpg) |
+| `kulullu` | 쿨룰루 | `entity` (개체) | `CASE / KULULLU / MIDDLE EAST` | `중동`, `수생`, `키메라` | [Wikipedia — Kulullû](https://en.wikipedia.org/wiki/Kulull%C3%BB), [Wikimedia Commons — Fig39dagon knecht.png](https://commons.wikimedia.org/wiki/File:Fig39dagon_knecht.png) |
+| `ziz` | 지즈 | `entity` (개체) | `CASE / ZIZ / MIDDLE EAST` | `중동`, `괴조`, `거인` | [Wikipedia — Ziz](https://en.wikipedia.org/wiki/Ziz), [Ambrosian Bible (13th c.) / Commons — Leviathan, Behemoth and Ziz](https://commons.wikimedia.org/wiki/File:Lev-Beh-Ziz.jpg) |
+| `shedim` | 셰딤 | `entity` (개체) | `CASE / SHEDIM / MIDDLE EAST` | `중동`, `악마`, `유령` | [Wikipedia — Shedim](https://en.wikipedia.org/wiki/Shedim), [Wellcome Collection — Compendium rarissimum (Asmodai)](https://commons.wikimedia.org/wiki/File:Compendium_rarissimum_totius_Artis_Magicae._Wellcome_L0027769.jpg) |
+| `buraq` | 부라크 | `entity` (개체) | `CASE / BURAQ / MIDDLE EAST` | `중동`, `키메라`, `신격` | [Wikipedia — Buraq](https://en.wikipedia.org/wiki/Buraq), [Wikimedia Commons — Al Buraq (1770-75 Deccan miniature)](https://commons.wikimedia.org/wiki/File:Al_Buraq_-_1770-75.jpg) |
+| `div` | 디브 | `entity` (개체) | `CASE / DIV / MIDDLE EAST` | `중동`, `악마`, `거인` | [Wikipedia — Daeva / Div](https://en.wikipedia.org/wiki/Daeva), [Wikimedia Commons — Rostam killing the White Demon](https://commons.wikimedia.org/wiki/File:Rostam_killing_the_White_Demon.jpg) |
 
-> **수록 현황**: **정식 공개 201편** (`entity` 197편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 260편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 210편** (`entity` 206편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 269편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
