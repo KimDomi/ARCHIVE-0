@@ -16073,6 +16073,798 @@ export const ENTRIES = [
         { label: 'Wikipedia — Cheonmado', url: 'https://en.wikipedia.org/wiki/Cheonmado' }
       ]
     }
+  },
+  {
+    id: 'nurarihyon',
+    no: 241,
+    nameKo: '누라리횬',
+    nameEn: 'NURARIHYON',
+    nameOrig: 'ぬらりひょん / Nurarihyon',
+    aliases: ['누라리현', '유랑노인요괴'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '요정', '괴담'],
+    summary: '해 질 녘 남의 집에 아무렇지 않게 들어와 주인 행세를 하며 차를 마신다는 일본 에도 시대 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '사와키 스우시 《백괴도권》(1737) 및 도리야마 세키엔 《화도 백귀야행》(1776)',
+      culture: '일본 에도 시대 요괴 화권·민속 전승',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nurarihyon.webp',
+      epigraph: '문이 잠겨 있었는데도 찻잔에 김이 오르고 있다면, 집주인이 누구인지부터 다시 확인하라.',
+      paragraphs: [
+        '빈 목조 주택의 거실 보안 홈캠이 저녁 여섯 시경 녹화한 영상이다. 현관 잠금장치 해제 기록이 없는데도 뒤통수가 표주박처럼 길게 부푼 민머리 노인이 다다미방 상석에 앉아 식은 찻잔을 들고 있었다.',
+        '귀가한 가족 세 명 모두 그 노인을 보자마자 “원래 이 집에 살던 어르신”이라 여기고 인사를 건넸으며, 다음 날 아침 영상을 돌려보고 나서야 비로소 경찰에 신고했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:10.Nurarihyon.jpg (CC BY-SA 4.0)
+      image: 'media/blue/nurarihyon.webp',
+      caption: '사와키 스우시 《백괴도권》(1737) 계열 요괴 두루마리에 그려진 누라리횬(ぬらりひょん) 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '누라리횬(ぬらりひょん)은 표주박처럼 길게 뻗은 민머리에 고급 옷을 걸친 노인 모습의 일본 요괴로, 저녁 무렵 남의 집에 슬그머니 들어와 마치 집주인인 양 차를 마시며 머물다 사라진다고 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘누라리’는 미끄러지듯 빠져나가는 모양, ‘횬’은 문득 나타나는 모양을 뜻하는 의태어에서 비롯되었다고 풀이된다. 에도 시대 요괴 화권 《백괴도권》(1737)에 처음 도상이 등장하며, 당대에는 별도의 설명문 없이 기이한 모습만 그려졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '집안 사람들이 분주한 저녁 무렵 들어와 앉아 있어도 누구도 수상히 여기지 못하거나, 주인이라 착각해 쫓아내지 못한다는 이야기가 전해진다. 오카야마 등지에서는 바다에 떠다니는 문어·해파리형 요괴 ‘누라리횬’ 전승도 채록되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '쇼와 시대 이후 민속·요괴 문헌과 만화 《게게게의 키타로》, 《누라리횬의 손자》 등을 거치며 요괴들의 총대장이라는 현대적 설정이 널리 퍼졌다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nurarihyon', url: 'https://en.wikipedia.org/wiki/Nurarihyon' },
+        { label: 'Wikimedia Commons — 10.Nurarihyon.jpg', url: 'https://commons.wikimedia.org/wiki/File:10.Nurarihyon.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'ubume',
+    no: 242,
+    nameKo: '우부메',
+    nameEn: 'UBUME',
+    nameOrig: '産女 / Ubume',
+    aliases: ['고획조', '산녀'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '유령', '괴담'],
+    summary: '출산 중 목숨을 잃은 여인의 원혼으로, 밤길 행인에게 핏덩이 아기를 안아 달라고 건네는 일본의 산녀 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '《곤자쿠모노가타리슈》(12세기) 및 도리야마 세키엔 《화도 백귀야행》(1776)',
+      culture: '일본 헤이안·에도 시대 산사(産死) 원혼 민속',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ubume.webp',
+      epigraph: '비 오는 다리 위에서 아기를 대신 안아 달라고 내미는 손은 절대로 피하지도, 놓지도 말라.',
+      paragraphs: [
+        '폭우가 쏟아지던 시골 하천 교량의 야간 블랙박스다. 하의가 검붉게 젖은 창백한 여인이 갓난아기를 강보에 싸 들고 빗속에 서서 멈춰 선 차량 유리창 쪽으로 두 팔을 내밀었다.',
+        '운전자가 창을 내리고 강보를 받아 든 순간 아기는 돌덩이처럼 묵직해졌고, 이튿날 아침 다리 난간 아래에서는 피 묻은 젖은 천에 싸인 40킬로그램짜리 강돌 하나만 발견됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:SekienUbume.jpg (Public domain)
+      image: 'media/blue/ubume.webp',
+      caption: '도리야마 세키엔 《화도 백귀야행》(1776)에 수록된 우부메(姑獲鳥·産女) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '우부메(産女)는 아이를 낳다 죽은 임산부의 원혼이 변한 일본의 요괴·유령으로, 허리 아래가 피에 젖은 채 아기를 안고 비 오는 밤 강가나 다리, 갈림길에 나타난다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '12세기 설화집 《곤자쿠모노가타리슈》에서 다이라노 스에타케가 강가에서 우부메와 마주친 이야기가 대표적이다. 에도 시대에는 중국의 새 요괴 ‘고획조(姑獲鳥)’ 한자를 빌려 표기하기도 했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '지나가는 행인에게 “잠시 아기를 안아 달라”고 부탁하는데, 이를 받아 안으면 아기가 점점 바위나 지장보살상처럼 무거워져 짓눌린다고 한다. 끝까지 떨어뜨리지 않고 버텨 낸 용감한 이에게는 괴력을 내려 주었다는 전승도 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '교고쿠 나쓰히코의 소설 《우부메의 여름》을 비롯해 일본 괴담 문학과 게임에서 모성과 원한이 얽힌 대표 요괴로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ubume', url: 'https://en.wikipedia.org/wiki/Ubume' },
+        { label: 'Wikimedia Commons — SekienUbume.jpg', url: 'https://commons.wikimedia.org/wiki/File:SekienUbume.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'umibozu',
+    no: 243,
+    nameKo: '우미보즈',
+    nameEn: 'UMIBOZU',
+    nameOrig: '海坊主 / Umibōzu',
+    aliases: ['바다중', '해방주'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '수생', '거인'],
+    summary: '잔잔하던 밤바다에서 갑자기 솟아올라 거대한 민머리 검은 형체로 배를 뒤집는 일본 항해 민속의 바다 거인.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '에도 시대 항해 기담 및 우타가와 구니요시 《도카이도 오십삼대》(1845)',
+      culture: '일본 연안 어민 항해 금기·익사자 원혼 민속',
+      spread: '일본 연안 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/umibozu.webp',
+      epigraph: '바람 한 점 없이 잔잔하던 밤바다가 갑자기 먹물처럼 고요해지면, 선수 앞에 검은 민머리가 솟는다.',
+      paragraphs: [
+        '야간 연안 어선의 선교 감시 카메라에 포착된 마지막 6초다. 파도 하나 없던 수면이 둥글게 부풀어 오르더니, 배 마스트보다 높은 칠흑 같은 민머리 형체가 물 위로 상반신을 드러내며 두 흰 눈동자로 선교를 내려다봤다.',
+        '선장이 밑바닥 뚫린 양동이를 던지려 갑판으로 뛰어든 직후 선체가 옆으로 꺾였고, 구조대가 발견한 선박은 침수 흔적 없이 기관실만 바닷물로 가득 차 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg (Public domain)
+      image: 'media/blue/umibozu.webp',
+      caption: '우타가와 구니요시 《도카이도 오십삼대》(1845) 〈구와나 — 뱃사람 도쿠소와 바다 괴물(우미보즈)〉 우키요에 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '우미보즈(海坊主)는 일본 근해의 뱃사람들 사이에서 전해지는 거대한 바다 요괴로, 삭발한 승려의 머리처럼 둥글고 매끈한 칠흑 같은 거구가 밤바다에서 솟아올라 배를 침몰시킨다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '바다에 빠져 죽어 제사를 받지 못한 승려나 어부들의 원혼이 모인 존재, 혹은 거대 해양 생물·해상 기상 착시가 민속화된 것으로 해석된다. 에도 시대 우키요에와 괴담집에 널리 실렸다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '우미보즈가 “물 퍼낼 국자(또는 통)를 달라”고 요구할 때 멀쩡한 통을 주면 그걸로 바닷물을 배에 퍼 담아 침몰시키므로, 반드시 밑바닥을 뚫은 통을 건네야 살아남는다는 대처법이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '일본 애니메이션 《모노노케》, 《원피스》, 게임 《인왕》 등에서 심해의 거대한 검은 괴수로 자주 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Umibōzu', url: 'https://en.wikipedia.org/wiki/Umib%C5%8Dzu' },
+        { label: 'Wikimedia Commons — Kuwana Umibozu by Kuniyoshi', url: 'https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'kamaitachi',
+    no: 244,
+    nameKo: '카마이타치',
+    nameEn: 'KAMAITACHI',
+    nameOrig: '鎌鼬 / Kamaitachi',
+    aliases: ['낫족제비', '궁기풍'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '괴수', '괴담'],
+    summary: '겨울 회오리바람을 타고 나타나 날카로운 낫 같은 발톱으로 행인의 피부를 피 한 방울 없이 베고 사라지는 일본의 족제비 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '도리야마 세키엔 《화도 백귀야행》(1776) 및 에도 시대 신에쓰·호쿠리쿠 지방 기담',
+      culture: '일본 설국(雪國) 회오리바람·동상 열상 민속',
+      spread: '일본 주부·호쿠리쿠·도호쿠 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kamaitachi.webp',
+      epigraph: '찬 회오리가 종아리를 스친 뒤에는 통증도 피도 없이 살갗만 먼저 갈라져 있었다.',
+      paragraphs: [
+        '폭설 직후 산간 국도변 방범 CCTV가 초당 60프레임으로 잡은 이상 돌풍이다. 보행자 발목 높이로 작은 눈 회오리가 스쳐 지나간 바로 그 프레임 안에, 낫처럼 굽은 앞발톱을 세운 길쭉한 족제비형 짐승 윤곽이 소용돌이 속에 겹쳐 찍혔다.',
+        '보행자는 그 자리에서 바지와 정강이가 면도날로 그은 듯 12센티미터나 갈라졌으나, 병원에 도착할 때까지 피가 단 한 방울도 흐르지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:SekienKamaitachi.jpg (Public domain)
+      image: 'media/blue/kamaitachi.webp',
+      caption: '도리야마 세키엔 《화도 백귀야행》(1776)에 수록된 카마이타치(窮奇·鎌鼬) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '카마이타치(鎌鼬)는 찬 회오리바람 속에 숨어 다니며 날카로운 낫 모양 발톱으로 사람의 다리나 팔을 베고 지나가는 일본의 족제비 요괴이다. 베인 직후에는 통증과 출혈이 거의 없는 것이 특징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '본래 ‘구마에타치(構え太刀, 칼을 겨눔)’에서 변한 말이라는 설과, 낫(鎌)을 든 족제비(鼬)라는 뜻에서 비롯되었다는 설이 있다. 도리야마 세키엔이 《화도 백귀야행》에서 족제비 형상으로 그려 도상이 굳어졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '기후·니가타 등 설국 지방에서는 세 마리가 짝을 지어 첫째가 넘어뜨리고, 둘째가 낫으로 베며, 셋째가 약을 발라 피가 나지 않게 한다는 구전이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '일본 만화·게임에서 바람 칼날을 날리는 고속 족제비 요괴나 진공 칼날 기술의 이름으로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kamaitachi', url: 'https://en.wikipedia.org/wiki/Kamaitachi' },
+        { label: 'Wikimedia Commons — SekienKamaitachi.jpg', url: 'https://commons.wikimedia.org/wiki/File:SekienKamaitachi.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'nure-onna',
+    no: 245,
+    nameKo: '누레온나',
+    nameEn: 'NURE-ONNA',
+    nameOrig: '濡女 / Nure-onna',
+    aliases: ['젖은 여자', '이소온나'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '수생', '괴수'],
+    summary: '젖은 긴 머리를 늘어뜨린 여인의 머리에 거대한 뱀의 몸을 지니고 물가에서 사람의 피를 빨아먹는 일본의 수생 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '사와키 스우시 《백괴도권》(1737) 및 규슈·서일본 연안 어민 전승',
+      culture: '일본 서부 연안·강변 수생 요괴 민속',
+      spread: '일본 규슈·시코쿠·혼슈 연안',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nure-onna.webp',
+      epigraph: '파도가 밀려드는 바위 위에서 머리를 감는 여인의 등 뒤를 보면, 치마 대신 비늘이 똬리를 틀고 있었다.',
+      paragraphs: [
+        '태풍 주의보가 내려진 밤 방파제 끝단 감시 카메라가 빗줄기 너머 갯바위 위의 인영을 잡았다. 바닷물에 흠뻑 젖은 긴 머리를 빗는 듯 고개를 숙인 여인의 목 아래로, 팔다리 대신 굵은 검은 뱀 몸통이 갯바위 세 개를 가로질러 감고 있었다.',
+        '파도가 한 차례 덮치고 시야가 열렸을 때 바위 위에는 비린 점액질과 긴 검은 머리카락 뭉치만 얽혀 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Suushi_Nure-onna.jpg (Public domain)
+      image: 'media/blue/nure-onna.webp',
+      caption: '사와키 스우시 《백괴도권》(1737)에 그려진 누레온나(濡女) — 여인의 머리와 긴 뱀의 몸을 지닌 수생 요괴 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '누레온나(濡女)는 물에 젖은 긴 머리를 한 여인의 얼굴과 거대한 뱀의 몸통을 지닌 일본의 요괴로, 강가나 바닷가에 나타나 지나가는 이의 피를 빨아먹는다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1737년 《백괴도권》에 여인 머리와 뱀 몸체, 갈라진 붉은 혀를 지닌 모습으로 그려져 대표 도상이 확립되었다. 규슈 지방에서는 ‘이소온나(磯女)’와 같은 계보로 전승된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '때로는 우부메처럼 아기를 안아 달라고 건넨 뒤 행인이 움직이지 못하게 묶어 두고 긴 혀로 피를 빤다고 하며, 우시오니(牛鬼)와 짝을 지어 해변에서 사람을 사냥한다는 이야기도 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '게임 《인왕 2》와 일본 괴담 만화에서 물가에서 매복하는 뱀 하반신 요괴로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nure-onna', url: 'https://en.wikipedia.org/wiki/Nure-onna' },
+        { label: 'Wikimedia Commons — Suushi Nure-onna.jpg', url: 'https://commons.wikimedia.org/wiki/File:Suushi_Nure-onna.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'baku',
+    no: 246,
+    nameKo: '바쿠',
+    nameEn: 'BAKU',
+    nameOrig: '貘 / Baku',
+    aliases: ['식몽수', '맥'],
+    region: 'east-asia',
+    regionLabel: 'EAST ASIA',
+    caseType: 'entity',
+    tags: ['일본', '중국', '키메라'],
+    summary: '코끼리 코와 곰 몸통, 코뿔소 눈, 소 꼬리를 지니고 잠든 사람의 악몽을 먹어 치운다는 동아시아의 환수.',
+    culture: ['일본 민속', '중국 신화'],
+    origin: {
+      firstRecorded: '중국 《이아(爾雅)》·당대 백거이 〈맥병찬〉 및 일본 무로마치·에도 시대 부적·호쿠사이 판화',
+      culture: '중국 고대 맥(貘) 전승이 일본에서 식몽(食夢) 신수로 발전',
+      spread: '중국·일본·한국 동아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/baku.webp',
+      epigraph: '악몽을 삼켜 달라고 세 번 부르되, 배가 고픈 밤에 부르면 깨어날 기억까지 함께 먹혔다.',
+      paragraphs: [
+        '수면 장애 연구소 1인 병실의 야간 적외선 카메라 기록이다. 악몽 발작을 일으키며 몸부림치던 환자의 침대 발치 어둠 속에서, 곰 체구에 코끼리처럼 긴 코를 드리운 웅크린 짐승이 코끝을 환자 이마 가까이 들이밀었다.',
+        '뇌파 모니터의 델타파가 순식간에 평탄해졌고, 다음 날 깨어난 환자는 악몽뿐 아니라 지난 3년간의 가족 이름까지 전부 기억하지 못했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Baku_by_Katsushika_Hokusai.jpg (Public domain)
+      image: 'media/blue/baku.webp',
+      caption: '가쓰시카 호쿠사이 목판화 〈바쿠(貘)〉 — 코끼리 코와 맹수 발톱, 소 꼬리를 지닌 식몽수 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바쿠(貘, 맥)는 곰의 몸, 코끼리의 코, 코뿔소의 눈, 소의 꼬리, 호랑이의 다리를 합친 모습으로 그려지며, 사람의 악몽을 먹어 치워 액운을 없애 준다는 동아시아의 상서로운 환수이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 중국 문헌 《이아》와 《본초강목》에서는 쇠와 구리를 먹는 짐승(혹은 실존 동물 말레이맥·판다)으로 기록되었으나, 당대 이후 사기를 물리치는 벽사수로 여겨졌고 일본 에도 시대에 ‘악몽을 먹는 짐승’으로 독자 발전했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '일본에서는 나쁜 꿈을 꾸고 깨어나면 “바쿠에게 이 꿈을 바칩니다”라고 세 번 외워 악몽이 현실이 되지 않게 막았으며, 베개에 ‘貘’ 자를 써 넣는 풍습이 널리 퍼졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《포켓몬스터》의 슬리프·몽나, 애니메이션 《파프리카》 등 꿈과 수면을 다루는 현대 작품의 원형 모티프로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Baku (mythology)', url: 'https://en.wikipedia.org/wiki/Baku_(mythology)' },
+        { label: 'Wikimedia Commons — Baku by Katsushika Hokusai', url: 'https://commons.wikimedia.org/wiki/File:Baku_by_Katsushika_Hokusai.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'nekomata',
+    no: 247,
+    nameKo: '네코마타',
+    nameEn: 'NEKOMATA',
+    nameOrig: '猫又 / Nekomata',
+    aliases: ['두꼬리 고양이', '묘우'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '괴수', '변신'],
+    summary: '오래 묵은 고양이가 꼬리가 두 갈래로 갈라지며 두 발로 서서 사람의 말을 하고 시신을 조종한다는 일본의 고양이 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '후지와라노 데이카 《명월기(明月記)》(1233) 및 사와키 스우시 《백괴도권》(1737)',
+      culture: '일본 가마쿠라·에도 시대 고양이 요괴 민속',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nekomata.webp',
+      epigraph: '십 년 넘게 기른 고양이의 꼬리 끝이 갈라지기 시작하면, 밤마다 현관 밖에서 사람 말소리가 들렸다.',
+      paragraphs: [
+        '단독 주택 현관 보안 카메라에 자정 직후 찍힌 11초 클립이다. 중형견 크기의 얼룩 고양이가 뒷발만으로 꼿꼿이 서서 앞발로 현관 손잡이를 돌리고 있었고, 등 뒤로는 정확히 두 갈래로 갈라진 긴 꼬리가 좌우로 흔들렸다.',
+        '집주인이 2층 창문을 열자 고양이의 입이 부자연스럽게 벌어지며 집주인의 목소리를 똑같이 흉내 내어 이름을 불렀고, 그날 밤 집 안에서 기르던 늙은 고양이는 흔적도 없이 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Suushi_Nekomata.jpg (Public domain)
+      image: 'media/blue/nekomata.webp',
+      caption: '사와키 스우시 《백괴도권》(1737)에 묘사된 네코마타(猫また) — 기모노를 입고 샤미센을 타는 두 꼬리 고양이 요괴 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '네코마타(猫又)는 일본 전승에서 산속에 사는 사나운 거대 고양이 요괴, 또는 집에서 오래 기른 고양이가 요력을 얻어 꼬리가 두 갈래로 갈라진 요괴를 가리킨다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1233년 공경 후지와라노 데이카의 일기 《명월기》에 산속의 ‘네코마타’가 사람을 잡아먹었다는 기록이 최초이며, 요시다 겐코의 《쓰레즈레구사》에도 등장한다. 에도 시대 이후 집고양이 변이형과 샤미센을 타는 기모노 도상이 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '인간으로 둔갑하거나 불덩이를 일으키고, 죽은 사람의 시신을 조종해 춤추게 한다는 이야기가 에도 괴담집 곳곳에 실려 있다. 이 때문에 오래 키운 고양이를 경계하는 민속이 생겼다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《이누야샤》, 《요괴워치》, 《여신전생》 시리즈 등 일본 만화·게임에서 가장 친숙한 요괴 캐릭터 중 하나로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nekomata', url: 'https://en.wikipedia.org/wiki/Nekomata' },
+        { label: 'Wikimedia Commons — Suushi Nekomata.jpg', url: 'https://commons.wikimedia.org/wiki/File:Suushi_Nekomata.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tsuchigumo',
+    no: 248,
+    nameKo: '쓰치구모',
+    nameEn: 'TSUCHIGUMO',
+    nameOrig: '土蜘蛛 / Tsuchigumo',
+    aliases: ['땅거미 요괴', '토지주'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '괴수'],
+    summary: '고대 일본의 토착 세력을 가리키던 말에서 유래해, 거대한 거미 괴수로 변해 사람들을 실로 감아 삼킨다는 일본 전승의 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '《고사기》·《일본서기》(토착민 기록) 및 《쓰치구모조시》(14세기 에마키)·구니요시 우키요에',
+      culture: '일본 고대 토착민 전승이 중세 거대 거미 요괴 설화로 발전',
+      spread: '일본 교토·야마토·규슈 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tsuchigumo.webp',
+      epigraph: '폐광 천장에 드리워진 흰 실을 칼로 끊는 순간, 어둠 전체가 여덟 다리로 내려앉았다.',
+      paragraphs: [
+        '폐쇄된 산악 채석장 동굴로 들어간 탐사대원의 헬멧 액션캠이 붕괴 직전 회수됐다. 헤드랜턴 불빛이 천장 암반을 비추자, 바위인 줄 알았던 거대한 줄무늬 덩어리가 굵은 털 덮인 다리 여덟 개를 펼치며 벽면을 타고 내려왔다.',
+        '카메라가 바닥에 떨어진 뒤 렌즈 위로 팔뚝 굵기의 끈적한 흰 실타래가 순식간에 뒤덮였고, 대원 두 명의 구조 신호는 그 자리에서 멎었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa,_Minamoto_Yorimitsu_also_known_as_Raiko.jpg (Public domain)
+      image: 'media/blue/tsuchigumo.webp',
+      caption: '우타가와 구니요시 우키요에 〈미나모토노 요리미쓰(라이코)와 쓰치구모〉 — 거대한 거미 요괴를 베는 고전 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '쓰치구모(土蜘蛛)는 일본 전승에서 산과 동굴에 숨어 살며 거대한 거미의 모습으로 사람을 홀리고 거미줄로 옭아매는 괴수 요괴이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《고사기》·《일본서기》에서 ‘쓰치구모’는 원래 야마토 조정에 복속하지 않던 지방의 토착 동굴 거주 세력을 낮춰 부르던 말이었다. 그러나 헤이안·가마쿠라 시대를 거치며 ‘땅거미’라는 한자 뜻대로 거대한 요괴 거미로 재해석되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《헤이케모노가타리》와 노(能) 연극에서는 무장 미나모토노 요리미쓰가 병상에 누워 있을 때 승려로 변장한 쓰치구모가 습격하자 명검 히자마루로 베어 핏자국을 쫓아가 굴 속의 거대 거미를 퇴치한 이야기가 가장 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '가부키와 우키요에를 거쳐 현대 일본 게임·애니메이션에서 대표적 거대 거미 보스 요괴로 꾸준히 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tsuchigumo', url: 'https://en.wikipedia.org/wiki/Tsuchigumo' },
+        { label: 'Wikimedia Commons — Kuniyoshi Minamoto Yorimitsu and Tsuchigumo', url: 'https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa,_Minamoto_Yorimitsu_also_known_as_Raiko.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'wanyuudo',
+    no: 249,
+    nameKo: '와뉴도',
+    nameEn: 'WANYUUDO',
+    nameOrig: '輪入道 / Wanyūdō',
+    aliases: ['윤입도', '불수레바퀴 요괴'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '요정', '괴담'],
+    summary: '불타는 우차 바퀴 한가운데 거대한 승려의 얼굴이 박힌 채 밤거리를 굴러다니며 바라본 이의 영혼을 빼앗는 일본 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '《쇼코쿠 햐쿠모노가타리》(1677) 및 도리야마 세키엔 《금석화도속백귀》(1779)',
+      culture: '일본 에도 시대 교토 괴담·지옥 화차 전승',
+      spread: '일본 교토 및 전국',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/wanyuudo.webp',
+      epigraph: '밤골목에서 나무 바퀴 구르는 소리가 들리면, 창문을 내다보지 말고 문지방에 부적부터 붙여라.',
+      paragraphs: [
+        '오래된 목조 상가 골목의 심야 방범 CCTV에 불길한 주황빛 잔상이 스쳐 지나갔다. 자동차 한 대 지나갈 폭의 골목 한가운데로 불꽃에 휩싸인 2미터 높이의 나무 수레바퀴가 굴러 내려왔고, 바퀴살 중앙에 일그러진 거대한 민머리 얼굴이 카메라 쪽으로 눈을 부릅뜨고 있었다.',
+        '그 소리에 2층 창을 열었던 주민 한 명이 그날 밤 원인을 알 수 없는 혼수상태에 빠졌고, 아스팔트 위에는 불에 그을린 좁은 바퀴 자국 한 줄만 길게 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg (Public domain)
+      image: 'media/blue/wanyuudo.webp',
+      caption: '도리야마 세키엔 《금석화도속백귀》(1779)에 수록된 와뉴도(輪入道) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '와뉴도(輪入道)는 불길에 휩싸인 거대한 우차 바퀴 한가운데에 험악한 승려의 얼굴이 박힌 일본의 요괴로, 밤마다 거리를 굴러다니며 자신을 본 사람의 혼을 뽑아 간다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1677년 괴담집 《쇼코쿠 햐쿠모노가타리》에 교토 히가시노토인 거리에 나타난 괴이로 처음 기록되었고, 1779년 도리야마 세키엔의 《금석화도속백귀》에서 불타는 수레바퀴와 승려 얼굴 도상이 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '세키엔의 해설에 따르면 “이곳은 승모(勝母)의 마을”이라 적은 종이를 대문에 붙여 두면 접근하지 못한다고 하며, 몰래 훔쳐본 여인에게 “나를 볼 바엔 네 아이를 보라”고 외친 뒤 아이의 다리를 뜯어 갔다는 전승도 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '애니메이션 《지옥소녀》와 게임 《인왕》·《요괴워치》 등에서 불타는 바퀴 요괴로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Wanyūdō', url: 'https://en.wikipedia.org/wiki/Wany%C5%ABd%C5%8D' },
+        { label: 'Wikimedia Commons — SekienWanyudo.jpg', url: 'https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'amabie',
+    no: 250,
+    nameKo: '아마비에',
+    nameEn: 'AMABIE',
+    nameOrig: 'アマビエ / Amabie',
+    aliases: ['아마비코', '예언반어인'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '수생', '요정'],
+    summary: '긴 머리와 새 부리, 비늘 몸통과 세 갈래 지느러미를 지니고 빛나는 바다에서 나타나 역병과 풍년을 예언한 일본의 반어 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '1846년(고카 3년) 히고국 가와라반 목판 인쇄물(교토대학 부속도서관 소장)',
+      culture: '일본 에도 말기 예언수·벽사 가와라반 민속',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/amabie.webp',
+      epigraph: '“역병이 돌거든 내 모습을 그려 사람들에게 보여 주어라.” 그 말이 끝나자 바닷빛이 꺼졌다.',
+      paragraphs: [
+        '격리 병동이 세워진 항구 도시 방파제에서 야간 낚시객이 스마트폰으로 찍은 저화질 스냅샷이다. 녹색 인광이 번진 파도 위로 마름모 눈과 새 부리, 비늘 덮인 몸통에 세 갈래 지느러미 발을 한 인체 크기의 반어 형체가 수직으로 서서 해안을 바라보고 있었다.',
+        '사진을 찍은 낚시객은 원인을 알 수 없는 고열이 하룻밤 만에 가라앉았고, 그 사진을 복사해 돌려 본 부두 작업자들 사이에서는 한 달간 단 한 명의 감염자도 나오지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Higo_Amabie.jpg (Public domain)
+      image: 'media/blue/amabie.webp',
+      caption: '1846년(고카 3년) 히고국 가와라반 목판화 〈아마비에(アマビエ)〉 — 교토대학 부속도서관 소장 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아마비에(アマビエ)는 에도 시대 말기 일본 히고국(현 구마모토현) 앞바다에 나타났다고 전해지는 예언 요괴로, 긴 머리와 새 부리, 비늘 덮인 몸통과 세 개의 지느러미 다리를 지녔다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1846년 4월 발행된 가와라반(에도 시대 목판 신문)에 관리가 밤마다 빛나는 바다를 조사하러 나갔다가 마주친 존재로 처음 기록되었다. 동시기 유행하던 원숭이형 예언 요괴 ‘아마비코(アマビコ)’의 오기에서 비롯되었다는 학설이 유력하다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아마비에는 관리에게 “앞으로 6년간 풍년이 들 것이나 역병이 유행할 것이니, 내 모습을 그려 사람들에게 보여 주라”고 말한 뒤 바다로 사라졌다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '2020년 코로나19 팬데믹 당시 일본 후생노동성 캠페인과 SNS를 통해 역병 퇴치 부적 캐릭터로 세계적인 재조명을 받았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Amabie', url: 'https://en.wikipedia.org/wiki/Amabie' },
+        { label: 'Kyoto University Rare Materials Digital Archive — Higo Amabie', url: 'https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122' }
+      ]
+    }
+  },
+  {
+    id: 'futakuchi-onna',
+    no: 251,
+    nameKo: '후타쿠치온나',
+    nameEn: 'FUTAKUCHI-ONNA',
+    nameOrig: '二口女 / Futakuchi-onna',
+    aliases: ['두입녀', '이구녀'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '괴수', '괴담'],
+    summary: '평소에는 음식을 거의 먹지 않으나 뒤통수 머리카락 속에 숨겨진 두 번째 입으로 머리카락을 촉수처럼 뻗어 음식을 삼키는 일본 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '다케하라 슌센 《에혼 햐쿠모노가타리(絵本百物語)》(1841)',
+      culture: '일본 에도 시대 괴담·인과응보 요괴 문헌',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/futakuchi-onna.webp',
+      epigraph: '한 톨도 먹지 않는 아내가 부엌에 혼자 남을 때마다, 쌀독은 하룻밤에 바닥을 드러냈다.',
+      paragraphs: [
+        '단독 주택 주방 천장에 설치된 가정용 보안 카메라의 심야 녹화본이다. 식탁 앞에 등을 돌리고 앉은 여인의 뒤통수 쪽 머리카락이 뱀처럼 여러 가닥으로 갈라져 스스로 뻗어 나가더니, 찬장 위 주먹밥을 하나씩 집어 뒷머리 한가운데로 밀어 넣었다.',
+        '머리카락이 잠시 갈라진 프레임 속에서, 두개골 뒤편에 굵은 입술과 치열을 드러낸 두 번째 입이 씹는 동작을 멈추고 렌즈 쪽을 향해 쩍 벌어졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg (Public domain)
+      image: 'media/blue/futakuchi-onna.webp',
+      caption: '다케하라 슌센 《에혼 햐쿠모노가타리》(1841)에 수록된 후타쿠치온나(二口女) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '후타쿠치온나(二口女)는 겉보기에는 평범한 여인이지만 뒤통수 머리카락 아래에 또 하나의 거대한 입이 숨겨져 있는 일본의 요괴이다. 머리카락을 팔처럼 움직여 음식을 뒤통수의 입으로 밀어 넣는다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1841년 간행된 《에혼 햐쿠모노가타리》에 처음 도상과 함께 수록되었다. 의붓딸을 굶겨 죽인 계모가 그 업보로 뒤통수에 입이 돋아났다는 인과응보담, 또는 밥을 안 먹는 아내만 찾던 구두쇠 남자의 민담(‘밥 안 먹는 아내’)과 결합해 널리 알려졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '뒤통수의 입은 음식을 주지 않으면 끔찍한 비명을 지르거나 여인을 괴롭히며, 남들 앞에서는 얌전하다가 혼자 있을 때 머리카락을 뻗어 엄청난 양의 음식을 먹어 치운다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《포켓몬스터》의 입치트와 공포 만화·게임에서 뒤통수의 입과 살아 움직이는 머리카락 모티프로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Futakuchi-onna', url: 'https://en.wikipedia.org/wiki/Futakuchi-onna' },
+        { label: 'Wikimedia Commons — Futakuchi-onna.jpg', url: 'https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'hitotsume-kozo',
+    no: 252,
+    nameKo: '히토쓰메코조',
+    nameEn: 'HITOTSUME-KOZO',
+    nameOrig: '一つ目小僧 / Hitotsume-kozō',
+    aliases: ['외눈박이 동자', '일목소승'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '요정', '괴담'],
+    summary: '삭발한 어린 승려의 모습을 하고 이마 한가운데 거대한 외눈 하나만 달린 채 밤길 행인을 놀라게 하는 일본의 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '기타오 마사요시 《바케모노 차쿠토초》(1788) 및 에도 시대 기뵤시·요괴 카루타',
+      culture: '일본 에도 시대 도시 괴담·산신 외눈 민속',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/hitotsume-kozo.webp',
+      epigraph: '빗속에서 우산을 깊게 눌러쓴 어린 중이 고개를 들었을 때, 얼굴 한가운데는 눈 하나뿐이었다.',
+      paragraphs: [
+        '비 오는 밤 사찰 진입로 CCTV에 찍힌 짧은 장면이다. 우산도 없이 젖은 승복을 걸친 열 살 남짓의 민머리 아이가 가로등 아래 서 있다가, 지나가던 행인이 말을 걸자 천천히 고개를 들었다.',
+        '그 순간 화면에 잡힌 얼굴에는 코도 두 눈도 없이 이마 정중앙에 주먹만 한 외눈 하나가 크게 열려 있었고, 행인이 비명을 지르며 뒷걸음질 치자 아이는 초롱불 하나만 바닥에 남긴 채 골목 어둠으로 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Masayoshi_Hitotsume-kozo.jpg (Public domain)
+      image: 'media/blue/hitotsume-kozo.webp',
+      caption: '기타오 마사요시 《바케모노 차쿠토초》(1788)에 그려진 초롱불을 든 히토쓰메코조(一つ目小僧) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '히토쓰메코조(一つ目小僧)는 삭발한 어린 동자승 모습으로 얼굴 한가운데에 커다란 눈 하나만 지닌 일본의 대표적 요괴이다. 주로 사람을 해치기보다 어두운 밤길에 불쑥 나타나 놀라게 한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '에도 시대 기뵤시(그림소설)와 《바케모노 차쿠토초》(1788), 《오바케 카루타》 등을 통해 널리 정립되었다. 민속학자 야나기타 구니오는 고대 일본의 외눈 산신 신앙이 영락해 요괴로 변모한 사례로 해석했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '간토 지방에서는 음력 2월 8일과 12월 8일에 히토쓰메코조가 마을을 돌아다니며 집안의 허물을 적는다고 믿어, 눈이 많은 소쿠리를 대문에 걸어 두어 외눈 요괴를 쫓아내는 풍습이 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《게게게의 키타로》, 《나츠메 우인장》 등 일본 요괴 만화와 게임에서 가장 상징적인 소형 요괴 중 하나로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Hitotsume-kozō', url: 'https://en.wikipedia.org/wiki/Hitotsume-koz%C5%8D' },
+        { label: 'Wikimedia Commons — Masayoshi Hitotsume-kozo.jpg', url: 'https://commons.wikimedia.org/wiki/File:Masayoshi_Hitotsume-kozo.jpg' }
+      ]
+    }
   }
 ];
 

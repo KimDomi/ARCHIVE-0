@@ -8,6 +8,10 @@ export const PLATE_DIMS = {
     372,
     514
   ],
+  "media/blue/amabie.webp": [
+    1200,
+    950
+  ],
   "media/blue/amaterasu.webp": [
     1200,
     606
@@ -59,6 +63,10 @@ export const PLATE_DIMS = {
   "media/blue/baihu.webp": [
     1200,
     895
+  ],
+  "media/blue/baku.webp": [
+    399,
+    593
   ],
   "media/blue/banshee.webp": [
     1200,
@@ -196,6 +204,10 @@ export const PLATE_DIMS = {
     1200,
     738
   ],
+  "media/blue/futakuchi-onna.webp": [
+    217,
+    264
+  ],
   "media/blue/gandaberunda.webp": [
     871,
     1200
@@ -252,6 +264,10 @@ export const PLATE_DIMS = {
     501,
     767
   ],
+  "media/blue/hitotsume-kozo.webp": [
+    300,
+    400
+  ],
   "media/blue/huldra.webp": [
     1200,
     773
@@ -299,6 +315,10 @@ export const PLATE_DIMS = {
   "media/blue/kali.webp": [
     864,
     1200
+  ],
+  "media/blue/kamaitachi.webp": [
+    320,
+    405
   ],
   "media/blue/kappa.webp": [
     500,
@@ -452,6 +472,10 @@ export const PLATE_DIMS = {
     600,
     900
   ],
+  "media/blue/nekomata.webp": [
+    500,
+    594
+  ],
   "media/blue/nidhogg.webp": [
     386,
     1200
@@ -471,6 +495,14 @@ export const PLATE_DIMS = {
   "media/blue/nue.webp": [
     807,
     1200
+  ],
+  "media/blue/nurarihyon.webp": [
+    1198,
+    1200
+  ],
+  "media/blue/nure-onna.webp": [
+    590,
+    584
   ],
   "media/blue/oni.webp": [
     800,
@@ -692,6 +724,10 @@ export const PLATE_DIMS = {
     839,
     1200
   ],
+  "media/blue/tsuchigumo.webp": [
+    1200,
+    862
+  ],
   "media/blue/typhon.webp": [
     1200,
     990
@@ -703,6 +739,14 @@ export const PLATE_DIMS = {
   "media/blue/tzitzimime.webp": [
     339,
     477
+  ],
+  "media/blue/ubume.webp": [
+    523,
+    686
+  ],
+  "media/blue/umibozu.webp": [
+    795,
+    1200
   ],
   "media/blue/vampire.webp": [
     1200,
@@ -719,6 +763,10 @@ export const PLATE_DIMS = {
   "media/blue/walpurgisnacht.webp": [
     913,
     1200
+  ],
+  "media/blue/wanyuudo.webp": [
+    389,
+    506
   ],
   "media/blue/werewolf.webp": [
     941,
@@ -804,6 +852,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/amabie.webp": [
+    960,
+    717
+  ],
   "media/red/amaterasu.webp": [
     960,
     717
@@ -857,6 +909,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/baihu.webp": [
+    960,
+    717
+  ],
+  "media/red/baku.webp": [
     960,
     717
   ],
@@ -1048,6 +1104,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/futakuchi-onna.webp": [
+    960,
+    717
+  ],
   "media/red/gandaberunda.webp": [
     960,
     717
@@ -1108,6 +1168,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/hitotsume-kozo.webp": [
+    960,
+    717
+  ],
   "media/red/huldra.webp": [
     960,
     717
@@ -1161,6 +1225,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/kali.webp": [
+    960,
+    717
+  ],
+  "media/red/kamaitachi.webp": [
     960,
     717
   ],
@@ -1332,6 +1400,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/nekomata.webp": [
+    960,
+    717
+  ],
   "media/red/nidhogg.webp": [
     960,
     717
@@ -1357,6 +1429,14 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/nue.webp": [
+    960,
+    717
+  ],
+  "media/red/nurarihyon.webp": [
+    960,
+    717
+  ],
+  "media/red/nure-onna.webp": [
     960,
     717
   ],
@@ -1600,6 +1680,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/tsuchigumo.webp": [
+    960,
+    717
+  ],
   "media/red/typhon.webp": [
     960,
     717
@@ -1609,6 +1693,14 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/tzitzimime.webp": [
+    960,
+    717
+  ],
+  "media/red/ubume.webp": [
+    960,
+    717
+  ],
+  "media/red/umibozu.webp": [
     960,
     717
   ],
@@ -1625,6 +1717,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/walpurgisnacht.webp": [
+    960,
+    717
+  ],
+  "media/red/wanyuudo.webp": [
     960,
     717
   ],
@@ -1721,6 +1817,14 @@ export const PLATE_DIMS = {
     514
   ],
   "media/thumbs/am-heh-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/amabie-blue.webp": [
+    480,
+    380
+  ],
+  "media/thumbs/amabie-red.webp": [
     480,
     358
   ],
@@ -1829,6 +1933,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/baihu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/baku-blue.webp": [
+    399,
+    593
+  ],
+  "media/thumbs/baku-red.webp": [
     480,
     358
   ],
@@ -2156,6 +2268,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/futakuchi-onna-blue.webp": [
+    217,
+    264
+  ],
+  "media/thumbs/futakuchi-onna-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/gandaberunda-blue.webp": [
     465,
     640
@@ -2272,6 +2392,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/hitotsume-kozo-blue.webp": [
+    300,
+    400
+  ],
+  "media/thumbs/hitotsume-kozo-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/huldra-blue.webp": [
     480,
     309
@@ -2373,6 +2501,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/kali-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kamaitachi-blue.webp": [
+    320,
+    405
+  ],
+  "media/thumbs/kamaitachi-red.webp": [
     480,
     358
   ],
@@ -2696,6 +2832,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/nekomata-blue.webp": [
+    480,
+    570
+  ],
+  "media/thumbs/nekomata-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/nidhogg-blue.webp": [
     206,
     640
@@ -2741,6 +2885,22 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/nue-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/nurarihyon-blue.webp": [
+    480,
+    481
+  ],
+  "media/thumbs/nurarihyon-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/nure-onna-blue.webp": [
+    480,
+    475
+  ],
+  "media/thumbs/nure-onna-red.webp": [
     480,
     358
   ],
@@ -3204,6 +3364,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/tsuchigumo-blue.webp": [
+    480,
+    345
+  ],
+  "media/thumbs/tsuchigumo-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/typhon-blue.webp": [
     480,
     396
@@ -3225,6 +3393,22 @@ export const PLATE_DIMS = {
     477
   ],
   "media/thumbs/tzitzimime-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ubume-blue.webp": [
+    480,
+    630
+  ],
+  "media/thumbs/ubume-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/umibozu-blue.webp": [
+    424,
+    640
+  ],
+  "media/thumbs/umibozu-red.webp": [
     480,
     358
   ],
@@ -3257,6 +3441,14 @@ export const PLATE_DIMS = {
     631
   ],
   "media/thumbs/walpurgisnacht-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/wanyuudo-blue.webp": [
+    389,
+    506
+  ],
+  "media/thumbs/wanyuudo-red.webp": [
     480,
     358
   ],

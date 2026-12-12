@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 169편 · 숨김 보류 59편 포함 총 228편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 181편 · 숨김 보류 59편 포함 총 240편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 169편 · 숨김 보류 59편 포함 총 228편)
+## 5. 현재 수록된 항목 (정식 181편 · 숨김 보류 59편 포함 총 240편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -350,5 +350,17 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `inmyeonjo` | 인면조 | `entity` (개체) | `CASE / INMYEONJO / KOREA` | `한국`, `괴조`, `키메라` | [한국민족문화대백과사전 — 가릉빈가(迦陵頻伽)](https://encykorea.aks.ac.kr/Article/E0000148), [위키백과 — 인면조](https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%A9%B4%EC%A1%B0) |
 | `sansin` | 산신 | `entity` (개체) | `CASE / SANSIN / KOREA` | `한국`, `신격`, `괴수` | [한국민속대백과사전 — 산신(山神)](https://folkency.nfm.go.kr/topic/detail/1394), [Brooklyn Museum — Mountain Spirit (Sanshin)](https://www.brooklynmuseum.org/opencollection/objects/119125) |
 | `cheonma` | 천마 | `entity` (개체) | `CASE / CHEONMA / KOREA` | `한국`, `괴수` | [한국민족문화대백과사전 — 천마도(天馬圖)](https://encykorea.aks.ac.kr/Article/E0055863), [Wikipedia — Cheonmado](https://en.wikipedia.org/wiki/Cheonmado) |
+| `nurarihyon` | 누라리횬 | `entity` (개체) | `CASE / NURARIHYON / JAPAN` | `일본`, `요정`, `괴담` | [Wikipedia — Nurarihyon](https://en.wikipedia.org/wiki/Nurarihyon), [Wikimedia Commons — 10.Nurarihyon.jpg](https://commons.wikimedia.org/wiki/File:10.Nurarihyon.jpg) |
+| `ubume` | 우부메 | `entity` (개체) | `CASE / UBUME / JAPAN` | `일본`, `유령`, `괴담` | [Wikipedia — Ubume](https://en.wikipedia.org/wiki/Ubume), [Wikimedia Commons — SekienUbume.jpg](https://commons.wikimedia.org/wiki/File:SekienUbume.jpg) |
+| `umibozu` | 우미보즈 | `entity` (개체) | `CASE / UMIBOZU / JAPAN` | `일본`, `수생`, `거인` | [Wikipedia — Umibōzu](https://en.wikipedia.org/wiki/Umib%C5%8Dzu), [Wikimedia Commons — Kuwana Umibozu by Kuniyoshi](https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg) |
+| `kamaitachi` | 카마이타치 | `entity` (개체) | `CASE / KAMAITACHI / JAPAN` | `일본`, `괴수`, `괴담` | [Wikipedia — Kamaitachi](https://en.wikipedia.org/wiki/Kamaitachi), [Wikimedia Commons — SekienKamaitachi.jpg](https://commons.wikimedia.org/wiki/File:SekienKamaitachi.jpg) |
+| `nure-onna` | 누레온나 | `entity` (개체) | `CASE / NURE-ONNA / JAPAN` | `일본`, `수생`, `괴수` | [Wikipedia — Nure-onna](https://en.wikipedia.org/wiki/Nure-onna), [Wikimedia Commons — Suushi Nure-onna.jpg](https://commons.wikimedia.org/wiki/File:Suushi_Nure-onna.jpg) |
+| `baku` | 바쿠 | `entity` (개체) | `CASE / BAKU / EAST ASIA` | `일본`, `중국`, `키메라` | [Wikipedia — Baku (mythology)](https://en.wikipedia.org/wiki/Baku_(mythology)), [Wikimedia Commons — Baku by Katsushika Hokusai](https://commons.wikimedia.org/wiki/File:Baku_by_Katsushika_Hokusai.jpg) |
+| `nekomata` | 네코마타 | `entity` (개체) | `CASE / NEKOMATA / JAPAN` | `일본`, `괴수`, `변신` | [Wikipedia — Nekomata](https://en.wikipedia.org/wiki/Nekomata), [Wikimedia Commons — Suushi Nekomata.jpg](https://commons.wikimedia.org/wiki/File:Suushi_Nekomata.jpg) |
+| `tsuchigumo` | 쓰치구모 | `entity` (개체) | `CASE / TSUCHIGUMO / JAPAN` | `일본`, `괴수` | [Wikipedia — Tsuchigumo](https://en.wikipedia.org/wiki/Tsuchigumo), [Wikimedia Commons — Kuniyoshi Minamoto Yorimitsu and Tsuchigumo](https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa,_Minamoto_Yorimitsu_also_known_as_Raiko.jpg) |
+| `wanyuudo` | 와뉴도 | `entity` (개체) | `CASE / WANYUUDO / JAPAN` | `일본`, `요정`, `괴담` | [Wikipedia — Wanyūdō](https://en.wikipedia.org/wiki/Wany%C5%ABd%C5%8D), [Wikimedia Commons — SekienWanyudo.jpg](https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg) |
+| `amabie` | 아마비에 | `entity` (개체) | `CASE / AMABIE / JAPAN` | `일본`, `수생`, `요정` | [Wikipedia — Amabie](https://en.wikipedia.org/wiki/Amabie), [Kyoto University Rare Materials Digital Archive — Higo Amabie](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122) |
+| `futakuchi-onna` | 후타쿠치온나 | `entity` (개체) | `CASE / FUTAKUCHI-ONNA / JAPAN` | `일본`, `괴수`, `괴담` | [Wikipedia — Futakuchi-onna](https://en.wikipedia.org/wiki/Futakuchi-onna), [Wikimedia Commons — Futakuchi-onna.jpg](https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg) |
+| `hitotsume-kozo` | 히토쓰메코조 | `entity` (개체) | `CASE / HITOTSUME-KOZO / JAPAN` | `일본`, `요정`, `괴담` | [Wikipedia — Hitotsume-kozō](https://en.wikipedia.org/wiki/Hitotsume-koz%C5%8D), [Wikimedia Commons — Masayoshi Hitotsume-kozo.jpg](https://commons.wikimedia.org/wiki/File:Masayoshi_Hitotsume-kozo.jpg) |
 
-> **수록 현황**: **정식 공개 169편** (`entity` 165편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 228편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 181편** (`entity` 177편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 240편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
