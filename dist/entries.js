@@ -793,8 +793,8 @@ export const ENTRIES = [
         }
       ],
       refs: [
-        { label: 'RogueGods — 크라켄: 북유럽 전설의 바다 괴물', url: 'https://roguegods.com/ko/creatures/acto4_kraken' },
-        { label: 'Reddit r/norsemythology — 크라켄 문헌 기원(왕의 거울·폰토피단)', url: 'https://www.reddit.com/r/norsemythology/comments/1kz4njp/need_help_with_info_on_the_kraken/?tl=ko' }
+        { label: 'Encyclopædia Britannica — Kraken', url: 'https://www.britannica.com/topic/kraken' },
+        { label: 'Wikipedia — Kraken', url: 'https://en.wikipedia.org/wiki/Kraken' }
       ]
     }
   },
