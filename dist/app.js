@@ -1073,7 +1073,7 @@ function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
 function getCaseCode(entry) {
-  return `${String(entry?.caseType || 'entity').toUpperCase()} · ${getCaseName(entry)}`;
+  return `CASE / ${getCaseName(entry)} / ${entry.regionLabel}`;
 }
 
 function getOrderedReadyEntries(entryId) {
@@ -1096,7 +1096,7 @@ function renderDetailPagerHtml(entryId) {
           ${prevEntry
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(prevEntry) : prevEntry.nameKo)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1120,13 +1120,13 @@ function renderDetailPagerHtml(entryId) {
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(prev) : prev.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prev)}` : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(next) : next.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(next)}` : next.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
@@ -1145,63 +1145,27 @@ function renderDetailView(main) {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      <section class="entry-detail-page red-terminal-page">
-        <article class="red-term-shell">
-          <header class="red-term-top">
-            <p class="red-term-greeting">ARCHIVE 0 // OBSERVATION TERMINAL</p>
-            <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
-          </header>
-
-          <div class="red-term-grid">
-            <div class="red-term-col-left">
-              <div class="red-term-frame">
-                <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
-                  ${redImg ? `
-                    <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-                      <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
-                    </button>
-                  ` : ''}
-                  <div class="red-reticle" aria-hidden="true">
-                    <span class="rt-corner is-tl"></span>
-                    <span class="rt-corner is-tr"></span>
-                    <span class="rt-corner is-bl"></span>
-                    <span class="rt-corner is-br"></span>
-                    <span class="rt-dot is-tl"></span>
-                    <span class="rt-dot is-tc"></span>
-                    <span class="rt-dot is-tr"></span>
-                    <span class="rt-dot is-ml"></span>
-                    <span class="rt-dot is-mr"></span>
-                    <span class="rt-dot is-bl"></span>
-                    <span class="rt-dot is-bc"></span>
-                    <span class="rt-dot is-br"></span>
-                  </div>
-                  <div class="vhs-scanlines" aria-hidden="true"></div>
-                  <div class="red-hero-fade" aria-hidden="true"></div>
-                </div>
-              </div>
+      <section class="entry-detail-page">
+        <article>
+          <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
+            ${redImg ? `
+              <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
+                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+              </button>
+            ` : ''}
+            <div class="red-hero-meta">
+              <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
             </div>
-
-            <div class="red-term-col-right red-body-wrap">
-              <div class="red-epigraph-panel">
-                <span class="red-panel-bracket is-l" aria-hidden="true"></span>
-                <span class="red-panel-bracket is-r" aria-hidden="true"></span>
-                <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
-              </div>
-
-              <div class="red-log-box">
-                <div class="red-log-head">
-                  <span class="red-log-kicker">OBSERVATION LOG</span>
-                </div>
-                <div class="prose-stack">
-                  ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-                </div>
-              </div>
-              <div class="read-sentinel" aria-hidden="true"></div>
+            <div class="vhs-scanlines" aria-hidden="true"></div>
+            <div class="red-hero-fade" aria-hidden="true"></div>
+          </div>
+          <div class="red-body-wrap">
+            <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
+            <div class="prose-stack">
+              ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
             </div>
-
-            <div class="red-term-pager-slot">
-              ${renderDetailPagerHtml(entry.id)}
-            </div>
+            <div class="read-sentinel" aria-hidden="true"></div>
+            ${renderDetailPagerHtml(entry.id)}
           </div>
         </article>
       </section>
