@@ -120,6 +120,10 @@ export const PLATE_DIMS = {
     862,
     1200
   ],
+  "media/blue/black-shuck.webp": [
+    252,
+    477
+  ],
   "media/blue/book-of-thoth.webp": [
     1200,
     863
@@ -152,6 +156,10 @@ export const PLATE_DIMS = {
     1200,
     860
   ],
+  "media/blue/changeling.webp": [
+    1200,
+    1085
+  ],
   "media/blue/charybdis.webp": [
     814,
     1024
@@ -167,6 +175,10 @@ export const PLATE_DIMS = {
   "media/blue/cipactli.webp": [
     301,
     361
+  ],
+  "media/blue/cockatrice.webp": [
+    310,
+    380
   ],
   "media/blue/cyclops.webp": [
     803,
@@ -250,6 +262,10 @@ export const PLATE_DIMS = {
   ],
   "media/blue/gandaberunda.webp": [
     871,
+    1200
+  ],
+  "media/blue/gargoyle.webp": [
+    889,
     1200
   ],
   "media/blue/garmr.webp": [
@@ -428,6 +444,10 @@ export const PLATE_DIMS = {
     818,
     1200
   ],
+  "media/blue/koschei.webp": [
+    1200,
+    805
+  ],
   "media/blue/kraken.webp": [
     744,
     1200
@@ -539,6 +559,10 @@ export const PLATE_DIMS = {
   "media/blue/mehen.webp": [
     355,
     215
+  ],
+  "media/blue/melusine.webp": [
+    598,
+    301
   ],
   "media/blue/mictlan.webp": [
     1200,
@@ -672,6 +696,10 @@ export const PLATE_DIMS = {
     925,
     1200
   ],
+  "media/blue/phoenix.webp": [
+    884,
+    976
+  ],
   "media/blue/pishacha.webp": [
     727,
     1200
@@ -735,6 +763,10 @@ export const PLATE_DIMS = {
   "media/blue/rusalka.webp": [
     1200,
     800
+  ],
+  "media/blue/salamander.webp": [
+    500,
+    330
   ],
   "media/blue/samjogo.webp": [
     500,
@@ -924,6 +956,10 @@ export const PLATE_DIMS = {
     795,
     1200
   ],
+  "media/blue/unicorn.webp": [
+    839,
+    1200
+  ],
   "media/blue/valkyrie.webp": [
     938,
     460
@@ -972,6 +1008,10 @@ export const PLATE_DIMS = {
     1200,
     783
   ],
+  "media/blue/wyvern.webp": [
+    750,
+    477
+  ],
   "media/blue/xiangliu.webp": [
     540,
     346
@@ -991,6 +1031,10 @@ export const PLATE_DIMS = {
   "media/blue/yaksha.webp": [
     660,
     1200
+  ],
+  "media/blue/yale.webp": [
+    1200,
+    795
   ],
   "media/blue/yali.webp": [
     900,
@@ -1164,6 +1208,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/black-shuck.webp": [
+    960,
+    717
+  ],
   "media/red/bloody-mary.webp": [
     960,
     720
@@ -1208,6 +1256,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/changeling.webp": [
+    960,
+    717
+  ],
   "media/red/changgwi.webp": [
     960,
     717
@@ -1233,6 +1285,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/cipactli.webp": [
+    960,
+    717
+  ],
+  "media/red/cockatrice.webp": [
     960,
     717
   ],
@@ -1341,6 +1397,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/gandaberunda.webp": [
+    960,
+    717
+  ],
+  "media/red/gargoyle.webp": [
     960,
     717
   ],
@@ -1532,6 +1592,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/koschei.webp": [
+    960,
+    717
+  ],
   "media/red/kraken.webp": [
     960,
     717
@@ -1649,6 +1713,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/mehen.webp": [
+    960,
+    717
+  ],
+  "media/red/melusine.webp": [
     960,
     717
   ],
@@ -1800,6 +1868,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/phoenix.webp": [
+    960,
+    717
+  ],
   "media/red/pishacha.webp": [
     960,
     717
@@ -1869,6 +1941,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/rusalka.webp": [
+    960,
+    717
+  ],
+  "media/red/salamander.webp": [
     960,
     717
   ],
@@ -2072,6 +2148,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/unicorn.webp": [
+    960,
+    717
+  ],
   "media/red/valkyrie.webp": [
     960,
     717
@@ -2124,6 +2204,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/wyvern.webp": [
+    960,
+    717
+  ],
   "media/red/xiangliu.webp": [
     960,
     717
@@ -2137,6 +2221,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/yaksha.webp": [
+    960,
+    717
+  ],
+  "media/red/yale.webp": [
     960,
     717
   ],
@@ -2436,6 +2524,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/black-shuck-blue.webp": [
+    252,
+    477
+  ],
+  "media/thumbs/black-shuck-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/bloody-mary-red.webp": [
     480,
     360
@@ -2512,6 +2608,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/changeling-blue.webp": [
+    480,
+    434
+  ],
+  "media/thumbs/changeling-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/changgwi-red.webp": [
     480,
     358
@@ -2553,6 +2657,14 @@ export const PLATE_DIMS = {
     361
   ],
   "media/thumbs/cipactli-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/cockatrice-blue.webp": [
+    310,
+    380
+  ],
+  "media/thumbs/cockatrice-red.webp": [
     480,
     358
   ],
@@ -2745,6 +2857,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/gandaberunda-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/gargoyle-blue.webp": [
+    474,
+    640
+  ],
+  "media/thumbs/gargoyle-red.webp": [
     480,
     358
   ],
@@ -3112,6 +3232,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/koschei-blue.webp": [
+    480,
+    322
+  ],
+  "media/thumbs/koschei-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/kraken-blue.webp": [
     397,
     640
@@ -3341,6 +3469,14 @@ export const PLATE_DIMS = {
     215
   ],
   "media/thumbs/mehen-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/melusine-blue.webp": [
+    480,
+    242
+  ],
+  "media/thumbs/melusine-red.webp": [
     480,
     358
   ],
@@ -3624,6 +3760,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/phoenix-blue.webp": [
+    480,
+    530
+  ],
+  "media/thumbs/phoenix-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/pishacha-blue.webp": [
     388,
     640
@@ -3757,6 +3901,14 @@ export const PLATE_DIMS = {
     320
   ],
   "media/thumbs/rusalka-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/salamander-blue.webp": [
+    480,
+    317
+  ],
+  "media/thumbs/salamander-red.webp": [
     480,
     358
   ],
@@ -4148,6 +4300,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/unicorn-blue.webp": [
+    447,
+    640
+  ],
+  "media/thumbs/unicorn-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/valkyrie-blue.webp": [
     480,
     235
@@ -4248,6 +4408,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/wyvern-blue.webp": [
+    480,
+    305
+  ],
+  "media/thumbs/wyvern-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/xiangliu-blue.webp": [
     480,
     308
@@ -4281,6 +4449,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/yaksha-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/yale-blue.webp": [
+    480,
+    318
+  ],
+  "media/thumbs/yale-red.webp": [
     480,
     358
   ],

@@ -145,7 +145,7 @@ assert.ok(filterEntries({ caseType: 'site', hiddenMode: 'only' }).some((e) => e.
 assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'ymir' && e.caseType === 'remnant'));
 assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
 const koSorted = filterEntries({ sort: 'ko' });
-assert.equal(koSorted[0].id, 'garuda', 'First Korean-sorted entry should be 가루다');
+assert.equal(koSorted[0].id, 'gargoyle', 'First Korean-sorted entry should be 가고일');
 assert.equal(koSorted[koSorted.length - 1].id, 'hitotsume-kozo', 'Last Korean-sorted visible entry should be 히토쓰메코조');
 assert.equal(ENTRY_MAP.has('xiezhi'), false, 'xiezhi should be unified into haetae');
 assert.equal(LEGACY_ENTRY_ID_MAP.xiezhi, 'haetae', 'LEGACY_ENTRY_ID_MAP must redirect xiezhi -> haetae');
@@ -180,7 +180,7 @@ const HIDDEN_PHENOMENON_IDS = new Set([
   'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
 ]);
 const HIDDEN_ENTITY_IDS = new Set(['fafnir', 'mandrake']);
-assert.equal(READY_ENTRIES.length, 229, 'Expected 229 visible entries after adding Batch 8 (9 Nordic entity entries)');
+assert.equal(READY_ENTRIES.length, 240, 'Expected 240 visible entries after adding Batch 9 (11 European entity entries)');
 assert.equal(HIDDEN_ENTRIES.length, 59, 'Expected 59 hidden entries (site+artifact+remnant+20 phenomena+2 entities)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {

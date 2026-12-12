@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 229편 · 숨김 보류 59편 포함 총 288편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 240편 · 숨김 보류 59편 포함 총 299편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 229편 · 숨김 보류 59편 포함 총 288편)
+## 5. 현재 수록된 항목 (정식 240편 · 숨김 보류 59편 포함 총 299편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -410,5 +410,16 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `eikthyrnir` | 에이크쉬르니르 | `entity` (개체) | `CASE / EIKTHYRNIR / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Eikþyrnir](https://en.wikipedia.org/wiki/Eik%C3%BEyrnir), [Icelandic MS AM 738 4to / Commons — Eikthyrnir & Heidrun](https://commons.wikimedia.org/wiki/File:AM_738_4to_Eikthyrnir_Heidrun.jpg) |
 | `tanngrisnir-tanngnjostr` | 탕그리스니르와 탕그뇨스트 | `entity` (개체) | `CASE / TANNGRISNIR AND TANNGNJOSTR / NORDIC` | `북유럽`, `괴수`, `신격` | [Wikipedia — Tanngrisnir and Tanngnjóstr](https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str), [Wikimedia Commons — Tanngrisnir and Tanngnjóstr by Frølich](https://commons.wikimedia.org/wiki/File:Tanngrisnir_and_Tanngnj%C3%B3str_by_Fr%C3%B8lich.jpg) |
 | `tomte` | 톰테 | `entity` (개체) | `CASE / TOMTE / NORDIC` | `북유럽`, `요정`, `괴담` | [Wikipedia — Nisse (folklore)](https://en.wikipedia.org/wiki/Nisse_(folklore)), [Wikimedia Commons — Johan Thomas Lundbye Nissen (1842)](https://commons.wikimedia.org/wiki/File:Lundby_nissen_1842.jpg) |
+| `unicorn` | 유니콘 | `entity` (개체) | `CASE / UNICORN / EUROPE` | `유럽`, `괴수`, `요정` | [Wikipedia — Unicorn](https://en.wikipedia.org/wiki/Unicorn), [The Met Cloisters — The Unicorn in Captivity](https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_-_Google_Art_Project.jpg) |
+| `phoenix` | 피닉스 | `entity` (개체) | `CASE / PHOENIX / EUROPE` | `유럽`, `괴조`, `신격` | [Wikipedia — Phoenix (mythology)](https://en.wikipedia.org/wiki/Phoenix_(mythology)), [University of Aberdeen / Commons — Aberdeen Bestiary Phoenix](https://commons.wikimedia.org/wiki/File:Phoenix_detail_from_Aberdeen_Bestiary.jpg) |
+| `cockatrice` | 코카트리스 | `entity` (개체) | `CASE / COCKATRICE / EUROPE` | `유럽`, `드래곤`, `키메라` | [Wikipedia — Cockatrice](https://en.wikipedia.org/wiki/Cockatrice), [Wikimedia Commons — Complete Guide to Heraldry Fig431 (1909)](https://commons.wikimedia.org/wiki/File:Complete_Guide_to_Heraldry_Fig431.png) |
+| `wyvern` | 와이번 | `entity` (개체) | `CASE / WYVERN / EUROPE` | `유럽`, `드래곤`, `괴수` | [Wikipedia — Wyvern](https://en.wikipedia.org/wiki/Wyvern), [National Library of Wales / Commons — Peniarth 28 Wyvern](https://commons.wikimedia.org/wiki/File:F._21r._Wyvern.jpg) |
+| `gargoyle` | 가고일 | `entity` (개체) | `CASE / GARGOYLE / EUROPE` | `유럽`, `괴수`, `악마` | [Wikipedia — Gargoyle](https://en.wikipedia.org/wiki/Gargoyle), [Wikimedia Commons — Notre-Dame Gargoyles](https://commons.wikimedia.org/wiki/File:Notre-Dame_Rzygacze.JPG) |
+| `changeling` | 체인질링 | `entity` (개체) | `CASE / CHANGELING / EUROPE` | `유럽`, `요정`, `괴담` | [Wikipedia — Changeling](https://en.wikipedia.org/wiki/Changeling), [Wikimedia Commons — Henry Fuseli Der Wechselbalg (1780)](https://commons.wikimedia.org/wiki/File:F%C3%BCssli_-_Der_Wechselbalg_-_1780.jpeg) |
+| `black-shuck` | 블랙 셔크 | `entity` (개체) | `CASE / BLACK SHUCK / EUROPE` | `유럽`, `유령`, `괴담` | [Wikipedia — Black Shuck](https://en.wikipedia.org/wiki/Black_Shuck), [Wikimedia Commons — A Straunge and Terrible Wunder (1577)](https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg) |
+| `koschei` | 코셰이 | `entity` (개체) | `CASE / KOSCHEI / EUROPE` | `유럽`, `언데드`, `악마` | [Wikipedia — Koschei](https://en.wikipedia.org/wiki/Koschei), [Wikimedia Commons — Viktor Vasnetsov Kashchey the Immortal](https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_Kashchey_the_Immortal.jpg) |
+| `melusine` | 멜뤼진 | `entity` (개체) | `CASE / MELUSINE / EUROPE` | `유럽`, `요정`, `변신` | [Wikipedia — Melusine](https://en.wikipedia.org/wiki/Melusine), [Wikimedia Commons — Melusine discovered (15th c. manuscript)](https://commons.wikimedia.org/wiki/File:Melusinediscovered.jpg) |
+| `salamander` | 살라만더 | `entity` (개체) | `CASE / SALAMANDER / EUROPE` | `유럽`, `괴수`, `요정` | [Wikipedia — Salamanders in folklore](https://en.wikipedia.org/wiki/Salamanders_in_folklore), [Wikimedia Commons — A salamander unharmed in the fire](https://commons.wikimedia.org/wiki/File:A_salamander_unharmed_in_the_fire.jpg) |
+| `yale` | 예일 | `entity` (개체) | `CASE / YALE / EUROPE` | `유럽`, `괴수`, `키메라` | [Wikipedia — Yale (mythical creature)](https://en.wikipedia.org/wiki/Yale_(mythical_creature)), [Wikimedia Commons — St John's College Gate Yales (1511)](https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg) |
 
-> **수록 현황**: **정식 공개 229편** (`entity` 225편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 288편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 240편** (`entity` 236편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 299편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

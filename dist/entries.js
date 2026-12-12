@@ -20033,6 +20033,732 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Johan Thomas Lundbye Nissen (1842)', url: 'https://commons.wikimedia.org/wiki/File:Lundby_nissen_1842.jpg' }
       ]
     }
+  },
+  {
+    id: 'unicorn',
+    no: 301,
+    nameKo: '유니콘',
+    nameEn: 'UNICORN',
+    nameOrig: 'Unicornus / Monokeros',
+    aliases: ['일각수', '모노케로스'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '요정'],
+    summary: '이마 한가운데 나선형 외뿔 하나를 지니고 사냥꾼에게는 결코 잡히지 않으나, 독을 정화하는 뿔의 힘으로 숭배된 유럽 전승의 영수.',
+    culture: ['유럽 중세 민속', '고대 그리스·로마 박물지'],
+    origin: {
+      firstRecorded: '크테시아스 《인디카》(기원전 4세기)·플리니우스 《박물지》 및 15세기 말 《유니콘 태피스트리》(MET 클로이스터스)',
+      culture: '고대 지중해·중세 유럽 동물지(Bestiary) 및 궁정 기사도 문학',
+      spread: '유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/unicorn.webp',
+      epigraph: '오염된 웅덩이에 길고 하얀 나선 뿔 끝이 닿자, 탁하던 독수가 그 자리에서 수정처럼 맑아졌다.',
+      paragraphs: [
+        '중금속 유출로 폐쇄된 산악 저수지의 무인 수질 감시 카메라 기록이다. 새벽 안개 속에서 염소 수염과 갈라진 발굽을 지닌 눈부신 흰 짐승 한 마리가 물가로 다가와, 이마 정중앙에 솟은 긴 나선형 뿔 끝을 검붉은 수면에 담갔다.',
+        '짐승이 숲으로 사라진 직후 자동 수질 센서의 독성 수치는 일제히 0으로 떨어졌으며, 현장에 출동한 조사반은 물가 진흙에서 사슴보다 큰 갈라진 발굽 자국만 확인했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_-_Google_Art_Project.jpg (Public domain)
+      image: 'media/blue/unicorn.webp',
+      caption: '1495~1505년경 네덜란드 직조 《유니콘 태피스트리: 사로잡힌 유니콘》(메트로폴리탄 미술관 클로이스터스 소장, Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '유니콘(Unicorn, 라틴어 우니코르누스·‘하나의 뿔’)은 이마 한가운데에 길고 뾰족한 나선형 외뿔을 지닌 순백의 말(고전 도상에서는 염소 수염과 사자 꼬리, 갈라진 발굽을 겸비)로 묘사되는 유럽의 대표적 전설 짐승이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '기원전 4세기 그리스 역사가 크테시아스가 인도의 외뿔 야생 당나귀를 기록한 데서 시작해, 로마의 플리니우스와 초기 기독교 동물지 《피지올로구스》를 거치며 중세 유럽의 순결과 치유의 상징으로 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사납고 발이 빨라 어떤 사냥꾼도 생포할 수 없으나 순결한 처녀의 무릎 앞에서는 온순하게 잠든다고 전해졌다. 그 뿔(알리콘)은 모든 독을 해독하는 신비한 효능이 있다고 믿어져 중세 왕실에서 일각고래(나왈)의 엄니가 천문학적 값에 거래되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '스코틀랜드 왕실 문장의 지지수(Supporter)이며, 현대 판타지 문학·애니메이션·게임에서 순수와 마법의 대표적 환수로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Unicorn', url: 'https://en.wikipedia.org/wiki/Unicorn' },
+        { label: 'The Met Cloisters — The Unicorn in Captivity', url: 'https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_-_Google_Art_Project.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'phoenix',
+    no: 302,
+    nameKo: '피닉스',
+    nameEn: 'PHOENIX',
+    nameOrig: 'Φοῖνιξ / Phoenix',
+    aliases: ['불사조', '포이닉스'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴조', '신격'],
+    summary: '수백 년의 수명을 마칠 때 향나무 둥지 위에서 스스로 불타 재가 된 뒤, 그 재 속에서 다시 태어나는 불멸과 부활의 신화적 영조.',
+    culture: ['고대 그리스·로마 신화', '유럽 중세 동물지'],
+    origin: {
+      firstRecorded: '헤로도토스 《역사》(기원전 5세기)·오비디우스 《변신 이야기》 및 12세기 《애버딘 동물지》',
+      culture: '고대 이집트(베누)·그리스·로마 및 중세 유럽 부활 상징 전승',
+      spread: '지중해·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/phoenix.webp',
+      epigraph: '향나무 가지가 스스로 타오르며 잿더미가 식어 갈 무렵, 따뜻한 재 한가운데서 붉은 깃털의 숨소리가 다시 시작됐다.',
+      paragraphs: [
+        '산불 진화 완료 구역의 잔불 감시 열화상 드론이 새벽녘 포착한 이상 발열 기록이다. 주변이 모두 식어 버린 탄화림 한가운데 둥근 나뭇가지 더미에서 갑자기 섭씨 900도가 넘는 황금빛 불기둥이 솟아올랐다.',
+        '불길이 꺼진 자리에는 그을음 대신 계피와 몰약 같은 짙은 향기가 퍼져 있었고, 아직 따뜻한 흰 재 속에서 독수리 크기의 진홍빛 어린 새가 날개를 털며 하늘로 날아올랐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Phoenix_detail_from_Aberdeen_Bestiary.jpg (Public domain)
+      image: 'media/blue/phoenix.webp',
+      caption: '12세기 중세 채색 필사본 《애버딘 동물지(Aberdeen Bestiary)》 삽화 — 타오르는 불꽃 둥지 속에서 부활하는 피닉스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '피닉스(Phoenix, 불사조)는 수백 년(보통 500년 또는 1,461년)을 산 뒤 스스로 불길에 몸을 태우고 재 속에서 다시 태어나는 서양 신화의 불멸의 새이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트의 태양 새 ‘베누(Bennu)’에서 영감을 받아 헤로도토스의 《역사》에 처음 상세히 소개되었으며, 로마 시인 오비디우스와 타키투스, 중세 기독교 《동물지(Bestiary)》를 거치며 불꽃 속 재생 모티프가 확립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '죽음이 가까워지면 계피와 몰약 등 향기로운 나뭇가지로 둥지를 짓고 태양빛에 불을 붙여 스스로 재가 되며, 그 재에서 어린 피닉스가 부활해 이전의 재를 헬리오폴리스 태양 신전에 바친다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《해리 포터》의 퍽스, 《파이널 판타지》의 부활 소환수 등 전 세계 문학·영화·게임에서 재생과 불멸의 보편적 상징으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Phoenix (mythology)', url: 'https://en.wikipedia.org/wiki/Phoenix_(mythology)' },
+        { label: 'University of Aberdeen / Commons — Aberdeen Bestiary Phoenix', url: 'https://commons.wikimedia.org/wiki/File:Phoenix_detail_from_Aberdeen_Bestiary.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'cockatrice',
+    no: 303,
+    nameKo: '코카트리스',
+    nameEn: 'COCKATRICE',
+    nameOrig: 'Cockatrice / Basilicok',
+    aliases: ['바실리콕', '수탉룡'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '드래곤', '키메라'],
+    summary: '수탉이 낳은 알을 두꺼비나 뱀이 품어 태어나며, 수탉의 머리와 두 다리에 용의 날개와 독사 꼬리를 지닌 채 시선과 독기로 생명을 죽이는 중세 유럽의 괴수.',
+    culture: ['유럽 중세 민속', '유럽 문장학'],
+    origin: {
+      firstRecorded: '알렉산더 네캄 《사물의 본성에 관하여》(12세기 말)·14세기 중세 영문 성서 및 아서 폭스-데이비스 《문장학 완전 지침》(1909)',
+      culture: '중세 영국·유럽 동물지 및 문장학 괴수 전승',
+      spread: '영국·프랑스·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/cockatrice.webp',
+      epigraph: '늙은 수탉의 알을 두꺼비가 품어 깨어난 날, 그 시선이 스친 자리의 풀과 짐승은 모두 돌처럼 굳어 버렸다.',
+      paragraphs: [
+        '오래된 석조 농가 지하실 벽면을 보수하던 작업자가 발견한 미확인 박제형 사체 보고서다. 어두운 습지 창고 안쪽에서 붉은 벼슬과 부리를 가진 수탉의 상반신에 박쥐 같은 가죽 날개와 화살촉 모양의 비늘 꼬리가 달린 괴생물이 카메라 플래시에 잡혔다.',
+        '그 직후 현장 조명을 비추던 작업자 두 명이 맹렬한 안구 통증과 호흡 곤란으로 쓰러졌고, 창고 안으로 들어간 족제비 한 마리만 그 괴생물의 목을 물어뜯고 살아 나왔다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Complete_Guide_to_Heraldry_Fig431.png (Public domain)
+      image: 'media/blue/cockatrice.webp',
+      caption: '아서 찰스 폭스-데이비스 《문장학 완전 지침》(1909) 도판 — 수탉의 머리와 두 다리, 용의 날개와 가시 꼬리를 지닌 코카트리스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '코카트리스(Cockatrice)는 중세 유럽 전승과 문장학에 등장하는 두 발 달린 날개 괴수로, 수탉의 머리·벼슬·다리에 용의 날개와 뱀의 꼬리를 지녔다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스의 바실리스크 전승과 중세 라틴어 ‘칼카트릭스(악어·이쿠네우몬)’가 12~14세기 영국·프랑스에서 수탉(Cock)과 결합하며 독자적인 합성 괴수로 분화했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '수탉이 낳은 기형 알을 뱀이나 두꺼비가 품어 부화한다고 전해졌다. 눈빛만 마주쳐도 상대를 죽이거나 돌로 만들며, 거울에 자기 모습을 비추거나 수탉의 울음소리를 들으면 죽고, 천적은 족제비라고 여겨졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《던전 앤 드래곤》, 《파이널 판타지》, 《더 위쳐》 등 현대 판타지 RPG에서 석화 능력을 지닌 대표적 닭머리 비룡 몬스터로 정착했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Cockatrice', url: 'https://en.wikipedia.org/wiki/Cockatrice' },
+        { label: 'Wikimedia Commons — Complete Guide to Heraldry Fig431 (1909)', url: 'https://commons.wikimedia.org/wiki/File:Complete_Guide_to_Heraldry_Fig431.png' }
+      ]
+    }
+  },
+  {
+    id: 'wyvern',
+    no: 304,
+    nameKo: '와이번',
+    nameEn: 'WYVERN',
+    nameOrig: 'Wyvern / Wivre',
+    aliases: ['비룡', '두 발 용'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '드래곤', '괴수'],
+    summary: '네 발 달린 전통 드래곤과 달리 두 개의 뒷다리와 거대한 박쥐 날개, 화살촉 모양 독침 꼬리를 지닌 중세 유럽 문장학과 민속의 비룡.',
+    culture: ['유럽 중세 문장학', '웨일스·영국 민속'],
+    origin: {
+      firstRecorded: '13세기 중세 웨일스 필사본(페니아스 28, f.21r) 및 16~17세기 영국 문장학 문헌',
+      culture: '중세 영국·웨일스·프랑스 문장학 및 전설 비룡 전승',
+      spread: '영국·프랑스·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/wyvern.webp',
+      epigraph: '앞다리 대신 거대한 가죽 날개로 절벽을 박차고 오른 괴수는, 가시 달린 꼬리를 휘두르며 먹이 위로 수직 강하했다.',
+      paragraphs: [
+        '고산 협곡 풍력 발전소 상공 감시 레이더와 광학 카메라에 포착된 대형 미확인 비행체다. 날개폭 9미터가 넘는 짙은 회갈색 파충류가 앞다리 없이 두 개의 날개 관절과 맹금류 같은 두 뒷다리만으로 암봉 끝에 내려앉았다.',
+        '그 꼬리 끝에는 쇠화살촉처럼 뾰족한 가시가 달려 있었으며, 바람을 타고 다시 협곡 아래로 활강하자 인근 목장의 양 떼가 일제히 울타리를 부수고 흩어졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:F._21r._Wyvern.jpg (CC0)
+      image: 'media/blue/wyvern.webp',
+      caption: '13세기 웨일스 법률 필사본(Peniarth MS 28, f.21r, 웨일스 국립도서관 소장) — 두 다리와 날개, 꼬리를 지닌 초기 와이번 삽화 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '와이번(Wyvern)은 유럽 중세 문장학과 전승에 등장하는 용의 일종으로, 네 발을 가진 드래곤과 구별되어 두 개의 뒷다리와 한 쌍의 거대한 날개, 굽은 뱀 꼬리를 지닌 것이 특징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 라틴어 ‘비페라(vipera, 독사)’에서 고대 프랑스어 ‘위브르(wivre)’를 거쳐 중세 영어 ‘와이버(wyver)’로 변했다. 16세기 영국 문장학에서 네 발의 드래곤과 두 발의 와이번이 엄격히 구분되기 시작했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '웨섹스 왕국과 웨일스의 군기·문장으로 널리 쓰였으며, 용맹과 인내, 때로는 역병과 악의를 상징했다. 꼬리 끝이 화살촉이나 가시 모양으로 묘사되는 경우가 많다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《왕좌의 게임》, 《몬스터 헌터》, 《던전 앤 드래곤》 등에서 두 발과 날개를 지닌 현실적 비룡 체형의 표준으로 널리 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Wyvern', url: 'https://en.wikipedia.org/wiki/Wyvern' },
+        { label: 'National Library of Wales / Commons — Peniarth 28 Wyvern', url: 'https://commons.wikimedia.org/wiki/File:F._21r._Wyvern.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'gargoyle',
+    no: 305,
+    nameKo: '가고일',
+    nameEn: 'GARGOYLE',
+    nameOrig: 'Gargouille / Gargoyle',
+    aliases: ['석수 가고일', '빗물받이 괴수'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '악마'],
+    summary: '고딕 성당 처마 끝에서 빗물을 뱉어 내는 기괴한 석조 괴수에서 유래해, 밤이면 돌껍질을 깨고 날아올라 성소를 수호한다는 유럽 전승의 석상 괴물.',
+    culture: ['유럽 중세 건축·민속', '프랑스 루앙 전승'],
+    origin: {
+      firstRecorded: '프랑스 루앙 성 로마누스 ‘라 가르구유(La Gargouille)’ 전설(7세기 전승) 및 파리 노트르담 대성당 석조 조각(13세기)',
+      culture: '중세 유럽 고딕 성당 벽사(辟邪) 건축 조각 및 용 퇴치 전설',
+      spread: '프랑스·영국·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/gargoyle.webp',
+      epigraph: '폭우가 쏟아지는 밤 성당 첨탑 위를 올려다보았을 때, 빗물을 뱉던 석상 하나가 있어야 할 받침대가 비어 있었다.',
+      paragraphs: [
+        '고딕 대성당 외벽 보수 공사를 위해 설치된 야간 타임랩스 카메라 기록이다. 번개가 친 찰나 처마 끝에 웅크리고 있던 날개 달린 석회암 괴수 조각이 미세하게 고개를 돌리더니, 다음 프레임에서는 받침대 위에서 완전히 사라졌다.',
+        '동이 트기 10분 전 그 석상은 정확히 제자리에 다시 웅크린 채 찍혀 있었으나, 성당 지붕 배수로 옆에서는 도둑이 떨어뜨리고 도망친 쇠지렛대와 젖은 석회 가루가 발견됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Notre-Dame_Rzygacze.JPG (CC BY-SA 4.0)
+      image: 'media/blue/gargoyle.webp',
+      caption: '프랑스 파리 노트르담 대성당 외벽에 설치된 중세 고딕 석조 가고일(빗물받이 괴수 조각, CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '가고일(Gargoyle)은 중세 유럽 고딕 성당의 처마 끝에 돌출되어 입을 통해 지붕의 빗물을 멀리 뿜어내는 괴수 모양 석조 배수구이며, 민속과 판타지에서는 살아 움직이는 돌 괴수로 전해진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '프랑스어 ‘가르구유(gargouille, 목구멍·물 흐르는 소리)’에서 유래했다. 7세기 루앙의 주교 성 로마누스가 센강을 괴롭히던 물용 ‘라 가르구유’를 십자가로 제압해 화형에 처했을 때 타지 않은 머리와 목을 성당 벽에 걸어 악령을 쫓았다는 전설과 연결된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '성당 벽면의 기괴한 괴수 조각은 빗물로부터 석조 외벽을 보호하는 실용적 기능과 함께, 흉측한 형상으로 악마와 잡귀가 성소 안으로 들어오지 못하게 막는 벽사 수호자의 의미를 지녔다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '애니메이션 《가고일즈》와 《던전 앤 드래곤》·《다크 소울》 등에서 낮에는 석상으로 굳어 있다가 밤에 깨어나 성을 지키는 수호 괴수로 널리 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Gargoyle', url: 'https://en.wikipedia.org/wiki/Gargoyle' },
+        { label: 'Wikimedia Commons — Notre-Dame Gargoyles', url: 'https://commons.wikimedia.org/wiki/File:Notre-Dame_Rzygacze.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'changeling',
+    no: 306,
+    nameKo: '체인질링',
+    nameEn: 'CHANGELING',
+    nameOrig: 'Changeling / Wechselbalg',
+    aliases: ['바꿔치기 아이', '벡셀발크'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '괴담'],
+    summary: '요정이나 트롤이 인간의 갓난아기를 몰래 데려가고 그 요람에 대신 남겨 두고 간 늙고 기이한 요정 아이.',
+    culture: ['유럽 민속', '켈트·게르만 민속'],
+    origin: {
+      firstRecorded: '중세 유럽 민속·마르틴 루터 《탁상담화》(16세기) 및 헨리 푸젤리 유화 〈바꿔치기 아이〉(1780)',
+      culture: '유럽 전역(아일랜드·스코틀랜드·독일·스칸디나비아) 요정 민속',
+      spread: '서유럽·북유럽·아일랜드 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/changeling.webp',
+      epigraph: '요람 속 아기가 아무도 보지 않을 때 늙은이처럼 웃으며 달걀 껍데기 주전자를 바라보았다면, 네 아이는 이미 숲에 있다.',
+      paragraphs: [
+        '시골 농가 아기 방의 야간 음성 녹음 파일과 소아과 진료 의뢰서다. 생후 4개월 된 아이가 어느 날 밤 창문이 열린 뒤부터 하루 종일 울며 끝없이 음식을 요구하더니, 아무도 없는 방에서 쉰 목소리로 낡은 민요를 흥얼거리는 소리가 녹음됐다.',
+        '어머니가 옛 민담대로 부엌에서 달걀 껍데기에 물을 끓이는 시늉을 하자, 요람 속 아기가 갑자기 또렷한 노인의 목소리로 “내가 삼백 년을 살았어도 달걀 껍데기에 술 끓이는 꼴은 처음 본다”고 말한 뒤 창밖 안개 속으로 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:F%C3%BCssli_-_Der_Wechselbalg_-_1780.jpeg (Public domain)
+      image: 'media/blue/changeling.webp',
+      caption: '헨리 푸젤리(Henry Fuseli)의 1780년 회화 〈체인질링(Der Wechselbalg)〉 — 요람 속 바꿔치기된 기괴한 아이와 어둠 속 요정들 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '체인질링(Changeling, 독일어 벡셀발크·Wechselbalg)은 유럽 민속에서 요정, 엘프, 트롤 등이 인간의 건강한 갓난아기를 납치하고 그 대신 요람에 남겨 둔 요정의 자식이나 늙은 요정·나무토막 인형을 가리킨다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아일랜드·스코틀랜드·영국·독일·스칸디나비아 전역에 광범위하게 전해지며, 중세와 근대 초기에 원인을 알 수 없던 영아의 발육 부진이나 기이한 행동 변화를 요정의 바꿔치기로 설명하던 민속에서 비롯되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '바꿔치기된 아이는 겉모습은 아기지만 끝없이 먹어도 살이 찌지 않고, 아무도 없을 때 어른처럼 말하거나 악기를 연주한다. 달걀 껍데기로 맥주를 끓이는 등 황당한 행동을 보여 주어 정체를 스스로 말하게 하면 진짜 아이를 되찾을 수 있다는 민담이 널리 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '현대 판타지와 호러 문학·영화에서 타자의 대체와 정체성 불안을 상징하는 대표적 요정 괴담 모티프로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Changeling', url: 'https://en.wikipedia.org/wiki/Changeling' },
+        { label: 'Wikimedia Commons — Henry Fuseli Der Wechselbalg (1780)', url: 'https://commons.wikimedia.org/wiki/File:F%C3%BCssli_-_Der_Wechselbalg_-_1780.jpeg' }
+      ]
+    }
+  },
+  {
+    id: 'black-shuck',
+    no: 307,
+    nameKo: '블랙 셔크',
+    nameEn: 'BLACK SHUCK',
+    nameOrig: 'Black Shuck',
+    aliases: ['검은 개 유령', '벙게이 흑견'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '유령', '괴담'],
+    summary: '송아지만 한 칠흑 같은 몸집에 불타는 붉은 눈을 번뜩이며 폭풍우 치는 밤 영국 동부 해안과 교회에 나타나 죽음을 예고하는 유령 흑견.',
+    culture: ['영국 민속'],
+    origin: {
+      firstRecorded: '에이브러햄 플레밍 1577년 팸플릿 《A Straunge and Terrible Wunder》(서퍽 벙게이 교회 사건)',
+      culture: '영국 이스트앵글리아(노퍽·서퍽·에식스) 유령 흑견 민속',
+      spread: '영국 동부 해안 및 잉글랜드 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/black-shuck.webp',
+      epigraph: '폭풍우 치는 밤 해안 길에서 접시만 한 붉은 눈을 한 검은 개와 마주쳤다면, 올해를 넘기지 못한다.',
+      paragraphs: [
+        '영국 동부 해안의 오래된 석조 교구 교회에서 뇌우 직후 기록된 피해 조사서다. 자정 무렵 벼락과 함께 잠긴 오크나무 정문이 폭발하듯 열렸고, CCTV에는 송아지 크기의 칠흑 같은 검은 개가 붉은 두 눈을 번뜩이며 예배당 통로를 가로질러 질주하는 잔상이 찍혔다.',
+        '그 짐승이 스쳐 간 교회 참나무 문짝에는 시커멓게 불에 그을린 거대한 네 발톱 자국이 깊게 파여 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg (Public domain)
+      image: 'media/blue/black-shuck.webp',
+      caption: '1577년 에이브러햄 플레밍의 팸플릿 《A Straunge and Terrible Wunder》 목판화 — 1577년 8월 4일 벙게이 교회에 출현한 블랙 셔크 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '블랙 셔크(Black Shuck)는 잉글랜드 동부 이스트앵글리아(노퍽·서퍽·에식스·케임브리지셔) 해안과 습지, 교회 묘지에 출몰한다고 전해지는 거대한 유령 검은 개이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름 ‘셔크(Shuck)’는 고대 영어 ‘scucca(악령)’ 또는 지역 방언 ‘털이 덥수룩한(shucky)’에서 유래했다. 1577년 8월 4일 서퍽 벙게이(Bungay)와 블리스버그 교회에 폭풍우 속 검은 개가 난입해 신도들을 죽이고 문에 불탄 발톱 자국을 남겼다는 에이브러햄 플레밍의 당대 팸플릿 기록이 가장 유명하다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '송아지나 말만큼 거대한 덩치에 접시처럼 크고 붉거나 초록빛으로 불타는 눈을 지녔으며, 발소리 없이 안개 속을 달린다. 이를 목격한 사람은 1년 안에 죽음을 맞는다는 불길한 전조로 여겨진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아서 코난 도일의 소설 《바스커빌 가문의 개》와 현대 영국 고딕 호러, 게임의 헬하운드·유령 흑견 원형에 직접적인 영감을 주었다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Black Shuck', url: 'https://en.wikipedia.org/wiki/Black_Shuck' },
+        { label: 'Wikimedia Commons — A Straunge and Terrible Wunder (1577)', url: 'https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'koschei',
+    no: 308,
+    nameKo: '코셰이',
+    nameEn: 'KOSCHEI',
+    nameOrig: 'Кощей Бессмертный / Koschei',
+    aliases: ['불사신 코셰이', '카셰이'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '언데드', '악마'],
+    summary: '자신의 죽음(영혼)을 바늘 끝에 숨겨 달걀·오리·토끼·철궤·참나무 속에 겹겹이 봉인해 두고 결코 죽지 않는 슬라브 민담의 불사 마법사.',
+    culture: ['슬라브 민속', '러시아 민담'],
+    origin: {
+      firstRecorded: '알렉산드르 아파나시예프 《러시아 민담집》(19세기) 및 빅토르 바스네초프 유화(1917~1926)',
+      culture: '동슬라브(러시아·우크라이나·벨라루스) 민담 불사 악역 전승',
+      spread: '러시아 및 동유럽 슬라브권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/koschei.webp',
+      epigraph: '그의 심장을 칼로 찔러도 피는 흐르지 않는다. 그의 죽음은 바다 건너 외딴섬, 오리 속 달걀 안의 바늘 끝에 숨겨져 있다.',
+      paragraphs: [
+        '동유럽 고성 지하 금고에서 발견된 기이한 유물 봉인 기록이다. 잠긴 쇠상자 안에서 박제된 토끼와 오리 모형, 그리고 그 안쪽 납작한 돌달걀이 차례로 나왔고, 달걀을 깨뜨린 순간 녹슨 쇠바늘 하나가 바닥에 떨어졌다.',
+        '연구원이 그 바늘 끝을 펜치로 꺾어 버린 바로 그 시각, 성 북쪽 탑 감시 카메라에 포착되어 있던 마른 해골 같은 왕관 쓴 노인의 형상이 한 줌의 회색 재로 무너져 내렸다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_Kashchey_the_Immortal.jpg (Public domain)
+      image: 'media/blue/koschei.webp',
+      caption: '빅토르 바스네초프(Viktor Vasnetsov)의 유화 〈불사신 코셰이〉(1917~1926) — 보물과 검에 둘러싸인 앙상한 불사 마법사 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '코셰이(Koschei the Deathless, 러시아어 코셰이 베스메르트니)는 슬라브 민담에서 앙상하게 마른 노인 마법사의 모습으로 공주를 납치하고 영웅을 시험하는 불사의 악역이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 슬라브어로 ‘뼈(kost)’에서 유래해 ‘뼈만 남은 자’로 해석되거나, 고대 튀르크어 ‘포로·노예(košči)’에서 비롯되었다는 설이 있다. 19세기 아파나시예프의 《러시아 민담집》에 여러 판본이 채록되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '육신 안에 영혼(죽음)이 없어 어떤 칼과 화살로도 죽일 수 없다. 그의 죽음은 먼 바다 부얀섬의 참나무 아래 묻힌 궤짝 속 토끼 안의 오리, 그 오리 속 달걀 안에 든 바늘 끝에 숨겨져 있어, 오직 그 바늘을 부러뜨려야만 쓰러뜨릴 수 있다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영혼을 외부 물건(성물함)에 숨겨 불사가 되는 설정은 현대 판타지의 ‘리치(Lich)’와 《해리 포터》의 호크룩스 모티프의 고전적 원형으로 꼽힌다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Koschei', url: 'https://en.wikipedia.org/wiki/Koschei' },
+        { label: 'Wikimedia Commons — Viktor Vasnetsov Kashchey the Immortal', url: 'https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_Kashchey_the_Immortal.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'melusine',
+    no: 309,
+    nameKo: '멜뤼진',
+    nameEn: 'MELUSINE',
+    nameOrig: 'Mélusine / Melusina',
+    aliases: ['멜루지나', '쌍꼬리 물요정'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '변신'],
+    summary: '매주 토요일마다 허리 아래가 거대한 뱀이나 쌍꼬리 인어로 변하는 비밀을 지닌 채 성채와 가문을 번영시켰던 중세 유럽의 물요정.',
+    culture: ['프랑스 민속', '유럽 중세 기사문학'],
+    origin: {
+      firstRecorded: '장 다라스 《멜뤼진 이야기》(1393) 및 15세기 프랑스 채색 필사본(BNF)',
+      culture: '중세 프랑스(뤼지냥 가문)·룩셈부르크·독일 물요정 전승',
+      spread: '프랑스·룩셈부르크·독일·서유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/melusine.webp',
+      epigraph: '토요일 밤 욕실 문틈을 들여다보지 않겠다고 맹세했다면, 끝까지 그 문을 열지 말았어야 했다.',
+      paragraphs: [
+        '프랑스 고성 개보수 공사 중 잠긴 석조 욕실 문틈에서 일어난 기이한 목격담이다. 토요일 자정마다 물 첨벙거리는 소리가 들려 관리인이 열쇠구멍에 내시경 카메라를 밀어 넣자, 낡은 나무 욕조 안에 여인의 상반신이 앉아 있었다.',
+        '그러나 수면 아래로 비친 하반신은 인간의 두 다리가 아니라 초록빛 비늘이 번뜩이는 거대한 뱀 꼬리와 등 뒤의 뾰족한 날개였고, 눈이 마주친 순간 여인은 날카로운 비명과 함께 창밖 밤하늘로 날아올라 다시는 돌아오지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Melusinediscovered.jpg (Public domain)
+      image: 'media/blue/melusine.webp',
+      caption: '15세기 프랑스 채색 필사본 《멜뤼진 이야기》 삽화 — 문틈으로 뱀 꼬리와 날개를 드러낸 멜뤼진의 목욕 장면을 엿보는 남편 레몽댕 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '멜뤼진(Mélusine)은 중세 유럽 민속과 로망스 문학에 등장하는 신성한 샘과 강의 여성 정령으로, 허리 위는 아름다운 귀부인이지만 허리 아래는 거대한 뱀 또는 두 갈래 물고기 꼬리와 날개를 지닌 존재이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1393년 장 다라스(Jean d’Arras)가 프랑스 귀족 뤼지냥(Lusignan) 가문의 시조 전설을 집대성한 《멜뤼진 이야기》를 통해 유럽 전역에 널리 퍼졌으며, 룩셈부르크 시조 전설과도 연결된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '인간 기사 레몽댕과 결혼하면서 “매주 토요일에는 결코 나를 보지 말라”는 금기를 걸고 하룻밤 만에 거대한 성채들을 세워 가문을 번영시켰다. 그러나 남편이 금기를 깨고 목욕 장면을 엿보자 멜뤼진은 용의 모습으로 변해 성탑을 세 번 돌며 울부짖고 떠나 버렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '두 갈래 꼬리를 든 인어 도상은 오늘날 세계적 커피 브랜드 스타벅스 로고의 원형으로도 유명하며, 판타지 문학과 게임에 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Melusine', url: 'https://en.wikipedia.org/wiki/Melusine' },
+        { label: 'Wikimedia Commons — Melusine discovered (15th c. manuscript)', url: 'https://commons.wikimedia.org/wiki/File:Melusinediscovered.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'salamander',
+    no: 310,
+    nameKo: '살라만더',
+    nameEn: 'SALAMANDER',
+    nameOrig: 'Salamandra / Salamander',
+    aliases: ['샐러맨더', '불의 정령 도롱뇽'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '요정'],
+    summary: '타오르는 용광로와 불길 속에서 전혀 타지 않고 오히려 불을 먹고 살며 불꽃을 꺼뜨린다고 믿어진 고대 박물지와 연금술의 불 정령.',
+    culture: ['고대 그리스·로마 박물지', '유럽 연금술'],
+    origin: {
+      firstRecorded: '아리스토텔레스 《동물지》·플리니우스 《박물지》·중세 《동물지》 및 파라켈수스 사대원소론(16세기)',
+      culture: '고대 지중해 박물학·중세 동물지·르네상스 연금술 불 원소 정령관',
+      spread: '유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/salamander.webp',
+      epigraph: '장작이 백열로 타오르는 화로 속에서 기어 나온 작은 도마뱀은, 불꽃을 털어 내며 차가운 눈으로 대장장이를 바라보았다.',
+      paragraphs: [
+        '전통 유리 공방의 섭씨 1,100도 용광로 내부를 촬영하던 고온 내열 카메라 기록이다. 녹은 유리 덩어리 옆 시뻘건 화염 한가운데서 길이 40센티미터 남짓의 매끈한 도롱뇽 형체가 천천히 걸어 나와 불꽃을 핥아 먹었다.',
+        '그 생물이 화로 벽면을 한 바퀴 돌고 사라지자, 연료 밸브가 열려 있었는데도 용광로 불길이 단 3초 만에 완전히 꺼져 버렸다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:A_salamander_unharmed_in_the_fire.jpg (Public domain)
+      image: 'media/blue/salamander.webp',
+      caption: '중세 채색 필사본 동물지(Bestiary) 삽화 〈불길 속에서 해를 입지 않는 살라만더〉 — 붉은 불꽃 위로 평온히 걸어가는 불의 생물 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '살라만더(Salamander)는 고대 박물지와 중세 동물지, 르네상스 연금술에서 불길 속에서 태어나 불을 먹고 살며 어떤 화염에도 타지 않는다고 여겨진 신화적 도롱뇽·불의 정령이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아리스토텔레스와 플리니우스의 《박물지》에서 썩은 통나무 속에 숨어 있던 실제 불도롱뇽이 장작불 속에서 기어 나오는 모습을 보고 “불 속에서 태어나 불을 끄는 냉혈 생물”이라는 전승이 형성되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '16세기 의사이자 연금술사 파라켈수스가 이를 사대 원소 중 ‘불의 정령’으로 정립하면서 신화적 위상이 확고해졌고, 프랑스 국왕 프랑수아 1세는 불꽃 속 살라만더를 왕실 문장으로 삼았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《던전 앤 드래곤》과 판타지 소설·게임 전반에서 사대 원소(불·물·바람·땅) 중 화염 정령의 대표적 명칭으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Salamanders in folklore', url: 'https://en.wikipedia.org/wiki/Salamanders_in_folklore' },
+        { label: 'Wikimedia Commons — A salamander unharmed in the fire', url: 'https://commons.wikimedia.org/wiki/File:A_salamander_unharmed_in_the_fire.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'yale',
+    no: 311,
+    nameKo: '예일',
+    nameEn: 'YALE',
+    nameOrig: 'Eale / Centicore / Yale',
+    aliases: ['에알레', '회전뿔 환수'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '괴수', '키메라'],
+    summary: '영양이나 염소의 몸에 멧돼지 엄니를 지니고, 머리에 달린 긴 두 뿔을 싸울 때 자유자재로 앞뒤로 회전시켜 공격과 방어에 쓰는 중세 문장학의 환수.',
+    culture: ['고대 로마 박물지', '영국 중세 문장학'],
+    origin: {
+      firstRecorded: '플리니우스 《박물지》 8권(1세기, Eale) 및 케임브리지 세인트존스 칼리지 정문 튜더 문장 조각(1511)',
+      culture: '고대 로마 박물학·중세 동물지·영국 튜더 왕실 문장학',
+      spread: '영국·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/yale.webp',
+      epigraph: '한쪽 뿔이 부러지면 뒤로 젖혀 두었던 다른 뿔이 곧장 앞으로 회전해 적의 심장을 겨누었다.',
+      paragraphs: [
+        '고대 석조 성문 복원 현장의 야간 보안 카메라에 잡힌 기이한 동물 침입 영상이다. 담장을 넘어 들어온 말 크기의 황금 점박이 영양형 짐승이 경비견들과 마주치자, 머리 위의 긴 두 뿔 중 하나는 등 뒤로 눕히고 나머지 하나만 창처럼 정면으로 회전시켜 겨누었다.',
+        '그 뿔이 벽돌 담장을 들이받으며 긁고 지나간 자리에는 금속 쟁기로 판 듯 깊은 홈이 남았고, 짐승은 두 뿔을 동시에 뒤로 젖힌 채 어둠 속으로 도약해 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg (Public domain)
+      image: 'media/blue/yale.webp',
+      caption: '1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '예일(Yale, 라틴어 에알레·Eale, 센티코어·Centicore)은 영양 또는 염소의 몸에 멧돼지의 엄니와 코끼리 꼬리를 지니고, 길고 유연한 두 뿔을 원하는 방향으로 회전시킬 수 있는 유럽 문장학의 전설 짐승이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1세기 로마 박물학자 플리니우스의 《박물지》에 아프리카 에티오피아의 말 크기 짐승 ‘에알레’로 처음 기록되었으며, 중세 영국 동물지를 거치며 황금 점박이 털의 문장학 환수로 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전투할 때 한쪽 뿔을 앞으로 내밀어 싸우고 다른 쪽 뿔은 등 뒤로 젖혀 보호했다가, 앞쪽 뿔이 부러지거나 닳으면 뒤쪽 뿔을 앞으로 돌려 교체해 싸운다고 전해진다. 영국 튜더 왕조(레이디 마거릿 보퍼트)의 상징 지지수로 널리 쓰였다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '영국 왕실의 ‘여왕의 열 짐승(Queen’s Beasts)’ 중 하나로 런던 큐 가든 등에 조각되어 있으며, 문장학·판타지 백과에서 독특한 기믹의 고전 환수로 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Yale (mythical creature)', url: 'https://en.wikipedia.org/wiki/Yale_(mythical_creature)' },
+        { label: 'Wikimedia Commons — St John\'s College Gate Yales (1511)', url: 'https://commons.wikimedia.org/wiki/File:Cambridge_St_John\'s_College_Main_Gate_02.jpg' }
+      ]
+    }
   }
 ];
 
