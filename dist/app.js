@@ -1073,7 +1073,7 @@ function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
 function getCaseCode(entry) {
-  return `CASE / ${getCaseName(entry)} / ${entry.regionLabel}`;
+  return `${String(entry?.caseType || 'entity').toUpperCase()} · ${getCaseName(entry)}`;
 }
 
 function getOrderedReadyEntries(entryId) {
@@ -1096,7 +1096,7 @@ function renderDetailPagerHtml(entryId) {
           ${prevEntry
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(prevEntry) : prevEntry.nameKo)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1120,13 +1120,13 @@ function renderDetailPagerHtml(entryId) {
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prev)}` : prev.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(prev) : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(next)}` : next.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(next) : next.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
@@ -1144,40 +1144,12 @@ function renderDetailView(main) {
   if (settings.pillMode === 'red') {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
-    const fileNo = String(entry.no ?? 0).padStart(3, '0');
-    const caseTypeUpper = String(entry.caseType || 'entity').toUpperCase();
-    const totalCount = Math.max(1, READY_ENTRIES.length);
-    const entryPos = Math.max(0, READY_ENTRIES.findIndex((e) => e.id === entry.id));
-    const signalPct = Math.min(99, Math.max(12, Math.round(((entryPos + 1) / totalCount) * 100)));
-    const filledBlocks = Math.max(2, Math.min(12, Math.round((signalPct / 100) * 12)));
-    const meterHtml = Array.from({ length: 12 }, (_, i) => `<span class="red-meter-seg${i < filledBlocks ? ' is-on' : ''}"></span>`).join('');
-    const trackPct = Math.min(92, Math.max(8, Math.round(((entryPos + 1) / totalCount) * 100)));
     main.innerHTML = `
       <section class="entry-detail-page red-terminal-page">
         <article class="red-term-shell">
-          <div class="red-term-top">
-            <div class="red-term-top-left">
-              <div class="red-term-stamp">
-                <span class="red-term-no">FILE // ${fileNo}</span>
-                <span class="red-term-type">${escapeHtml(caseTypeUpper)} · ${escapeHtml(entry.regionLabel || 'UNKNOWN')}</span>
-              </div>
-              <div class="red-term-track-wrap" aria-hidden="true">
-                <div class="red-term-ticks">
-                  <span>00</span>
-                  <span>${String(Math.round(totalCount * 0.45)).padStart(2, '0')}</span>
-                  <span>${String(totalCount).padStart(2, '0')}</span>
-                </div>
-                <div class="red-term-track">
-                  <span class="red-term-track-fill" style="width:${trackPct}%"></span>
-                  <span class="red-term-track-cursor" style="left:${trackPct}%"></span>
-                </div>
-              </div>
-            </div>
-            <div class="red-term-top-right">
-              <p class="red-term-greeting">ARCHIVE 0 // OBSERVATION TERMINAL</p>
-              <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
-            </div>
-          </div>
+          <header class="red-term-top">
+            <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
+          </header>
 
           <div class="red-term-grid">
             <div class="red-term-col-left">
@@ -1205,10 +1177,6 @@ function renderDetailView(main) {
                   <div class="vhs-scanlines" aria-hidden="true"></div>
                   <div class="red-hero-fade" aria-hidden="true"></div>
                 </div>
-                <div class="red-term-meter-row" aria-hidden="true">
-                  <div class="red-meter-blocks">${meterHtml}</div>
-                  <span class="red-meter-pct">${signalPct}%</span>
-                </div>
               </div>
             </div>
 
@@ -1216,19 +1184,10 @@ function renderDetailView(main) {
               <div class="red-epigraph-panel">
                 <span class="red-panel-bracket is-l" aria-hidden="true"></span>
                 <span class="red-panel-bracket is-r" aria-hidden="true"></span>
-                <span class="red-panel-kicker">SIGNAL EXCERPT</span>
                 <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
-                <div class="red-epigraph-axis" aria-hidden="true">
-                  <span>OBSERVED</span>
-                  <span>UNVERIFIED</span>
-                </div>
               </div>
 
               <div class="red-log-box">
-                <div class="red-log-head">
-                  <span class="red-log-kicker">OBSERVATION LOG</span>
-                  <span class="red-log-code">REC.${fileNo}</span>
-                </div>
                 <div class="prose-stack">
                   ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
                 </div>
