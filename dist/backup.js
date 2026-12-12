@@ -1,4 +1,4 @@
-import { normalizeSettings } from './settings.js?v=a5301beec4c4';
+import { normalizeSettings } from './settings.js?v=e15bb7594c7b';
 
 export const STORAGE_KEY = 'archive-0-v1';
 

@@ -1,4 +1,4 @@
-import { syncSystemBars } from './native.js?v=882d3bd80c3a';
+import { syncSystemBars } from './native.js?v=28f341fc6c39';
 
 export const SETTINGS_KEY = 'archive-0-settings-v1';
 
