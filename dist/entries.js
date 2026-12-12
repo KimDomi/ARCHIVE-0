@@ -17525,6 +17525,666 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Mafdet pieces (Petrie Abydos)', url: 'https://commons.wikimedia.org/wiki/File:Mafdet_pieces.jpg' }
       ]
     }
+  },
+  {
+    id: 'kirtimukha',
+    no: 263,
+    nameKo: '키르티무카',
+    nameEn: 'KIRTIMUKHA',
+    nameOrig: 'कीर्तिमुख / Kīrtimukha',
+    aliases: ['영광의 얼굴', '칼라 마카라'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴수', '신격'],
+    summary: '시바의 분노로 태어나 굶주림 끝에 자기 몸을 먹어 치우고 턱 없는 사자 괴수 얼굴만 남아 사원 문설주를 지키는 힌두 벽사 신수.',
+    culture: ['인도 신화', '동남아시아 불교·힌두 미술'],
+    origin: {
+      firstRecorded: '《스칸다 푸라나》·《시바 푸라나》 및 카르나타카 라쿤디 사원 석조 부조(11세기)',
+      culture: '인도 힌두교·동남아 사원 건축 벽사(辟邪) 신앙',
+      spread: '인도 전역 및 자바·캄보디아·네팔·티베트',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kirtimukha.webp',
+      epigraph: '먹을 것이 없다면 제 살이라도 뜯어 삼켜라. 그렇게 턱까지 삼키고 남은 얼굴이 지금 문 위에서 내려다본다.',
+      paragraphs: [
+        '고대 석조 아치 복원 현장에서 촬영된 적외선 열화상 기록이다. 햇빛이 완전히 사라진 자정 무렵, 문설주 꼭대기에 새겨진 아래턱 없는 사자 괴면의 두 눈과 송곳니 부위만 주변 석재보다 섭씨 9도 높게 달아올랐다.',
+        '그 아래로 무단 침입하려던 도굴꾼이 발을 들인 순간 석조 부조의 입 안에서 진주 가루 같은 돌먼지가 쏟아져 내렸고, 남자는 원인 모를 공황 발작을 일으키며 문턱 밖으로 기어 나왔다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kirthimukha_at_Kasivisvesvara_Temple_at_Lakkundi.JPG (CC BY-SA 3.0)
+      image: 'media/blue/kirtimukha.webp',
+      caption: '인도 카르나타카주 라쿤디 카시비슈베슈바라 사원(11세기) 외벽에 새겨진 키르티무카(Kīrtimukha) 석조 부조 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '키르티무카(Kīrtimukha)는 산스크리트어로 ‘영광의 얼굴’을 뜻하며, 부릅뜬 두 눈과 날카로운 송곳니, 아래턱이 없는 사자형 괴면으로 묘사되는 인도·동남아 사원의 대표적 수호 도상이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《스칸다 푸라나》에 따르면 아수라 잘란다라의 오만에 분노한 시바의 미간에서 태어난 괴수가 먹이를 잃고 굶주리자, 시바가 “네 자신의 몸을 먹으라”고 명해 머리만 남을 때까지 제 몸을 삼켰다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '그 절대적인 복종에 감탄한 시바가 괴수에게 ‘영광의 얼굴’이라는 이름을 내리고 사원 입구와 신상 광배 꼭대기에 자리해 악령과 불경한 자를 막는 수호자로 삼았다. 동남아시아에서는 ‘칼라(Kala)’ 머리로도 불린다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도·동남아 고대 사원 건축과 판타지 게임의 수호 가면·던전 문장 모티프로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kirtimukha', url: 'https://en.wikipedia.org/wiki/Kirtimukha' },
+        { label: 'Wikimedia Commons — Kirthimukha at Lakkundi', url: 'https://commons.wikimedia.org/wiki/File:Kirthimukha_at_Kasivisvesvara_Temple_at_Lakkundi.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'airavata',
+    no: 264,
+    nameKo: '아이라바타',
+    nameEn: 'AIRAVATA',
+    nameOrig: 'ऐरावत / Airāvata',
+    aliases: ['에라완', '백상 아이라바타'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴수', '신격'],
+    summary: '우유 바다 휘젓기에서 태어나 네 개의 엄니와 여러 개의 머리를 지니고 천둥의 신 인드라를 태워 비구름을 부르는 흰 코끼리 신수.',
+    culture: ['인도 신화', '동남아시아 불교·힌두 전승'],
+    origin: {
+      firstRecorded: '《마하바라타》·《라마야나》·《푸라나》 및 17세기 라자스탄 세밀화',
+      culture: '인도 베다·힌두교 천둥·우기와 동방 수호 신앙',
+      spread: '인도 전역 및 태국·라오스·캄보디아(에라완)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/airavata.webp',
+      epigraph: '마른하늘에 흰 구름 기둥이 네 갈래로 갈라지며 내려앉으면, 번개보다 먼저 거대한 코끼리의 울음이 땅을 울렸다.',
+      paragraphs: [
+        '우기 직전 고원 기상 관측소에서 기록된 이상 적란운 관측 보고다. 지상 레이더에 잡힌 거대한 흰 구름 덩어리가 저고도로 하강하자, 카메라 렌즈 너머로 눈부신 흰 코끼리의 윤곽과 네 가닥으로 갈라진 상아 그림자가 번개 섬광 속에 비쳤다.',
+        '그 직후 석 달간 이어지던 극심한 가뭄 지대에 폭우가 쏟아졌고, 젖은 초원에는 직경 1미터가 넘는 둥근 발자국 네 개가 동쪽 지평선을 향해 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Indradeva.jpg (Public domain)
+      image: 'media/blue/airavata.webp',
+      caption: '17세기 인도 앰버 화파 세밀화 〈아이라바타를 탄 인드라와 사치〉 — 다섯 머리의 흰 코끼리 아이라바타 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아이라바타(Airāvata)는 눈처럼 흰 몸에 네 개의 엄니와 다섯(또는 셋·서른셋)의 머리를 지닌 힌두 신화의 신성한 코끼리로, 뇌신 인드라의 탈것(바하나)이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘물에서 태어난 자’라는 뜻으로, 신들과 아수라가 불사약 암리타를 얻기 위해 우유 바다를 휘저을 때(사무드라 만타나) 탄생한 열네 가지 보물 중 하나이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '긴 코를 지하 세계의 물에 담가 끌어올린 뒤 하늘에 뿌려 비구름과 몬순을 만든다고 전해진다. 태국과 라오스에서는 ‘에라완(Erawan)’이라는 이름으로 불리며 세 머리 흰 코끼리로 숭배된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '방콕의 에라완 박물관 거대 동상과 《여신전생》·《파이널 판타지》 등 신화 기반 게임의 신수 소환수로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Airavata', url: 'https://en.wikipedia.org/wiki/Airavata' },
+        { label: 'LACMA / Commons — Indradeva riding Airavata', url: 'https://commons.wikimedia.org/wiki/File:Indradeva.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'kinnara',
+    no: 265,
+    nameKo: '킨나라',
+    nameEn: 'KINNARA',
+    nameOrig: 'किन्नर / Kinnara',
+    aliases: ['긴나라', '천상악신'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '괴조', '요정'],
+    summary: '상반신은 아름다운 인간, 하반신은 새의 날개와 다리를 지니고 히말라야 숲에서 천상의 음악을 연주하는 힌두·불교 신화의 반인반조.',
+    culture: ['인도 신화', '불교 전승', '동남아시아 민속'],
+    origin: {
+      firstRecorded: '《마하바라타》·《법화경》 팔부신중 및 보로부두르·왓 프라깨오 조형',
+      culture: '인도 힌두교·대승불교 천상 악신(팔부중) 신앙',
+      spread: '인도·동남아시아·중국·한국·일본',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kinnara.webp',
+      epigraph: '안개 낀 고산 계곡에서 현악기 소리가 들려오면, 나무 위를 올려다보라. 깃털 달린 발목이 가지에 걸터앉아 있다.',
+      paragraphs: [
+        '히말라야 고산 생태 조사대가 무인 음향 녹음기에서 회수한 47초 분량의 음성 파일이다. 해발 3,800미터 무인 숲에서 정교한 비파 화음과 인간 여성의 허밍이 동시에 녹음되었고, 연동된 야생동물 트랩 카메라에 나무 위 인영이 찍혔다.',
+        '사진 속 존재는 황금빛 장신구를 두른 단아한 인간의 상반신을 하고 있었으나, 허리 아래로는 공작처럼 펼쳐진 꼬리 깃털과 발톱 달린 두 다리가 나뭇가지를 움켜쥐고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kinnon_Wat_Phra_Kaew_02.jpg (CC BY-SA 3.0)
+      image: 'media/blue/kinnara.webp',
+      caption: '태국 방콕 왓 프라깨오(에메랄드 사원)의 황금 킨나라(킨논) 조각상 — 인간의 상반신과 새의 날개·하반신을 지닌 천상 악신 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '킨나라(Kinnara, 여성형 킨나리)는 힌두교와 불교 신화에서 천상의 음악과 춤을 관장하는 반인반수 존재로, 동남아시아와 불교 미술에서는 주로 인간의 상반신에 새의 날개와 다리를 지닌 모습으로 그려진다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어로 ‘이것이 사람인가?(Kim-nara)’라는 뜻에서 유래했다. 고대 인도 서사시에서는 말 머리에 인간 몸을 한 형태로도 묘사되었으나, 동남아·동아시아 불교권에서는 우아한 반인반조 도상이 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '불교의 수호신 집단인 천룡팔부중(긴나라)의 일원으로 부처의 설법을 음악으로 찬탄하며, 히말라야의 신화적 숲 히마판(Himavanta)에 살며 깊은 부부애를 지키는 존재로 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '동남아 왕실 무용과 불교 미술, 현대 판타지 게임에서 음악으로 축복을 내리는 반인반조 종족으로 폭넓게 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kinnara', url: 'https://en.wikipedia.org/wiki/Kinnara' },
+        { label: 'Wikimedia Commons — Kinnon Wat Phra Kaew', url: 'https://commons.wikimedia.org/wiki/File:Kinnon_Wat_Phra_Kaew_02.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mahishasura',
+    no: 266,
+    nameKo: '마히샤수라',
+    nameEn: 'MAHISHASURA',
+    nameOrig: 'महिषासुर / Mahiṣāsura',
+    aliases: ['물소 아수라', '마히샤'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '악마', '변신'],
+    summary: '거대한 검은 물소와 사자·코끼리·전사로 자유자재로 변신하며 천계를 정복했다가 여신 두르가의 삼지창에 토벌된 힌두 신화의 아수라 왕.',
+    culture: ['인도 신화'],
+    origin: {
+      firstRecorded: '《데비 마하트먀(마르칸데야 푸라나)》(5~6세기) 및 디트로이트 미술관 인도 세밀화',
+      culture: '인도 힌두교 샥티파(두르가 마히샤수라마르디니) 신앙',
+      spread: '인도 전역 및 인도네시아(프람바난)·네팔',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mahishasura.webp',
+      epigraph: '검은 물소의 목이 베여 떨어졌을 때, 피가 솟구친 절단면 안에서 칼을 쥔 전사의 두 팔이 걸어 나왔다.',
+      paragraphs: [
+        '축산 시험장 야간 방범 기록에 남은 비정상 개체 침입 보고다. 철제 울타리를 통째로 꺾고 들어온 검은 물소가 사육장 한가운데서 발굽을 구르자 주변 조명등 열두 개가 일제히 터져 나갔다.',
+        '현장에 출동한 경비대가 쏜 마취탄이 어깨에 박힌 순간, 물소의 윤곽이 연기처럼 일그러지며 키 3미터에 달하는 무장 거인의 상반신이 목덜미 위로 솟아오르는 장면이 마지막 프레임에 남았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull,_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg (Public domain)
+      image: 'media/blue/mahishasura.webp',
+      caption: '디트로이트 미술관 소장 인도 세밀화 〈물소 마히샤수라와 싸우는 두르가〉 — 사자를 탄 여신 두르가와 검은 물소 형상의 아수라 왕 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마히샤수라(Mahiṣāsura)는 ‘물소(Mahiṣa) 악마(Asura)’를 뜻하며, 거대한 검은 물소와 인간 전사·사자·코끼리 사이를 오가며 변신하는 힌두 신화의 강력한 아수라 왕이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '5~6세기 성립된 《데비 마하트먀》에 그의 서사가 집대성되었다. 브라흐마로부터 “어떠한 남성이나 신에게도 죽지 않는다”는 축복을 얻어 천계의 신들을 몰아내고 삼계를 지배했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '남성 신들이 패퇴하자 모든 신의 에너지를 모아 탄생한 여신 두르가(Durga)가 사자를 타고 맞서 싸웠다. 아흐레의 격전 끝에 두르가가 물소의 목을 베자 그 안에서 튀어나온 본체까지 삼지창으로 꿰뚫어 토벌했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도 최대 축제 중 하나인 두르가 푸자·나바라트리의 핵심 신화이며, 선이 악과 오만을 이기는 상징으로 현대 예술과 게임에 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mahishasura', url: 'https://en.wikipedia.org/wiki/Mahishasura' },
+        { label: 'Detroit Institute of Arts — Durga in Combat with Mahishasura', url: 'https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull,_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'preta',
+    no: 267,
+    nameKo: '프레타',
+    nameEn: 'PRETA',
+    nameOrig: 'प्रेत / Preta',
+    aliases: ['아귀', '굶주린 영혼'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '유령', '언데드'],
+    summary: '생전의 탐욕과 집착 때문에 바늘구멍처럼 좁은 목과 부푼 배를 지닌 채 영원한 굶주림과 갈증을 겪으며 떠도는 힌두·불교 우주관의 영혼.',
+    culture: ['인도 신화', '불교 전승'],
+    origin: {
+      firstRecorded: '베다·불교 경전 육도윤회(아귀도) 및 19세기 버마 불교 우주론 사본 도판',
+      culture: '인도 힌두교·불교 육도윤회(아귀도) 사후세계관',
+      spread: '인도·동남아시아·티베트·중국·한국·일본',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/preta.webp',
+      epigraph: '목구멍이 바늘처럼 좁아 물 한 모금조차 불꽃으로 변하는데도, 그 손은 여전히 남의 밥그릇을 향해 뻗어 있다.',
+      paragraphs: [
+        '대형 물류 창고의 심야 식품 보관 구역에서 회수된 보안 영상이다. 잠긴 셔터 안쪽 통로에 비정상적으로 앙상한 팔다리와 북처럼 부푼 배를 한 인영 여럿이 바닥에 쏟아진 곡물 가루를 손으로 움켜쥐어 입에 밀어 넣고 있었다.',
+        '그들이 삼킬 때마다 목 부위에서 붉은 불티 같은 섬광이 번쩍였고, 새벽에 창고를 연 직원들은 봉인이 뜯기지 않은 식료품 상자 수십 개가 속만 잿더미처럼 타 버린 광경을 마주했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Pyetta_(hungry_ghosts).jpg (Public domain)
+      image: 'media/blue/preta.webp',
+      caption: '19세기 버마 불교 사본 도판 〈프레타(Pyétta / 아귀)〉 — 끝없는 굶주림과 고통을 겪는 아귀도의 영혼들 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '프레타(Preta, 한역 아귀·餓鬼)는 힌두교와 불교, 자이나교에서 생전의 강한 탐욕·인색함·집착의 업보로 굶주림과 갈증의 고통을 겪으며 떠도는 초자연적 영혼이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '산스크리트어로 본래 ‘떠나간 자(죽은 자의 영혼)’를 뜻했으나, 불교의 육도윤회 체계에서 지옥과 축생 사이의 ‘아귀도(餓鬼道)’에 태어난 존재로 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '배는 산처럼 크고 목은 바늘구멍처럼 가늘어 음식이나 물을 입에 넣는 순간 불길이나 오물로 변한다고 묘사된다. 동아시아에서는 백중(우란분절)과 시식 의례를 통해 이들의 굶주림을 달랜다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '불교·동양 판타지와 공포 장르에서 끝없는 허기와 집착을 상징하는 망령(아귀) 원형으로 널리 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Preta', url: 'https://en.wikipedia.org/wiki/Preta' },
+        { label: 'Wikimedia Commons — Pyetta (hungry ghosts)', url: 'https://commons.wikimedia.org/wiki/File:Pyetta_(hungry_ghosts).jpg' }
+      ]
+    }
+  },
+  {
+    id: 'kamadhenu',
+    no: 268,
+    nameKo: '카마데누',
+    nameEn: 'KAMADHENU',
+    nameOrig: 'कामधेनु / Kāmadhenu',
+    aliases: ['수라비', '소원의 암소'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '신격', '괴수'],
+    summary: '우유 바다에서 탄생해 주인이 바라는 모든 음식과 보물, 군대까지 베풀어 주며 온몸에 모든 신들이 깃들어 있다는 힌두 신화의 신성한 암소.',
+    culture: ['인도 신화'],
+    origin: {
+      firstRecorded: '《마하바라타》·《라마야나》 및 남인도 15~17세기 석조 조각상(넬슨-앳킨스 미술관)',
+      culture: '인도 힌두교 풍요·성우(聖牛) 숭배 신앙',
+      spread: '인도 전역 및 네팔',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kamadhenu.webp',
+      epigraph: '탐욕으로 그 고삐를 빼앗으려 들자, 순한 암소의 콧김과 털끝에서 수천의 창병이 쏟아져 나왔다.',
+      paragraphs: [
+        '산간 목초지 밀렵 사건을 조사하던 산림 감시관의 현장 녹취록이다. 무장 밀렵꾼 다섯 명이 외딴 암자 뒤편에서 화려한 방울 장식을 두른 흰 암소 한 마리를 트럭에 실으려다 정체불명의 집단 습격을 받고 궤주했다.',
+        '체포된 밀렵꾼들은 “암소가 울음소리를 내자 주변 안개 속에서 무장한 병사들이 끝없이 걸어 나왔다”고 진술했으나, 현장에는 소 발굽 자국 외에 어떤 사람의 흔적도 남아 있지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Kamadhenu,_the_Wish-Granting_Cow,_South_India_possibly_Karnataka,_15th_to_17th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09156.JPG (CC0)
+      image: 'media/blue/kamadhenu.webp',
+      caption: '넬슨-앳킨스 미술관 소장 남인도(카르나타카 추정, 15~17세기) 카마데누 석조 조각상 — 화려한 장신구로 꾸며진 소원의 암소 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '카마데누(Kāmadhenu, 별칭 수라비·Surabhi)는 힌두 신화에서 모든 소의 어머니이자 주인이 원하는 것은 무엇이든 이루어 주는 ‘소원의 암소’이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘욕망·소원(Kāma)이 흘러나오는 암소(Dhenu)’라는 뜻이며, 우유 바다 휘젓기(사무드라 만타나)에서 태어나 현자 바시슈타에게 맡겨졌다고 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《라마야나》와 《마하바라타》에서 탐욕스러운 왕들이 카마데누를 강탈하려 하자, 암소는 자기 몸에서 전사 군대를 창조해 왕의 군대를 물리쳤다. 후대 도상에서는 여성의 머리와 공작 날개, 33억 신들이 깃든 몸으로 그려지기도 한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도 문화에서 풍요와 모성, 성스러운 소의 원형으로 통하며 신화 백과와 창작물에서 만능의 풍요 수호수로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kamadhenu', url: 'https://en.wikipedia.org/wiki/Kamadhenu' },
+        { label: 'Nelson-Atkins Museum of Art — Kamadhenu sculpture', url: 'https://commons.wikimedia.org/wiki/File:Kamadhenu,_the_Wish-Granting_Cow,_South_India_possibly_Karnataka,_15th_to_17th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09156.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'navagunjara',
+    no: 269,
+    nameKo: '나바군자라',
+    nameEn: 'NAVAGUNJARA',
+    nameOrig: 'ନବଗୁଞ୍ଜର / Navaguñjara',
+    aliases: ['아홉 짐승 합성수', '비슈누 합성신수'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '신격', '키메라'],
+    summary: '수탉의 머리, 공작의 목, 황소의 혹, 사자의 허리, 코끼리·호랑이·사슴의 다리, 연꽃을 든 인간의 팔, 뱀의 꼬리 등 아홉 존재가 합쳐진 비슈누의 화신.',
+    culture: ['인도 신화', '오디샤 힌두 전승'],
+    origin: {
+      firstRecorded: '사랄라 다사 《마하바라타》(15세기 오디샤어 판본) 및 18세기 오디샤 채색화(메트로폴리탄 미술관)',
+      culture: '인도 오디샤 비슈누·크리슈나 우주적 현현(비라타루파) 신앙',
+      spread: '인도 오디샤주 및 동부 인도',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/navagunjara.webp',
+      epigraph: '활시위를 당기려던 사냥꾼이 무기를 내려놓은 까닭은, 괴물의 앞발 대신 인간의 손이 붉은 연꽃을 내밀고 있었기 때문이다.',
+      paragraphs: [
+        '고원 보호구역의 야생동물 감시 드론이 짙은 산안개 속에서 촬영한 정지 영상이다. 수탉의 벼슬과 푸른 공작 목을 지닌 짐승이 황소 어깨와 호랑이 뒷다리로 바위 위에 서 있었고, 꼬리 끝은 똬리를 푼 붉은 코브라처럼 고개를 들고 있었다.',
+        '무엇보다 분석관들을 침묵하게 만든 것은 오른쪽 앞다리 자리에 돋아난 매끈한 인간의 팔이었는데, 그 손가락 끝에는 방금 꺾은 듯 이슬 맺힌 연꽃 한 송이가 들려 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:MET_DP140154.jpg (CC0)
+      image: 'media/blue/navagunjara.webp',
+      caption: '메트로폴리탄 미술관 소장 18세기 오디샤 채색화 〈나바군자라(Navaguñjara)〉 — 아홉 존재의 신체 부위가 결합된 비슈누의 화신 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '나바군자라(Navaguñjara)는 인도 동부 오디샤 지역에 전해지는 신화적 합성수(키메라)로, 수탉 머리·공작 목·황소 혹·사자 허리·뱀 꼬리·코끼리/호랑이/사슴의 세 다리·연꽃을 든 인간의 팔 등 아홉 생명의 부위로 이루어져 있다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '15세기 시인 사랄라 다사가 오디샤어로 저술한 《마하바라타》에 처음 등장하며, 비슈누(크리슈나)가 우주의 모든 생명을 아우르는 모습(비라타루파)을 시험 삼아 드러낸 화신으로 묘사된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '숲에서 명상하던 영웅 아르주나가 이 기괴한 생물을 보고 처음엔 활을 겨누었으나, 앞다리 대신 연꽃을 든 인간의 팔을 보고 이것이 단순한 괴물이 아니라 신의 현현임을 깨달아 절을 올렸다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '오디샤 전통 회화 파타치트라(Pattachitra)와 간지파(Ganjifa) 카드의 상징적 도상이며, 인도 신화 최다 복합 키메라로 널리 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Navagunjara', url: 'https://en.wikipedia.org/wiki/Navagunjara' },
+        { label: 'The Met Museum — Navagunjara (DP140154)', url: 'https://commons.wikimedia.org/wiki/File:MET_DP140154.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'hayagriva',
+    no: 270,
+    nameKo: '하야그리바',
+    nameEn: 'HAYAGRIVA',
+    nameOrig: 'हयग्रीव / Hayagrīva',
+    aliases: ['마두명왕', '말머리 비슈누'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '신격', '괴수'],
+    summary: '눈부신 흰 말의 머리와 인간의 몸을 지니고 빼앗긴 베다 경전을 되찾아 지식과 지혜를 수호하는 비슈누의 화신이자 밀교의 분노존.',
+    culture: ['인도 신화', '불교 전승'],
+    origin: {
+      firstRecorded: '《마하바라타》·《데비 바가바타 푸라나》 및 카주라호·남인도 힌두 도상',
+      culture: '인도 힌두교 지혜·베다 수호 신앙 및 티베트·동아시아 밀교(마두관음)',
+      spread: '인도 전역·티베트·중국·한국·일본',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/hayagriva.webp',
+      epigraph: '잃어버린 경전의 마지막 구절을 읊으려던 밤, 서고 어둠 속에서 천둥 같은 말의 울음소리가 울려 퍼졌다.',
+      paragraphs: [
+        '고문서 보존 도서관의 야간 녹음 장비에 포착된 미확인 음향 사건이다. 도난당한 고대 산스크리트어 사본의 빈 보관함 앞에서, 건물 안에 동물이 전혀 없는데도 날카롭고 장엄한 말의 포효가 세 차례 울려 방음 유리를 진동시켰다.',
+        '그 시각 서고 CCTV 화면에는 경전 진열대 앞에 가부좌를 틀고 앉은 네 팔의 흰 인영이 잠시 맺혔는데, 어깨 위에는 황금 관을 쓴 눈부신 백마의 머리가 얹혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Hayagreeva.jpg (CC BY 2.0)
+      image: 'media/blue/hayagriva.webp',
+      caption: '힌두교 전통 회화 도판 〈하야그리바(Hayagrīva)〉 — 백마의 머리를 하고 원반(차크라)·소라·경전을 든 지혜의 비슈누 화신 (CC BY 2.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '하야그리바(Hayagrīva)는 ‘말의 목(머리)을 가진 자’라는 뜻으로, 순백의 말 머리와 네 팔을 지닌 인간의 몸으로 묘사되는 비슈누의 화신이자 지식과 학문의 수호신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《마하바라타》와 여러 푸라나 문헌에서 아수라 마두와 카이타바(또는 동명의 마왕 하야그리바)가 브라흐마에게서 훔쳐 간 베다 경전을 되찾기 위해 비슈누가 취한 형상으로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '힌두교에서는 지혜와 언변을 내려 주는 순백의 신격으로 숭배되며, 티베트·동아시아 불교(밀교)로 전해지면서는 말의 울음소리로 악마와 역병을 물리치는 분노존 ‘마두관음(마두명왕)’으로 독자 발전했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '힌두 지혜의 신이자 티베트 불교의 수호 분노존이라는 이중적 매력으로 신화 연구와 종교 미술, 판타지 작품에 널리 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Hayagriva', url: 'https://en.wikipedia.org/wiki/Hayagriva' },
+        { label: 'Wikimedia Commons — Hayagreeva.jpg', url: 'https://commons.wikimedia.org/wiki/File:Hayagreeva.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'dakini',
+    no: 271,
+    nameKo: '다키니',
+    nameEn: 'DAKINI',
+    nameOrig: 'डाकिनी / Ḍākinī',
+    aliases: ['다기니', '공행녀'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '신격', '요정'],
+    summary: '화장터와 하늘을 자유롭게 날아다니며 인간의 집착을 베어 내고 깨달음의 지혜를 전하는 힌두 탄트라와 티베트 밀교의 초자연적 여성 존재.',
+    culture: ['인도 신화', '티베트 불교', '일본 밀교'],
+    origin: {
+      firstRecorded: '인도 탄트라 문헌(7~8세기) 및 티베트 닝마파 의례 카드(LACMA 소장)',
+      culture: '인도 힌두 탄트라·티베트 금강승 불교 공행녀(空行女) 신앙',
+      spread: '인도·티베트·네팔·일본(다기니텐)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/dakini.webp',
+      epigraph: '화장터 연기 위로 춤추듯 떠오른 그림자가 방울을 흔들자, 산 자의 두려움과 죽은 자의 경계가 한꺼번에 무너졌다.',
+      paragraphs: [
+        '고원 지대 화장터 인근 송전탑 점검 드론이 강풍 속에서 잡아낸 열화상 기록이다. 불길과 연기 기둥 한가운데서 뼈 장신구를 두른 듯한 작은 여성 형상이 검은 짐승 위에 올라타 공중을 맴돌며 춤추고 있었다.',
+        '드론이 접근하자 형상은 붉은 불꽃과 함께 순식간에 흩어졌고, 영상 분석을 마친 조종사는 그날 밤부터 평소 자신을 괴롭히던 강박 증세가 완전히 사라졌다고 보고했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Dakini_on_a_Gray_Dog,_Nyingmapa_Buddhist_or_Bon_Ritual_Card_LACMA_M.88.59.2.jpg (Public domain)
+      image: 'media/blue/dakini.webp',
+      caption: '로스앤젤레스 카운티 미술관(LACMA) 소장 티베트 닝마파 의례 카드 〈검은 개를 탄 다키니〉 — 불꽃과 해골 관을 두른 분노상 공행녀 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '다키니(Ḍākinī, 티베트어 칸드로마·‘하늘을 걷는 여인’)는 힌두 탄트라와 티베트 밀교에서 허공을 날며 수행자를 시험하고 지혜를 이끄는 신비롭고 격렬한 여성 정령·여신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '초기 인도 전승에서는 칼리 여신을 수행하며 화장터를 배회하는 맹렬한 식인 정령으로 묘사되었으나, 7~8세기 이후 금강승 불교(밀교)에서 공성(空性)의 지혜를 체현하는 ‘공행녀(空行女)’로 승화되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '해골 목걸이와 굽은 칼(카르티카), 두개골 잔을 든 춤추는 모습으로 그려지며, 수행자의 아집을 깨뜨리는 수호자이자 영적 안내자 역할을 한다. 일본에서는 백여우를 탄 ‘다기니텐(荼枳尼天)’으로 변용되어 이나리 신앙과 융합했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '티베트 탕카 미술과 《여신전생》 시리즈 등 신화 기반 게임에서 불꽃과 춤의 밀교 정령으로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Dakini', url: 'https://en.wikipedia.org/wiki/Dakini' },
+        { label: 'LACMA — Dakini on a Gray Dog (M.88.59.2)', url: 'https://commons.wikimedia.org/wiki/File:Dakini_on_a_Gray_Dog,_Nyingmapa_Buddhist_or_Bon_Ritual_Card_LACMA_M.88.59.2.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'kumbhakarna',
+    no: 272,
+    nameKo: '쿰바카르나',
+    nameEn: 'KUMBHAKARNA',
+    nameOrig: 'कुम्भकर्ण / Kumbhakarṇa',
+    aliases: ['항아리 귀 거인', '잠자는 라크샤사'],
+    region: 'south-asia',
+    regionLabel: 'INDIA',
+    caseType: 'entity',
+    tags: ['인도', '거인', '악마'],
+    summary: '브라흐마의 축복을 잘못 말해 6개월 동안 깊은 잠에 빠지고 단 하루 깨어나 산처럼 음식을 먹어 치우는 《라마야나》의 거대한 라크샤사 전사.',
+    culture: ['인도 신화'],
+    origin: {
+      firstRecorded: '발미키 《라마야나》(기원전 5~1세기) 및 17세기 메와르 화파 세밀화(대영도서관)',
+      culture: '인도 고대 서사시 라크샤사(나찰) 거인 전승',
+      spread: '인도 전역 및 동남아시아(라마키엔·와양)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/kumbhakarna.webp',
+      epigraph: '코끼리 백 마리가 등 위를 밟고 북을 울려도 깨지 않던 거인이 눈을 뜨면, 성채 하나가 한 끼 식사로 사라진다.',
+      paragraphs: [
+        '지하 동굴 발파 작업 중 지진계에 잡힌 이상 저주파 진동 기록이다. 굴착기가 암반을 뚫은 직후, 동굴 안쪽에서 폭약 소음보다 큰 규칙적인 호흡음이 12초 간격으로 울려 작업반 전체가 대피했다.',
+        '열화상 스캐너가 동굴 바닥에 잡은 것은 길이 20미터가 넘는 거대한 인체 윤곽이었고, 현장 책임자가 비상 사이렌을 울리자 그 거대한 몸체가 천천히 뒤척이며 입을 벌려 동굴 입구의 공기를 통째로 빨아들였다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Waking_up_Kumbhakarna.jpg (Public domain)
+      image: 'media/blue/kumbhakarna.webp',
+      caption: '대영도서관 소장 17세기 인도 메와르 화파 《라마야나》 세밀화 〈쿰바카르나를 깨우다〉 — 코끼리와 병사, 악공들이 잠든 거인을 깨우는 장면 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '쿰바카르나(Kumbhakarṇa, ‘항아리처럼 큰 귀’)는 인도 대서사시 《라마야나》에 등장하는 랑카의 마왕 라바나의 동생으로, 산처럼 거대한 체구와 괴력을 지닌 라크샤사(나찰) 거인이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '엄청난 고행을 마치고 브라흐마에게 ‘인드라의 옥좌(Indrasana)’를 구하려 했으나, 신들의 계략으로 지혜의 여신 사라스와티가 그의 혀를 꼬아 ‘영원한 잠(Nidrasana)’을 청하고 말았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '형의 탄원으로 6개월 잠들고 하루 깨어나는 조건으로 완화되었으며, 라마와의 전쟁 때 라바나가 코끼리와 나팔, 북으로 그를 억지로 깨워 전장에 내보냈다. 그는 형의 잘못을 꾸짖으면서도 의리를 지켜 싸우다 라마의 화살에 최후를 맞았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '인도 일상어에서 ‘쿰바카르나처럼 잔다’는 관용구로 쓰이며, 《스마이트》 등 신화 게임에서 잠꾸러기 거인 전사로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Kumbhakarna', url: 'https://en.wikipedia.org/wiki/Kumbhakarna' },
+        { label: 'British Library / Commons — Waking up Kumbhakarna (Mewar Ramayana)', url: 'https://commons.wikimedia.org/wiki/File:Waking_up_Kumbhakarna.jpg' }
+      ]
+    }
   }
 ];
 

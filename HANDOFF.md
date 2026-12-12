@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 191편 · 숨김 보류 59편 포함 총 250편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 201편 · 숨김 보류 59편 포함 총 260편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 191편 · 숨김 보류 59편 포함 총 250편)
+## 5. 현재 수록된 항목 (정식 201편 · 숨김 보류 59편 포함 총 260편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -372,5 +372,15 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `mehen` | 메헨 | `entity` (개체) | `CASE / MEHEN / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Mehen](https://en.wikipedia.org/wiki/Mehen), [Wikimedia Commons — Book of Gates Barque of Ra](https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra_cropped.jpg) |
 | `ba-bird` | 바새 | `entity` (개체) | `CASE / BA BIRD / EGYPT` | `이집트`, `괴조`, `유령` | [Wikipedia — Ancient Egyptian conception of the soul (Ba)](https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul#Ba_(personality)), [Walters Art Museum — Ba Bird (57.1472)](https://commons.wikimedia.org/wiki/File:Egyptian_-_Ba_Bird_-_Walters_571472.jpg) |
 | `mafdet` | 마프데트 | `entity` (개체) | `CASE / MAFDET / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Mafdet](https://en.wikipedia.org/wiki/Mafdet), [Wikimedia Commons — Mafdet pieces (Petrie Abydos)](https://commons.wikimedia.org/wiki/File:Mafdet_pieces.jpg) |
+| `kirtimukha` | 키르티무카 | `entity` (개체) | `CASE / KIRTIMUKHA / INDIA` | `인도`, `괴수`, `신격` | [Wikipedia — Kirtimukha](https://en.wikipedia.org/wiki/Kirtimukha), [Wikimedia Commons — Kirthimukha at Lakkundi](https://commons.wikimedia.org/wiki/File:Kirthimukha_at_Kasivisvesvara_Temple_at_Lakkundi.JPG) |
+| `airavata` | 아이라바타 | `entity` (개체) | `CASE / AIRAVATA / INDIA` | `인도`, `괴수`, `신격` | [Wikipedia — Airavata](https://en.wikipedia.org/wiki/Airavata), [LACMA / Commons — Indradeva riding Airavata](https://commons.wikimedia.org/wiki/File:Indradeva.jpg) |
+| `kinnara` | 킨나라 | `entity` (개체) | `CASE / KINNARA / INDIA` | `인도`, `괴조`, `요정` | [Wikipedia — Kinnara](https://en.wikipedia.org/wiki/Kinnara), [Wikimedia Commons — Kinnon Wat Phra Kaew](https://commons.wikimedia.org/wiki/File:Kinnon_Wat_Phra_Kaew_02.jpg) |
+| `mahishasura` | 마히샤수라 | `entity` (개체) | `CASE / MAHISHASURA / INDIA` | `인도`, `악마`, `변신` | [Wikipedia — Mahishasura](https://en.wikipedia.org/wiki/Mahishasura), [Detroit Institute of Arts — Durga in Combat with Mahishasura](https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull,_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg) |
+| `preta` | 프레타 | `entity` (개체) | `CASE / PRETA / INDIA` | `인도`, `유령`, `언데드` | [Wikipedia — Preta](https://en.wikipedia.org/wiki/Preta), [Wikimedia Commons — Pyetta (hungry ghosts)](https://commons.wikimedia.org/wiki/File:Pyetta_(hungry_ghosts).jpg) |
+| `kamadhenu` | 카마데누 | `entity` (개체) | `CASE / KAMADHENU / INDIA` | `인도`, `신격`, `괴수` | [Wikipedia — Kamadhenu](https://en.wikipedia.org/wiki/Kamadhenu), [Nelson-Atkins Museum of Art — Kamadhenu sculpture](https://commons.wikimedia.org/wiki/File:Kamadhenu,_the_Wish-Granting_Cow,_South_India_possibly_Karnataka,_15th_to_17th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09156.JPG) |
+| `navagunjara` | 나바군자라 | `entity` (개체) | `CASE / NAVAGUNJARA / INDIA` | `인도`, `신격`, `키메라` | [Wikipedia — Navagunjara](https://en.wikipedia.org/wiki/Navagunjara), [The Met Museum — Navagunjara (DP140154)](https://commons.wikimedia.org/wiki/File:MET_DP140154.jpg) |
+| `hayagriva` | 하야그리바 | `entity` (개체) | `CASE / HAYAGRIVA / INDIA` | `인도`, `신격`, `괴수` | [Wikipedia — Hayagriva](https://en.wikipedia.org/wiki/Hayagriva), [Wikimedia Commons — Hayagreeva.jpg](https://commons.wikimedia.org/wiki/File:Hayagreeva.jpg) |
+| `dakini` | 다키니 | `entity` (개체) | `CASE / DAKINI / INDIA` | `인도`, `신격`, `요정` | [Wikipedia — Dakini](https://en.wikipedia.org/wiki/Dakini), [LACMA — Dakini on a Gray Dog (M.88.59.2)](https://commons.wikimedia.org/wiki/File:Dakini_on_a_Gray_Dog,_Nyingmapa_Buddhist_or_Bon_Ritual_Card_LACMA_M.88.59.2.jpg) |
+| `kumbhakarna` | 쿰바카르나 | `entity` (개체) | `CASE / KUMBHAKARNA / INDIA` | `인도`, `거인`, `악마` | [Wikipedia — Kumbhakarna](https://en.wikipedia.org/wiki/Kumbhakarna), [British Library / Commons — Waking up Kumbhakarna (Mewar Ramayana)](https://commons.wikimedia.org/wiki/File:Waking_up_Kumbhakarna.jpg) |
 
-> **수록 현황**: **정식 공개 191편** (`entity` 187편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 250편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 201편** (`entity` 197편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 260편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

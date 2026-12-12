@@ -4,6 +4,10 @@ export const PLATE_DIMS = {
     1191,
     1200
   ],
+  "media/blue/airavata.webp": [
+    1200,
+    769
+  ],
   "media/blue/am-heh.webp": [
     372,
     514
@@ -152,6 +156,10 @@ export const PLATE_DIMS = {
     803,
     1200
   ],
+  "media/blue/dakini.webp": [
+    900,
+    1200
+  ],
   "media/blue/djinn.webp": [
     946,
     1200
@@ -256,6 +264,10 @@ export const PLATE_DIMS = {
     552,
     599
   ],
+  "media/blue/hayagriva.webp": [
+    487,
+    683
+  ],
   "media/blue/heart-scarab.webp": [
     960,
     1200
@@ -324,6 +336,10 @@ export const PLATE_DIMS = {
     864,
     1200
   ],
+  "media/blue/kamadhenu.webp": [
+    1200,
+    900
+  ],
   "media/blue/kamaitachi.webp": [
     320,
     405
@@ -348,6 +364,14 @@ export const PLATE_DIMS = {
     1200,
     770
   ],
+  "media/blue/kinnara.webp": [
+    900,
+    1200
+  ],
+  "media/blue/kirtimukha.webp": [
+    811,
+    1200
+  ],
   "media/blue/kitsune.webp": [
     818,
     1200
@@ -367,6 +391,10 @@ export const PLATE_DIMS = {
   "media/blue/kui.webp": [
     799,
     1200
+  ],
+  "media/blue/kumbhakarna.webp": [
+    1200,
+    689
   ],
   "media/blue/kusanagi.webp": [
     1200,
@@ -411,6 +439,10 @@ export const PLATE_DIMS = {
   "media/blue/mafdet.webp": [
     510,
     535
+  ],
+  "media/blue/mahishasura.webp": [
+    1200,
+    876
   ],
   "media/blue/makara.webp": [
     1200,
@@ -487,6 +519,10 @@ export const PLATE_DIMS = {
   "media/blue/nasnas.webp": [
     779,
     1200
+  ],
+  "media/blue/navagunjara.webp": [
+    1200,
+    774
   ],
   "media/blue/necklace-of-harmonia.webp": [
     1000,
@@ -567,6 +603,10 @@ export const PLATE_DIMS = {
   "media/blue/pixiu.webp": [
     1200,
     940
+  ],
+  "media/blue/preta.webp": [
+    1200,
+    685
   ],
   "media/blue/qilin.webp": [
     407,
@@ -884,6 +924,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/airavata.webp": [
+    960,
+    717
+  ],
   "media/red/al.webp": [
     960,
     717
@@ -1072,6 +1116,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/dakini.webp": [
+    960,
+    717
+  ],
   "media/red/djinn.webp": [
     960,
     717
@@ -1200,6 +1248,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/hayagriva.webp": [
+    960,
+    717
+  ],
   "media/red/heart-scarab.webp": [
     960,
     717
@@ -1276,6 +1328,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/kamadhenu.webp": [
+    960,
+    717
+  ],
   "media/red/kamaitachi.webp": [
     960,
     717
@@ -1300,6 +1356,14 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/kinnara.webp": [
+    960,
+    717
+  ],
+  "media/red/kirtimukha.webp": [
+    960,
+    717
+  ],
   "media/red/kitsune.webp": [
     960,
     717
@@ -1317,6 +1381,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/kui.webp": [
+    960,
+    717
+  ],
+  "media/red/kumbhakarna.webp": [
     960,
     717
   ],
@@ -1365,6 +1433,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/mafdet.webp": [
+    960,
+    717
+  ],
+  "media/red/mahishasura.webp": [
     960,
     717
   ],
@@ -1453,6 +1525,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/nasnas.webp": [
+    960,
+    717
+  ],
+  "media/red/navagunjara.webp": [
     960,
     717
   ],
@@ -1545,6 +1621,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/pontianak.webp": [
+    960,
+    717
+  ],
+  "media/red/preta.webp": [
     960,
     717
   ],
@@ -1888,6 +1968,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/airavata-blue.webp": [
+    480,
+    308
+  ],
+  "media/thumbs/airavata-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/al-red.webp": [
     480,
     358
@@ -2224,6 +2312,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/dakini-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/dakini-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/djinn-blue.webp": [
     480,
     609
@@ -2456,6 +2552,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/hayagriva-blue.webp": [
+    456,
+    640
+  ],
+  "media/thumbs/hayagriva-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/heart-scarab-blue.webp": [
     480,
     600
@@ -2600,6 +2704,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/kamadhenu-blue.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/kamadhenu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/kamaitachi-blue.webp": [
     320,
     405
@@ -2648,6 +2760,22 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/kinnara-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/kinnara-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kirtimukha-blue.webp": [
+    432,
+    640
+  ],
+  "media/thumbs/kirtimukha-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/kitsune-blue.webp": [
     436,
     640
@@ -2685,6 +2813,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/kui-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/kumbhakarna-blue.webp": [
+    480,
+    276
+  ],
+  "media/thumbs/kumbhakarna-red.webp": [
     480,
     358
   ],
@@ -2777,6 +2913,14 @@ export const PLATE_DIMS = {
     504
   ],
   "media/thumbs/mafdet-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mahishasura-blue.webp": [
+    480,
+    350
+  ],
+  "media/thumbs/mahishasura-red.webp": [
     480,
     358
   ],
@@ -2941,6 +3085,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/nasnas-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/navagunjara-blue.webp": [
+    480,
+    310
+  ],
+  "media/thumbs/navagunjara-red.webp": [
     480,
     358
   ],
@@ -3113,6 +3265,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/pontianak-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/preta-blue.webp": [
+    480,
+    274
+  ],
+  "media/thumbs/preta-red.webp": [
     480,
     358
   ],
