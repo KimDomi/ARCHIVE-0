@@ -156,6 +156,10 @@ export const PLATE_DIMS = {
     1200,
     860
   ],
+  "media/blue/chaac.webp": [
+    235,
+    350
+  ],
   "media/blue/changeling.webp": [
     1200,
     1085
@@ -175,6 +179,10 @@ export const PLATE_DIMS = {
   "media/blue/cipactli.webp": [
     301,
     361
+  ],
+  "media/blue/coatlicue.webp": [
+    746,
+    1200
   ],
   "media/blue/cockatrice.webp": [
     310,
@@ -347,6 +355,10 @@ export const PLATE_DIMS = {
   "media/blue/hitotsume-kozo.webp": [
     300,
     400
+  ],
+  "media/blue/horned-serpent.webp": [
+    1200,
+    1152
   ],
   "media/blue/huginn-muninn.webp": [
     789,
@@ -536,6 +548,10 @@ export const PLATE_DIMS = {
     294,
     420
   ],
+  "media/blue/manaia.webp": [
+    1200,
+    625
+  ],
   "media/blue/mandrake.webp": [
     900,
     1200
@@ -565,6 +581,10 @@ export const PLATE_DIMS = {
     301
   ],
   "media/blue/mictlan.webp": [
+    1200,
+    1200
+  ],
+  "media/blue/mictlantecuhtli.webp": [
     1200,
     1200
   ],
@@ -700,6 +720,10 @@ export const PLATE_DIMS = {
     884,
     976
   ],
+  "media/blue/piasa.webp": [
+    682,
+    439
+  ],
   "media/blue/pishacha.webp": [
     727,
     1200
@@ -739,6 +763,10 @@ export const PLATE_DIMS = {
   "media/blue/rahu.webp": [
     640,
     1200
+  ],
+  "media/blue/rainbow-serpent.webp": [
+    500,
+    375
   ],
   "media/blue/rakshasa.webp": [
     1200,
@@ -912,6 +940,10 @@ export const PLATE_DIMS = {
     866,
     1200
   ],
+  "media/blue/tlaltecuhtli.webp": [
+    980,
+    1200
+  ],
   "media/blue/tomte.webp": [
     493,
     550
@@ -1023,6 +1055,14 @@ export const PLATE_DIMS = {
   "media/blue/xingtian.webp": [
     687,
     556
+  ],
+  "media/blue/xiuhcoatl.webp": [
+    900,
+    1200
+  ],
+  "media/blue/xolotl.webp": [
+    590,
+    559
   ],
   "media/blue/xuanwu.webp": [
     1200,
@@ -1256,6 +1296,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/chaac.webp": [
+    960,
+    717
+  ],
   "media/red/changeling.webp": [
     960,
     717
@@ -1285,6 +1329,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/cipactli.webp": [
+    960,
+    717
+  ],
+  "media/red/coatlicue.webp": [
     960,
     717
   ],
@@ -1488,6 +1536,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/horned-serpent.webp": [
+    960,
+    717
+  ],
   "media/red/huginn-muninn.webp": [
     960,
     717
@@ -1688,6 +1740,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/manaia.webp": [
+    960,
+    717
+  ],
   "media/red/mandrake.webp": [
     960,
     717
@@ -1721,6 +1777,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/mictlan.webp": [
+    960,
+    717
+  ],
+  "media/red/mictlantecuhtli.webp": [
     960,
     717
   ],
@@ -1872,6 +1932,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/piasa.webp": [
+    960,
+    717
+  ],
   "media/red/pishacha.webp": [
     960,
     717
@@ -1913,6 +1977,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/rahu.webp": [
+    960,
+    717
+  ],
+  "media/red/rainbow-serpent.webp": [
     960,
     717
   ],
@@ -2100,6 +2168,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/tlaltecuhtli.webp": [
+    960,
+    717
+  ],
   "media/red/tokoloshe.webp": [
     960,
     717
@@ -2213,6 +2285,14 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/xingtian.webp": [
+    960,
+    717
+  ],
+  "media/red/xiuhcoatl.webp": [
+    960,
+    717
+  ],
+  "media/red/xolotl.webp": [
     960,
     717
   ],
@@ -2608,6 +2688,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/chaac-blue.webp": [
+    235,
+    350
+  ],
+  "media/thumbs/chaac-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/changeling-blue.webp": [
     480,
     434
@@ -2657,6 +2745,14 @@ export const PLATE_DIMS = {
     361
   ],
   "media/thumbs/cipactli-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/coatlicue-blue.webp": [
+    398,
+    640
+  ],
+  "media/thumbs/coatlicue-red.webp": [
     480,
     358
   ],
@@ -3029,6 +3125,14 @@ export const PLATE_DIMS = {
     400
   ],
   "media/thumbs/hitotsume-kozo-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/horned-serpent-blue.webp": [
+    480,
+    461
+  ],
+  "media/thumbs/horned-serpent-red.webp": [
     480,
     358
   ],
@@ -3420,6 +3524,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/manaia-blue.webp": [
+    480,
+    250
+  ],
+  "media/thumbs/manaia-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/mandrake-blue.webp": [
     480,
     640
@@ -3485,6 +3597,14 @@ export const PLATE_DIMS = {
     480
   ],
   "media/thumbs/mictlan-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mictlantecuhtli-blue.webp": [
+    480,
+    480
+  ],
+  "media/thumbs/mictlantecuhtli-red.webp": [
     480,
     358
   ],
@@ -3768,6 +3888,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/piasa-blue.webp": [
+    480,
+    309
+  ],
+  "media/thumbs/piasa-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/pishacha-blue.webp": [
     388,
     640
@@ -3849,6 +3977,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/rahu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/rainbow-serpent-blue.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/rainbow-serpent-red.webp": [
     480,
     358
   ],
@@ -4208,6 +4344,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/tlaltecuhtli-blue.webp": [
+    480,
+    588
+  ],
+  "media/thumbs/tlaltecuhtli-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/tokoloshe-red.webp": [
     480,
     358
@@ -4433,6 +4577,22 @@ export const PLATE_DIMS = {
     388
   ],
   "media/thumbs/xingtian-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/xiuhcoatl-blue.webp": [
+    480,
+    640
+  ],
+  "media/thumbs/xiuhcoatl-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/xolotl-blue.webp": [
+    480,
+    455
+  ],
+  "media/thumbs/xolotl-red.webp": [
     480,
     358
   ],

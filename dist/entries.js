@@ -20759,6 +20759,666 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — St John\'s College Gate Yales (1511)', url: 'https://commons.wikimedia.org/wiki/File:Cambridge_St_John\'s_College_Main_Gate_02.jpg' }
       ]
     }
+  },
+  {
+    id: 'coatlicue',
+    no: 312,
+    nameKo: '코아틀리쿠에',
+    nameEn: 'COATLICUE',
+    nameOrig: 'Cōātlīcue',
+    aliases: ['뱀 치마 여신', '아즈텍 대지모신'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '괴수'],
+    summary: '잘린 목에서 솟구친 두 마리 방울뱀 머리가 마주 보고 뱀으로 짠 치마와 해골 목걸이를 두른 아즈텍 신화의 대지와 생사의 여신.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '테노치티틀란 대석조 여신상(15세기 말, 멕시코 국립인류학박물관) 및 《피렌체 코덱스》',
+      culture: '메소아메리카 아즈텍(메시카) 대지·탄생·희생 신앙',
+      spread: '중앙 멕시코(테노치티틀란)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/coatlicue.webp',
+      epigraph: '그녀의 잘린 목에서 솟구친 두 마리 방울뱀이 마주 보며 혀를 내밀 때, 대지는 생명을 낳는 동시에 삼켰다.',
+      paragraphs: [
+        '고고학 박물관 수장고의 야간 진동 센서와 보안 영상 기록이다. 무게 24톤의 안산암 석상이 세워진 전시실 바닥에서 자정 무렵 지진파 없는 저주파 울림이 감지됐고, 카메라에는 석상 치마 자락을 이룬 수십 마리 돌뱀들이 미세하게 꿈틀대는 잔상이 포착됐다.',
+        '이튿날 아침 전시실 문턱에는 정체불명의 독수리 깃털 뭉치 하나가 놓여 있었으며, 석상 받침대 주변 습도는 비 온 숲처럼 95퍼센트까지 올라 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Coatlicue.png (CC BY-SA 4.0)
+      image: 'media/blue/coatlicue.webp',
+      caption: '멕시코 국립인류학박물관 소장 아즈텍 코아틀리쿠에 거대 석조상 — 두 방울뱀 머리, 해골 허리띠, 뱀 치마 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '코아틀리쿠에(Cōātlīcue, ‘뱀 치마를 입은 여인’)는 아즈텍 신화의 대지모신으로, 삶과 죽음, 풍요와 파괴의 순환을 동시에 상징하는 장엄하고 두려운 여신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1790년 멕시코시티 소칼로 광장 지하에서 발굴된 높이 2.5미터의 거대 안산암 석조상이 가장 유명하다. 잘린 목에서 피가 분출해 두 마리 방울뱀 머리가 마주 보며 얼굴을 이루고, 잘린 손과 심장 목걸이, 뱀 치마, 재규어 발톱을 지녔다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '코아테펙 산에서 신전을 쓸다가 하늘에서 떨어진 깃털 뭉치를 품에 넣은 뒤 전쟁과 태양의 신 우이칠로포치틀리를 잉태했다. 이를 불명예로 여긴 딸 코욜샤우키와 400명의 아들이 어머니를 공격했으나, 완전 무장한 채 태어난 우이칠로포치틀리가 이들을 물리쳤다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '메소아메리카 조각 예술의 최고 걸작으로 꼽히며, 라틴아메리카 문학과 현대 신화 창작물에서 태초 대지모신의 상징으로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Cōātlīcue', url: 'https://en.wikipedia.org/wiki/C%C5%8D%C4%81tl%C4%ABcue' },
+        { label: 'Wikimedia Commons — Coatlicue statue (MNA Mexico)', url: 'https://commons.wikimedia.org/wiki/File:Coatlicue.png' }
+      ]
+    }
+  },
+  {
+    id: 'tlaltecuhtli',
+    no: 313,
+    nameKo: '틀랄테쿠틀리',
+    nameEn: 'TLALTECUHTLI',
+    nameOrig: 'Tlāltecuhtli',
+    aliases: ['대지 괴수신', '대지의 주인'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '괴수'],
+    summary: '두꺼비와 악어, 재규어의 발톱을 지니고 부싯돌 칼을 혀처럼 내민 채 밤마다 태양을 삼키고 새벽마다 다시 낳는 아즈텍의 대지 괴수신.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '템플로 마요르 채색 거대 석판(1502년경, 멕시코시티) 및 《코덱스 보르보니쿠스》',
+      culture: '메소아메리카 아즈텍 창세·대지 희생 신앙',
+      spread: '중앙 멕시코(테노치티틀란)',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tlaltecuhtli.webp',
+      epigraph: '해가 서쪽 지평선으로 가라앉는 순간, 땅바닥에 웅크린 거대한 입이 부싯돌 혀를 내밀어 태양을 통째로 삼켰다.',
+      paragraphs: [
+        '화산 지대 유적 발굴 현장의 야간 지중 레이더 스캔 기록이다. 지표 3미터 아래 묻힌 대형 석판 위로 팔꿈치와 무릎에 해골을 단 웅크린 형상이 열화상에 뚜렷하게 떠올랐고, 입 부분에서 부싯돌 칼날 모양의 붉은 열기가 솟구쳤다.',
+        '그날 밤 주변 토양에서는 이유 없는 진동과 함께 빗물이 땅속으로 순식간에 빨려 들어가는 이상 배수 현상이 새벽 해가 뜰 때까지 이어졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Tlaltecuhtli_monolith.jpg (CC0)
+      image: 'media/blue/tlaltecuhtli.webp',
+      caption: '멕시코시티 템플로 마요르 발굴 틀랄테쿠틀리 채색 거대 석판(1502년경) — 웅크린 자세로 부싯돌 혀를 내민 대지의 신 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '틀랄테쿠틀리(Tlāltecuhtli, ‘대지의 주인’)는 아즈텍 신화에서 두꺼비·악어·재규어의 특징을 결합한 거대한 대지 괴수이자 창세의 신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '2006년 멕시코시티 템플로 마요르(대신전) 앞에서 발굴된 12톤 규모의 채색 거대 석판이 대표적 도상이다. 웅크린 출산 자세로 입에서 부싯돌 칼(테크파틀) 혀를 내밀고 팔꿈치와 무릎마다 해골 장식을 달았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '창세 신화에서 케찰코아틀과 테스카틀리포카가 태초의 바다에 떠 있던 괴수 틀랄테쿠틀리의 몸을 둘로 찢어 대지와 하늘을 만들었다. 그 고통을 달래기 위해 인간은 피와 제물을 바쳐야 했으며, 매일 저녁 태양을 삼켰다가 아침에 다시 낳는다고 믿었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '2006년 대형 석판 발굴 이후 아즈텍 우주관과 생사 순환을 대표하는 핵심 신격으로 학계와 대중문화에서 널리 재조명되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tlaltecuhtli', url: 'https://en.wikipedia.org/wiki/Tlaltecuhtli' },
+        { label: 'Templo Mayor / Commons — Tlaltecuhtli monolith', url: 'https://commons.wikimedia.org/wiki/File:Tlaltecuhtli_monolith.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'xiuhcoatl',
+    no: 314,
+    nameKo: '시우코아틀',
+    nameEn: 'XIUHCOATL',
+    nameOrig: 'Xiuhcōātl',
+    aliases: ['불의 뱀', '터키석 화염뱀'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '드래곤', '신격'],
+    summary: '굽은 코와 마디진 꼬리에서 타오르는 불꽃을 뿜으며 태양신 우이칠로포치틀리의 살아 있는 화염 무기로 휘둘러진 아즈텍의 터키석 불뱀.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '아즈텍 석조 시우코아틀 조각(대영박물관)·태양의 돌 및 《피렌체 코덱스》',
+      culture: '메소아메리카 아즈텍 태양·불·가뭄 신앙',
+      spread: '중앙 멕시코 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/xiuhcoatl.webp',
+      epigraph: '전쟁의 신이 손에 쥔 터키석 뱀이 몸을 곧게 펴는 순간, 밤하늘의 별들이 불길에 휩싸여 산 아래로 굴러떨어졌다.',
+      paragraphs: [
+        '고원 지대 마른 번개 관측소의 초고속 카메라가 잡아낸 이상 방전 현상이다. 구름 없는 맑은 밤하늘에서 청록빛과 주황빛이 뒤섞인 굵은 화염 띠가 사선으로 내리꽂혔는데, 느린 화면 속 선단부에는 말려 올라간 주둥이와 톱니 모양 마디를 지닌 거대한 뱀 머리가 뚜렷했다.',
+        '그 불줄기가 스친 암벽 위에는 유리질로 녹아내린 청록색 광물 띠가 길게 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Xiuhcoatl_British_Museum.jpg (CC BY-SA 3.0)
+      image: 'media/blue/xiuhcoatl.webp',
+      caption: '대영박물관 소장 아즈텍 화염 뱀 시우코아틀(Xiuhcōātl) 석조 조각 — 말려 올라간 주둥이와 마디진 화염 꼬리 도상 (CC BY-SA 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '시우코아틀(Xiuhcōātl, ‘터키석 뱀’·‘불의 뱀’)은 아즈텍 신화에서 불꽃과 가뭄, 태양의 빛줄기를 구현한 신화적 화염 뱀이자 전쟁의 신 우이칠로포치틀리의 살아 있는 무기이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나와틀어 ‘시우이틀(xihuitl)’은 터키석·불·혜성·해(년)를 동시에 뜻한다. 아즈텍 ‘태양의 돌(아즈텍 달력)’ 가장자리를 두 마리의 시우코아틀이 양쪽에서 감싸며 태양을 하늘로 나르는 모습으로 새겨져 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '우이칠로포치틀리가 탄생하자마자 시우코아틀을 번개처럼 휘둘러 누나 코욜샤우키의 목을 베고 400명의 형제(별들)를 쫓아냈다. 또한 불의 신 시우테쿠틀리의 영적 화신(나우알)이기도 하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아즈텍 태양의 돌 문양과 불의 뱀 무기 모티프로 신화 기반 게임과 판타지 문학에서 화염룡·신기의 원형으로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Xiuhcoatl', url: 'https://en.wikipedia.org/wiki/Xiuhcoatl' },
+        { label: 'British Museum / Commons — Xiuhcoatl stone sculpture', url: 'https://commons.wikimedia.org/wiki/File:Xiuhcoatl_British_Museum.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'xolotl',
+    no: 315,
+    nameKo: '숄로틀',
+    nameEn: 'XOLOTL',
+    nameOrig: 'Xōlotl',
+    aliases: ['개머리 저승신', '번개 개신'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '괴수'],
+    summary: '털 없는 검은 개의 머리와 뒤집힌 발을 지니고 번개와 불운, 쌍둥이를 관장하며 밤마다 태양을 지하 세계로 안내하는 케찰코아틀의 쌍둥이 신.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '15세기 《코덱스 보르지아》·《코덱스 보르보니쿠스》 및 《피렌체 코덱스》',
+      culture: '메소아메리카 아즈텍 개(숄로이츠쿠인틀리)·금성·저승 인도 신앙',
+      spread: '중앙 멕시코 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/xolotl.webp',
+      epigraph: '저승의 강 앞에 선 망자 곁으로 털 없는 검은 개가 다가오면, 그 뒤집힌 발자국을 따라 어둠을 건너라.',
+      paragraphs: [
+        '폭우 속 산간 공동묘지 외곽 CCTV에 찍힌 짧은 장면이다. 벼락이 연달아 내리치던 밤, 철제 담장 너머에 털이 하나도 없는 검은 들개 한 마리가 뒷발로 서서 붉은 혀를 내밀고 서 있었는데, 발가락이 모두 뒤쪽으로 꺾여 있었다.',
+        '그 개가 묘지 안쪽으로 걸어 들어간 직후 수일간 이어지던 정전이 복구됐고, 다음 날 아침 진흙길에는 앞뒤가 반대로 찍힌 선명한 발자국만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Xolotl_from_Codex_Borgia.jpg (Public domain)
+      image: 'media/blue/xolotl.webp',
+      caption: '15세기 메소아메리카 채색 사본 《코덱스 보르지아》 도판 — 검은 개의 머리와 깃털 장식, 발톱을 지닌 숄로틀 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '숄로틀(Xōlotl)은 아즈텍 신화에서 개 머리를 한 남성의 모습으로 묘사되는 불과 번개, 죽음, 쌍둥이, 기형의 신이며, 저녁별(금성)과 저승 인도자 역할을 맡는다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '깃털 달린 뱀 케찰코아틀(샛별)의 쌍둥이 형제로, 《코덱스 보르지아》와 《피렌체 코덱스》에 검은 개 머리와 찢어진 귀, 뒤집힌 발을 한 모습으로 그려졌다. 멕시코 고유 견종 ‘숄로이츠쿠인틀리’와 도롱뇽 ‘아홀로틀’의 이름이 그에게서 유래했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '다섯 번째 태양을 움직이기 위해 신들이 스스로 희생해야 했을 때, 숄로틀은 죽기를 두려워해 옥수수, 용설란, 그리고 물속의 도롱뇽(아홀로틀)으로 차례로 변신해 도망쳤으나 끝내 붙잡혔다. 밤에는 태양을 지하 세계 믹틀란으로 무사히 통과시키는 수호자이기도 하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '아홀로틀(우파루파)의 신화적 기원이자 아즈텍 저승 안내자로 애니메이션과 게임, 신화 백과에 자주 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Xolotl', url: 'https://en.wikipedia.org/wiki/Xolotl' },
+        { label: 'Codex Borgia / Commons — Xolotl', url: 'https://commons.wikimedia.org/wiki/File:Xolotl_from_Codex_Borgia.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mictlantecuhtli',
+    no: 316,
+    nameKo: '믹틀란테쿠틀리',
+    nameEn: 'MICTLANTECUHTLI',
+    nameOrig: 'Mictlāntēcutli',
+    aliases: ['믹틀란의 주인', '아즈텍 해골신'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '언데드'],
+    summary: '피 묻은 해골과 튀어나온 눈알, 뼈 장식을 두르고 지하 세계 최하층 믹틀란을 다스리며 올빼미·박쥐·거미를 거느리는 아즈텍 죽음의 왕.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '15세기 《코덱스 보르지아》(56쪽) 및 템플로 마요르 독수리 전사의 집 대형 토우 조각',
+      culture: '메소아메리카 아즈텍 저승(믹틀란) 및 조상 제의 신앙',
+      spread: '중앙 멕시코 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mictlantecuhtli.webp',
+      epigraph: '아홉 겹 지하의 끝에 도달한 영혼이 마주하는 왕좌 위에는, 눈알을 목걸이처럼 두른 해골 군주가 앉아 있다.',
+      paragraphs: [
+        '지하 유적 수장고에서 발굴된 대형 점토 인형의 보존 처리 중 일어난 이상 현상 기록이다. 작업실 조명이 꺼진 밤, 열화상 카메라에 뼈와 간이 드러난 해골형 조각상 주위로 수십 마리의 검은 올빼미와 박쥐 떼가 소리 없이 선회하는 모습이 찍혔다.',
+        '밀폐된 수장고 창문은 단 하나도 열려 있지 않았으며, 아침에 출근한 보존 처리사는 조각상의 벌어진 턱 아래서 방금 떨어진 듯한 부엉이 깃털 세 개를 발견했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg (Public domain)
+      image: 'media/blue/mictlantecuhtli.webp',
+      caption: '15세기 채색 사본 《코덱스 보르지아》 56쪽 — 삶과 죽음의 순환을 상징하며 케찰코아틀과 등을 맞댄 해골 신 믹틀란테쿠틀리(좌측) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '믹틀란테쿠틀리(Mictlāntēcutli, ‘믹틀란의 주인’)는 아즈텍 신화에서 죽은 자들의 영혼이 머무는 지하 세계 최하층 믹틀란(Mictlān)을 아내 믹테카시우아틀과 함께 다스리는 죽음의 왕이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《코덱스 보르지아》와 《코덱스 페예르바리-마이어》, 테노치티틀란의 대형 점토 조각상에서 살점이 벗겨진 해골, 피 묻은 뼈, 눈알이 박힌 머리장식과 종이 깃발을 두른 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전사나 출산으로 죽지 않은 평범한 인간들은 사후 4년에 걸쳐 아홉 겹의 험난한 저승을 통과한 뒤 믹틀란테쿠틀리 앞에 이르러 영원한 안식에 들었다. 케찰코아틀이 인류를 다시 창조하기 위해 믹틀란에서 옛 인간의 뼈를 훔쳐 달아난 신화가 유명하다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '멕시코 ‘죽은 자의 날(Día de los Muertos)’ 해골 문화의 고대적 뿌리 중 하나로 꼽히며, 현대 판타지와 게임에서 해골 군주 신격으로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mictlāntēcutli', url: 'https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli' },
+        { label: 'Codex Borgia (p.56) / Commons — Mictlantecuhtli & Quetzalcoatl', url: 'https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'chaac',
+    no: 317,
+    nameKo: '차크',
+    nameEn: 'CHAAC',
+    nameOrig: 'Chaahk / Chaac',
+    aliases: ['마야 비의 신', '차악'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '수생'],
+    summary: '길게 굽은 코와 파충류 비늘을 지니고 번개 도끼로 구름을 내리쳐 우기의 폭우와 천둥을 불러오는 고대 마야 신화의 비와 번개의 신.',
+    culture: ['마야 신화'],
+    origin: {
+      firstRecorded: '12세기 마야 《드레스덴 코덱스》 및 우슈말·치첸이트사 석조 가면 부조',
+      culture: '메소아메리카 마야 농경·우기·세노테(석회동굴 샘) 신앙',
+      spread: '유카탄반도·과테말라·벨리즈·온두라스 마야 문명권',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/chaac.webp',
+      epigraph: '건기의 하늘 위로 굽은 코의 석조 가면이 젖어 들기 시작하면, 번개 도끼가 구름을 가르고 폭우가 쏟아진다.',
+      paragraphs: [
+        '유카탄반도 밀림 속 천연 석회동굴 샘(세노테) 수위 관측소의 야간 기록이다. 석 달간 비가 끊겨 바닥이 드러난 동굴 수면 위로, 짙은 청색 피부에 길게 굽은 코를 지닌 인형이 불타는 붉은 횃불 도끼를 치켜든 잔상이 낙뢰 섬광과 함께 0.2초간 찍혔다.',
+        '그 순간 동굴 바깥 밀림에 앞이 보이지 않을 정도의 집중호우가 쏟아졌고, 마른 세노테는 하룻밤 만에 만수위를 회복했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Chac_c%C3%B3dice_maya.jpg (Public domain)
+      image: 'media/blue/chaac.webp',
+      caption: '12세기 마야 채색 사본 《드레스덴 코덱스》 도판 — 길게 굽은 코와 푸른 몸을 지니고 불타는 횃불·번개 도끼를 든 비의 신 차크 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '차크(Chaac, 고전 마야어 차아크·Chaahk)는 고대 마야 문명에서 비와 번개, 천둥, 그리고 농경의 풍요를 관장하는 가장 중요한 자연신 중 하나이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '《드레스덴 코덱스》와 《마드리드 코덱스》 등 현존 마야 사본에 가장 빈번하게 등장하며, 유카탄반도 우슈말과 치첸이트사의 신전 벽면 곳곳에 길게 굽은 코를 특징으로 하는 차크 가면 석조 부조가 새겨져 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '파충류와 양서류의 특징을 지닌 푸른 신격으로, 손에 든 번개 도끼(또는 뱀 모양 무기)로 먹구름을 내리쳐 비와 천둥을 일으킨다. 아즈텍의 비의 신 틀랄록(Tlaloc)에 대응하며, 동서남북 사방의 네 차크로 분화해 숭배되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《스마이트》 등 신화 기반 게임과 라틴아메리카 대중문화에서 번개 도끼를 휘두르는 마야 폭풍 신으로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Chaac', url: 'https://en.wikipedia.org/wiki/Chaac' },
+        { label: 'Dresden Codex / Commons — Chaac', url: 'https://commons.wikimedia.org/wiki/File:Chac_c%C3%B3dice_maya.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'piasa',
+    no: 318,
+    nameKo: '피아사',
+    nameEn: 'PIASA',
+    nameOrig: 'Piasa Bird / Païssa',
+    aliases: ['피아사 새', '인면익룡'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '드래곤', '키메라'],
+    summary: '사슴의 뿔과 수염 난 사람의 얼굴, 비늘 몸통, 거대한 날개, 몸을 휘감는 긴 꼬리를 지닌 채 미시시피강 절벽 암각화로 기록된 북미 원주민의 식인 괴수.',
+    culture: ['북미 원주민 민속(일리니·마이애미족)'],
+    origin: {
+      firstRecorded: '자크 마르케트 신부 1673년 미시시피강 탐험 일지 및 윌리엄 맥애덤스 판화(1887)',
+      culture: '북미 미시시피강 유역 일리니족(Illiniwek) 암각화·수중표범(Underwater Panther) 전승',
+      spread: '미국 일리노이 알턴 및 미시시피강 상류',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/piasa.webp',
+      epigraph: '강 절벽에 붉고 푸르게 그려진 뿔 달린 날개 짐승은, 카누가 물살을 지날 때마다 하늘에서 발톱을 내렸다.',
+      paragraphs: [
+        '대형 하천 석회암 절벽 부근의 야간 선박 레이더와 열화상 기록이다. 강폭 1킬로미터 상공을 가로질러 사슴 뿔을 단 거대한 날개 생물이 저공 비행했는데, 몸통보다 두 배는 긴 비늘 꼬리가 등 뒤를 크게 휘감은 채 물 위를 스쳤다.',
+        '그 그림자가 지나간 절벽 하단에서는 다음 날 아침 낡은 광산 갱도 입구에서 정체를 알 수 없는 거대한 독수리 발톱 자국과 뜯긴 사슴 뼈들이 발견됐다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:McAdams(1887)-p007-Piasa.png (Public domain)
+      image: 'media/blue/piasa.webp',
+      caption: '윌리엄 맥애덤스(William McAdams)의 1887년 저서 《고대 민족의 기록》 동판화 〈피아사(THE PIASA)〉 — 사슴 뿔, 수염 난 얼굴, 날개와 긴 꼬리를 지닌 괴수 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '피아사(Piasa, ‘인간을 삼키는 새’)는 북미 일리노이주 알턴 인근 미시시피강 석회암 절벽에 그려져 있던 거대한 원주민 암각화 속 날개 달린 괴수이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '1673년 프랑스 탐험가 자크 마르케트 신부가 미시시피강을 내려가다 절벽에 붉은색·녹색·검은색으로 선명히 그려진 두 마리의 괴수 암각화를 목격하고 상세히 기록한 것이 최초의 문헌이다. 원본 암각화는 19세기 채석 작업으로 소실되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '사슴의 뿔, 붉은 눈, 수염 난 얼굴, 비늘로 덮인 몸, 독수리 발톱, 그리고 온몸을 휘감아 다리 사이로 빠져나오는 긴 물고기 꼬리를 지녔다고 묘사된다. 일리니족 전설에서는 추장 와토가가 독화살로 이 식인 괴수를 퇴치했다고 전해지며, 북미 원주민의 ‘수중 표범’ 신앙과 연결된다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '알턴 절벽에 대형 복원 벽화가 그려져 지역 상징이 되었으며, 북미 대표 드래곤형 키메라로 신화 백과와 창작물에 널리 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Piasa', url: 'https://en.wikipedia.org/wiki/Piasa' },
+        { label: 'Wikimedia Commons — McAdams (1887) The Piasa', url: 'https://commons.wikimedia.org/wiki/File:McAdams(1887)-p007-Piasa.png' }
+      ]
+    }
+  },
+  {
+    id: 'horned-serpent',
+    no: 319,
+    nameKo: '뿔뱀',
+    nameEn: 'HORNED SERPENT',
+    nameOrig: 'Horned Serpent / Uktena / Misiginebig',
+    aliases: ['우크테나', '뿔 달린 대사'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '드래곤', '수생'],
+    summary: '사슴 뿔과 번쩍이는 이마의 수정(울룬수티)을 지니고 호수와 강 깊은 곳에 살며 천둥새(썬더버드)와 영원히 대립하는 북미 원주민의 수중 대사.',
+    culture: ['북미 원주민 신화(체로키·알곤킨·푸에블로)'],
+    origin: {
+      firstRecorded: '카사스 그란데스 채색 토기(1280~1450년경) 및 북미 동부·남서부 원주민 구전(체로키 우크테나)',
+      culture: '북미 원주민 수중 세계·비·천둥새 대립 우주론',
+      spread: '북미 오대호·남동부·남서부 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/horned-serpent.webp',
+      epigraph: '검은 호수 수면 아래에서 수정처럼 빛나는 이마와 사슴 뿔이 떠오르면, 하늘 끝에서는 곧장 천둥새의 날개가 번개를 부른다.',
+      paragraphs: [
+        '오대호 인근 심수 호수의 수중 음파 탐지기 및 원격 카메라 기록이다. 폭풍우가 몰려오던 밤 수심 40미터 지점에서, 길게 갈라진 뿔을 이마에 얹고 눈 사이에서 백색 수정처럼 강한 빛을 발하는 거대한 비늘 뱀이 수면을 향해 솟구쳤다.',
+        '그 직후 호수 한가운데로 마른 벼락 세 발이 동시에 내리꽂혔고, 파도가 가라앉은 수면 위에는 무지갯빛 비늘 조각 하나만 떠 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Stati_uniti_o_messico,_casas_grandes,_giara_con_due_serpenti_piumati_e_cornuti,_uccelli_e_motivi_a_P,_new_mexico_o_chihuahua,_1280-1450_ca.jpg (CC BY 3.0)
+      image: 'media/blue/horned-serpent.webp',
+      caption: '1280~1450년경 카사스 그란데스(뉴멕시코·치와와) 채색 토기 항아리 — 머리 위로 굽은 뿔을 단 북미 원주민 뿔뱀 도상 (CC BY 3.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '뿔뱀(Horned Serpent)은 북미 대륙 전역의 원주민 신화에 광범위하게 등장하는 거대한 수중 뱀·용으로, 사슴 같은 뿔과 빛나는 비늘을 지니며 물과 지하 세계, 비와 번개를 다스린다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '알곤킨족의 ‘미시기네빅’, 체로키족의 ‘우크테나(Uktena)’, 푸에블로족의 ‘아와뉴(Avanyu)’ 등 각 부족마다 고유한 이름으로 불리며, 13~15세기 미시시피 문화권과 카사스 그란데스 토기·석판에 선명한 도상이 남아 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '하늘을 지배하는 천둥새(썬더버드)와 영원한 숙적 관계를 이루며 폭풍과 홍수를 일으킨다. 체로키 전승의 우크테나는 이마 한가운데에 다이아몬드처럼 빛나는 수정 ‘울룬수티’를 지녀, 이를 얻는 자는 예지력과 큰 주술력을 얻지만 그 숨결만 맡아도 목숨을 잃는다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《신비한 동물사전》 시리즈와 북미 신화 판타지 작품에서 북미 대륙을 대표하는 수중 용 원형으로 널리 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Horned Serpent', url: 'https://en.wikipedia.org/wiki/Horned_Serpent' },
+        { label: 'Wikimedia Commons — Casas Grandes Horned Serpent Jar (1280-1450)', url: 'https://commons.wikimedia.org/wiki/File:Stati_uniti_o_messico,_casas_grandes,_giara_con_due_serpenti_piumati_e_cornuti,_uccelli_e_motivi_a_P,_new_mexico_o_chihuahua,_1280-1450_ca.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'manaia',
+    no: 320,
+    nameKo: '마나이아',
+    nameEn: 'MANAIA',
+    nameOrig: 'Manaia',
+    aliases: ['마오리 수호령', '새머리 마나이아'],
+    region: 'americas-other',
+    regionLabel: 'OCEANIA',
+    caseType: 'entity',
+    tags: ['신격', '키메라', '유령'],
+    summary: '새의 머리와 인간의 몸, 물고기의 꼬리를 지니고 세 손가락을 펼친 채 하늘과 땅, 바다와 영계 사이를 오가는 마오리 신화의 수호령.',
+    culture: ['마오리 신화', '폴리네시아 전승'],
+    origin: {
+      firstRecorded: '뉴질랜드 마오리 전통 목조 조각(파레·포우포우 문설주) 및 구전 전승',
+      culture: '뉴질랜드 마오리족 영계 전령·벽사 조각(화카이로) 신앙',
+      spread: '뉴질랜드(아오테아로아) 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/manaia.webp',
+      epigraph: '새의 부리와 물고기 꼬리를 지닌 수호령이 문설주 양옆에 서 있으면, 산 자와 죽은 자의 경계는 결코 무너지지 않는다.',
+      paragraphs: [
+        '뉴질랜드 해안 전통 회관(마라에) 복원 현장의 야간 보안 영상이다. 태풍으로 정전이 된 새벽, 문설주 양옆에 조각된 측면 부조에서 조개껍데기 눈(파우아)이 달빛을 받아 푸르게 번쩍이더니 새 부리와 세 손가락을 한 얇은 그림자 한 쌍이 문 앞을 가로질러 섰다.',
+        '그 밤 해일이 마을 방파제를 넘었으나, 유독 그 회관 마당 문턱 앞에서는 물결이 양옆으로 갈라져 단 한 방울의 바닷물도 안으로 들지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg (CC BY-SA 4.0)
+      image: 'media/blue/manaia.webp',
+      caption: '뉴질랜드 호키티카 마오리 전통 목조 조각(파레/포우포우) — 중앙 인물의 양옆을 감싸 지키는 측면 새머리 수호령 마나이아(Manaia) (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마나이아(Manaia)는 뉴질랜드 마오리 신화와 전통 목조 조각(화카이로)에 등장하는 영적 수호 존재로, 보통 새의 머리, 인간의 몸통, 물고기의 꼬리를 지닌 측면 모습으로 표현된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '새(하늘), 인간(땅), 물고기(바다)의 세 영역이 하나로 결합된 도상으로, 마오리 집회소(화레누이)의 문설주와 기둥, 녹옥(포우나무) 펜던트에 널리 새겨져 왔다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '이승의 인간 세계와 저승의 영계 사이를 오가는 메신저이자 악령으로부터 사람과 가문을 지키는 강력한 수호령(카이티아키)으로 여겨진다. 손가락이 셋으로 그려지는데, 이는 탄생·삶·죽음의 순환(또는 하늘·땅·바다의 균형)을 상징한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '뉴질랜드 마오리 전통 예술과 보석 공예(포우나무 목걸이)의 대표적 상징 문양으로 오늘날에도 널리 계승되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Manaia (mythology)', url: 'https://en.wikipedia.org/wiki/Manaia_(mythology)' },
+        { label: 'Wikimedia Commons — Wooden Maori carving of Manaia (Hokitika)', url: 'https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'rainbow-serpent',
+    no: 321,
+    nameKo: '무지개 뱀',
+    nameEn: 'RAINBOW SERPENT',
+    nameOrig: 'Rainbow Serpent / Yingarna / Wagyl',
+    aliases: ['레인보우 서펀트', '와길'],
+    region: 'americas-other',
+    regionLabel: 'OCEANIA',
+    caseType: 'entity',
+    tags: ['드래곤', '신격', '수생'],
+    summary: '태초의 꿈의 시대(드림타임)에 메마른 대지를 미끄러져 지나며 강과 계곡, 웅덩이를 빚어내고 비와 무지개를 관장하는 호주 원주민 신화의 창조 대사.',
+    culture: ['호주 원주민 신화(드림타임)'],
+    origin: {
+      firstRecorded: '호주 아넘랜드·킴벌리 고대 원주민 황토 암각화(수천 년 전~) 및 대륙 전역 구전 신화',
+      culture: '호주 원주민(애버리지니) 꿈의 시대(Dreamtime) 창조·수원 신앙',
+      spread: '오스트레일리아 대륙 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/rainbow-serpent.webp',
+      epigraph: '마른 사막의 바위 웅덩이 위로 붉고 노란 무지개가 땅에 닿으면, 땅속에서 잠자던 태초의 거대 뱀이 비를 몰고 깨어난다.',
+      paragraphs: [
+        '호주 내륙 사막 협곡의 기상 위성 및 지상 타임랩스 기록이다. 2년간 비 한 방울 내리지 않던 암반 웅덩이 위로, 비구름도 없는데 선명한 무지개 아치가 수면에서 솟아올라 협곡 전체를 S자 곡선으로 가로질렀다.',
+        '그 무지개가 바위 벽면을 스쳐 지나간 직후 건조한 협곡 바닥에서 지하수가 터져 나와 굽이치는 강줄기를 이루었고, 절벽에는 황토빛 거대 뱀의 윤곽이 물에 젖어 선명히 드러났다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg (CC BY 2.5)
+      image: 'media/blue/rainbow-serpent.webp',
+      caption: '호주 원주민(애버리지니) 고대 황토 암각화 〈무지개 뱀(Rainbow Serpent)〉 — 붉은 황토와 노란 안료로 그려진 창조의 대사 (CC BY 2.5)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '무지개 뱀(Rainbow Serpent)은 오스트레일리아 대륙 전역의 원주민(애버리지니) 신화에 공통으로 등장하는 태초의 창조신이자 물과 비, 생명과 법의 수호자이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아넘랜드의 ‘잉가르나(Yingarna)’·‘응갈료드(Ngalyod)’, 서호주의 ‘와길(Wagyl)’, 중앙 사막의 ‘와남비(Wanambi)’ 등 지역마다 다양한 이름으로 불리며, 수천 년 이상 된 원주민 암각화에서 세계에서 가장 오래 지속된 종교 도상 중 하나로 확인된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '태초의 ‘꿈의 시대(Dreamtime)’에 땅속에서 깨어난 거대한 뱀이 평평한 대지를 기어 다니며 강과 협곡, 산맥과 물웅덩이를 빚어냈다. 맑은 물과 풍요로운 비를 내려 주지만, 성스러운 물가나 율법을 어긴 자에게는 홍수와 폭풍으로 엄격한 벌을 내린다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '호주 원주민 예술과 생태·대지 창조 신화의 핵심 상징으로 세계 신화학·문학·게임 전반에 널리 소개된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Rainbow Serpent', url: 'https://en.wikipedia.org/wiki/Rainbow_Serpent' },
+        { label: 'Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art', url: 'https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg' }
+      ]
+    }
   }
 ];
 

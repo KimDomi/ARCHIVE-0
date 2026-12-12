@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 240편 · 숨김 보류 59편 포함 총 299편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 250편 · 숨김 보류 59편 포함 총 309편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 240편 · 숨김 보류 59편 포함 총 299편)
+## 5. 현재 수록된 항목 (정식 250편 · 숨김 보류 59편 포함 총 309편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -421,5 +421,15 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `melusine` | 멜뤼진 | `entity` (개체) | `CASE / MELUSINE / EUROPE` | `유럽`, `요정`, `변신` | [Wikipedia — Melusine](https://en.wikipedia.org/wiki/Melusine), [Wikimedia Commons — Melusine discovered (15th c. manuscript)](https://commons.wikimedia.org/wiki/File:Melusinediscovered.jpg) |
 | `salamander` | 살라만더 | `entity` (개체) | `CASE / SALAMANDER / EUROPE` | `유럽`, `괴수`, `요정` | [Wikipedia — Salamanders in folklore](https://en.wikipedia.org/wiki/Salamanders_in_folklore), [Wikimedia Commons — A salamander unharmed in the fire](https://commons.wikimedia.org/wiki/File:A_salamander_unharmed_in_the_fire.jpg) |
 | `yale` | 예일 | `entity` (개체) | `CASE / YALE / EUROPE` | `유럽`, `괴수`, `키메라` | [Wikipedia — Yale (mythical creature)](https://en.wikipedia.org/wiki/Yale_(mythical_creature)), [Wikimedia Commons — St John's College Gate Yales (1511)](https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg) |
+| `coatlicue` | 코아틀리쿠에 | `entity` (개체) | `CASE / COATLICUE / AMERICAS` | `아메리카`, `신격`, `괴수` | [Wikipedia — Cōātlīcue](https://en.wikipedia.org/wiki/C%C5%8D%C4%81tl%C4%ABcue), [Wikimedia Commons — Coatlicue statue (MNA Mexico)](https://commons.wikimedia.org/wiki/File:Coatlicue.png) |
+| `tlaltecuhtli` | 틀랄테쿠틀리 | `entity` (개체) | `CASE / TLALTECUHTLI / AMERICAS` | `아메리카`, `신격`, `괴수` | [Wikipedia — Tlaltecuhtli](https://en.wikipedia.org/wiki/Tlaltecuhtli), [Templo Mayor / Commons — Tlaltecuhtli monolith](https://commons.wikimedia.org/wiki/File:Tlaltecuhtli_monolith.jpg) |
+| `xiuhcoatl` | 시우코아틀 | `entity` (개체) | `CASE / XIUHCOATL / AMERICAS` | `아메리카`, `드래곤`, `신격` | [Wikipedia — Xiuhcoatl](https://en.wikipedia.org/wiki/Xiuhcoatl), [British Museum / Commons — Xiuhcoatl stone sculpture](https://commons.wikimedia.org/wiki/File:Xiuhcoatl_British_Museum.jpg) |
+| `xolotl` | 숄로틀 | `entity` (개체) | `CASE / XOLOTL / AMERICAS` | `아메리카`, `신격`, `괴수` | [Wikipedia — Xolotl](https://en.wikipedia.org/wiki/Xolotl), [Codex Borgia / Commons — Xolotl](https://commons.wikimedia.org/wiki/File:Xolotl_from_Codex_Borgia.jpg) |
+| `mictlantecuhtli` | 믹틀란테쿠틀리 | `entity` (개체) | `CASE / MICTLANTECUHTLI / AMERICAS` | `아메리카`, `신격`, `언데드` | [Wikipedia — Mictlāntēcutli](https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli), [Codex Borgia (p.56) / Commons — Mictlantecuhtli & Quetzalcoatl](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg) |
+| `chaac` | 차크 | `entity` (개체) | `CASE / CHAAC / AMERICAS` | `아메리카`, `신격`, `수생` | [Wikipedia — Chaac](https://en.wikipedia.org/wiki/Chaac), [Dresden Codex / Commons — Chaac](https://commons.wikimedia.org/wiki/File:Chac_c%C3%B3dice_maya.jpg) |
+| `piasa` | 피아사 | `entity` (개체) | `CASE / PIASA / AMERICAS` | `아메리카`, `드래곤`, `키메라` | [Wikipedia — Piasa](https://en.wikipedia.org/wiki/Piasa), [Wikimedia Commons — McAdams (1887) The Piasa](https://commons.wikimedia.org/wiki/File:McAdams(1887)-p007-Piasa.png) |
+| `horned-serpent` | 뿔뱀 | `entity` (개체) | `CASE / HORNED SERPENT / AMERICAS` | `아메리카`, `드래곤`, `수생` | [Wikipedia — Horned Serpent](https://en.wikipedia.org/wiki/Horned_Serpent), [Wikimedia Commons — Casas Grandes Horned Serpent Jar (1280-1450)](https://commons.wikimedia.org/wiki/File:Stati_uniti_o_messico,_casas_grandes,_giara_con_due_serpenti_piumati_e_cornuti,_uccelli_e_motivi_a_P,_new_mexico_o_chihuahua,_1280-1450_ca.jpg) |
+| `manaia` | 마나이아 | `entity` (개체) | `CASE / MANAIA / OCEANIA` | `신격`, `키메라`, `유령` | [Wikipedia — Manaia (mythology)](https://en.wikipedia.org/wiki/Manaia_(mythology)), [Wikimedia Commons — Wooden Maori carving of Manaia (Hokitika)](https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg) |
+| `rainbow-serpent` | 무지개 뱀 | `entity` (개체) | `CASE / RAINBOW SERPENT / OCEANIA` | `드래곤`, `신격`, `수생` | [Wikipedia — Rainbow Serpent](https://en.wikipedia.org/wiki/Rainbow_Serpent), [Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art](https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg) |
 
-> **수록 현황**: **정식 공개 240편** (`entity` 236편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 299편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 250편** (`entity` 246편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 309편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

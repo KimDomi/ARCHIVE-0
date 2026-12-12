@@ -31,7 +31,7 @@ npm run android:sync
 
 - `dist/` — 웹앱 실행 및 배포 번들
   - `index.html`, `style.css`, `app.js` — 셸 DOM, 테마·레이아웃 스타일, 화면·탐색 로직
-  - `entries.js` — 정식 공개 240편 · 숨김 보류 59편(총 저장 299편, 개발자 모드에서 숨김 항목 열람 가능) 수록 데이터, 태그·권역·5대 관측 유형·관계·기원 상수
+  - `entries.js` — 정식 공개 250편 · 숨김 보류 59편(총 저장 309편, 개발자 모드에서 숨김 항목 열람 가능) 수록 데이터, 태그·권역·5대 관측 유형·관계·기원 상수
   - `settings.js`, `backup.js`, `native.js` — 설정·백업·Capacitor 브리지 모듈
   - `icons.js`, `plate-dims.js`, `fonts/`, `media/` — 내장 아이콘, 도판 치수 메타, 오프라인 폰트, WebP 이미지·썸네일
 - `resources/raw/` — `red/`, `blue/` 원본 이미지 저장소
