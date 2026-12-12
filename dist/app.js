@@ -1096,7 +1096,7 @@ function renderDetailPagerHtml(entryId) {
           ${prevEntry
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(prevEntry) : prevEntry.nameKo)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(prevEntry) : prevEntry.nameKo)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1120,13 +1120,13 @@ function renderDetailPagerHtml(entryId) {
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(prev) : prev.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(prev) : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseCode(next) : next.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? getCaseName(next) : next.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
