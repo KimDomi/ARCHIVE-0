@@ -201,6 +201,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/eoduksini.webp',
       epigraph: '밤길 그림자가 전봇대보다 높아지거든, 고개를 들지 말고 발끝만 보며 지나쳐라.',
@@ -16090,7 +16091,7 @@ export const ENTRIES = [
     regionLabel: 'JAPAN',
     caseType: 'entity',
     tags: ['일본', '요정', '괴담'],
-    summary: '해 질 녘 남의 집에 아무렇지 않게 들어와 주인 행세를 하며 차를 마신다는 일본 에도 시대 요괴.',
+    summary: '표주박처럼 길게 부푼 민머리 노인 모습으로 에도 화권에 전해졌으며, 근대 이후 남의 집에 들어와 주인 행세를 하며 차를 마신다는 설정이 덧붙은 일본 요괴.',
     culture: ['일본 민속'],
     origin: {
       firstRecorded: '사와키 스우시 《백괴도권》(1737) 및 도리야마 세키엔 《화도 백귀야행》(1776)',
@@ -20317,7 +20318,7 @@ export const ENTRIES = [
     regionLabel: 'EUROPE',
     caseType: 'entity',
     tags: ['유럽', '괴수', '악마'],
-    summary: '고딕 성당 처마 끝에서 빗물을 뱉어 내는 기괴한 석조 괴수에서 유래해, 밤이면 돌껍질을 깨고 날아올라 성소를 수호한다는 유럽 전승의 석상 괴물.',
+    summary: '중세 고딕 성당 처마 끝에서 빗물을 빼내고 악령을 막던 석조 배수구 조각으로, 20세기 현대 판타지에서 밤에 살아 움직이는 돌 괴수로 변주되었다.',
     culture: ['유럽 중세 건축·민속', '프랑스 루앙 전승'],
     origin: {
       firstRecorded: '프랑스 루앙 성 로마누스 ‘라 가르구유(La Gargouille)’ 전설(7세기 전승) 및 파리 노트르담 대성당 석조 조각(13세기)',

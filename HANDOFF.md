@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 241편 · 숨김 보류 68편 포함 총 309편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 240편 · 숨김 보류 69편 포함 총 309편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 241편 · 숨김 보류 68편 포함 총 309편)
+## 5. 현재 수록된 항목 (정식 240편 · 숨김 보류 69편 포함 총 309편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -432,4 +432,4 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `manaia` | 마나이아 | `entity` (개체) | `CASE / MANAIA / OCEANIA` | `신격`, `키메라`, `유령` | [Wikipedia — Manaia (mythology)](https://en.wikipedia.org/wiki/Manaia_(mythology)), [Wikimedia Commons — Wooden Maori carving of Manaia (Hokitika)](https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg) |
 | `rainbow-serpent` | 무지개 뱀 | `entity` (개체) | `CASE / RAINBOW SERPENT / OCEANIA` | `드래곤`, `신격`, `수생` | [Wikipedia — Rainbow Serpent](https://en.wikipedia.org/wiki/Rainbow_Serpent), [Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art](https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg) |
 
-> **수록 현황**: **정식 공개 241편** (`entity` 237편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 68편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 11편[`fafnir`, `mandrake`, 및 순수 동물형 연출 보류 9편(`ratatoskr`, `huginn-muninn`, `audhumla`, `tanngrisnir-tanngnjostr`, `jingwei`, `baihu`, `bennu`, `babi`, `zhuyan`)] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 309편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 240편** (`entity` 236편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 69편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 12편[`fafnir`, `mandrake`, `eoduksini`, 및 순수 동물형 연출 보류 9편(`ratatoskr`, `huginn-muninn`, `audhumla`, `tanngrisnir-tanngnjostr`, `jingwei`, `baihu`, `bennu`, `babi`, `zhuyan`)] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 309편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

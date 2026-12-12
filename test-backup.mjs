@@ -5,12 +5,12 @@ import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/
 const legacyMap = { 'old-manticore': 'manticore', 'old-gumiho': 'gumiho' };
 const initial = {
   bookmarks: ['manticore', 'old-gumiho', 'manticore', 'unknown-id'],
-  readIds: ['old-manticore', 'eoduksini', '  ']
+  readIds: ['old-manticore', 'dokkaebi', '  ']
 };
 
 const clean = normalizeState(initial, VALID_ENTRY_IDS, legacyMap);
 assert.deepEqual(clean.bookmarks, ['manticore', 'gumiho']);
-assert.deepEqual(clean.readIds, ['manticore', 'eoduksini']);
+assert.deepEqual(clean.readIds, ['manticore', 'dokkaebi']);
 
 // Real migration check: unified xiezhi -> haetae without duplicate bookmarks/readIds
 const migrated = normalizeState(
