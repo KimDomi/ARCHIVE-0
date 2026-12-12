@@ -48,6 +48,10 @@ export const PLATE_DIMS = {
     1200,
     505
   ],
+  "media/blue/ba-bird.webp": [
+    1200,
+    782
+  ],
   "media/blue/baba-yaga.webp": [
     948,
     1200
@@ -264,6 +268,10 @@ export const PLATE_DIMS = {
     501,
     767
   ],
+  "media/blue/heqet.webp": [
+    1200,
+    1139
+  ],
   "media/blue/hitotsume-kozo.webp": [
     300,
     400
@@ -336,6 +344,10 @@ export const PLATE_DIMS = {
     852,
     1200
   ],
+  "media/blue/khnum.webp": [
+    1200,
+    770
+  ],
   "media/blue/kitsune.webp": [
     818,
     1200
@@ -392,6 +404,14 @@ export const PLATE_DIMS = {
     1200,
     904
   ],
+  "media/blue/maahes.webp": [
+    800,
+    1200
+  ],
+  "media/blue/mafdet.webp": [
+    510,
+    535
+  ],
   "media/blue/makara.webp": [
     1200,
     800
@@ -419,6 +439,10 @@ export const PLATE_DIMS = {
   "media/blue/medusa.webp": [
     1171,
     1200
+  ],
+  "media/blue/mehen.webp": [
+    355,
+    215
   ],
   "media/blue/mictlan.webp": [
     1200,
@@ -652,6 +676,10 @@ export const PLATE_DIMS = {
     1200,
     813
   ],
+  "media/blue/sobek.webp": [
+    755,
+    1200
+  ],
   "media/blue/solomons-ring.webp": [
     700,
     671
@@ -728,6 +756,10 @@ export const PLATE_DIMS = {
     1200,
     862
   ],
+  "media/blue/tutu.webp": [
+    1200,
+    900
+  ],
   "media/blue/typhon.webp": [
     1200,
     990
@@ -760,6 +792,10 @@ export const PLATE_DIMS = {
     923,
     1200
   ],
+  "media/blue/wadjet.webp": [
+    800,
+    1200
+  ],
   "media/blue/walpurgisnacht.webp": [
     913,
     1200
@@ -767,6 +803,10 @@ export const PLATE_DIMS = {
   "media/blue/wanyuudo.webp": [
     389,
     506
+  ],
+  "media/blue/wepwawet.webp": [
+    1200,
+    902
   ],
   "media/blue/werewolf.webp": [
     941,
@@ -893,6 +933,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/avalon.webp": [
+    960,
+    717
+  ],
+  "media/red/ba-bird.webp": [
     960,
     717
   ],
@@ -1168,6 +1212,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/heqet.webp": [
+    960,
+    717
+  ],
   "media/red/hitotsume-kozo.webp": [
     960,
     717
@@ -1248,6 +1296,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/khnum.webp": [
+    960,
+    717
+  ],
   "media/red/kitsune.webp": [
     960,
     717
@@ -1308,6 +1360,14 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/maahes.webp": [
+    960,
+    717
+  ],
+  "media/red/mafdet.webp": [
+    960,
+    717
+  ],
   "media/red/makara.webp": [
     960,
     717
@@ -1337,6 +1397,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/medusa.webp": [
+    960,
+    717
+  ],
+  "media/red/mehen.webp": [
     960,
     717
   ],
@@ -1604,6 +1668,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/sobek.webp": [
+    960,
+    717
+  ],
   "media/red/solomons-ring.webp": [
     960,
     717
@@ -1684,6 +1752,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/tutu.webp": [
+    960,
+    717
+  ],
   "media/red/typhon.webp": [
     960,
     717
@@ -1716,6 +1788,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/wadjet.webp": [
+    960,
+    717
+  ],
   "media/red/walpurgisnacht.webp": [
     960,
     717
@@ -1725,6 +1801,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/wendigo.webp": [
+    960,
+    717
+  ],
+  "media/red/wepwawet.webp": [
     960,
     717
   ],
@@ -1901,6 +1981,14 @@ export const PLATE_DIMS = {
     202
   ],
   "media/thumbs/avalon-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/ba-bird-blue.webp": [
+    480,
+    313
+  ],
+  "media/thumbs/ba-bird-red.webp": [
     480,
     358
   ],
@@ -2392,6 +2480,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/heqet-blue.webp": [
+    480,
+    456
+  ],
+  "media/thumbs/heqet-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/hitotsume-kozo-blue.webp": [
     300,
     400
@@ -2544,6 +2640,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/khnum-blue.webp": [
+    480,
+    308
+  ],
+  "media/thumbs/khnum-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/kitsune-blue.webp": [
     436,
     640
@@ -2660,6 +2764,22 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/maahes-blue.webp": [
+    427,
+    640
+  ],
+  "media/thumbs/maahes-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mafdet-blue.webp": [
+    480,
+    504
+  ],
+  "media/thumbs/mafdet-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/makara-blue.webp": [
     480,
     320
@@ -2717,6 +2837,14 @@ export const PLATE_DIMS = {
     492
   ],
   "media/thumbs/medusa-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/mehen-blue.webp": [
+    355,
+    215
+  ],
+  "media/thumbs/mehen-red.webp": [
     480,
     358
   ],
@@ -3216,6 +3344,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/sobek-blue.webp": [
+    403,
+    640
+  ],
+  "media/thumbs/sobek-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/solomons-ring-blue.webp": [
     480,
     460
@@ -3372,6 +3508,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/tutu-blue.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/tutu-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/typhon-blue.webp": [
     480,
     396
@@ -3436,6 +3580,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/wadjet-blue.webp": [
+    427,
+    640
+  ],
+  "media/thumbs/wadjet-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/walpurgisnacht-blue.webp": [
     480,
     631
@@ -3453,6 +3605,14 @@ export const PLATE_DIMS = {
     358
   ],
   "media/thumbs/wendigo-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/wepwawet-blue.webp": [
+    480,
+    361
+  ],
+  "media/thumbs/wepwawet-red.webp": [
     480,
     358
   ],

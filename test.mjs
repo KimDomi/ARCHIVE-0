@@ -180,7 +180,7 @@ const HIDDEN_PHENOMENON_IDS = new Set([
   'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
 ]);
 const HIDDEN_ENTITY_IDS = new Set(['fafnir', 'mandrake']);
-assert.equal(READY_ENTRIES.length, 181, 'Expected 181 visible entries after adding Batch 3 (12 Japanese entity entries)');
+assert.equal(READY_ENTRIES.length, 191, 'Expected 191 visible entries after adding Batch 4 (10 Egyptian entity entries)');
 assert.equal(HIDDEN_ENTRIES.length, 59, 'Expected 59 hidden entries (site+artifact+remnant+20 phenomena+2 entities)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {

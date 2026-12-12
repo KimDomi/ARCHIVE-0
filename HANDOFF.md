@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 181편 · 숨김 보류 59편 포함 총 240편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 191편 · 숨김 보류 59편 포함 총 250편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 181편 · 숨김 보류 59편 포함 총 240편)
+## 5. 현재 수록된 항목 (정식 191편 · 숨김 보류 59편 포함 총 250편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -362,5 +362,15 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `amabie` | 아마비에 | `entity` (개체) | `CASE / AMABIE / JAPAN` | `일본`, `수생`, `요정` | [Wikipedia — Amabie](https://en.wikipedia.org/wiki/Amabie), [Kyoto University Rare Materials Digital Archive — Higo Amabie](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000122) |
 | `futakuchi-onna` | 후타쿠치온나 | `entity` (개체) | `CASE / FUTAKUCHI-ONNA / JAPAN` | `일본`, `괴수`, `괴담` | [Wikipedia — Futakuchi-onna](https://en.wikipedia.org/wiki/Futakuchi-onna), [Wikimedia Commons — Futakuchi-onna.jpg](https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg) |
 | `hitotsume-kozo` | 히토쓰메코조 | `entity` (개체) | `CASE / HITOTSUME-KOZO / JAPAN` | `일본`, `요정`, `괴담` | [Wikipedia — Hitotsume-kozō](https://en.wikipedia.org/wiki/Hitotsume-koz%C5%8D), [Wikimedia Commons — Masayoshi Hitotsume-kozo.jpg](https://commons.wikimedia.org/wiki/File:Masayoshi_Hitotsume-kozo.jpg) |
+| `sobek` | 소베크 | `entity` (개체) | `CASE / SOBEK / EGYPT` | `이집트`, `신격`, `수생` | [Wikipedia — Sobek](https://en.wikipedia.org/wiki/Sobek), [Brooklyn Museum / Commons — Sovk (Panthéon Égyptien)](https://commons.wikimedia.org/wiki/File:Sovk_(Suchus,_Cronos,_Satrune),_N372.2.jpg) |
+| `wadjet` | 와제트 | `entity` (개체) | `CASE / WADJET / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Wadjet](https://en.wikipedia.org/wiki/Wadjet), [The Met Museum — Statuette of Wadjet (35.9.2)](https://www.metmuseum.org/art/collection/search/544880) |
+| `heqet` | 헤케트 | `entity` (개체) | `CASE / HEQET / EGYPT` | `이집트`, `신격`, `수생` | [Wikipedia — Heqet](https://en.wikipedia.org/wiki/Heqet), [Cleveland Museum of Art — Statue of Heqat](https://commons.wikimedia.org/wiki/File:Statue_of_Heqat,_the_Frog_Goddess,_about_2950_BC,_Predynastic_Period,_Late_Naqada_III_Period_to_early_Dynasty_1,_travertine_-_Cleveland_Museum_of_Art_-_DSC08796.JPG) |
+| `maahes` | 마헤스 | `entity` (개체) | `CASE / MAAHES / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Maahes](https://en.wikipedia.org/wiki/Maahes), [Wikimedia Commons — Thronender Gott mit Löwenhaupt, Mahes](https://commons.wikimedia.org/wiki/File:Thronender_Gott_mit_L%C3%B6wenhaupt,_Mahes.JPG) |
+| `wepwawet` | 웨프와웨트 | `entity` (개체) | `CASE / WEPWAWET / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Wepwawet](https://en.wikipedia.org/wiki/Wepwawet), [Brooklyn Museum — Wepwawet (16.580.168)](https://www.brooklynmuseum.org/opencollection/objects/3552) |
+| `khnum` | 크눔 | `entity` (개체) | `CASE / KHNUM / EGYPT` | `이집트`, `신격`, `수생` | [Wikipedia — Khnum](https://en.wikipedia.org/wiki/Khnum), [Wikimedia Commons — Khnum makes man on the potters wheel](https://commons.wikimedia.org/wiki/File:26949-_Khnum_makes_man_on_the_potters_wheel.jpg) |
+| `tutu` | 투투 | `entity` (개체) | `CASE / TUTU / EGYPT` | `이집트`, `신격`, `키메라` | [Wikipedia — Tutu (Egyptian god)](https://en.wikipedia.org/wiki/Tutu_(Egyptian_god)), [The Met Museum — Sphinx of the god Tutu](https://commons.wikimedia.org/wiki/File:Tutu_MET_DP243467.jpg) |
+| `mehen` | 메헨 | `entity` (개체) | `CASE / MEHEN / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Mehen](https://en.wikipedia.org/wiki/Mehen), [Wikimedia Commons — Book of Gates Barque of Ra](https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra_cropped.jpg) |
+| `ba-bird` | 바새 | `entity` (개체) | `CASE / BA BIRD / EGYPT` | `이집트`, `괴조`, `유령` | [Wikipedia — Ancient Egyptian conception of the soul (Ba)](https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul#Ba_(personality)), [Walters Art Museum — Ba Bird (57.1472)](https://commons.wikimedia.org/wiki/File:Egyptian_-_Ba_Bird_-_Walters_571472.jpg) |
+| `mafdet` | 마프데트 | `entity` (개체) | `CASE / MAFDET / EGYPT` | `이집트`, `신격`, `괴수` | [Wikipedia — Mafdet](https://en.wikipedia.org/wiki/Mafdet), [Wikimedia Commons — Mafdet pieces (Petrie Abydos)](https://commons.wikimedia.org/wiki/File:Mafdet_pieces.jpg) |
 
-> **수록 현황**: **정식 공개 181편** (`entity` 177편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 240편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 191편** (`entity` 187편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 250편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.

@@ -16865,6 +16865,666 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Masayoshi Hitotsume-kozo.jpg', url: 'https://commons.wikimedia.org/wiki/File:Masayoshi_Hitotsume-kozo.jpg' }
       ]
     }
+  },
+  {
+    id: 'sobek',
+    no: 253,
+    nameKo: '소베크',
+    nameEn: 'SOBEK',
+    nameOrig: 'Sbk / Sobek',
+    aliases: ['세베크', '수코스', '악어신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '수생'],
+    summary: '나일강의 범람과 풍요, 군사적 위력을 관장하는 고대 이집트의 악어 머리 신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '고왕국 피라미드 텍스트(기원전 24세기) 및 파이윰·콤 옴보 신전 부조',
+      culture: '고대 이집트 나일강·파이윰 악어 숭배 신앙',
+      spread: '이집트 파이윰·상하 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/sobek.webp',
+      epigraph: '탁한 강물이 둑을 넘기 직전, 수면 위로 먼저 떠오른 것은 악어가 아니라 두 발로 선 비늘 어깨였다.',
+      paragraphs: [
+        '댐 수문 점검반이 새벽녘 방류구 아래서 건져 올린 방수 수첩의 마지막 장이다. 침수 직전의 수로 계단 위에 키 2미터가 넘는 직립 인형이 서 있었고, 목 위로는 젖은 황금빛 관을 쓴 거대한 악어 머리가 어둠 속을 응시했다.',
+        '그가 수면 아래로 물러난 직후 사흘간 멈추지 않던 범람 수위가 한 시간 만에 정상선 아래로 내려앉았으나, 점검반이 내려둔 쇠사슬 닻은 이빨 자국이 난 채 절반으로 끊겨 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Sovk_(Suchus,_Cronos,_Satrune),_N372.2.jpg (Public domain)
+      image: 'media/blue/sobek.webp',
+      caption: '장프랑수아 샹폴리옹 《이집트 판테온》 도판 〈소베크(Sovk / Suchus)〉 — 악어 머리에 태양 원반과 깃털 관을 쓰고 앙크와 와스 홀을 든 모습 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '소베크(Sobek)는 거대한 나일악어의 모습이나 악어 머리를 한 남성의 형상으로 묘사되는 고대 이집트의 신으로, 나일강의 물과 비옥함, 왕권의 무력을 상징한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고왕국 피라미드 텍스트에 이미 등장하며, 중왕국 제12~13왕조 시기에 파이윰 오아시스를 중심으로 왕실 수호신으로 격상되었다. 그리스어로는 ‘수코스(Suchos)’라 불렸다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '포식자의 파괴력과 강물을 다스리는 풍요의 힘을 동시에 지닌 양면적 신격으로 숭배되었다. 콤 옴보 신전과 크로코딜로폴리스에서는 살아 있는 성스러운 악어를 사육하고 죽으면 미라로 안장했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '《어쌔신 크리드: 오리진》, 《스마이트》, 《유희왕》 등 신화 기반 게임과 대중문화에서 이집트 악어 전사·수호신 원형으로 널리 활용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Sobek', url: 'https://en.wikipedia.org/wiki/Sobek' },
+        { label: 'Brooklyn Museum / Commons — Sovk (Panthéon Égyptien)', url: 'https://commons.wikimedia.org/wiki/File:Sovk_(Suchus,_Cronos,_Satrune),_N372.2.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'wadjet',
+    no: 254,
+    nameKo: '와제트',
+    nameEn: 'WADJET',
+    nameOrig: 'Wꜣḏyt / Wadjet',
+    aliases: ['우아제트', '우라에우스 여신', '코브라 여신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '파라오의 이마 위 우라에우스 코브라로 똬리를 틀어 왕권을 수호하고 적에게 불길을 뿜는 하이집트의 수호 여신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '이집트 초기 왕조 부토(Buto) 신앙 및 메트로폴리탄 미술관 청동 소상(제3중간기)',
+      culture: '고대 이집트 하이집트 수호·왕권 우라에우스 신앙',
+      spread: '하이집트 나일 삼각주 및 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/wadjet.webp',
+      epigraph: '왕관 이마의 황금 뱀이 목을 부풀리는 순간, 침입자의 눈앞에는 독이 아니라 백열의 불꽃이 쏟아졌다.',
+      paragraphs: [
+        '고대 유물 수장고 야간 경비원의 사고 경위서다. 도굴 시도자가 청동 소상의 진열장을 깨뜨린 직후, 전시실 온도 센서가 0.4초 만에 섭씨 72도까지 치솟으며 화재 경보가 울렸다.',
+        '현장에서 붙잡힌 침입자는 양쪽 눈썹과 손등이 심하게 그을린 채 “청동 이마의 뱀이 살아 움직여 불을 뿜었다”고 진술했으나, 진열장 안에는 불씨 하나 없이 비늘 모양 그을음만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Statuette_of_Wadjet_in_the_name_of_Akanosh_son_of_Pediamenopet_MET_35.9.2_EGDP015550.jpg (CC0)
+      image: 'media/blue/wadjet.webp',
+      caption: '메트로폴리탄 미술관 소장 와제트 청동 소상 — 태양 원반과 우라에우스 코브라를 이마에 얹은 사자 머리 여신 형상 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '와제트(Wadjet)는 똬리를 틀고 목을 세운 이집트 코브라, 또는 태양 원반과 우라에우스를 쓴 사자 머리 여신으로 묘사되는 하이집트의 수호 여신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 ‘파피루스 빛깔의 녹색 여인’을 뜻한다. 나일 삼각주의 고대 도시 부토(페르-와제트)에서 기원해, 상이집트의 독수리 여신 네크베트와 함께 통일 이집트 왕권을 상징하는 ‘두 여인(네브티)’을 이루었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '파라오의 왕관 정면에 장식된 우라에우스(Uraeus)로서 왕의 적에게 불길과 독을 뿜어 물리친다고 믿어졌으며, ‘라의 눈’으로서 태양신을 수호하는 역할도 맡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '파라오 왕관의 코브라 장식과 ‘호루스의 눈(우자트)’ 모티프를 통해 고대 이집트 배경의 영화와 게임 전반에 상징적으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Wadjet', url: 'https://en.wikipedia.org/wiki/Wadjet' },
+        { label: 'The Met Museum — Statuette of Wadjet (35.9.2)', url: 'https://www.metmuseum.org/art/collection/search/544880' }
+      ]
+    }
+  },
+  {
+    id: 'heqet',
+    no: 255,
+    nameKo: '헤케트',
+    nameEn: 'HEQET',
+    nameOrig: 'Ḥqt / Heqet',
+    aliases: ['헤카트', '개구리 여신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '수생'],
+    summary: '나일강 범람기에 무수히 태어나는 개구리의 형상으로 출산과 부활, 새 생명의 숨결을 관장하는 고대 이집트 여신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '선왕조~제1왕조 석회화 개구리상(기원전 약 2950년) 및 피라미드 텍스트',
+      culture: '고대 이집트 나일강 범람·다산·출산 수호 신앙',
+      spread: '상하 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/heqet.webp',
+      epigraph: '숨이 멎은 아이의 곁에서 습한 강바람과 함께 개구리 울음이 세 번 겹치면, 닫혔던 폐가 다시 열렸다.',
+      paragraphs: [
+        '산부인과 신생아 집중치료실의 야간 간호 일지에서 잘려 나온 쪽지다. 심정지 경보가 4분째 울리던 인큐베이터 유리 표면에, 외부 창문이 모두 닫혀 있었는데도 강물 냄새가 밴 물방울과 작은 물갈퀴 자국이 맺혔다.',
+        '경보음이 멎고 아기의 첫울음이 터진 뒤, 담당 간호사는 분만실 복도 구석에서 젖은 석회암처럼 창백한 손바닥 크기의 개구리 한 마리가 문턱 너머로 사라지는 뒷모습을 기록했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Statue_of_Heqat,_the_Frog_Goddess,_about_2950_BC,_Predynastic_Period,_Late_Naqada_III_Period_to_early_Dynasty_1,_travertine_-_Cleveland_Museum_of_Art_-_DSC08796.JPG (CC0)
+      image: 'media/blue/heqet.webp',
+      caption: '클리블랜드 미술관 소장 헤케트 석회화 개구리 조각상(기원전 약 2950년, 선왕조 말기~제1왕조 초기, CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '헤케트(Heqet)는 개구리 그 자체 혹은 개구리 머리를 한 여인으로 표현되는 고대 이집트의 출산·다산·부활의 여신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나일강이 해마다 범람한 뒤 물이 빠진 진흙에서 수많은 개구리가 한꺼번에 나타나는 자연 현상이 생명의 탄생과 부활의 상징으로 신격화되었다. 기원전 3000년경 유물에서 이미 개구리 여신상이 확인된다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '도공의 신 크눔이 물레로 빚은 인간의 몸에 생명의 숨결(앙크)을 불어넣는 동반자로 그려졌으며, 산모들은 안전한 출산을 빌며 개구리 모양 부적을 몸에 지녔다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 이집트 신화를 다룬 판타지 문학과 게임에서 치유와 소생, 습지 수호의 상징으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Heqet', url: 'https://en.wikipedia.org/wiki/Heqet' },
+        { label: 'Cleveland Museum of Art — Statue of Heqat', url: 'https://commons.wikimedia.org/wiki/File:Statue_of_Heqat,_the_Frog_Goddess,_about_2950_BC,_Predynastic_Period,_Late_Naqada_III_Period_to_early_Dynasty_1,_travertine_-_Cleveland_Museum_of_Art_-_DSC08796.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'maahes',
+    no: 256,
+    nameKo: '마헤스',
+    nameEn: 'MAAHES',
+    nameOrig: 'Mꜣḥs / Maahes',
+    aliases: ['미호스', '마헤스 사자신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '사자의 머리에 칼을 들고 모래폭풍과 전쟁을 몰고 오며, 무고한 자를 지키고 거짓된 자를 심판하는 고대 이집트의 사자 신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '신왕국 시대 문헌 및 레온토폴리스·부바스티스 숭배 청동 좌상(베를린 노이에스 박물관)',
+      culture: '고대 이집트 전쟁·폭풍·정의의 사자 신앙',
+      spread: '하이집트 레온토폴리스·부바스티스 및 누비아',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/maahes.webp',
+      epigraph: '사막의 열풍이 밤하늘을 붉게 덮을 때, 칼을 쥔 사자의 포효는 언제나 거짓 맹세를 한 자의 등 뒤에서 터졌다.',
+      paragraphs: [
+        '사막 국경 초소의 기상 레이더와 무전 녹취록이 동시에 끊긴 밤의 보고서다. 시속 90킬로미터의 돌풍 속에서 초소 외벽 투광등 너머로 왕좌에 앉은 듯 꼿꼿한 사자 머리의 검은 실루엣이 4초간 포착됐다.',
+        '모래폭풍이 걷힌 새벽, 약탈품을 숨겨 둔 밀수 차량 세 대의 철판은 거대한 발톱과 예리한 칼날로 동시에 찢겨 있었으나, 초소 안에 피신해 있던 민간인들은 머리카락 하나 다치지 않았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Thronender_Gott_mit_L%C3%B6wenhaupt,_Mahes.JPG (Public domain)
+      image: 'media/blue/maahes.webp',
+      caption: '베를린 노이에스 박물관 소장 마헤스(Maahes) 청동 좌상 — 왕좌에 앉은 사자 머리의 전쟁 신 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마헤스(Maahes, 그리스어 Miysis)는 사자 머리를 한 남성의 모습으로 칼이나 연꽃을 쥔 고대 이집트의 전쟁·폭풍·심판의 신이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 ‘그녀 곁에 진실이 있는 자’ 혹은 ‘붉은 사자’로 풀이되며, 신왕국 시대에 본격적으로 문헌에 등장한다. 사자 여신 바스테트 또는 세크메트의 아들로 여겨졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '‘학살의 주인’이라 불릴 만큼 사나운 전쟁 신이지만, 본질적으로는 진리(마아트)를 수호하고 무고한 자를 보호하며 어둠의 뱀 아펩과 싸우는 수호자 역할을 맡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 이집트·누비아 신화 기반 전략 게임과 판타지 소설에서 폭풍을 부르는 사자 머리 수호전사로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Maahes', url: 'https://en.wikipedia.org/wiki/Maahes' },
+        { label: 'Wikimedia Commons — Thronender Gott mit Löwenhaupt, Mahes', url: 'https://commons.wikimedia.org/wiki/File:Thronender_Gott_mit_L%C3%B6wenhaupt,_Mahes.JPG' }
+      ]
+    }
+  },
+  {
+    id: 'wepwawet',
+    no: 257,
+    nameKo: '웨프와웨트',
+    nameEn: 'WEPWAWET',
+    nameOrig: 'Wp-wꜣwt / Wepwawet',
+    aliases: ['우푸아우트', '길을 여는 자'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '‘길을 여는 자’라는 이름을 지니고 파라오의 행진과 죽은 자의 저승길 선두에 서는 고대 이집트의 늑대·자칼 신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '초기 왕조 덴 파라오 상아 명판(기원전 30세기) 및 아시우트(리코폴리스) 숭배 유물',
+      culture: '고대 이집트 상이집트 선도·장례·전쟁 신앙',
+      spread: '상이집트 아시우트·아비도스 및 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/wepwawet.webp',
+      epigraph: '안개 낀 협곡에서 나침반이 멈추거든, 깃대 끝처럼 꼿꼿이 서서 앞을 바라보는 회색 들개의 발자국을 따라가라.',
+      paragraphs: [
+        '모래 폭풍 속에 고립된 지질 조사대가 구조된 뒤 제출한 위성 위치 기록이다. 시야가 2미터도 나오지 않던 밤, 대원들은 차량 전조등 끝자락에서 검은 털이 아닌 창백한 회색 털의 늑대 한 마리가 네 발을 모으고 서서 고개를 끄덕이는 장면을 보았다.',
+        '그 짐승이 걸어간 직선 발자국을 따라 6킬로미터를 이동하자 끊겼던 구조 도로가 눈앞에 나타났고, 발자국은 도로 경계선 앞에서 흔적 없이 끊어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Wepwawet,_664%E2%80%93332_B.C.E.,16.580.168.jpg (No restrictions)
+      image: 'media/blue/wepwawet.webp',
+      caption: '브루클린 미술관 소장 웨프와웨트 청동 군기 장식(기원전 664~332년) — 받침대 위에 네 발로 선 늑대·자칼 형상 (No restrictions)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '웨프와웨트(Wepwawet)는 늑대 또는 회색·흰색 털을 지닌 자칼의 형상으로 묘사되는 고대 이집트의 전쟁·정찰·장례 신으로, 이름 그대로 ‘길을 여는 자’를 뜻한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '상이집트 아시우트(그리스어 리코폴리스, ‘늑대의 도시’)의 수호신으로 기원전 3000년경 제1왕조 유물에서부터 파라오 행렬의 선두 군기(標準) 위에 선 모습으로 등장한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '누워 있는 검은 자칼로 자주 그려지는 아누비스와 달리 웨프와웨트는 주로 네 발로 서서 앞을 향하는 모습으로 표현되며, 전투에서는 왕의 진군로를 열고 사후 세계에서는 망자의 영혼을 두아트로 인도했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '이집트 신화 문학과 게임에서 아누비스와 대비되는 선구자·길잡이 늑대 신격으로 다뤄진다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Wepwawet', url: 'https://en.wikipedia.org/wiki/Wepwawet' },
+        { label: 'Brooklyn Museum — Wepwawet (16.580.168)', url: 'https://www.brooklynmuseum.org/opencollection/objects/3552' }
+      ]
+    }
+  },
+  {
+    id: 'khnum',
+    no: 258,
+    nameKo: '크눔',
+    nameEn: 'KHNUM',
+    nameOrig: 'H̱nmw / Khnum',
+    aliases: ['크누무', '크누피스', '숫양 머리 도공신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '수생'],
+    summary: '나일강 상류의 원천을 다스리며 강바닥 진흙을 도공의 물레 위에 올려 인간과 영혼(카)을 빚어내는 고대 이집트의 숫양 머리 창조신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '고왕국 피라미드 텍스트 및 엘레판티네·에스나·덴데라 신전 부조',
+      culture: '고대 이집트 나일강 원천·도공 창조 신앙',
+      spread: '상이집트 엘레판티네·에스나 및 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/khnum.webp',
+      epigraph: '물레가 멈춘 공방에서 젖은 강진흙이 스스로 돌아가고 있다면, 아직 숨결이 닿지 않은 형상이 빚어지는 중이다.',
+      paragraphs: [
+        '강변 도예 공방의 전력 차단 기록과 현장 감식 메모다. 정전으로 모터가 완전히 멈춘 새벽 세 시, 작업실 중앙의 물레가 일정한 속도로 회전하는 마찰음이 건물 복도까지 울려 퍼졌다.',
+        '문을 열고 들어간 공방 주인은 양옆으로 길게 뻗은 뿔을 지닌 거대한 그림자가 진흙 덩어리를 어루만지다 사라지는 찰나를 목격했고, 물레 위에는 아직 온기가 남은 사람 크기의 미완성 토우가 똑바로 서 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:26949-_Khnum_makes_man_on_the_potters_wheel.jpg (CC BY-SA 2.0)
+      image: 'media/blue/khnum.webp',
+      caption: '덴데라 신전 맘미시 부조 〈물레 위에서 인간을 빚는 크눔〉 — 옆으로 뻗은 뿔을 지닌 숫양 머리 신 크눔과 생명을 불어넣는 헤케트 (CC BY-SA 2.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '크눔(Khnum)은 길게 옆으로 뻗은 뿔을 지닌 숫양의 머리를 한 고대 이집트의 창조신으로, 나일강의 원천과 범람을 다스리고 물레 위에서 진흙으로 인간을 빚는 도공 신으로 숭배되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이집트 남단 엘레판티네섬(제1급류)에서 나일강의 수문을 여닫는 신으로 기원해, 이후 에스나와 덴데라 신전에서 우주와 인간을 빚는 보편적 창조신으로 확장되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '신전 부조와 문헌에 따르면 크눔은 모든 아이가 태어나기 전에 강 진흙으로 육신과 그 영혼의 쌍둥이인 ‘카(Ka)’를 물레에서 함께 빚으며, 개구리 여신 헤케트가 여기에 생명의 숨을 불어넣는다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '창조신화와 진흙 인형(골렘) 모티프를 다루는 현대 소설과 신화 게임에서 물레의 창조주로 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Khnum', url: 'https://en.wikipedia.org/wiki/Khnum' },
+        { label: 'Wikimedia Commons — Khnum makes man on the potters wheel', url: 'https://commons.wikimedia.org/wiki/File:26949-_Khnum_makes_man_on_the_potters_wheel.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'tutu',
+    no: 259,
+    nameKo: '투투',
+    nameEn: 'TUTU',
+    nameOrig: 'Twtw / Tutu',
+    aliases: ['티토에스', '스핑크스 수호신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '키메라'],
+    summary: '사자의 몸과 사람의 머리, 뱀의 꼬리와 독수리 날개를 지니고 잠든 이를 악몽과 역병의 악령으로부터 지키는 후기 이집트의 스핑크스 수호신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '이집트 말기 왕조~그리스-로마 시대 켈리스(Kellis) 신전 및 메트로폴리탄 미술관 석회암 스핑크스상',
+      culture: '고대 이집트 후기 민간 수호·벽사 스핑크스 신앙',
+      spread: '이집트 다클라 오아시스 및 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/tutu.webp',
+      epigraph: '밤마다 침대 맡을 맴돌던 검은 악령들이 문턱을 넘지 못한 날, 석회암 사자의 꼬리 끝에는 뱀 비늘이 번뜩였다.',
+      paragraphs: [
+        '고대 석조 유물 복원실의 야간 모션 센서 기록이다. 심한 가위눌림과 고열에 시달리던 복원 연구원이 작업대 옆 간이침대에서 잠든 사이, 천장 카메라에 석회암 스핑크스 좌상 주위로 낮은 먼지 소용돌이가 일어나는 모습이 잡혔다.',
+        '그날 이후 연구원의 발작성 악몽은 거짓말처럼 멈췄고, 다음 날 아침 유물 받침대 앞 바닥에서는 정체를 알 수 없는 잿빛 발자국들이 문밖으로 쫓겨 나간 듯 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Tutu_MET_DP243467.jpg (CC0)
+      image: 'media/blue/tutu.webp',
+      caption: '메트로폴리탄 미술관 소장 투투(Tutu) 석회암 스핑크스 조각상 — 사자 몸통, 인간 머리, 코브라 꼬리를 지닌 벽사 수호신 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '투투(Tutu, 그리스어 Tithoes)는 걸어가는 사자의 몸에 사람의 머리, 뱀의 꼬리를 지닌 복합 스핑크스 형상의 고대 이집트 수호신이다. 때로는 매의 날개나 악어 머리가 덧붙기도 한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '말기 왕조부터 그리스-로마 시대에 걸쳐 이집트 전역의 서민층에게 폭넓게 숭배되었으며, 다클라 오아시스의 켈리스(Kellis)에 전용 신전이 남아 있다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '전쟁 여신 네이트의 아들로 여겨졌으며, 세크메트나 바스테트가 보내는 역병과 악몽의 악령들을 거느리고 통제하는 권능을 지녀 잠든 사람을 악령으로부터 지키는 가정 수호신으로 모셔졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '복합 키메라 스핑크스 도상의 대표적 역사 사례로 고대 근동·이집트 신화 연구서와 판타지 창작물에서 주목받는다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Tutu (Egyptian god)', url: 'https://en.wikipedia.org/wiki/Tutu_(Egyptian_god)' },
+        { label: 'The Met Museum — Sphinx of the god Tutu', url: 'https://commons.wikimedia.org/wiki/File:Tutu_MET_DP243467.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mehen',
+    no: 260,
+    nameKo: '메헨',
+    nameEn: 'MEHEN',
+    nameOrig: 'Mḥn / Mehen',
+    aliases: ['감싸는 뱀', '태양선 수호뱀'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '밤의 저승을 항해하는 태양신 라의 방주 주위를 겹겹이 똬리 틀어 감싸며 혼돈의 뱀 아펩으로부터 수호하는 고대 이집트의 거대한 뱀 신.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '중왕국 관 텍스트(Coffin Texts) 및 신왕국 왕가의 계곡 《관문의 서(Book of Gates)》 벽화',
+      culture: '고대 이집트 태양선 야간 항해·수호 뱀 신앙',
+      spread: '고대 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mehen.webp',
+      epigraph: '칠흑 같은 밤바다에서 선실을 둥글게 감싼 금빛 뱀의 비늘이 풀리는 순간, 어둠 밖의 포식자가 들이닥친다.',
+      paragraphs: [
+        '심해 무인 잠수정의 음향 탐지기 화면에 잡힌 이상 반사체 기록이다. 암흑 수심 1,200미터에서 난파선 선체 주위를 수십 미터 길이의 가늘고 빛나는 띠 모양 생물이 빈틈없이 나선형으로 감싸고 있었다.',
+        '탐조등이 그 고리 바깥쪽 어둠을 비추자 더 거대한 그림자 하나가 접근하다가 빛나는 비늘 장벽에 부딪혀 물러났고, 여명이 밝아 올 무렵 나선형 반사체는 흔적도 없이 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra_cropped.jpg (Public domain)
+      image: 'media/blue/mehen.webp',
+      caption: '고대 이집트 《관문의 서(Book of Gates)》 벽화 — 태양신 라의 성소 주위를 똬리 틀어 감싸 수호하는 거대한 뱀 신 메헨(Mehen) (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '메헨(Mehen)은 ‘똬리를 튼 자’라는 뜻을 지닌 고대 이집트의 수호 뱀 신으로, 밤마다 지하 세계 두아트를 항해하는 태양신 라의 성소를 온몸으로 감싸 보호한다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '중왕국 관 텍스트와 신왕국 왕가의 계곡 벽화인 《암두아트》·《관문의 서》에 반복해 묘사된다. 선왕조 시대부터 유행한 나선형 보드게임 ‘메헨’과도 이름이 같다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '태양을 삼키려 드는 혼돈의 거대 뱀 아펩(Apep)에 맞서, 메헨은 라의 배 위에서 성소 바깥을 겹겹이 두르는 살아 있는 방패이자 수호자로 싸우며 새벽의 재탄생을 지킨다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '선악이 대비되는 두 거대 뱀(메헨 vs 아펩) 구도와 고대 보드게임 모티프로 이집트 신화 콘텐츠와 보드게임 복원 프로젝트에 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mehen', url: 'https://en.wikipedia.org/wiki/Mehen' },
+        { label: 'Wikimedia Commons — Book of Gates Barque of Ra', url: 'https://commons.wikimedia.org/wiki/File:Book_of_Gates_Barque_of_Ra_cropped.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'ba-bird',
+    no: 261,
+    nameKo: '바새',
+    nameEn: 'BA BIRD',
+    nameOrig: 'Bꜣ / Ba-bird',
+    aliases: ['바 영혼새', '인면조 영혼'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '괴조', '유령'],
+    summary: '죽은 이의 개성과 영혼이 인간의 머리를 한 새의 모습으로 빠져나와 낮에는 이승을 날아다니고 밤에는 시신으로 돌아온다는 고대 이집트의 영혼 존재.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '고대 이집트 《사자의 서(Book of the Dead)》 및 월터스 미술관 황금 바 부적',
+      culture: '고대 이집트 영혼관(카·바·아크) 및 장례 신앙',
+      spread: '고대 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ba-bird.webp',
+      epigraph: '무덤이 닫힌 뒤에도 날개가 달린 망자의 얼굴은 매일 해 질 녘 자신의 관 위로 돌아와 내려앉는다.',
+      paragraphs: [
+        '고대 석실 묘지 발굴 현장의 야간 타임랩스 카메라에 찍힌 단일 프레임이다. 해가 지고 인부들이 철수한 직후, 봉인 해제된 석관 뚜껑 위를 매 크기의 새 한 마리가 날개를 펼친 채 정지 비행하고 있었다.',
+        '확대한 영상 속에서 그 새의 머리는 부리 대신 차분히 눈을 감은 인간의 얼굴을 하고 있었으며, 3초 뒤 석관 틈새로 스며들듯 내려앉자 관 내부 온도 센서가 잠시 체온 가까이 상승했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Egyptian_-_Ba_Bird_-_Walters_571472.jpg (Public domain)
+      image: 'media/blue/ba-bird.webp',
+      caption: '월터스 미술관 소장 고대 이집트 황금 바(Ba) 새 부적 — 날개를 펼친 새 몸통에 인간의 머리를 지닌 영혼 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '바(Ba)는 고대 이집트 영혼관에서 개인의 고유한 성격과 이동 능력을 뜻하는 영혼 요소로, 죽은 뒤 인간의 머리를 한 새(바새)의 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '신왕국 이후 《사자의 서》 파피루스와 무덤 벽화, 미라 가슴 위에 놓는 황금 부적에서 매나 황새의 몸에 망자의 얼굴을 결합한 도상으로 널리 정착했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '바새는 낮 동안 무덤을 벗어나 햇빛 아래 이승을 자유롭게 날아다니며 가족과 제물을 찾아오지만, 해가 지면 반드시 미라(시신)로 돌아와 결합해야 영생을 유지할 수 있다고 믿었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '이집트 저승을 다룬 판타지 소설과 게임에서 망자의 영혼을 안내하거나 기억을 품고 날아다니는 인면조로 자주 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ancient Egyptian conception of the soul (Ba)', url: 'https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul#Ba_(personality)' },
+        { label: 'Walters Art Museum — Ba Bird (57.1472)', url: 'https://commons.wikimedia.org/wiki/File:Egyptian_-_Ba_Bird_-_Walters_571472.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'mafdet',
+    no: 262,
+    nameKo: '마프데트',
+    nameEn: 'MAFDET',
+    nameOrig: 'Mꜣfdt / Mafdet',
+    aliases: ['마프데트 여신', '살쾡이 심판여신'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '치타·살쾡이·몽구스의 모습으로 독사와 전갈을 찢어 죽이며 왕실의 정의와 처형을 집행하던 이집트 최초기 여신 중 하나.',
+    culture: ['고대 이집트 신화'],
+    origin: {
+      firstRecorded: '이집트 제1왕조 아비도스 덴 파라오 수정 용기 파편(기원전 30세기) 및 피라미드 텍스트',
+      culture: '고대 이집트 초기 왕조 벽사·사법 처형 신앙',
+      spread: '고대 이집트 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/mafdet.webp',
+      epigraph: '독사가 침실 문지방을 넘기 전, 그림자보다 빠른 발톱이 이미 뱀의 목을 밟고 서 있었다.',
+      paragraphs: [
+        '사막 유적지 숙소 텐트 밖에서 밤사이 일어난 기이한 사체 발견 기록이다. 전날 밤 독사 떼가 야영지 외곽으로 몰려들었다는 경보가 울렸으나, 동이 틀 때까지 텐트 안으로 들어온 뱀은 단 한 마리도 없었다.',
+        '아침에 확인한 야영지 경계선에는 머리만 정확히 잘린 맹독성 살모사 열두 마리가 일렬로 놓여 있었고, 모래 위에는 살쾡이처럼 날렵하지만 발톱 자국이 비정상적으로 긴 네 발의 족적이 지팡이 끌린 자국과 나란히 찍혀 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Mafdet_pieces.jpg (CC BY-SA 4.0)
+      image: 'media/blue/mafdet.webp',
+      caption: '이집트 제1왕조 아비도스 출토 수정 용기 파편 도판(플린더스 페트리 발굴) — 처형용 지팡이 위에 오른 고양잇과 여신 마프데트 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '마프데트(Mafdet)는 치타, 살쾡이, 사향고양이, 혹은 몽구스의 모습으로 묘사되는 고대 이집트 초기 왕조의 여신으로, 독사와 전갈로부터 왕을 지키고 법적 정의와 처형을 집행했다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 ‘빠르게 달리는 자’를 뜻한다. 제1왕조 파라오 덴(Den) 시대의 수정 용기 파편에 이미 처형 도구 위에 오른 모습으로 새겨져 있어 이집트에서 가장 오래된 고양잇과 신격으로 꼽힌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '피라미드 텍스트에서는 태양신 라를 위협하는 독사의 머리를 발톱으로 찢어 죽이는 수호자로 찬미되며, 중왕국 이후 점차 바스테트와 세크메트에게 그 위상이 흡수되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '이집트 최초기 고양이 여신이자 뱀 사냥꾼이라는 희귀한 위상 덕분에 신화 백과와 판타지 게임에서 날렵한 암살자·심판관 신격으로 재발굴된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Mafdet', url: 'https://en.wikipedia.org/wiki/Mafdet' },
+        { label: 'Wikimedia Commons — Mafdet pieces (Petrie Abydos)', url: 'https://commons.wikimedia.org/wiki/File:Mafdet_pieces.jpg' }
+      ]
+    }
   }
 ];
 
