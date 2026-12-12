@@ -1148,6 +1148,7 @@ function renderDetailView(main) {
       <section class="entry-detail-page red-terminal-page">
         <article class="red-term-shell">
           <header class="red-term-top">
+            <p class="red-term-greeting">ARCHIVE 0 // OBSERVATION TERMINAL</p>
             <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
           </header>
 
@@ -1188,6 +1189,9 @@ function renderDetailView(main) {
               </div>
 
               <div class="red-log-box">
+                <div class="red-log-head">
+                  <span class="red-log-kicker">OBSERVATION LOG</span>
+                </div>
                 <div class="prose-stack">
                   ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
                 </div>
