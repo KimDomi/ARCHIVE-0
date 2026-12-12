@@ -1144,28 +1144,101 @@ function renderDetailView(main) {
   if (settings.pillMode === 'red') {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
+    const fileNo = String(entry.no ?? 0).padStart(3, '0');
+    const caseTypeUpper = String(entry.caseType || 'entity').toUpperCase();
+    const totalCount = Math.max(1, READY_ENTRIES.length);
+    const entryPos = Math.max(0, READY_ENTRIES.findIndex((e) => e.id === entry.id));
+    const signalPct = Math.min(99, Math.max(12, Math.round(((entryPos + 1) / totalCount) * 100)));
+    const filledBlocks = Math.max(2, Math.min(12, Math.round((signalPct / 100) * 12)));
+    const meterHtml = Array.from({ length: 12 }, (_, i) => `<span class="red-meter-seg${i < filledBlocks ? ' is-on' : ''}"></span>`).join('');
+    const trackPct = Math.min(92, Math.max(8, Math.round(((entryPos + 1) / totalCount) * 100)));
     main.innerHTML = `
-      <section class="entry-detail-page">
-        <article>
-          <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
-            ${redImg ? `
-              <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
-              </button>
-            ` : ''}
-            <div class="red-hero-meta">
+      <section class="entry-detail-page red-terminal-page">
+        <article class="red-term-shell">
+          <div class="red-term-top">
+            <div class="red-term-top-left">
+              <div class="red-term-stamp">
+                <span class="red-term-no">FILE // ${fileNo}</span>
+                <span class="red-term-type">${escapeHtml(caseTypeUpper)} · ${escapeHtml(entry.regionLabel || 'UNKNOWN')}</span>
+              </div>
+              <div class="red-term-track-wrap" aria-hidden="true">
+                <div class="red-term-ticks">
+                  <span>00</span>
+                  <span>${String(Math.round(totalCount * 0.45)).padStart(2, '0')}</span>
+                  <span>${String(totalCount).padStart(2, '0')}</span>
+                </div>
+                <div class="red-term-track">
+                  <span class="red-term-track-fill" style="width:${trackPct}%"></span>
+                  <span class="red-term-track-cursor" style="left:${trackPct}%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="red-term-top-right">
+              <p class="red-term-greeting">ARCHIVE 0 // OBSERVATION TERMINAL</p>
               <h1 class="tape-code">${escapeHtml(caseCode)}</h1>
             </div>
-            <div class="vhs-scanlines" aria-hidden="true"></div>
-            <div class="red-hero-fade" aria-hidden="true"></div>
           </div>
-          <div class="red-body-wrap">
-            <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
-            <div class="prose-stack">
-              ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+
+          <div class="red-term-grid">
+            <div class="red-term-col-left">
+              <div class="red-term-frame">
+                <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
+                  ${redImg ? `
+                    <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
+                      <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+                    </button>
+                  ` : ''}
+                  <div class="red-reticle" aria-hidden="true">
+                    <span class="rt-corner is-tl"></span>
+                    <span class="rt-corner is-tr"></span>
+                    <span class="rt-corner is-bl"></span>
+                    <span class="rt-corner is-br"></span>
+                    <span class="rt-dot is-tl"></span>
+                    <span class="rt-dot is-tc"></span>
+                    <span class="rt-dot is-tr"></span>
+                    <span class="rt-dot is-ml"></span>
+                    <span class="rt-dot is-mr"></span>
+                    <span class="rt-dot is-bl"></span>
+                    <span class="rt-dot is-bc"></span>
+                    <span class="rt-dot is-br"></span>
+                  </div>
+                  <div class="vhs-scanlines" aria-hidden="true"></div>
+                  <div class="red-hero-fade" aria-hidden="true"></div>
+                </div>
+                <div class="red-term-meter-row" aria-hidden="true">
+                  <div class="red-meter-blocks">${meterHtml}</div>
+                  <span class="red-meter-pct">${signalPct}%</span>
+                </div>
+              </div>
             </div>
-            <div class="read-sentinel" aria-hidden="true"></div>
-            ${renderDetailPagerHtml(entry.id)}
+
+            <div class="red-term-col-right red-body-wrap">
+              <div class="red-epigraph-panel">
+                <span class="red-panel-bracket is-l" aria-hidden="true"></span>
+                <span class="red-panel-bracket is-r" aria-hidden="true"></span>
+                <span class="red-panel-kicker">SIGNAL EXCERPT</span>
+                <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
+                <div class="red-epigraph-axis" aria-hidden="true">
+                  <span>OBSERVED</span>
+                  <span>UNVERIFIED</span>
+                </div>
+              </div>
+
+              <div class="red-log-box">
+                <div class="red-log-head">
+                  <span class="red-log-kicker">OBSERVATION LOG</span>
+                  <span class="red-log-code">REC.${fileNo}</span>
+                </div>
+                <div class="prose-stack">
+                  ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+                </div>
+              </div>
+              <div class="read-sentinel" aria-hidden="true"></div>
+            </div>
+
+            <div class="red-term-pager-slot">
+              ${renderDetailPagerHtml(entry.id)}
+            </div>
           </div>
         </article>
       </section>
