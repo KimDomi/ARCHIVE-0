@@ -40,6 +40,10 @@ export const PLATE_DIMS = {
     1200,
     947
   ],
+  "media/blue/argus-panoptes.webp": [
+    1200,
+    983
+  ],
   "media/blue/asura.webp": [
     768,
     500
@@ -192,6 +196,10 @@ export const PLATE_DIMS = {
     1200,
     810
   ],
+  "media/blue/echidna.webp": [
+    1200,
+    800
+  ],
   "media/blue/el-dorado.webp": [
     970,
     751
@@ -248,6 +256,10 @@ export const PLATE_DIMS = {
     1200,
     579
   ],
+  "media/blue/geryon.webp": [
+    1200,
+    998
+  ],
   "media/blue/ghoul.webp": [
     712,
     1031
@@ -291,6 +303,10 @@ export const PLATE_DIMS = {
   "media/blue/hecate.webp": [
     800,
     1200
+  ],
+  "media/blue/hecatoncheires.webp": [
+    1200,
+    893
   ],
   "media/blue/hel.webp": [
     501,
@@ -428,6 +444,10 @@ export const PLATE_DIMS = {
     1200,
     1200
   ],
+  "media/blue/ladon.webp": [
+    1200,
+    1166
+  ],
   "media/blue/lake-avernus.webp": [
     1106,
     852
@@ -439,6 +459,10 @@ export const PLATE_DIMS = {
   "media/blue/lamassu.webp": [
     1200,
     1041
+  ],
+  "media/blue/lamia.webp": [
+    575,
+    500
   ],
   "media/blue/leshy.webp": [
     638,
@@ -560,6 +584,10 @@ export const PLATE_DIMS = {
     500,
     594
   ],
+  "media/blue/nemean-lion.webp": [
+    953,
+    1200
+  ],
   "media/blue/nidhogg.webp": [
     386,
     1200
@@ -612,6 +640,10 @@ export const PLATE_DIMS = {
     800,
     1200
   ],
+  "media/blue/pegasus.webp": [
+    822,
+    1200
+  ],
   "media/blue/peng.webp": [
     368,
     506
@@ -631,6 +663,10 @@ export const PLATE_DIMS = {
   "media/blue/preta.webp": [
     1200,
     685
+  ],
+  "media/blue/python.webp": [
+    584,
+    436
   ],
   "media/blue/qilin.webp": [
     407,
@@ -759,6 +795,10 @@ export const PLATE_DIMS = {
   "media/blue/stallo.webp": [
     1200,
     441
+  ],
+  "media/blue/stymphalian-birds.webp": [
+    1200,
+    1028
   ],
   "media/blue/surtr.webp": [
     816,
@@ -1000,6 +1040,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/argus-panoptes.webp": [
+    960,
+    717
+  ],
   "media/red/asura.webp": [
     960,
     717
@@ -1196,6 +1240,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/echidna.webp": [
+    960,
+    717
+  ],
   "media/red/el-dorado.webp": [
     960,
     717
@@ -1264,6 +1312,10 @@ export const PLATE_DIMS = {
     960,
     716
   ],
+  "media/red/geryon.webp": [
+    960,
+    717
+  ],
   "media/red/ghoul.webp": [
     960,
     717
@@ -1309,6 +1361,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/hecate.webp": [
+    960,
+    717
+  ],
+  "media/red/hecatoncheires.webp": [
     960,
     717
   ],
@@ -1460,6 +1516,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/ladon.webp": [
+    960,
+    717
+  ],
   "media/red/lake-avernus.webp": [
     960,
     717
@@ -1469,6 +1529,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/lamassu.webp": [
+    960,
+    717
+  ],
+  "media/red/lamia.webp": [
     960,
     717
   ],
@@ -1604,6 +1668,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/nemean-lion.webp": [
+    960,
+    717
+  ],
   "media/red/nidhogg.webp": [
     960,
     717
@@ -1664,6 +1732,10 @@ export const PLATE_DIMS = {
     960,
     716
   ],
+  "media/red/pegasus.webp": [
+    960,
+    717
+  ],
   "media/red/peng.webp": [
     960,
     717
@@ -1685,6 +1757,10 @@ export const PLATE_DIMS = {
     717
   ],
   "media/red/preta.webp": [
+    960,
+    717
+  ],
+  "media/red/python.webp": [
     960,
     717
   ],
@@ -1825,6 +1901,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/stallo.webp": [
+    960,
+    717
+  ],
+  "media/red/stymphalian-birds.webp": [
     960,
     717
   ],
@@ -2115,6 +2195,14 @@ export const PLATE_DIMS = {
   "media/thumbs/apep-red.webp": [
     480,
     360
+  ],
+  "media/thumbs/argus-panoptes-blue.webp": [
+    480,
+    393
+  ],
+  "media/thumbs/argus-panoptes-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/asura-blue.webp": [
     480,
@@ -2464,6 +2552,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/echidna-blue.webp": [
+    480,
+    320
+  ],
+  "media/thumbs/echidna-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/el-dorado-blue.webp": [
     480,
     372
@@ -2588,6 +2684,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/geryon-blue.webp": [
+    480,
+    399
+  ],
+  "media/thumbs/geryon-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/ghoul-blue.webp": [
     442,
     640
@@ -2677,6 +2781,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/hecate-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/hecatoncheires-blue.webp": [
+    480,
+    357
+  ],
+  "media/thumbs/hecatoncheires-red.webp": [
     480,
     358
   ],
@@ -2964,6 +3076,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/ladon-blue.webp": [
+    480,
+    467
+  ],
+  "media/thumbs/ladon-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/lake-avernus-blue.webp": [
     480,
     370
@@ -2985,6 +3105,14 @@ export const PLATE_DIMS = {
     417
   ],
   "media/thumbs/lamassu-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/lamia-blue.webp": [
+    480,
+    417
+  ],
+  "media/thumbs/lamia-red.webp": [
     480,
     358
   ],
@@ -3240,6 +3368,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/nemean-lion-blue.webp": [
+    480,
+    605
+  ],
+  "media/thumbs/nemean-lion-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/nidhogg-blue.webp": [
     206,
     640
@@ -3352,6 +3488,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/pegasus-blue.webp": [
+    438,
+    640
+  ],
+  "media/thumbs/pegasus-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/peng-blue.webp": [
     368,
     506
@@ -3393,6 +3537,14 @@ export const PLATE_DIMS = {
     274
   ],
   "media/thumbs/preta-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/python-blue.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/python-red.webp": [
     480,
     358
   ],
@@ -3661,6 +3813,14 @@ export const PLATE_DIMS = {
     176
   ],
   "media/thumbs/stallo-red.webp": [
+    480,
+    358
+  ],
+  "media/thumbs/stymphalian-birds-blue.webp": [
+    480,
+    411
+  ],
+  "media/thumbs/stymphalian-birds-red.webp": [
     480,
     358
   ],

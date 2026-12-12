@@ -18779,6 +18779,666 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Rostam killing the White Demon', url: 'https://commons.wikimedia.org/wiki/File:Rostam_killing_the_White_Demon.jpg' }
       ]
     }
+  },
+  {
+    id: 'pegasus',
+    no: 282,
+    nameKo: '페가수스',
+    nameEn: 'PEGASUS',
+    nameOrig: 'Πήγασος / Pēgasos',
+    aliases: ['페가소스', '날개 달린 천마'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '신격'],
+    summary: '메두사의 목에서 솟아올라 영웅 벨레로폰과 함께 키메라를 무찌르고, 발굽으로 바위를 차 영감의 샘을 열었다는 그리스 신화의 순백 천마.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》(기원전 8세기) 및 기원전 5세기 아티카 적회식 도기',
+      culture: '고대 그리스 영웅·천마 신화',
+      spread: '지중해·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/pegasus.webp',
+      epigraph: '메마른 바위 봉우리에 발굽 자국 하나가 깊이 패인 순간, 맑은 샘물이 천둥 소리와 함께 터져 나왔다.',
+      paragraphs: [
+        '고산 지대 지질 측량 드론이 운해 너머 절벽 위에서 포착한 5초짜리 영상이다. 암반 끝에 앞발을 쳐든 순백의 말이 어깨에서 뻗은 거대한 독수리 날개를 두 번 펄럭이더니 구름 위로 수직 상승했다.',
+        '이튿날 등반대가 오른 그 절벽 바위에는 깊게 패인 말발굽 자국 하나에서 지금까지 지도에도 없던 차가운 광천수가 솟아오르고 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Pegasos_Staatliche_Antikensammlungen_2504.jpg (Public domain)
+      image: 'media/blue/pegasus.webp',
+      caption: '기원전 5세기 아티카 적회식 레키토스(뮌헨 고대유물박물관 소장) — 날개를 펼치고 도약하는 페가수스 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '페가수스(Pegasus, 그리스어 페가소스)는 그리스 신화에 등장하는 순백의 날개 달린 신마(神馬)로, 영웅의 동반자이자 시적 영감의 상징이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤시오도스의 《신통기》에 따르면 페르세우스가 고르곤 메두사의 목을 베었을 때 쏟아진 피에서 거인 크리사오르와 함께 태어났으며, 대양(오케아노스)의 샘(페게) 근처에서 태어나 이름이 붙었다고 한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아테나 여신이 준 황금 굴레로 길들여진 뒤 영웅 벨레로폰을 태우고 불 뿜는 괴수 키메라를 퇴치했다. 또한 헬리콘산 바위를 발굽으로 걷어차 뮤즈들의 영감의 샘 ‘히포크레네’를 열었으며, 끝내 제우스의 벼락을 나르다 별자리가 되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '유니콘과 함께 서양 판타지 환수의 양대 상징으로 자리 잡았으며, 문학·항공·예술과 게임 전반에서 비상의 상징으로 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Pegasus', url: 'https://en.wikipedia.org/wiki/Pegasus' },
+        { label: 'Staatliche Antikensammlungen / Commons — Pegasos Lekythos', url: 'https://commons.wikimedia.org/wiki/File:Pegasos_Staatliche_Antikensammlungen_2504.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'echidna',
+    no: 283,
+    nameKo: '에키드나',
+    nameEn: 'ECHIDNA',
+    nameOrig: 'Ἔχιδνα / Ékhidna',
+    aliases: ['괴물들의 어머니', '반인반사 괴수'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '키메라'],
+    summary: '아름다운 여인의 상반신과 거대한 얼룩 뱀의 하반신을 지니고 티폰과의 사이에서 케르베로스·히드라·키메라를 낳은 그리스 신화의 ‘괴물들의 어머니’.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》(기원전 8세기) 및 이탈리아 보마르초 정원 석조상(16세기)',
+      culture: '고대 그리스 지하 동굴 괴수 계보 신화',
+      spread: '고대 그리스·지중해 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/echidna.webp',
+      epigraph: '깊은 동굴 어둠 속에서 고운 여인의 목소리가 울려 나올 때, 바닥을 훑는 것은 비늘로 덮인 두 갈래 꼬리였다.',
+      paragraphs: [
+        '지하 석회동굴 음향 탐사팀이 수직 갱도 아래로 내려보낸 로프 카메라의 마지막 영상이다. 빛이 닿은 암반 선반 위에 늙지 않은 여인의 상반신이 고개를 돌렸으나, 허리 아래로는 굵은 비늘 꼬리 두 갈래가 어둠 속 바위 틈을 휘감고 있었다.',
+        '그 주변 어둠 속에서 서로 다른 짐승들의 낮은 으르렁거림이 한꺼번에 울려 퍼지자, 탐사팀은 케이블을 끊고 갱도 입구를 영구 폐쇄했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg (Public domain)
+      image: 'media/blue/echidna.webp',
+      caption: '이탈리아 보마르초 괴물의 정원(16세기)에 세워진 에키드나 석조 조각상 — 여인의 상반신과 두 갈래 뱀 꼬리 하반신 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '에키드나(Echidna, ‘독사’)는 그리스 신화에서 반은 매혹적인 여인, 반은 거대한 얼룩 독사의 모습을 한 불멸의 괴수로, 수많은 신화 속 괴수들을 낳아 ‘괴물들의 어머니’라 불린다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤시오도스의 《신통기》에서 킬리키아의 아리마 지하 동굴에 살며 날고기를 먹는 존재로 묘사되었다. 폭풍 괴수 티폰(Typhon)의 배우자이다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '티폰과의 사이에서 케르베로스, 오르트로스, 레르나의 히드라, 키메라, 스핑크스, 네메아의 사자 등 그리스 신화 대표 괴수들을 낳았다. 아폴로도로스의 《비블리오테케》에 따르면 잠든 사이 백 눈의 거인 아르고스 파놉테스에게 죽음을 맞았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '고대 그리스 괴수 계보의 핵심 원형으로 판타지 게임·소설에서 반인반사 여왕이나 괴수들의 모신으로 자주 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Echidna (mythology)', url: 'https://en.wikipedia.org/wiki/Echidna_(mythology)' },
+        { label: 'Wikimedia Commons — Echidna at Parco dei Mostri', url: 'https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'stymphalian-birds',
+    no: 284,
+    nameKo: '스팀팔로스 새',
+    nameEn: 'STYMPHALIAN BIRDS',
+    nameOrig: 'Στυμφαλίδες ὄρνιθες / Stymphalides Ornithes',
+    aliases: ['스팀팔리데스', '청동 깃털 괴조'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴조', '괴수'],
+    summary: '청동 부리와 날카로운 금속 깃털을 화살처럼 쏘아 대며 독성 배설물로 대지를 황폐화하던 그리스 신화의 식인 괴조 떼.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '기원전 6세기 아티카 흑회식 암포라(대영박물관) 및 아폴로도로스 《비블리오테케》',
+      culture: '고대 그리스 헤라클레스 12과업(제6과업) 신화',
+      spread: '고대 그리스 아카디아·지중해 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/stymphalian-birds.webp',
+      epigraph: '늪지대 갈대숲 위로 금속 부딪치는 소리가 퍼지자, 하늘에서 화살보다 날카로운 청동 깃털 비가 쏟아졌다.',
+      paragraphs: [
+        '습지 조류 관측소의 강화유리 지붕이 관통된 사건의 현장 감식 보고서다. 새벽 안개 속에서 왜가리 크기의 검은 새 떼가 떼 지어 비상하며 날개를 떨자, 길이 25센티미터의 날카로운 구리 합금 깃털 수십 개가 지붕과 차량 보닛을 뚫고 박혔다.',
+        '그 새 떼는 관측소 비상 경보 사이렌이 울리자 일제히 날아올라 산 너머로 사라졌으며, 깃털이 떨어진 자리의 풀들은 하루 만에 검게 말라죽었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Herakles_Stymphalian_BM_B163.jpg (Public domain)
+      image: 'media/blue/stymphalian-birds.webp',
+      caption: '기원전 540년경 아티카 흑회식 암포라(대영박물관 소장) — 투석기로 스팀팔로스 새 떼를 격추하는 헤라클레스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '스팀팔로스 새(Stymphalian Birds)는 그리스 펠로폰네소스반도 아카디아의 스팀팔로스 호수 늪지대에 서식하던 거대한 식인 괴조 떼로, 전쟁의 신 아레스에게 바쳐진 존재였다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '아폴로도로스 《비블리오테케》와 파우사니아스의 기록에서 헤라클레스 12과업 중 여섯 번째 과업의 표적으로 정립되었으며, 기원전 6세기 그리스 도기에도 생생히 묘사되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '청동으로 된 부리와 발톱을 지녔고 날카로운 금속 깃털을 화살처럼 발사해 사람과 가축을 공격했다. 헤라클레스는 아테나에게 받은 헤파이스토스제 청동 딸랑이(크로탈라)를 울려 새들을 놀라게 해 하늘로 띄운 뒤 독화살과 투석기로 쫓아냈다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '금속 깃털을 발사하는 군집 괴조의 원형으로 《갓 오브 워》와 판타지 RPG의 대표적 공중 몬스터 모티프로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Stymphalian birds', url: 'https://en.wikipedia.org/wiki/Stymphalian_birds' },
+        { label: 'British Museum / Commons — Herakles and Stymphalian Birds (B163)', url: 'https://commons.wikimedia.org/wiki/File:Herakles_Stymphalian_BM_B163.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'ladon',
+    no: 285,
+    nameKo: '라돈',
+    nameEn: 'LADON',
+    nameOrig: 'Λάδων / Ládōn',
+    aliases: ['황금사과 수호룡', '헤스페리데스의 용'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '드래곤', '괴수'],
+    summary: '백 개의 머리로 각기 다른 소리를 내며 잠들지 않는 눈으로 헤스페리데스 정원의 황금 사과나무를 휘감고 지키는 그리스 신화의 수호룡.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》(기원전 8세기) 및 뮌헨 고대유물박물관 로마 테라코타 부조',
+      culture: '고대 그리스 헤라클레스 12과업(제11과업)·용자리 신화',
+      spread: '고대 그리스·로마 지중해 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/ladon.webp',
+      epigraph: '열매가 금빛으로 익어 가는 고목 줄기를 감은 비늘은 결코 눈을 감지 않으며, 가지 사이로 백 가지 짐승의 소리가 울린다.',
+      paragraphs: [
+        '식물원 희귀 수목 격리 온실의 야간 보안 로그다. 잠긴 온실 중앙의 고목 줄기를 따라 팔뚝보다 굵은 황동빛 비늘 뱀이 나선형으로 휘감고 있었고, 녹음기에는 한 개체에서 동시에 사자와 늑대, 황소, 사람 목소리가 겹쳐 울리는 기이한 소음이 잡혔다.',
+        '관리자가 출입문을 열려 하자 가지 끝에서 황금빛 열매 하나가 떨어지며 온실 전등이 모두 나갔고, 불이 다시 켜졌을 때 나무껍질에는 거대한 비늘이 짓누른 나선형 자국만 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Herakles_Ladon_Staatliche_Antikensammlungen_SL89.jpg (Public domain)
+      image: 'media/blue/ladon.webp',
+      caption: '고대 로마 테라코타 원반 부조(뮌헨 고대유물박물관 소장) — 황금 사과나무를 휘감고 헤라클레스와 대치하는 수호룡 라돈 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라돈(Ladon)은 그리스 신화에서 서쪽 끝 헤스페리데스의 정원에 자라는 불멸의 황금 사과나무를 휘감아 지키는 거대한 수호룡이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤시오도스의 《신통기》에서 포르키스와 케토의 자식(후대 전승에서는 티폰과 에키드나의 자식)으로 기록되었으며, 헤라 여신이 황금 사과를 지키기 위해 정원에 배치했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아폴로도로스의 《비블리오테케》에서는 백 개의 머리를 지녀 각기 다른 소리를 내고 결코 잠들지 않는다고 묘사된다. 헤라클레스의 열한 번째 과업에서 활에 맞아 쓰러진 뒤, 헤라가 그 충성을 기려 밤하늘의 용자리(Draco)로 올렸다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '보물과 성스러운 나무를 지키는 잠들지 않는 용(보물 수호룡) 원형의 대표적 사례로 문학과 판타지 창작물에서 꾸준히 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ladon (mythology)', url: 'https://en.wikipedia.org/wiki/Ladon_(mythology)' },
+        { label: 'Staatliche Antikensammlungen / Commons — Herakles and Ladon (SL89)', url: 'https://commons.wikimedia.org/wiki/File:Herakles_Ladon_Staatliche_Antikensammlungen_SL89.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'geryon',
+    no: 286,
+    nameKo: '게리온',
+    nameEn: 'GERYON',
+    nameOrig: 'Γηρυών / Gēryṓn',
+    aliases: ['게리오네스', '세 몸의 거인'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '괴수'],
+    summary: '허리 위가 세 명의 완전한 무장 전사로 이어진 몸을 지니고 서쪽 끝 섬에서 붉은 소 떼를 지키던 그리스 신화의 거인 전사.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》·스테시코로스 《게리오네이스》 및 루브르 박물관 흑회식 암포라(기원전 540년경)',
+      culture: '고대 그리스 헤라클레스 12과업(제10과업) 신화',
+      spread: '고대 그리스·이베리아·지중해 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/geryon.webp',
+      epigraph: '방패 하나를 뚫었다고 안심하지 마라. 같은 허리 위에서 두 개의 투구와 두 자루의 창이 아직 살아 움직이고 있다.',
+      paragraphs: [
+        '해안 목장 경계선에서 촬영된 야간 열화상 감시 영상이다. 안개 낀 초원 한가운데 서 있는 거대한 단일 하반신 위로, 정확히 세 개의 머리와 여섯 개의 팔이 부채처럼 펼쳐져 붉은 가축 떼 앞을 가로막고 있었다.',
+        '밀렵 차량이 경적을 울리며 돌진하자 세 상반신이 동시에 창을 치켜드는 동작을 취했고, 그 순간 차량 전조등과 엔진이 일제히 꺼지며 운전자는 그대로 도주했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Heracles_Geryon_Louvre_F55.jpg (Public domain)
+      image: 'media/blue/geryon.webp',
+      caption: '기원전 540년경 아티카 흑회식 암포라(루브르 박물관 소장) — 세 개의 무장 상반신을 지닌 거인 게리온과 싸우는 헤라클레스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '게리온(Geryon, 그리스어 게리오네스)은 그리스 신화에서 서쪽 끝 오케아노스의 섬 에리테이아에 살던 거인으로, 하나의 허리 위에 세 개의 머리·세 개의 몸통·여섯 개의 팔을 지닌 최강의 필멸 전사로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '크리사오르와 칼리로에의 아들이며, 헤시오도스의 《신통기》와 스테시코로스의 서사시 《게리오네이스》에 등장한다. 두 머리 사냥개 오르트로스와 함께 붉은 소 떼를 길렀다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤라클레스의 열 번째 과업인 ‘게리온의 붉은 소 떼 가져오기’에서 헤라클레스와 격전을 벌였으며, 헤라클레스가 히드라 독화살 한 발로 세 몸통을 일직선으로 꿰뚫어 쓰러뜨렸다. 훗날 단테의 《신곡》 지옥편에서는 사기를 상징하는 괴수로 재해석되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '단테 《신곡》과 그리스 신화 양쪽에서 영감을 받아 문학·만화·게임에서 다중 신체 거인 또는 사기의 수호수로 자주 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Geryon', url: 'https://en.wikipedia.org/wiki/Geryon' },
+        { label: 'Louvre / Commons — Heracles and Geryon (F55)', url: 'https://commons.wikimedia.org/wiki/File:Heracles_Geryon_Louvre_F55.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'hecatoncheires',
+    no: 287,
+    nameKo: '헤카톤케이레스',
+    nameEn: 'HECATONCHEIRES',
+    nameOrig: 'Ἑκατόγχειρες / Hekatóngkheires',
+    aliases: ['백수거인', '브리아레오스'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '신격'],
+    summary: '백 개의 팔과 쉰 개의 머리를 지니고 티타노마키아에서 산봉우리를 집어 던져 제우스의 승리를 이끌고 타르타로스의 간수가 된 태초의 거인 삼형제.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》·호메로스 《일리아스》 1권 및 존 플랙스먼 판화(1795)',
+      culture: '고대 그리스 태초 신화·티타노마키아 전승',
+      spread: '고대 그리스·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/hecatoncheires.webp',
+      epigraph: '해저 단층이 한꺼번에 갈라지던 날, 수면 위로 솟아오른 것은 바위섬이 아니라 수십 쌍의 거대한 손가락이었다.',
+      paragraphs: [
+        '지중해 심해 해저 케이블 탐사선이 규모 6.4 지진 직후 포착한 소나 영상이다. 해저 단층 절벽 틈새에서 거대한 두상 주위로 셀 수 없이 많은 거대한 팔들이 부채꼴로 뻗어 나와 무너지는 암반 수십 개를 동시에 붙잡고 있었다.',
+        '그 팔들이 다시 심연 아래로 가라앉자 여진은 거짓말처럼 멈췄고, 탐사선의 음향 기록에는 마치 지하 감옥의 거대한 철문을 닫는 듯한 쇠사슬 소리가 남았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:(2)_Flaxman_Ilias_1793,_gestochen_1795,_185_x_251_mm.jpg (Public domain)
+      image: 'media/blue/hecatoncheires.webp',
+      caption: '존 플랙스먼 《일리아스》 동판화(1795) — 테티스의 부름을 받고 바다에서 수많은 팔을 뻗으며 솟아오르는 백수거인 브리아레오스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '헤카톤케이레스(Hecatoncheires, ‘백 개의 손을 가진 자들’)는 우라노스와 가이아 사이에서 태어난 브리아레오스(아이가이온)·코토스·기에스 삼형제로, 각자 백 개의 팔과 쉰 개의 머리를 지닌 태초의 거인들이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤시오도스의 《신통기》에서 흉측한 모습과 가공할 힘 때문에 아버지 우라노스에게 땅속 타르타로스에 감금되었으나, 티탄족과의 전쟁(티타노마키아) 때 제우스가 이들을 해방했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '삼형제는 백 개의 손으로 한 번에 바위 삼백 개를 티탄족에게 퍼부어 올림포스 신들의 승리를 결정지었고, 전쟁 후 패배한 티탄들이 갇힌 타르타로스의 간수가 되었다. 《일리아스》에서는 브리아레오스가 신들의 반란에서 제우스를 구해 낸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '수많은 팔을 지닌 초거대 거인의 원형으로 《파이널 판타지》·《여신전생》·《갓 오브 워》 등 현대 게임과 문학에 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Hecatoncheires', url: 'https://en.wikipedia.org/wiki/Hecatoncheires' },
+        { label: 'Wikimedia Commons — Flaxman Iliad Briareus (1795)', url: 'https://commons.wikimedia.org/wiki/File:(2)_Flaxman_Ilias_1793,_gestochen_1795,_185_x_251_mm.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'lamia',
+    no: 288,
+    nameKo: '라미아',
+    nameEn: 'LAMIA',
+    nameOrig: 'Λάμια / Lámia',
+    aliases: ['식아 요괴 라미아', '뱀 여인 라미아'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '변신'],
+    summary: '헤라의 저주로 자식을 잃고 잠들지 못하는 광기에 빠져, 밤마다 아이들을 노리고 청년들을 유혹하는 고대 그리스 신화의 요괴.',
+    culture: ['그리스 신화', '유럽 중세 동물지'],
+    origin: {
+      firstRecorded: '디오도로스 시켈로스·아리스토파네스·필로스트라토스 및 에드워드 톱셀 《네발짐승의 역사》(1607)',
+      culture: '고대 그리스 식아(食兒) 악령·중세 동물지 요괴 전승',
+      spread: '고대 그리스·로마·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/lamia.webp',
+      epigraph: '눈꺼풀을 감을 수 없는 저주에 걸린 여인은, 밤마다 자신의 두 눈을 빼어 잔 속에 담아 두고 잠을 청했다.',
+      paragraphs: [
+        '오래된 해안 별장 복도에서 촬영된 야간 홈캠 영상이다. 잠든 아이의 방문 앞에서 고개를 숙인 여인이 두 손을 얼굴로 가져가더니, 자신의 두 안구를 꺼내 탁자 위 빈 유리잔 안에 조심스럽게 올려놓았다.',
+        '안구가 빠진 빈 눈구멍을 한 채 아이 방 문고리를 돌리려던 순간, 거실 시계가 자정을 울리자 여인의 하반신이 비늘 덮인 짐승처럼 길게 늘어나며 어둠 속으로 미끄러져 사라졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Topsell-91.jpg (Public domain)
+      image: 'media/blue/lamia.webp',
+      caption: '에드워드 톱셀 《네발짐승의 역사》(1607) 목판화 〈라미아(Lamia)〉 — 여인의 얼굴과 비늘 덮인 짐승의 몸을 지닌 고전 동물지 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '라미아(Lamia)는 고대 그리스 신화와 민속에서 어린아이를 잡아먹거나 젊은 남성을 유혹해 피를 빨아먹는 공포의 여성 괴수·요괴이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '본래 아름다운 리비아의 여왕이었으나 제우스의 사랑을 받은 대가로 헤라의 질투를 사 모든 자식을 잃고 흉측한 괴물로 변했다. 헤라는 그녀가 영원히 잠들지 못하도록 눈꺼풀을 빼앗았고, 제우스가 가여워 두 눈을 빼어 보관할 수 있는 능력을 주었다고 전해진다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '고대 그리스에서는 아이들을 겁주는 ‘보그이맨’ 격의 악령으로 널리 불렸으며, 로마 시대 필로스트라토스의 기록과 르네상스 동물지(에드워드 톱셀 등)를 거치며 비늘 덮인 네발짐승 혹은 뱀 하반신의 요부(妖婦) 이미지가 결합되었다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '존 키츠의 시 《라미아》와 현대 판타지 RPG를 통해 반인반사(뱀 하반신) 몬스터의 대명사로 정착했다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Lamia', url: 'https://en.wikipedia.org/wiki/Lamia' },
+        { label: 'Wikimedia Commons — Topsell Lamia (1607)', url: 'https://commons.wikimedia.org/wiki/File:Topsell-91.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'nemean-lion',
+    no: 289,
+    nameKo: '네메아 사자',
+    nameEn: 'NEMEAN LION',
+    nameOrig: 'Λέων τῆς Νεμέας / Léōn tēs Neméas',
+    aliases: ['네메아의 사자', '불사신 황금사자'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수'],
+    summary: '어떠한 칼과 창, 화살도 뚫지 못하는 황금빛 가죽을 지니고 네메아 계곡을 공포로 몰아넣다 헤라클레스의 맨손에 제압된 거대 사자.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》·아폴로도로스 《비블리오테케》 및 루브르 박물관 아티카 도기(기원전 5세기)',
+      culture: '고대 그리스 헤라클레스 12과업(제1과업)·사자자리 신화',
+      spread: '고대 그리스·로마·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/nemean-lion.webp',
+      epigraph: '철갑탄이 황금빛 갈기 위에서 불꽃을 튀기며 튕겨 나갔을 때, 남은 방법은 오직 목을 조르는 것뿐이었다.',
+      paragraphs: [
+        '산악 사냥 금지 구역에서 벌어진 불법 밀렵 실패 사건의 탄도 감식 보고서다. 밀렵꾼 세 명이 동굴 입구에서 마주친 거대한 황금빛 사자를 향해 대구경 소총 열두 발을 발사했으나, 탄두 전부가 짐승의 털가죽에 닿자마자 납작하게 찌그러져 바닥에 떨어졌다.',
+        '그 사자는 단 한 방울의 피도 흘리지 않은 채 총열을 앞발로 짓밟아 구부려 놓았고, 발톱 자국이 깊게 패인 강철 총신만 동굴 앞에 남겨 두었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Herakles_Nemean_lion_Louvre_L31.jpg (Public domain)
+      image: 'media/blue/nemean-lion.webp',
+      caption: '기원전 5세기 아티카 백지 레키토스(루브르 박물관 소장) — 네메아 사자를 맨손으로 제압하는 헤라클레스 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '네메아 사자(Nemean Lion)는 그리스 펠로폰네소스반도 네메아 계곡에 서식하던 거대한 식인 사자로, 어떤 강철 무기도 꿰뚫지 못하는 불멸의 황금빛 가죽과 쇠를 찢는 발톱을 지녔다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '헤시오도스의 《신통기》에서 오르트로스와 에키드나(또는 티폰과 에키드나)의 자식으로 기록되었으며, 헤라 여신이 헤라클레스를 시험하기 위해 네메아 언덕에 풀어놓았다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤라클레스 12과업의 첫 번째 과업 표적이었다. 화살과 몽둥이가 모두 튕겨 나가자 헤라클레스는 사자를 두 출구가 있는 동굴로 몰아넣고 맨손으로 목을 졸라 쓰러뜨렸다. 이후 사자 자신의 날카로운 발톱으로 가죽을 벗겨 불사의 망토로 삼았고, 제우스는 사자를 밤하늘의 사자자리(Leo)로 올렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '무적의 외피와 헤라클레스의 사자 가죽 망토 모티프로 고전 미술과 판타지 게임의 대표적 야수 보스로 널리 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Nemean lion', url: 'https://en.wikipedia.org/wiki/Nemean_lion' },
+        { label: 'Louvre / Commons — Herakles and the Nemean Lion (L31)', url: 'https://commons.wikimedia.org/wiki/File:Herakles_Nemean_lion_Louvre_L31.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'python',
+    no: 290,
+    nameKo: '피톤',
+    nameEn: 'PYTHON',
+    nameOrig: 'Πύθων / Pýthōn',
+    aliases: ['파이톤', '델포이의 대사'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '드래곤', '괴수'],
+    summary: '대지의 여신 가이아가 낳아 델포이 신탁소를 지키던 거대한 대지룡으로, 아폴론의 화살에 쓰러진 뒤 델포이 신탁의 이름(피티아)으로 남은 괴수.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '호메로스 찬가 〈아폴론 찬가〉(기원전 6세기)·오비디우스 《변신 이야기》 및 비르길 졸리스 목판화(1563)',
+      culture: '고대 그리스 델포이 신탁·아폴론 대지룡 퇴치 신화',
+      spread: '고대 그리스·로마·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/python.webp',
+      epigraph: '산 중턱 바위 틈에서 유황 연기가 피어오르면, 아직 썩지 않은 대지 뱀의 숨결이 신탁의 목소리로 변해 울렸다.',
+      paragraphs: [
+        '단층대 온천 가스 관측소의 지중 음향 센서와 시추공 카메라 기록이다. 지하 균열에서 에틸렌 계열 환각 가스가 분출되던 날, 어두운 암반 공동을 가득 채운 채 똬리를 튼 거대한 잿빛 용의 등줄기가 1.5초간 조명에 드러났다.',
+        '그 직후 지표 위 관측 요원 한 명이 갑자기 알 수 없는 고대 운율로 미래의 지진 시각을 읊조렸으며, 그의 예언은 사흘 뒤 정확히 현실이 되었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Apollo_dan_Pithon.jpg (Public domain)
+      image: 'media/blue/python.webp',
+      caption: '비르길 졸리스(Virgil Solis)의 1563년 오비디우스 《변신 이야기》 목판화 — 화살에 맞아 쓰러진 대지룡 피톤과 활을 든 아폴론 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '피톤(Python)은 그리스 파르나소스산 기슭 델포이(세상의 배꼽)의 신탁소를 지키던 거대한 뱀·용으로, 대지모신 가이아의 진흙에서 태어난 태초의 대지룡이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '이름은 고대 그리스어로 ‘썩다(pythein)’에서 유래했다고 전해지며, 아폴론에게 죽은 뒤 태양열 아래 거대한 사체가 썩어 내린 데서 델포이의 옛 지명 ‘피토(Pytho)’가 붙었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아폴론의 어머니 레토를 추격한 원한과 델포이 신탁을 차지하기 위해 아폴론이 수백 발의 황금 화살을 쏘아 피톤을 퇴치했다. 아폴론은 이 승리를 기려 피티아 제전을 열었고, 델포이의 여사제는 피톤의 이름을 따 ‘피티아(Pythia)’라 불렸다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '비단뱀 속명(Python)과 프로그래밍 언어 파이썬의 간접적 어원이 되었으며, 고대 신탁과 대지룡의 상징으로 널리 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Python (mythology)', url: 'https://en.wikipedia.org/wiki/Python_(mythology)' },
+        { label: 'Wikimedia Commons — Virgil Solis Apollo and Python (1563)', url: 'https://commons.wikimedia.org/wiki/File:Apollo_dan_Pithon.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'argus-panoptes',
+    no: 291,
+    nameKo: '아르고스 파놉테스',
+    nameEn: 'ARGUS PANOPTES',
+    nameOrig: 'Ἄργος Πανόπτης / Árgos Panóptēs',
+    aliases: ['백 눈의 거인', '아르고스'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '거인', '괴수'],
+    summary: '온몸에 백 개의 눈이 돋아나 일부가 잠들어도 나머지는 늘 깨어 있어 결코 빈틈을 보이지 않던 헤라의 거인 파수꾼.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '기원전 5세기 아티카 적회식 히드리아(뷔르츠부르크 박물관) 및 오비디우스 《변신 이야기》 1권',
+      culture: '고대 그리스 헤라·이오 감시 및 공작 깃털 기원 신화',
+      spread: '고대 그리스·로마·유럽 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/argus-panoptes.webp',
+      epigraph: '그가 두 눈을 감고 잠든 것처럼 보여도 다가가지 마라. 어깨와 등 뒤에 돋은 아흔여덟 개의 눈은 아직 너를 보고 있다.',
+      paragraphs: [
+        '고립된 목초지 감시탑에서 근무하던 야간 경비원의 360도 파노라마 사진이다. 울타리 너머에 키 3미터가 넘는 나체의 거인이 흰 암소 곁에 기대어 서 있었는데, 가슴과 팔뚝, 종아리 피부 곳곳에 수십 개의 사람 눈동자가 일제히 카메라를 향해 열려 있었다.',
+        '근처에서 단조로운 피리 소리가 길게 울려 퍼지자 그 수많은 눈동자들이 하나씩 차례로 감기기 시작했고, 마지막 눈꺼풀이 닫히는 순간 사진 속 거인의 형체도 안개처럼 흩어졌다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Eucharides_Painter_-_ARV_229_39extra_-_Hermes_liberating_Io_from_Argos_-_W%C3%BCrzburg_MvWM_Z_A_48_-_07.jpg (CC BY-SA 4.0)
+      image: 'media/blue/argus-panoptes.webp',
+      caption: '기원전 5세기 에우카리데스 화가의 아티카 적회식 히드리아(뷔르츠부르크 박물관) — 온몸에 눈이 그려진 거인 아르고스 파놉테스와 헤르메스 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아르고스 파놉테스(Argus Panoptes, ‘모든 것을 보는 아르고스’)는 그리스 신화에서 머리부터 발끝까지 온몸에 백 개의 눈이 돋아난 거인 파수꾼이다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '잠을 잘 때도 한 번에 두 눈만 감고 나머지 아흔여덟 개의 눈은 뜬 채로 경계할 수 있어 결코 잠들지 않는 완벽한 감시자로 꼽혔다. 괴물 에키드나를 퇴치한 영웅적 전승도 전한다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '헤라 여신이 제우스의 연인 이오(흰 암소로 변한 상태)를 감시하도록 아르고스를 세웠으나, 제우스의 명을 받은 헤르메스가 갈대 피리 연주와 긴 이야기로 백 개의 눈을 모두 재운 뒤 목을 베었다. 헤라는 충직한 아르고스의 백 개 눈을 공작의 꼬리 깃털에 옮겨 기렸다고 전해진다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '‘모두 보는 눈’과 감시자(Panopticon)의 상징으로 문학·언론·보안 시스템 이름과 판타지 게임의 다안(多眼) 거인 보스로 널리 인용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Argus Panoptes', url: 'https://en.wikipedia.org/wiki/Argus_Panoptes' },
+        { label: 'Wikimedia Commons — Eucharides Painter Hermes and Argos (Würzburg)', url: 'https://commons.wikimedia.org/wiki/File:Eucharides_Painter_-_ARV_229_39extra_-_Hermes_liberating_Io_from_Argos_-_W%C3%BCrzburg_MvWM_Z_A_48_-_07.jpg' }
+      ]
+    }
   }
 ];
 

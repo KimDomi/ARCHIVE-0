@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 210편 · 숨김 보류 59편 포함 총 269편)을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 용어 정의, 현재 수록 항목(정식 공개 220편 · 숨김 보류 59편 포함 총 279편)을 관리하는 핵심 명세 문서입니다.
 
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
 > - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
@@ -118,7 +118,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 5. 현재 수록된 항목 (정식 210편 · 숨김 보류 59편 포함 총 269편)
+## 5. 현재 수록된 항목 (정식 220편 · 숨김 보류 59편 포함 총 279편)
 
 | ID | 표제어 | 관측 유형 (`caseType`) | 레드 코드 (`CASE`) | 태그 | 주요 참고 출처 |
 |---|---|---|---|---|---|
@@ -391,5 +391,15 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 | `shedim` | 셰딤 | `entity` (개체) | `CASE / SHEDIM / MIDDLE EAST` | `중동`, `악마`, `유령` | [Wikipedia — Shedim](https://en.wikipedia.org/wiki/Shedim), [Wellcome Collection — Compendium rarissimum (Asmodai)](https://commons.wikimedia.org/wiki/File:Compendium_rarissimum_totius_Artis_Magicae._Wellcome_L0027769.jpg) |
 | `buraq` | 부라크 | `entity` (개체) | `CASE / BURAQ / MIDDLE EAST` | `중동`, `키메라`, `신격` | [Wikipedia — Buraq](https://en.wikipedia.org/wiki/Buraq), [Wikimedia Commons — Al Buraq (1770-75 Deccan miniature)](https://commons.wikimedia.org/wiki/File:Al_Buraq_-_1770-75.jpg) |
 | `div` | 디브 | `entity` (개체) | `CASE / DIV / MIDDLE EAST` | `중동`, `악마`, `거인` | [Wikipedia — Daeva / Div](https://en.wikipedia.org/wiki/Daeva), [Wikimedia Commons — Rostam killing the White Demon](https://commons.wikimedia.org/wiki/File:Rostam_killing_the_White_Demon.jpg) |
+| `pegasus` | 페가수스 | `entity` (개체) | `CASE / PEGASUS / GREECE` | `그리스`, `괴수`, `신격` | [Wikipedia — Pegasus](https://en.wikipedia.org/wiki/Pegasus), [Staatliche Antikensammlungen / Commons — Pegasos Lekythos](https://commons.wikimedia.org/wiki/File:Pegasos_Staatliche_Antikensammlungen_2504.jpg) |
+| `echidna` | 에키드나 | `entity` (개체) | `CASE / ECHIDNA / GREECE` | `그리스`, `괴수`, `키메라` | [Wikipedia — Echidna (mythology)](https://en.wikipedia.org/wiki/Echidna_(mythology)), [Wikimedia Commons — Echidna at Parco dei Mostri](https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg) |
+| `stymphalian-birds` | 스팀팔로스 새 | `entity` (개체) | `CASE / STYMPHALIAN BIRDS / GREECE` | `그리스`, `괴조`, `괴수` | [Wikipedia — Stymphalian birds](https://en.wikipedia.org/wiki/Stymphalian_birds), [British Museum / Commons — Herakles and Stymphalian Birds (B163)](https://commons.wikimedia.org/wiki/File:Herakles_Stymphalian_BM_B163.jpg) |
+| `ladon` | 라돈 | `entity` (개체) | `CASE / LADON / GREECE` | `그리스`, `드래곤`, `괴수` | [Wikipedia — Ladon (mythology)](https://en.wikipedia.org/wiki/Ladon_(mythology)), [Staatliche Antikensammlungen / Commons — Herakles and Ladon (SL89)](https://commons.wikimedia.org/wiki/File:Herakles_Ladon_Staatliche_Antikensammlungen_SL89.jpg) |
+| `geryon` | 게리온 | `entity` (개체) | `CASE / GERYON / GREECE` | `그리스`, `거인`, `괴수` | [Wikipedia — Geryon](https://en.wikipedia.org/wiki/Geryon), [Louvre / Commons — Heracles and Geryon (F55)](https://commons.wikimedia.org/wiki/File:Heracles_Geryon_Louvre_F55.jpg) |
+| `hecatoncheires` | 헤카톤케이레스 | `entity` (개체) | `CASE / HECATONCHEIRES / GREECE` | `그리스`, `거인`, `신격` | [Wikipedia — Hecatoncheires](https://en.wikipedia.org/wiki/Hecatoncheires), [Wikimedia Commons — Flaxman Iliad Briareus (1795)](https://commons.wikimedia.org/wiki/File:(2)_Flaxman_Ilias_1793,_gestochen_1795,_185_x_251_mm.jpg) |
+| `lamia` | 라미아 | `entity` (개체) | `CASE / LAMIA / GREECE` | `그리스`, `괴수`, `변신` | [Wikipedia — Lamia](https://en.wikipedia.org/wiki/Lamia), [Wikimedia Commons — Topsell Lamia (1607)](https://commons.wikimedia.org/wiki/File:Topsell-91.jpg) |
+| `nemean-lion` | 네메아 사자 | `entity` (개체) | `CASE / NEMEAN LION / GREECE` | `그리스`, `괴수` | [Wikipedia — Nemean lion](https://en.wikipedia.org/wiki/Nemean_lion), [Louvre / Commons — Herakles and the Nemean Lion (L31)](https://commons.wikimedia.org/wiki/File:Herakles_Nemean_lion_Louvre_L31.jpg) |
+| `python` | 피톤 | `entity` (개체) | `CASE / PYTHON / GREECE` | `그리스`, `드래곤`, `괴수` | [Wikipedia — Python (mythology)](https://en.wikipedia.org/wiki/Python_(mythology)), [Wikimedia Commons — Virgil Solis Apollo and Python (1563)](https://commons.wikimedia.org/wiki/File:Apollo_dan_Pithon.jpg) |
+| `argus-panoptes` | 아르고스 파놉테스 | `entity` (개체) | `CASE / ARGUS PANOPTES / GREECE` | `그리스`, `거인`, `괴수` | [Wikipedia — Argus Panoptes](https://en.wikipedia.org/wiki/Argus_Panoptes), [Wikimedia Commons — Eucharides Painter Hermes and Argos (Würzburg)](https://commons.wikimedia.org/wiki/File:Eucharides_Painter_-_ARV_229_39extra_-_Hermes_liberating_Io_from_Argos_-_W%C3%BCrzburg_MvWM_Z_A_48_-_07.jpg) |
 
-> **수록 현황**: **정식 공개 210편** (`entity` 206편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 269편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
+> **수록 현황**: **정식 공개 220편** (`entity` 216편 · `phenomenon` 4편) + **숨김 보류(`hidden: true`) 59편** (`site` 10편 · `artifact` 22편 · `remnant` 5편 전량 + 숨김 `phenomenon` 20편[비개체 순수 현상 7편 + 추후 재설계 대상 신격 현상 13편] + 숨김 `entity` 2편[`fafnir`, `mandrake`] — 데이터·이미지 보존, 일반 모드 비노출 / 개발자 모드[설정→아카이브 및 출처 표기 5회 탭] 시 사전·무작위 `숨김` 필터에서 열람 가능) = **총 저장 279편** (구 `xiezhi`는 `haetae`에 통합). 모두 **24종 통합 태그**, 5대 `caseType`(`entity`·`phenomenon`·`site`·`artifact`·`remnant`) · `aliases` · `traditions` · `culture` · `origin` · `relations` 분류 및 Red·Blue 도판 정비 완료. 실행 및 검증 명령은 [AGENTS.md](AGENTS.md)를 참조합니다.
