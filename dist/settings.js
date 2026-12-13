@@ -4,7 +4,7 @@ export const SETTINGS_KEY = 'archive-0-settings-v1';
 
 export const DEFAULT_SETTINGS = Object.freeze({
   pillMode: 'red',
-  theme: 'light',
+  theme: 'system',
   fontSize: 'normal',
   keepAwake: false,
   animations: true
@@ -15,7 +15,7 @@ export function normalizeSettings(raw) {
   const rawSize = src.fontSize === 'lg' ? 'large' : (src.fontSize === 'md' || src.fontSize === 'sm' ? 'normal' : src.fontSize);
   return {
     pillMode: ['red', 'blue'].includes(src.pillMode) ? src.pillMode : 'red',
-    theme: ['dark', 'light', 'system'].includes(src.theme) ? src.theme : 'light',
+    theme: ['dark', 'light', 'system'].includes(src.theme) ? src.theme : 'system',
     fontSize: ['normal', 'large'].includes(rawSize) ? rawSize : 'normal',
     keepAwake: typeof src.keepAwake === 'boolean' ? src.keepAwake : false,
     animations: typeof src.animations === 'boolean' ? src.animations : true
