@@ -19270,6 +19270,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/nemean-lion.webp',
       epigraph: '철갑탄이 황금빛 갈기 위에서 불꽃을 튀기며 튕겨 나갔을 때, 남은 방법은 오직 목을 조르는 것뿐이었다.',

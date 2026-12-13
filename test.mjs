@@ -180,11 +180,11 @@ const HIDDEN_PHENOMENON_IDS = new Set([
   'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
 ]);
 const HIDDEN_ENTITY_IDS = new Set([
-  'fafnir', 'mandrake', 'eoduksini',
+  'fafnir', 'mandrake', 'eoduksini', 'nemean-lion',
   'ratatoskr', 'huginn-muninn', 'audhumla', 'tanngrisnir-tanngnjostr', 'jingwei', 'baihu', 'bennu', 'babi', 'zhuyan'
 ]);
-assert.equal(READY_ENTRIES.length, 240, 'Expected 240 visible entries (after hiding eoduksini and 9 pure-animal-form entities)');
-assert.equal(HIDDEN_ENTRIES.length, 69, 'Expected 69 hidden entries (site+artifact+remnant+20 phenomena+12 entities)');
+assert.equal(READY_ENTRIES.length, 239, 'Expected 239 visible entries (after hiding eoduksini, nemean-lion, and 9 pure-animal-form entities)');
+assert.equal(HIDDEN_ENTRIES.length, 70, 'Expected 70 hidden entries (site+artifact+remnant+20 phenomena+13 entities)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
   const shouldHide =
