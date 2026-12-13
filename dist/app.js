@@ -247,6 +247,14 @@ function hasNextDetailPage(entryId) {
   const idx = ordered.findIndex((e) => e.id === entryId);
   return idx >= 0 && idx < ordered.length - 1;
 }
+function hasPrevDetailPage(entryId) {
+  if (app.activeTab === 'random') {
+    return randomHistoryIndex > 0;
+  }
+  const ordered = getOrderedReadyEntries(entryId);
+  const idx = ordered.findIndex((e) => e.id === entryId);
+  return idx > 0;
+}
 function shouldShowPageHint(entryId) {
   return !pageHintSeen && hasNextDetailPage(entryId);
 }
@@ -1196,19 +1204,10 @@ function renderDetailView(main) {
   const entry = isEntryAccessible(candidate) ? candidate : READY_ENTRIES[0];
   const caseCode = getCaseCode(entry);
   const showPageHint = shouldShowPageHint(entry.id);
+  const hasPrevPage = showPageHint && hasPrevDetailPage(entry.id);
   const pageHintBtnHtml = showPageHint
-    ? `<div class="page-swipe-guide" aria-hidden="true">
-        <span class="psg-mobile">
-          <span class="psg-chev psg-chev-l">${icon('chevron-left')}</span>
-          <span class="psg-track"><span class="psg-dot"></span></span>
-          <span class="psg-chev psg-chev-r">${icon('chevron-right')}</span>
-        </span>
-        <span class="psg-pc">
-          <span class="psg-key psg-key-l">${icon('arrow-left')}</span>
-          <span class="psg-drag-dot"></span>
-          <span class="psg-key psg-key-r">${icon('arrow-right')}</span>
-        </span>
-      </div>`
+    ? `<button type="button" class="page-side-hint prev${hasPrevPage ? '' : ' is-disabled'}" data-action="page-hint-prev" aria-label="이전 페이지" title="이전 페이지" aria-disabled="${hasPrevPage ? 'false' : 'true'}">${icon('chevron-left')}</button>
+       <button type="button" class="page-side-hint next" data-action="page-hint-next" aria-label="다음 페이지" title="다음 페이지">${icon('chevron-right')}</button>`
     : '';
   document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
   prefetchEntryImages(entry);
@@ -2551,6 +2550,12 @@ document.addEventListener('click', (event) => {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     markPageHintSeen();
     openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
+  } else if (action === 'page-hint-prev') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
+    if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
+  } else if (action === 'page-hint-next') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
+    if (!navigateEntryRelative(1)) showToast('마지막 항목입니다.');
   } else if (action === 'close-detail') {
     suppressDetailFabReveal(180);
     closeEntryPage();
