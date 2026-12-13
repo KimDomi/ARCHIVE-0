@@ -388,25 +388,146 @@ let randomHistory = [];
 let randomHistoryIndex = -1;
 let queuedRandomNextId = null;
 
+const RANDOM_DECK_KEY = 'archive0-random-deck-v1';
+const RANDOM_RECENT_MAX = 80;
+
+function getRandomFilterKey() {
+  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${devMode ? 1 : 0}`;
+}
+
+function sanitizeRandomIdList(list, maxLen = Infinity) {
+  if (!Array.isArray(list)) return [];
+  const seen = new Set();
+  const out = [];
+  for (const rawId of list) {
+    const trimmed = typeof rawId === 'string' ? rawId.trim() : '';
+    const resolved = trimmed ? (LEGACY_ENTRY_ID_MAP[trimmed] || trimmed) : '';
+    if (!resolved || seen.has(resolved) || !ENTRY_MAP.has(resolved)) continue;
+    seen.add(resolved);
+    out.push(resolved);
+  }
+  return out.length > maxLen ? out.slice(out.length - maxLen) : out;
+}
+
+function loadRandomDeckState() {
+  try {
+    const raw = localStorage.getItem(RANDOM_DECK_KEY);
+    if (!raw) return { filterKey: '', deck: [], recent: [] };
+    const parsed = JSON.parse(raw);
+    return {
+      filterKey: typeof parsed?.filterKey === 'string' ? parsed.filterKey : '',
+      deck: sanitizeRandomIdList(parsed?.deck),
+      recent: sanitizeRandomIdList(parsed?.recent, RANDOM_RECENT_MAX)
+    };
+  } catch {
+    return { filterKey: '', deck: [], recent: [] };
+  }
+}
+
+let randomDeckState = loadRandomDeckState();
+
+function saveRandomDeckState() {
+  try {
+    localStorage.setItem(RANDOM_DECK_KEY, JSON.stringify({
+      filterKey: randomDeckState.filterKey,
+      deck: randomDeckState.deck,
+      recent: randomDeckState.recent
+    }));
+  } catch {}
+}
+
+function resetRandomDeck() {
+  randomDeckState = { filterKey: '', deck: [], recent: [] };
+  queuedRandomNextId = null;
+  try { localStorage.removeItem(RANDOM_DECK_KEY); } catch {}
+}
+
+function shuffleIds(ids) {
+  const arr = [...ids];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function recordRandomExposure(entryId) {
+  if (!entryId) return;
+  const deckIdx = randomDeckState.deck.indexOf(entryId);
+  if (deckIdx >= 0) randomDeckState.deck.splice(deckIdx, 1);
+  const recentIdx = randomDeckState.recent.indexOf(entryId);
+  if (recentIdx >= 0) randomDeckState.recent.splice(recentIdx, 1);
+  randomDeckState.recent.push(entryId);
+  if (randomDeckState.recent.length > RANDOM_RECENT_MAX) {
+    randomDeckState.recent = randomDeckState.recent.slice(randomDeckState.recent.length - RANDOM_RECENT_MAX);
+  }
+  saveRandomDeckState();
+}
+
+function syncRandomDeckForPool(pool, excludeId = null) {
+  const filterKey = getRandomFilterKey();
+  const poolIds = pool.map((e) => e.id);
+  const poolSet = new Set(poolIds);
+  let dirty = false;
+
+  if (randomDeckState.filterKey !== filterKey) {
+    randomDeckState.filterKey = filterKey;
+    randomDeckState.deck = [];
+    dirty = true;
+  } else {
+    const prevLen = randomDeckState.deck.length;
+    const seen = new Set();
+    randomDeckState.deck = randomDeckState.deck.filter((id) => {
+      if (!poolSet.has(id) || seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+    if (randomDeckState.deck.length !== prevLen) dirty = true;
+  }
+
+  const hasUsable = randomDeckState.deck.some((id) => id !== excludeId || poolIds.length === 1);
+  if (!hasUsable && poolIds.length) {
+    const cooldownCap = Math.min(randomDeckState.recent.length, Math.max(1, Math.floor(poolIds.length * 0.45)));
+    const cooldownSet = new Set(cooldownCap > 0 ? randomDeckState.recent.slice(-cooldownCap) : []);
+    const fresh = shuffleIds(poolIds.filter((id) => id !== excludeId && !cooldownSet.has(id)));
+    const cooled = shuffleIds(poolIds.filter((id) => id !== excludeId && cooldownSet.has(id)));
+    const nextDeck = [...fresh, ...cooled];
+    if (excludeId && poolSet.has(excludeId) && !nextDeck.includes(excludeId)) {
+      nextDeck.push(excludeId);
+    }
+    randomDeckState.deck = nextDeck;
+    dirty = true;
+  }
+
+  if (dirty) saveRandomDeckState();
+}
+
+function peekNextFromRandomDeck(pool, excludeId = null) {
+  if (!pool.length) return null;
+  syncRandomDeckForPool(pool, excludeId);
+  const targetId = randomDeckState.deck.find((id) => id !== excludeId || pool.length === 1) || randomDeckState.deck[0];
+  return targetId ? (ENTRY_MAP.get(targetId) || null) : null;
+}
+
+function consumeNextRandomEntry(pool, excludeId = null) {
+  if (!pool.length) return null;
+  syncRandomDeckForPool(pool, excludeId);
+  let idx = randomDeckState.deck.findIndex((id) => id !== excludeId || pool.length === 1);
+  if (idx < 0) idx = 0;
+  const pickedId = randomDeckState.deck[idx];
+  if (!pickedId) return null;
+  randomDeckState.deck.splice(idx, 1);
+  recordRandomExposure(pickedId);
+  return ENTRY_MAP.get(pickedId) || null;
+}
+
 function ensureQueuedRandomNext(excludeId = app.currentId) {
   const pool = getRandomFilteredPool();
   if (!pool.length) {
     queuedRandomNextId = null;
     return null;
   }
-  const existing = queuedRandomNextId ? ENTRY_MAP.get(queuedRandomNextId) : null;
-  if (
-    existing
-    && isEntryAccessible(existing)
-    && pool.some((e) => e.id === existing.id)
-    && (existing.id !== excludeId || pool.length === 1)
-  ) {
-    preloadAllEntryPlates(existing);
-    return existing;
-  }
-  const others = pool.filter((e) => e.id !== excludeId);
-  const candidates = others.length ? others : pool;
-  const picked = candidates[Math.floor(Math.random() * candidates.length)] || null;
+  const picked = peekNextFromRandomDeck(pool, excludeId);
   queuedRandomNextId = picked ? picked.id : null;
   if (picked) preloadAllEntryPlates(picked);
   return picked;
@@ -1917,7 +2038,7 @@ function initRandomLanding() {
   const pool = getRandomFilteredPool();
   const list = pool.length ? pool : READY_ENTRIES;
   if (!list.length) return;
-  const picked = list[Math.floor(Math.random() * list.length)];
+  const picked = consumeNextRandomEntry(list, null) || list[0];
   randomHistory = [picked.id];
   randomHistoryIndex = 0;
   queuedRandomNextId = null;
@@ -1939,22 +2060,9 @@ function drawNextRandomEntry() {
     openEntry(randomHistory[randomHistoryIndex], true, true);
     return;
   }
-  let picked = null;
-  if (queuedRandomNextId) {
-    const candidate = ENTRY_MAP.get(queuedRandomNextId);
-    if (
-      isEntryAccessible(candidate)
-      && pool.some((e) => e.id === candidate.id)
-      && (candidate.id !== app.currentId || pool.length === 1)
-    ) {
-      picked = candidate;
-    }
-    queuedRandomNextId = null;
-  }
-  if (!picked) {
-    const others = pool.filter((e) => e.id !== app.currentId);
-    picked = (others.length ? others : pool)[Math.floor(Math.random() * (others.length ? others.length : pool.length))];
-  }
+  queuedRandomNextId = null;
+  const picked = consumeNextRandomEntry(pool, app.currentId) || pool[0];
+  if (!picked) return;
   randomHistory.push(picked.id);
   randomHistoryIndex = randomHistory.length - 1;
   openEntry(picked.id, true, true);
@@ -2519,6 +2627,7 @@ document.addEventListener('click', (event) => {
           randomHistory.push(target.id);
           randomHistoryIndex = randomHistory.length - 1;
         }
+        recordRandomExposure(target.id);
       }
       openEntry(target.id, settings.pillMode === 'red');
     } else showToast(`${target?.nameKo || '해당'} 항목은 수록 예정입니다.`);
@@ -2807,6 +2916,7 @@ document.addEventListener('click', (event) => {
     userState.readIds = [];
     saveUserState();
     resetTutorialHints();
+    resetRandomDeck();
     syncHeaderAndNav();
     const resetBtn = document.getElementById('btn-reset-read');
     if (resetBtn) resetBtn.disabled = true;
