@@ -23,9 +23,9 @@
 
 1. **존재 중심 판별 & 관측 유형 결정**: [HANDOFF.md](HANDOFF.md) 1절의 **존재 중심 계통 분류 기준(A. 동일 개체 · B. 문화적 변종 · C. 분화된 개체)**과 신규 항목 선별 질문 통과 여부를 먼저 확인합니다. 동일 존재·문화적 변종이면 별도 항목을 늘리지 않고 기존 대표 항목의 `aliases`·`traditions`로 통합하며(기존 ID를 통합·제거할 때는 `LEGACY_ENTRY_ID_MAP` 매핑 필수), 독자적 분화가 명확할 때만 신규 ID와 `caseType`(`entity` · `phenomenon` · `site` · `artifact` · `remnant`)을 부여합니다.
 2. **블루 도판 선행 수집 & 출처 검토**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(png|jpg)`에 저장합니다(당사자 고전 삽화가 없으면 비워 두고 `blue.image: null` + `blue.missingReason` 기재). 참고 문헌은 [HANDOFF.md](HANDOFF.md) 2절의 출처 품질 기준을 따릅니다.
-3. **레드 이미지 생성**: [PROMPTS.md](PROMPTS.md)의 규격과 2단계 레시피를 따라 `resources/raw/red/<id>.png`를 생성하되, 구도와 매체는 스토리·원전 적합성을 최우선으로 결정합니다.
-4. **레드·블루 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사·편집 원칙, 블루 4섹션)과 4절(24종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 작성합니다. 레드 본문과 에피그래프에는 `nameKo`와 한글 `aliases`를 직접 노출하지 않습니다.
-5. **신규 RED PAGE 비교 검수**: 최근 작성된 5~10편과 나란히 대조해 ① 이야기의 진입점, ② 기록자의 관점·태도, ③ 정보 전달 방식, ④ 시간 순서, ⑤ 문장·문단 호흡, ⑥ 공포 원인, ⑦ 결말 형태가 기존 문서와 동일한 조합으로 반복되지 않는지 확인합니다(고정 순환표로 만들지 않고 원전 특성에 맞춰 자연스럽게 선택).
+3. **블루·레드 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 서사·편집 원칙, 블루 4섹션)과 4절(24종 태그·9종 `REGIONS`·`aliases`·`traditions`·`culture`·`origin`·`relations`)에 맞춰 블루·레드 텍스트와 메타를 **레드 이미지보다 먼저** 작성합니다. 레드 본문과 에피그래프에는 `nameKo`와 한글 `aliases`를 직접 노출하지 않습니다.
+4. **레드 이미지 생성**: 완성된 레드 스토리와 블루 도판·원전 설정을 토대로 [PROMPTS.md](PROMPTS.md)의 규격과 2단계 레시피를 따라 `resources/raw/red/<id>.png`를 생성합니다(이미지에 맞춰 서사를 사후 역산·변명하지 않음).
+5. **RED PAGE 비교 검수**: [HANDOFF.md](HANDOFF.md) 2절의 비교 검수·최종 완성도 기준에 따라 최근 작성된 5~10편과 대조합니다.
 6. **데이터 등록 및 문서 갱신**: `dist/entries.js`의 `ENTRIES`(및 필요 시 `LEGACY_ENTRY_ID_MAP`)를 갱신하고, [HANDOFF.md](HANDOFF.md) 5절 수록 현황 표를 업데이트합니다.
 
 ---
