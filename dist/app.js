@@ -250,6 +250,14 @@ function hasNextDetailPage(entryId) {
 function shouldShowPageHint(entryId) {
   return !pageHintSeen && hasNextDetailPage(entryId);
 }
+function resetTutorialHints() {
+  modeHintSeen = false;
+  pageHintSeen = false;
+  try {
+    localStorage.removeItem(MODE_HINT_SEEN_KEY);
+    localStorage.removeItem(PAGE_HINT_SEEN_KEY);
+  } catch {}
+}
 
 const DEV_MODE_KEY = 'archive0-dev-v1';
 let devMode = loadDevMode();
@@ -866,7 +874,7 @@ function openResetReadModal() {
         <h2>열람 정보 초기화</h2>
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
-      <p class="modal-note">지금까지 기록된 열람 완료 항목(${userState.readIds.length.toLocaleString()}건)을 모두 미열람 상태로 초기화합니다. 즐겨찾기 목록은 그대로 유지됩니다.</p>
+      <p class="modal-note">지금까지 기록된 열람 완료 항목(${userState.readIds.length.toLocaleString()}건)과 튜토리얼 안내 여부를 모두 초기화합니다. 즐겨찾기 목록은 그대로 유지됩니다.</p>
       <div class="modal-actions">
         <button type="button" class="reset-tone-btn" data-action="confirm-reset-read">초기화</button>
         <button type="button" data-action="close">취소</button>
@@ -1759,7 +1767,7 @@ function renderIndexView(main) {
 
 function renderSettingsView(main) {
   document.title = 'ARCHIVE 0 — 설정';
-  const hasReads = userState.readIds.length > 0;
+  const hasReads = userState.readIds.length > 0 || modeHintSeen || pageHintSeen;
 
   main.innerHTML = `
     <section class="page-pad">
@@ -2799,6 +2807,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'confirm-reset-read') {
     userState.readIds = [];
     saveUserState();
+    resetTutorialHints();
     syncHeaderAndNav();
     const resetBtn = document.getElementById('btn-reset-read');
     if (resetBtn) resetBtn.disabled = true;
