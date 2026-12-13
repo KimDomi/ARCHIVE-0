@@ -206,6 +206,24 @@ function saveDictionaryGridDensity(density) {
   try { localStorage.setItem(DICT_GRID_DENSITY_KEY, density === 'compact' ? 'compact' : 'default'); } catch {}
 }
 
+const MODE_HINT_SEEN_KEY = 'archive0-mode-hint-v1';
+let modeHintSeen = loadModeHintSeen();
+function loadModeHintSeen() {
+  try {
+    return localStorage.getItem(MODE_HINT_SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+function markModeHintSeen() {
+  if (modeHintSeen) return;
+  modeHintSeen = true;
+  try { localStorage.setItem(MODE_HINT_SEEN_KEY, '1'); } catch {}
+}
+function shouldShowModeHint() {
+  return !modeHintSeen && settings.pillMode === 'red';
+}
+
 const DEV_MODE_KEY = 'archive0-dev-v1';
 let devMode = loadDevMode();
 let devTapCount = 0;
@@ -1031,6 +1049,10 @@ function syncHeaderAndNav() {
   document.querySelectorAll('[data-pill-btn="blue"]').forEach((btn) => {
     btn.classList.toggle('active', settings.pillMode === 'blue');
     btn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
+  });
+  const showModeHint = shouldShowModeHint();
+  document.querySelectorAll('.mode-switch').forEach((el) => {
+    el.classList.toggle('is-mode-hint', showModeHint);
   });
 
   const isDetail = Boolean(app.activeEntryId);
@@ -2146,6 +2168,7 @@ function captureVisibleListAnchor() {
 
 function switchPill(mode) {
   if (settings.pillMode === mode) return;
+  markModeHintSeen();
   const keepY = window.scrollY || 0;
   const inIndex = !app.activeEntryId && app.activeTab === 'index';
   const anchor = inIndex && keepY > 2 ? captureVisibleListAnchor() : null;
@@ -2938,6 +2961,9 @@ if (window.history?.replaceState) {
       : { tab: app.activeTab };
     history.replaceState(initState, '', window.location.pathname + window.location.search);
   } catch {}
+}
+if (settings.pillMode === 'blue') {
+  markModeHintSeen();
 }
 applySettingsToDocument(settings);
 render(0);
