@@ -181,10 +181,11 @@ const HIDDEN_PHENOMENON_IDS = new Set([
 ]);
 const HIDDEN_ENTITY_IDS = new Set([
   'fafnir', 'mandrake', 'eoduksini', 'nemean-lion',
-  'ratatoskr', 'huginn-muninn', 'audhumla', 'tanngrisnir-tanngnjostr', 'jingwei', 'baihu', 'bennu', 'babi', 'zhuyan'
+  'ratatoskr', 'huginn-muninn', 'audhumla', 'tanngrisnir-tanngnjostr', 'jingwei', 'baihu', 'bennu', 'babi', 'zhuyan',
+  'sansin', 'nacken', 'myling', 'changeling', 'rusalka', 'mulgwisin', 'la-llorona', 'banshee'
 ]);
-assert.equal(READY_ENTRIES.length, 239, 'Expected 239 visible entries (after hiding eoduksini, nemean-lion, and 9 pure-animal-form entities)');
-assert.equal(HIDDEN_ENTRIES.length, 70, 'Expected 70 hidden entries (site+artifact+remnant+20 phenomena+13 entities)');
+assert.equal(READY_ENTRIES.length, 231, 'Expected 231 visible entries (after hiding 8 ordinary-human-form entities pending narrative/visual differentiation)');
+assert.equal(HIDDEN_ENTRIES.length, 78, 'Expected 78 hidden entries (site+artifact+remnant+20 phenomena+21 entities)');
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
 for (const e of ENTRIES) {
   const shouldHide =

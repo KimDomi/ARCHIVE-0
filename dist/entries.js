@@ -823,6 +823,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['kelpie', 'dullahan'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/banshee.webp',
       epigraph: '들개들마저 짖기를 멈춘 새벽, 늪지 고사목 아래서 빨래를 두드리는 여인은 누구의 수의를 씻고 있는가?',
@@ -4574,6 +4575,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/la-llorona.webp',
       epigraph: '강변 안개 속에서 통곡 소리가 멀어질수록, 젖은 흰 옷자락은 이미 등 뒤에 와 있다.',
@@ -10027,6 +10029,7 @@ export const ENTRIES = [
     ],
     relatedIds: ['leshy'],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/rusalka.webp',
       epigraph: '젖은 머리카락을 빗던 여인의 웃음소리에 닿은 이는 물밑으로 가라앉는다.',
@@ -12368,6 +12371,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/nacken.webp',
       epigraph: '폭포 아래서 바이올린 소리가 들리면 주머니 속 쇠붙이를 꽉 쥐어라.',
@@ -13397,6 +13401,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/mulgwisin.webp',
       epigraph: '물속에서 누가 발목을 잡거든, 절대 아래를 내려다보지 마라.',
@@ -13909,6 +13914,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/myling.webp',
       epigraph: '“나를 묘지까지 업어 줘.” 그 말을 듣는 순간 어깨가 돌처럼 무거워졌다.',
@@ -15970,6 +15976,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/sansin.webp',
       epigraph: '금줄을 넘어 소나무를 베려던 톱날이 멈춘 자리에, 백발 노인과 호랑이 발자국이 나란히 찍혀 있었다.',
@@ -20396,6 +20403,7 @@ export const ENTRIES = [
     relations: [],
     relatedIds: [],
     ready: true,
+    hidden: true,
     red: {
       image: 'media/red/changeling.webp',
       epigraph: '요람 속 아기가 아무도 보지 않을 때 늙은이처럼 웃으며 달걀 껍데기 주전자를 바라보았다면, 네 아이는 이미 숲에 있다.',
