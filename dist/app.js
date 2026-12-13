@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './entries.js?v=fafb0706d0bd';
 import { PLATE_DIMS } from './plate-dims.js?v=3e07e2702349';
-import { icon } from './icons.js?v=b3ac0e3c0d39';
+import { icon } from './icons.js?v=dfabee6c0825';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=a5301beec4c4';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=fe75b2560544';
 import {
@@ -1189,7 +1189,18 @@ function renderDetailView(main) {
   const caseCode = getCaseCode(entry);
   const showPageHint = shouldShowPageHint(entry.id);
   const pageHintBtnHtml = showPageHint
-    ? `<button type="button" class="page-turn-hint" data-action="page-hint-next" aria-label="다음 페이지" title="다음 페이지">${icon('chevron-right')}</button>`
+    ? `<div class="page-swipe-guide" aria-hidden="true">
+        <span class="psg-mobile">
+          <span class="psg-chev psg-chev-l">${icon('chevron-left')}</span>
+          <span class="psg-track"><span class="psg-dot"></span></span>
+          <span class="psg-chev psg-chev-r">${icon('chevron-right')}</span>
+        </span>
+        <span class="psg-pc">
+          <span class="psg-key psg-key-l">${icon('arrow-left')}</span>
+          <span class="psg-drag-dot"></span>
+          <span class="psg-key psg-key-r">${icon('arrow-right')}</span>
+        </span>
+      </div>`
     : '';
   document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
   prefetchEntryImages(entry);
@@ -2532,10 +2543,6 @@ document.addEventListener('click', (event) => {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     markPageHintSeen();
     openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
-  } else if (action === 'page-hint-next') {
-    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
-    markPageHintSeen();
-    navigateEntryRelative(1);
   } else if (action === 'close-detail') {
     suppressDetailFabReveal(180);
     closeEntryPage();
