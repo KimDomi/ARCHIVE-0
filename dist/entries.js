@@ -2492,7 +2492,7 @@ export const ENTRIES = [
     blue: {
       // Source: https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_78v,_Fenrir_and_T%C3%BDr.jpg (Public domain)
       image: 'media/blue/fenrir.webp',
-      caption: '아이슬란드 필사본 SÁM 66(78v, 1765~1766년, 야코프 시구르드손)에 묘사된 펜리르와 티르 — 늑대의 아가리에 오른손을 넣은 티르가 그려져 있다 (Public Domain)',
+      caption: '아이슬란드 필사본 SÁM 66(78v, 1765~1766년, 야코프 시구르드손)에 묘사된 펜리르와 티르 — 늑대의 입 안에 오른손을 넣은 티르가 그려져 있다 (Public Domain)',
       sections: [
         {
           title: '개요',
