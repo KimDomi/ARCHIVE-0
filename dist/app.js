@@ -224,6 +224,33 @@ function shouldShowModeHint() {
   return !modeHintSeen && settings.pillMode === 'red';
 }
 
+const PAGE_HINT_SEEN_KEY = 'archive0-page-hint-v1';
+let pageHintSeen = loadPageHintSeen();
+function loadPageHintSeen() {
+  try {
+    return localStorage.getItem(PAGE_HINT_SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+function markPageHintSeen() {
+  if (pageHintSeen) return;
+  pageHintSeen = true;
+  try { localStorage.setItem(PAGE_HINT_SEEN_KEY, '1'); } catch {}
+}
+function hasNextDetailPage(entryId) {
+  if (app.activeTab === 'random') {
+    const pool = getRandomFilteredPool();
+    return pool.length > 1 || (pool.length === 0 && READY_ENTRIES.length > 1);
+  }
+  const ordered = getOrderedReadyEntries(entryId);
+  const idx = ordered.findIndex((e) => e.id === entryId);
+  return idx >= 0 && idx < ordered.length - 1;
+}
+function shouldShowPageHint(entryId) {
+  return !pageHintSeen && hasNextDetailPage(entryId);
+}
+
 const DEV_MODE_KEY = 'archive0-dev-v1';
 let devMode = loadDevMode();
 let devTapCount = 0;
@@ -1160,6 +1187,10 @@ function renderDetailView(main) {
   const candidate = ENTRY_MAP.get(app.currentId);
   const entry = isEntryAccessible(candidate) ? candidate : READY_ENTRIES[0];
   const caseCode = getCaseCode(entry);
+  const showPageHint = shouldShowPageHint(entry.id);
+  const pageHintBtnHtml = showPageHint
+    ? `<button type="button" class="page-turn-hint" data-action="page-hint-next" aria-label="다음 페이지" title="다음 페이지">${icon('chevron-right')}</button>`
+    : '';
   document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
   prefetchEntryImages(entry);
 
@@ -1167,7 +1198,7 @@ function renderDetailView(main) {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      <section class="entry-detail-page">
+      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
         <article>
           <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
             ${redImg ? `
@@ -1190,6 +1221,7 @@ function renderDetailView(main) {
             ${renderDetailPagerHtml(entry.id)}
           </div>
         </article>
+        ${pageHintBtnHtml}
       </section>
     `;
   } else {
@@ -1203,7 +1235,7 @@ function renderDetailView(main) {
     const blueImg = entry.blue.image;
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      <section class="entry-detail-page">
+      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
         <article class="blue-wrap">
           <div class="blue-header">
             <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
@@ -1349,6 +1381,7 @@ function renderDetailView(main) {
           <div class="read-sentinel" aria-hidden="true"></div>
           ${renderDetailPagerHtml(entry.id)}
         </article>
+        ${pageHintBtnHtml}
       </section>
     `;
   }
@@ -2497,7 +2530,12 @@ document.addEventListener('click', (event) => {
     if (settings.pillMode === 'red') triggerVhsTransition();
   } else if (action === 'nav-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
+    markPageHintSeen();
     openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
+  } else if (action === 'page-hint-next') {
+    if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
+    markPageHintSeen();
+    navigateEntryRelative(1);
   } else if (action === 'close-detail') {
     suppressDetailFabReveal(180);
     closeEntryPage();
@@ -2642,8 +2680,10 @@ document.addEventListener('click', (event) => {
     updateDictionaryResults({ resetPage: false });
     window.scrollTo?.({ top: 0, behavior: 'instant' });
   } else if (action === 'random-prev') {
+    markPageHintSeen();
     stepPrevRandomEntry();
   } else if (action === 'random-next') {
+    markPageHintSeen();
     drawNextRandomEntry();
   } else if (action === 'open-random-filter') {
     openRandomFilterModal();
@@ -2815,8 +2855,14 @@ function isInteractiveInput(target) {
 function navigateEntryRelative(delta) {
   if (!app.activeEntryId) return false;
   if (app.activeTab === 'random') {
-    if (delta > 0) { drawNextRandomEntry(); return true; }
-    return stepPrevRandomEntry();
+    if (delta > 0) {
+      markPageHintSeen();
+      drawNextRandomEntry();
+      return true;
+    }
+    const moved = stepPrevRandomEntry();
+    if (moved) markPageHintSeen();
+    return moved;
   }
   const ordered = getOrderedReadyEntries(app.currentId);
   if (ordered.length < 2) return false;
@@ -2824,6 +2870,7 @@ function navigateEntryRelative(delta) {
   if (idx < 0) return false;
   const next = ordered[idx + delta];
   if (!next) return false;
+  markPageHintSeen();
   openEntry(next.id, settings.pillMode === 'red');
   return true;
 }
