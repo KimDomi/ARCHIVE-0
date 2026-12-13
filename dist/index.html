@@ -12,7 +12,7 @@
   </style>
   <script>
     (()=>{
-      let pill='red',mode='system',size='normal',anim='on';
+      let pill='red',mode='light',size='normal',anim='on';
       try{
         const saved=JSON.parse(localStorage.getItem('archive-0-settings-v1'));
         if(['red','blue'].includes(saved?.pillMode))pill=saved.pillMode;
@@ -92,6 +92,6 @@
   <input type="file" id="backupfile" accept=".json,application/json" hidden>
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="app.js?v=28faa928fe7a"></script>
+  <script type="module" src="app.js?v=f7bcb3d62036"></script>
 </body>
 </html>
