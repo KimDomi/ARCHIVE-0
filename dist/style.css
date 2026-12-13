@@ -267,7 +267,7 @@ header {
 }
 .brand-btn .ui-icon { width: 16px; height: 16px; }
 
-/* Tactile Hardware Red / Blue Slide Switch */
+/* Crisp Red / Blue Solid-Track Slide Switch */
 .mode-switch {
   position: relative;
   cursor: pointer;
@@ -275,30 +275,21 @@ header {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   padding: 3px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: #0a0c0e;
-  box-shadow:
-    inset 0 2px 5px rgba(0, 0, 0, 0.85),
-    inset 0 1px 1px rgba(0, 0, 0, 0.72),
-    0 1px 0 rgba(255, 255, 255, 0.07);
+  border-radius: 9px;
+  border: 1.5px solid rgba(241, 245, 249, 0.86);
+  background: #7f1b22;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
   transition: border-color 0.24s ease, background-color 0.24s ease, box-shadow 0.24s ease;
 }
+html[data-pill="blue"] .mode-switch {
+  background: #1c386b;
+}
 html[data-pill="blue"][data-theme="light"] .mode-switch {
-  border-color: rgba(28, 25, 23, 0.14);
-  background: #cfc8bc;
-  box-shadow:
-    inset 0 2px 5px rgba(28, 25, 23, 0.28),
-    inset 0 1px 1px rgba(28, 25, 23, 0.2),
-    0 1px 0 rgba(255, 255, 255, 0.88);
+  border-color: rgba(28, 25, 23, 0.36);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.22), 0 1px 2px rgba(28, 25, 23, 0.08);
 }
 html[data-pill="blue"][data-theme="dark"] .mode-switch {
-  border-color: rgba(148, 163, 184, 0.14);
-  background: #070b15;
-  box-shadow:
-    inset 0 2px 5px rgba(0, 0, 0, 0.78),
-    inset 0 1px 1px rgba(0, 0, 0, 0.62),
-    0 1px 0 rgba(148, 163, 184, 0.1);
+  border-color: rgba(241, 245, 249, 0.86);
 }
 .mode-switch-thumb {
   position: absolute;
@@ -308,32 +299,15 @@ html[data-pill="blue"][data-theme="dark"] .mode-switch {
   width: calc(50% - 3px);
   height: calc(100% - 6px);
   border-radius: 6px;
-  background: linear-gradient(180deg, #2d3238 0%, #1d2126 100%);
-  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: linear-gradient(180deg, #e2e6ec 0%, #d4d9e1 100%);
   box-shadow:
-    0 2px 5px rgba(0, 0, 0, 0.68),
-    0 1px 2px rgba(0, 0, 0, 0.52),
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+    0 2px 5px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
   pointer-events: none;
   transition:
     transform 0.24s cubic-bezier(0.32, 0.72, 0, 1),
     background 0.24s ease,
-    border-color 0.24s ease,
     box-shadow 0.24s ease;
-}
-.mode-switch-thumb::before {
-  content: "";
-  position: absolute;
-  inset: 3px 4px;
-  border-radius: 3px;
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(0, 0, 0, 0.42) 0 1px,
-    rgba(255, 255, 255, 0.13) 1px 2px,
-    transparent 2px 4px
-  );
-  opacity: 0.9;
 }
 .mode-switch:active .mode-switch-thumb {
   filter: brightness(0.96);
@@ -342,157 +316,49 @@ html[data-pill="blue"] .mode-switch-thumb {
   transform: translateX(100%);
 }
 html[data-pill="blue"][data-theme="light"] .mode-switch-thumb {
-  background: linear-gradient(180deg, #faf7f2 0%, #e7e1d6 100%);
-  border-color: rgba(255, 255, 255, 0.85);
+  background: linear-gradient(180deg, #f8fafc 0%, #e8ecf1 100%);
   box-shadow:
-    0 2px 5px rgba(28, 25, 23, 0.3),
-    0 1px 2px rgba(28, 25, 23, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    inset 0 -1px 1px rgba(28, 25, 23, 0.14);
-}
-html[data-pill="blue"][data-theme="light"] .mode-switch-thumb::before {
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(28, 25, 23, 0.18) 0 1px,
-    rgba(255, 255, 255, 0.85) 1px 2px,
-    transparent 2px 4px
-  );
-}
-html[data-pill="blue"][data-theme="dark"] .mode-switch-thumb {
-  background: linear-gradient(180deg, #273754 0%, #19253b 100%);
-  border-color: rgba(147, 197, 253, 0.26);
-  box-shadow:
-    0 2px 5px rgba(0, 0, 0, 0.62),
-    0 1px 2px rgba(0, 0, 0, 0.48),
-    inset 0 1px 0 rgba(191, 219, 254, 0.2),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.45);
-}
-html[data-pill="blue"][data-theme="dark"] .mode-switch-thumb::before {
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(3, 7, 18, 0.48) 0 1px,
-    rgba(191, 219, 254, 0.16) 1px 2px,
-    transparent 2px 4px
-  );
+    0 2px 5px rgba(15, 23, 42, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 .mode-switch-btn {
   position: relative;
   z-index: 1;
-  width: 29px;
-  height: 26px;
+  width: 28px;
+  height: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 .mode-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  display: block;
-  opacity: 0.78;
-  transform: scale(0.92);
-  transition:
-    opacity 0.2s ease,
-    transform 0.24s cubic-bezier(0.32, 0.72, 0, 1),
-    box-shadow 0.22s ease;
+  display: none;
 }
-.mode-switch-btn.active .mode-dot {
-  opacity: 0;
-  transform: scale(0.7);
-}
-.mode-switch-btn:not(.active):hover .mode-dot {
-  opacity: 1;
-  transform: scale(1.04);
-}
-.mode-dot-red {
-  background: #dc2626;
-  box-shadow: 0 0 6px rgba(220, 38, 38, 0.4);
-}
-html[data-pill="blue"][data-theme="light"] .mode-dot-red {
-  background: #b91c1c;
-  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.24);
-}
-.mode-dot-blue {
-  background: #3b82f6;
-  box-shadow: 0 0 6px rgba(59, 130, 246, 0.42);
-}
-html[data-pill="blue"][data-theme="light"] .mode-dot-blue { background: #2563eb; }
 .mode-switch.is-mode-hint {
-  border-color: rgba(147, 197, 253, 0.22);
   animation: modeHintShell 4.8s ease-in-out 1.1s infinite;
 }
 html[data-pill="red"] .mode-switch.is-mode-hint .mode-switch-thumb {
   animation: modeHintThumb 4.8s cubic-bezier(0.32, 0.72, 0, 1) 1.1s infinite;
 }
-.mode-switch.is-mode-hint .mode-switch-btn:not(.active) .mode-dot-blue {
-  opacity: 0.82;
-  transform: scale(0.95);
-  box-shadow: 0 0 7px rgba(59, 130, 246, 0.42);
-  animation: modeHintDot 4.8s ease-in-out 1.1s infinite;
-}
-.mode-switch.is-mode-hint .mode-switch-btn:not(.active)::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  margin: auto;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(96, 165, 250, 0.68);
-  opacity: 0;
-  pointer-events: none;
-  animation: modeHintRipple 4.8s cubic-bezier(0.22, 1, 0.36, 1) 1.1s infinite;
-}
 @keyframes modeHintShell {
   0%, 6%, 48%, 100% {
-    border-color: rgba(147, 197, 253, 0.22);
+    border-color: rgba(241, 245, 249, 0.86);
     box-shadow:
-      inset 0 2px 5px rgba(0, 0, 0, 0.85),
-      inset 0 1px 1px rgba(0, 0, 0, 0.72),
-      0 1px 0 rgba(255, 255, 255, 0.07),
-      0 0 0 0 rgba(59, 130, 246, 0);
+      inset 0 1px 3px rgba(0, 0, 0, 0.35),
+      0 0 0 0 rgba(241, 245, 249, 0);
   }
   22% {
-    border-color: rgba(147, 197, 253, 0.48);
+    border-color: #ffffff;
     box-shadow:
-      inset 0 2px 5px rgba(0, 0, 0, 0.85),
-      inset 0 1px 1px rgba(0, 0, 0, 0.72),
-      0 1px 0 rgba(255, 255, 255, 0.07),
-      0 0 0 3px rgba(59, 130, 246, 0.14),
-      0 0 14px rgba(59, 130, 246, 0.22);
+      inset 0 1px 3px rgba(0, 0, 0, 0.35),
+      0 0 0 3px rgba(241, 245, 249, 0.16),
+      0 0 14px rgba(241, 245, 249, 0.24);
   }
 }
 @keyframes modeHintThumb {
   0%, 6%, 44%, 100% { transform: translateX(0); }
-  20% { transform: translateX(4px); }
+  20% { transform: translateX(4.5px); }
   32% { transform: translateX(-0.5px); }
-}
-@keyframes modeHintDot {
-  0%, 6%, 46%, 100% {
-    opacity: 0.82;
-    transform: scale(0.95);
-    box-shadow: 0 0 7px rgba(59, 130, 246, 0.42);
-  }
-  22% {
-    opacity: 1;
-    transform: scale(1.18);
-    box-shadow: 0 0 11px rgba(96, 165, 250, 0.78);
-  }
-}
-@keyframes modeHintRipple {
-  0%, 10% {
-    opacity: 0;
-    transform: scale(0.75);
-  }
-  18% {
-    opacity: 0.65;
-    transform: scale(1.05);
-  }
-  44%, 100% {
-    opacity: 0;
-    transform: scale(2.15);
-  }
 }
 
 .icon-btn {
