@@ -2898,7 +2898,21 @@ body {
   flex-direction: column;
   width: 100%;
 }
-.red-body-wrap .detail-footer,
+.red-body-wrap .prose-stack {
+  margin-bottom: 26px;
+}
+.red-body-wrap .surveillance-strip {
+  margin-top: auto;
+  padding: 10px 0 4px;
+}
+.red-body-wrap .read-sentinel {
+  margin-top: 0;
+}
+.red-body-wrap .detail-footer {
+  margin-top: 0;
+  padding-top: 10px;
+  border-top: 0;
+}
 .blue-wrap .detail-footer {
   margin-top: auto;
   padding-top: 24px;
@@ -3214,35 +3228,23 @@ html[data-animations="off"] .plate-lightbox-paper img {
   animation: none;
 }
 
-/* 3. Kenya Hara Emptiness: generous vertical breath + single quiet ◇ glyph instead of heavy horizontal rules */
+/* 3. Clean hairline dividers between Blue detail sections */
 .blue-section {
   position: relative;
-  border-top: 0;
-  margin-top: 34px;
-  padding-top: 34px;
+  border-top: 1px solid var(--border);
+  margin-top: 28px;
+  padding-top: 28px;
 }
 .blue-section::before {
-  content: "◇";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 9px;
-  line-height: 1;
-  color: var(--muted);
-  opacity: 0.38;
-  user-select: none;
-  pointer-events: none;
+  display: none;
 }
 .blue-section:first-child {
+  border-top: 0;
   margin-top: 0;
   padding-top: 0;
 }
-.blue-section:first-child::before {
-  display: none;
-}
 
-/* === UNIFIED 3-COL BOTTOM NAV (Mode Switch in Bottom Bar on Both Mobile & Desktop) === */
+/* === UNIFIED 3-COL BOTTOM NAV (Borderless Mode Dot in Bottom Bar) === */
 header {
   grid-template-columns: auto 1fr;
 }
@@ -3258,10 +3260,68 @@ nav[aria-label="주 메뉴"] {
 .nav-mode-slot::before {
   display: none;
 }
-.mode-switch-btn,
+.nav-mode-switch,
+html[data-pill="blue"] .nav-mode-switch,
+html[data-pill="blue"][data-theme="light"] .nav-mode-switch,
+html[data-pill="blue"][data-theme="dark"] .nav-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+}
+.nav-mode-switch .mode-switch-thumb {
+  display: none;
+}
 .nav-mode-switch .mode-switch-btn {
-  width: 20px;
-  height: 16px;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.nav-mode-switch::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #b83b3f;
+  transition: background-color 0.24s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+html[data-pill="blue"] .nav-mode-switch::after {
+  background: #8fb3d9;
+}
+@media (hover: hover) and (pointer: fine) {
+  .nav-mode-switch:hover {
+    border-color: transparent;
+  }
+  .nav-mode-switch:hover::after {
+    transform: scale(1.18);
+  }
+}
+.nav-mode-switch:active::after {
+  transform: scale(0.88);
+}
+.nav-mode-switch.is-mode-hint {
+  animation: none;
+}
+.nav-mode-switch.is-mode-hint::after {
+  animation: navDotHintPulse 3.6s ease-in-out 1.1s infinite;
+}
+@keyframes navDotHintPulse {
+  0%, 10%, 50%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(184, 59, 63, 0);
+  }
+  26% {
+    transform: scale(1.22);
+    box-shadow: 0 0 0 6px rgba(184, 59, 63, 0.22);
+  }
 }
 @media (min-width: 680px) {
   header {
