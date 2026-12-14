@@ -3,3 +3,4 @@ node_modules/
 artifacts/
 *.keystore
 *.jks
+.media-cache.json
