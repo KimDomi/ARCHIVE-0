@@ -2474,19 +2474,33 @@ function switchTab(tab) {
   }
   app.activeTab = tab;
   const remembered = tab in tabEntryIds ? tabEntryIds[tab] : null;
-  app.activeEntryId = remembered && isEntryAccessible(ENTRY_MAP.get(remembered)) ? remembered : null;
+  const rememberedEntry = remembered && isEntryAccessible(ENTRY_MAP.get(remembered)) ? remembered : null;
   const cleanUrl = window.location.pathname + window.location.search;
-  if (app.activeEntryId) {
-    app.currentId = app.activeEntryId;
-    if (window.history?.pushState) {
-      try { history.pushState({ entryId: app.activeEntryId, tab }, '', cleanUrl); } catch {}
-    }
-    render(0);
-  } else {
+  if (tab === 'index' && rememberedEntry) {
+    const openedEntryId = tabOpenedEntryIds.index || null;
+    const openedContext = tabOpenedEntryContext.index || null;
+    app.activeEntryId = null;
+    tabEntryIds.index = null;
+    tabOpenedEntryIds.index = null;
+    tabOpenedEntryContext.index = null;
     if (window.history?.pushState) {
       try { history.pushState({ tab }, '', cleanUrl); } catch {}
     }
-    render(tabScrollY[tab] || 0);
+    renderAfterDetailClose(rememberedEntry, openedEntryId, openedContext);
+  } else {
+    app.activeEntryId = rememberedEntry;
+    if (app.activeEntryId) {
+      app.currentId = app.activeEntryId;
+      if (window.history?.pushState) {
+        try { history.pushState({ entryId: app.activeEntryId, tab }, '', cleanUrl); } catch {}
+      }
+      render(0);
+    } else {
+      if (window.history?.pushState) {
+        try { history.pushState({ tab }, '', cleanUrl); } catch {}
+      }
+      render(tabScrollY[tab] || 0);
+    }
   }
   if (settings.pillMode === 'red') triggerVhsTransition();
 }
