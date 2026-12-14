@@ -21450,24 +21450,208 @@ export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
 const koCollator = new Intl.Collator('ko');
 
+const KO_CHO = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+const KO_JUNG = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'];
+const KO_JONG = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ','ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+const KO_JUNG_PHONETIC = { 'ㅐ': 'ㅔ', 'ㅒ': 'ㅖ', 'ㅙ': 'ㅞ', 'ㅚ': 'ㅞ' };
+const PURE_CHO_RE = /^[ㄱ-ㅎ]+$/;
+const HAS_HANGUL_RE = /[가-힣ㄱ-ㅎㅏ-ㅣ]/;
+
+function normalizeSearchText(str = '') {
+  return String(str)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[\s·・\-_'’"`.,/()\[\]:;!?~]+/g, '');
+}
+
+function decomposeHangul(str = '') {
+  let jamo = '';
+  let cho = '';
+  for (let i = 0; i < str.length; i += 1) {
+    const code = str.charCodeAt(i);
+    if (code >= 0xac00 && code <= 0xd7a3) {
+      const idx = code - 0xac00;
+      const c = KO_CHO[Math.floor(idx / 588)];
+      const jRaw = KO_JUNG[Math.floor((idx % 588) / 28)];
+      const j = KO_JUNG_PHONETIC[jRaw] || jRaw;
+      const t = KO_JONG[idx % 28];
+      cho += c;
+      jamo += c + j + t;
+    } else {
+      const ch = str[i];
+      cho += ch;
+      jamo += KO_JUNG_PHONETIC[ch] || ch;
+    }
+  }
+  return { jamo, cho };
+}
+
+function buildNameToken(rawStr) {
+  const norm = normalizeSearchText(rawStr);
+  if (!norm) return null;
+  const { jamo, cho } = decomposeHangul(norm);
+  return { norm, jamo, cho, hasHangul: HAS_HANGUL_RE.test(norm) };
+}
+
+function isSubsequence(needle, haystack) {
+  if (!needle || needle.length > haystack.length) return false;
+  let ni = 0;
+  for (let hi = 0; hi < haystack.length && ni < needle.length; hi += 1) {
+    if (haystack[hi] === needle[ni]) ni += 1;
+  }
+  return ni === needle.length;
+}
+
+function damerauLevenshtein(a, b, maxDist) {
+  const al = a.length;
+  const bl = b.length;
+  if (Math.abs(al - bl) > maxDist) return maxDist + 1;
+  if (!al) return bl;
+  if (!bl) return al;
+  let prev2 = new Array(bl + 1);
+  let prev = new Array(bl + 1);
+  let curr = new Array(bl + 1);
+  for (let j = 0; j <= bl; j += 1) prev[j] = j;
+  for (let i = 1; i <= al; i += 1) {
+    curr[0] = i;
+    let rowMin = i;
+    const ca = a[i - 1];
+    for (let j = 1; j <= bl; j += 1) {
+      const cost = ca === b[j - 1] ? 0 : 1;
+      let val = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+      if (i > 1 && j > 1 && ca === b[j - 2] && a[i - 2] === b[j - 1]) {
+        val = Math.min(val, prev2[j - 2] + 1);
+      }
+      curr[j] = val;
+      if (val < rowMin) rowMin = val;
+    }
+    if (rowMin > maxDist) return maxDist + 1;
+    const tmp = prev2;
+    prev2 = prev;
+    prev = curr;
+    curr = tmp;
+  }
+  return prev[bl];
+}
+
+function minWindowDistance(needle, haystack, maxDist) {
+  const nl = needle.length;
+  const hl = haystack.length;
+  if (hl <= nl + maxDist) return damerauLevenshtein(needle, haystack, maxDist);
+  let best = maxDist + 1;
+  const minW = Math.max(1, nl - maxDist);
+  const maxW = Math.min(hl, nl + maxDist);
+  for (let start = 0; start <= hl - minW; start += 1) {
+    for (let w = minW; w <= maxW && start + w <= hl; w += 1) {
+      const d = damerauLevenshtein(needle, haystack.slice(start, start + w), best - 1);
+      if (d < best) {
+        best = d;
+        if (best === 0) return 0;
+      }
+    }
+  }
+  return best;
+}
+
+const ENTRY_NAME_TOKENS = new Map(
+  ENTRIES.map((e) => {
+    const rawNames = [e.nameKo, e.nameEn, e.nameOrig, ...(e.aliases || [])].filter(Boolean);
+    const tokens = [];
+    const seen = new Set();
+    for (const r of rawNames) {
+      const tok = buildNameToken(r);
+      if (tok && !seen.has(tok.norm)) {
+        seen.add(tok.norm);
+        tokens.push(tok);
+      }
+    }
+    return [e.id, tokens];
+  })
+);
+
+function scoreFuzzyNameMatch(qTok, targetTok) {
+  if (!qTok || !targetTok) return Infinity;
+  const qn = qTok.norm;
+  const tn = targetTok.norm;
+  if (tn === qn) return 0;
+  if (tn.includes(qn)) return 0.2;
+
+  if (PURE_CHO_RE.test(qn) && qn.length >= 2 && targetTok.cho.includes(qn)) {
+    return 1;
+  }
+
+  const qLen = qn.length;
+  const tLen = tn.length;
+  if (qTok.hasHangul && targetTok.hasHangul) {
+    if (qLen >= 2 && tLen <= qLen * 2 + 2 && isSubsequence(qn, tn)) {
+      return 2;
+    }
+    const qj = qTok.jamo;
+    const tj = targetTok.jamo;
+    if (qj.length >= 4 && qLen >= 2 && tj.length <= qj.length + 5 && isSubsequence(qj, tj)) {
+      return 2.5;
+    }
+    const maxJamoDist = qj.length >= 12 ? 4 : qj.length >= 9 ? 3 : qj.length >= 6 ? 2 : qj.length >= 4 ? 1 : 0;
+    if (maxJamoDist > 0) {
+      const jd = minWindowDistance(qj, tj, maxJamoDist);
+      if (jd <= maxJamoDist) return 3 + jd * 0.4;
+    }
+  } else if (!qTok.hasHangul && !targetTok.hasHangul) {
+    if (qLen >= 3 && tLen <= qLen * 2 + 3 && isSubsequence(qn, tn)) {
+      return 2;
+    }
+  }
+
+  const maxCharDist = qLen >= 8 ? 3 : qLen >= 5 ? 2 : qLen >= 3 ? 1 : 0;
+  if (maxCharDist > 0) {
+    const cd = minWindowDistance(qn, tn, maxCharDist);
+    if (cd <= maxCharDist) return 3 + cd * 0.5;
+  }
+  return Infinity;
+}
+
+function getEntryTitleMatchScore(entry, qRaw, qTok) {
+  if (
+    entry.nameKo.toLowerCase().includes(qRaw)
+    || (entry.nameEn || '').toLowerCase().includes(qRaw)
+    || (entry.nameOrig || '').toLowerCase().includes(qRaw)
+    || (entry.aliases || []).some((a) => a.toLowerCase().includes(qRaw))
+  ) {
+    return 0;
+  }
+  if (!qTok) return Infinity;
+  let best = Infinity;
+  for (const tok of ENTRY_NAME_TOKENS.get(entry.id) || []) {
+    const sc = scoreFuzzyNameMatch(qTok, tok);
+    if (sc < best) {
+      best = sc;
+      if (best <= 0.2) return best;
+    }
+  }
+  return best;
+}
+
 export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
   const q = query.trim().toLowerCase();
+  const qTok = q ? buildNameToken(q) : null;
   const normalizedScope = scope === 'title' || scope === 'body' ? scope : 'all';
-  const list = ENTRIES.filter((e) => {
-    if (hiddenMode === 'visible' && e.hidden) return false;
-    if (hiddenMode === 'only' && !e.hidden) return false;
+  const scored = [];
+  for (const e of ENTRIES) {
+    if (hiddenMode === 'visible' && e.hidden) continue;
+    if (hiddenMode === 'only' && !e.hidden) continue;
     const regionOk = region === 'all' || e.region === region;
     const tagOk = tag === 'all' || (e.tags || []).includes(tag);
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;
-    let qOk = true;
+    if (!regionOk || !tagOk || !caseTypeOk) continue;
+
+    let score = 0;
     if (q) {
-      const titleHit =
-        e.nameKo.toLowerCase().includes(q)
-        || (e.nameEn || '').toLowerCase().includes(q)
-        || (e.nameOrig || '').toLowerCase().includes(q)
-        || (e.aliases || []).some((a) => a.toLowerCase().includes(q));
+      const titleScore = normalizedScope === 'body' ? Infinity : getEntryTitleMatchScore(e, q, qTok);
       if (normalizedScope === 'title') {
-        qOk = titleHit;
+        if (!Number.isFinite(titleScore)) continue;
+        score = titleScore;
       } else {
         const bodyHit =
           (e.summary || '').toLowerCase().includes(q)
@@ -21489,15 +21673,23 @@ export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', q
             || (tr.characteristics || '').toLowerCase().includes(q)
             || (tr.folklore || '').toLowerCase().includes(q)
           );
-        qOk = normalizedScope === 'body' ? bodyHit : (titleHit || bodyHit);
+        if (normalizedScope === 'body') {
+          if (!bodyHit) continue;
+          score = 0;
+        } else {
+          if (!Number.isFinite(titleScore) && !bodyHit) continue;
+          score = Number.isFinite(titleScore) ? titleScore : 1.5;
+        }
       }
     }
-    return regionOk && tagOk && caseTypeOk && qOk;
-  });
-  if (sort === 'ko') {
-    list.sort((a, b) => koCollator.compare(a.nameKo, b.nameKo) || (a.no - b.no));
+    scored.push({ entry: e, score });
   }
-  return list;
+  if (sort === 'ko') {
+    scored.sort((a, b) => koCollator.compare(a.entry.nameKo, b.entry.nameKo) || (a.entry.no - b.entry.no));
+  } else if (q) {
+    scored.sort((a, b) => (a.score - b.score) || (a.entry.no - b.entry.no));
+  }
+  return scored.map((item) => item.entry);
 }
 export const LEGACY_ENTRY_ID_MAP = Object.freeze({
   xiezhi: 'haetae'

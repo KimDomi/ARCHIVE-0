@@ -127,6 +127,10 @@ assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary witho
 
 assert.ok(filterEntries({ query: '구미호' }).some((e) => e.id === 'gumiho'));
 assert.ok(filterEntries({ query: '구미호', scope: 'title' }).some((e) => e.id === 'gumiho'));
+assert.equal(filterEntries({ query: '구미허', scope: 'title' })[0]?.id, 'gumiho', 'Fuzzy title search should match Korean jamo typo');
+assert.equal(filterEntries({ query: '불가리', scope: 'title' })[0]?.id, 'bulgasari', 'Fuzzy title search should match missing-character subsequence');
+assert.equal(filterEntries({ query: 'ㄱㅁㅎ', scope: 'title' })[0]?.id, 'gumiho', 'Fuzzy title search should match Hangul choseong');
+assert.equal(filterEntries({ query: 'quetzcoatl', scope: 'title' })[0]?.id, 'quetzalcoatl', 'Fuzzy title search should match English typo/omission');
 assert.ok(filterEntries({ query: '제우스', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
 assert.equal(filterEntries({ query: '사헌부', scope: 'title' }).some((e) => e.id === 'haetae'), false, 'Title scope should ignore body-only keyword');
 assert.ok(filterEntries({ query: '사헌부', scope: 'body' }).some((e) => e.id === 'haetae'), 'Body scope should match tradition/folklore prose');
