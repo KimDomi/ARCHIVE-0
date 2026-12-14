@@ -2129,9 +2129,14 @@ function renderSettingsView(main) {
         <h2 data-action="tap-dev-trigger">아카이브 및 출처 표기</h2>
         <p class="colophon" data-action="tap-dev-trigger">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편<br />
-          • 레드 모드(CASE): 4:3 파운드 풋티지 목격 사진과 1문단 연구자 기록 일지<br />
-          • 블루 모드(도감): 위키미디어 공용(PD·CC) 고전 판화·유물 도판 및 객관적 민속·미디어 해설<br />
-          • 저장 안내: 열람 기록과 즐겨찾기는 이 기기 브라우저에 로컬 저장됩니다.
+          • 블루 모드 도판·문헌: 위키미디어 공용(Public Domain · CC0 · CC BY · CC BY-SA)의 고전 판화·유물·회화 자료 및 공개 민속·학술 문헌을 참조하며, 개별 도판의 원작자·소장처·라이선스는 각 항목 하단에 별도 표기합니다.<br />
+          • 서체: IBM Plex Sans KR, IBM Plex Mono, Noto Sans, Noto Sans KR, Noto Sans Devanagari, Noto Sans Arabic, Saira Condensed (SIL Open Font License 1.1).<br />
+          • 저장 안내: 열람 기록·즐겨찾기·설정은 이 기기 브라우저에만 로컬 저장됩니다.
+        </p>
+        <p class="colophon colophon-notice" data-action="tap-dev-trigger">
+          <span class="colophon-notice-code">[공식 고지 · 분류 코드 0-FICTION]</span><br />
+          본 저장소(ARCHIVE 0)에 수록된 모든 기록 문구와 관측 이미지는 어떠한 현장 채록이나 실물 회수에서 비롯된 것이 아니며, <strong>전량 AI 모델로 생성한 뒤 담당 인원의 수동 검수·윤문을 거쳐 제작된 완전한 허구</strong>입니다. 이는 공식적으로 확인된 사실이며, 기록 속 지명·시각·증언·현상이 실제와 유사하더라도 단순한 우연의 일치로 간주합니다. 실제 존재 여부나 원본 매체의 소재를 추가로 문의하거나 추적하지 마십시오.<br />
+          본 저장소의 자체 생성 텍스트 및 레드 모드 이미지에는 <strong>별도의 저작권 및 권리 주장이 없으며(퍼블릭 도메인 / 자유 이용 가능)</strong>, 복제·재배포·2차 변형 시 별도의 허가나 출처 표기를 요구하지 않습니다. 어차피 소유권을 주장할 기관은 처음부터 존재하지 않았습니다. <span class="redacted" tabindex="0">회수된 원본 필름의 보존 기한은 이미 만료되었습니다.</span>
         </p>
         ${devMode ? `
           <div class="setting-row" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">

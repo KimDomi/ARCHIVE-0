@@ -1784,6 +1784,25 @@ html[data-pill="red"] .segmented-slide-pill {
   font-size: 0.78rem;
   line-height: 1.78;
   color: var(--body);
+  word-break: keep-all;
+}
+.colophon-notice {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+.colophon-notice strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+.colophon-notice-code {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
 }
 
 /* Bottom Navigation (sibling nav[aria-label="주 메뉴"]) */
