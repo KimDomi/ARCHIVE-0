@@ -1196,7 +1196,23 @@ async function handleBackupExport() {
 // Header & Bottom Nav Sync
 function syncHeaderAndNav() {
   const brandBtn = document.getElementById('btn-brand');
-  brandBtn.innerHTML = `${app.activeEntryId ? icon('chevron-left') : ''}<span class="brand-wordmark">ARCHIVE 0</span>`;
+  if (brandBtn) {
+    if (!brandBtn.querySelector('.brand-emblem-slot')) {
+      brandBtn.innerHTML = `
+        <span class="brand-emblem-slot" aria-hidden="true">
+          <svg class="brand-emblem-eclipse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="7.5" />
+            <path d="M12 4.5 A7.5 7.5 0 0 0 12 19.5 Z" fill="currentColor" stroke="none" />
+          </svg>
+          <svg class="brand-back-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">ARCHIVE 0</span>
+      `;
+    }
+    brandBtn.classList.toggle('is-detail', Boolean(app.activeEntryId) || app.activeTab === 'settings');
+  }
 
   document.querySelectorAll('[data-pill-btn="red"]').forEach((btn) => {
     btn.classList.toggle('active', settings.pillMode === 'red');
@@ -1218,6 +1234,12 @@ function syncHeaderAndNav() {
   const filterBtn = document.getElementById('btn-random-filter');
   readBtn.classList.toggle('hidden', !isDetail);
   bmBtn.classList.toggle('hidden', !isDetail);
+  const settingsBtn = document.getElementById('btn-settings-icon');
+  if (settingsBtn) {
+    const showSettings = !isDetail && app.activeTab === 'index';
+    settingsBtn.classList.toggle('hidden', !showSettings);
+    if (showSettings && !settingsBtn.innerHTML) settingsBtn.innerHTML = '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
+  }
   if (filterBtn) {
     filterBtn.classList.toggle('hidden', !isRandom);
     filterBtn.innerHTML = icon('filter');
@@ -1234,7 +1256,7 @@ function syncHeaderAndNav() {
   bmBtn.classList.toggle('is-bookmarked', isBm);
 
   const tabs = [
-    { id: 'index', icon: 'compass', label: '사전 탐색' },
+    { id: 'index', icon: 'archive-dossier', svg: '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 7V4h6l1.5 3"/><rect x="3" y="7" width="18" height="13"/><line x1="7" y1="11.5" x2="17" y2="11.5"/><line x1="7" y1="15.5" x2="13.5" y2="15.5"/></svg>', label: '사전 탐색' },
     { id: 'random', icon: 'shuffle', label: '무작위 열람' },
     { id: 'settings', icon: 'settings', label: '설정' }
   ];
@@ -1242,7 +1264,9 @@ function syncHeaderAndNav() {
     const t = tabs.find((x) => x.id === btn.dataset.tab);
     if (!t) return;
     btn.classList.toggle('active', app.activeTab === t.id);
-    btn.innerHTML = `${icon(t.icon)}<span>${t.label}</span>`;
+    btn.setAttribute('aria-label', t.label);
+    btn.setAttribute('title', t.label);
+    btn.innerHTML = `${t.svg || icon(t.icon)}<span>${t.label}</span>`;
   });
 }
 
@@ -1250,8 +1274,128 @@ function syncHeaderAndNav() {
 function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
+const REGION_ISO_MAP = {
+  japan: 'JP', korea: 'KR', china: 'CN', greece: 'GR', nordic: 'NO',
+  celtic: 'IE', europe: 'EU', slavic: 'RU', americas: 'US',
+  latin_america: 'MX', middle_east: 'ME', egypt: 'EG', africa: 'AF',
+  india: 'IN', southeast_asia: 'SEA', oceania: 'OC',
+  '일본': 'JP', '한국': 'KR', '중국': 'CN', '그리스': 'GR', '북유럽': 'NO',
+  '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'US', '남미': 'MX',
+  '중동': 'ME', '이집트': 'EG', '아프리카': 'AF', '인도': 'IN', '동남아': 'SEA', '오세아니아': 'OC'
+};
+function getRegionIsoCode(entry) {
+  if (entry?.regionCode) return String(entry.regionCode).toUpperCase();
+  const key = String(entry?.region || '').toLowerCase();
+  return REGION_ISO_MAP[key] || REGION_ISO_MAP[entry?.regionLabel] || String(entry?.regionLabel || '').toUpperCase();
+}
 function getCaseCode(entry) {
-  return `CASE / ${getCaseName(entry)} / ${entry.regionLabel}`;
+  return `LOG / ${getCaseName(entry)} / ${getRegionIsoCode(entry)}`;
+}
+
+// Redact toggle persistence (archive-0-redact-v1)
+const REDACT_STORAGE_KEY = 'archive-0-redact-v1';
+let redactEnabled = (() => {
+  try { return localStorage.getItem(REDACT_STORAGE_KEY) !== 'off'; } catch { return true; }
+})();
+function applyRedactToDocument() {
+  document.documentElement.dataset.redact = redactEnabled ? 'on' : 'off';
+}
+applyRedactToDocument();
+
+// Surveillance telemetry + 4.5s idle lock + Repeat Viewer counter + Ghost stamp
+const survSessionStart = Date.now();
+const survLoginTime = new Date().toTimeString().slice(0, 8);
+let survIsIdle = false;
+let survIdleTimer = 0;
+let survLastEntryId = null;
+const survVisitCounts = (() => {
+  try { return JSON.parse(localStorage.getItem('archive0-view-counts') || '{}'); } catch { return {}; }
+})();
+function trackSurveillanceVisit(entry) {
+  const entryId = entry?.id;
+  if (!entryId || entryId === survLastEntryId) return;
+  const hadPrev = Boolean(survLastEntryId);
+  survVisitCounts[entryId] = (survVisitCounts[entryId] || 0) + 1;
+  survLastEntryId = entryId;
+  try { localStorage.setItem('archive0-view-counts', JSON.stringify(survVisitCounts)); } catch {}
+  if (hadPrev) flashGhostStamp(entry);
+}
+const REREAD_DRIFT_TIERS = {
+  2: [
+    (n) => `READ-ONLY MIRROR // REPEAT VIEWER · #${n}`,
+    () => 'MIRROR LOG // RETURNED TO THIS FILE',
+    () => 'ACCESS LOG // PREVIOUSLY OPENED'
+  ],
+  3: [
+    () => 'MIRROR LOG // YOU ALREADY CHECKED THIS',
+    () => 'READ-ONLY MIRROR // RECORD UNCHANGED SINCE LAST VISIT',
+    () => 'ACCESS LOG // STILL LOOKING FOR WHAT CHANGED'
+  ],
+  4: [
+    () => 'MIRROR LOG // ENTRY NOTED YOUR RETURN',
+    () => 'READ-ONLY MIRROR // NOTHING WAS ADDED HERE',
+    (n) => `ACCESS LOG // SESSION REPEATED · #${n}`
+  ],
+  5: [
+    () => 'MIRROR LOG // STOP VERIFYING THIS ENTRY',
+    () => 'READ-ONLY MIRROR // THIS FILE WAS ALREADY CLOSED',
+    () => 'ACCESS LOG // SAME READER · DIFFERENT TIMESTAMP',
+    (n) => `MIRROR LOG // COUNT #${n} · SESSION FLAGGED`
+  ]
+};
+function getReReadAccessLine(entryId, count) {
+  if (count < 2) return `READ-ONLY MIRROR // LOGGED ${survLoginTime}`;
+  const tier = count >= 5 ? 5 : count;
+  const pool = REREAD_DRIFT_TIERS[tier];
+  let hash = 0;
+  const key = String(entryId || '');
+  for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
+  const pick = pool[(hash + count) % pool.length];
+  return pick(String(count).padStart(2, '0'));
+}
+function updateSurveillanceStrip() {
+  const acc = document.getElementById('surv-access');
+  const st = document.getElementById('surv-state');
+  if (!acc || !st) return;
+  const count = survVisitCounts[app.currentId] || 1;
+  acc.textContent = getReReadAccessLine(app.currentId, count);
+  const sec = Math.floor((Date.now() - survSessionStart) / 1000);
+  const mm = String(Math.floor(sec / 60)).padStart(2, '0');
+  const ss = String(sec % 60).padStart(2, '0');
+  st.textContent = survIsIdle
+    ? 'VIEWER DETECTED · 2 CONNECTED'
+    : `ELAPSED ${mm}:${ss} · ${window.innerWidth}x${window.innerHeight}`;
+}
+function resetSurveillanceIdle() {
+  if (survIsIdle) {
+    survIsIdle = false;
+    document.documentElement.classList.remove('is-viewer-idle');
+    updateSurveillanceStrip();
+  }
+  clearTimeout(survIdleTimer);
+  survIdleTimer = setTimeout(() => {
+    if (settings.pillMode === 'red' && app.activeEntryId) {
+      survIsIdle = true;
+      document.documentElement.classList.add('is-viewer-idle');
+      updateSurveillanceStrip();
+    }
+  }, 4500);
+}
+['mousemove', 'scroll', 'keydown', 'touchstart', 'click'].forEach((evt) => {
+  window.addEventListener(evt, resetSurveillanceIdle, { passive: true });
+});
+setInterval(updateSurveillanceStrip, 1000);
+
+function flashGhostStamp(entry) {
+  if (!settings.animations || !entry) return;
+  const el = document.getElementById('ghost-stamp');
+  if (!el) return;
+  el.textContent = settings.pillMode === 'red'
+    ? `LOG // ${entry.id}`
+    : String(entry.regionLabel || '');
+  el.classList.remove('is-flashing');
+  void el.offsetWidth;
+  el.classList.add('is-flashing');
 }
 
 function getOrderedReadyEntries(entryId) {
@@ -1274,7 +1418,7 @@ function renderDetailPagerHtml(entryId) {
           ${prevEntry
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1298,13 +1442,13 @@ function renderDetailPagerHtml(entryId) {
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(prev)}` : prev.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prev)}` : prev.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `CASE / ${getCaseName(next)}` : next.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(next)}` : next.nameKo)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
@@ -1316,6 +1460,8 @@ function renderDetailView(main) {
   const candidate = ENTRY_MAP.get(app.currentId);
   const entry = isEntryAccessible(candidate) ? candidate : READY_ENTRIES[0];
   const caseCode = getCaseCode(entry);
+  trackSurveillanceVisit(entry);
+  requestAnimationFrame(() => { updateSurveillanceStrip(); resetSurveillanceIdle(); });
   const showPageHint = shouldShowPageHint(entry.id);
   const pageHintBtnHtml = showPageHint
     ? `<div class="page-gesture-guide" aria-hidden="true">
@@ -1350,11 +1496,16 @@ function renderDetailView(main) {
             </div>
             <div class="vhs-scanlines" aria-hidden="true"></div>
             <div class="red-hero-fade" aria-hidden="true"></div>
+            <div class="forensic-corners" aria-hidden="true"></div>
           </div>
           <div class="red-body-wrap">
             <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
             <div class="prose-stack">
               ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+            </div>
+            <div class="surveillance-strip" aria-hidden="true">
+              <span id="surv-access">READ-ONLY MIRROR // LOGGED --:--:--</span>
+              <span class="surveillance-status"><span class="surveillance-dot"></span><span id="surv-state">ELAPSED 00:00</span></span>
             </div>
             <div class="read-sentinel" aria-hidden="true"></div>
             ${renderDetailPagerHtml(entry.id)}
@@ -1534,7 +1685,7 @@ function renderCardQuickActionsHtml(entryId) {
   return `
     <div class="card-quick-actions">
       <button type="button" class="card-icon-btn card-read-btn${isRead ? ' active' : ''}" data-action="toggle-card-read" data-entry-id="${safeId}" aria-label="${isRead ? '열람 완료 해제' : '열람 완료 표시'}" aria-pressed="${isRead ? 'true' : 'false'}" title="${isRead ? '열람 완료됨 (클릭 시 해제)' : '열람 완료 표시'}">${icon('check-circle')}</button>
-      <button type="button" class="card-icon-btn card-bookmark-btn${isBm ? ' active' : ''}" data-action="toggle-card-bookmark" data-entry-id="${safeId}" aria-label="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}" aria-pressed="${isBm ? 'true' : 'false'}" title="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}">${icon(isBm ? 'bookmark-check' : 'bookmark')}</button>
+      <button type="button" class="card-icon-btn card-bookmark-btn${isBm ? ' active' : ''}" data-action="toggle-card-bookmark" data-entry-id="${safeId}" aria-label="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}" aria-pressed="${isBm ? 'true' : 'false'}" title="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}">${icon('bookmark')}</button>
     </div>
   `;
 }
@@ -1609,26 +1760,31 @@ function renderDictionaryResultsHtml(list) {
     const pageItems = accessible.slice(start, end);
     const cards = pageItems.map((e) => (
       mode === 'red'
-        ? { id: e.id, mode: 'red', name: getCaseName(e), tag: `${e.regionLabel}${e.hidden ? ' · 숨김' : ''}`, src: e.red?.image ? getThumbSrc(e, 'red') : null }
+        ? { id: e.id, mode: 'red', name: getCaseName(e), tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.red?.image ? getThumbSrc(e, 'red') : null }
         : { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null }
     ));
     const pageMeta = totalPages > 1 ? `<span class="summary-page-meta"> · ${page} / ${totalPages}쪽</span>` : '';
     return `
       ${buildSummaryBarHtml(pageMeta)}
-      <div class="gallery-grid ${mode === 'red' ? 'is-polaroid-grid' : ''}${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
+      <div class="gallery-grid is-chamfer-grid${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
         ${cards.map((c) => {
           const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
           const safeId = escapeHtml(c.id);
+          const isRed = c.mode === 'red';
           return `
-            <div class="plate-tile ${c.mode === 'red' ? 'is-polaroid' : ''}">
-              <button type="button" class="plate-tile-img-btn${c.src ? '' : ' is-empty'}"${isLoading} data-action="open-entry" data-entry-id="${safeId}" aria-label="${escapeHtml(c.name)} 열람">
-                ${c.src ? `<img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}" class="${c.mode === 'red' ? 'is-red' : ''}" loading="lazy" decoding="async" />` : '<span>도판 미수록</span>'}
-              </button>
-              <div class="plate-tile-foot">
-                <button type="button" class="plate-tile-label-btn" data-action="open-entry" data-entry-id="${safeId}">
-                  <span class="plate-tile-name" style="display:block;">${escapeHtml(c.name)}</span>
-                  ${c.tag ? `<span class="plate-tile-tag" style="display:block;">${escapeHtml(c.tag)}</span>` : ''}
-                </button>
+            <div class="plate-tile is-chamfer${isRed ? '' : ' is-blue-chamfer'}">
+              <div class="chamfer-border">
+                <div class="chamfer-card">
+                  <button type="button" class="plate-tile-img-btn${c.src ? '' : ' is-empty'}"${isLoading} data-action="open-entry" data-entry-id="${safeId}" aria-label="${escapeHtml(c.name)} 열람">
+                    ${c.src ? `<img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}"${isRed ? ' class="is-red"' : ''} loading="lazy" decoding="async" />` : '<span>도판 미수록</span>'}
+                  </button>
+                  <div class="chamfer-foot">
+                    <button type="button" class="plate-tile-label-btn" data-action="open-entry" data-entry-id="${safeId}">
+                      <span class="chamfer-name">${escapeHtml(c.name)}</span>
+                      ${c.tag ? `<span class="chamfer-orig">${escapeHtml(c.tag)}</span>` : ''}
+                    </button>
+                  </div>
+                </div>
               </div>
             </div>
           `;
@@ -1654,15 +1810,25 @@ function renderDictionaryResultsHtml(list) {
     <div class="hairline-list">
       ${list.map((e) => {
         const safeId = escapeHtml(e.id);
+        const rowSummary = settings.pillMode === 'red'
+          ? (e.red?.epigraph || '')
+          : (e.blue?.sections?.[0]?.paragraphs?.[0] || '');
+        const rowThumb = settings.pillMode === 'red'
+          ? (e.red?.image ? getThumbSrc(e, 'red') : '')
+          : (e.blue?.image ? getThumbSrc(e, 'blue') : '');
         return `
           <div class="entry-row">
             <button type="button" class="entry-row-main" data-action="open-entry" data-entry-id="${safeId}">
               <div>
-                <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
-                <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
-                ${e.hidden ? '<span class="entry-row-arrow">숨김</span>' : (e.ready ? '' : '<span class="entry-row-arrow">예정</span>')}
+                <div>
+                  <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
+                  <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
+                  ${e.hidden ? '<span class="entry-row-arrow">숨김</span>' : (e.ready ? '' : '<span class="entry-row-arrow">예정</span>')}
+                </div>
+                ${rowSummary ? `<p class="entry-row-summary">${escapeHtml(rowSummary)}</p>` : ''}
               </div>
             </button>
+            ${rowThumb ? `<img src="${escapeHtml(rowThumb)}" alt="" class="entry-row-thumb" loading="lazy" decoding="async" aria-hidden="true" />` : ''}
             ${renderCardQuickActionsHtml(e.id)}
           </div>
         `;
@@ -1893,15 +2059,6 @@ function renderSettingsView(main) {
     <section class="page-pad">
       <div class="panel">
         <div class="setting-row">
-          <span class="setting-label">블루 모드 테마</span>
-          <div class="segmented" data-segmented="theme" role="group" aria-label="블루 모드 테마">
-            <button type="button" class="${settings.theme === 'dark' ? 'active' : ''}" data-action="set-theme" data-theme-opt="dark" aria-label="다크" title="다크">${icon('theme-dark')}</button>
-            <button type="button" class="${settings.theme === 'light' ? 'active' : ''}" data-action="set-theme" data-theme-opt="light" aria-label="페이퍼" title="페이퍼">${icon('theme-light')}</button>
-            <button type="button" class="${settings.theme === 'system' ? 'active' : ''}" data-action="set-theme" data-theme-opt="system" aria-label="시스템" title="시스템">${icon('theme-system')}</button>
-          </div>
-        </div>
-
-        <div class="setting-row">
           <span class="setting-label">글자 크기</span>
           <div class="segmented" data-segmented="fontsize" role="group" aria-label="글자 크기">
             <button type="button" class="${settings.fontSize === 'normal' ? 'active' : ''}" data-action="set-fontsize" data-fs-opt="normal">기본</button>
@@ -1919,6 +2076,13 @@ function renderSettingsView(main) {
         <div class="setting-row">
           <span class="setting-label">화면 전환 애니메이션</span>
           <button type="button" role="switch" id="btn-toggle-anim" class="setting-switch ${settings.animations ? 'is-on' : ''}" data-action="toggle-anim" aria-checked="${settings.animations ? 'true' : 'false'}">
+            <span class="setting-switch-track" aria-hidden="true"><span class="setting-switch-thumb"></span></span>
+          </button>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">검열 가림막 표시</span>
+          <button type="button" role="switch" id="btn-toggle-redact" class="setting-switch ${redactEnabled ? 'is-on' : ''}" data-action="toggle-redact" aria-checked="${redactEnabled ? 'true' : 'false'}">
             <span class="setting-switch-track" aria-hidden="true"><span class="setting-switch-thumb"></span></span>
           </button>
         </div>
@@ -2596,7 +2760,17 @@ document.addEventListener('click', (event) => {
     syncSortAndViewControls();
   }
 
-  if (action === 'header-title') {
+  if (action === 'open-settings') {
+    app.activeTab = 'settings';
+    app.activeEntryId = null;
+    render(tabScrollY.settings || 0);
+  } else if (action === 'header-title') {
+    if (app.activeTab === 'settings') {
+      app.activeTab = 'index';
+      app.activeEntryId = null;
+      render(tabScrollY.index || 0);
+      return;
+    }
     if (app.activeEntryId) closeEntryPage();
     else if (app.activeTab !== 'index') switchTab('index');
     else window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
@@ -2891,6 +3065,7 @@ document.addEventListener('click', (event) => {
     const snap = captureSegmentedSnapshot(mainEl, 'fontsize');
     settings = saveSettings({ ...settings, fontSize: nextFs });
     applySettingsToDocument(settings);
+    document.documentElement.dataset.fontsize = settings.fontSize;
     syncSegmentedActiveButton(mainEl, 'fontsize', 'fsOpt', nextFs);
     runSegmentedSlideAnimation(mainEl, snap);
   } else if (action === 'toggle-awake') {
@@ -2902,6 +3077,13 @@ document.addEventListener('click', (event) => {
     settings = saveSettings({ ...settings, animations: !settings.animations });
     actionEl.classList.toggle('is-on', settings.animations);
     actionEl.setAttribute('aria-checked', settings.animations ? 'true' : 'false');
+  } else if (action === 'toggle-redact') {
+    redactEnabled = !redactEnabled;
+    try { localStorage.setItem(REDACT_STORAGE_KEY, redactEnabled ? 'on' : 'off'); } catch {}
+    applyRedactToDocument();
+    actionEl.classList.toggle('is-on', redactEnabled);
+    actionEl.setAttribute('aria-checked', redactEnabled ? 'true' : 'false');
+    showToast(redactEnabled ? '검열 가림막을 켰습니다.' : '검열 가림막을 껐습니다.');
     applySettingsToDocument(settings);
   } else if (action === 'open-backup') {
     openBackupModal();
@@ -3104,6 +3286,23 @@ document.addEventListener('keydown', (event) => {
     }
   }
   if (isOverlayOpen() || isInteractiveInput(event?.target)) return;
+  if (!event.metaKey && !event.ctrlKey && !event.altKey) {
+    if (event.key === 'm' || event.key === 'M') {
+      event.preventDefault();
+      switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
+      return;
+    }
+    if (event.key === '/') {
+      event.preventDefault();
+      if (app.activeTab !== 'index' || app.activeEntryId) {
+        app.activeTab = 'index';
+        app.activeEntryId = null;
+        render(0);
+      }
+      requestAnimationFrame(() => document.getElementById('index-search')?.focus());
+      return;
+    }
+  }
   if (!app.activeEntryId) return;
   if (event?.key === 'ArrowLeft' || event?.key === 'ArrowRight') {
     if (event.key === 'ArrowRight') {
@@ -3112,6 +3311,13 @@ document.addEventListener('keydown', (event) => {
       if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
     }
   }
+});
+
+// UX Polish: Mobile-friendly tap-to-toggle for .redacted spans
+document.addEventListener('click', (event) => {
+  const redEl = event.target?.closest?.('.redacted');
+  if (!redEl || document.documentElement.dataset.redact === 'off') return;
+  redEl.classList.toggle('is-peeked');
 });
 
 // Boot
@@ -3137,5 +3343,8 @@ if (window.history?.replaceState) {
 if (settings.pillMode === 'blue') {
   markModeHintSeen();
 }
+if (settings.theme !== 'dark') { settings = saveSettings({ ...settings, theme: 'dark' }); }
 applySettingsToDocument(settings);
+document.documentElement.dataset.theme = 'dark';
+document.documentElement.dataset.fontsize = settings.fontSize || 'normal';
 render(0);

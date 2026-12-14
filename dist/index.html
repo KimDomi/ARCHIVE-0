@@ -8,31 +8,32 @@
   <style>
     :root{color-scheme:dark;background:#050607}
     :root[data-pill="blue"][data-theme="light"]{color-scheme:light;background:#f6f2e9}
-    :root[data-pill="blue"][data-theme="dark"]{color-scheme:dark;background:#0d1321}
+    :root[data-pill="blue"][data-theme="dark"]{color-scheme:dark;background:#1b212b}
   </style>
   <script>
     (()=>{
-      let pill='red',mode='light',size='normal',anim='on';
+      let pill='red',size='normal',anim='on';
       try{
         const saved=JSON.parse(localStorage.getItem('archive-0-settings-v1'));
         if(['red','blue'].includes(saved?.pillMode))pill=saved.pillMode;
-        if(['light','dark','system'].includes(saved?.theme))mode=saved.theme;
         if(['normal','large'].includes(saved?.fontSize))size=saved.fontSize;
         if(typeof saved?.animations==='boolean')anim=saved.animations?'on':'off';
       }catch{}
-      const dark=mode==='dark'||(mode==='system'&&typeof matchMedia==='function'&&matchMedia('(prefers-color-scheme: dark)').matches);
-      const eff=dark?'dark':'light';
       const ds=document.documentElement.dataset;
       ds.pill=pill;
-      ds.theme=eff;
+      ds.theme='dark';
       ds.fontsize=size;
       ds.animations=anim;
-      const tc=pill==='red'?'#050607':(eff==='dark'?'#0d1321':'#f6f2e9');
+      try{ds.redact=localStorage.getItem('archive-0-redact-v1')==='off'?'off':'on';}catch{ds.redact='on';}
+      const tc=pill==='red'?'#050607':'#1b212b';
       document.querySelector('meta[name="theme-color"]')?.setAttribute('content',tc);
     })();
   </script>
   <title>ARCHIVE 0</title>
-  <link rel="stylesheet" href="style.css?v=234f819f7245">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=ad3f57069964">
 </head>
 <body>
   <div id="vhs-overlay" aria-hidden="true"></div>
@@ -42,23 +43,30 @@
 
     <header>
       <div class="header-left">
-        <button id="btn-brand" type="button" class="brand-btn" data-action="header-title"></button>
+        <button id="btn-brand" type="button" class="brand-btn" data-action="header-title">
+          <span class="brand-emblem-slot" aria-hidden="true">
+            <svg class="brand-emblem-eclipse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="7.5" />
+              <path d="M12 4.5 A7.5 7.5 0 0 0 12 19.5 Z" fill="currentColor" stroke="none" />
+            </svg>
+            <svg class="brand-back-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">ARCHIVE 0</span>
+        </button>
       </div>
       <div class="header-center">
-        <div class="mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
-          <span class="mode-switch-thumb" aria-hidden="true"></span>
-          <button id="btn-pill-red" type="button" class="mode-switch-btn" data-pill-btn="red" aria-label="레드 모드 (몰입)" title="레드 모드">
-            <span class="mode-dot mode-dot-red" aria-hidden="true"></span>
-          </button>
-          <button id="btn-pill-blue" type="button" class="mode-switch-btn" data-pill-btn="blue" aria-label="블루 모드 (도감)" title="블루 모드">
-            <span class="mode-dot mode-dot-blue" aria-hidden="true"></span>
-          </button>
-        </div>
+        <button id="btn-header-mode" type="button" class="header-mode-bars" data-action="toggle-pill" aria-label="시점 전환 (레드/블루 모드)" title="레드 / 블루 모드 전환">
+          <span class="header-mode-bar is-red" aria-hidden="true"></span>
+          <span class="header-mode-bar is-blue" aria-hidden="true"></span>
+        </button>
       </div>
       <div class="header-right">
         <button id="btn-read-icon" type="button" class="icon-btn" data-action="toggle-read" aria-label="열람 완료" title="열람 완료"></button>
         <button id="btn-bookmark" type="button" class="icon-btn" data-action="toggle-bookmark" aria-label="책갈피" title="책갈피"></button>
         <button id="btn-random-filter" type="button" class="icon-btn hidden" data-action="open-random-filter" aria-label="무작위 필터" title="무작위 필터"></button>
+        <button id="btn-settings-icon" type="button" class="icon-btn hidden" data-action="open-settings" aria-label="설정" title="설정"></button>
       </div>
     </header>
 
@@ -73,7 +81,6 @@
     <nav aria-label="주 메뉴">
       <button id="tab-dictionary" type="button" class="nav-tab" data-tab="index"></button>
       <button id="tab-daily" type="button" class="nav-tab" data-tab="random"></button>
-      <button id="tab-settings" type="button" class="nav-tab" data-tab="settings"></button>
       <div class="nav-mode-slot">
         <div class="mode-switch nav-mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
           <span class="mode-switch-thumb" aria-hidden="true"></span>
@@ -91,7 +98,8 @@
   <dialog id="modal"></dialog>
   <input type="file" id="backupfile" accept=".json,application/json" hidden>
   <div id="toast" role="status" aria-live="polite"></div>
+  <div id="ghost-stamp" class="entry-ghost-stamp" aria-hidden="true"></div>
 
-  <script type="module" src="app.js?v=b1c604773610"></script>
+  <script type="module" src="app.js?v=8179530e8251"></script>
 </body>
 </html>
