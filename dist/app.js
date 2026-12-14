@@ -1274,18 +1274,59 @@ function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
 const REGION_ISO_MAP = {
-  japan: 'JP', korea: 'KR', china: 'CN', greece: 'GR', nordic: 'NO',
-  celtic: 'IE', europe: 'EU', slavic: 'RU', americas: 'US',
-  latin_america: 'MX', middle_east: 'ME', egypt: 'EG', africa: 'AF',
-  india: 'IN', southeast_asia: 'SEA', oceania: 'OC',
+  // Specific regionLabel keys (checked first)
+  KOREA: 'KR',
+  JAPAN: 'JP',
+  CHINA: 'CN',
+  'EAST ASIA': 'EA',
+  INDIA: 'IN',
+  INDONESIA: 'ID',
+  PHILIPPINES: 'PH',
+  'SOUTHEAST ASIA': 'SEA',
+  EGYPT: 'EG',
+  GREECE: 'GR',
+  ROME: 'IT',
+  'EGYPT · GREECE': 'EG·GR',
+  'GREECE / NEAR EAST': 'GR·ME',
+  NORDIC: 'NO',
+  SCANDINAVIA: 'NO',
+  'NORDIC · SÁPMI': 'NO',
+  EUROPE: 'EU',
+  'ALPINE EUROPE': 'EU',
+  'EASTERN EUROPE': 'EU',
+  FRANCE: 'FR',
+  IRELAND: 'IE',
+  SCOTLAND: 'GB',
+  'SCOTLAND · FAROE': 'GB·FO',
+  SLAVIC: 'RU',
+  'MIDDLE EAST': 'ME',
+  MESOPOTAMIA: 'ME',
+  ARABIA: 'ME',
+  PERSIA: 'IR',
+  'PERSIA · CENTRAL ASIA': 'IR',
+  'PERSIA · ARABIA': 'IR·ME',
+  'NORTH AMERICA': 'NA',
+  'SOUTH AMERICA': 'SA',
+  'CENTRAL AMERICA': 'CA',
+  'LATIN AMERICA': 'LA',
+  MESOAMERICA: 'MX',
+  AMERICAS: 'AM',
+  WEST: 'GB·US',
+  AFRICA: 'AF',
+  'SOUTHERN AFRICA': 'ZA',
+  OCEANIA: 'OC',
+  // Canonical region ID fallbacks & Korean labels
+  'east-asia': 'EA', 'south-asia': 'IN', egypt: 'EG', 'greco-roman': 'GR',
+  nordic: 'NO', europe: 'EU', 'middle-east': 'ME', 'americas-other': 'AM',
   '일본': 'JP', '한국': 'KR', '중국': 'CN', '그리스': 'GR', '북유럽': 'NO',
-  '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'US', '남미': 'MX',
+  '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'NA', '남미': 'SA',
   '중동': 'ME', '이집트': 'EG', '아프리카': 'AF', '인도': 'IN', '동남아': 'SEA', '오세아니아': 'OC'
 };
 function getRegionIsoCode(entry) {
   if (entry?.regionCode) return String(entry.regionCode).toUpperCase();
-  const key = String(entry?.region || '').toLowerCase();
-  return REGION_ISO_MAP[key] || REGION_ISO_MAP[entry?.regionLabel] || String(entry?.regionLabel || '').toUpperCase();
+  const labelKey = String(entry?.regionLabel || '').trim().toUpperCase();
+  const regionKey = String(entry?.region || '').trim().toLowerCase();
+  return REGION_ISO_MAP[labelKey] || REGION_ISO_MAP[regionKey] || labelKey;
 }
 function getCaseCode(entry) {
   return `LOG / ${getCaseName(entry)} / ${getRegionIsoCode(entry)}`;
