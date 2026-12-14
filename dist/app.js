@@ -313,7 +313,7 @@ function setDevMode(next) {
 const INITIAL_ENTRY_ID = READY_ENTRIES[0]?.id || 'zeus';
 const GALLERY_PAGE_SIZE = 72;
 const SEARCH_SCOPE_LABELS = { all: '전체', title: '표제어', body: '본문' };
-const SEARCH_SCOPE_PLACEHOLDERS = { all: '신화·괴이 검색', title: '명칭·원어·별칭 검색', body: '개요·해설·태그 검색' };
+const SEARCH_SCOPE_PLACEHOLDERS = { all: '검색', title: '이름 검색', body: '내용 검색' };
 const app = {
   activeTab: 'random',        // 'index' | 'random' | 'settings'
   activeEntryId: null,
@@ -973,7 +973,7 @@ function openBackupModal() {
   modalEl.innerHTML = `
     <div class="modal-inner">
       <div class="modal-top">
-        <h2>서재 백업 · 복원</h2>
+        <h2>열람 정보 백업 · 복원</h2>
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
       <p class="modal-note">${escapeHtml(storageNotice())}</p>
@@ -2116,7 +2116,7 @@ function renderSettingsView(main) {
 
       <div class="panel">
         <div class="setting-row">
-          <span class="setting-label">서재 정보 관리</span>
+          <span class="setting-label">열람 정보 관리</span>
           <button type="button" class="setting-action-btn" data-action="open-backup">내보내기 / 가져오기</button>
         </div>
         <div class="setting-row">
