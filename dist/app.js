@@ -1222,7 +1222,7 @@ function syncHeaderAndNav() {
     btn.setAttribute('aria-pressed', String(settings.pillMode === 'blue'));
   });
   const showModeHint = shouldShowModeHint();
-  document.querySelectorAll('.mode-switch').forEach((el) => {
+  document.querySelectorAll('.mode-switch, .header-mode-bars').forEach((el) => {
     el.classList.toggle('is-mode-hint', showModeHint);
   });
 
