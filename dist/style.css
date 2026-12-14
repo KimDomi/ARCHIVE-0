@@ -2345,9 +2345,20 @@ dialog#modal.is-lightbox::backdrop {
   right: max(14px, env(safe-area-inset-right, 0px));
   z-index: 5;
   padding: 9px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
+  border: 0;
+  background: transparent;
   color: #fff;
+  opacity: 0.72;
+  transition: opacity 150ms ease, transform 120ms ease;
+}
+.plate-lightbox-close:active {
+  opacity: 1;
+  transform: scale(0.92);
+}
+@media (hover: hover) and (pointer: fine) {
+  .plate-lightbox-close:hover {
+    opacity: 1;
+  }
 }
 .plate-lightbox-stage {
   container-type: size;
@@ -2392,28 +2403,31 @@ dialog#modal.is-lightbox::backdrop {
 .plate-lightbox-nav {
   width: 36px;
   height: 36px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.12);
+  border: 0;
+  background: transparent;
   color: #f4f4f5;
+  opacity: 0.72;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background-color 150ms ease, border-color 150ms ease, opacity 150ms ease;
+  transition: opacity 150ms ease, transform 120ms ease;
 }
 .plate-lightbox-nav .ui-icon {
   width: 18px;
   height: 18px;
 }
+.plate-lightbox-nav:not(:disabled):active {
+  opacity: 1;
+  transform: scale(0.92);
+}
 .plate-lightbox-nav:disabled {
-  opacity: 0.28;
+  opacity: 0.22;
   cursor: default;
 }
 @media (hover: hover) and (pointer: fine) {
   .plate-lightbox-nav:not(:disabled):hover {
-    background: rgba(255, 255, 255, 0.22);
-    border-color: rgba(255, 255, 255, 0.45);
+    opacity: 1;
   }
 }
 .plate-lightbox-caption {
