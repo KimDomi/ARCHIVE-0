@@ -998,6 +998,20 @@ main#main {
 .sort-menu-item.active .ui-icon {
   opacity: 1;
 }
+.sort-menu-group-label {
+  padding: 6px 11px 3px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  user-select: none;
+}
+.sort-menu-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 5px 6px;
+}
 .view-label-mobile { display: inline; }
 .view-label-desktop { display: none; }
 .filter-bar {
@@ -2555,46 +2569,6 @@ html[data-pill="blue"][data-theme="light"] .setting-switch-thumb {
    SUBTLE ANALOG HORROR & SURVEILLANCE LAYER (Red Mode, Pure CSS + Idle Hook)
    ========================================================================== */
 
-/* 1. Authentic Camcorder LIVE Stamp: steady text + blinking red dot only; OBSERVING shows clean text with no dot */
-.red-hero-wrap::before {
-  content: "LIVE";
-  position: absolute;
-  top: 12px;
-  right: 15px;
-  z-index: 5;
-  pointer-events: none;
-  padding-left: 11px;
-  background: radial-gradient(circle at 3px 50%, rgba(196, 46, 52, 0.92) 2.5px, transparent 3px) no-repeat;
-  font-family: var(--font-camera);
-  font-size: 11.5px;
-  letter-spacing: 0.16em;
-  line-height: 1;
-  color: rgba(214, 222, 216, 0.58);
-  font-variant-numeric: tabular-nums;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
-  white-space: pre;
-  animation: liveDotOnlyBlink 1.4s steps(1, end) infinite;
-  transition: color 0.5s ease;
-}
-@keyframes liveDotOnlyBlink {
-  0%, 54% {
-    background: radial-gradient(circle at 3px 50%, rgba(196, 46, 52, 0.92) 2.5px, transparent 3px) no-repeat;
-  }
-  55%, 100% {
-    background: radial-gradient(circle at 3px 50%, transparent 2.5px, transparent 3px) no-repeat;
-  }
-}
-html[data-pill="red"].is-viewer-idle .red-hero-wrap::before {
-  content: "OBSERVING";
-  padding-left: 0;
-  background: none;
-  color: rgba(214, 222, 216, 0.78);
-  animation: none;
-}
-.red-hero-wrap.is-empty::before {
-  display: none;
-}
-
 /* 2. Unified dark optical/lens vignette around all 4 edges */
 .red-hero-fade {
   background: radial-gradient(
@@ -2719,6 +2693,7 @@ html[data-redact="off"] .redacted.is-peeked {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: nowrap;
   gap: 10px;
   margin-top: 26px;
   padding: 8px 0;
@@ -2728,8 +2703,16 @@ html[data-redact="off"] .redacted.is-peeked {
   letter-spacing: 0.08em;
   color: rgba(216, 224, 218, 0.34);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
   user-select: none;
   transition: color 0.6s ease;
+}
+#surv-access {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 html[data-pill="red"].is-viewer-idle .surveillance-strip {
   color: rgba(216, 224, 218, 0.58);
@@ -2739,6 +2722,14 @@ html[data-pill="red"].is-viewer-idle .surveillance-strip {
   align-items: center;
   gap: 6px;
   white-space: nowrap;
+  flex-shrink: 0;
+}
+@media (max-width: 520px) {
+  .surveillance-strip {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+    gap: 8px;
+  }
 }
 .surveillance-dot {
   width: 4px;

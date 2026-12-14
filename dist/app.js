@@ -330,8 +330,7 @@ const app = {
 
 let dictionaryViewMode = loadDictionaryViewMode();
 let dictionaryGridDensity = loadDictionaryGridDensity();
-let sortMenuOpen = false;
-let viewMenuOpen = false;
+let displayMenuOpen = false;
 let searchScopeMenuOpen = false;
 let searchDebounceTimer = 0;
 
@@ -1322,29 +1321,29 @@ function trackSurveillanceVisit(entry) {
 }
 const REREAD_DRIFT_TIERS = {
   2: [
-    (n) => `READ-ONLY MIRROR // REPEAT VIEWER · #${n}`,
-    () => 'MIRROR LOG // RETURNED TO THIS FILE',
-    () => 'ACCESS LOG // PREVIOUSLY OPENED'
+    (n) => `REPEAT VIEWER · #${n}`,
+    () => 'RETURNED TO FILE',
+    () => 'PREVIOUSLY OPENED'
   ],
   3: [
-    () => 'MIRROR LOG // YOU ALREADY CHECKED THIS',
-    () => 'READ-ONLY MIRROR // RECORD UNCHANGED SINCE LAST VISIT',
-    () => 'ACCESS LOG // STILL LOOKING FOR WHAT CHANGED'
+    () => 'ALREADY CHECKED',
+    () => 'RECORD UNCHANGED',
+    () => 'STILL CHECKING?'
   ],
   4: [
-    () => 'MIRROR LOG // ENTRY NOTED YOUR RETURN',
-    () => 'READ-ONLY MIRROR // NOTHING WAS ADDED HERE',
-    (n) => `ACCESS LOG // SESSION REPEATED · #${n}`
+    () => 'RETURN NOTED',
+    () => 'NOTHING WAS ADDED',
+    (n) => `REPEATED · #${n}`
   ],
   5: [
-    () => 'MIRROR LOG // STOP VERIFYING THIS ENTRY',
-    () => 'READ-ONLY MIRROR // THIS FILE WAS ALREADY CLOSED',
-    () => 'ACCESS LOG // SAME READER · DIFFERENT TIMESTAMP',
-    (n) => `MIRROR LOG // COUNT #${n} · SESSION FLAGGED`
+    () => 'STOP VERIFYING',
+    () => 'FILE ALREADY CLOSED',
+    (n) => `SAME READER · #${n}`,
+    (n) => `SESSION FLAGGED · #${n}`
   ]
 };
 function getReReadAccessLine(entryId, count) {
-  if (count < 2) return `READ-ONLY MIRROR // LOGGED ${survLoginTime}`;
+  if (count < 2) return `MIRROR // ${survLoginTime}`;
   const tier = count >= 5 ? 5 : count;
   const pool = REREAD_DRIFT_TIERS[tier];
   let hash = 0;
@@ -1362,9 +1361,10 @@ function updateSurveillanceStrip() {
   const sec = Math.floor((Date.now() - survSessionStart) / 1000);
   const mm = String(Math.floor(sec / 60)).padStart(2, '0');
   const ss = String(sec % 60).padStart(2, '0');
+  const compact = window.innerWidth <= 480;
   st.textContent = survIsIdle
-    ? 'VIEWER DETECTED · 2 CONNECTED'
-    : `ELAPSED ${mm}:${ss} · ${window.innerWidth}x${window.innerHeight}`;
+    ? (compact ? '2 CONNECTED' : 'VIEWER · 2 CONNECTED')
+    : (compact ? `T+${mm}:${ss}` : `T+${mm}:${ss} · ${window.innerWidth}x${window.innerHeight}`);
 }
 function resetSurveillanceIdle() {
   if (survIsIdle) {
@@ -1504,8 +1504,8 @@ function renderDetailView(main) {
               ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
             </div>
             <div class="surveillance-strip" aria-hidden="true">
-              <span id="surv-access">READ-ONLY MIRROR // LOGGED --:--:--</span>
-              <span class="surveillance-status"><span class="surveillance-dot"></span><span id="surv-state">ELAPSED 00:00</span></span>
+              <span id="surv-access">MIRROR // --:--:--</span>
+              <span class="surveillance-status"><span class="surveillance-dot"></span><span id="surv-state">T+00:00</span></span>
             </div>
             <div class="read-sentinel" aria-hidden="true"></div>
             ${renderDetailPagerHtml(entry.id)}
@@ -1908,35 +1908,24 @@ function syncSortAndViewControls() {
     filterBtn.classList.toggle('is-filtered', isFiltered);
     filterBtn.setAttribute('aria-pressed', isFiltered ? 'true' : 'false');
   }
-  const sortBtn = document.getElementById('sort-btn');
-  const sortPopover = document.getElementById('sort-menu-popover');
-  if (sortBtn) {
-    sortBtn.classList.toggle('open', sortMenuOpen);
-    sortBtn.classList.toggle('is-sorted', app.sort !== 'seq');
-    sortBtn.setAttribute('aria-expanded', sortMenuOpen ? 'true' : 'false');
+  const displayBtn = document.getElementById('display-menu-btn');
+  const displayPopover = document.getElementById('display-menu-popover');
+  const isGrid = dictionaryViewMode === 'grid';
+  const isCompact = isGrid && dictionaryGridDensity === 'compact';
+  const activeViewKey = isGrid ? (isCompact ? 'grid-compact' : 'grid-default') : 'list';
+  if (displayBtn) {
+    displayBtn.classList.toggle('open', displayMenuOpen);
+    displayBtn.classList.toggle('is-sorted', app.sort !== 'seq');
+    displayBtn.setAttribute('aria-expanded', displayMenuOpen ? 'true' : 'false');
   }
-  if (sortPopover) {
-    sortPopover.hidden = !sortMenuOpen;
-    sortPopover.querySelectorAll('[data-action="set-sort"]').forEach((item) => {
+  if (displayPopover) {
+    displayPopover.hidden = !displayMenuOpen;
+    displayPopover.querySelectorAll('[data-action="set-sort"]').forEach((item) => {
       const active = item.dataset.sort === app.sort;
       item.classList.toggle('active', active);
       item.setAttribute('aria-checked', active ? 'true' : 'false');
     });
-  }
-  const viewBtn = document.getElementById('view-mode-btn');
-  const viewPopover = document.getElementById('view-menu-popover');
-  const isGrid = dictionaryViewMode === 'grid';
-  const isCompact = isGrid && dictionaryGridDensity === 'compact';
-  const activeViewKey = isGrid ? (isCompact ? 'grid-compact' : 'grid-default') : 'list';
-  if (viewBtn) {
-    viewBtn.classList.toggle('open', viewMenuOpen);
-    viewBtn.classList.toggle('is-grid', isGrid);
-    viewBtn.innerHTML = icon(isGrid ? 'grid' : 'list');
-    viewBtn.setAttribute('aria-expanded', viewMenuOpen ? 'true' : 'false');
-  }
-  if (viewPopover) {
-    viewPopover.hidden = !viewMenuOpen;
-    viewPopover.querySelectorAll('[data-action="set-dict-view"]').forEach((item) => {
+    displayPopover.querySelectorAll('[data-action="set-dict-view"]').forEach((item) => {
       const active = item.dataset.view === activeViewKey;
       item.classList.toggle('active', active);
       item.setAttribute('aria-checked', active ? 'true' : 'false');
@@ -2002,25 +1991,11 @@ function renderIndexView(main) {
           <span class="search-box-icon" aria-hidden="true">${icon('search')}</span>
         </div>
         <div class="sort-menu-wrap">
-          <button type="button" id="sort-btn" class="sort-icon-btn${sortMenuOpen ? ' open' : ''}${app.sort !== 'seq' ? ' is-sorted' : ''}" data-action="toggle-sort-menu" aria-label="정렬 기준" title="정렬 기준" aria-expanded="${sortMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
-            ${icon('sort')}
+          <button type="button" id="display-menu-btn" class="sort-icon-btn${displayMenuOpen ? ' open' : ''}${app.sort !== 'seq' ? ' is-sorted' : ''}" data-action="toggle-display-menu" aria-label="보기 및 정렬" title="보기 및 정렬" aria-expanded="${displayMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
+            <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4.5" y="10.75" width="2.5" height="2.5"/><rect x="10.75" y="10.75" width="2.5" height="2.5"/><rect x="17" y="10.75" width="2.5" height="2.5"/></svg>
           </button>
-          <div id="sort-menu-popover" class="sort-menu-popover" role="menu" aria-label="정렬 기준 선택"${sortMenuOpen ? '' : ' hidden'}>
-            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'seq' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'seq' ? ' active' : ''}" data-action="set-sort" data-sort="seq">
-              <span>수록 번호 순</span>
-              ${icon('check')}
-            </button>
-            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'ko' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'ko' ? ' active' : ''}" data-action="set-sort" data-sort="ko">
-              <span>한글 가나다 순</span>
-              ${icon('check')}
-            </button>
-          </div>
-        </div>
-        <div class="view-menu-wrap">
-          <button type="button" id="view-mode-btn" class="view-toggle-btn${viewMenuOpen ? ' open' : ''}${isGrid ? ' is-grid' : ''}" data-action="toggle-view-menu" aria-label="보기 방식" title="보기 방식" aria-expanded="${viewMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
-            ${icon(isGrid ? 'grid' : 'list')}
-          </button>
-          <div id="view-menu-popover" class="sort-menu-popover" role="menu" aria-label="보기 방식 선택"${viewMenuOpen ? '' : ' hidden'}>
+          <div id="display-menu-popover" class="sort-menu-popover" role="menu" aria-label="보기 방식 및 정렬 기준"${displayMenuOpen ? '' : ' hidden'}>
+            <div class="sort-menu-group-label">보기 방식</div>
             <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'list' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'list' ? ' active' : ''}" data-action="set-dict-view" data-view="list">
               <span>상세 목록</span>
               ${icon('check')}
@@ -2031,6 +2006,16 @@ function renderIndexView(main) {
             </button>
             <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'grid-compact' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'grid-compact' ? ' active' : ''}" data-action="set-dict-view" data-view="grid-compact">
               <span><span class="view-label-mobile">도감 · 3열</span><span class="view-label-desktop">도감 · 4열</span></span>
+              ${icon('check')}
+            </button>
+            <div class="sort-menu-divider" role="separator"></div>
+            <div class="sort-menu-group-label">정렬 기준</div>
+            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'seq' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'seq' ? ' active' : ''}" data-action="set-sort" data-sort="seq">
+              <span>수록 번호 순</span>
+              ${icon('check')}
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'ko' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'ko' ? ' active' : ''}" data-action="set-sort" data-sort="ko">
+              <span>한글 가나다 순</span>
               ${icon('check')}
             </button>
           </div>
@@ -2571,8 +2556,7 @@ function applyHashLocation(hashStr) {
 
 window.addEventListener('popstate', (event) => {
   const state = event?.state;
-  sortMenuOpen = false;
-  viewMenuOpen = false;
+  displayMenuOpen = false;
   searchScopeMenuOpen = false;
   if (state?.entryId && isEntryAccessible(ENTRY_MAP.get(state.entryId))) {
     if (state.tab) app.activeTab = state.tab;
@@ -2729,8 +2713,7 @@ document.addEventListener('click', (event) => {
 
   const tabBtn = event.target?.closest?.('[data-tab]');
   if (tabBtn) {
-    sortMenuOpen = false;
-    viewMenuOpen = false;
+    displayMenuOpen = false;
     searchScopeMenuOpen = false;
     switchTab(tabBtn.dataset.tab);
     return;
@@ -2738,21 +2721,16 @@ document.addEventListener('click', (event) => {
 
   const actionEl = event.target?.closest?.('[data-action]');
   if (!actionEl) {
-    if (sortMenuOpen || viewMenuOpen || searchScopeMenuOpen) {
-      sortMenuOpen = false;
-      viewMenuOpen = false;
+    if (displayMenuOpen || searchScopeMenuOpen) {
+      displayMenuOpen = false;
       searchScopeMenuOpen = false;
       syncSortAndViewControls();
     }
     return;
   }
   const action = actionEl.dataset.action;
-  if (sortMenuOpen && action !== 'toggle-sort-menu' && action !== 'set-sort') {
-    sortMenuOpen = false;
-    syncSortAndViewControls();
-  }
-  if (viewMenuOpen && action !== 'toggle-view-menu' && action !== 'set-dict-view') {
-    viewMenuOpen = false;
+  if (displayMenuOpen && action !== 'toggle-display-menu' && action !== 'set-sort' && action !== 'set-dict-view') {
+    displayMenuOpen = false;
     syncSortAndViewControls();
   }
   if (searchScopeMenuOpen && action !== 'toggle-scope-menu' && action !== 'set-search-scope') {
@@ -2881,8 +2859,7 @@ document.addEventListener('click', (event) => {
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     renderIndexView(mainEl);
   } else if (action === 'toggle-scope-menu') {
-    sortMenuOpen = false;
-    viewMenuOpen = false;
+    displayMenuOpen = false;
     searchScopeMenuOpen = !searchScopeMenuOpen;
     syncSortAndViewControls();
     if (!searchScopeMenuOpen && event.detail > 0) actionEl.blur();
@@ -2923,23 +2900,16 @@ document.addEventListener('click', (event) => {
     else app.tag = nextTag === 'all' || app.tag === nextTag ? 'all' : nextTag;
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     updateDictionaryResults();
-  } else if (action === 'toggle-sort-menu') {
-    viewMenuOpen = false;
+  } else if (action === 'toggle-display-menu') {
     searchScopeMenuOpen = false;
-    sortMenuOpen = !sortMenuOpen;
+    displayMenuOpen = !displayMenuOpen;
     syncSortAndViewControls();
-    if (!sortMenuOpen && event.detail > 0) actionEl.blur();
+    if (!displayMenuOpen && event.detail > 0) actionEl.blur();
   } else if (action === 'set-sort') {
     app.sort = actionEl.dataset.sort === 'ko' ? 'ko' : 'seq';
-    sortMenuOpen = false;
+    displayMenuOpen = false;
     updateDictionaryResults();
-    if (event.detail > 0) document.getElementById('sort-btn')?.blur();
-  } else if (action === 'toggle-view-menu') {
-    sortMenuOpen = false;
-    searchScopeMenuOpen = false;
-    viewMenuOpen = !viewMenuOpen;
-    syncSortAndViewControls();
-    if (!viewMenuOpen && event.detail > 0) actionEl.blur();
+    if (event.detail > 0) document.getElementById('display-menu-btn')?.blur();
   } else if (action === 'set-dict-view') {
     const viewOpt = actionEl.dataset.view;
     const prevWasGrid = dictionaryViewMode === 'grid';
@@ -2964,10 +2934,9 @@ document.addEventListener('click', (event) => {
     } else {
       app.galleryPage = 1;
     }
-    viewMenuOpen = false;
-    sortMenuOpen = false;
+    displayMenuOpen = false;
     updateDictionaryResults({ resetPage: false });
-    if (event.detail > 0) document.getElementById('view-mode-btn')?.blur();
+    if (event.detail > 0) document.getElementById('display-menu-btn')?.blur();
   } else if (action === 'set-gallery-page') {
     if (actionEl.disabled) return;
     const nextPage = Math.floor(Number(actionEl.dataset.page));
@@ -3260,9 +3229,8 @@ document.addEventListener('keydown', (event) => {
     closeModalWithZoom();
     return;
   }
-  if (event?.key === 'Escape' && (sortMenuOpen || viewMenuOpen || searchScopeMenuOpen)) {
-    sortMenuOpen = false;
-    viewMenuOpen = false;
+  if (event?.key === 'Escape' && (displayMenuOpen || searchScopeMenuOpen)) {
+    displayMenuOpen = false;
     searchScopeMenuOpen = false;
     syncSortAndViewControls();
     return;
