@@ -2134,19 +2134,35 @@ html[data-pill="blue"][data-theme="light"] .pgg-swipe-chev {
   height: 38px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  background: var(--bar-bg);
-  backdrop-filter: blur(10px);
+  background: rgba(10, 12, 15, 0.42);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   color: var(--ink);
+  opacity: 0.68;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
-  transition: opacity 180ms ease, transform 120ms ease, border-color 160ms ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+  transition: opacity 180ms ease, transform 120ms ease, border-color 160ms ease, background-color 180ms ease;
+}
+html[data-pill="blue"] .detail-list-fab {
+  background: rgba(24, 30, 39, 0.46);
+}
+@media (hover: hover) and (pointer: fine) {
+  .detail-list-fab:hover,
+  .detail-list-fab:focus-visible {
+    opacity: 0.96;
+    background: rgba(16, 19, 24, 0.72);
+  }
+  html[data-pill="blue"] .detail-list-fab:hover,
+  html[data-pill="blue"] .detail-list-fab:focus-visible {
+    background: rgba(28, 36, 48, 0.76);
+  }
 }
 .detail-list-fab .ui-icon { width: 17px; height: 17px; }
-.detail-list-fab:active { transform: scale(0.93); }
+.detail-list-fab:active { transform: scale(0.93); opacity: 1; }
 .detail-scroll-btn.is-edge {
-  opacity: 0.3;
+  opacity: 0.22;
   pointer-events: none;
 }
 
