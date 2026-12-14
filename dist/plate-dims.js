@@ -1750,7 +1750,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/manticore.webp": [
     960,
-    720
+    717
   ],
   "media/red/mapinguari.webp": [
     960,
@@ -3546,7 +3546,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/manticore-red.webp": [
     480,
-    360
+    358
   ],
   "media/thumbs/mapinguari-red.webp": [
     480,
