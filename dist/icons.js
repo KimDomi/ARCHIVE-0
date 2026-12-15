@@ -21,6 +21,7 @@ const paths = {
   'grid': '<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>',
   'sort': '<path d="M4 16l3 4 3-4"/><path d="M7 4v16"/><path d="M5.5 6.5 7 4l1.5 2.5" opacity="0.65"/><path d="M12 5h8M12 9.5h6M12 14h4"/>',
   'check': '<path d="m5 12 4.5 4.5L19 7"/>',
+  'back': '<path d="M9 15 4 10l5-5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M4 10h15v9h-8" stroke-linecap="square" stroke-linejoin="miter"/>',
   'scroll-top': '<path d="M5 5h14" stroke-linecap="square"/><path d="M12 19V9" stroke-linecap="square"/><path d="M7 14l5-5 5 5" stroke-linecap="square" stroke-linejoin="miter"/>',
   'scroll-bottom': '<path d="M5 19h14" stroke-linecap="square"/><path d="M12 5v10" stroke-linecap="square"/><path d="M7 10l5 5 5-5" stroke-linecap="square" stroke-linejoin="miter"/>',
   'filter': '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>'

@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './entries.js?v=8cfb5c19e961';
 import { PLATE_DIMS } from './plate-dims.js?v=3cfc8761c567';
-import { icon } from './icons.js?v=4777b5079caf';
+import { icon } from './icons.js?v=d43dd7813a73';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
@@ -174,7 +174,7 @@ const btnFabList = document.getElementById('btn-fab-list');
 const btnScrollTop = document.getElementById('btn-scroll-top');
 const btnScrollBottom = document.getElementById('btn-scroll-bottom');
 
-if (btnFabList) btnFabList.innerHTML = icon('arrow-left');
+if (btnFabList) btnFabList.innerHTML = icon('back');
 if (btnScrollTop) btnScrollTop.innerHTML = icon('scroll-top');
 if (btnScrollBottom) btnScrollBottom.innerHTML = icon('scroll-bottom');
 
