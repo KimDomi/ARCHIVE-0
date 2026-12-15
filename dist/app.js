@@ -1,15 +1,15 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=a497c6e80bba';
-import { PLATE_DIMS } from './plate-dims.js?v=de931d81c553';
-import { icon } from './icons.js?v=097a8e3d75c7';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f7450d35cf56';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=1ac2137e14f6';
+} from './entries.js?v=8cfb5c19e961';
+import { PLATE_DIMS } from './plate-dims.js?v=3cfc8761c567';
+import { icon } from './icons.js?v=dfabee6c0825';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
-} from './native.js?v=28f341fc6c39';
+} from './native.js?v=882d3bd80c3a';
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
@@ -187,9 +187,9 @@ const DICT_VIEW_MODE_KEY = 'archive0-dict-view-v1';
 const DICT_GRID_DENSITY_KEY = 'archive0-dict-density-v1';
 function loadDictionaryViewMode() {
   try {
-    return localStorage.getItem(DICT_VIEW_MODE_KEY) === 'grid' ? 'grid' : 'list';
+    return localStorage.getItem(DICT_VIEW_MODE_KEY) === 'list' ? 'list' : 'grid';
   } catch {
-    return 'list';
+    return 'grid';
   }
 }
 function saveDictionaryViewMode(mode) {
@@ -324,7 +324,7 @@ const app = {
   tag: 'all',
   query: '',
   searchScope: 'all',         // 'all' | 'title' | 'body'
-  sort: 'seq',                // 'seq' | 'ko'
+  sort: 'en',                 // 'en' | 'ko' | 'seq'
   galleryPage: 1
 };
 
@@ -1956,7 +1956,7 @@ function syncSortAndViewControls() {
   const activeViewKey = isGrid ? (isCompact ? 'grid-compact' : 'grid-default') : 'list';
   if (displayBtn) {
     displayBtn.classList.toggle('open', displayMenuOpen);
-    displayBtn.classList.toggle('is-sorted', app.sort !== 'seq');
+    displayBtn.classList.toggle('is-sorted', app.sort !== 'en');
     displayBtn.setAttribute('aria-expanded', displayMenuOpen ? 'true' : 'false');
   }
   if (displayPopover) {
@@ -2032,7 +2032,7 @@ function renderIndexView(main) {
           <span class="search-box-icon" aria-hidden="true">${icon('search')}</span>
         </div>
         <div class="sort-menu-wrap">
-          <button type="button" id="display-menu-btn" class="sort-icon-btn${displayMenuOpen ? ' open' : ''}${app.sort !== 'seq' ? ' is-sorted' : ''}" data-action="toggle-display-menu" aria-label="보기 및 정렬" title="보기 및 정렬" aria-expanded="${displayMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
+          <button type="button" id="display-menu-btn" class="sort-icon-btn${displayMenuOpen ? ' open' : ''}${app.sort !== 'en' ? ' is-sorted' : ''}" data-action="toggle-display-menu" aria-label="보기 및 정렬" title="보기 및 정렬" aria-expanded="${displayMenuOpen ? 'true' : 'false'}" aria-haspopup="menu">
             <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4.5" y="10.75" width="2.5" height="2.5"/><rect x="10.75" y="10.75" width="2.5" height="2.5"/><rect x="17" y="10.75" width="2.5" height="2.5"/></svg>
           </button>
           <div id="display-menu-popover" class="sort-menu-popover" role="menu" aria-label="보기 방식 및 정렬 기준"${displayMenuOpen ? '' : ' hidden'}>
@@ -2051,12 +2051,16 @@ function renderIndexView(main) {
             </button>
             <div class="sort-menu-divider" role="separator"></div>
             <div class="sort-menu-group-label">정렬 기준</div>
-            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'seq' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'seq' ? ' active' : ''}" data-action="set-sort" data-sort="seq">
-              <span>수록 번호 순</span>
+            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'en' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'en' ? ' active' : ''}" data-action="set-sort" data-sort="en">
+              <span>알파벳 순 (A–Z)</span>
               ${icon('check')}
             </button>
             <button type="button" role="menuitemradio" aria-checked="${app.sort === 'ko' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'ko' ? ' active' : ''}" data-action="set-sort" data-sort="ko">
               <span>한글 가나다 순</span>
+              ${icon('check')}
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="${app.sort === 'seq' ? 'true' : 'false'}" class="sort-menu-item${app.sort === 'seq' ? ' active' : ''}" data-action="set-sort" data-sort="seq">
+              <span>수록 번호 순</span>
               ${icon('check')}
             </button>
           </div>
@@ -2966,7 +2970,8 @@ document.addEventListener('click', (event) => {
     syncSortAndViewControls();
     if (!displayMenuOpen && event.detail > 0) actionEl.blur();
   } else if (action === 'set-sort') {
-    app.sort = actionEl.dataset.sort === 'ko' ? 'ko' : 'seq';
+    const nextSort = actionEl.dataset.sort;
+    app.sort = nextSort === 'ko' || nextSort === 'seq' ? nextSort : 'en';
     displayMenuOpen = false;
     updateDictionaryResults();
     if (event.detail > 0) document.getElementById('display-menu-btn')?.blur();

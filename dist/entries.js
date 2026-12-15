@@ -21449,6 +21449,7 @@ export const ENTRY_MAP = new Map(ENTRIES.map((e) => [e.id, e]));
 export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 
 const koCollator = new Intl.Collator('ko');
+const enCollator = new Intl.Collator('en', { sensitivity: 'base' });
 
 const KO_CHO = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
 const KO_JUNG = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'];
@@ -21684,10 +21685,17 @@ export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', q
     }
     scored.push({ entry: e, score });
   }
-  if (sort === 'ko') {
+  if (q) {
+    scored.sort((a, b) => {
+      if (a.score !== b.score) return a.score - b.score;
+      if (sort === 'ko') return koCollator.compare(a.entry.nameKo, b.entry.nameKo) || (a.entry.no - b.entry.no);
+      if (sort === 'en') return enCollator.compare(a.entry.nameEn || a.entry.id, b.entry.nameEn || b.entry.id) || (a.entry.no - b.entry.no);
+      return a.entry.no - b.entry.no;
+    });
+  } else if (sort === 'ko') {
     scored.sort((a, b) => koCollator.compare(a.entry.nameKo, b.entry.nameKo) || (a.entry.no - b.entry.no));
-  } else if (q) {
-    scored.sort((a, b) => (a.score - b.score) || (a.entry.no - b.entry.no));
+  } else if (sort === 'en') {
+    scored.sort((a, b) => enCollator.compare(a.entry.nameEn || a.entry.id, b.entry.nameEn || b.entry.id) || (a.entry.no - b.entry.no));
   }
   return scored.map((item) => item.entry);
 }

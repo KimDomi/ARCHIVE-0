@@ -151,6 +151,9 @@ assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) =
 const koSorted = filterEntries({ sort: 'ko' });
 assert.equal(koSorted[0].id, 'gargoyle', 'First Korean-sorted entry should be 가고일');
 assert.equal(koSorted[koSorted.length - 1].id, 'hitotsume-kozo', 'Last Korean-sorted visible entry should be 히토쓰메코조');
+const enSorted = filterEntries({ sort: 'en' });
+assert.equal(enSorted[0].id, 'ahuizotl', 'First English-sorted entry should be AHUIZOTL');
+assert.equal(enSorted[enSorted.length - 1].id, 'ziz', 'Last English-sorted visible entry should be ZIZ');
 assert.equal(ENTRY_MAP.has('xiezhi'), false, 'xiezhi should be unified into haetae');
 assert.equal(LEGACY_ENTRY_ID_MAP.xiezhi, 'haetae', 'LEGACY_ENTRY_ID_MAP must redirect xiezhi -> haetae');
 const haetaeEntry = ENTRY_MAP.get('haetae');
