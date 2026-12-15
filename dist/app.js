@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
 } from './entries.js?v=8cfb5c19e961';
 import { PLATE_DIMS } from './plate-dims.js?v=3cfc8761c567';
-import { icon } from './icons.js?v=dfabee6c0825';
+import { icon } from './icons.js?v=4777b5079caf';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
@@ -174,7 +174,7 @@ const btnFabList = document.getElementById('btn-fab-list');
 const btnScrollTop = document.getElementById('btn-scroll-top');
 const btnScrollBottom = document.getElementById('btn-scroll-bottom');
 
-if (btnFabList) btnFabList.innerHTML = icon('list');
+if (btnFabList) btnFabList.innerHTML = icon('arrow-left');
 if (btnScrollTop) btnScrollTop.innerHTML = icon('scroll-top');
 if (btnScrollBottom) btnScrollBottom.innerHTML = icon('scroll-bottom');
 
@@ -1233,6 +1233,7 @@ function syncHeaderAndNav() {
   const filterBtn = document.getElementById('btn-random-filter');
   readBtn.classList.toggle('hidden', !isDetail);
   bmBtn.classList.toggle('hidden', !isDetail);
+  if (btnFabList) btnFabList.classList.toggle('hidden', isRandom);
   const settingsBtn = document.getElementById('btn-settings-icon');
   if (settingsBtn) {
     const showSettings = !isDetail && app.activeTab === 'index';
@@ -2693,6 +2694,7 @@ function suppressDetailFabReveal(ms = 180) {
 
 function syncDetailScrollButtons() {
   if (!fabStackEl || !btnScrollTop || !btnScrollBottom) return;
+  if (btnFabList) btnFabList.classList.toggle('hidden', app.activeTab === 'random');
   if (!app.activeEntryId) {
     setDetailFabVisible(false);
     return;
