@@ -1878,6 +1878,13 @@ nav[aria-label="주 메뉴"] {
   font-weight: 600;
   letter-spacing: 0.08em;
 }
+.prev-next-btn .pn-en {
+  margin-left: 6px;
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
 .prev-next-spacer { min-height: 1px; }
 
 /* Subtle First-Visit Page-Turn Tutorial (non-interactive swipe/keycap gesture + next-button beacon) */
@@ -3968,7 +3975,6 @@ html[data-pill="blue"] .colophon {
 }
 
 /* === UNIFIED UI & INDEX LIST FONT (Zero Shift Across Red/Blue Modes) === */
-/* Unify shared navigation, search bar, filter tags, summary bar, modals, and index list to IBM Plex Sans KR */
 html[data-pill="red"] .brand-wordmark,
 html[data-pill="blue"] .brand-wordmark {
   font-family: var(--font-sans);
@@ -4032,4 +4038,59 @@ html[data-pill="blue"] .gallery-grid.is-dense-grid .chamfer-name {
 html[data-pill="red"] .entry-row-summary,
 html[data-pill="blue"] .entry-row-summary {
   letter-spacing: -0.005em;
+}
+
+/* === SETTINGS PANEL UNIFIED FONT & ROW HEIGHT === */
+html[data-pill="red"] .panel,
+html[data-pill="red"] .panel button,
+html[data-pill="red"] .colophon,
+html[data-pill="blue"] .panel,
+html[data-pill="blue"] .panel button,
+html[data-pill="blue"] .colophon {
+  font-family: var(--font-sans);
+}
+.panel {
+  padding: 6px 16px;
+}
+.panel h2 {
+  margin: 10px 0 12px;
+}
+.panel .colophon:last-child {
+  margin-bottom: 10px;
+}
+.setting-row,
+.setting-row:first-child,
+.setting-row:last-child {
+  min-height: 44px;
+  padding: 8px 0;
+}
+.segmented {
+  height: 28px;
+  padding: 2px;
+  align-items: stretch;
+}
+.segmented button {
+  height: 100%;
+  padding: 0 11px;
+  line-height: 1;
+}
+.setting-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 12px;
+  line-height: 1;
+}
+
+/* Fixed width & centered text for search scope selector (전체 / 표제어 / 본문) */
+.search-scope-btn {
+  width: 78px;
+  padding: 0 8px 0 10px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.search-scope-btn > span {
+  flex: 1;
+  text-align: center;
 }

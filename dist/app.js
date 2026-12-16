@@ -355,12 +355,15 @@ const savedPillScrolls = {
 const RANDOM_FILTER_KEY = 'archive0-random-filter-v1';
 const VALID_RANDOM_STATUSES = new Set(['all', 'unread', 'read', 'bookmarked', 'hidden']);
 
+const VALID_FILTER_TAGS = new Set([...TYPE_TAGS, ...TRAIT_TAGS]);
+
 function normalizeRandomFilter(raw) {
   const status = VALID_RANDOM_STATUSES.has(raw?.readStatus) ? raw.readStatus : 'all';
   const readStatus = status === 'hidden' && !devMode ? 'all' : status;
   const region = raw?.region && REGIONS.some((r) => r.id === raw.region) ? raw.region : 'all';
   const caseType = raw?.caseType && CASE_TYPES.some((c) => c.id === raw.caseType) ? raw.caseType : 'all';
-  return { readStatus, region, caseType };
+  const tag = raw?.tag && VALID_FILTER_TAGS.has(raw.tag) ? raw.tag : 'all';
+  return { readStatus, region, caseType, tag };
 }
 
 function loadRandomFilter() {
@@ -368,7 +371,7 @@ function loadRandomFilter() {
     const raw = localStorage.getItem(RANDOM_FILTER_KEY);
     return normalizeRandomFilter(raw ? JSON.parse(raw) : null);
   } catch {
-    return { readStatus: 'all', region: 'all', caseType: 'all' };
+    return { readStatus: 'all', region: 'all', caseType: 'all', tag: 'all' };
   }
 }
 
@@ -377,7 +380,8 @@ function saveRandomFilter() {
     localStorage.setItem(RANDOM_FILTER_KEY, JSON.stringify({
       readStatus: randomFilter.readStatus,
       region: randomFilter.region,
-      caseType: randomFilter.caseType
+      caseType: randomFilter.caseType,
+      tag: randomFilter.tag
     }));
   } catch {}
 }
@@ -391,7 +395,7 @@ const RANDOM_DECK_KEY = 'archive0-random-deck-v1';
 const RANDOM_RECENT_MAX = 80;
 
 function getRandomFilterKey() {
-  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${devMode ? 1 : 0}`;
+  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${randomFilter.tag}|${devMode ? 1 : 0}`;
 }
 
 function sanitizeRandomIdList(list, maxLen = Infinity) {
@@ -1004,80 +1008,31 @@ function openResetReadModal() {
   openModalWithZoom(false);
 }
 
-function getRandomFilteredPool() {
-  const source = devMode && randomFilter.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
-  return source.filter((e) => {
-    if (randomFilter.region !== 'all' && e.region !== randomFilter.region) return false;
-    if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
-    if (randomFilter.readStatus === 'unread' && userState.readIds.includes(e.id)) return false;
-    if (randomFilter.readStatus === 'read' && !userState.readIds.includes(e.id)) return false;
-    if (randomFilter.readStatus === 'bookmarked' && !userState.bookmarks.includes(e.id)) return false;
-    if (randomFilter.readStatus === 'hidden' && !e.hidden) return false;
-    return true;
-  });
-}
-
-function hasActiveRandomFilter() {
-  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all';
-}
-
-function renderRandomFilterModalContent() {
-  const pool = getRandomFilteredPool();
-  const source = devMode && randomFilter.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
-  const activeRegions = REGIONS.filter((r) => r.id === 'all' || source.some((e) => e.region === r.id));
-  const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id))];
-  const statuses = [
-    { id: 'all', label: '전체' },
-    { id: 'unread', label: '미열람' },
-    { id: 'read', label: '열람 완료' },
-    { id: 'bookmarked', label: '즐겨찾기' }
-  ];
-  if (devMode) {
-    statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
-  }
-  return `
-    <div class="modal-inner filter-modal" role="dialog" aria-label="무작위 열람 필터">
-      <div class="modal-top">
-        <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
-      </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">열람 상태</p>
-        <div class="modal-pill-wrap">
-          ${statuses.map((s) => `<button type="button" class="chip-btn ${randomFilter.readStatus === s.id ? 'active' : ''}" data-action="set-random-status" data-status="${s.id}">${s.label}</button>`).join('')}
-        </div>
-      </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">지역</p>
-        <div class="modal-pill-wrap">
-          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${randomFilter.region === r.id ? 'active' : ''}" data-action="set-random-region" data-region="${r.id}">${r.label}</button>`).join('')}
-        </div>
-      </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">관측 유형</p>
-        <div class="modal-pill-wrap">
-          ${caseTypes.map((c) => `<button type="button" class="chip-btn ${randomFilter.caseType === c.id ? 'active' : ''}" data-action="set-random-case-type" data-case-type="${c.id}">${c.label}</button>`).join('')}
-        </div>
-      </div>
-      <div class="modal-actions">
-        <button type="button" class="filter-reset-btn" data-action="reset-random-filter"${hasActiveRandomFilter() ? '' : ' disabled'}>초기화</button>
-        <button type="button" class="filter-apply-btn" data-action="apply-random-filter"${pool.length ? '' : ' disabled'}>${pool.length ? `열람 (${pool.length}편)` : '일치하는 항목 없음'}</button>
-      </div>
-    </div>
-  `;
-}
-
-function openRandomFilterModal() {
-  if (!modalEl) return;
-  modalEl.innerHTML = renderRandomFilterModalContent();
-  openModalWithZoom(false);
-}
-
 function matchesReadStatusFilter(entry, readStatus) {
   if (readStatus === 'hidden') return Boolean(entry.hidden);
   if (readStatus === 'unread') return !userState.readIds.includes(entry.id);
   if (readStatus === 'read') return userState.readIds.includes(entry.id);
   if (readStatus === 'bookmarked') return userState.bookmarks.includes(entry.id);
   return true;
+}
+
+function getRandomFilteredLists() {
+  const source = devMode && randomFilter.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+  const baseList = source.filter((e) => {
+    if (randomFilter.region !== 'all' && e.region !== randomFilter.region) return false;
+    if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
+    return matchesReadStatusFilter(e, randomFilter.readStatus);
+  });
+  const list = randomFilter.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(randomFilter.tag));
+  return { baseList, list };
+}
+
+function getRandomFilteredPool() {
+  return getRandomFilteredLists().list;
+}
+
+function hasActiveRandomFilter() {
+  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all' || randomFilter.tag !== 'all';
 }
 
 function getDictionaryFilteredLists() {
@@ -1103,9 +1058,12 @@ function hasAnyIndexResettable() {
   return hasActiveIndexFilter() || Boolean(app.query.trim()) || app.searchScope !== 'all';
 }
 
-function renderIndexFilterModalContent() {
-  const { baseList, list } = getDictionaryFilteredLists();
-  const source = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+// Shared filter modal renderer: single source of truth for Index & Random filter UI (each keeps its own selected values)
+function renderSharedFilterModalContent(mode) {
+  const isRandom = mode === 'random';
+  const state = isRandom ? randomFilter : app;
+  const { baseList, list } = isRandom ? getRandomFilteredLists() : getDictionaryFilteredLists();
+  const source = devMode && state.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
   const activeRegions = REGIONS.filter((r) => r.id === 'all' || source.some((e) => e.region === r.id));
   const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id))];
   const statuses = [
@@ -1118,49 +1076,68 @@ function renderIndexFilterModalContent() {
     statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
   }
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => source.some((e) => (e.tags || []).includes(t)));
-  const canReset = hasAnyIndexResettable();
+  const prefix = isRandom ? 'set-random' : 'set-index';
+  const canReset = isRandom ? hasActiveRandomFilter() : hasAnyIndexResettable();
+  const resetAction = isRandom ? 'reset-random-filter' : 'clear-filters';
+  const applyAction = isRandom ? 'apply-random-filter' : 'close';
+  const applyDisabled = isRandom && !list.length ? ' disabled' : '';
+  const applyLabel = list.length ? `${isRandom ? '열람' : '보기'} (${list.length}편)` : '일치하는 항목 없음';
 
   return `
-    <div class="modal-inner filter-modal" role="dialog" aria-label="사전 탐색 필터">
+    <div class="modal-inner filter-modal" role="dialog" aria-label="${isRandom ? '무작위 열람 필터' : '사전 탐색 필터'}">
       <div class="modal-top">
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
       <div class="modal-filter-group">
         <p class="modal-filter-label">열람 · 즐겨찾기 상태</p>
         <div class="modal-pill-wrap">
-          ${statuses.map((s) => `<button type="button" class="chip-btn ${app.readStatus === s.id ? 'active' : ''}" data-action="set-index-status" data-status="${s.id}">${s.label}</button>`).join('')}
+          ${statuses.map((s) => `<button type="button" class="chip-btn ${state.readStatus === s.id ? 'active' : ''}" data-action="${prefix}-status" data-status="${s.id}">${s.label}</button>`).join('')}
         </div>
       </div>
       <div class="modal-filter-group">
         <p class="modal-filter-label">지역</p>
         <div class="modal-pill-wrap">
-          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${app.region === r.id ? 'active' : ''}" data-action="set-index-region" data-region="${r.id}">${r.label}</button>`).join('')}
+          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${state.region === r.id ? 'active' : ''}" data-action="${prefix}-region" data-region="${r.id}">${r.label}</button>`).join('')}
         </div>
       </div>
       <div class="modal-filter-group">
         <p class="modal-filter-label">관측 유형</p>
         <div class="modal-pill-wrap">
-          ${caseTypes.map((c) => `<button type="button" class="chip-btn ${app.caseType === c.id ? 'active' : ''}" data-action="set-index-case-type" data-case-type="${c.id}">${c.label}</button>`).join('')}
+          ${caseTypes.map((c) => `<button type="button" class="chip-btn ${state.caseType === c.id ? 'active' : ''}" data-action="${prefix}-case-type" data-case-type="${c.id}">${c.label}</button>`).join('')}
         </div>
       </div>
       <div class="modal-filter-group">
         <p class="modal-filter-label">유형 · 성질 태그</p>
         <div class="modal-pill-wrap">
-          <button type="button" class="chip-btn ${app.tag === 'all' ? 'active' : ''}" data-action="set-index-tag" data-tag="all">전체</button>
+          <button type="button" class="chip-btn ${state.tag === 'all' ? 'active' : ''}" data-action="${prefix}-tag" data-tag="all">전체</button>
           ${usedTags.map((t) => {
-            const isActive = app.tag === t;
+            const isActive = state.tag === t;
             const count = baseList.filter((e) => (e.tags || []).includes(t)).length;
             const isDim = count === 0 && !isActive;
-            return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="set-index-tag" data-tag="${escapeHtml(t)}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
+            return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="${prefix}-tag" data-tag="${escapeHtml(t)}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
           }).join('')}
         </div>
       </div>
       <div class="modal-actions">
-        <button type="button" class="filter-reset-btn" data-action="clear-filters"${canReset ? '' : ' disabled'}>초기화</button>
-        <button type="button" class="filter-apply-btn" data-action="close">${list.length ? `보기 (${list.length}편)` : '일치하는 항목 없음'}</button>
+        <button type="button" class="filter-reset-btn" data-action="${resetAction}"${canReset ? '' : ' disabled'}>초기화</button>
+        <button type="button" class="filter-apply-btn" data-action="${applyAction}"${applyDisabled}>${applyLabel}</button>
       </div>
     </div>
   `;
+}
+
+function renderRandomFilterModalContent() {
+  return renderSharedFilterModalContent('random');
+}
+
+function openRandomFilterModal() {
+  if (!modalEl) return;
+  modalEl.innerHTML = renderRandomFilterModalContent();
+  openModalWithZoom(false);
+}
+
+function renderIndexFilterModalContent() {
+  return renderSharedFilterModalContent('index');
 }
 
 function openIndexFilterModal() {
@@ -1449,18 +1426,22 @@ function getOrderedReadyEntries(entryId) {
 }
 
 function renderDetailPagerHtml(entryId) {
+  const isRed = settings.pillMode === 'red';
+  const renderBlueEn = (entry) => (!isRed && entry?.nameEn
+    ? `<span class="pn-en">${escapeHtml(entry.nameEn)}</span>`
+    : '');
+
   if (app.activeTab === 'random') {
     const canPrev = randomHistoryIndex > 0;
     const rawPrev = canPrev ? ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]) : null;
     const prevEntry = isEntryAccessible(rawPrev) ? rawPrev : null;
-    const isRed = settings.pillMode === 'red';
     return `
       <div class="detail-footer">
         <nav class="detail-prev-next" aria-label="무작위 이전 및 다음 항목 이동">
           ${prevEntry
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}${renderBlueEn(prevEntry)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1477,20 +1458,19 @@ function renderDetailPagerHtml(entryId) {
   if (idx < 0 || ordered.length < 2) return '';
   const prev = idx > 0 ? ordered[idx - 1] : null;
   const next = idx < ordered.length - 1 ? ordered[idx + 1] : null;
-  const isRed = settings.pillMode === 'red';
   return `
     <div class="detail-footer">
       <nav class="detail-prev-next" aria-label="이전 및 다음 항목 이동">
         ${prev
           ? `<button type="button" class="prev-next-btn prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}">
               <span class="pn-dir">${isRed ? '← 이전 기록' : '← 이전 항목'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prev)}` : prev.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prev)}` : prev.nameKo)}${renderBlueEn(prev)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
         ${next
           ? `<button type="button" class="prev-next-btn next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}">
               <span class="pn-dir">${isRed ? '다음 기록 →' : '다음 항목 →'}</span>
-              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(next)}` : next.nameKo)}</strong>
+              <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(next)}` : next.nameKo)}${renderBlueEn(next)}</strong>
             </button>`
           : '<div class="prev-next-spacer"></div>'}
       </nav>
@@ -3030,6 +3010,7 @@ document.addEventListener('click', (event) => {
       const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
       if (randomFilter.region !== 'all' && !pool.some((e) => e.region === randomFilter.region)) randomFilter.region = 'all';
       if (randomFilter.caseType !== 'all' && !pool.some((e) => e.caseType === randomFilter.caseType)) randomFilter.caseType = 'all';
+      if (randomFilter.tag !== 'all' && !pool.some((e) => (e.tags || []).includes(randomFilter.tag))) randomFilter.tag = 'all';
     }
     queuedRandomNextId = null;
     saveRandomFilter();
@@ -3047,10 +3028,19 @@ document.addEventListener('click', (event) => {
     saveRandomFilter();
     modalEl.innerHTML = renderRandomFilterModalContent();
     syncHeaderAndNav();
+  } else if (action === 'set-random-tag') {
+    if (actionEl.disabled) return;
+    const nextTag = actionEl.dataset.tag || 'all';
+    randomFilter.tag = nextTag === 'all' || randomFilter.tag === nextTag ? 'all' : nextTag;
+    queuedRandomNextId = null;
+    saveRandomFilter();
+    modalEl.innerHTML = renderRandomFilterModalContent();
+    syncHeaderAndNav();
   } else if (action === 'reset-random-filter') {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
     randomFilter.caseType = 'all';
+    randomFilter.tag = 'all';
     queuedRandomNextId = null;
     saveRandomFilter();
     modalEl.innerHTML = renderRandomFilterModalContent();
