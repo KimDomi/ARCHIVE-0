@@ -21749,6 +21749,79 @@ export const ENTRIES = [
         { label: 'Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art', url: 'https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg' }
       ]
     }
+  },
+  {
+    "id": "nurikabe",
+    "nameKo": "누리카베",
+    "nameEn": "Nurikabe",
+    "nameOrig": "塗壁",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "괴수"
+    ],
+    "summary": "길을 가로막는 거대한 벽의 형상을 한 요괴",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "고대 일본 설화",
+      "culture": "일본",
+      "spread": "일본 전역",
+      "certainty": "probable"
+    },
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "epigraph": "길을 가로막는 거대한 벽의 형상",
+      "paragraphs": [
+        "여행자들이 길을 가다 갑자기 나타나는 거대한 벽 앞에 멈춰 서게 되는 현상을 목격함.",
+        "이 벽은 이동할 수 없는 고정된 구조물처럼 보이지만, 실제로는 움직이는 생명체임."
+      ],
+      "image": "media/red/nurikabe.webp"
+    },
+    "blue": {
+      "image": null,
+      "missingReason": "검증된 당사자 고전·역사 도판이 아직 확보되지 않아 보류 중입니다.",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "길을 가로막는 거대한 벽의 형상을 한 요괴로, 주로 산길이나 평지에서 나타남."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름은 '칠 누리(塗)'와 '벽 벽(壁)'이 합쳐진 단어로, '칠해진 벽'이라는 의미를 지님."
+          ]
+        },
+        {
+          "title": "전승과 특징",
+          "paragraphs": [
+            "벽의 높이는 대개 사람의 키보다 크며, 움직이는 생명체임에도 불구하고 스스로 이동하는 모습은 잘 보이지 않음.",
+            "벽 뒤로 넘어가는 과정에서 벽이 갑자기 사라지거나, 벽이 스스로 움직여 길을 막는 현상이 발생함."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "현대 일본 애니메이션과 만화에서 길을 가로막는 장애물이나 시각적 장벽으로 자주 등장함."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "위키백과 — 누리카베",
+          "url": "https://ko.wikipedia.org/wiki/塗壁"
+        }
+      ]
+    },
+    "hidden": true,
+    "no": 322
   }
 ];
 

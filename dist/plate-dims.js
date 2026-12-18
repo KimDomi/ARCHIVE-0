@@ -1494,7 +1494,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/gumiho.webp": [
     960,
-    717
+    720
   ],
   "media/red/haetae.webp": [
     960,
@@ -1738,7 +1738,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/mami-wata.webp": [
     960,
-    717
+    720
   ],
   "media/red/manaia.webp": [
     960,
@@ -1766,7 +1766,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/medusa.webp": [
     960,
-    717
+    720
   ],
   "media/red/mehen.webp": [
     960,
@@ -1891,6 +1891,10 @@ export const PLATE_DIMS = {
   "media/red/nure-onna.webp": [
     960,
     720
+  ],
+  "media/red/nurikabe.webp": [
+    960,
+    717
   ],
   "media/red/oni.webp": [
     960,
@@ -3046,7 +3050,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/gumiho-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/haetae-blue.webp": [
     480,
@@ -3522,7 +3526,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/mami-wata-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/manaia-blue.webp": [
     480,
@@ -3574,7 +3578,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/medusa-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/mehen-blue.webp": [
     355,
@@ -3807,6 +3811,10 @@ export const PLATE_DIMS = {
   "media/thumbs/nure-onna-red.webp": [
     480,
     360
+  ],
+  "media/thumbs/nurikabe-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/oni-blue.webp": [
     480,
