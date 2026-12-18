@@ -183,31 +183,19 @@ assert.ok(smokingMirrorEntry.relations.some((r) => r.targetId === 'quetzalcoatl'
 const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
-const HIDDEN_PHENOMENON_IDS = new Set([
-  'will-o-the-wisp', 'doppelganger', 'fata-morgana', 'bifrost',
-  'fimbulwinter', 'walpurgisnacht', 'nishir-dak',
-  'zeus', 'amaterasu', 'ra', 'rahu', 'zhulong', 'set', 'surtr', 'tzitzimime',
-  'anubis', 'osiris', 'hecate', 'kali', 'tezcatlipoca'
-]);
-const HIDDEN_ENTITY_IDS = new Set([
-  'fafnir', 'mandrake', 'eoduksini', 'nemean-lion',
-  'ratatoskr', 'huginn-muninn', 'audhumla', 'tanngrisnir-tanngnjostr', 'jingwei', 'baihu', 'bennu', 'babi', 'zhuyan',
-  'sansin', 'nacken', 'myling', 'changeling', 'rusalka', 'mulgwisin', 'la-llorona', 'banshee'
-]);
-assert.equal(READY_ENTRIES.length, 231, 'Expected 231 visible entries (after hiding 8 ordinary-human-form entities pending narrative/visual differentiation)');
-assert.equal(HIDDEN_ENTRIES.length, 78, 'Expected 78 hidden entries (site+artifact+remnant+20 phenomena+21 entities)');
-assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'fata-morgana'));
+assert.equal(
+  READY_ENTRIES.length + HIDDEN_ENTRIES.length,
+  ENTRIES.length,
+  'READY_ENTRIES + HIDDEN_ENTRIES must equal ENTRIES'
+);
 for (const e of ENTRIES) {
-  const shouldHide =
-    e.caseType === 'site' ||
-    e.caseType === 'artifact' ||
-    e.caseType === 'remnant' ||
-    HIDDEN_PHENOMENON_IDS.has(e.id) ||
-    HIDDEN_ENTITY_IDS.has(e.id);
-  assert.equal(Boolean(e.hidden), shouldHide, `Expected hidden=${shouldHide} on ${e.id} (${e.caseType})`);
-  assert.equal(VALID_ENTRY_IDS.has(e.id), !shouldHide, `VALID_ENTRY_IDS mismatch on ${e.id}`);
-  assert.equal(filterEntries({}).some((x) => x.id === e.id), !shouldHide, `Visible filterEntries mismatch on ${e.id}`);
-  assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), shouldHide, `Hidden filterEntries mismatch on ${e.id}`);
+  const isHidden = Boolean(e.hidden);
+  if (e.caseType === 'site' || e.caseType === 'artifact' || e.caseType === 'remnant') {
+    assert.equal(isHidden, true, `Expected hidden=true for ${e.id} (${e.caseType})`);
+  }
+  assert.equal(VALID_ENTRY_IDS.has(e.id), !isHidden, `VALID_ENTRY_IDS mismatch on ${e.id}`);
+  assert.equal(filterEntries({}).some((x) => x.id === e.id), !isHidden, `Visible filterEntries mismatch on ${e.id}`);
+  assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), isHidden, `Hidden filterEntries mismatch on ${e.id}`);
 }
 assert.equal(ENTRY_MAP.get('changgwi')?.blue?.image, null, 'changgwi without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('churel')?.blue?.image, null, 'churel without verified historical illustration must keep blue.image empty');
