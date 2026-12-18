@@ -16252,71 +16252,87 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'cheonma',
-    no: 240,
-    nameKo: '천마',
-    nameEn: 'CHEONMA',
-    nameOrig: '天馬 / Cheonma',
-    aliases: ['신라 천마', '하늘말', 'Heavenly Horse'],
-    region: 'east-asia',
-    regionLabel: 'KOREA',
-    caseType: 'entity',
-    tags: ['한국', '괴수'],
-    summary: '구름을 밟고 하늘을 달리며 망자의 영혼을 천상으로 실어 나른다는 신라 고분 벽화 속 백마 신수.',
-    culture: ['한국 민속', '고대 신라 신앙'],
-    origin: {
-      firstRecorded: '5~6세기 경주 천마총 출토 자작나무 껍질 장니 〈천마도〉(국보 제207호)',
-      culture: '고대 신라 천손·백마 승천 신앙',
-      spread: '한반도 신라권 고분 미술 및 한국 민속',
-      certainty: 'confirmed'
+    "id": "cheonma",
+    "no": 240,
+    "nameKo": "천마",
+    "nameEn": "CHEONMA",
+    "nameOrig": "天馬 / Cheonma",
+    "aliases": [
+      "신라 천마",
+      "하늘말",
+      "Heavenly Horse"
+    ],
+    "region": "east-asia",
+    "regionLabel": "KOREA",
+    "caseType": "entity",
+    "tags": [
+      "한국",
+      "괴수"
+    ],
+    "summary": "구름을 밟고 하늘을 달리며 망자의 영혼을 천상으로 실어 나른다는 신라 고분 벽화 속 백마 신수.",
+    "culture": [
+      "한국 민속",
+      "고대 신라 신앙"
+    ],
+    "origin": {
+      "firstRecorded": "5~6세기 경주 천마총 출토 자작나무 껍질 장니 〈천마도〉(국보 제207호)",
+      "culture": "고대 신라 천손·백마 승천 신앙",
+      "spread": "한반도 신라권 고분 미술 및 한국 민속",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/cheonma.webp',
-      epigraph: '발굽 소리 없이 흰 갈기가 스쳐 가면 한 사람이 떠났다.',
-      paragraphs: [
-        '도굴 방지 공사가 진행 중이던 고분군 능선 아래서 일몰 직후 야간 경비원이 비상등을 켜고 달려갔다. 봉분 능선 몇 미터 위 허공을 발굽 소리 없이 순백의 말이 묵묵히 맴돌고 있었고, 숨을 고른 말의 입김이 짙은 안개처럼 구름 쪽으로 뻗어 오르다 모습째 흩어졌다.',
-        '같은 시각 고분 발굴 작업실에서는 유물 목록을 정리하던 수석 고고학자가 심장 박동이나 호흡 이상 흔적 없이 책상에 엎드린 채 숨져 있었으며, 방충망도 닫힌 창틀 위에 마른 말갈기 털 몇 올만 내려앉아 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/cheonma.webp",
+      "epigraph": "발굽 소리 없이 흰 갈기가 스쳐 가면 한 사람이 떠났다.",
+      "paragraphs": [
+        "도굴 방지 공사가 진행 중이던 고분군 능선 아래서 일몰 직후 야간 경비원이 비상등을 켜고 달려갔다. 봉분 능선 몇 미터 위 허공을 발굽 소리 없이 순백의 말이 묵묵히 맴돌고 있었고, 숨을 고른 말의 입김이 짙은 안개처럼 구름 쪽으로 뻗어 오르다 모습째 흩어졌다.",
+        "같은 시각 고분 발굴 작업실에서는 유물 목록을 정리하던 수석 고고학자가 심장 박동이나 호흡 이상 흔적 없이 책상에 엎드린 채 숨져 있었으며, 방충망도 닫힌 창틀 위에 마른 말갈기 털 몇 올만 내려앉아 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Korea-Silla-Cheonmado-02.jpg (Public domain)
-      image: 'media/blue/cheonma.webp',
-      caption: '5~6세기 신라 천마총 출토 자작나무 껍질 장니 〈천마도(天馬圖)〉(국보 제207호, 국립경주박물관 소장, Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/cheonma.webp",
+      "caption": "5~6세기 신라 천마총 출토 자작나무 껍질 장니 〈천마도(天馬圖)〉(국보 제207호, 국립경주박물관 소장, Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '천마(天馬)는 고대 신라 천마총에서 출토된 장니(말다래) 그림 〈천마도〉에 묘사된 상상의 흰 말이다.',
-            '구름을 밟고 허공을 박차며 입에서 신령한 기운(또는 구름 문양)을 뿜는 백마 형상으로 그려져, 망자의 영혼을 천상으로 실어 나르고 왕권의 신성함을 드러내는 영수로 여겨졌다.'
+          "title": "개요",
+          "paragraphs": [
+            "천마(天馬)는 고대 신라 천마총에서 출토된 장니(말다래) 그림 〈천마도〉에 묘사된 상상의 흰 말이다.",
+            "구름을 밟고 허공을 박차며 입에서 신령한 기운(또는 구름 문양)을 뿜는 백마 형상으로 그려져, 망자의 영혼을 천상으로 실어 나르고 왕권의 신성함을 드러내는 영수로 여겨졌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '《삼국사기》·《삼국유사》 박혁거세 신화에서 알 곁에 꿇어앉아 울다가 하늘로 올라간 흰 말(백마) 전승과 맞닿아 있다. 일부 학자는 뿔 흔적을 근거로 기린(麒麟) 도상으로 해석하기도 한다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "《삼국사기》·《삼국유사》 박혁거세 신화에서 알 곁에 꿇어앉아 울다가 하늘로 올라간 흰 말(백마) 전승과 맞닿아 있다. 일부 학자는 뿔 흔적을 근거로 기린(麒麟) 도상으로 해석하기도 한다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '신라 왕족의 무덤에 천마를 그려 넣은 것은 죽은 왕의 영혼을 하늘로 안전하게 인도하는 승천의 매개체이자, 왕권의 신성함을 드러내는 상징으로 믿었기 때문이다.'
+          "title": "전승",
+          "paragraphs": [
+            "신라 왕족의 무덤에 천마를 그려 넣은 것은 죽은 왕의 영혼을 하늘로 안전하게 인도하는 승천의 매개체이자, 왕권의 신성함을 드러내는 상징으로 믿었기 때문이다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '한국 고대사를 대표하는 상징 도상으로 문화유산·문학·게임 곳곳에서 동아시아 천마의 원형으로 차용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "한국 고대사를 대표하는 상징 도상으로 문화유산·문학·게임 곳곳에서 동아시아 천마의 원형으로 차용된다."
           ]
         }
       ],
-      refs: [
-        { label: '한국민족문화대백과사전 — 천마도(天馬圖)', url: 'https://encykorea.aks.ac.kr/Article/E0055863' },
-        { label: 'Wikipedia — Cheonmado', url: 'https://en.wikipedia.org/wiki/Cheonmado' }
+      "refs": [
+        {
+          "label": "한국민족문화대백과사전 — 천마도(天馬圖)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055863"
+        },
+        {
+          "label": "Wikipedia — Cheonmado",
+          "url": "https://en.wikipedia.org/wiki/Cheonmado"
+        }
       ]
-    }
+    },
+    "hidden": true
   },
   {
     id: 'nurarihyon',
@@ -21617,138 +21633,169 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'manaia',
-    no: 320,
-    nameKo: '마나이아',
-    nameEn: 'MANAIA',
-    nameOrig: 'Manaia',
-    aliases: ['마오리 수호령', '새머리 마나이아'],
-    region: 'americas-other',
-    regionLabel: 'OCEANIA',
-    caseType: 'entity',
-    tags: ['신격', '키메라', '유령'],
-    summary: '새의 머리와 인간의 몸, 물고기의 꼬리를 지니고 세 손가락을 펼친 채 하늘과 땅, 바다와 영계 사이를 오가는 마오리 신화의 수호령.',
-    culture: ['마오리 신화', '폴리네시아 전승'],
-    origin: {
-      firstRecorded: '뉴질랜드 마오리 전통 목조 조각(파레·포우포우 문설주) 및 구전 전승',
-      culture: '뉴질랜드 마오리족 영계 전령·벽사 조각(화카이로) 신앙',
-      spread: '뉴질랜드(아오테아로아) 전역',
-      certainty: 'confirmed'
+    "id": "manaia",
+    "no": 320,
+    "nameKo": "마나이아",
+    "nameEn": "MANAIA",
+    "nameOrig": "Manaia",
+    "aliases": [
+      "마오리 수호령",
+      "새머리 마나이아"
+    ],
+    "region": "americas-other",
+    "regionLabel": "OCEANIA",
+    "caseType": "entity",
+    "tags": [
+      "신격",
+      "키메라",
+      "유령"
+    ],
+    "summary": "새의 머리와 인간의 몸, 물고기의 꼬리를 지니고 세 손가락을 펼친 채 하늘과 땅, 바다와 영계 사이를 오가는 마오리 신화의 수호령.",
+    "culture": [
+      "마오리 신화",
+      "폴리네시아 전승"
+    ],
+    "origin": {
+      "firstRecorded": "뉴질랜드 마오리 전통 목조 조각(파레·포우포우 문설주) 및 구전 전승",
+      "culture": "뉴질랜드 마오리족 영계 전령·벽사 조각(화카이로) 신앙",
+      "spread": "뉴질랜드(아오테아로아) 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/manaia.webp',
-      epigraph: '바다를 향한 새 부리 앞에서는 성난 물결도 갈라졌다.',
-      paragraphs: [
-        '해일 경보가 울린 밤, 정전된 해안 전통 회관의 문설주 양옆에서 자개 눈이 달빛을 받아 푸르게 번뜩이더니 곧 문틀에서 떨어져 나와 빗속 마당으로 미끄러져 나왔다. 회관 입구 비상 카메라에는 새의 부리를 한 얇은 그림자 한 쌍이 푸른 자개빛을 반사하며 바닷물 쪽을 가로질러 선 장면이 잡혔고, 문턱을 지키던 관리인은 어둠 속 그림자 끝에서 세 손가락이 펼쳐지는 윤곽을 보았다고 진술했다.',
-        '파도는 마을 방파제를 넘었지만, 회관 문턱 앞에서만 양옆으로 갈라져 단 한 방울도 안으로 들지 않았다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/manaia.webp",
+      "epigraph": "바다를 향한 새 부리 앞에서는 성난 물결도 갈라졌다.",
+      "paragraphs": [
+        "해일 경보가 울린 밤, 정전된 해안 전통 회관의 문설주 양옆에서 자개 눈이 달빛을 받아 푸르게 번뜩이더니 곧 문틀에서 떨어져 나와 빗속 마당으로 미끄러져 나왔다. 회관 입구 비상 카메라에는 새의 부리를 한 얇은 그림자 한 쌍이 푸른 자개빛을 반사하며 바닷물 쪽을 가로질러 선 장면이 잡혔고, 문턱을 지키던 관리인은 어둠 속 그림자 끝에서 세 손가락이 펼쳐지는 윤곽을 보았다고 진술했다.",
+        "파도는 마을 방파제를 넘었지만, 회관 문턱 앞에서만 양옆으로 갈라져 단 한 방울도 안으로 들지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg (CC BY-SA 4.0)
-      image: 'media/blue/manaia.webp',
-      caption: '뉴질랜드 호키티카 마오리 전통 목조 조각(파레/포우포우) — 중앙 인물의 양옆을 감싸 지키는 측면 새머리 수호령 마나이아(Manaia) (CC BY-SA 4.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/manaia.webp",
+      "caption": "뉴질랜드 호키티카 마오리 전통 목조 조각(파레/포우포우) — 중앙 인물의 양옆을 감싸 지키는 측면 새머리 수호령 마나이아(Manaia) (CC BY-SA 4.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '마나이아(Manaia)는 뉴질랜드 마오리 신화와 전통 목조 조각(화카이로)에서 하늘과 땅, 바다와 영계 사이를 오가는 수호령이다.',
-            '새의 머리와 부리, 인간의 몸통, 물고기의 꼬리를 지닌 측면 형상으로 조각되며, 탄생·삶·죽음의 순환 또는 세 영역의 균형을 뜻하는 세 손가락을 펼친 모습을 띤다.'
+          "title": "개요",
+          "paragraphs": [
+            "마나이아(Manaia)는 뉴질랜드 마오리 신화와 전통 목조 조각(화카이로)에서 하늘과 땅, 바다와 영계 사이를 오가는 수호령이다.",
+            "새의 머리와 부리, 인간의 몸통, 물고기의 꼬리를 지닌 측면 형상으로 조각되며, 탄생·삶·죽음의 순환 또는 세 영역의 균형을 뜻하는 세 손가락을 펼친 모습을 띤다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '새(하늘), 인간(땅), 물고기(바다)의 세 영역이 하나로 결합된 도상으로, 마오리 집회소(화레누이)의 문설주와 기둥, 녹옥(포우나무) 펜던트에 널리 새겨져 왔다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "새(하늘), 인간(땅), 물고기(바다)의 세 영역이 하나로 결합된 도상으로, 마오리 집회소(화레누이)의 문설주와 기둥, 녹옥(포우나무) 펜던트에 널리 새겨져 왔다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '이승의 인간 세계와 저승의 영계 사이를 오가는 메신저이자 악령으로부터 사람과 가문을 지키는 강력한 수호령(카이티아키)으로 여겨진다. 손가락이 셋으로 그려지는데, 이는 탄생·삶·죽음의 순환(또는 하늘·땅·바다의 균형)을 상징한다.'
+          "title": "전승",
+          "paragraphs": [
+            "이승의 인간 세계와 저승의 영계 사이를 오가는 메신저이자 악령으로부터 사람과 가문을 지키는 강력한 수호령(카이티아키)으로 여겨진다. 손가락이 셋으로 그려지는데, 이는 탄생·삶·죽음의 순환(또는 하늘·땅·바다의 균형)을 상징한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '뉴질랜드 마오리 전통 예술과 보석 공예(포우나무 목걸이)의 대표적 상징 문양으로 오늘날에도 널리 계승되고 있다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "뉴질랜드 마오리 전통 예술과 보석 공예(포우나무 목걸이)의 대표적 상징 문양으로 오늘날에도 널리 계승되고 있다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Manaia (mythology)', url: 'https://en.wikipedia.org/wiki/Manaia_(mythology)' },
-        { label: 'Wikimedia Commons — Wooden Maori carving of Manaia (Hokitika)', url: 'https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Manaia (mythology)",
+          "url": "https://en.wikipedia.org/wiki/Manaia_(mythology)"
+        },
+        {
+          "label": "Wikimedia Commons — Wooden Maori carving of Manaia (Hokitika)",
+          "url": "https://commons.wikimedia.org/wiki/File:Wooden_Maori_carving_of_Poupou_in_Hokitika.jpg"
+        }
       ]
-    }
+    },
+    "hidden": true
   },
   {
-    id: 'rainbow-serpent',
-    no: 321,
-    nameKo: '무지개 뱀',
-    nameEn: 'RAINBOW SERPENT',
-    nameOrig: 'Rainbow Serpent / Yingarna / Wagyl',
-    aliases: ['레인보우 서펀트', '와길'],
-    region: 'americas-other',
-    regionLabel: 'OCEANIA',
-    caseType: 'entity',
-    tags: ['드래곤', '신격', '수생'],
-    summary: '태초의 꿈의 시대(드림타임)에 메마른 대지를 미끄러져 지나며 강과 계곡, 웅덩이를 빚어내고 비와 무지개를 관장하는 호주 원주민 신화의 창조 대사.',
-    culture: ['호주 원주민 신화(드림타임)'],
-    origin: {
-      firstRecorded: '호주 아넘랜드·킴벌리 고대 원주민 황토 암각화(수천 년 전~) 및 대륙 전역 구전 신화',
-      culture: '호주 원주민(애버리지니) 꿈의 시대(Dreamtime) 창조·수원 신앙',
-      spread: '오스트레일리아 대륙 전역',
-      certainty: 'confirmed'
+    "id": "rainbow-serpent",
+    "no": 321,
+    "nameKo": "무지개 뱀",
+    "nameEn": "RAINBOW SERPENT",
+    "nameOrig": "Rainbow Serpent / Yingarna / Wagyl",
+    "aliases": [
+      "레인보우 서펀트",
+      "와길"
+    ],
+    "region": "americas-other",
+    "regionLabel": "OCEANIA",
+    "caseType": "entity",
+    "tags": [
+      "드래곤",
+      "신격",
+      "수생"
+    ],
+    "summary": "태초의 꿈의 시대(드림타임)에 메마른 대지를 미끄러져 지나며 강과 계곡, 웅덩이를 빚어내고 비와 무지개를 관장하는 호주 원주민 신화의 창조 대사.",
+    "culture": [
+      "호주 원주민 신화(드림타임)"
+    ],
+    "origin": {
+      "firstRecorded": "호주 아넘랜드·킴벌리 고대 원주민 황토 암각화(수천 년 전~) 및 대륙 전역 구전 신화",
+      "culture": "호주 원주민(애버리지니) 꿈의 시대(Dreamtime) 창조·수원 신앙",
+      "spread": "오스트레일리아 대륙 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/rainbow-serpent.webp',
-      epigraph: '땅속에서 잠든 오색 뱀이 깨어나면 마른 샘이 넘친다.',
-      paragraphs: [
-        '2년간 비 한 방울 없던 사막 협곡의 성스러운 바위 웅덩이에 시추 장비를 박은 날 저녁, 비구름도 없는 하늘에서 붉고 노란 무지개 아치가 수면으로 곧장 내려꽂혔다.',
-        '땅속이 찢어지는 굉음과 함께 웅덩이 바닥에서 지하수가 폭포처럼 솟구쳐 장비를 통째로 삼켰고, 물에 젖은 협곡 암벽에는 황토빛 거대 뱀의 윤곽이 길게 드러나 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/rainbow-serpent.webp",
+      "epigraph": "땅속에서 잠든 오색 뱀이 깨어나면 마른 샘이 넘친다.",
+      "paragraphs": [
+        "2년간 비 한 방울 없던 사막 협곡의 성스러운 바위 웅덩이에 시추 장비를 박은 날 저녁, 비구름도 없는 하늘에서 붉고 노란 무지개 아치가 수면으로 곧장 내려꽂혔다.",
+        "땅속이 찢어지는 굉음과 함께 웅덩이 바닥에서 지하수가 폭포처럼 솟구쳐 장비를 통째로 삼켰고, 물에 젖은 협곡 암벽에는 황토빛 거대 뱀의 윤곽이 길게 드러나 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg (CC BY 2.5)
-      image: 'media/blue/rainbow-serpent.webp',
-      caption: '호주 원주민(애버리지니) 고대 황토 암각화 〈무지개 뱀(Rainbow Serpent)〉 — 붉은 황토와 노란 안료로 그려진 창조의 대사 (CC BY 2.5)',
-      sections: [
+    "blue": {
+      "image": "media/blue/rainbow-serpent.webp",
+      "caption": "호주 원주민(애버리지니) 고대 황토 암각화 〈무지개 뱀(Rainbow Serpent)〉 — 붉은 황토와 노란 안료로 그려진 창조의 대사 (CC BY 2.5)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '무지개 뱀(Rainbow Serpent)은 오스트레일리아 대륙 전역의 원주민(애버리지니) 신화에 공통으로 등장하는 태초의 창조신이자 물과 비, 법의 수호자이다.',
-            '무지개처럼 찬란한 빛깔을 띤 거대한 뱀 형상으로 태초의 꿈의 시대(드림타임)에 메마른 대지를 기어 다니며 강과 계곡·웅덩이를 빚어냈고, 율법을 어긴 자에게는 홍수와 폭풍으로 벌을 내린다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "무지개 뱀(Rainbow Serpent)은 오스트레일리아 대륙 전역의 원주민(애버리지니) 신화에 공통으로 등장하는 태초의 창조신이자 물과 비, 법의 수호자이다.",
+            "무지개처럼 찬란한 빛깔을 띤 거대한 뱀 형상으로 태초의 꿈의 시대(드림타임)에 메마른 대지를 기어 다니며 강과 계곡·웅덩이를 빚어냈고, 율법을 어긴 자에게는 홍수와 폭풍으로 벌을 내린다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '아넘랜드의 ‘잉가르나(Yingarna)’·‘응갈료드(Ngalyod)’, 서호주의 ‘와길(Wagyl)’, 중앙 사막의 ‘와남비(Wanambi)’ 등 지역마다 다양한 이름으로 불리며, 수천 년 이상 된 원주민 암각화에서 세계에서 가장 오래 지속된 종교 도상 중 하나로 확인된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "아넘랜드의 ‘잉가르나(Yingarna)’·‘응갈료드(Ngalyod)’, 서호주의 ‘와길(Wagyl)’, 중앙 사막의 ‘와남비(Wanambi)’ 등 지역마다 다양한 이름으로 불리며, 수천 년 이상 된 원주민 암각화에서 세계에서 가장 오래 지속된 종교 도상 중 하나로 확인된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '태초의 ‘꿈의 시대(Dreamtime)’에 땅속에서 깨어난 거대한 뱀이 평평한 대지를 기어 다니며 강과 협곡, 산맥과 물웅덩이를 빚어냈다. 맑은 물과 풍요로운 비를 내려 주지만, 성스러운 물가나 율법을 어긴 자에게는 홍수와 폭풍으로 엄격한 벌을 내린다.'
+          "title": "전승",
+          "paragraphs": [
+            "태초의 ‘꿈의 시대(Dreamtime)’에 땅속에서 깨어난 거대한 뱀이 평평한 대지를 기어 다니며 강과 협곡, 산맥과 물웅덩이를 빚어냈다. 맑은 물과 풍요로운 비를 내려 주지만, 성스러운 물가나 율법을 어긴 자에게는 홍수와 폭풍으로 엄격한 벌을 내린다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '호주 원주민 예술과 생태·대지 창조 신화의 핵심 상징으로 세계 신화학·문학·게임 전반에 널리 소개된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "호주 원주민 예술과 생태·대지 창조 신화의 핵심 상징으로 세계 신화학·문학·게임 전반에 널리 소개된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Rainbow Serpent', url: 'https://en.wikipedia.org/wiki/Rainbow_Serpent' },
-        { label: 'Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art', url: 'https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Rainbow Serpent",
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Serpent"
+        },
+        {
+          "label": "Wikimedia Commons — Rainbow Serpent Aboriginal Rock Art",
+          "url": "https://commons.wikimedia.org/wiki/File:RainbowSerpent.jpg"
+        }
       ]
-    }
+    },
+    "hidden": true
   },
   {
     "id": "nurikabe",
