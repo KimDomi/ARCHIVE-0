@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=de204256e69c';
+} from './entries.js?v=2cfff82c2d26';
 import { PLATE_DIMS } from './plate-dims.js?v=3cfc8761c567';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
@@ -321,7 +321,7 @@ const app = {
   region: 'all',
   caseType: 'all',
   readStatus: 'all',          // 'all' | 'bookmarked' | 'unread' | 'read'
-  tag: 'all',
+  tags: [],
   query: '',
   searchScope: 'all',         // 'all' | 'title' | 'body'
   sort: 'en',                 // 'en' | 'ko' | 'seq'
@@ -357,13 +357,34 @@ const VALID_RANDOM_STATUSES = new Set(['all', 'unread', 'read', 'bookmarked', 'h
 
 const VALID_FILTER_TAGS = new Set([...TYPE_TAGS, ...TRAIT_TAGS]);
 
+function normalizeFilterTags(rawTags, rawTag) {
+  const src = Array.isArray(rawTags)
+    ? rawTags
+    : (typeof rawTag === 'string' && rawTag !== 'all' ? [rawTag] : []);
+  const out = [];
+  const seen = new Set();
+  for (const item of src) {
+    if (typeof item !== 'string' || !VALID_FILTER_TAGS.has(item) || seen.has(item)) continue;
+    seen.add(item);
+    out.push(item);
+  }
+  return out;
+}
+
+function toggleFilterTag(currentTags, nextTag) {
+  if (!nextTag || nextTag === 'all') return [];
+  const list = Array.isArray(currentTags) ? currentTags : [];
+  if (list.includes(nextTag)) return list.filter((t) => t !== nextTag);
+  return [...list, nextTag];
+}
+
 function normalizeRandomFilter(raw) {
   const status = VALID_RANDOM_STATUSES.has(raw?.readStatus) ? raw.readStatus : 'all';
   const readStatus = status === 'hidden' && !devMode ? 'all' : status;
   const region = raw?.region && REGIONS.some((r) => r.id === raw.region) ? raw.region : 'all';
   const caseType = raw?.caseType && CASE_TYPES.some((c) => c.id === raw.caseType) ? raw.caseType : 'all';
-  const tag = raw?.tag && VALID_FILTER_TAGS.has(raw.tag) ? raw.tag : 'all';
-  return { readStatus, region, caseType, tag };
+  const tags = normalizeFilterTags(raw?.tags, raw?.tag);
+  return { readStatus, region, caseType, tags };
 }
 
 function loadRandomFilter() {
@@ -371,7 +392,7 @@ function loadRandomFilter() {
     const raw = localStorage.getItem(RANDOM_FILTER_KEY);
     return normalizeRandomFilter(raw ? JSON.parse(raw) : null);
   } catch {
-    return { readStatus: 'all', region: 'all', caseType: 'all', tag: 'all' };
+    return { readStatus: 'all', region: 'all', caseType: 'all', tags: [] };
   }
 }
 
@@ -381,7 +402,7 @@ function saveRandomFilter() {
       readStatus: randomFilter.readStatus,
       region: randomFilter.region,
       caseType: randomFilter.caseType,
-      tag: randomFilter.tag
+      tags: randomFilter.tags
     }));
   } catch {}
 }
@@ -395,7 +416,8 @@ const RANDOM_DECK_KEY = 'archive0-random-deck-v1';
 const RANDOM_RECENT_MAX = 80;
 
 function getRandomFilterKey() {
-  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${randomFilter.tag}|${devMode ? 1 : 0}`;
+  const tagKey = [...(randomFilter.tags || [])].sort().join(',');
+  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${tagKey}|${devMode ? 1 : 0}`;
 }
 
 function sanitizeRandomIdList(list, maxLen = Infinity) {
@@ -1023,7 +1045,10 @@ function getRandomFilteredLists() {
     if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
     return matchesReadStatusFilter(e, randomFilter.readStatus);
   });
-  const list = randomFilter.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(randomFilter.tag));
+  const selectedTags = randomFilter.tags || [];
+  const list = selectedTags.length
+    ? baseList.filter((e) => selectedTags.every((t) => (e.tags || []).includes(t)))
+    : baseList;
   return { baseList, list };
 }
 
@@ -1032,7 +1057,7 @@ function getRandomFilteredPool() {
 }
 
 function hasActiveRandomFilter() {
-  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all' || randomFilter.tag !== 'all';
+  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all' || (randomFilter.tags || []).length > 0;
 }
 
 function getDictionaryFilteredLists() {
@@ -1046,12 +1071,15 @@ function getDictionaryFilteredLists() {
     sort: app.sort,
     hiddenMode
   }).filter((e) => matchesReadStatusFilter(e, app.readStatus));
-  const list = app.tag === 'all' ? baseList : baseList.filter((e) => (e.tags || []).includes(app.tag));
+  const selectedTags = app.tags || [];
+  const list = selectedTags.length
+    ? baseList.filter((e) => selectedTags.every((t) => (e.tags || []).includes(t)))
+    : baseList;
   return { baseList, list };
 }
 
 function hasActiveIndexFilter() {
-  return app.region !== 'all' || app.caseType !== 'all' || app.readStatus !== 'all' || app.tag !== 'all';
+  return app.region !== 'all' || app.caseType !== 'all' || app.readStatus !== 'all' || (app.tags || []).length > 0;
 }
 
 function hasAnyIndexResettable() {
@@ -1062,7 +1090,7 @@ function hasAnyIndexResettable() {
 function renderSharedFilterModalContent(mode) {
   const isRandom = mode === 'random';
   const state = isRandom ? randomFilter : app;
-  const { baseList, list } = isRandom ? getRandomFilteredLists() : getDictionaryFilteredLists();
+  const { list } = isRandom ? getRandomFilteredLists() : getDictionaryFilteredLists();
   const source = devMode && state.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
   const activeRegions = REGIONS.filter((r) => r.id === 'all' || source.some((e) => e.region === r.id));
   const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id))];
@@ -1076,6 +1104,7 @@ function renderSharedFilterModalContent(mode) {
     statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
   }
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => source.some((e) => (e.tags || []).includes(t)));
+  const selectedTags = state.tags || [];
   const prefix = isRandom ? 'set-random' : 'set-index';
   const canReset = isRandom ? hasActiveRandomFilter() : hasAnyIndexResettable();
   const resetAction = isRandom ? 'reset-random-filter' : 'clear-filters';
@@ -1107,14 +1136,14 @@ function renderSharedFilterModalContent(mode) {
         </div>
       </div>
       <div class="modal-filter-group">
-        <p class="modal-filter-label">유형 · 성질 태그</p>
+        <p class="modal-filter-label">유형 · 성질 태그 (중복 선택)</p>
         <div class="modal-pill-wrap">
-          <button type="button" class="chip-btn ${state.tag === 'all' ? 'active' : ''}" data-action="${prefix}-tag" data-tag="all">전체</button>
+          <button type="button" class="chip-btn ${selectedTags.length === 0 ? 'active' : ''}" data-action="${prefix}-tag" data-tag="all" aria-pressed="${selectedTags.length === 0 ? 'true' : 'false'}">전체</button>
           ${usedTags.map((t) => {
-            const isActive = state.tag === t;
-            const count = baseList.filter((e) => (e.tags || []).includes(t)).length;
+            const isActive = selectedTags.includes(t);
+            const count = list.filter((e) => (e.tags || []).includes(t)).length;
             const isDim = count === 0 && !isActive;
-            return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="${prefix}-tag" data-tag="${escapeHtml(t)}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
+            return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="${prefix}-tag" data-tag="${escapeHtml(t)}" aria-pressed="${isActive ? 'true' : 'false'}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
           }).join('')}
         </div>
       </div>
@@ -1878,8 +1907,8 @@ function renderIndexFilterBarInnerHtml() {
     const cLabel = CASE_TYPES.find((c) => c.id === app.caseType)?.label || app.caseType;
     chips.push(`<button type="button" class="chip-btn active" data-action="set-index-case-type" data-case-type="all">${escapeHtml(cLabel)} ✕</button>`);
   }
-  if (app.tag !== 'all') {
-    chips.push(`<button type="button" class="chip-btn active" data-action="set-index-tag" data-tag="all">${escapeHtml(app.tag)} ✕</button>`);
+  for (const t of app.tags || []) {
+    chips.push(`<button type="button" class="chip-btn active" data-action="set-index-tag" data-tag="${escapeHtml(t)}">${escapeHtml(t)} ✕</button>`);
   }
   return `
     <div class="filter-chips pill-row" style="padding:0;" role="group" aria-label="탐색 빠른 필터">
@@ -2838,7 +2867,7 @@ document.addEventListener('click', (event) => {
     app.region = 'all';
     app.caseType = 'all';
     app.readStatus = fromHidden ? 'hidden' : 'all';
-    app.tag = tag;
+    app.tags = tag && tag !== 'all' ? [tag] : [];
     app.galleryPage = 1;
     clearTimeout(searchDebounceTimer);
     searchDebounceTimer = 0;
@@ -2896,7 +2925,7 @@ document.addEventListener('click', (event) => {
     app.region = 'all';
     app.caseType = 'all';
     app.readStatus = 'all';
-    app.tag = 'all';
+    app.tags = [];
     app.galleryPage = 1;
     savedPillScrolls.indexFilter = 0;
     tabOpenedEntryIds.index = null;
@@ -2927,7 +2956,7 @@ document.addEventListener('click', (event) => {
       const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
       if (app.region !== 'all' && !pool.some((e) => e.region === app.region)) app.region = 'all';
       if (app.caseType !== 'all' && !pool.some((e) => e.caseType === app.caseType)) app.caseType = 'all';
-      if (app.tag !== 'all' && !pool.some((e) => (e.tags || []).includes(app.tag))) app.tag = 'all';
+      app.tags = (app.tags || []).filter((t) => pool.some((e) => (e.tags || []).includes(t)));
     }
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     updateDictionaryResults();
@@ -2942,8 +2971,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'set-index-tag' || action === 'toggle-tag') {
     if (actionEl.disabled) return;
     const nextTag = actionEl.dataset.tag || 'all';
-    if (action === 'toggle-tag') app.tag = app.tag === nextTag ? 'all' : nextTag;
-    else app.tag = nextTag === 'all' || app.tag === nextTag ? 'all' : nextTag;
+    app.tags = toggleFilterTag(app.tags, nextTag);
     if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
     updateDictionaryResults();
   } else if (action === 'toggle-display-menu') {
@@ -3010,7 +3038,7 @@ document.addEventListener('click', (event) => {
       const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
       if (randomFilter.region !== 'all' && !pool.some((e) => e.region === randomFilter.region)) randomFilter.region = 'all';
       if (randomFilter.caseType !== 'all' && !pool.some((e) => e.caseType === randomFilter.caseType)) randomFilter.caseType = 'all';
-      if (randomFilter.tag !== 'all' && !pool.some((e) => (e.tags || []).includes(randomFilter.tag))) randomFilter.tag = 'all';
+      randomFilter.tags = (randomFilter.tags || []).filter((t) => pool.some((e) => (e.tags || []).includes(t)));
     }
     queuedRandomNextId = null;
     saveRandomFilter();
@@ -3031,7 +3059,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'set-random-tag') {
     if (actionEl.disabled) return;
     const nextTag = actionEl.dataset.tag || 'all';
-    randomFilter.tag = nextTag === 'all' || randomFilter.tag === nextTag ? 'all' : nextTag;
+    randomFilter.tags = toggleFilterTag(randomFilter.tags, nextTag);
     queuedRandomNextId = null;
     saveRandomFilter();
     modalEl.innerHTML = renderRandomFilterModalContent();
@@ -3040,7 +3068,7 @@ document.addEventListener('click', (event) => {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
     randomFilter.caseType = 'all';
-    randomFilter.tag = 'all';
+    randomFilter.tags = [];
     queuedRandomNextId = null;
     saveRandomFilter();
     modalEl.innerHTML = renderRandomFilterModalContent();

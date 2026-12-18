@@ -136,6 +136,9 @@ assert.equal(filterEntries({ query: '사헌부', scope: 'title' }).some((e) => e
 assert.ok(filterEntries({ query: '사헌부', scope: 'body' }).some((e) => e.id === 'haetae'), 'Body scope should match tradition/folklore prose');
 assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'yamata-no-orochi'));
 assert.ok(filterEntries({ tag: '드래곤', hiddenMode: 'only' }).some((e) => e.id === 'fafnir'));
+assert.ok(filterEntries({ tags: ['괴수', '수생'] }).every((e) => e.tags.includes('괴수') && e.tags.includes('수생')));
+assert.ok(filterEntries({ tags: ['괴수', '수생'] }).some((e) => e.id === 'kraken'));
+assert.equal(filterEntries({ tags: ['유물', '수생'] }).length, 0, 'Non-overlapping multi-tag AND query should return 0 visible entries');
 assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
 assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'sekhmet'));
 assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'sekhmet'));

@@ -21634,16 +21634,20 @@ function getEntryTitleMatchScore(entry, qRaw, qTok) {
   return best;
 }
 
-export function filterEntries({ region = 'all', tag = 'all', caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
+export function filterEntries({ region = 'all', tag = 'all', tags = null, caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
   const q = query.trim().toLowerCase();
   const qTok = q ? buildNameToken(q) : null;
   const normalizedScope = scope === 'title' || scope === 'body' ? scope : 'all';
+  const selectedTags = Array.isArray(tags)
+    ? tags.filter((t) => typeof t === 'string' && t && t !== 'all')
+    : (Array.isArray(tag) ? tag.filter((t) => typeof t === 'string' && t && t !== 'all') : (tag && tag !== 'all' ? [tag] : []));
   const scored = [];
   for (const e of ENTRIES) {
     if (hiddenMode === 'visible' && e.hidden) continue;
     if (hiddenMode === 'only' && !e.hidden) continue;
     const regionOk = region === 'all' || e.region === region;
-    const tagOk = tag === 'all' || (e.tags || []).includes(tag);
+    const entryTags = e.tags || [];
+    const tagOk = selectedTags.length === 0 || selectedTags.every((t) => entryTags.includes(t));
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;
     if (!regionOk || !tagOk || !caseTypeOk) continue;
 
