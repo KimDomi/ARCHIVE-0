@@ -115,74 +115,98 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'gumiho',
-    no: 9,
-    nameKo: '구미호',
-    nameEn: 'GUMIHO',
-    nameOrig: '九尾狐',
-    region: 'east-asia',
-    regionLabel: 'KOREA',
-    caseType: 'entity',
-    tags: ['한국', '괴수', '변신'],
-    summary: '청구산에서 유래한 아홉 꼬리의 여우. 신수와 요호의 양면성을 지닌 동아시아 전승.',
-    culture: ['한국 민속', '동아시아 한자 문화권'],
-    origin: {
-      firstRecorded: '중국 《산해경》 구미호 문헌 / 한국 구전·야담',
-      culture: '동아시아 여우 설화권 내 한국 토착 민속',
-      spread: '한반도 전역 및 동아시아',
-      certainty: 'probable'
-    },
-    relations: [
-      { targetId: 'kitsune', type: 'variant_of', confidence: 'probable', note: '고대 동아시아 아홉 꼬리 여우(구미호·호리정) 문헌권에서 분화하여 한·일 각지의 독자적 변신 요괴 전승으로 발전함' }
+    "id": "gumiho",
+    "no": 9,
+    "nameKo": "구미호",
+    "nameEn": "GUMIHO",
+    "nameOrig": "九尾狐",
+    "region": "east-asia",
+    "regionLabel": "KOREA",
+    "caseType": "entity",
+    "tags": [
+      "한국",
+      "괴수",
+      "변신"
     ],
-    relatedIds: ['kitsune'],
-    ready: true,
-    red: {
-      image: 'media/red/gumiho.webp',
-      epigraph: '아홉 꼬리가 다 자란 밤, 사람 목소리로 이름을 부른다.',
-      paragraphs: [
-        '산간 농가 축사에서 가축들이 사흘 연속 외상 없이 간만 비워진 채 발견되자, 막내아들이 한밤중 마당 헛간 문틈으로 스마트폰을 들이밀었다.',
-        '어둠 속 젖은 흰 잠옷 자락 뒤로 부채처럼 벌어진 아홉 갈래 흰 꼬리가 흙바닥을 쓸고 있었고, 헛간 안쪽에서 피 묻은 손으로 고개를 비스듬히 돌린 것은 분명 안방에서 자고 있어야 할 누이였다. 이튿날 아침 누이는 아무 일 없다는 듯 부엌에서 국을 끓이고 있었고, 막내아들의 휴대폰에는 그날 밤 촬영 기록만 통째로 사라진 채 마당 장독대 아래 젖은 흰 털 뭉치만 남아 있었다.'
+    "summary": "청구산에서 유래한 아홉 꼬리의 여우. 신수와 요호의 양면성을 지닌 동아시아 전승.",
+    "culture": [
+      "한국 민속",
+      "동아시아 한자 문화권"
+    ],
+    "origin": {
+      "firstRecorded": "중국 《산해경》 구미호 문헌 / 한국 구전·야담",
+      "culture": "동아시아 여우 설화권 내 한국 토착 민속",
+      "spread": "한반도 전역 및 동아시아",
+      "certainty": "probable"
+    },
+    "relations": [
+      {
+        "targetId": "kitsune",
+        "type": "variant_of",
+        "confidence": "probable",
+        "note": "고대 동아시아 아홉 꼬리 여우(구미호·호리정) 문헌권에서 분화하여 한·일 각지의 독자적 변신 요괴 전승으로 발전함"
+      }
+    ],
+    "relatedIds": [
+      "kitsune"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/gumiho.webp",
+      "epigraph": "아홉 꼬리가 다 자란 밤, 사람 목소리로 이름을 부른다.",
+      "paragraphs": [
+        "산간 농가 축사에서 가축들이 사흘 연속 외상 없이 간만 비워진 채 발견되자, 막내아들이 한밤중 마당 헛간 문틈으로 스마트폰을 들이밀었다.",
+        "어둠 속 젖은 흰 잠옷 자락 뒤로 부채처럼 벌어진 아홉 갈래 흰 꼬리가 흙바닥을 쓸고 있었고, 헛간 안쪽에서 피 묻은 손으로 고개를 비스듬히 돌린 것은 분명 안방에서 자고 있어야 할 누이였다. 이튿날 아침 누이는 아무 일 없다는 듯 부엌에서 국을 끓이고 있었고, 막내아들의 휴대폰에는 그날 밤 촬영 기록만 통째로 사라진 채 마당 장독대 아래 젖은 흰 털 뭉치만 남아 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic176_-_%E4%B9%9D%E5%B0%BE%E7%8B%90%E5%9C%96.png (Public domain)
-      image: 'media/blue/gumiho.webp',
-      caption: '청대 《고금도서집성》(古今圖書集成, 1726) 금충전 〈구미호도(九尾狐圖)〉 목판화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/gumiho.webp",
+      "caption": "청대 《고금도서집성》(古今圖書集成, 1726) 금충전 〈구미호도(九尾狐圖)〉 목판화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '아홉 개의 꼬리를 지닌 동아시아 설화의 여우 괴수이자 신수(神獸)다. 고대 중국에서 신성과 마성을 함께 지닌 영수로 출발했으나, 한반도와 일본으로 전파되며 둔갑술에 능한 요호의 이미지가 강하게 정착했다.',
-            '붉거나 희고 금빛을 띤 여우의 몸에 꼬리 아홉 개를 달았으며, 한국 전승에서는 아름다운 여인으로 둔갑해 인간 세상에 섞여 살며 여우구슬이나 사람의 간을 노리는 존재로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "아홉 개의 꼬리를 지닌 동아시아 설화의 여우 괴수이자 신수(神獸)다. 고대 중국에서 신성과 마성을 함께 지닌 영수로 출발했으나, 한반도와 일본으로 전파되며 둔갑술에 능한 요호의 이미지가 강하게 정착했다.",
+            "붉거나 희고 금빛을 띤 여우의 몸에 꼬리 아홉 개를 달았으며, 한국 전승에서는 아름다운 여인으로 둔갑해 인간 세상에 섞여 살며 여우구슬이나 사람의 간을 노리는 존재로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '최초 기록은 중국 고대 문헌 《산해경》의 〈남산경〉·〈해외동경〉·〈대황동경〉에 나타난다. 〈남산경〉은 청구산에 살며 어린애 같은 울음소리를 내고 사람을 잡아먹는 짐승으로 적되, 이를 먹으면 요사스러운 기운에 빠지지 않는다고 기록했다.',
-            '고대 중국에서는 태평성대에 나타나는 상서로운 짐승이자 한대(漢代) 서왕모 도상의 선계 신수로도 묘사되었으며, 오늘날의 아홉 꼬리 도상은 명·청대 《산해경》 삽화 개편 과정에서 정착했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "최초 기록은 중국 고대 문헌 《산해경》의 〈남산경〉·〈해외동경〉·〈대황동경〉에 나타난다. 〈남산경〉은 청구산에 살며 어린애 같은 울음소리를 내고 사람을 잡아먹는 짐승으로 적되, 이를 먹으면 요사스러운 기운에 빠지지 않는다고 기록했다.",
+            "고대 중국에서는 태평성대에 나타나는 상서로운 짐승이자 한대(漢代) 서왕모 도상의 선계 신수로도 묘사되었으며, 오늘날의 아홉 꼬리 도상은 명·청대 《산해경》 삽화 개편 과정에서 정착했다."
           ]
         },
         {
-          title: '한국 민속 전승',
-          paragraphs: [
-            '한국 구전에서는 요사스러운 여우 전반을 아우르기도 했다. 여인으로 변한 여우의 구슬을 빼앗은 학동이 땅의 이치만 깨닫게 된 〈여우구슬(狐狸珠子)〉 변신담과 〈여우누이〉 설화가 대표적이며, 조선 후기 《전우치전》·《명정행위록》에도 등장한다.'
+          "title": "한국 민속 전승",
+          "paragraphs": [
+            "한국 구전에서는 요사스러운 여우 전반을 아우르기도 했다. 여인으로 변한 여우의 구슬을 빼앗은 학동이 땅의 이치만 깨닫게 된 〈여우구슬(狐狸珠子)〉 변신담과 〈여우누이〉 설화가 대표적이며, 조선 후기 《전우치전》·《명정행위록》에도 등장한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '1979년 한혜숙부터 송윤아(1997), 박민영(2008), 2025년 특집까지 이어진 KBS 《전설의 고향》이 \'인간이 되기를 갈망하는 구미호\' 서사를 정립했다. 이후 《구미호: 여우누이뎐》(2010)과 《구미호뎐》 등 21세기 작품에서는 고대의 신성과 초월적 매력을 지닌 입체적 인물로 재해석되고 있다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "1979년 한혜숙부터 송윤아(1997), 박민영(2008), 2025년 특집까지 이어진 KBS 《전설의 고향》이 '인간이 되기를 갈망하는 구미호' 서사를 정립했다. 이후 《구미호: 여우누이뎐》(2010)과 《구미호뎐》 등 21세기 작품에서는 고대의 신성과 초월적 매력을 지닌 입체적 인물로 재해석되고 있다."
           ]
         }
       ],
-      refs: [
-        { label: '한국민속대백과사전 — 여우구슬(狐狸珠子)', url: 'https://folkency.nfm.go.kr/topic/detail/5909' },
-        { label: '위키백과 — 구미호(九尾狐)', url: 'https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8' },
-        { label: '국립아시아문화전당 아카이브 — 《산해경》', url: 'http://archive.acc.go.kr/infoResManage/infoResManageView.do?ifmrsId=917642' }
+      "refs": [
+        {
+          "label": "한국민속대백과사전 — 여우구슬(狐狸珠子)",
+          "url": "https://folkency.nfm.go.kr/topic/detail/5909"
+        },
+        {
+          "label": "위키백과 — 구미호(九尾狐)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AF%B8%ED%98%B8"
+        },
+        {
+          "label": "국립아시아문화전당 아카이브 — 《산해경》",
+          "url": "http://archive.acc.go.kr/infoResManage/infoResManageView.do?ifmrsId=917642"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'eoduksini',
@@ -392,73 +416,98 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'pazuzu',
-    no: 17,
-    nameKo: '파주주',
-    nameEn: 'PAZUZU',
-    nameOrig: 'Pazuzu',
-    region: 'middle-east',
-    regionLabel: 'MIDDLE EAST',
-    caseType: 'entity',
-    tags: ['중동', '악마'],
-    summary: '열병과 모래폭풍을 몰고 오면서도 더 흉악한 악귀를 쫓는 부적으로 숭배된 메소포타미아 바람의 악마.',
-    culture: ['고대 메소포타미아 (아시리아·바빌로니아)'],
-    origin: {
-      firstRecorded: '기원전 1천년기 신아시리아 청동상 비문 (루브르 MNB 467)',
-      culture: '고대 메소포타미아',
-      spread: '아시리아·바빌로니아·레반트 일대',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'lamashtu', type: 'influenced_by', confidence: 'confirmed', note: '신아시리아·바빌로니아 청동 호부에서 라마슈투를 쫓기 위해 맞세워 불러내던 직접 대립 쌍' },
-      { targetId: 'lilith', type: 'influenced_by', confidence: 'confirmed', note: '메소포타미아 바람·역병 악령학에서 파주주와 더불어 밤바람과 어둠의 재앙을 상징하며 부적과 주술의 대척·대상에 오름' }
+    "id": "pazuzu",
+    "no": 17,
+    "nameKo": "파주주",
+    "nameEn": "PAZUZU",
+    "nameOrig": "Pazuzu",
+    "region": "middle-east",
+    "regionLabel": "MIDDLE EAST",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "악마"
     ],
-    relatedIds: ['lamashtu', 'lilith'],
-    ready: true,
-    red: {
-      image: 'media/red/pazuzu.webp',
-      epigraph: '더 흉한 것을 막으려 문설주에 매단 얼굴이다.',
-      paragraphs: [
-        '흙벽 문설주에 박혀 있던 청동 두상을 떼어 낸 순간부터 발굴 구덩이를 휩쓸던 모래바람이 단번에 멎었다. 인부들은 작업을 서둘러 마치고 두상을 목재 수송 상자에 봉인했다.',
-        '그날 밤 현장 보안 화면에는 작업등 불빛 아래 아치 입구 너머로 네 날개와 매 발톱을 단 그림자가 흙먼지 속에 서 있는 장면이 찍혔다. 이튿날 아침 수송 상자는 비어 있었고, 청동 두상은 원래 문턱 자리에 되박혀 있었다.'
+    "summary": "열병과 모래폭풍을 몰고 오면서도 더 흉악한 악귀를 쫓는 부적으로 숭배된 메소포타미아 바람의 악마.",
+    "culture": [
+      "고대 메소포타미아 (아시리아·바빌로니아)"
+    ],
+    "origin": {
+      "firstRecorded": "기원전 1천년기 신아시리아 청동상 비문 (루브르 MNB 467)",
+      "culture": "고대 메소포타미아",
+      "spread": "아시리아·바빌로니아·레반트 일대",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "lamashtu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "신아시리아·바빌로니아 청동 호부에서 라마슈투를 쫓기 위해 맞세워 불러내던 직접 대립 쌍"
+      },
+      {
+        "targetId": "lilith",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "메소포타미아 바람·역병 악령학에서 파주주와 더불어 밤바람과 어둠의 재앙을 상징하며 부적과 주술의 대척·대상에 오름"
+      }
+    ],
+    "relatedIds": [
+      "lamashtu",
+      "lilith"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/pazuzu.webp",
+      "epigraph": "더 흉한 것을 막으려 문설주에 매단 얼굴이다.",
+      "paragraphs": [
+        "흙벽 문설주에 박혀 있던 청동 두상을 떼어 낸 순간 발굴지를 휩쓸던 모래바람이 단번에 멎었다. 인부들은 두상을 수송 상자에 서둘러 봉인했다.",
+        "그날 밤 보안 화면엔 아치 입구 너머로 네 날개와 발톱을 단 그림자가 섰다. 아침이 되자 상자는 비어 있었고, 두상은 원래 문턱에 되박혀 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Pazuzu_MNB467_mp3h9179.jpg (CC BY-SA 2.0 fr, Rama / Musée du Louvre MNB 467)
-      image: 'media/blue/pazuzu.webp',
-      caption: '루브르 박물관 소장 신아시리아 기원전 1천년기 파주주 청동상(MNB 467) 실물 유물 사진 (Rama 촬영, CC BY-SA 2.0 FR)',
-      sections: [
+    "blue": {
+      "image": "media/blue/pazuzu.webp",
+      "caption": "루브르 박물관 소장 신아시리아 기원전 1천년기 파주주 청동상(MNB 467) 실물 유물 사진 (Rama 촬영, CC BY-SA 2.0 FR)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '파주주(Pazuzu)는 기원전 1천년경 고대 메소포타미아(아시리아·바빌로니아)에서 널리 알려진 바람의 악마이자 악령들의 왕이다.',
-            '사자나 개를 닮은 흉측한 머리와 비늘 덮인 몸, 독수리의 발톱, 네 장의 날개, 전갈의 꼬리를 결합한 도상으로 새겨졌으며, 파괴적인 서풍과 역병을 몰고 오는 한편 산모와 신생아를 노리는 여악마 라마슈투를 쫓아내는 호신 부적의 수호령으로도 쓰였다.'
+          "title": "개요",
+          "paragraphs": [
+            "파주주(Pazuzu)는 기원전 1천년경 고대 메소포타미아(아시리아·바빌로니아)에서 널리 알려진 바람의 악마이자 악령들의 왕이다.",
+            "사자나 개를 닮은 흉측한 머리와 비늘 덮인 몸, 독수리의 발톱, 네 장의 날개, 전갈의 꼬리를 결합한 도상으로 새겨졌으며, 파괴적인 서풍과 역병을 몰고 오는 한편 산모와 신생아를 노리는 여악마 라마슈투를 쫓아내는 호신 부적의 수호령으로도 쓰였다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '루브르 박물관에 소장된 기원전 7세기 청동상 비문에는 ‘악한 바람 요괴의 왕, 한비(Hanbi)의 아들 파주주’라고 기록되어 있다. 단일한 서사 신화보다는 고대 우루크와 아시리아 일대에서 발굴된 주술 비문, 의례 문서, 호신용 청동·석제 부적을 통해 전승의 실체가 확인된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "루브르 박물관에 소장된 기원전 7세기 청동상 비문에는 ‘악한 바람 요괴의 왕, 한비(Hanbi)의 아들 파주주’라고 기록되어 있다. 단일한 서사 신화보다는 고대 우루크와 아시리아 일대에서 발굴된 주술 비문, 의례 문서, 호신용 청동·석제 부적을 통해 전승의 실체가 확인된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '파주주는 사막에서 불어오는 뜨거운 남서풍과 함께 가뭄·메뚜기 떼·열병을 몰고 오는 두려움의 대상이었다. 그러나 동시에 임산부와 신생아를 해치는 악귀 라마슈투(Lamashtu)의 천적이었기 때문에, 고대인들은 악으로 악을 물리치는 주술적 원리에 따라 파주주의 두상 부적을 집안과 산모의 침상에 걸어 수호신처럼 활용했다.'
+          "title": "전승",
+          "paragraphs": [
+            "파주주는 사막에서 불어오는 뜨거운 남서풍과 함께 가뭄·메뚜기 떼·열병을 몰고 오는 두려움의 대상이었다. 그러나 동시에 임산부와 신생아를 해치는 악귀 라마슈투(Lamashtu)의 천적이었기 때문에, 고대인들은 악으로 악을 물리치는 주술적 원리에 따라 파주주의 두상 부적을 집안과 산모의 침상에 걸어 수호신처럼 활용했다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '현대 대중문화에서는 윌리엄 피터 블래티의 소설(1971)과 영화 《엑소시스트》(1973)에 등장하는 빙의 악마로 전 세계에 각인되었다. 영화 도입부 이라크 발굴 현장에서 파주주 석상이 발견되는 장면은 고대 메소포타미아의 악마를 현대 오컬트 호러의 상징으로 끌어올리는 계기가 되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "현대 대중문화에서는 윌리엄 피터 블래티의 소설(1971)과 영화 《엑소시스트》(1973)에 등장하는 빙의 악마로 전 세계에 각인되었다. 영화 도입부 이라크 발굴 현장에서 파주주 석상이 발견되는 장면은 고대 메소포타미아의 악마를 현대 오컬트 호러의 상징으로 끌어올리는 계기가 되었다."
           ]
         }
       ],
-      refs: [
-        { label: 'The Metropolitan Museum of Art — Pazuzu', url: 'https://www.metmuseum.org/art/collection/search/322618' },
-        { label: 'Wikipedia — Pazuzu', url: 'https://en.wikipedia.org/wiki/Pazuzu' }
+      "refs": [
+        {
+          "label": "The Metropolitan Museum of Art — Pazuzu",
+          "url": "https://www.metmuseum.org/art/collection/search/322618"
+        },
+        {
+          "label": "Wikipedia — Pazuzu",
+          "url": "https://en.wikipedia.org/wiki/Pazuzu"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'fafnir',
@@ -813,72 +862,96 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'banshee',
-    no: 23,
-    nameKo: '밴시',
-    nameEn: 'BANSHEE',
-    nameOrig: 'Bean Sí / Ben Síde',
-    region: 'europe',
-    regionLabel: 'IRELAND',
-    caseType: 'entity',
-    tags: ['유럽', '요정', '괴담'],
-    summary: '고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.',
-    culture: ['아일랜드·스코틀랜드 게일(켈트) 민속'],
-    origin: {
-      firstRecorded: '아일랜드 곡비(bean chaointe) 장례 풍습 · 18~19세기 민속 채록',
-      culture: '게일·켈트 민속',
-      spread: '아일랜드·스코틀랜드 하이랜드',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함' },
-      { targetId: 'dullahan', type: 'influenced_by', confidence: 'confirmed', note: '아일랜드 민속에서 죽음이 임박한 개인이나 가문 앞에 밤중에 나타나 죽음을 고지하는 요정(아오스 시) 계보를 공유함' }
+    "id": "banshee",
+    "no": 23,
+    "nameKo": "밴시",
+    "nameEn": "BANSHEE",
+    "nameOrig": "Bean Sí / Ben Síde",
+    "region": "europe",
+    "regionLabel": "IRELAND",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "요정",
+      "괴담"
     ],
-    relatedIds: ['kelpie', 'dullahan'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/banshee.webp',
-      epigraph: '들개들마저 짖기를 멈춘 새벽, 늪지 고사목 아래서 빨래를 두드리는 여인은 누구의 수의를 씻고 있는가?',
-      paragraphs: [
-        '늪지 끝 허물어진 석조 성채 일대의 들개들이 한꺼번에 짖기를 멈춘 새벽, 채집된 음향 파형은 사람의 성대 음역을 한참 벗어나 있었다.',
-        '고사목 아래로 손전등을 비추자 긴 머리로 얼굴을 가린 여인이 물에 젖은 흰 천을 두드리며 흐느끼고 있었다. 형체가 안개 속으로 물러난 이튿날, 성채 가문의 마지막 남은 이마저 침상에서 차갑게 식은 채 발견됐다.'
+    "summary": "고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.",
+    "culture": [
+      "아일랜드·스코틀랜드 게일(켈트) 민속"
+    ],
+    "origin": {
+      "firstRecorded": "아일랜드 곡비(bean chaointe) 장례 풍습 · 18~19세기 민속 채록",
+      "culture": "게일·켈트 민속",
+      "spread": "아일랜드·스코틀랜드 하이랜드",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "kelpie",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함"
+      },
+      {
+        "targetId": "dullahan",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "아일랜드 민속에서 죽음이 임박한 개인이나 가문 앞에 밤중에 나타나 죽음을 고지하는 요정(아오스 시) 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "kelpie",
+      "dullahan"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/banshee.webp",
+      "epigraph": "들개들마저 짖기를 멈춘 새벽, 늪지 고사목 아래서 빨래를 두드리는 여인은 누구의 수의를 씻고 있는가?",
+      "paragraphs": [
+        "늪지 끝 허물어진 석조 성채 일대의 들개들이 한꺼번에 짖기를 멈춘 새벽, 채집된 음향 파형은 사람의 성대 음역을 한참 벗어나 있었다.",
+        "고사목 아래로 손전등을 비추자 긴 머리로 얼굴을 가린 여인이 물에 젖은 흰 천을 두드리며 흐느끼고 있었다. 형체가 안개 속으로 물러난 이튿날, 성채 가문의 마지막 남은 이마저 침상에서 차갑게 식은 채 발견됐다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Banshee.jpg (Public domain)
-      image: 'media/blue/banshee.webp',
-      caption: '토머스 크로프턴 크로커 《아일랜드 남부의 요정 전설과 구전》(1825·1834) W. H. 브룩 삽화 〈번워스의 밴시〉 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/banshee.webp",
+      "caption": "토머스 크로프턴 크로커 《아일랜드 남부의 요정 전설과 구전》(1825·1834) W. H. 브룩 삽화 〈번워스의 밴시〉 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '밴시(Banshee)는 아일랜드와 스코틀랜드 게일 문화권에서 특정 가문의 죽음을 통곡으로 예고한다고 전해지는 여성 요정(아오스 시)이다.',
-            '초록 드레스와 회색 망토의 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리 여인 모습으로 밤중 냇가나 고사목·성터에 나타나 비통하게 곡을 하며 임박한 부고를 알린다.'
+          "title": "개요",
+          "paragraphs": [
+            "밴시(Banshee)는 아일랜드와 스코틀랜드 게일 문화권에서 특정 가문의 죽음을 통곡으로 예고한다고 전해지는 여성 요정(아오스 시)이다.",
+            "초록 드레스와 회색 망토의 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리 여인 모습으로 밤중 냇가나 고사목·성터에 나타나 비통하게 곡을 하며 임박한 부고를 알린다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '명칭은 고대 아일랜드어로 ‘요정 언덕의 여인’을 뜻하는 ‘벤 시데(ben síde)’가 현대 아일랜드어 ‘반 시(bean sí)’를 거쳐 영어화된 것이다. 아일랜드 장례 풍습에서 시신을 앞에 두고 슬픈 곡을 하던 전문 곡비 ‘반 킨터(bean chaointe)’의 전통이 요정 전승과 결합해 형성된 것으로 본다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "명칭은 고대 아일랜드어로 ‘요정 언덕의 여인’을 뜻하는 ‘벤 시데(ben síde)’가 현대 아일랜드어 ‘반 시(bean sí)’를 거쳐 영어화된 것이다. 아일랜드 장례 풍습에서 시신을 앞에 두고 슬픈 곡을 하던 전문 곡비 ‘반 킨터(bean chaointe)’의 전통이 요정 전승과 결합해 형성된 것으로 본다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '전승에 따라 초록 드레스에 회색 망토를 걸친 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리의 여인 등 다양한 모습으로 묘사된다. 주로 밤중에 냇가나 고사목 아래, 성터 부근에 나타나 비통하게 울부짖으며, 여러 명의 밴시가 함께 나타나면 위대한 인물이나 성자의 죽음을 뜻한다고 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "전승에 따라 초록 드레스에 회색 망토를 걸친 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리의 여인 등 다양한 모습으로 묘사된다. 주로 밤중에 냇가나 고사목 아래, 성터 부근에 나타나 비통하게 울부짖으며, 여러 명의 밴시가 함께 나타나면 위대한 인물이나 성자의 죽음을 뜻한다고 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '19세기 낭만주의 민속 수집과 W. B. 예이츠의 저술을 통해 널리 알려진 뒤, 현대 판타지 소설과 RPG에서는 비명으로 적을 무력화하는 언데드형 몬스터로 자주 재해석되었다. 《던전 앤 드래곤》, 《워크래프트》 시리즈의 실바나스 윈드러너, 《페이트》 시리즈 등 수많은 작품에 차용되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "19세기 낭만주의 민속 수집과 W. B. 예이츠의 저술을 통해 널리 알려진 뒤, 현대 판타지 소설과 RPG에서는 비명으로 적을 무력화하는 언데드형 몬스터로 자주 재해석되었다. 《던전 앤 드래곤》, 《워크래프트》 시리즈의 실바나스 윈드러너, 《페이트》 시리즈 등 수많은 작품에 차용되었다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 반시 (요정)', url: 'https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)' },
-        { label: 'Encyclopædia Britannica — Banshee', url: 'https://www.britannica.com/topic/banshee' }
+      "refs": [
+        {
+          "label": "위키백과 — 반시 (요정)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)"
+        },
+        {
+          "label": "Encyclopædia Britannica — Banshee",
+          "url": "https://www.britannica.com/topic/banshee"
+        }
       ]
     }
   },
@@ -949,70 +1022,86 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'bloody-mary',
-    no: 25,
-    nameKo: '블러디 메리',
-    nameEn: 'BLOODY MARY',
-    nameOrig: 'Bloody Mary',
-    region: 'americas',
-    regionLabel: 'WEST',
-    caseType: 'entity',
-    tags: ['아메리카', '유럽', '유령', '괴담'],
-    summary: '불을 끈 방에서 촛불을 들고 어두운 거울을 향해 이름을 세 번 부르면 나타난다는 서양 거울 괴담의 원령.',
-    culture: ['영미권 도시전설', '유럽 거울 점술 민속'],
-    origin: {
-      firstRecorded: '20세기 중후반 영미권 구전 · 민속학 보고',
-      culture: '유럽 거울 점술 풍습 → 현대 북미 도시전설',
-      spread: '영국·북미 및 전 세계 현대 괴담',
-      certainty: 'probable'
+    "id": "bloody-mary",
+    "no": 25,
+    "nameKo": "블러디 메리",
+    "nameEn": "BLOODY MARY",
+    "nameOrig": "Bloody Mary",
+    "region": "americas",
+    "regionLabel": "WEST",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "유럽",
+      "유령",
+      "괴담"
+    ],
+    "summary": "불을 끈 방에서 촛불을 들고 어두운 거울을 향해 이름을 세 번 부르면 나타난다는 서양 거울 괴담의 원령.",
+    "culture": [
+      "영미권 도시전설",
+      "유럽 거울 점술 민속"
+    ],
+    "origin": {
+      "firstRecorded": "20세기 중후반 영미권 구전 · 민속학 보고",
+      "culture": "유럽 거울 점술 풍습 → 현대 북미 도시전설",
+      "spread": "영국·북미 및 전 세계 현대 괴담",
+      "certainty": "probable"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/bloody-mary.webp',
-      epigraph: '아이를 잃은 방의 거울은 밤마다 닦아도 붉은 자국이 남는다.',
-      paragraphs: [
-        '두 눈과 뺨이 손톱에 깊게 파인 시신을 옮긴 뒤에도 욕실 불은 켜지 않았다. 세면대 모서리에는 반쯤 녹은 초와 멈춘 녹음기가 그대로 놓여 있고, 거울 왼쪽으로 검붉은 피가 네 줄기 말라붙어 있다.',
-        '거울을 떼어 내려다 문틀 앞에서 발을 멈췄다. 아무도 서 있지 않은 세면대 너머, 어두운 유리 안쪽에서 퀭한 눈의 여자가 입꼬리를 끌어올린 채 이쪽을 보고 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/bloody-mary.webp",
+      "epigraph": "어두운 유리 안쪽은 닦아도 먼저 웃는다.",
+      "paragraphs": [
+        "얼굴에 손톱 자국이 깊게 난 시신을 옮긴 뒤에도 욕실 불은 켜지지 않았다. 세면대 모서리엔 반쯤 녹은 초와 멈춘 녹음기가 놓여 있고, 거울 왼쪽엔 네 줄기 핏자국이 말라붙어 있었다.",
+        "거울을 떼어 내려던 작업자는 아무도 없는 유리 안쪽에서 퀭한 눈이 먼저 웃는 것을 보고 작업을 중단했다."
       ]
     },
-    blue: {
-      image: null,
-      caption: '',
-      missingReason: '20세기 중반 이후 현대 구전·도시전설 형태로 형성되어 퍼블릭 도메인에 속하는 고전·역사 삽화나 실물 유물 도판이 존재하지 않아 수록하지 않았습니다.',
-      sections: [
+    "blue": {
+      "image": null,
+      "caption": "",
+      "missingReason": "20세기 중반 이후 현대 구전·도시전설 형태로 형성되어 퍼블릭 도메인에 속하는 고전·역사 삽화나 실물 유물 도판이 존재하지 않아 수록하지 않았습니다.",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '블러디 메리(Bloody Mary)는 불을 끈 어두운 방이나 욕실의 거울 앞에서 이름을 여러 차례 불러내면 거울 속에 모습을 드러낸다는 서양의 대표적 도시전설이자 구전 유령이다. 거울을 매개로 하는 금기 놀이와 담력 시험의 형태로 영미권을 비롯해 세계 각국으로 퍼졌다.',
-            '전승에 따라 피투성이가 된 창백한 여인이나 음산한 마녀의 얼굴로 유리 너머에 나타나며, 부른 이의 얼굴을 할퀴거나 눈을 파내고 거울 안쪽 어둠으로 끌어당긴다는 이야기가 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "블러디 메리(Bloody Mary)는 불을 끈 어두운 방이나 욕실의 거울 앞에서 이름을 여러 차례 불러내면 거울 속에 모습을 드러낸다는 서양의 대표적 도시전설이자 구전 유령이다. 거울을 매개로 하는 금기 놀이와 담력 시험의 형태로 영미권을 비롯해 세계 각국으로 퍼졌다.",
+            "전승에 따라 피투성이가 된 창백한 여인이나 음산한 마녀의 얼굴로 유리 너머에 나타나며, 부른 이의 얼굴을 할퀴거나 눈을 파내고 거울 안쪽 어둠으로 끌어당긴다는 이야기가 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '기원에 대해서는 잉글랜드 여왕 메리 1세(재위 1553~1558)가 개신교도를 대거 처형하며 얻은 별칭 ‘피의 메리(Bloody Mary)’와의 연관설, 혹은 미국 민속의 ‘메리 워스(Mary Worth)’ 전설 등이 거론된다. 민속학계에서는 20세기 초까지 성행했던 할로윈 거울 점술(catoptromancy) 풍습이 1960년대 후반 현대적 공포 의식으로 변모한 것으로 본다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "기원에 대해서는 잉글랜드 여왕 메리 1세(재위 1553~1558)가 개신교도를 대거 처형하며 얻은 별칭 ‘피의 메리(Bloody Mary)’와의 연관설, 혹은 미국 민속의 ‘메리 워스(Mary Worth)’ 전설 등이 거론된다. 민속학계에서는 20세기 초까지 성행했던 할로윈 거울 점술(catoptromancy) 풍습이 1960년대 후반 현대적 공포 의식으로 변모한 것으로 본다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '촛불을 켜거나 불을 완전히 끈 채 거울 앞에서 이름을 세 번·열세 번·마흔일곱 번 외치는 등 지역마다 다양한 변주가 존재한다. 소환에 응해 나타난 존재는 피투성이 유령이나 노파·마녀의 형상을 띠며 호출자의 얼굴을 할퀴거나 거울 안으로 끌고 간다고 전해져, 동아시아의 화장실·거울 괴담과도 맥을 같이한다.'
+          "title": "전승",
+          "paragraphs": [
+            "촛불을 켜거나 불을 완전히 끈 채 거울 앞에서 이름을 세 번·열세 번·마흔일곱 번 외치는 등 지역마다 다양한 변주가 존재한다. 소환에 응해 나타난 존재는 피투성이 유령이나 노파·마녀의 형상을 띠며 호출자의 얼굴을 할퀴거나 거울 안으로 끌고 간다고 전해져, 동아시아의 화장실·거울 괴담과도 맥을 같이한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '1992년 클라이브 바커 원작 영화 《캔디맨》이 거울 앞 이름 호명 모티프를 본격적으로 영화화하며 대중적 파급력을 키웠고, 드라마 《슈퍼내추럴》, 게임 《더 울프 어몽 어스》, 《파즈모포비아》 등 수많은 공포 미디어에서 거울 소환 괴이의 원형으로 반복 차용되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "1992년 클라이브 바커 원작 영화 《캔디맨》이 거울 앞 이름 호명 모티프를 본격적으로 영화화하며 대중적 파급력을 키웠고, 드라마 《슈퍼내추럴》, 게임 《더 울프 어몽 어스》, 《파즈모포비아》 등 수많은 공포 미디어에서 거울 소환 괴이의 원형으로 반복 차용되었다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 블러디 메리 (전설)', url: 'https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)' },
-        { label: 'Wikipedia — Bloody Mary (folklore)', url: 'https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)' }
+      "refs": [
+        {
+          "label": "위키백과 — 블러디 메리 (전설)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9F%AC%EB%94%94_%EB%A9%94%EB%A6%AC_(%EC%A0%84%EC%84%A4)"
+        },
+        {
+          "label": "Wikipedia — Bloody Mary (folklore)",
+          "url": "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'pandoras-box',
@@ -1085,70 +1174,90 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'gashadokuro',
-    no: 27,
-    nameKo: '가샤도쿠로',
-    nameEn: 'GASHADOKURO',
-    nameOrig: '餓者髑髏',
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '거인', '언데드', '괴담'],
-    summary: '매장되지 못한 아사자와 전사자의 백골·원념이 한데 뭉쳐 밤들판을 배회하는 거대한 해골 요괴.',
-    culture: ['일본 근현대 요괴 도감', '에도 우키요에 도상'],
-    origin: {
-      firstRecorded: '우타가와 구니요시 우키요에(1844) → 1960년대 일본 요괴 도감 정립',
-      culture: '일본 에도 회화 도상 + 전후 요괴 도감 창작 결합',
-      spread: '일본 전역 및 현대 대중문화',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 해골 귀괴 전승을 공유함' }
+    "id": "gashadokuro",
+    "no": 27,
+    "nameKo": "가샤도쿠로",
+    "nameEn": "GASHADOKURO",
+    "nameOrig": "餓者髑髏",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "거인",
+      "언데드",
+      "괴담"
     ],
-    relatedIds: ['hyakki-yagyo'],
-    ready: true,
-    red: {
-      image: 'media/red/gashadokuro.webp',
-      epigraph: '이가 부딪치는 소리가 들릴 땐 이미 그림자가 사라진 뒤다.',
-      paragraphs: [
-        '야간 산행 중 실종된 등산객은 머리가 뜯겨 나간 채 능선 바위 틈에서 발견됐다. 손에 쥔 기기에는 안개 낀 산마루 너머로 솟아오른 거대한 인골의 두개골과 갈비뼈 윤곽이 마지막 컷으로 남아 있었다.',
-        '셔터가 눌리기 직전 녹음된 4초 분량의 음성에는 고막을 찌르는 이명 사이로 무언가 턱을 맞부딪치는 딱딱한 마찰음이 겹쳐 있었다.'
+    "summary": "매장되지 못한 아사자와 전사자의 백골·원념이 한데 뭉쳐 밤들판을 배회하는 거대한 해골 요괴.",
+    "culture": [
+      "일본 근현대 요괴 도감",
+      "에도 우키요에 도상"
+    ],
+    "origin": {
+      "firstRecorded": "우타가와 구니요시 우키요에(1844) → 1960년대 일본 요괴 도감 정립",
+      "culture": "일본 에도 회화 도상 + 전후 요괴 도감 창작 결합",
+      "spread": "일본 전역 및 현대 대중문화",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "hyakki-yagyo",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 해골 귀괴 전승을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "hyakki-yagyo"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/gashadokuro.webp",
+      "epigraph": "이가 부딪치는 소리가 들릴 땐 이미 그림자가 사라진 뒤다.",
+      "paragraphs": [
+        "야간 산행 중 실종된 등산객은 머리가 뜯겨 나간 채 능선 바위 틈에서 발견됐다. 손에 쥔 기기에는 안개 낀 산마루 너머로 솟아오른 거대한 인골의 두개골과 갈비뼈 윤곽이 마지막 컷으로 남아 있었다.",
+        "셔터가 눌리기 직전 녹음된 4초 분량의 음성에는 고막을 찌르는 이명 사이로 무언가 턱을 맞부딪치는 딱딱한 마찰음이 겹쳐 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Mitsukuni_defying_the_skeleton_spectre_invoked_by_princess_Takiyasha.jpg (Public domain)
-      image: 'media/blue/gashadokuro.webp',
-      caption: '우타가와 구니요시 〈소마의 고내리에서 다키야샤히메가 불러낸 해골 요괴〉(1844) 3매속 우키요에 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/gashadokuro.webp",
+      "caption": "우타가와 구니요시 〈소마의 고내리에서 다키야샤히메가 불러낸 해골 요괴〉(1844) 3매속 우키요에 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '가샤도쿠로(餓者髑髏)는 매장되지 못한 굶주린 자와 전사자들의 해골·원한이 하나로 뭉쳐 거대한 인골 형상을 이룬다는 일본의 요괴다. 이름의 ‘가샤’는 이가 맞부딪치는 소리(‘가치가치’) 또는 굶어 죽은 아사자(餓死者)에서 유래했다고 풀이된다.',
-            '사람 키의 열댓 배에 달하는 거대한 백골로 밤길을 배회하며, 가까이 다가서기 전까지는 눈에 보이지 않고 귀 울림이나 ‘가치가치’ 하는 뼈 맞부딪치는 소리만 들리다가 인간을 붙잡아 머리부터 물어뜯는다고 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "가샤도쿠로(餓者髑髏)는 매장되지 못한 굶주린 자와 전사자들의 해골·원한이 하나로 뭉쳐 거대한 인골 형상을 이룬다는 일본의 요괴다. 이름의 ‘가샤’는 이가 맞부딪치는 소리(‘가치가치’) 또는 굶어 죽은 아사자(餓死者)에서 유래했다고 풀이된다.",
+            "사람 키의 열댓 배에 달하는 거대한 백골로 밤길을 배회하며, 가까이 다가서기 전까지는 눈에 보이지 않고 귀 울림이나 ‘가치가치’ 하는 뼈 맞부딪치는 소리만 들리다가 인간을 붙잡아 머리부터 물어뜯는다고 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고전 민간 전승에서 직접 유래한 존재라기보다 1960년대 후반~1970년대 일본 아동·요괴 도감(사토 아리후미, 미즈키 시게루 등)에서 확립된 현대 요괴다. 당시 삽화가들이 우타가와 구니요시의 1844년 우키요에 《소마의 고내리》에 등장한 초대형 해골 그림을 대표 도상으로 차용하면서 널리 정착했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고전 민간 전승에서 직접 유래한 존재라기보다 1960년대 후반~1970년대 일본 아동·요괴 도감(사토 아리후미, 미즈키 시게루 등)에서 확립된 현대 요괴다. 당시 삽화가들이 우타가와 구니요시의 1844년 우키요에 《소마의 고내리》에 등장한 초대형 해골 그림을 대표 도상으로 차용하면서 널리 정착했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '밤중 들판이나 황무지를 배회하며 다가올 때 귓속에서 종이 울리는 듯한 이명과 뼈 마디·턱이 부딪치는 ‘가치가치’ 소리가 들린다고 전해진다. 먹이를 발견하면 거대한 손으로 움켜쥐어 뼈째 으깨 삼키지만, 원전 독본에서 인용되던 《일본영이기》의 눈 아픈 해골 설화와도 자주 혼동되어 구전된다.'
+          "title": "전승",
+          "paragraphs": [
+            "밤중 들판이나 황무지를 배회하며 다가올 때 귓속에서 종이 울리는 듯한 이명과 뼈 마디·턱이 부딪치는 ‘가치가치’ 소리가 들린다고 전해진다. 먹이를 발견하면 거대한 손으로 움켜쥐어 뼈째 으깨 삼키지만, 원전 독본에서 인용되던 《일본영이기》의 눈 아픈 해골 설화와도 자주 혼동되어 구전된다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '구니요시의 거대 해골 구도를 오마주해 동양 요괴물에서 가장 자주 등장하는 보스급 거대 언데드 중 하나로 자리 잡았다. 만화 《누라리횬의 손자》, 게임 《음양사》·《인왕》·《진 여신전생》 시리즈 등 수많은 작품에서 압도적인 크기의 해골 괴수로 변주된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "구니요시의 거대 해골 구도를 오마주해 동양 요괴물에서 가장 자주 등장하는 보스급 거대 언데드 중 하나로 자리 잡았다. 만화 《누라리횬의 손자》, 게임 《음양사》·《인왕》·《진 여신전생》 시리즈 등 수많은 작품에서 압도적인 크기의 해골 괴수로 변주된다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 가샤도쿠로', url: 'https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C' },
-        { label: 'Wikipedia — Gashadokuro', url: 'https://en.wikipedia.org/wiki/Gashadokuro' }
+      "refs": [
+        {
+          "label": "위키백과 — 가샤도쿠로",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%83%A4%EB%8F%84%EC%BF%A0%EB%A1%9C"
+        },
+        {
+          "label": "Wikipedia — Gashadokuro",
+          "url": "https://en.wikipedia.org/wiki/Gashadokuro"
+        }
       ]
     }
   },
@@ -1219,73 +1328,100 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'kelpie',
-    no: 29,
-    nameKo: '켈피',
-    nameEn: 'KELPIE',
-    nameOrig: 'Kelpie / Each-uisge',
-    region: 'europe',
-    regionLabel: 'SCOTLAND',
-    caseType: 'entity',
-    tags: ['유럽', '수생', '변신', '괴수'],
-    summary: '호숫가에서 매혹적인 검은 말이나 인간으로 변신해 올라탄 자의 살을 붙인 채 물밑으로 끌고 가는 물의 정령.',
-    culture: ['스코틀랜드·게일 민속'],
-    origin: {
-      firstRecorded: '18세기 스코틀랜드 문헌·민속 채록 (게일어 수마 전승)',
-      culture: '스코틀랜드 게일(켈트)·북유럽 수마 전승 접점',
-      spread: '스코틀랜드 호수 지대 및 브리튼 제도',
-      certainty: 'probable'
-    },
-    relations: [
-      { targetId: 'banshee', type: 'influenced_by', confidence: 'confirmed', note: '스코틀랜드·아일랜드 게일 민속권의 냇가·익사·죽음 예고 전승을 공유함' },
-      { targetId: 'nuckelavee', type: 'influenced_by', confidence: 'confirmed', note: '스코틀랜드 본토와 오크니 제도 해안·수변 민속에서 밤바다나 강에서 올라와 인간을 위협하는 치명적인 말 형상 수생 악령 계보를 공유함' }
+    "id": "kelpie",
+    "no": 29,
+    "nameKo": "켈피",
+    "nameEn": "KELPIE",
+    "nameOrig": "Kelpie / Each-uisge",
+    "region": "europe",
+    "regionLabel": "SCOTLAND",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "수생",
+      "변신",
+      "괴수"
     ],
-    relatedIds: ['banshee', 'nuckelavee'],
-    ready: true,
-    red: {
-      image: 'media/red/kelpie.webp',
-      epigraph: '젖은 말등에 손을 얹는 순간 손바닥이 달라붙는다.',
-      paragraphs: [
-        '실종된 낚시꾼을 찾던 수색대가 저수지 진흙 둑에서 발견한 것은 거꾸로 박힌 말발굽 자국과 끊어진 가죽 굴레, 그리고 수면 위의 검은 기름 띠뿐이었다.',
-        '갈대숲에 떨어져 있던 기기에는 창백한 새벽 안개가 깔린 수면 위에서 젖은 수초를 뒤집어쓴 검은 말이 하얀 물보라를 튀기며 비스듬히 앞발을 치켜드는 장면과, “손이 떨어지지 않는다”는 짧은 비명이 녹음돼 있었다.'
+    "summary": "호숫가에서 매혹적인 검은 말이나 인간으로 변신해 올라탄 자의 살을 붙인 채 물밑으로 끌고 가는 물의 정령.",
+    "culture": [
+      "스코틀랜드·게일 민속"
+    ],
+    "origin": {
+      "firstRecorded": "18세기 스코틀랜드 문헌·민속 채록 (게일어 수마 전승)",
+      "culture": "스코틀랜드 게일(켈트)·북유럽 수마 전승 접점",
+      "spread": "스코틀랜드 호수 지대 및 브리튼 제도",
+      "certainty": "probable"
+    },
+    "relations": [
+      {
+        "targetId": "banshee",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "스코틀랜드·아일랜드 게일 민속권의 냇가·익사·죽음 예고 전승을 공유함"
+      },
+      {
+        "targetId": "nuckelavee",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "스코틀랜드 본토와 오크니 제도 해안·수변 민속에서 밤바다나 강에서 올라와 인간을 위협하는 치명적인 말 형상 수생 악령 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "banshee",
+      "nuckelavee"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/kelpie.webp",
+      "epigraph": "젖은 등에 손을 얹는 순간 놓아 주지 않는다.",
+      "paragraphs": [
+        "실종된 낚시꾼을 찾던 수색대가 저수지 진흙 둑에서 끊어진 가죽 굴레와 물 위에 뜬 검은 기름 띠를 수거했다.",
+        "갈대숲에 떨어져 있던 녹음기 끝에는 물장구 소리와 함께 “손이 떨어지지 않는다”는 짧은 비명이 남았고, 현장의 말발굽 자국은 물 안쪽이 아니라 둑을 향한 채 뚝 끊겨 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Goble-Book_of_Fairy_Poetry034Kelpie_of_Corrievreckan.jpg (Public domain)
-      image: 'media/blue/kelpie.webp',
-      caption: '워릭 고블 〈코리브레칸의 켈피〉 — 《요정 시집》(1920) 삽화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/kelpie.webp",
+      "caption": "워릭 고블 〈코리브레칸의 켈피〉 — 《요정 시집》(1920) 삽화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '켈피(Kelpie)는 스코틀랜드의 강과 호수(로크, Loch)에 깃든다고 전해지는 변신 수생 괴물이자 물의 정령이다.',
-            '주로 젖어 번들거리는 검은 말이나 아름다운 인간의 모습으로 나타나 방심한 나그네를 태운 뒤 끈적한 가죽으로 떨어지지 못하게 묶어 물밑으로 끌고 가며, 인간으로 변할 때도 발굽이나 수초가 엉킨 머리카락 같은 흔적을 남기고 마법 굴레를 씌우면 제압할 수 있다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "켈피(Kelpie)는 스코틀랜드의 강과 호수(로크, Loch)에 깃든다고 전해지는 변신 수생 괴물이자 물의 정령이다.",
+            "주로 젖어 번들거리는 검은 말이나 아름다운 인간의 모습으로 나타나 방심한 나그네를 태운 뒤 끈적한 가죽으로 떨어지지 못하게 묶어 물밑으로 끌고 가며, 인간으로 변할 때도 발굽이나 수초가 엉킨 머리카락 같은 흔적을 남기고 마법 굴레를 씌우면 제압할 수 있다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '스코트어 ‘kelpie’의 어원은 게일어로 수망아지·암송아지를 뜻하는 ‘칼파(calpa)’·‘카일페크(cailpeach)’ 등에서 유래했다는 설이 유력하다. 고대 스칸디나비아·켈트 문화의 수마(水馬) 제의나 급류·익사 사고의 위험을 아이들에게 경고하려던 실용적 민속 금기가 결합해 형성된 것으로 본다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "스코트어 ‘kelpie’의 어원은 게일어로 수망아지·암송아지를 뜻하는 ‘칼파(calpa)’·‘카일페크(cailpeach)’ 등에서 유래했다는 설이 유력하다. 고대 스칸디나비아·켈트 문화의 수마(水馬) 제의나 급류·익사 사고의 위험을 아이들에게 경고하려던 실용적 민속 금기가 결합해 형성된 것으로 본다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '피부가 접착제처럼 변해 한 번 등에 올라타거나 만지면 손이 떨어지지 않은 채 깊은 물로 끌려 들어가지만, 발굽이 뒤로 향해 있거나 인간으로 변했을 때도 머리카락에 물풀이 섞여 있어 정체가 탄로 난다. 생명과 힘의 원천이 ‘마구(굴레)’에 깃들어 있어, 굴레를 빼앗기면 꼼짝없이 복종하거나 24시간 내에 죽는다는 약점이 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "피부가 접착제처럼 변해 한 번 등에 올라타거나 만지면 손이 떨어지지 않은 채 깊은 물로 끌려 들어가지만, 발굽이 뒤로 향해 있거나 인간으로 변했을 때도 머리카락에 물풀이 섞여 있어 정체가 탄로 난다. 생명과 힘의 원천이 ‘마구(굴레)’에 깃들어 있어, 굴레를 빼앗기면 꼼짝없이 복종하거나 24시간 내에 죽는다는 약점이 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '스코틀랜드 폴커크 운하의 높이 30m 거대 말 조각상 《켈피스》가 대표적 현대 조형물로 유명하며, 판타지 소설 《신비한 동물사전》 시리즈의 수생 말 크리처와 《던전 앤 드래곤》·《위쳐》 등 여러 RPG에서 변신형 수생 마수로 재해석되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "스코틀랜드 폴커크 운하의 높이 30m 거대 말 조각상 《켈피스》가 대표적 현대 조형물로 유명하며, 판타지 소설 《신비한 동물사전》 시리즈의 수생 말 크리처와 《던전 앤 드래곤》·《위쳐》 등 여러 RPG에서 변신형 수생 마수로 재해석되었다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 켈피', url: 'https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC' },
-        { label: 'Wikipedia — Kelpie', url: 'https://en.wikipedia.org/wiki/Kelpie' }
+      "refs": [
+        {
+          "label": "위키백과 — 켈피",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC"
+        },
+        {
+          "label": "Wikipedia — Kelpie",
+          "url": "https://en.wikipedia.org/wiki/Kelpie"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'medusa',
@@ -1426,70 +1562,88 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'philosophers-stone',
-    no: 32,
-    nameKo: '현자의 돌',
-    nameEn: "PHILOSOPHER'S STONE",
-    nameOrig: 'Lapis Philosophorum',
-    region: 'europe',
-    regionLabel: 'EUROPE',
-    caseType: 'artifact',
-    tags: ['유럽', '유물'],
-    summary: '비금속을 황금으로 바꾸고 불로장생의 영약을 만든다고 믿어진 서양 중세·르네상스 연금술의 궁극 물질.',
-    culture: ['헬레니즘·이슬람 연금술', '중세·르네상스 유럽 연금술'],
-    origin: {
-      firstRecorded: '알렉산드리아·이슬람 연금술(알익시르) → 12세기 라틴 유럽 문헌',
-      culture: '헬레니즘-이슬람-유럽 연금술 전통',
-      spread: '서유럽 전역 및 근대 화학사',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ouroboros', type: 'influenced_by', confidence: 'confirmed', note: '헬레니즘·유럽 연금술 문헌에서 물질의 순환과 대업(Magnum Opus)을 뜻하는 핵심 도상으로 결합' }
+    "id": "philosophers-stone",
+    "no": 32,
+    "nameKo": "현자의 돌",
+    "nameEn": "PHILOSOPHER'S STONE",
+    "nameOrig": "Lapis Philosophorum",
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "artifact",
+    "tags": [
+      "유럽",
+      "유물"
     ],
-    relatedIds: ['ouroboros'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/philosophers-stone.webp',
-      epigraph: '검게 썩어 가던 도가니의 재가 희고 노란 빛을 거쳐 마침내 짙은 붉은빛으로 엉기자 죽은 금속마저 살아 있는 살덩이처럼 맥동하기 시작했다.',
-      paragraphs: [
-        '밀폐 실험실 후드를 비추던 닷새 치 타임랩스 감시 영상에는 도가니 바닥의 짙은 붉은 가루를 핀셋으로 건드린 뒤 옆에 놓인 납 조각 모서리가 거울처럼 노랗게 변색되는 과정이 고스란히 담겼다. 유리 플라스크 안쪽에선 가루 한 톨을 삼킨 수은 방울이 검었다가 희게, 다시 붉게 굳어지며 심장처럼 부풀었다.'
+    "summary": "비금속을 황금으로 바꾸고 불로장생의 영약을 만든다고 믿어진 서양 중세·르네상스 연금술의 궁극 물질.",
+    "culture": [
+      "헬레니즘·이슬람 연금술",
+      "중세·르네상스 유럽 연금술"
+    ],
+    "origin": {
+      "firstRecorded": "알렉산드리아·이슬람 연금술(알익시르) → 12세기 라틴 유럽 문헌",
+      "culture": "헬레니즘-이슬람-유럽 연금술 전통",
+      "spread": "서유럽 전역 및 근대 화학사",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ouroboros",
+        "type": "derived_from",
+        "confidence": "confirmed",
+        "note": "헬레니즘·유럽 연금술 문헌에서 물질의 순환과 대업(Magnum Opus)을 뜻하는 핵심 도상으로 결합"
+      }
+    ],
+    "relatedIds": [
+      "ouroboros"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/philosophers-stone.webp",
+      "epigraph": "검게 썩어 가던 도가니의 재가 희고 노란 빛을 거쳐 마침내 짙은 붉은빛으로 엉기자 죽은 금속마저 살아 있는 살덩이처럼 맥동하기 시작했다.",
+      "paragraphs": [
+        "밀폐 실험실 후드를 비추던 닷새 치 타임랩스 감시 영상에는 도가니 바닥의 짙은 붉은 가루를 핀셋으로 건드린 뒤 옆에 놓인 납 조각 모서리가 거울처럼 노랗게 변색되는 과정이 고스란히 담겼다. 유리 플라스크 안쪽에선 가루 한 톨을 삼킨 수은 방울이 검었다가 희게, 다시 붉게 굳어지며 심장처럼 부풀었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg (Public domain)
-      image: 'media/blue/philosophers-stone.webp',
-      caption: '조지프 라이트 오브 더비 〈현자의 돌을 찾다 인(燐)을 발견한 연금술사〉 (1771·1795, 더비 박물관 소장, Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/philosophers-stone.webp",
+      "caption": "조지프 라이트 오브 더비 〈현자의 돌을 찾다 인(燐)을 발견한 연금술사〉 (1771·1795, 더비 박물관 소장, Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '현자의 돌(Philosopher\'s Stone, 라틴어 Lapis Philosophorum)은 비금속을 순금으로 변환하고 불로장생의 영약(엘릭시르)을 만든다고 믿어진 중세·르네상스 연금술 최고의 성물이다.',
-            '연금술 문헌에서는 흑·백·황·적 네 색채 단계를 거쳐 ‘위대한 작업(Magnum Opus)’ 끝에 얻는 붉은 가루나 결정체로 묘사되며, 금속 변성과 질병 치유는 물론 정신적 완성까지 상징한다.'
+          "title": "개요",
+          "paragraphs": [
+            "현자의 돌(Philosopher's Stone, 라틴어 Lapis Philosophorum)은 비금속을 순금으로 변환하고 불로장생의 영약(엘릭시르)을 만든다고 믿어진 중세·르네상스 연금술 최고의 성물이다.",
+            "연금술 문헌에서는 흑·백·황·적 네 색채 단계를 거쳐 ‘위대한 작업(Magnum Opus)’ 끝에 얻는 붉은 가루나 결정체로 묘사되며, 금속 변성과 질병 치유는 물론 정신적 완성까지 상징한다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '기원후 헬레니즘 시기 알렉산드리아의 연금술 전통과 이슬람 연금술(자비르 이븐 하이얀의 ‘불멸의 물약 알익시르’)을 거쳐 12세기 이후 중세 라틴 유럽에서 ‘철학자의 돌’이라는 개념으로 집대성되었다. 물질적 황금 제조뿐 아니라 영혼을 불순물에서 해방하는 정신적 완성을 상징하기도 했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "기원후 헬레니즘 시기 알렉산드리아의 연금술 전통과 이슬람 연금술(자비르 이븐 하이얀의 ‘불멸의 물약 알익시르’)을 거쳐 12세기 이후 중세 라틴 유럽에서 ‘철학자의 돌’이라는 개념으로 집대성되었다. 물질적 황금 제조뿐 아니라 영혼을 불순물에서 해방하는 정신적 완성을 상징하기도 했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '연금술 문헌에서는 원초 물질(프리마 마테리아)을 아타노르 화로에 넣고 부패(니그레도, 흑) → 정화(알베도, 백) → 숙성(치트리니타스, 황) → 완성(루베도, 적)의 네 색채 단계를 거쳐 ‘위대한 작업(Magnum Opus)’ 끝에 얻는 붉은 가루나 결정체로 묘사된다. 실제 1669년 함부르크의 연금술사 헤니히 브란트가 현자의 돌을 찾으려다 인(Phosphorus)을 발견한 일화도 유명하다.'
+          "title": "전승",
+          "paragraphs": [
+            "연금술 문헌에서는 원초 물질(프리마 마테리아)을 아타노르 화로에 넣고 부패(니그레도, 흑) → 정화(알베도, 백) → 숙성(치트리니타스, 황) → 완성(루베도, 적)의 네 색채 단계를 거쳐 ‘위대한 작업(Magnum Opus)’ 끝에 얻는 붉은 가루나 결정체로 묘사된다. 실제 1669년 함부르크의 연금술사 헤니히 브란트가 현자의 돌을 찾으려다 인(Phosphorus)을 발견한 일화도 유명하다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '소설 《해리 포터와 마법사의 돌》에서는 니콜라 플라멜이 만든 영생과 황금의 붉은 돌로 대중화되었고, 만화·애니메이션 《강철의 연금술사》에서는 수많은 인간 생명을 대가로 연성하는 금기의 적색 촉매로 재해석되며 작품 전체를 관통하는 핵심 유물로 쓰였다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "소설 《해리 포터와 마법사의 돌》에서는 니콜라 플라멜이 만든 영생과 황금의 붉은 돌로 대중화되었고, 만화·애니메이션 《강철의 연금술사》에서는 수많은 인간 생명을 대가로 연성하는 금기의 적색 촉매로 재해석되며 작품 전체를 관통하는 핵심 유물로 쓰였다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 현자의 돌', url: 'https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C' },
-        { label: 'Wikipedia — Philosopher\'s stone', url: 'https://en.wikipedia.org/wiki/Philosopher%27s_stone' }
+      "refs": [
+        {
+          "label": "위키백과 — 현자의 돌",
+          "url": "https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C"
+        },
+        {
+          "label": "Wikipedia — Philosopher's stone",
+          "url": "https://en.wikipedia.org/wiki/Philosopher%27s_stone"
+        }
       ]
     }
   },
@@ -1562,145 +1716,213 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'anubis',
-    no: 34,
-    nameKo: '아누비스',
-    nameEn: 'ANUBIS',
-    nameOrig: 'Inpu / Ἄνουβις',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'phenomenon',
-    tags: ['이집트', '신격'],
-    summary: '죽은 자의 심장을 깃털과 저울에 달아 내세로 들일지 가리는 고대 이집트의 자칼 머리 장례·방부의 신.',
-    culture: ['고대 이집트 신화'],
-    origin: {
-      firstRecorded: '고왕국 피라미드 텍스트 · 《사자의 서》 파피루스',
-      culture: '고대 이집트 장례·내세 신앙',
-      spread: '이집트 전역 및 헬레니즘 지중해권',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 지하세계 신화권을 함께 이룸' },
-      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
-      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함' },
-      { targetId: 'canopic-jars', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 제151장 및 미라 방부 처리 의례에서 자칼 신 아누비스의 감독 아래 호루스의 네 아들이 장기를 봉인·수호하는 핵심 쌍' }
+    "id": "anubis",
+    "no": 34,
+    "nameKo": "아누비스",
+    "nameEn": "ANUBIS",
+    "nameOrig": "Inpu / Ἄνουβις",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "phenomenon",
+    "tags": [
+      "이집트",
+      "신격"
     ],
-    relatedIds: ['ra', 'ammit', 'eye-of-horus', 'canopic-jars'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/anubis.webp',
-      epigraph: '죽은 자의 심장은 깃털과 함께 저울에 올랐고, 가벼워야만 문턱을 넘을 수 있었다.',
-      paragraphs: [
-        '발굴팀 바디캠은 막 봉인을 푼 석실 들보에 매달린 청동 저울을 비췄다. 한쪽 접시에 말라붙은 심장 덩어리가, 반대편에 흰 깃털이 놓였는데도 수평을 이룬 대궁은 누구의 손길 없이 미동조차 하지 않았다. 잠시 뒤 석실 벽면의 자칼 머리 부조 그림자가 저울 뒤로 겹치듯 길게 늘어지며 무거운 석문 봉인 소리가 회랑 너머로 울렸다.'
+    "summary": "죽은 자의 심장을 깃털과 저울에 달아 내세로 들일지 가리는 고대 이집트의 자칼 머리 장례·방부의 신.",
+    "culture": [
+      "고대 이집트 신화"
+    ],
+    "origin": {
+      "firstRecorded": "고왕국 피라미드 텍스트 · 《사자의 서》 파피루스",
+      "culture": "고대 이집트 장례·내세 신앙",
+      "spread": "이집트 전역 및 헬레니즘 지중해권",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ra",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고왕국 《피라미드 텍스트》·《사자의 서》 두아트 지하세계 신화권을 함께 이룸"
+      },
+      {
+        "targetId": "ammit",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸"
+      },
+      {
+        "targetId": "eye-of-horus",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함"
+      },
+      {
+        "targetId": "canopic-jars",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》 제151장 및 미라 방부 처리 의례에서 자칼 신 아누비스의 감독 아래 호루스의 네 아들이 장기를 봉인·수호하는 핵심 쌍"
+      }
+    ],
+    "relatedIds": [
+      "ra",
+      "ammit",
+      "eye-of-horus",
+      "canopic-jars"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/anubis.webp",
+      "epigraph": "죽은 자의 심장은 깃털과 함께 저울에 올랐고, 가벼워야만 문턱을 넘을 수 있었다.",
+      "paragraphs": [
+        "발굴팀 바디캠은 막 봉인을 푼 석실 들보에 매달린 청동 저울을 비췄다. 한쪽 접시에 말라붙은 심장 덩어리가, 반대편에 흰 깃털이 놓였는데도 수평을 이룬 대궁은 누구의 손길 없이 미동조차 하지 않았다. 잠시 뒤 석실 벽면의 자칼 머리 부조 그림자가 저울 뒤로 겹치듯 길게 늘어지며 무거운 석문 봉인 소리가 회랑 너머로 울렸다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart.jpg (Public domain)
-      image: 'media/blue/anubis.webp',
-      caption: '《아니의 사자의 서》 파피루스 중 〈심장의 무게 달기〉 장면, 대영박물관 소장 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/anubis.webp",
+      "caption": "《아니의 사자의 서》 파피루스 중 〈심장의 무게 달기〉 장면, 대영박물관 소장 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '아누비스(Anubis)는 고대 이집트 신화에서 장례와 방부, 사자(死者)의 내세 인도를 관장하는 신이다. 미라 제작자의 수호신이자 사후 심판의 집행자로 숭배되었다.',
-            '검은 자칼 그 자체나 자칼 머리를 한 건장한 인간의 형상으로 묘사되며, 저승 재판에서 진리의 여신 마아트의 깃털과 망자의 심장을 저울에 달아 내세 입장을 판가름하는 역할을 맡는다.'
+          "title": "개요",
+          "paragraphs": [
+            "아누비스(Anubis)는 고대 이집트 신화에서 장례와 방부, 사자(死者)의 내세 인도를 관장하는 신이다. 미라 제작자의 수호신이자 사후 심판의 집행자로 숭배되었다.",
+            "검은 자칼 그 자체나 자칼 머리를 한 건장한 인간의 형상으로 묘사되며, 저승 재판에서 진리의 여신 마아트의 깃털과 망자의 심장을 저울에 달아 내세 입장을 판가름하는 역할을 맡는다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트어 이름은 ‘인푸(Inpu)’이며, 아누비스는 그리스어 ‘아노우비스(Ἄνουβις)’에서 온 표기이다. 초기에는 무덤을 지키는 신으로 숭배되었으나 중왕국 이후 오시리스 신앙이 확산되면서 오시리스의 장례를 돌본 신으로 편입되었다. 자칼이 묘지 주변을 배회하던 습성이 도상에 영향을 주었다고 흔히 해석된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트어 이름은 ‘인푸(Inpu)’이며, 아누비스는 그리스어 ‘아노우비스(Ἄνουβις)’에서 온 표기이다. 초기에는 무덤을 지키는 신으로 숭배되었으나 중왕국 이후 오시리스 신앙이 확산되면서 오시리스의 장례를 돌본 신으로 편입되었다. 자칼이 묘지 주변을 배회하던 습성이 도상에 영향을 주었다고 흔히 해석된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '《사자의 서》 125장에 따르면 죽은 자의 심장은 아누비스가 진리의 여신 마아트의 깃털과 함께 저울에 올린다. 심장이 깃털보다 가벼우면 오시리스 앞으로 나아가 내세를 얻고, 무거우면 곁에서 기다리던 괴수 암무트에게 삼켜져 영원히 소멸한다고 전해진다. 토트 신은 그 결과를 기록한다.'
+          "title": "전승",
+          "paragraphs": [
+            "《사자의 서》 125장에 따르면 죽은 자의 심장은 아누비스가 진리의 여신 마아트의 깃털과 함께 저울에 올린다. 심장이 깃털보다 가벼우면 오시리스 앞으로 나아가 내세를 얻고, 무거우면 곁에서 기다리던 괴수 암무트에게 삼켜져 영원히 소멸한다고 전해진다. 토트 신은 그 결과를 기록한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '근대 이집트학 열풍과 투탕카멘 무덤 발굴 이후 자칼 머리 신의 도상은 영화 《미이라》 시리즈, 만화·애니메이션 《유희왕》, 게임 《어쌔신 크리드 오리진스》와 《문 나이트》 등에서 저승의 심판자로 거듭 차용되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "근대 이집트학 열풍과 투탕카멘 무덤 발굴 이후 자칼 머리 신의 도상은 영화 《미이라》 시리즈, 만화·애니메이션 《유희왕》, 게임 《어쌔신 크리드 오리진스》와 《문 나이트》 등에서 저승의 심판자로 거듭 차용되었다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 아누비스', url: 'https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4' },
-        { label: 'Wikipedia — Anubis', url: 'https://en.wikipedia.org/wiki/Anubis' }
+      "refs": [
+        {
+          "label": "위키백과 — 아누비스",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%88%84%EB%B9%84%EC%8A%A4"
+        },
+        {
+          "label": "Wikipedia — Anubis",
+          "url": "https://en.wikipedia.org/wiki/Anubis"
+        }
       ]
     }
   },
   {
-    id: 'ouroboros',
-    no: 35,
-    nameKo: '우로보로스',
-    nameEn: 'OUROBOROS',
-    nameOrig: 'οὐροβόρος / Ouroboros',
-    region: 'greco-roman',
-    regionLabel: 'EGYPT · GREECE',
-    caseType: 'phenomenon',
-    tags: ['그리스', '드래곤', '변신'],
-    summary: '자신의 꼬리를 삼키며 끝없는 순환과 재생을 상징하는 고대 그리스·이집트 연금술의 뱀.',
-    culture: ['고대 이집트', '헬레니즘 그리스 연금술'],
-    origin: {
-      firstRecorded: '투탕카멘 황금 사당(기원전 14세기) · 헬레니즘 《크리소포이아》',
-      culture: '고대 이집트 내세 도상 → 헬레니즘·그리스 연금술 정착',
-      spread: '이집트·지중해·유럽 연금술 전반',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ra', type: 'influenced_by', confidence: 'probable', note: '투탕카멘 황금 사당 등 고대 이집트 태양신·내세 뱀 도상에서 선행 원형이 확인됨' },
-      { targetId: 'philosophers-stone', type: 'origin', confidence: 'confirmed', note: '헬레니즘 연금술 도상에서 출발해 서양 연금술의 현자의 돌·대업 핵심 상징으로 계승됨' },
-      { targetId: 'jormungandr', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침' }
+    "id": "ouroboros",
+    "no": 35,
+    "nameKo": "우로보로스",
+    "nameEn": "OUROBOROS",
+    "nameOrig": "οὐροβόρος / Ouroboros",
+    "region": "greco-roman",
+    "regionLabel": "EGYPT · GREECE",
+    "caseType": "phenomenon",
+    "tags": [
+      "그리스",
+      "드래곤",
+      "변신"
     ],
-    relatedIds: ['ra', 'philosophers-stone', 'jormungandr'],
-    ready: true,
-    red: {
-      image: 'media/red/ouroboros.webp',
-      epigraph: '시작과 끝이 맞물린 뱀은 제 꼬리를 삼키며 영원히 되돌아온다.',
-      paragraphs: [
-        '숲속 빈터 한가운데 스스로 끝을 문 채 땅을 파고든 완벽한 원형 그을음 고리가 발견됐다. 특이한 점은 고리 안쪽의 낙엽이었다. 반쪽은 썩어 흙으로 무너져 내린 반면, 맞은편에서는 새순처럼 푸른 잎맥이 되살아나 경계에서 맞물려 있었다.',
-        '야간 관찰 기록에는 살아 있는 짐승 하나 지나가지 않았으며, 원인 모를 김이 피어오르는 원 한가운데 지면만 이튿날 정오까지 식지 않고 있었다.'
+    "summary": "자신의 꼬리를 삼키며 끝없는 순환과 재생을 상징하는 고대 그리스·이집트 연금술의 뱀.",
+    "culture": [
+      "고대 이집트",
+      "헬레니즘 그리스 연금술"
+    ],
+    "origin": {
+      "firstRecorded": "투탕카멘 황금 사당(기원전 14세기) · 헬레니즘 《크리소포이아》",
+      "culture": "고대 이집트 내세 도상 → 헬레니즘·그리스 연금술 정착",
+      "spread": "이집트·지중해·유럽 연금술 전반",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ra",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "투탕카멘 황금 사당 등 고대 이집트 태양신·내세 뱀 도상에서 선행 원형이 확인됨"
+      },
+      {
+        "targetId": "philosophers-stone",
+        "type": "origin",
+        "confidence": "confirmed",
+        "note": "헬레니즘 연금술 도상에서 출발해 서양 연금술의 현자의 돌·대업 핵심 상징으로 계승됨"
+      },
+      {
+        "targetId": "jormungandr",
+        "type": "similar_to",
+        "confidence": "probable",
+        "note": "자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침"
+      }
+    ],
+    "relatedIds": [
+      "ra",
+      "philosophers-stone",
+      "jormungandr"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/ouroboros.webp",
+      "epigraph": "눈이 닿기도 전에 풀잎부터 재처럼 마른다.",
+      "paragraphs": [
+        "동굴 어귀 반경 몇 미터의 잡초만 하얗게 말라 죽은 자리에서 사진가가 숨진 채 발견됐다. 외상은 없었으나 몸을 낮추고 찍은 마지막 컷의 덤불 틈에 정수리가 도드라진 손바닥만 한 검은 뱀 윤곽이 남아 있었다.",
+        "감식팀은 시선 방향과 렌즈 각도가 정확히 일치한다는 점 외에는 특이사항을 적지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Serpiente_alquimica.jpg (Public domain)
-      image: 'media/blue/ouroboros.webp',
-      caption: '후기 비잔틴 그리스 연금술 필사본 속 우로보로스 삽화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/ouroboros.webp",
+      "caption": "후기 비잔틴 그리스 연금술 필사본 속 우로보로스 삽화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '우로보로스(Ouroboros)는 자신의 꼬리를 입에 문 채 원을 이루는 뱀 또는 용의 도상으로, 영원회귀와 순환, 죽음과 재생의 상징이다. 고대 이집트에서 비롯되어 그리스 연금술과 영지주의를 거쳐 유럽 전반의 상징 체계로 전해졌다.',
-            '이음새 없이 닫힌 고리 형태로 스스로를 삼키며 유지되는 모습은 시작과 끝의 일치를 시각화한 도상이며, 후대 연금술 필사본에서는 빛과 어둠이 얽힌 이색 용이나 기하학적 순환 문양으로 변주되어 물질의 영원한 순환을 뜻하게 되었다.'
+          "title": "개요",
+          "paragraphs": [
+            "우로보로스(Ouroboros)는 자신의 꼬리를 입에 문 채 원을 이루는 뱀 또는 용의 도상으로, 영원회귀와 순환, 죽음과 재생의 상징이다. 고대 이집트에서 비롯되어 그리스 연금술과 영지주의를 거쳐 유럽 전반의 상징 체계로 전해졌다.",
+            "이음새 없이 닫힌 고리 형태로 스스로를 삼키며 유지되는 모습은 시작과 끝의 일치를 시각화한 도상이며, 후대 연금술 필사본에서는 빛과 어둠이 얽힌 이색 용이나 기하학적 순환 문양으로 변주되어 물질의 영원한 순환을 뜻하게 되었다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '그리스어 ‘우로보로스’는 ‘꼬리(ourá)’와 ‘삼키는(-boros)’의 합성으로 ‘꼬리를 먹는 자’를 뜻한다. 가장 이른 사례는 투탕카멘의 황금 사당에 새겨진 《죽은 자의 서》 계열 《지하세계의 수수께끼 서》 도상으로 알려져 있으며, 헬레니즘기 이집트의 연금술 문헌 《클레오파트라의 크리소포이아》에서 ‘하나는 전부(헨 토 판)’라는 문구와 함께 정착되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "그리스어 ‘우로보로스’는 ‘꼬리(ourá)’와 ‘삼키는(-boros)’의 합성으로 ‘꼬리를 먹는 자’를 뜻한다. 가장 이른 사례는 투탕카멘의 황금 사당에 새겨진 《죽은 자의 서》 계열 《지하세계의 수수께끼 서》 도상으로 알려져 있으며, 헬레니즘기 이집트의 연금술 문헌 《클레오파트라의 크리소포이아》에서 ‘하나는 전부(헨 토 판)’라는 문구와 함께 정착되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '연금술에서는 물질이 소멸과 재생을 되풀이하며 하나의 원질로 돌아간다는 뜻으로 쓰였고, 영지주의에서는 우주의 순환과 닫힌 세계를 가리켰다. 북유럽 신화의 요르문간드가 몸으로 세계를 둘러 꼬리를 문다는 전승과 자주 비교되나 기원은 서로 별개로 본다.'
+          "title": "전승",
+          "paragraphs": [
+            "연금술에서는 물질이 소멸과 재생을 되풀이하며 하나의 원질로 돌아간다는 뜻으로 쓰였고, 영지주의에서는 우주의 순환과 닫힌 세계를 가리켰다. 북유럽 신화의 요르문간드가 몸으로 세계를 둘러 꼬리를 문다는 전승과 자주 비교되나 기원은 서로 별개로 본다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '심리학자 카를 융은 우로보로스를 자기 완결적 원형 이미지로 해석했고, 만화·애니메이션 《강철의 연금술사》에서는 호문쿨루스의 문양으로, 소설과 영화 곳곳에서는 끝없는 반복의 상징으로 널리 변주되었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "심리학자 카를 융은 우로보로스를 자기 완결적 원형 이미지로 해석했고, 만화·애니메이션 《강철의 연금술사》에서는 호문쿨루스의 문양으로, 소설과 영화 곳곳에서는 끝없는 반복의 상징으로 널리 변주되었다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 우로보로스', url: 'https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4' },
-        { label: 'Wikipedia — Ouroboros', url: 'https://en.wikipedia.org/wiki/Ouroboros' }
+      "refs": [
+        {
+          "label": "위키백과 — 우로보로스",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A1%9C%EB%B3%B4%EB%A1%9C%EC%8A%A4"
+        },
+        {
+          "label": "Wikipedia — Ouroboros",
+          "url": "https://en.wikipedia.org/wiki/Ouroboros"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'baba-yaga',
@@ -1912,69 +2134,88 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'kappa',
-    no: 39,
-    nameKo: '갓파',
-    nameEn: 'KAPPA',
-    nameOrig: '河童 / Kappa',
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '수생', '괴수', '괴담'],
-    summary: '머리 위 접시의 물이 힘의 근원이며 강가에서 사람과 말을 물속으로 끌어들이는 일본 민담의 물귀신.',
-    culture: ['일본 민속'],
-    origin: {
-      firstRecorded: '에도 시대 문헌·도감 (도리야마 세키엔 1781 등)',
-      culture: '일본 수변·물의 신 신앙 및 익사 경계 민속',
-      spread: '일본 열도 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'probable', note: '에도 시대 도리야마 세키엔 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함' }
+    "id": "kappa",
+    "no": 39,
+    "nameKo": "갓파",
+    "nameEn": "KAPPA",
+    "nameOrig": "河童 / Kappa",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "수생",
+      "괴수",
+      "괴담"
     ],
-    relatedIds: ['hyakki-yagyo'],
-    ready: true,
-    red: {
-      image: 'media/red/kappa.webp',
-      epigraph: '정수리의 물만 마르지 않으면 발목을 놓지 않았다.',
-      paragraphs: [
-        '지난 장마 기간 돌계단 아래서 익사자 세 명이 나온 뒤로는 산책로 철제 난간 위의 오이를 아무도 치우지 않는다. 관리사무소 현장 사진 속 계단 위 젖은 개체는 야생 수달로 분류되어 민원이 종결됐으며, 정수리가 움푹 팬 두개골 형태에 대해서는 별도 소견이 달리지 않았다.'
+    "summary": "머리 위 접시의 물이 힘의 근원이며 강가에서 사람과 말을 물속으로 끌어들이는 일본 민담의 물귀신.",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "에도 시대 문헌·도감 (도리야마 세키엔 1781 등)",
+      "culture": "일본 수변·물의 신 신앙 및 익사 경계 민속",
+      "spread": "일본 열도 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "hyakki-yagyo",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "에도 시대 도리야마 세키엔 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "hyakki-yagyo"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/kappa.webp",
+      "epigraph": "정수리의 물만 마르지 않으면 발목을 놓지 않았다.",
+      "paragraphs": [
+        "지난 장마 기간 돌계단 아래서 익사자 세 명이 나온 뒤로는 산책로 철제 난간 위의 오이를 아무도 치우지 않는다. 관리사무소 현장 사진 속 계단 위 젖은 개체는 야생 수달로 분류되어 민원이 종결됐으며, 정수리가 움푹 팬 두개골 형태에 대해서는 별도 소견이 달리지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Kappa_jap_myth.jpg (Public domain)
-      image: 'media/blue/kappa.webp',
-      caption: '도리야마 세키엔 《금석화도속백귀》(1781) 삽화 〈가와타로(河太郎)〉 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/kappa.webp",
+      "caption": "도리야마 세키엔 《금석화도속백귀》(1781) 삽화 〈가와타로(河太郎)〉 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '갓파(河童)는 일본 전역의 강·늪·연못에 산다고 전해지는 수생 요괴로, 사람과 가축을 물속으로 끌어들이는 위험한 존재이자 약방문과 농사를 돕는 영물로도 전해진다.',
-            '어린아이 크기 몸에 녹색이나 푸른 비늘 피부, 거북 등딱지, 짧은 부리 모양의 입과 물갈퀴를 지녔으며, 정수리에 늘 물이 담긴 접시가 있어 그 물이 쏟아지면 초자연적 괴력을 한순간에 잃고 씨름과 오이를 즐긴다고 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "갓파(河童)는 일본 전역의 강·늪·연못에 산다고 전해지는 수생 요괴로, 사람과 가축을 물속으로 끌어들이는 위험한 존재이자 약방문과 농사를 돕는 영물로도 전해진다.",
+            "어린아이 크기 몸에 녹색이나 푸른 비늘 피부, 거북 등딱지, 짧은 부리 모양의 입과 물갈퀴를 지녔으며, 정수리에 늘 물이 담긴 접시가 있어 그 물이 쏟아지면 초자연적 괴력을 한순간에 잃고 씨름과 오이를 즐긴다고 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '‘갓파’는 ‘강(川·河)의 아이(童)’라는 뜻의 ‘가와와라와’가 변한 말로 알려져 있으며 가와타로, 히효스베 등 지역별 이름이 많다. 익사 사고에 대한 경계와 물의 신 신앙, 인형을 물에 흘려 보내던 풍습 등에서 비롯되었다는 해석이 논의된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘갓파’는 ‘강(川·河)의 아이(童)’라는 뜻의 ‘가와와라와’가 변한 말로 알려져 있으며 가와타로, 히효스베 등 지역별 이름이 많다. 익사 사고에 대한 경계와 물의 신 신앙, 인형을 물에 흘려 보내던 풍습 등에서 비롯되었다는 해석이 논의된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '갓파는 머리 접시의 물이 마르거나 쏟아지면 힘을 잃는다고 하며, 그래서 정중히 인사하면 같이 고개를 숙이다 물을 흘린다는 이야기가 전해진다. 오이를 던져 주면 얌전해지고, 엉덩이의 구슬(시리코다마)을 뽑아 간다는 이야기도 있다. 규슈와 도호쿠 등에는 갓파의 미라나 손이라고 전하는 물건을 모신 사찰이 남아 있다.'
+          "title": "전승",
+          "paragraphs": [
+            "갓파는 머리 접시의 물이 마르거나 쏟아지면 힘을 잃는다고 하며, 그래서 정중히 인사하면 같이 고개를 숙이다 물을 흘린다는 이야기가 전해진다. 오이를 던져 주면 얌전해지고, 엉덩이의 구슬(시리코다마)을 뽑아 간다는 이야기도 있다. 규슈와 도호쿠 등에는 갓파의 미라나 손이라고 전하는 물건을 모신 사찰이 남아 있다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '아쿠타가와 류노스케의 소설 《갓파》와 만화·애니메이션 《게게게의 키타로》, 《나츠메 우인장》 등에서 친숙한 요괴로 자리 잡았다. 오이 속을 김으로 만 김밥을 ‘갓파마키’라 부르는 등 일상 문화에도 스며 있다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "아쿠타가와 류노스케의 소설 《갓파》와 만화·애니메이션 《게게게의 키타로》, 《나츠메 우인장》 등에서 친숙한 요괴로 자리 잡았다. 오이 속을 김으로 만 김밥을 ‘갓파마키’라 부르는 등 일상 문화에도 스며 있다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 갓파', url: 'https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C' },
-        { label: 'Wikipedia — Kappa (folklore)', url: 'https://en.wikipedia.org/wiki/Kappa_(folklore)' }
+      "refs": [
+        {
+          "label": "위키백과 — 갓파",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%93%ED%8C%8C"
+        },
+        {
+          "label": "Wikipedia — Kappa (folklore)",
+          "url": "https://en.wikipedia.org/wiki/Kappa_(folklore)"
+        }
       ]
     }
   },
@@ -2078,75 +2319,116 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'ra',
-    no: 41,
-    nameKo: '라',
-    nameEn: 'RA',
-    nameOrig: 'Rꜥ / Ra',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'phenomenon',
-    tags: ['이집트', '신격'],
-    summary: '낮에는 하늘 배로 천공을, 밤에는 지하세계를 건너며 매일 태양을 되살리는 고대 이집트의 태양신.',
-    culture: ['고대 이집트 신화'],
-    origin: {
-      firstRecorded: '고왕국 제5왕조 《피라미드 텍스트》 · 헬리오폴리스 신학',
-      culture: '고대 이집트 헬리오폴리스 태양 신앙',
-      spread: '이집트 전역 및 누비아·헬레니즘 지중해권',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'apep', type: 'influenced_by', confidence: 'confirmed', note: '《암두앗》·〈아펩 타도의 서〉에서 매일 밤 두아트를 항해하며 격돌하는 태양과 혼돈의 대립 쌍' },
-      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '고왕국 《피라미드 텍스트》·《사자의 서》 두아트 내세 신화권의 핵심 주신격' },
-      { targetId: 'ouroboros', type: 'origin', confidence: 'probable', note: '투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함' },
-      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨' }
+    "id": "ra",
+    "no": 41,
+    "nameKo": "라",
+    "nameEn": "RA",
+    "nameOrig": "Rꜥ / Ra",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "phenomenon",
+    "tags": [
+      "이집트",
+      "신격"
     ],
-    relatedIds: ['apep', 'anubis', 'ouroboros', 'eye-of-horus'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/ra.webp',
-      epigraph: '정오의 태양은 하늘의 뱃길을 좇아 나아갔으나, 지평선 아래 뱀의 그림자가 그 빛을 감아 끌어내렸다.',
-      paragraphs: [
-        '사막 기상 감시탑의 정오 프레임에서 빛나던 태양이 항로를 잃은 듯 아래로 처지며, 검붉은 뱀처럼 굽이치는 대기 띠가 태양 원반을 지평선 쪽으로 끌어당겼다. 같은 시각 관측 마스트의 그림자는 두 방향으로 찢어져 흔들렸고, 태양이 어둠을 뚫고 다시 솟아오르기 전까지 사막 기온은 한밤의 수치 아래로 얼어붙었다.'
+    "summary": "낮에는 하늘 배로 천공을, 밤에는 지하세계를 건너며 매일 태양을 되살리는 고대 이집트의 태양신.",
+    "culture": [
+      "고대 이집트 신화"
+    ],
+    "origin": {
+      "firstRecorded": "고왕국 제5왕조 《피라미드 텍스트》 · 헬리오폴리스 신학",
+      "culture": "고대 이집트 헬리오폴리스 태양 신앙",
+      "spread": "이집트 전역 및 누비아·헬레니즘 지중해권",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "apep",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《암두앗》·〈아펩 타도의 서〉에서 매일 밤 두아트를 항해하며 격돌하는 태양과 혼돈의 대립 쌍"
+      },
+      {
+        "targetId": "anubis",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고왕국 《피라미드 텍스트》·《사자의 서》 두아트 내세 신화권의 핵심 주신격"
+      },
+      {
+        "targetId": "ouroboros",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "투탕카멘 황금 사당의 태양신을 두른 뱀 도상 등 이집트 내세 뱀 도상이 후대 우로보로스 형성에 선행함"
+      },
+      {
+        "targetId": "eye-of-horus",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨"
+      }
+    ],
+    "relatedIds": [
+      "apep",
+      "anubis",
+      "ouroboros",
+      "eye-of-horus"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/ra.webp",
+      "epigraph": "정오의 태양은 하늘의 뱃길을 좇아 나아갔으나, 지평선 아래 뱀의 그림자가 그 빛을 감아 끌어내렸다.",
+      "paragraphs": [
+        "사막 기상 감시탑의 정오 프레임에서 빛나던 태양이 항로를 잃은 듯 아래로 처지며, 검붉은 뱀처럼 굽이치는 대기 띠가 태양 원반을 지평선 쪽으로 끌어당겼다. 같은 시각 관측 마스트의 그림자는 두 방향으로 찢어져 흔들렸고, 태양이 어둠을 뚫고 다시 솟아오르기 전까지 사막 기온은 한밤의 수치 아래로 얼어붙었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Ra-Horakhty,_Wallis_Budge.jpg (Public domain)
-      image: 'media/blue/ra.webp',
-      caption: 'E. A. 월리스 버지 《이집트인의 신들》(1904) 수록 〈라-호라크티〉 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/ra.webp",
+      "caption": "E. A. 월리스 버지 《이집트인의 신들》(1904) 수록 〈라-호라크티〉 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '라(Ra)는 고대 이집트 신화의 태양신으로, 헬리오폴리스 신학에서 세계와 신들을 낳은 창조의 근원으로 숭배되었다.',
-            '매의 머리 위에 붉은 태양 원반과 성스러운 코브라(우라에우스)를 얹은 모습으로 그려지며, 낮에는 만제트 배로 하늘을 건너고 밤에는 메센케트 배로 지하세계를 건너며 매일 태양을 되살린다.'
+          "title": "개요",
+          "paragraphs": [
+            "라(Ra)는 고대 이집트 신화의 태양신으로, 헬리오폴리스 신학에서 세계와 신들을 낳은 창조의 근원으로 숭배되었다.",
+            "매의 머리 위에 붉은 태양 원반과 성스러운 코브라(우라에우스)를 얹은 모습으로 그려지며, 낮에는 만제트 배로 하늘을 건너고 밤에는 메센케트 배로 지하세계를 건너며 매일 태양을 되살린다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트어 이름 ‘레(Rꜥ)’는 태양 자체를 뜻하는 말로 알려져 있다. 고왕국 제5왕조 왕들이 ‘라의 아들’ 칭호를 쓰며 국가 신앙의 중심으로 올라섰고, 이후 중왕국과 신왕국을 거치며 아몬과 결합해 제국의 최고신이 되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트어 이름 ‘레(Rꜥ)’는 태양 자체를 뜻하는 말로 알려져 있다. 고왕국 제5왕조 왕들이 ‘라의 아들’ 칭호를 쓰며 국가 신앙의 중심으로 올라섰고, 이후 중왕국과 신왕국을 거치며 아몬과 결합해 제국의 최고신이 되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '라는 낮에는 만제트 배, 밤에는 메센케트 배를 타고 하늘과 지하세계를 건넌다고 전해진다. 밤의 항해에서 혼돈의 뱀 아포피스가 배를 덮치지만 신들이 이를 물리치고, 라는 새벽에 다시 떠오른다. 이 이야기는 《암두앗》과 《사자의 서》 등 장례 문헌에 상세히 실려 있다.'
+          "title": "전승",
+          "paragraphs": [
+            "라는 낮에는 만제트 배, 밤에는 메센케트 배를 타고 하늘과 지하세계를 건넌다고 전해진다. 밤의 항해에서 혼돈의 뱀 아포피스가 배를 덮치지만 신들이 이를 물리치고, 라는 새벽에 다시 떠오른다. 이 이야기는 《암두앗》과 《사자의 서》 등 장례 문헌에 상세히 실려 있다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '영화 《스타게이트》(1994)에서 라는 외계 지배자로 재해석되었고, 만화·카드게임 《유희왕》의 신 카드 〈라의 익신룡〉 등으로 대중에 알려졌다. 태양 원반과 매 머리 도상은 이집트를 상징하는 이미지로 널리 쓰인다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "영화 《스타게이트》(1994)에서 라는 외계 지배자로 재해석되었고, 만화·카드게임 《유희왕》의 신 카드 〈라의 익신룡〉 등으로 대중에 알려졌다. 태양 원반과 매 머리 도상은 이집트를 상징하는 이미지로 널리 쓰인다."
           ]
         }
       ],
-      refs: [
-        { label: 'Mercer — The Pyramid Texts (Sacred Texts Archive)', url: 'https://sacred-texts.com/egy/pyt/index.htm' },
-        { label: 'E. A. Wallis Budge — The Gods of the Egyptians (1904, Internet Archive)', url: 'https://archive.org/details/cu31924092320518' },
-        { label: '위키백과 — 라', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)' },
-        { label: 'Wikipedia — Ra', url: 'https://en.wikipedia.org/wiki/Ra' }
+      "refs": [
+        {
+          "label": "Mercer — The Pyramid Texts (Sacred Texts Archive)",
+          "url": "https://sacred-texts.com/egy/pyt/index.htm"
+        },
+        {
+          "label": "E. A. Wallis Budge — The Gods of the Egyptians (1904, Internet Archive)",
+          "url": "https://archive.org/details/cu31924092320518"
+        },
+        {
+          "label": "위키백과 — 라",
+          "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC_(%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0%ED%99%94)"
+        },
+        {
+          "label": "Wikipedia — Ra",
+          "url": "https://en.wikipedia.org/wiki/Ra"
+        }
       ]
     }
   },
@@ -2219,73 +2501,105 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'taotie',
-    no: 43,
-    nameKo: '도철',
-    nameEn: 'TAOTIE',
-    nameOrig: '饕餮',
-    region: 'east-asia',
-    regionLabel: 'CHINA',
-    caseType: 'entity',
-    tags: ['중국', '괴수'],
-    summary: '양의 몸과 호랑이 이빨, 겨드랑이의 눈을 지닌 채 만물을 집어삼키다 제 몸까지 해쳤다는 고대 중국의 탐식 흉수.',
-    culture: ['중국 고대 《산해경》·청동기 신화 계보'],
-    origin: {
-      firstRecorded: '선진 문헌 《좌전》·《여씨춘추》·《산해경》 북산경(포효) 및 상·주 청동기 도철문',
-      culture: '고대 중국 상·주대 제사 도상 및 사흉(四凶) 설화',
-      spread: '중국 전역 및 동아시아 한자 문화권',
-      certainty: 'probable'
-    },
-    relations: [
-      { targetId: 'xingtian', type: 'influenced_by', confidence: 'confirmed', note: '《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무신/무두)을 공유함' },
-      { targetId: 'hundun', type: 'influenced_by', confidence: 'confirmed', note: '《춘추좌씨전》과 고대 중국 전승에서 도철·혼돈·궁기·도올이 세상을 어지럽히는 ‘사흉(四凶)’ 계보로 묶여 전해짐' },
-      { targetId: 'xiwangmu', type: 'influenced_by', confidence: 'probable', note: '동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함' }
+    "id": "taotie",
+    "no": 43,
+    "nameKo": "도철",
+    "nameEn": "TAOTIE",
+    "nameOrig": "饕餮",
+    "region": "east-asia",
+    "regionLabel": "CHINA",
+    "caseType": "entity",
+    "tags": [
+      "중국",
+      "괴수"
     ],
-    relatedIds: ['xingtian', 'hundun', 'xiwangmu'],
-    ready: true,
-    red: {
-      image: 'media/red/taotie.webp',
-      epigraph: '만물을 삼키고도 모자라 제 아랫몸마저 먹었다.',
-      paragraphs: [
-        '폐쇄된 광산 갱도 안쪽에서 끊어질 듯 우는 아기 소리가 들린다는 신고에, 조사팀은 사람 대신 탐사 로버를 먼저 들여보냈다.',
-        '약한 작업등 불빛 끝 바위 모서리 뒤로 거대한 짐승의 윗턱과 겨드랑이 위치에서 번득이는 두 눈이 찰나 스쳤다. 통신이 끊기기 직전 화면 바닥에는 제 살점이 뜯긴 듯 부서진 바위와 짐승 뼈가 사방으로 흩어져 있었다.'
+    "summary": "양의 몸과 호랑이 이빨, 겨드랑이의 눈을 지닌 채 만물을 집어삼키다 제 몸까지 해쳤다는 고대 중국의 탐식 흉수.",
+    "culture": [
+      "중국 고대 《산해경》·청동기 신화 계보"
+    ],
+    "origin": {
+      "firstRecorded": "선진 문헌 《좌전》·《여씨춘추》·《산해경》 북산경(포효) 및 상·주 청동기 도철문",
+      "culture": "고대 중국 상·주대 제사 도상 및 사흉(四凶) 설화",
+      "spread": "중국 전역 및 동아시아 한자 문화권",
+      "certainty": "probable"
+    },
+    "relations": [
+      {
+        "targetId": "xingtian",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무신/무두)을 공유함"
+      },
+      {
+        "targetId": "hundun",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《춘추좌씨전》과 고대 중국 전승에서 도철·혼돈·궁기·도올이 세상을 어지럽히는 ‘사흉(四凶)’ 계보로 묶여 전해짐"
+      },
+      {
+        "targetId": "xiwangmu",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "xingtian",
+      "hundun",
+      "xiwangmu"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/taotie.webp",
+      "epigraph": "만물을 삼키고도 모자라 제 아랫몸마저 먹었다.",
+      "paragraphs": [
+        "폐쇄된 광산 갱도 안쪽에서 끊어질 듯 우는 아기 소리가 들린다는 신고에, 조사팀은 사람 대신 탐사 로버를 먼저 들여보냈다.",
+        "약한 작업등 불빛 끝 바위 모서리 뒤로 거대한 짐승의 윗턱과 겨드랑이 위치에서 번득이는 두 눈이 찰나 스쳤다. 통신이 끊기기 직전 화면 바닥에는 제 살점이 뜯긴 듯 부서진 바위와 짐승 뼈가 사방으로 흩어져 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Ding_Taotie_Face.jpg (CC0 1.0)
-      image: 'media/blue/taotie.webp',
-      caption: '서주(西周) 시대 청동 정(鼎)에 새겨진 도철문(饕餮紋), 뤄양 박물관 소장 (CC0 1.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/taotie.webp",
+      "caption": "서주(西周) 시대 청동 정(鼎)에 새겨진 도철문(饕餮紋), 뤄양 박물관 소장 (CC0 1.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '도철(饕餮)은 고대 중국 전설에서 혼돈·궁기·도올과 함께 ‘사흉(四凶)’으로 꼽히는 탐욕의 흉수다. 상(商)·주(周) 시대 청동 제기에 새겨진 도철문과 결부되며 끝없는 식탐과 그로 인한 자멸을 상징한다.',
-            '문헌에서는 양의 몸에 사람의 얼굴을 하고 겨드랑이 밑에 두 눈이 달렸으며 호랑이 이빨과 아기 울음소리를 지녔다고 기록되고, 청동기 도상에서는 아래턱 없이 거대한 눈과 뿔·발톱만 좌우 대칭으로 강조된 짐승 얼굴 문양으로 나타난다.'
+          "title": "개요",
+          "paragraphs": [
+            "도철(饕餮)은 고대 중국 전설에서 혼돈·궁기·도올과 함께 ‘사흉(四凶)’으로 꼽히는 탐욕의 흉수다. 상(商)·주(周) 시대 청동 제기에 새겨진 도철문과 결부되며 끝없는 식탐과 그로 인한 자멸을 상징한다.",
+            "문헌에서는 양의 몸에 사람의 얼굴을 하고 겨드랑이 밑에 두 눈이 달렸으며 호랑이 이빨과 아기 울음소리를 지녔다고 기록되고, 청동기 도상에서는 아래턱 없이 거대한 눈과 뿔·발톱만 좌우 대칭으로 강조된 짐승 얼굴 문양으로 나타난다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '《좌전》에서는 재물과 음식을 탐하는 불초한 악신으로 적혔고, 《여씨춘추》는 “주나라 솥에 새긴 도철은 머리는 있으나 몸이 없고, 사람을 삼키려다 삼키기도 전에 제 몸까지 해쳤다”고 풀이했다. 《산해경》 북산경의 포효(狍鴞) 역시 양의 몸에 사람 얼굴, 겨드랑이 아래 눈, 호랑이 이빨과 아기 울음소리를 지닌 식인 짐승으로 기록돼 도철의 원형으로 본다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "《좌전》에서는 재물과 음식을 탐하는 불초한 악신으로 적혔고, 《여씨춘추》는 “주나라 솥에 새긴 도철은 머리는 있으나 몸이 없고, 사람을 삼키려다 삼키기도 전에 제 몸까지 해쳤다”고 풀이했다. 《산해경》 북산경의 포효(狍鴞) 역시 양의 몸에 사람 얼굴, 겨드랑이 아래 눈, 호랑이 이빨과 아기 울음소리를 지닌 식인 짐승으로 기록돼 도철의 원형으로 본다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '명대의 《승암집》 등에서는 도철을 용의 아홉 아들(용생구자) 가운데 음식과 술을 좋아하는 존재로 편입시켜 솥 뚜껑에 새기는 장식의 유래로 설명했다. 송대 이후 학자들은 청동기에 새긴 무서운 얼굴이 사악한 기운을 물리치는 벽사이자, 탐욕을 경계하라는 경고의 표식이었다고 해석했다.'
+          "title": "전승",
+          "paragraphs": [
+            "명대의 《승암집》 등에서는 도철을 용의 아홉 아들(용생구자) 가운데 음식과 술을 좋아하는 존재로 편입시켜 솥 뚜껑에 새기는 장식의 유래로 설명했다. 송대 이후 학자들은 청동기에 새긴 무서운 얼굴이 사악한 기운을 물리치는 벽사이자, 탐욕을 경계하라는 경고의 표식이었다고 해석했다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '현대 대중문화에서는 무엇이든 집어삼키는 폭식과 탐욕의 화신으로 자주 변주된다. 영화 《그레이트 월》(2016)에서는 60년마다 떼를 지어 침공하는 괴수 군단으로 등장했으며, 《여신전생》·《동방강욕이문》·《원신》 등 게임과 애니메이션에서도 대죄나 흉수의 대표 격으로 활용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "현대 대중문화에서는 무엇이든 집어삼키는 폭식과 탐욕의 화신으로 자주 변주된다. 영화 《그레이트 월》(2016)에서는 60년마다 떼를 지어 침공하는 괴수 군단으로 등장했으며, 《여신전생》·《동방강욕이문》·《원신》 등 게임과 애니메이션에서도 대죄나 흉수의 대표 격으로 활용된다."
           ]
         }
       ],
-      refs: [
-        { label: '中國哲學書電子化計劃 — 《산해경》 북산경(포효)', url: 'https://ctext.org/shan-hai-jing/bei-shan-jing/zh' },
-        { label: 'Encyclopaedia Britannica — Taotie', url: 'https://www.britannica.com/art/taotie' },
-        { label: 'Wikipedia — Taotie', url: 'https://en.wikipedia.org/wiki/Taotie' }
+      "refs": [
+        {
+          "label": "中國哲學書電子化計劃 — 《산해경》 북산경(포효)",
+          "url": "https://ctext.org/shan-hai-jing/bei-shan-jing/zh"
+        },
+        {
+          "label": "Encyclopaedia Britannica — Taotie",
+          "url": "https://www.britannica.com/art/taotie"
+        },
+        {
+          "label": "Wikipedia — Taotie",
+          "url": "https://en.wikipedia.org/wiki/Taotie"
+        }
       ]
     }
   },
@@ -2567,220 +2881,314 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'ammit',
-    no: 48,
-    nameKo: '아미트',
-    nameEn: 'AMMIT',
-    nameOrig: 'ꜥm-mwt / Ammit',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'entity',
-    tags: ['이집트', '괴수', '키메라'],
-    summary: '사후 심판에서 깃털보다 무거운 죄인의 심장을 삼켜 두 번째 죽음으로 영원히 소멸시키는 고대 이집트의 합성 괴수.',
-    culture: ['고대 이집트 《사자의 서》·내세 심판 신앙'],
-    origin: {
-      firstRecorded: '신왕국 제18왕조 《사자의 서》(아멘호테프 3세·후네페르 파피루스 등)',
-      culture: '고대 이집트 두아트(지하세계) 마아트 법정 전승',
-      spread: '이집트 전역 장례 파피루스 및 지중해 박물관 소장 유물',
-      certainty: 'confirmed'
+    "id": "ammit",
+    "no": 48,
+    "nameKo": "아미트",
+    "nameEn": "AMMIT",
+    "nameOrig": "ꜥm-mwt / Ammit",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "entity",
+    "tags": [
+      "이집트",
+      "괴수",
+      "키메라"
+    ],
+    "summary": "사후 심판에서 깃털보다 무거운 죄인의 심장을 삼켜 두 번째 죽음으로 영원히 소멸시키는 고대 이집트의 합성 괴수.",
+    "culture": [
+      "고대 이집트 《사자의 서》·내세 심판 신앙"
+    ],
+    "origin": {
+      "firstRecorded": "신왕국 제18왕조 《사자의 서》(아멘호테프 3세·후네페르 파피루스 등)",
+      "culture": "고대 이집트 두아트(지하세계) 마아트 법정 전승",
+      "spread": "이집트 전역 장례 파피루스 및 지중해 박물관 소장 유물",
+      "certainty": "confirmed"
     },
-    relations: [
-      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸' },
-      { targetId: 'heart-scarab', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부' },
-      { targetId: 'osiris', type: 'influenced_by', confidence: 'confirmed', note: '두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함' },
+    "relations": [
       {
-        targetId: 'taweret',
-        type: 'influenced_by',
-        confidence: 'confirmed',
-        note: '하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함'
+        "targetId": "anubis",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》 심장의 무게 달기 장면에서 심판 집행(아누비스)과 소멸 집행(아미트)의 짝을 이룸"
+      },
+      {
+        "targetId": "heart-scarab",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부"
+      },
+      {
+        "targetId": "osiris",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함"
+      },
+      {
+        "targetId": "taweret",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함"
       }
     ],
-    relatedIds: ['anubis', 'heart-scarab', 'osiris', 'taweret'],
-    ready: true,
-    red: {
-      image: 'media/red/ammit.webp',
-      epigraph: '심장이 깃털보다 무거우면 두 번째 죽음이 온다.',
-      paragraphs: [
-        '고대 석실을 불법 도굴하다 붕괴에 갇힌 공범이 구조대에게 넘겨지기 직전 남긴 바디캠 기록이다. 공범을 배신하고 유물 상자만 챙겨 빠져나가려던 주범의 심박 센서가 외상이나 질식 징후 없이 갑자기 0으로 멎은 지 3초 뒤, 부서진 석회암 기둥 사이 어둠에서 돌 바닥을 긁는 듯한 마찰음이 터졌다.',
-        '손전등 불빛이 먼지 너머 쓰러진 부조 틈을 비춘 순간 악어의 긴 주둥이에 사자의 갈기와 하마 몸통을 한 거수가 웅크리고 있었고, 구조대가 잔해를 치웠을 때 주범의 시신만은 늑골 안쪽 흉강이 텅 빈 채 발견됐다.'
+    "relatedIds": [
+      "anubis",
+      "heart-scarab",
+      "osiris",
+      "taweret"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/ammit.webp",
+      "epigraph": "깃털보다 무거운 마음은 두 번의 침묵을 맞는다.",
+      "paragraphs": [
+        "무너진 석실 내부 수색 기록에 남은 짧은 바디캠 클립이다. 유물 상자만 들고 먼저 빠져나가려던 침입자의 생체 신호가 외상 없이 갑자기 멎었고, 곧 부조 틈 너머에서 돌을 긁는 마찰음이 이어졌다.",
+        "손전등 끝엔 악어 주둥이와 사자 갈기, 하마 몸통이 겹친 윤곽이 비쳤으며 구조팀 도착 뒤엔 상자만 그대로 남겨져 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg (Public domain)
-      image: 'media/blue/ammit.webp',
-      caption: '아멘호테프 3세 시기(기원전 14세기) 《사자의 서》 파피루스에 그려진 초기 아미트 도상 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/ammit.webp",
+      "caption": "아멘호테프 3세 시기(기원전 14세기) 《사자의 서》 파피루스에 그려진 초기 아미트 도상 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '아미트(Ammit, 암무트)는 고대 이집트 장례 문헌 《사자의 서》에서 죽은 자의 영혼이 오시리스의 법정에 섰을 때 심판의 저울 아래 웅크리고 기다리는 괴수다. 죄가 무거운 심장을 먹어 치워 영혼을 소멸시키는 역할을 맡는다.',
-            '나일강의 가장 치명적인 세 맹수를 결합해 악어의 머리, 사자 또는 표범의 상반신과 갈기, 하마의 엉덩이와 뒷다리를 한 몸에 지닌 합성 괴수 도상으로 그려진다.'
+          "title": "개요",
+          "paragraphs": [
+            "아미트(Ammit, 암무트)는 고대 이집트 장례 문헌 《사자의 서》에서 죽은 자의 영혼이 오시리스의 법정에 섰을 때 심판의 저울 아래 웅크리고 기다리는 괴수다. 죄가 무거운 심장을 먹어 치워 영혼을 소멸시키는 역할을 맡는다.",
+            "나일강의 가장 치명적인 세 맹수를 결합해 악어의 머리, 사자 또는 표범의 상반신과 갈기, 하마의 엉덩이와 뒷다리를 한 몸에 지닌 합성 괴수 도상으로 그려진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트어 ‘아므-무트(ꜥm-mwt)’는 ‘죽은 자를 삼키는 자’ 또는 ‘심장을 먹는 자’라는 뜻이다. 고대 이집트인들이 나일강 유역에서 가장 두려워하던 세 맹수인 악어·사자·하마의 신체 부위를 결합해, 인간이 마주할 수 있는 가장 치명적인 위협을 형상화한 도상으로 신왕국 시대 파피루스부터 본격적으로 등장한다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트어 ‘아므-무트(ꜥm-mwt)’는 ‘죽은 자를 삼키는 자’ 또는 ‘심장을 먹는 자’라는 뜻이다. 고대 이집트인들이 나일강 유역에서 가장 두려워하던 세 맹수인 악어·사자·하마의 신체 부위를 결합해, 인간이 마주할 수 있는 가장 치명적인 위협을 형상화한 도상으로 신왕국 시대 파피루스부터 본격적으로 등장한다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '사후 심판에서 아누비스가 진실의 여신 마아트의 깃털과 망자의 심장을 저울에 달 때, 심장이 깃털보다 무겁거나 균형을 잃으면 아미트가 즉시 그 심장을 삼킨다고 믿었다. 심장을 잃은 영혼은 오시리스의 영원한 낙원 아아루에 들지 못한 채 불길의 호수에서 ‘두 번째 죽음’을 맞아 존재 자체가 영원히 소멸된다고 전해진다. 신으로 숭배받기보다는 내세의 공포를 일깨우는 경계자였다.'
+          "title": "전승",
+          "paragraphs": [
+            "사후 심판에서 아누비스가 진실의 여신 마아트의 깃털과 망자의 심장을 저울에 달 때, 심장이 깃털보다 무겁거나 균형을 잃으면 아미트가 즉시 그 심장을 삼킨다고 믿었다. 심장을 잃은 영혼은 오시리스의 영원한 낙원 아아루에 들지 못한 채 불길의 호수에서 ‘두 번째 죽음’을 맞아 존재 자체가 영원히 소멸된다고 전해진다. 신으로 숭배받기보다는 내세의 공포를 일깨우는 경계자였다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '고대 이집트의 심장 저울 도상과 함께 각종 다큐멘터리와 판타지 작품에 널리 등장한다. 마블 코믹스 및 드라마 《문 나이트》에서는 악어 머리의 여신으로 각색되어 주요 적대자 아서 해로우가 섬기는 심판자로 그려졌으며, 《유희왕》·《페르소나》 등 게임에서도 이집트 계열 소환수·악마로 활용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "고대 이집트의 심장 저울 도상과 함께 각종 다큐멘터리와 판타지 작품에 널리 등장한다. 마블 코믹스 및 드라마 《문 나이트》에서는 악어 머리의 여신으로 각색되어 주요 적대자 아서 해로우가 섬기는 심판자로 그려졌으며, 《유희왕》·《페르소나》 등 게임에서도 이집트 계열 소환수·악마로 활용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikimedia Commons — Early Ammit (Book of the Dead)', url: 'https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg' },
-        { label: 'Internet Archive — E. A. W. Budge, The Book of the Dead (1895)', url: 'https://archive.org/stream/TheBookOfTheDead-Budge-1895/TheBookOfTheDead-Budge-1895_djvu.txt' },
-        { label: 'Wikipedia — Ammit', url: 'https://en.wikipedia.org/wiki/Ammit' }
+      "refs": [
+        {
+          "label": "Wikimedia Commons — Early Ammit (Book of the Dead)",
+          "url": "https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg"
+        },
+        {
+          "label": "Internet Archive — E. A. W. Budge, The Book of the Dead (1895)",
+          "url": "https://archive.org/stream/TheBookOfTheDead-Budge-1895/TheBookOfTheDead-Budge-1895_djvu.txt"
+        },
+        {
+          "label": "Wikipedia — Ammit",
+          "url": "https://en.wikipedia.org/wiki/Ammit"
+        }
+      ]
+    },
+    "hidden": false,
+    "aliases": []
+  },
+  {
+    "id": "vetala",
+    "no": 49,
+    "nameKo": "베탈라",
+    "nameEn": "VETALA",
+    "nameOrig": "वेताल / Vetāla",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "entity",
+    "tags": [
+      "인도",
+      "언데드",
+      "유령",
+      "괴담"
+    ],
+    "summary": "화장터의 시신에 깃들어 나무에 거꾸로 매달린 채 산 자에게 도덕적 난제를 던진다는 인도 설화의 시귀(屍鬼).",
+    "culture": [
+      "인도 산스크리트 문학·힌두 민속 설화"
+    ],
+    "origin": {
+      "firstRecorded": "소마데바 《카타사리트사가》(11세기) 수록 《베탈라판차빈샤티》 및 산스크리트 설화집",
+      "culture": "고대·중세 인도 화장터 영혼·시귀 민속",
+      "spread": "인도 전역 및 티베트·히말라야 불교 설화권",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "naga",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함"
+      },
+      {
+        "targetId": "rakshasa",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "naga",
+      "rakshasa"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/vetala.webp",
+      "epigraph": "거꾸로 매달린 입술이 열리면 넋이 어깨를 파고든다.",
+      "paragraphs": [
+        "바람 한 점 없던 자정, 마을 외곽 고목의 굵은 가지 아래로 수의에 싸인 인영 하나가 거꾸로 매달린 채 천천히 흔들리고 있었다.",
+        "조명을 비추자 찢어진 옷자락 사이로 흰자위가 드러나며 거친 쇳소리가 겹쳐졌고, 눈을 깜박인 사이 나뭇가지 아래에는 밧줄 흔적조차 없이 빈 어둠만 남았다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/vetala.webp",
+      "caption": "인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "베탈라(Vetāla)는 힌두 신화와 인도 민간 설화에서 묘지나 화장터에 버려진 시체에 깃들어 활동하는 초자연적 존재다.",
+            "시신의 부패를 멈춘 채 박쥐처럼 나무에 거꾸로 매달려 지내며, 기괴하게 뒤틀리거나 빛나는 눈을 한 시체 형상으로 나타나 생전 이상의 지혜와 과거·미래를 꿰뚫는 수수께끼로 인간과 지략을 겨룬다고 전해진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "산스크리트어 ‘베탈라(वेताल)’는 ‘시신을 차지해 움직이는 영’을 가리키며, 근대 영어권 번역 과정에서 뱀파이어(Vampire)나 구울(Ghoul)에 빗대어 소개되기도 했다. 가장 이른 문학적 결실로는 11세기 카슈미르의 시인 소마데바가 엮은 설화 대집 《카타사리트사가(이야기의 바다)》 속 《베탈라판차빈샤티(베탈라의 25가지 이야기)》가 꼽힌다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "전설에 따르면 비크라마디티야 왕은 한 주술사의 부탁을 받고 화장터의 시리샤 나무에 거꾸로 매달린 시신을 등에 업어 옮기려 했다. 그러나 시신 속 베탈라는 묵언의 계율을 틈타 기묘한 이야기를 들려준 뒤 마지막마다 도덕적 수수께끼를 던졌고, 왕이 답을 말하는 순간 시신은 다시 나무 위로 날아가 매달리곤 했다. 스물다섯 번째 질문 끝에 왕이 침묵하자 베탈라는 왕의 지혜를 인정하고 주술사의 흉계를 미리 일러주었다고 한다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "리처드 프랜시스 버턴의 영문 번역본 《비크람과 뱀파이어》(1870)를 통해 서구에도 널리 알려졌고, 인도에서는 1985년 인기 TV 드라마 《비크람 아우르 베탈》로 방영돼 국민적 설화로 자리 잡았다. 《던전 앤 드래곤》과 《여신전생》·《페이트》 등 현대 게임에서도 시체에 깃든 영적 언데드나 지적인 요괴로 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Wikimedia Commons — Medieval Vetal sculpture from Sarzora, Goa",
+          "url": "https://commons.wikimedia.org/wiki/File:Vetal,_epoca_medievale,_da_sarzora,_goa.jpg"
+        },
+        {
+          "label": "Project Gutenberg — Vikram and the Vampire (Burton, 1870)",
+          "url": "https://www.gutenberg.org/files/2400/2400-h/2400-h.htm"
+        },
+        {
+          "label": "Wikipedia — Vetala",
+          "url": "https://en.wikipedia.org/wiki/Vetala"
+        },
+        {
+          "label": "Wikipedia — Vetala Panchavimshati",
+          "url": "https://en.wikipedia.org/wiki/Vetala_Panchavimshati"
+        }
       ]
     }
   },
   {
-    id: 'vetala',
-    no: 49,
-    nameKo: '베탈라',
-    nameEn: 'VETALA',
-    nameOrig: 'वेताल / Vetāla',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'entity',
-    tags: ['인도', '언데드', '유령', '괴담'],
-    summary: '화장터의 시신에 깃들어 나무에 거꾸로 매달린 채 산 자에게 도덕적 난제를 던진다는 인도 설화의 시귀(屍鬼).',
-    culture: ['인도 산스크리트 문학·힌두 민속 설화'],
-    origin: {
-      firstRecorded: '소마데바 《카타사리트사가》(11세기) 수록 《베탈라판차빈샤티》 및 산스크리트 설화집',
-      culture: '고대·중세 인도 화장터 영혼·시귀 민속',
-      spread: '인도 전역 및 티베트·히말라야 불교 설화권',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'naga', type: 'influenced_by', confidence: 'probable', note: '《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함' },
-      { targetId: 'rakshasa', type: 'influenced_by', confidence: 'probable', note: '고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함' }
+    "id": "lamashtu",
+    "no": 50,
+    "nameKo": "라마슈투",
+    "nameEn": "LAMASHTU",
+    "nameOrig": "Lamaštu / Dimme",
+    "region": "middle-east",
+    "regionLabel": "MESOPOTAMIA",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "악마",
+      "키메라"
     ],
-    relatedIds: ['naga', 'rakshasa'],
-    ready: true,
-    red: {
-      image: 'media/red/vetala.webp',
-      epigraph: '거꾸로 매달린 입술이 열리면 넋이 어깨를 파고든다.',
-      paragraphs: [
-        '바람 한 점 없던 자정, 마을 외곽 고목의 굵은 가지 아래로 수의에 싸인 인영 하나가 거꾸로 매달린 채 천천히 흔들리고 있었다.',
-        '조명을 비추자 찢어진 옷자락 사이로 흰자위가 드러나며 거친 쇳소리가 겹쳐졌고, 눈을 깜박인 사이 나뭇가지 아래에는 밧줄 흔적조차 없이 빈 어둠만 남았다.'
+    "summary": "사자의 머리와 당나귀의 이빨, 맹금류의 발톱을 지니고 산모와 갓난아기를 노려 파주주 부적으로 퇴치하던 고대 메소포타미아의 여악마.",
+    "culture": [
+      "고대 수메르·바빌로니아·아시리아 메소포타미아 신화"
+    ],
+    "origin": {
+      "firstRecorded": "고바빌로니아 시대 설형문자 주술 서판 및 신아시리아 청동 호신 부적(기원전 1천년기)",
+      "culture": "고대 메소포타미아 역병·출산 수호 및 구마 주술 전통",
+      "spread": "메소포타미아 전역(수메르·아카드·아시리아)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "pazuzu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "메소포타미아 청동 부적에서 라마슈투를 쫓기 위해 맞세워 불러내던 대립 악령 계보"
+      },
+      {
+        "targetId": "lilith",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 메소포타미아에서 밤에 찾아와 산모와 갓난아이를 위협하던 여악마 라마슈투와 릴리투·아르닷 릴리 계보를 역사적으로 공유함"
+      }
+    ],
+    "relatedIds": [
+      "pazuzu",
+      "lilith"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/lamashtu.webp",
+      "epigraph": "산모 곁 어둠에 당나귀 귀가 보이면 빈 요람부터 숨겨라.",
+      "paragraphs": [
+        "출혈과 급성 호흡 부전으로 임산부와 신생아가 잇따라 숨지며 잇따라 폐쇄 결정이 내려진 산부인과 병동이다. 마지막 환자가 이송된 그날 밤, 퇴거 점검용 복도 CCTV에는 텅 빈 아기 침대들이 통로로 끌려 나와 나뒹구는 장면이 찍혔다.",
+        "어두운 복도 끝에서 당나귀 귀를 세우고 긴 발톱으로 문틀을 짚은 형체가 드러났으나, 당국은 노후 공조 오염에 따른 원내 감염으로 사건을 종결하고 병동을 영구 폐쇄했다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:RF_Burton_Vikram_and_the_Vampire_(1870)_Illustrated_by_Ernest_Griset_page048.png (Public domain)
-      image: 'media/blue/vetala.webp',
-      caption: '인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/lamashtu.webp",
+      "caption": "고대 아시리아 청동 퇴마 부적 〈지하세계의 서판(AO 22205)〉에 새겨진 라마슈투 — 상단에는 이를 물리치는 파주주의 머리가 솟아 있다, 루브르 박물관 소장 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '베탈라(Vetāla)는 힌두 신화와 인도 민간 설화에서 묘지나 화장터에 버려진 시체에 깃들어 활동하는 초자연적 존재다.',
-            '시신의 부패를 멈춘 채 박쥐처럼 나무에 거꾸로 매달려 지내며, 기괴하게 뒤틀리거나 빛나는 눈을 한 시체 형상으로 나타나 생전 이상의 지혜와 과거·미래를 꿰뚫는 수수께끼로 인간과 지략을 겨룬다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "라마슈투(Lamaštu)는 고대 메소포타미아 신화에서 하늘의 신 아누의 딸이자 스스로의 의지로 재앙을 몰고 다니던 여악마(반신격 악령)다. 산모와 신생아의 생명을 앗아 가는 역병의 화신으로 두려움의 대상이 됐다.",
+            "사자나 맹금의 얼굴, 당나귀의 귀와 이빨, 얼룩덜룩하고 털 돋친 몸에 맹금류 발톱을 지닌 합성 흉수로 새겨지며, 양손에 뱀을 쥐고 가슴에 검은 개와 돼지 새끼를 물려 젖을 먹이는 도상으로 유명하다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '산스크리트어 ‘베탈라(वेताल)’는 ‘시신을 차지해 움직이는 영’을 가리키며, 근대 영어권 번역 과정에서 뱀파이어(Vampire)나 구울(Ghoul)에 빗대어 소개되기도 했다. 가장 이른 문학적 결실로는 11세기 카슈미르의 시인 소마데바가 엮은 설화 대집 《카타사리트사가(이야기의 바다)》 속 《베탈라판차빈샤티(베탈라의 25가지 이야기)》가 꼽힌다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "수메르어로는 ‘딤메(Dimme)’로, 아카드어로는 ‘라마슈투’로 불렸으며 기원전 2천년기 고바빌로니아 시대 설형문자 주문 서판에서 이미 독자적 신격을 지닌 마녀·악령으로 확인된다. 다른 악령들이 상위 신의 명을 받아 재앙을 내렸던 것과 달리, 라마슈투는 신들의 허락 없이 스스로 역병과 유산·영아 급사를 일으키는 존재로 기록됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '전설에 따르면 비크라마디티야 왕은 한 주술사의 부탁을 받고 화장터의 시리샤 나무에 거꾸로 매달린 시신을 등에 업어 옮기려 했다. 그러나 시신 속 베탈라는 묵언의 계율을 틈타 기묘한 이야기를 들려준 뒤 마지막마다 도덕적 수수께끼를 던졌고, 왕이 답을 말하는 순간 시신은 다시 나무 위로 날아가 매달리곤 했다. 스물다섯 번째 질문 끝에 왕이 침묵하자 베탈라는 왕의 지혜를 인정하고 주술사의 흉계를 미리 일러주었다고 한다.'
+          "title": "전승",
+          "paragraphs": [
+            "도판과 주문에서는 주로 나귀나 지하세계의 강 위 배를 탄 채 양손에 뱀을 쥐고 가슴에는 개와 돼지에게 젖을 물린 기괴한 모습으로 새겨졌다. 메소포타미아인들은 산실 벽에 청동·돌 부적을 걸어 라마슈투를 쫓았는데, 특히 바람의 악신 파주주에게 “내 어미를 닮은 여악마를 서쪽 사막 너머로 몰아내 달라”고 빌어 악으로 악을 제압하는 의식을 치렀다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '리처드 프랜시스 버턴의 영문 번역본 《비크람과 뱀파이어》(1870)를 통해 서구에도 널리 알려졌고, 인도에서는 1985년 인기 TV 드라마 《비크람 아우르 베탈》로 방영돼 국민적 설화로 자리 잡았다. 《던전 앤 드래곤》과 《여신전생》·《페이트》 등 현대 게임에서도 시체에 깃든 영적 언데드나 지적인 요괴로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "유대 전승의 릴리트 연구와 함께 고대 근동의 원형적 밤의 여악마로 자주 인용된다. 미국 드라마 《콘스탄틴》과 게임 《패스파인더》·《던전 앤 드래곤》·《여신전생》 등에서 사자 머리와 짐승의 모성을 지닌 고대 마신·악마로 재해석됐다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikimedia Commons — Medieval Vetal sculpture from Sarzora, Goa', url: 'https://commons.wikimedia.org/wiki/File:Vetal,_epoca_medievale,_da_sarzora,_goa.jpg' },
-        { label: 'Project Gutenberg — Vikram and the Vampire (Burton, 1870)', url: 'https://www.gutenberg.org/files/2400/2400-h/2400-h.htm' },
-        { label: 'Wikipedia — Vetala', url: 'https://en.wikipedia.org/wiki/Vetala' },
-        { label: 'Wikipedia — Vetala Panchavimshati', url: 'https://en.wikipedia.org/wiki/Vetala_Panchavimshati' }
-      ]
-    }
-  },
-  {
-    id: 'lamashtu',
-    no: 50,
-    nameKo: '라마슈투',
-    nameEn: 'LAMASHTU',
-    nameOrig: 'Lamaštu / Dimme',
-    region: 'middle-east',
-    regionLabel: 'MESOPOTAMIA',
-    caseType: 'entity',
-    tags: ['중동', '악마', '키메라'],
-    summary: '사자의 머리와 당나귀의 이빨, 맹금류의 발톱을 지니고 산모와 갓난아기를 노려 파주주 부적으로 퇴치하던 고대 메소포타미아의 여악마.',
-    culture: ['고대 수메르·바빌로니아·아시리아 메소포타미아 신화'],
-    origin: {
-      firstRecorded: '고바빌로니아 시대 설형문자 주술 서판 및 신아시리아 청동 호신 부적(기원전 1천년기)',
-      culture: '고대 메소포타미아 역병·출산 수호 및 구마 주술 전통',
-      spread: '메소포타미아 전역(수메르·아카드·아시리아)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'confirmed', note: '메소포타미아 청동 부적에서 라마슈투를 쫓기 위해 맞세워 불러내던 대립 악령 계보' },
-      { targetId: 'lilith', type: 'influenced_by', confidence: 'confirmed', note: '고대 메소포타미아에서 밤에 찾아와 산모와 갓난아이를 위협하던 여악마 라마슈투와 릴리투·아르닷 릴리 계보를 역사적으로 공유함' }
-    ],
-    relatedIds: ['pazuzu', 'lilith'],
-    ready: true,
-    red: {
-      image: 'media/red/lamashtu.webp',
-      epigraph: '산모 곁 어둠에 당나귀 귀가 보이면 빈 요람부터 숨겨라.',
-      paragraphs: [
-        '출혈과 급성 호흡 부전으로 임산부와 신생아가 잇따라 숨지며 잇따라 폐쇄 결정이 내려진 산부인과 병동이다. 마지막 환자가 이송된 그날 밤, 퇴거 점검용 복도 CCTV에는 텅 빈 아기 침대들이 통로로 끌려 나와 나뒹구는 장면이 찍혔다.',
-        '어두운 복도 끝에서 당나귀 귀를 세우고 긴 발톱으로 문틀을 짚은 형체가 드러났으나, 당국은 노후 공조 오염에 따른 원내 감염으로 사건을 종결하고 병동을 영구 폐쇄했다.'
-      ]
-    },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Plaque_de_protection_contre_Lamashtu.jpg (Public domain)
-      image: 'media/blue/lamashtu.webp',
-      caption: '고대 아시리아 청동 퇴마 부적 〈지하세계의 서판(AO 22205)〉에 새겨진 라마슈투 — 상단에는 이를 물리치는 파주주의 머리가 솟아 있다, 루브르 박물관 소장 (Public Domain)',
-      sections: [
+      "refs": [
         {
-          title: '개요',
-          paragraphs: [
-            '라마슈투(Lamaštu)는 고대 메소포타미아 신화에서 하늘의 신 아누의 딸이자 스스로의 의지로 재앙을 몰고 다니던 여악마(반신격 악령)다. 산모와 신생아의 생명을 앗아 가는 역병의 화신으로 두려움의 대상이 됐다.',
-            '사자나 맹금의 얼굴, 당나귀의 귀와 이빨, 얼룩덜룩하고 털 돋친 몸에 맹금류 발톱을 지닌 합성 흉수로 새겨지며, 양손에 뱀을 쥐고 가슴에 검은 개와 돼지 새끼를 물려 젖을 먹이는 도상으로 유명하다.'
-          ]
+          "label": "Musée du Louvre — Plaque des Enfers (AO 22205)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010120479"
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '수메르어로는 ‘딤메(Dimme)’로, 아카드어로는 ‘라마슈투’로 불렸으며 기원전 2천년기 고바빌로니아 시대 설형문자 주문 서판에서 이미 독자적 신격을 지닌 마녀·악령으로 확인된다. 다른 악령들이 상위 신의 명을 받아 재앙을 내렸던 것과 달리, 라마슈투는 신들의 허락 없이 스스로 역병과 유산·영아 급사를 일으키는 존재로 기록됐다.'
-          ]
+          "label": "Wikimedia Commons — Plaque de protection contre Lamashtu",
+          "url": "https://commons.wikimedia.org/wiki/File:Plaque_de_protection_contre_Lamashtu.jpg"
         },
         {
-          title: '전승',
-          paragraphs: [
-            '도판과 주문에서는 주로 나귀나 지하세계의 강 위 배를 탄 채 양손에 뱀을 쥐고 가슴에는 개와 돼지에게 젖을 물린 기괴한 모습으로 새겨졌다. 메소포타미아인들은 산실 벽에 청동·돌 부적을 걸어 라마슈투를 쫓았는데, 특히 바람의 악신 파주주에게 “내 어미를 닮은 여악마를 서쪽 사막 너머로 몰아내 달라”고 빌어 악으로 악을 제압하는 의식을 치렀다.'
-          ]
-        },
-        {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '유대 전승의 릴리트 연구와 함께 고대 근동의 원형적 밤의 여악마로 자주 인용된다. 미국 드라마 《콘스탄틴》과 게임 《패스파인더》·《던전 앤 드래곤》·《여신전생》 등에서 사자 머리와 짐승의 모성을 지닌 고대 마신·악마로 재해석됐다.'
-          ]
+          "label": "Wikipedia — Lamashtu",
+          "url": "https://en.wikipedia.org/wiki/Lamashtu"
         }
-      ],
-      refs: [
-        { label: 'Musée du Louvre — Plaque des Enfers (AO 22205)', url: 'https://collections.louvre.fr/ark:/53355/cl010120479' },
-        { label: 'Wikimedia Commons — Plaque de protection contre Lamashtu', url: 'https://commons.wikimedia.org/wiki/File:Plaque_de_protection_contre_Lamashtu.jpg' },
-        { label: 'Wikipedia — Lamashtu', url: 'https://en.wikipedia.org/wiki/Lamashtu' }
       ]
     }
   },
@@ -2855,75 +3263,117 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'jormungandr',
-    no: 52,
-    nameKo: '요르문간드',
-    nameEn: 'JORMUNGANDR',
-    nameOrig: 'Jǫrmungandr',
-    region: 'nordic',
-    regionLabel: 'NORDIC',
-    caseType: 'entity',
-    tags: ['북유럽', '드래곤', '수생'],
-    summary: '심해에 던져진 뒤 세계의 바다를 한 바퀴 두를 만큼 거대해져 라그나로크 때 토르와 최후의 사투를 벌인다는 북유럽 신화의 바다 뱀.',
-    culture: ['북유럽·노르드 에다(Edda) 신화 계보'],
-    origin: {
-      firstRecorded: '《고 에다》 〈휘미르의 노래〉 · 〈무녀의 예언〉 및 《산문 에다》(약 1220년)',
-      culture: '중세 아이슬란드·스칸디나비아 게르만·노르드 우주론',
-      spread: '북유럽 전역(아이슬란드 필사본 및 브리튼 고스포스 십자가 부조 등)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ymir', type: 'influenced_by', confidence: 'confirmed', note: '《에다》 문헌군 내 북유럽 우주론과 거인·괴수 혈통 맥락을 공유함' },
-      { targetId: 'fenrir', type: 'influenced_by', confidence: 'confirmed', note: '로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수' },
-      { targetId: 'ouroboros', type: 'similar_to', confidence: 'probable', note: '자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침' },
-      { targetId: 'mjolnir', type: 'influenced_by', confidence: 'confirmed', note: '《고 에다》·《산문 에다》에서 토르가 묠니르를 휘둘러 요르문간드와 라그나로크까지 격돌하는 직접 대립 숙적 무기' }
+    "id": "jormungandr",
+    "no": 52,
+    "nameKo": "요르문간드",
+    "nameEn": "JORMUNGANDR",
+    "nameOrig": "Jǫrmungandr",
+    "region": "nordic",
+    "regionLabel": "NORDIC",
+    "caseType": "entity",
+    "tags": [
+      "북유럽",
+      "드래곤",
+      "수생"
     ],
-    relatedIds: ['ymir', 'fenrir', 'ouroboros', 'mjolnir'],
-    ready: true,
-    red: {
-      image: 'media/red/jormungandr.webp',
-      epigraph: '바다를 감은 뱀이 꼬리를 놓는 날 해안이 잠긴다.',
-      paragraphs: [
-        '수심 사천 미터 해구 경계에서 외해 통신 케이블이 단선되자 점검 잠수정이 내려갔다. 탐조등이 닿은 해저 바닥에는 지층처럼 솟아오른 거대한 비늘 벽면이 끝이 보이지 않는 녹색 독무 속으로 이어져 있었다.',
-        '음향 측심기가 해구를 가로질러 거대한 고리 모양으로 닫힌 단일 생체 반향음을 잡은 직후, 해류 급변 경보와 함께 수면 위 폭풍이 동시에 터졌다.'
+    "summary": "심해에 던져진 뒤 세계의 바다를 한 바퀴 두를 만큼 거대해져 라그나로크 때 토르와 최후의 사투를 벌인다는 북유럽 신화의 바다 뱀.",
+    "culture": [
+      "북유럽·노르드 에다(Edda) 신화 계보"
+    ],
+    "origin": {
+      "firstRecorded": "《고 에다》 〈휘미르의 노래〉 · 〈무녀의 예언〉 및 《산문 에다》(약 1220년)",
+      "culture": "중세 아이슬란드·스칸디나비아 게르만·노르드 우주론",
+      "spread": "북유럽 전역(아이슬란드 필사본 및 브리튼 고스포스 십자가 부조 등)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ymir",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《에다》 문헌군 내 북유럽 우주론과 거인·괴수 혈통 맥락을 공유함"
+      },
+      {
+        "targetId": "fenrir",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "로키와 앙그르보다의 자식으로 라그나로크를 부르는 형제 흉수"
+      },
+      {
+        "targetId": "ouroboros",
+        "type": "similar_to",
+        "confidence": "probable",
+        "note": "자신의 꼬리를 물고 고리를 이루어 세계 외곽 전체를 감싸 안는 원형 뱀 도상이 직접 겹침"
+      },
+      {
+        "targetId": "mjolnir",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《고 에다》·《산문 에다》에서 토르가 묠니르를 휘둘러 요르문간드와 라그나로크까지 격돌하는 직접 대립 숙적 무기"
+      }
+    ],
+    "relatedIds": [
+      "ymir",
+      "fenrir",
+      "ouroboros",
+      "mjolnir"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/jormungandr.webp",
+      "epigraph": "바다를 감은 뱀이 꼬리를 놓는 날 해안이 잠긴다.",
+      "paragraphs": [
+        "수심 사천 미터 해구 경계에서 외해 통신 케이블이 단선되자 점검 잠수정이 내려갔다. 탐조등이 닿은 해저 바닥에는 지층처럼 솟아오른 거대한 비늘 벽면이 끝이 보이지 않는 녹색 독무 속으로 이어져 있었다.",
+        "음향 측심기가 해구를 가로질러 거대한 고리 모양으로 닫힌 단일 생체 반향음을 잡은 직후, 해류 급변 경보와 함께 수면 위 폭풍이 동시에 터졌다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_79v,_Thor_and_J%C3%B6rmungandr.jpg (Public domain)
-      image: 'media/blue/jormungandr.webp',
-      caption: '아이슬란드 필사본 SÁM 66(79v, 1765~1766년, 야코프 시구르드손)에 묘사된 황소 머리로 요르문간드를 낚아 올리는 토르와 휘미르 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/jormungandr.webp",
+      "caption": "아이슬란드 필사본 SÁM 66(79v, 1765~1766년, 야코프 시구르드손)에 묘사된 황소 머리로 요르문간드를 낚아 올리는 토르와 휘미르 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '요르문간드(Jǫrmungandr)는 북유럽 신화에서 로키와 여거인 앙그르보다 사이에서 태어난 거대한 바다 뱀으로, ‘미드가르드의 뱀(Miðgarðsormr)’이라고도 불린다. 천둥의 신 토르의 숙적으로 전해진다.',
-            '인간 세계 미드가르드를 둘러싼 대양을 한 바퀴 휘감고 제 꼬리를 물고 있을 만큼 헤아릴 수 없이 거대하며, 몸을 뒤척이면 바다 전체가 들끓고 토해 내는 맹독 숨결로 하늘과 대지를 검게 물들이는 파멸수로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "요르문간드(Jǫrmungandr)는 북유럽 신화에서 로키와 여거인 앙그르보다 사이에서 태어난 거대한 바다 뱀으로, ‘미드가르드의 뱀(Miðgarðsormr)’이라고도 불린다. 천둥의 신 토르의 숙적으로 전해진다.",
+            "인간 세계 미드가르드를 둘러싼 대양을 한 바퀴 휘감고 제 꼬리를 물고 있을 만큼 헤아릴 수 없이 거대하며, 몸을 뒤척이면 바다 전체가 들끓고 토해 내는 맹독 숨결로 하늘과 대지를 검게 물들이는 파멸수로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 노르드어 ‘요르문간드’는 ‘거대한(jǫrmun-) 지팡이·괴수(gandr)’라는 뜻을 지닌다. 9~10세기 스칼드 시가 〈라그나르스드라파〉와 《고 에다》의 〈휘미르의 노래〉·〈무녀의 예언〉, 그리고 스노리 스투를루손의 《산문 에다》에 상세히 기록됐으며, 잉글랜드 고스포스 십자가 등 바이킹 시대 석조 유물에도 낚시 장면이 새겨졌다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 노르드어 ‘요르문간드’는 ‘거대한(jǫrmun-) 지팡이·괴수(gandr)’라는 뜻을 지닌다. 9~10세기 스칼드 시가 〈라그나르스드라파〉와 《고 에다》의 〈휘미르의 노래〉·〈무녀의 예언〉, 그리고 스노리 스투를루손의 《산문 에다》에 상세히 기록됐으며, 잉글랜드 고스포스 십자가 등 바이킹 시대 석조 유물에도 낚시 장면이 새겨졌다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '오딘은 태어난 요르문간드가 신들에게 화를 부를 것임을 예견하고 인간 세상 밖 깊은 바다로 내던졌으나, 뱀은 바다를 다 채울 만큼 자라 자기 꼬리를 물었다. 거인 휘미르와 함께 배를 탄 토르가 거대한 황소 머리를 미끼로 던져 요르문간드를 낚아 올렸다가 휘미르가 겁에 질려 낚싯줄을 끊어 놓쳤다는 일화가 유명하다. 결국 라그나로크가 오면 요르문간드는 꼬리를 놓고 뭍으로 올라 대지를 독으로 물들이며, 토르는 망치 묠니르로 이를 물리치지만 독기에 아홉 걸음을 걷고 쓰러진다.'
+          "title": "전승",
+          "paragraphs": [
+            "오딘은 태어난 요르문간드가 신들에게 화를 부를 것임을 예견하고 인간 세상 밖 깊은 바다로 내던졌으나, 뱀은 바다를 다 채울 만큼 자라 자기 꼬리를 물었다. 거인 휘미르와 함께 배를 탄 토르가 거대한 황소 머리를 미끼로 던져 요르문간드를 낚아 올렸다가 휘미르가 겁에 질려 낚싯줄을 끊어 놓쳤다는 일화가 유명하다. 결국 라그나로크가 오면 요르문간드는 꼬리를 놓고 뭍으로 올라 대지를 독으로 물들이며, 토르는 망치 묠니르로 이를 물리치지만 독기에 아홉 걸음을 걷고 쓰러진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '세계를 두른 거대 해사라는 압도적 스케일 덕분에 현대 창작물에서도 자주 등장한다. 게임 《갓 오브 워》(2018)에서는 9개 호수를 뒤덮은 거대한 ‘세계의 뱀’이자 주인공의 조력자로 주요 서사를 이끌었으며, 《파이널 판타지》와 각종 북유럽 기반 RPG에서도 초거대 수생 드래곤으로 활용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "세계를 두른 거대 해사라는 압도적 스케일 덕분에 현대 창작물에서도 자주 등장한다. 게임 《갓 오브 워》(2018)에서는 9개 호수를 뒤덮은 거대한 ‘세계의 뱀’이자 주인공의 조력자로 주요 서사를 이끌었으며, 《파이널 판타지》와 각종 북유럽 기반 RPG에서도 초거대 수생 드래곤으로 활용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikisource — The Prose Edda (Gylfaginning)', url: 'https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning' },
-        { label: 'MyNDIR (UVic) — SÁM 66, f. 79v Thor and Jörmungandr', url: 'https://myndir.uvic.ca/SAM66-079v.html' },
-        { label: '위키백과 — 요르문간드', url: 'https://ko.wikipedia.org/wiki/%EC%9A%94%EB%A5%B4%EB%AC%B8%EA%B0%84%EB%93%9C' },
-        { label: 'Wikipedia — Jörmungandr', url: 'https://en.wikipedia.org/wiki/J%C3%B6rmungandr' }
+      "refs": [
+        {
+          "label": "Wikisource — The Prose Edda (Gylfaginning)",
+          "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        },
+        {
+          "label": "MyNDIR (UVic) — SÁM 66, f. 79v Thor and Jörmungandr",
+          "url": "https://myndir.uvic.ca/SAM66-079v.html"
+        },
+        {
+          "label": "위키백과 — 요르문간드",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%94%EB%A5%B4%EB%AC%B8%EA%B0%84%EB%93%9C"
+        },
+        {
+          "label": "Wikipedia — Jörmungandr",
+          "url": "https://en.wikipedia.org/wiki/J%C3%B6rmungandr"
+        }
       ]
     }
   },
@@ -3286,145 +3736,219 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'hyakki-yagyo',
-    no: 58,
-    nameKo: '백귀야행',
-    nameEn: 'HYAKKI YAGYO',
-    nameOrig: '百鬼夜行 / Hyakki Yagyō',
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'phenomenon',
-    tags: ['일본', '유령', '괴담'],
-    summary: '한밤중 교토의 빈 거리를 수백의 요괴와 오래된 사물의 정령들이 떼를 지어 행진하며 마주친 자를 화에 빠뜨린다는 일본 민속 현상.',
-    culture: ['일본 헤이안·무로마치 귀괴 설화 및 에마키 도상'],
-    origin: {
-      firstRecorded: '헤이안 말기 설화집 《곤자쿠모노가타리슈》·《우지슈이모노가타리》 및 무로마치 《백귀야행 에마키》',
-      culture: '일본 쓰쿠모가미(기물 영혼) 및 음양도 야행 금기 민속',
-      spread: '일본 전역 및 에도 시대 도감 문헌',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'gashadokuro', type: 'influenced_by', confidence: 'confirmed', note: '일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 귀괴 전승을 공유함' },
-      { targetId: 'kappa', type: 'influenced_by', confidence: 'probable', note: '에도 시대 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함' },
-      { targetId: 'wild-hunt', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침' },
-      { targetId: 'tengu', type: 'influenced_by', confidence: 'confirmed', note: '일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음' }
+    "id": "hyakki-yagyo",
+    "no": 58,
+    "nameKo": "백귀야행",
+    "nameEn": "HYAKKI YAGYO",
+    "nameOrig": "百鬼夜行 / Hyakki Yagyō",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "phenomenon",
+    "tags": [
+      "일본",
+      "유령",
+      "괴담"
     ],
-    relatedIds: ['gashadokuro', 'kappa', 'wild-hunt', 'tengu'],
-    ready: true,
-    red: {
-      image: 'media/red/hyakki-yagyo.webp',
-      epigraph: '자정 길목에서 행렬 소리가 나면 창틈을 막고 눈을 감아라.',
-      paragraphs: [
-        '0시 14분부터 29분 사이, 상점가 골목에 설치된 방범 카메라 열한 대가 일제히 신호를 잃었다. 유일하게 녹화가 이어진 4번 카메라 역시 화면 전체가 거센 가로 노이즈로 찢겨 나가며 촬영을 가로막는 듯한 상태였다.',
-        '찢긴 주사선 틈으로 처마와 골목 바닥을 빈틈없이 메우고 지나가는 수십의 이형 그림자가 확인되자, 야간 관제사는 되감기를 멈추고 모니터 전원을 내렸다. 그날 밤 골목 상가에서 셔터를 올린 집은 한 곳도 없었다.'
+    "summary": "한밤중 교토의 빈 거리를 수백의 요괴와 오래된 사물의 정령들이 떼를 지어 행진하며 마주친 자를 화에 빠뜨린다는 일본 민속 현상.",
+    "culture": [
+      "일본 헤이안·무로마치 귀괴 설화 및 에마키 도상"
+    ],
+    "origin": {
+      "firstRecorded": "헤이안 말기 설화집 《곤자쿠모노가타리슈》·《우지슈이모노가타리》 및 무로마치 《백귀야행 에마키》",
+      "culture": "일본 쓰쿠모가미(기물 영혼) 및 음양도 야행 금기 민속",
+      "spread": "일본 전역 및 에도 시대 도감 문헌",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "gashadokuro",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "일본 백귀야행 요괴 에마키·도감 계보에서 밤중에 출몰하는 귀괴 전승을 공유함"
+      },
+      {
+        "targetId": "kappa",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "에도 시대 《화도백귀야행》 등 일본 요괴 도감 문헌 계보를 공유함"
+      },
+      {
+        "targetId": "wild-hunt",
+        "type": "similar_to",
+        "confidence": "probable",
+        "note": "한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침"
+      },
+      {
+        "targetId": "tengu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음"
+      }
+    ],
+    "relatedIds": [
+      "gashadokuro",
+      "kappa",
+      "wild-hunt",
+      "tengu"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/hyakki-yagyo.webp",
+      "epigraph": "자정의 행렬 소리가 나면 눈을 감아라.",
+      "paragraphs": [
+        "0시 14분부터 29분 사이 상점가 방범 카메라 열한 대가 일제히 신호를 잃었다. 유일하게 살아남은 4번 화면 역시 거센 가로 노이즈 틈으로 처마를 메운 수십의 이형 그림자만 번졌다.",
+        "야간 관제사는 되감기를 멈추고 전원을 내렸다. 그날 밤 셔터를 올린 상가는 한 곳도 없었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg (Public domain)
-      image: 'media/blue/hyakki-yagyo.webp',
-      caption: '무로마치 시대 진주안 소장 《백귀야행 에마키》 두루마리 일부 — 쓰쿠모가미와 기이한 요괴 무리의 행진 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/hyakki-yagyo.webp",
+      "caption": "무로마치 시대 진주안 소장 《백귀야행 에마키》 두루마리 일부 — 쓰쿠모가미와 기이한 요괴 무리의 행진 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '백귀야행(百鬼夜行)은 음력 특정한 날의 한밤중에 온갖 요괴와 기이한 생물들이 무리를 지어 거리를 행진한다는 일본의 민속 현상이다. 부적이나 불경의 힘 없이 정면으로 마주치면 그대로 죽거나 병을 얻는 엄격한 금기로 여겨졌다.',
-            '수많은 도깨비와 오래된 가구·기물이 변한 츠쿠모가미들이 북과 피리, 기괴한 웃음소리를 앞세워 줄지어 지나가며, 행렬의 기운을 피하기 위해 문틈이나 대들보에 몸을 숨겨야 한다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "백귀야행(百鬼夜行)은 음력 특정한 날의 한밤중에 온갖 요괴와 기이한 생물들이 무리를 지어 거리를 행진한다는 일본의 민속 현상이다. 부적이나 불경의 힘 없이 정면으로 마주치면 그대로 죽거나 병을 얻는 엄격한 금기로 여겨졌다.",
+            "수많은 도깨비와 오래된 가구·기물이 변한 츠쿠모가미들이 북과 피리, 기괴한 웃음소리를 앞세워 줄지어 지나가며, 행렬의 기운을 피하기 위해 문틈이나 대들보에 몸을 숨겨야 한다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '헤이안 시대 말기의 《곤자쿠모노가타리슈》와 《우지슈이모노가타리》 등 설화집에서 이미 귀족들이 야간 통행을 삼가고 음양사가 점쳐 준 ‘백귀야행일’을 피하려 애쓴 기록이 전한다. 무로마치 시대에 제작된 《백귀야행 에마키》 두루마리에 이르러서는 100년 넘게 낡은 우산·거문고·솥 등이 요괴로 변한 ‘쓰쿠모가미’ 대열이 춤추며 달리는 독창적 도상으로 정립됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "헤이안 시대 말기의 《곤자쿠모노가타리슈》와 《우지슈이모노가타리》 등 설화집에서 이미 귀족들이 야간 통행을 삼가고 음양사가 점쳐 준 ‘백귀야행일’을 피하려 애쓴 기록이 전한다. 무로마치 시대에 제작된 《백귀야행 에마키》 두루마리에 이르러서는 100년 넘게 낡은 우산·거문고·솥 등이 요괴로 변한 ‘쓰쿠모가미’ 대열이 춤추며 달리는 독창적 도상으로 정립됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '전승에 따르면 백귀야행의 기척은 멀리서 들리는 북과 퉁소 소리, 기괴한 웃음소리로 먼저 알 수 있다. 길에서 행렬을 마주쳤을 때는 다리 밑이나 처마 그늘에 몸을 숨긴 채 눈을 감아야 했으며, 《우지슈이모노가타리》에는 소지하고 있던 불승의 소매 끝 진언과 부적 빛 덕분에 요괴 무리가 “무서운 것이 있다”고 비명을 지르며 물러났다는 일화가 실려 있다.'
+          "title": "전승",
+          "paragraphs": [
+            "전승에 따르면 백귀야행의 기척은 멀리서 들리는 북과 퉁소 소리, 기괴한 웃음소리로 먼저 알 수 있다. 길에서 행렬을 마주쳤을 때는 다리 밑이나 처마 그늘에 몸을 숨긴 채 눈을 감아야 했으며, 《우지슈이모노가타리》에는 소지하고 있던 불승의 소매 끝 진언과 부적 빛 덕분에 요괴 무리가 “무서운 것이 있다”고 비명을 지르며 물러났다는 일화가 실려 있다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '에도 시대 도리야마 세키엔의 백과 도감을 거쳐 현대 일본 만화·애니메이션의 ‘요괴 총출동’ 구도로 정착했다. 이마 이치코의 만화 《백귀야행》과 영화 《폼포코 너구리 대작전》, 게임 《음양사》·《인왕》 시리즈 등에서 일본 요괴 세계관을 대표하는 사건명으로 널리 쓰인다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "에도 시대 도리야마 세키엔의 백과 도감을 거쳐 현대 일본 만화·애니메이션의 ‘요괴 총출동’ 구도로 정착했다. 이마 이치코의 만화 《백귀야행》과 영화 《폼포코 너구리 대작전》, 게임 《음양사》·《인왕》 시리즈 등에서 일본 요괴 세계관을 대표하는 사건명으로 널리 쓰인다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikimedia Commons — Hyakki Yagyō Emaki (Shinju-an)', url: 'https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg' },
-        { label: '위키백과 — 백귀야행', url: 'https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B7%80%EC%95%BC%ED%96%89' },
-        { label: 'Wikipedia — Hyakki Yagyō', url: 'https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D' }
+      "refs": [
+        {
+          "label": "Wikimedia Commons — Hyakki Yagyō Emaki (Shinju-an)",
+          "url": "https://commons.wikimedia.org/wiki/File:Hyakki-Yagyo-Emaki_Tsukumogami_1.jpg"
+        },
+        {
+          "label": "위키백과 — 백귀야행",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B7%80%EC%95%BC%ED%96%89"
+        },
+        {
+          "label": "Wikipedia — Hyakki Yagyō",
+          "url": "https://en.wikipedia.org/wiki/Hyakki_Yagy%C5%8D"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
-    id: 'wild-hunt',
-    no: 59,
-    nameKo: '와일드 헌트',
-    nameEn: 'WILD HUNT',
-    nameOrig: 'Wild Hunt / Åsgårdsreien',
-    region: 'nordic',
-    regionLabel: 'NORDIC',
-    caseType: 'phenomenon',
-    tags: ['북유럽', '유령', '괴담'],
-    summary: '폭풍우 몰아치는 겨울 밤하늘을 가르며 죽은 자들의 기마대와 검은 사냥개가 질주해 목격자에게 재앙이나 납치를 부른다는 북·서유럽 폭풍 행렬 현상.',
-    culture: ['북유럽·게르만·켈트 민간 폭풍 행렬 전승'],
-    origin: {
-      firstRecorded: '중세 《피터버러 연대기》(1127년) 및 야코프 그림 《독일 신화학》(1835년)',
-      culture: '고대 게르만 오딘/보탄 폭풍 행렬 및 북유럽 오스코레이아(Oskoreia) 민속',
-      spread: '스칸디나비아·독일·브리튼 제도 및 북유럽 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'fenrir', type: 'influenced_by', confidence: 'probable', note: '북유럽 오딘 신화 및 폭풍 밤의 종말 사냥 무리 모티프를 공유함' },
-      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침' },
-      { targetId: 'perchta', type: 'influenced_by', confidence: 'probable', note: '겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨' }
+    "id": "wild-hunt",
+    "no": 59,
+    "nameKo": "와일드 헌트",
+    "nameEn": "WILD HUNT",
+    "nameOrig": "Wild Hunt / Åsgårdsreien",
+    "region": "nordic",
+    "regionLabel": "NORDIC",
+    "caseType": "phenomenon",
+    "tags": [
+      "북유럽",
+      "유령",
+      "괴담"
     ],
-    relatedIds: ['fenrir', 'hyakki-yagyo', 'perchta'],
-    ready: true,
-    red: {
-      image: 'media/red/wild-hunt.webp',
-      epigraph: '겨울 폭풍 속 행렬이 지나가면 지상의 문이 흔들린다.',
-      paragraphs: [
-        '폭풍이 지나간 고지대 관측소 마당 눈 위에는 말굽 자국 대신 검은 재만 길게 흩어져 있었다. 전날 밤 먹구름층 한복판에서는 지표를 스치듯 저공 비행하는 수십 개의 저고도 반사체 무리가 잡혔다.',
-        '벼락이 치던 찰나 야외 화면에 남은 것은 말발굽과 사냥개 울음 같은 굉음 너머로 구름 속에 엉켜 달리는 기수들의 검은 그림자였다.'
+    "summary": "폭풍우 몰아치는 겨울 밤하늘을 가르며 죽은 자들의 기마대와 검은 사냥개가 질주해 목격자에게 재앙이나 납치를 부른다는 북·서유럽 폭풍 행렬 현상.",
+    "culture": [
+      "북유럽·게르만·켈트 민간 폭풍 행렬 전승"
+    ],
+    "origin": {
+      "firstRecorded": "중세 《피터버러 연대기》(1127년) 및 야코프 그림 《독일 신화학》(1835년)",
+      "culture": "고대 게르만 오딘/보탄 폭풍 행렬 및 북유럽 오스코레이아(Oskoreia) 민속",
+      "spread": "스칸디나비아·독일·브리튼 제도 및 북유럽 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "fenrir",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "북유럽 오딘 신화 및 폭풍 밤의 종말 사냥 무리 모티프를 공유함"
+      },
+      {
+        "targetId": "hyakki-yagyo",
+        "type": "similar_to",
+        "confidence": "probable",
+        "note": "한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침"
+      },
+      {
+        "targetId": "perchta",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨"
+      }
+    ],
+    "relatedIds": [
+      "fenrir",
+      "hyakki-yagyo",
+      "perchta"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/wild-hunt.webp",
+      "epigraph": "겨울 폭풍 속 행렬이 지나가면 지상의 문이 흔들린다.",
+      "paragraphs": [
+        "폭풍이 지나간 고지대 관측소 마당 눈 위에는 말굽 자국 대신 검은 재만 길게 흩어져 있었다. 전날 밤 먹구름층 한복판에서는 지표를 스치듯 저공 비행하는 수십 개의 저고도 반사체 무리가 잡혔다.",
+        "벼락이 치던 찰나 야외 화면에 남은 것은 말발굽과 사냥개 울음 같은 굉음 너머로 구름 속에 엉켜 달리는 기수들의 검은 그림자였다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_wild_Hunt_of_Odin_-_NG.M.00258_-_National_Museum_of_Art,_Architecture_and_Design.jpg (Public domain)
-      image: 'media/blue/wild-hunt.webp',
-      caption: '페터 니콜라이 아르보 〈오딘의 와일드 헌트(Åsgårdsreien)〉(1872, 노르웨이 국립미술관 소장) (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/wild-hunt.webp",
+      "caption": "페터 니콜라이 아르보 〈오딘의 와일드 헌트(Åsgårdsreien)〉(1872, 노르웨이 국립미술관 소장) (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '와일드 헌트(Wild Hunt)는 북유럽과 게르만·켈트 민속에서 폭풍우 치는 밤하늘을 가로질러 질주하는 초자연적인 사냥 행렬 현상이다. 전쟁이나 전염병 등 거대한 재앙의 불길한 징조로 전해졌다.',
-            '불타는 눈을 번뜩이는 사냥개 떼와 날개 없는 검은 말에 탄 망령·요정·신들의 무리가 뿔피리 소리와 천둥 바람을 몰고 밤하늘을 가르며, 우연히 마주치거나 눈길을 빼앗긴 산 자는 행렬 속으로 끌려간다고 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "와일드 헌트(Wild Hunt)는 북유럽과 게르만·켈트 민속에서 폭풍우 치는 밤하늘을 가로질러 질주하는 초자연적인 사냥 행렬 현상이다. 전쟁이나 전염병 등 거대한 재앙의 불길한 징조로 전해졌다.",
+            "불타는 눈을 번뜩이는 사냥개 떼와 날개 없는 검은 말에 탄 망령·요정·신들의 무리가 뿔피리 소리와 천둥 바람을 몰고 밤하늘을 가르며, 우연히 마주치거나 눈길을 빼앗긴 산 자는 행렬 속으로 끌려간다고 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '19세기 민속학자 야코프 그림이 《독일 신화학》(1835)에서 ‘사나운 무리(Wütendes Heer)’라는 이름과 함께 북유럽의 폭풍신 보탄(오딘)을 이 행렬의 우두머리로 연결하며 널리 학계에 정립됐다. 노르웨이 민속에서는 ‘오스코레이아(Oskoreia)’ 또는 ‘오스가르스레이엔(아스가르드의 질주)’이라 불렀고, 1127년 영국의 《피터버러 연대기》에도 검은 사냥꾼과 사냥개 떼 목격담이 기록돼 있다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "19세기 민속학자 야코프 그림이 《독일 신화학》(1835)에서 ‘사나운 무리(Wütendes Heer)’라는 이름과 함께 북유럽의 폭풍신 보탄(오딘)을 이 행렬의 우두머리로 연결하며 널리 학계에 정립됐다. 노르웨이 민속에서는 ‘오스코레이아(Oskoreia)’ 또는 ‘오스가르스레이엔(아스가르드의 질주)’이라 불렀고, 1127년 영국의 《피터버러 연대기》에도 검은 사냥꾼과 사냥개 떼 목격담이 기록돼 있다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '지역에 따라 선두에 서는 존재는 북유럽의 오딘, 아서왕, 켈트의 구인 압 누드, 혹은 죽은 기사들로 달라진다. 겨울철 성탄 무렵 폭풍이 몰아칠 때 밖을 내다보거나 호각을 불어 행렬을 부르는 것은 금기였으며, 마당에 엎드려 얼굴을 땅에 묻어야만 망령 사냥꾼들의 시선과 납치를 피할 수 있다는 방어 민속이 전한다.'
+          "title": "전승",
+          "paragraphs": [
+            "지역에 따라 선두에 서는 존재는 북유럽의 오딘, 아서왕, 켈트의 구인 압 누드, 혹은 죽은 기사들로 달라진다. 겨울철 성탄 무렵 폭풍이 몰아칠 때 밖을 내다보거나 호각을 불어 행렬을 부르는 것은 금기였으며, 마당에 엎드려 얼굴을 땅에 묻어야만 망령 사냥꾼들의 시선과 납치를 피할 수 있다는 방어 민속이 전한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '1872년 페터 니콜라이 아르보의 장엄한 유화가 현대 대중문화의 시각적 기준이 됐다. 판타지 소설과 게임 《더 위쳐 3: 와일드 헌트》에서는 차원을 건너와 세계를 얼려 버리는 불길한 유령 기사단으로 핵심 서사를 맡았고, 수많은 헤비메탈 음반과 판타지 작품의 모티프로 활용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "1872년 페터 니콜라이 아르보의 장엄한 유화가 현대 대중문화의 시각적 기준이 됐다. 판타지 소설과 게임 《더 위쳐 3: 와일드 헌트》에서는 차원을 건너와 세계를 얼려 버리는 불길한 유령 기사단으로 핵심 서사를 맡았고, 수많은 헤비메탈 음반과 판타지 작품의 모티프로 활용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Nasjonalmuseet Oslo — Peter Nicolai Arbo, Åsgårdsreien (1872)', url: 'https://www.nasjonalmuseet.no/en/collection/object/NG.M.00258' },
-        { label: '위키백과 — 와일드 헌트', url: 'https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%93%9C_%ED%97%8C%ED%8A%B8' },
-        { label: 'Wikipedia — Wild Hunt', url: 'https://en.wikipedia.org/wiki/Wild_Hunt' }
+      "refs": [
+        {
+          "label": "Nasjonalmuseet Oslo — Peter Nicolai Arbo, Åsgårdsreien (1872)",
+          "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00258"
+        },
+        {
+          "label": "위키백과 — 와일드 헌트",
+          "url": "https://ko.wikipedia.org/wiki/%EC%99%80%EC%9D%BC%EB%93%9C_%ED%97%8C%ED%8A%B8"
+        },
+        {
+          "label": "Wikipedia — Wild Hunt",
+          "url": "https://en.wikipedia.org/wiki/Wild_Hunt"
+        }
       ]
     }
   },
@@ -3788,76 +4312,115 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'rakshasa',
-    no: 65,
-    nameKo: '라크샤사',
-    nameEn: 'RAKSHASA',
-    nameOrig: 'राक्षस / Rākṣasa',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'entity',
-    tags: ['인도', '악마', '변신', '괴담'],
-    summary: '밤이 깊어질수록 기력이 치솟으며 사람과 짐승으로 둔갑해 제사를 방해하고 산 자를 덮친다는 인도 신화의 악귀 종족.',
-    culture: ['인도 베다·힌두 서사시 및 불교(나찰) 전승'],
-    origin: {
-      firstRecorded: '《리그베다》·《아타르바베다》 및 서사시 《라마야나》·《마하바라타》',
-      culture: '고대 인도 아대륙 밤의 악령·식인 정령 신앙',
-      spread: '남아시아·동남아시아 힌두-불교 문화권(한역 ‘나찰 羅刹’)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'vetala', type: 'influenced_by', confidence: 'probable', note: '고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함' },
-      { targetId: 'yaksha', type: 'influenced_by', confidence: 'confirmed', note: '《아타르바베다》와 《라마야나》·《마하바라타》에서 대자연과 광야의 정령·악귀 쌍으로 나란히 대비되며 왕권·혈통 서사를 공유함' },
-      { targetId: 'kali', type: 'influenced_by', confidence: 'confirmed', note: '《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유' }
+    "id": "rakshasa",
+    "no": 65,
+    "nameKo": "라크샤사",
+    "nameEn": "RAKSHASA",
+    "nameOrig": "राक्षस / Rākṣasa",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "entity",
+    "tags": [
+      "인도",
+      "악마",
+      "변신",
+      "괴담"
     ],
-    relatedIds: ['vetala', 'yaksha', 'kali'],
-    ready: true,
-    red: {
-      image: 'media/red/rakshasa.webp',
-      epigraph: '재가 식지 않은 화장터 어둠에서 누가 먼저 웃었는가?',
-      paragraphs: [
-        '“재가 덜 식은 밤이면 꼭 담장 밖에 키 큰 손님이 서 있소. 사람인 줄 알고 말을 걸면 고개부터 뒤로 젖히며 웃더군.” 강변 화장터 야간 관리인이 사직서 여백에 남긴 메모였다.',
-        '며칠 뒤 시신 훼손 신고를 받고 출동한 순찰 대원의 마지막 화면에도 연기 자욱한 낮은 담장 위 허공에 두 발이 뜬 채 서 있는 검은 인영이 그대로 찍혀 있었다. 시신 옆 흙바닥엔 긴 손톱이 할퀴고 간 흔적만 남아 있었다.'
+    "summary": "밤이 깊어질수록 기력이 치솟으며 사람과 짐승으로 둔갑해 제사를 방해하고 산 자를 덮친다는 인도 신화의 악귀 종족.",
+    "culture": [
+      "인도 베다·힌두 서사시 및 불교(나찰) 전승"
+    ],
+    "origin": {
+      "firstRecorded": "《리그베다》·《아타르바베다》 및 서사시 《라마야나》·《마하바라타》",
+      "culture": "고대 인도 아대륙 밤의 악령·식인 정령 신앙",
+      "spread": "남아시아·동남아시아 힌두-불교 문화권(한역 ‘나찰 羅刹’)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "vetala",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함"
+      },
+      {
+        "targetId": "yaksha",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《아타르바베다》와 《라마야나》·《마하바라타》에서 대자연과 광야의 정령·악귀 쌍으로 나란히 대비되며 왕권·혈통 서사를 공유함"
+      },
+      {
+        "targetId": "kali",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유"
+      }
+    ],
+    "relatedIds": [
+      "vetala",
+      "yaksha",
+      "kali"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/rakshasa.webp",
+      "epigraph": "재가 식지 않은 밤엔 누가 먼저 웃는가.",
+      "paragraphs": [
+        "“재가 덜 식은 밤이면 담장 밖에 키 큰 손님이 서 있소. 말을 걸면 고개부터 뒤로 젖히며 웃더군.” 화장터 관리인이 사직서 여백에 남긴 메모다.",
+        "며칠 뒤 시신 훼손 신고로 출동한 순찰 대원의 마지막 화면에도, 연기 낀 담장 위 허공에 두 발이 뜬 검은 인영이 그대로 찍혀 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg (Public domain)
-      image: 'media/blue/rakshasa.webp',
-      caption: '18세기 인도 파하리(만디) 양식 《라마야나》 채색 세밀화 — 라크샤사 왕 라바나가 악귀 대군과 회의를 여는 장면, 보스턴 미술관 소장 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/rakshasa.webp",
+      "caption": "18세기 인도 파하리(만디) 양식 《라마야나》 채색 세밀화 — 라크샤사 왕 라바나가 악귀 대군과 회의를 여는 장면, 보스턴 미술관 소장 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '라크샤사(Rākṣasa, 여성형 라크샤시)는 힌두교와 불교·자이나교 전승에 두루 등장하는 초자연적 존재로, 불교 한역 경전에서는 ‘나찰(羅刹)’로 음역됐다. 주로 밤과 화장터·어두운 숲에 출몰해 제사의식을 훼방 놓고 인간을 해치는 사나운 종족으로 묘사된다.',
-            '험상궂은 얼굴과 밖으로 삐죽 솟은 송곳니, 독이 밴 긴 손톱, 붉은 눈을 지닌 거구로 그려지는 한편, 자유자재로 인간이나 미녀로 둔갑하고 공중을 날며 환술을 부리는 힘이 한밤중에 절정에 달한다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "라크샤사(Rākṣasa, 여성형 라크샤시)는 힌두교와 불교·자이나교 전승에 두루 등장하는 초자연적 존재로, 불교 한역 경전에서는 ‘나찰(羅刹)’로 음역됐다. 주로 밤과 화장터·어두운 숲에 출몰해 제사의식을 훼방 놓고 인간을 해치는 사나운 종족으로 묘사된다.",
+            "험상궂은 얼굴과 밖으로 삐죽 솟은 송곳니, 독이 밴 긴 손톱, 붉은 눈을 지닌 거구로 그려지는 한편, 자유자재로 인간이나 미녀로 둔갑하고 공중을 날며 환술을 부리는 힘이 한밤중에 절정에 달한다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '산스크리트어 ‘라크샤스(rakṣas)’는 ‘해치다·파괴하다’ 또는 반대로 ‘경계하며 지키다(rakṣ-)’에서 유래했다는 설이 공존하며, 브라흐마가 태초의 물을 지키기 위해 빚어낸 존재 가운데 굶주림으로 서로를 물려 한 무리가 라크샤사가 되었다는 설화가 《비슈누 푸라나》 등에 전한다. 《리그베다》에서부터 밤에 활동하며 새나 개 모습으로 변신하는 위험한 영적 존재로 기록됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "산스크리트어 ‘라크샤스(rakṣas)’는 ‘해치다·파괴하다’ 또는 반대로 ‘경계하며 지키다(rakṣ-)’에서 유래했다는 설이 공존하며, 브라흐마가 태초의 물을 지키기 위해 빚어낸 존재 가운데 굶주림으로 서로를 물려 한 무리가 라크샤사가 되었다는 설화가 《비슈누 푸라나》 등에 전한다. 《리그베다》에서부터 밤에 활동하며 새나 개 모습으로 변신하는 위험한 영적 존재로 기록됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '대서사시 《라마야나》는 랑카 섬의 열 머리 왕 라바나와 거인 동생 쿰바카르나, 황금 사슴으로 변해 라마와 시타를 유인한 마리차 등 수많은 라크샤사의 변신술과 무력을 집대성했다. 이들은 해가 진 뒤 자정에 가장 강해지며, 독이 묻은 손톱과 뾰족한 송곳니, 공중 비행 능력과 환술을 부리는 반면 새벽빛과 맹렬한 신성 의례에는 약한 것으로 그려진다.'
+          "title": "전승",
+          "paragraphs": [
+            "대서사시 《라마야나》는 랑카 섬의 열 머리 왕 라바나와 거인 동생 쿰바카르나, 황금 사슴으로 변해 라마와 시타를 유인한 마리차 등 수많은 라크샤사의 변신술과 무력을 집대성했다. 이들은 해가 진 뒤 자정에 가장 강해지며, 독이 묻은 손톱과 뾰족한 송곳니, 공중 비행 능력과 환술을 부리는 반면 새벽빛과 맹렬한 신성 의례에는 약한 것으로 그려진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '서구 판타지 《던전 앤 드래곤》에서 호랑이 머리와 거꾸로 꺾인 손바닥을 지닌 지능적 환술 악마로 정립되며 전 세계 RPG에 퍼졌고, 드라마 《수퍼내추럴》이나 《여신전생》·《파스모포비아》 같은 게임·호러 매체에서도 변신과 기만으로 사냥하는 괴이로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "서구 판타지 《던전 앤 드래곤》에서 호랑이 머리와 거꾸로 꺾인 손바닥을 지닌 지능적 환술 악마로 정립되며 전 세계 RPG에 퍼졌고, 드라마 《수퍼내추럴》이나 《여신전생》·《파스모포비아》 같은 게임·호러 매체에서도 변신과 기만으로 사냥하는 괴이로 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikisource — The Ramayana', url: 'https://en.wikisource.org/wiki/The_Ramayana' },
-        { label: 'Project Gutenberg — The Rámáyan of Válmíki (Griffith)', url: 'https://www.gutenberg.org/ebooks/24869' },
-        { label: 'Wikimedia Commons — Ravana and the Rakshasas (MFA Boston)', url: 'https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg' },
-        { label: '위키백과 — 라크샤사', url: 'https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%81%AC%EC%83%A4%EC%82%AC' }
+      "refs": [
+        {
+          "label": "Wikisource — The Ramayana",
+          "url": "https://en.wikisource.org/wiki/The_Ramayana"
+        },
+        {
+          "label": "Project Gutenberg — The Rámáyan of Válmíki (Griffith)",
+          "url": "https://www.gutenberg.org/ebooks/24869"
+        },
+        {
+          "label": "Wikimedia Commons — Ravana and the Rakshasas (MFA Boston)",
+          "url": "https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg"
+        },
+        {
+          "label": "위키백과 — 라크샤사",
+          "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%81%AC%EC%83%A4%EC%82%AC"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'rahu',
@@ -4138,74 +4701,113 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'eye-of-horus',
-    no: 70,
-    nameKo: '호루스의 눈',
-    nameEn: 'EYE OF HORUS',
-    nameOrig: 'wḏꜣt / Wedjat, Eye of Horus',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'artifact',
-    tags: ['이집트', '유물', '신격'],
-    summary: '세트와의 혈투 중 여섯 조각으로 찢겼으나 토트의 치유로 온전해진 뒤 산 자와 망자를 지키는 호부가 된 고대 이집트의 신성한 눈.',
-    culture: ['고대 이집트 장례·호부 신앙'],
-    origin: {
-      firstRecorded: '고왕국 《피라미드 텍스트》 및 신왕국 《사자의 서》·각종 파이앙스 우제트 호부',
-      culture: '고대 이집트 호루스·오시리스 재생 신앙 및 수호 부적 전통',
-      spread: '이집트 전역 무덤 부장품·지중해 항해선 뱃머리 문양',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ra', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨' },
-      { targetId: 'anubis', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함' },
-      { targetId: 'book-of-thoth', type: 'influenced_by', confidence: 'probable', note: '고대 이집트 《사자의 서》와 내세 마법 문헌에서 토트가 부서진 호루스의 눈을 치유·복원하고 신성 문자의 권능을 주관하는 신앙권을 공유함' },
-      { targetId: 'sekhmet', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함' }
+    "id": "eye-of-horus",
+    "no": 70,
+    "nameKo": "호루스의 눈",
+    "nameEn": "EYE OF HORUS",
+    "nameOrig": "wḏꜣt / Wedjat, Eye of Horus",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "artifact",
+    "tags": [
+      "이집트",
+      "유물",
+      "신격"
     ],
-    relatedIds: ['ra', 'anubis', 'book-of-thoth', 'sekhmet'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/eye-of-horus.webp',
-      epigraph: '여섯 조각으로 찢겼다가 다시 맞춰진 왼쪽 눈동자가 어둠 너머에서 산 자와 죽은 자를 나란히 내려다보았다.',
-      paragraphs: [
-        '고고학 수장고의 야간 보안 CCTV 화면에서 유리 진열장 속 청록빛 도자기 눈 부적 위로 적외선 센서가 닿은 순간 모니터 좌측 프레임만 기하학적인 여섯 조각으로 쪼개지며 어긋났다. 비상 확인차 수장고 문턱을 넘은 당직 요원은 복도 바디캠에 “왼쪽 눈앞이 여섯 틈으로 갈라져 보이지 않는다”는 외마디만 남긴 채 주저앉았다.'
+    "summary": "세트와의 혈투 중 여섯 조각으로 찢겼으나 토트의 치유로 온전해진 뒤 산 자와 망자를 지키는 호부가 된 고대 이집트의 신성한 눈.",
+    "culture": [
+      "고대 이집트 장례·호부 신앙"
+    ],
+    "origin": {
+      "firstRecorded": "고왕국 《피라미드 텍스트》 및 신왕국 《사자의 서》·각종 파이앙스 우제트 호부",
+      "culture": "고대 이집트 호루스·오시리스 재생 신앙 및 수호 부적 전통",
+      "spread": "이집트 전역 무덤 부장품·지중해 항해선 뱃머리 문양",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ra",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 이집트 태양신 라의 눈과 호루스의 우제트 눈 신화가 밀접히 연결됨"
+      },
+      {
+        "targetId": "anubis",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》와 미라 장례 봉인 의례에서 망자를 수호하는 핵심 부적·신앙 맥락을 공유함"
+      },
+      {
+        "targetId": "book-of-thoth",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "고대 이집트 《사자의 서》와 내세 마법 문헌에서 토트가 부서진 호루스의 눈을 치유·복원하고 신성 문자의 권능을 주관하는 신앙권을 공유함"
+      },
+      {
+        "targetId": "sekhmet",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "ra",
+      "anubis",
+      "book-of-thoth",
+      "sekhmet"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/eye-of-horus.webp",
+      "epigraph": "여섯 조각으로 찢겼다가 다시 맞춰진 왼쪽 눈동자가 어둠 너머에서 산 자와 죽은 자를 나란히 내려다보았다.",
+      "paragraphs": [
+        "고고학 수장고의 야간 보안 CCTV 화면에서 유리 진열장 속 청록빛 도자기 눈 부적 위로 적외선 센서가 닿은 순간 모니터 좌측 프레임만 기하학적인 여섯 조각으로 쪼개지며 어긋났다. 비상 확인차 수장고 문턱을 넘은 당직 요원은 복도 바디캠에 “왼쪽 눈앞이 여섯 틈으로 갈라져 보이지 않는다”는 외마디만 남긴 채 주저앉았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg (CC0 1.0)
-      image: 'media/blue/eye-of-horus.webp',
-      caption: '고대 이집트 제3중간기~후기 왕조 청록 파이앙스 우제트(호루스의 눈) 호부, 메트로폴리탄 미술관 소장 (26.7.1032, CC0 1.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/eye-of-horus.webp",
+      "caption": "고대 이집트 제3중간기~후기 왕조 청록 파이앙스 우제트(호루스의 눈) 호부, 메트로폴리탄 미술관 소장 (26.7.1032, CC0 1.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '호루스의 눈(우제트 Wedjat, 𓂀)은 매의 머리를 한 하늘의 신 호루스의 왼쪽 눈을 형상화한 고대 이집트 최대의 수호·치유 부적이다.',
-            '눈썹과 눈동자 아래로 매의 뺨 무늬와 눈물방울 장식이 더해진 도상을 지녔으며, 사악한 기운을 물리치고 상처를 회복시키며 미라의 절개 부위와 망자의 육신을 온전히 지키는 호부로 쓰였다.'
+          "title": "개요",
+          "paragraphs": [
+            "호루스의 눈(우제트 Wedjat, 𓂀)은 매의 머리를 한 하늘의 신 호루스의 왼쪽 눈을 형상화한 고대 이집트 최대의 수호·치유 부적이다.",
+            "눈썹과 눈동자 아래로 매의 뺨 무늬와 눈물방울 장식이 더해진 도상을 지녔으며, 사악한 기운을 물리치고 상처를 회복시키며 미라의 절개 부위와 망자의 육신을 온전히 지키는 호부로 쓰였다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트어 ‘우제트(wḏꜣt)’는 ‘온전한 것·건강한 것·치유된 것’을 뜻한다. 《피라미드 텍스트》에서 호루스가 사막과 혼돈의 신 세트와 왕좌를 두고 싸우다 왼쪽 눈을 잃거나 여섯 조각으로 찢겼으나, 지혜의 신 토트가 조각을 모아 다시 맞춰주어 온전해졌다는 신화에서 유래했다. 또한 눈의 각 부위가 1/2, 1/4, 1/8, 1/16, 1/32, 1/64(합 63/64) 분수를 나타낸다는 고대 이집트 곡물 계량 단위의 상징으로도 널리 해석됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트어 ‘우제트(wḏꜣt)’는 ‘온전한 것·건강한 것·치유된 것’을 뜻한다. 《피라미드 텍스트》에서 호루스가 사막과 혼돈의 신 세트와 왕좌를 두고 싸우다 왼쪽 눈을 잃거나 여섯 조각으로 찢겼으나, 지혜의 신 토트가 조각을 모아 다시 맞춰주어 온전해졌다는 신화에서 유래했다. 또한 눈의 각 부위가 1/2, 1/4, 1/8, 1/16, 1/32, 1/64(합 63/64) 분수를 나타낸다는 고대 이집트 곡물 계량 단위의 상징으로도 널리 해석됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '치유된 호루스의 눈은 호루스가 죽은 아버지 오시리스에게 바쳐 내세의 생명을 되살린 제물로 여겨졌다. 그 때문에 이집트인들은 미라의 복부 절개 부위 위에 금속·파이앙스 우제트 판을 덮어 썩지 않기를 기원했고, 목관 바깥면과 배의 뱃머리에 두 눈을 그려 망자와 항해자가 앞길을 볼 수 있게 했다. 태양과 결합된 오른쪽 눈은 ‘라의 눈’과 종종 짝을 이뤄 적을 불태우는 권능으로 묘사됐다.'
+          "title": "전승",
+          "paragraphs": [
+            "치유된 호루스의 눈은 호루스가 죽은 아버지 오시리스에게 바쳐 내세의 생명을 되살린 제물로 여겨졌다. 그 때문에 이집트인들은 미라의 복부 절개 부위 위에 금속·파이앙스 우제트 판을 덮어 썩지 않기를 기원했고, 목관 바깥면과 배의 뱃머리에 두 눈을 그려 망자와 항해자가 앞길을 볼 수 있게 했다. 태양과 결합된 오른쪽 눈은 ‘라의 눈’과 종종 짝을 이뤄 적을 불태우는 권능으로 묘사됐다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '지중해 선박의 이물 눈 장식과 서양 오컬트·미스터리 도상의 핵심 상징으로 살아남았다. 만화·애니메이션 《유희왕》의 ‘천년 아이템’과 어둠의 게임 서사를 비롯해, 《문 나이트》·《어쌔신 크리드 오리진》·《오버워치》 등 이집트 신화 모티프를 다루는 현대 매체에서 감시와 초자연적 각성의 유물로 빠짐없이 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "지중해 선박의 이물 눈 장식과 서양 오컬트·미스터리 도상의 핵심 상징으로 살아남았다. 만화·애니메이션 《유희왕》의 ‘천년 아이템’과 어둠의 게임 서사를 비롯해, 《문 나이트》·《어쌔신 크리드 오리진》·《오버워치》 등 이집트 신화 모티프를 다루는 현대 매체에서 감시와 초자연적 각성의 유물로 빠짐없이 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikimedia Commons — Wedjat Eye Amulet (MET 26.7.1032)', url: 'https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg' },
-        { label: '위키백과 — 호루스의 눈', url: 'https://ko.wikipedia.org/wiki/%ED%98%B8%EB%A3%A8%EC%8A%A4%EC%9D%98_%EB%88%88' },
-        { label: 'Wikipedia — Eye of Horus', url: 'https://en.wikipedia.org/wiki/Eye_of_Horus' }
+      "refs": [
+        {
+          "label": "Wikimedia Commons — Wedjat Eye Amulet (MET 26.7.1032)",
+          "url": "https://commons.wikimedia.org/wiki/File:Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg"
+        },
+        {
+          "label": "위키백과 — 호루스의 눈",
+          "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EB%A3%A8%EC%8A%A4%EC%9D%98_%EB%88%88"
+        },
+        {
+          "label": "Wikipedia — Eye of Horus",
+          "url": "https://en.wikipedia.org/wiki/Eye_of_Horus"
+        }
       ]
     }
   },
@@ -4365,141 +4967,197 @@ export const ENTRIES = [
     "aliases": []
   },
   {
-    id: 'kitsune',
-    no: 74,
-    nameKo: '키츠네',
-    nameEn: 'KITSUNE',
-    nameOrig: '狐 (Kitsune)',
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '요정', '변신', '괴담'],
-    summary: '세월이 쌓일수록 지혜와 꼬리가 늘어나 마침내 여인과 승려로 둔갑해 인간을 홀리거나 이나리 신의 사자로 추앙받는 일본의 요호.',
-    culture: ['일본 이나리 신앙 및 헤이안·에도 시대 요괴 설화'],
-    origin: {
-      firstRecorded: '《일본영이기(日本靈異記)》 권상 제2화(9세기 초·여우 아내 설화) 및 《곤자쿠 모노가타리슈》',
-      culture: '일본 고대 농경·이나리 신앙과 중국 육조·당대 호리정(狐狸精) 설화의 결합',
-      spread: '일본 열도 전역 신사 신앙·노(能)·가부키·우키요에',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'gumiho', type: 'variant_of', confidence: 'probable', note: '고대 동아시아 아홉 꼬리 여우(구미호·호리정) 문헌권에서 분화하여 한·일 각지의 독자적 변신 요괴 전승으로 발전함' },
-      { targetId: 'sessho-seki', type: 'origin', confidence: 'confirmed', note: '타마모노마에로 둔갑한 금모구미호(키츠네)가 퇴치된 뒤 원한이 응결해 나스노하라의 독석 살생석이 되었다는 직결 유래' }
+    "id": "kitsune",
+    "no": 74,
+    "nameKo": "키츠네",
+    "nameEn": "KITSUNE",
+    "nameOrig": "狐 (Kitsune)",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "요정",
+      "변신",
+      "괴담"
     ],
-    relatedIds: ['gumiho', 'sessho-seki'],
-    ready: true,
-    red: {
-      image: 'media/red/kitsune.webp',
-      epigraph: '마른하늘 여우비 속 등불 행렬을 돌아보지 마라.',
-      paragraphs: [
-        '삼나무 숲 천장 아래 짙은 그늘이 깔린 흐린 오후, 구름 틈으로 갑작스런 가랑비가 흩뿌리더니 안개 낀 숲길 너머로 흰 종이 등불을 든 행렬이 스쳐 갔다. 가마 옆에 선 붉은 짐승이 이쪽을 흘끗 돌아본 순간, 등산객은 발걸음을 멈추고 셔터를 눌렀다.',
-        '길을 잃고 헤맨 것은 기껏해야 한 시간 남짓이라 여겼으나, 숲을 빠져나왔을 땐 이미 해가 기운 뒤였다. 사진 속 행렬은 안개에 번져 흐릿했지만, 젖은 흙길 위엔 좁은 여우 발자국만 길게 이어져 있었다.'
+    "summary": "세월이 쌓일수록 지혜와 꼬리가 늘어나 마침내 여인과 승려로 둔갑해 인간을 홀리거나 이나리 신의 사자로 추앙받는 일본의 요호.",
+    "culture": [
+      "일본 이나리 신앙 및 헤이안·에도 시대 요괴 설화"
+    ],
+    "origin": {
+      "firstRecorded": "《일본영이기(日本靈異記)》 권상 제2화(9세기 초·여우 아내 설화) 및 《곤자쿠 모노가타리슈》",
+      "culture": "일본 고대 농경·이나리 신앙과 중국 육조·당대 호리정(狐狸精) 설화의 결합",
+      "spread": "일본 열도 전역 신사 신앙·노(能)·가부키·우키요에",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "gumiho",
+        "type": "variant_of",
+        "confidence": "probable",
+        "note": "고대 동아시아 아홉 꼬리 여우(구미호·호리정) 문헌권에서 분화하여 한·일 각지의 독자적 변신 요괴 전승으로 발전함"
+      },
+      {
+        "targetId": "sessho-seki",
+        "type": "origin",
+        "confidence": "confirmed",
+        "note": "타마모노마에로 둔갑한 금모구미호(키츠네)가 퇴치된 뒤 원한이 응결해 나스노하라의 독석 살생석이 되었다는 직결 유래"
+      }
+    ],
+    "relatedIds": [
+      "gumiho",
+      "sessho-seki"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/kitsune.webp",
+      "epigraph": "마른하늘 여우비 속 등불 행렬을 돌아보지 마라.",
+      "paragraphs": [
+        "삼나무 숲 천장 아래 짙은 그늘이 깔린 흐린 오후, 구름 틈으로 갑작스런 가랑비가 흩뿌리더니 안개 낀 숲길 너머로 흰 종이 등불을 든 행렬이 스쳐 갔다. 가마 옆에 선 붉은 짐승이 이쪽을 흘끗 돌아본 순간, 등산객은 발걸음을 멈추고 셔터를 눌렀다.",
+        "길을 잃고 헤맨 것은 기껏해야 한 시간 남짓이라 여겼으나, 숲을 빠져나왔을 땐 이미 해가 기운 뒤였다. 사진 속 행렬은 안개에 번져 흐릿했지만, 젖은 흙길 위엔 좁은 여우 발자국만 길게 이어져 있었다."
       ]
     },
-    blue: {
-      image: 'media/blue/kitsune.webp',
-      caption: '요슈 치카노부(楊洲周延)의 《타마모노마에(玉藻前)》(1886년 다색 목판 우키요에, Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/kitsune.webp",
+      "caption": "요슈 치카노부(楊洲周延)의 《타마모노마에(玉藻前)》(1886년 다색 목판 우키요에, Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '키츠네(狐)는 일본 민속과 신토(神道) 전통에서 영험한 힘과 둔갑술을 지닌 여우 정령을 총칭한다. 인간을 보호하는 이나리 신사의 선호(善狐)와 혼을 빼앗거나 장난치는 야코(野狐)로 나뉜다.',
-            '나이를 먹고 영력이 깊어질수록 꼬리가 하나씩 갈라져 천 년에 이르면 아홉 꼬리를 지닌 구미호(九尾狐)가 되며, 여우불(기쓰네비)을 피우고 인간 모습으로 둔갑하거나 환각과 빙의를 일으키는 재주를 지닌다고 여겨졌다.'
+          "title": "개요",
+          "paragraphs": [
+            "키츠네(狐)는 일본 민속과 신토(神道) 전통에서 영험한 힘과 둔갑술을 지닌 여우 정령을 총칭한다. 인간을 보호하는 이나리 신사의 선호(善狐)와 혼을 빼앗거나 장난치는 야코(野狐)로 나뉜다.",
+            "나이를 먹고 영력이 깊어질수록 꼬리가 하나씩 갈라져 천 년에 이르면 아홉 꼬리를 지닌 구미호(九尾狐)가 되며, 여우불(기쓰네비)을 피우고 인간 모습으로 둔갑하거나 환각과 빙의를 일으키는 재주를 지닌다고 여겨졌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '《일본영이기》에 실린 유명한 민간 어원설에 따르면 여우가 사람 여인으로 변해 혼인했다가 정체가 탄로 나 떠날 때, 남편이 ‘언제든 돌아와 잠자리를 같이하자(来つ寝, 기쓰네)’고 부른 말에서 유래했다고 전한다. 역사적으로는 일본 토착의 산신·풍요신 이나리(稲荷)의 사자 신앙에 중국 《산해경》·당대 전기소설 속 요여우 계보가 겹쳐지며 헤이안 시대 궁중 괴담으로 체계화됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "《일본영이기》에 실린 유명한 민간 어원설에 따르면 여우가 사람 여인으로 변해 혼인했다가 정체가 탄로 나 떠날 때, 남편이 ‘언제든 돌아와 잠자리를 같이하자(来つ寝, 기쓰네)’고 부른 말에서 유래했다고 전한다. 역사적으로는 일본 토착의 산신·풍요신 이나리(稲荷)의 사자 신앙에 중국 《산해경》·당대 전기소설 속 요여우 계보가 겹쳐지며 헤이안 시대 궁중 괴담으로 체계화됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '선호에 속하는 백여우는 이나리 신사의 수호 사자로 쌀과 상업의 풍요를 가져다주지만, 야코는 길손의 눈을 속여 도깨비불(‘여우불’)을 비추고 마차나 가마를 유령 행렬(‘여우 시집가는 날’)로 환각시킨다. 그 정점에 선 타마모노마에(玉藻前)는 절세 미녀로 둔갑해 도바 천황을 병들게 했다가 음양사 아베노 야스치카에게 정체를 들킨 뒤 나스노하라에서 토벌당해 원한의 바위 살생석으로 남았다고 전한다.'
+          "title": "전승",
+          "paragraphs": [
+            "선호에 속하는 백여우는 이나리 신사의 수호 사자로 쌀과 상업의 풍요를 가져다주지만, 야코는 길손의 눈을 속여 도깨비불(‘여우불’)을 비추고 마차나 가마를 유령 행렬(‘여우 시집가는 날’)로 환각시킨다. 그 정점에 선 타마모노마에(玉藻前)는 절세 미녀로 둔갑해 도바 천황을 병들게 했다가 음양사 아베노 야스치카에게 정체를 들킨 뒤 나스노하라에서 토벌당해 원한의 바위 살생석으로 남았다고 전한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '여우 가면과 무녀·요술사 이미지가 결합해 일본 판타지·만화·게임 전반에서 가장 사랑받는 신화적 모티프가 됐다. 《나루토》의 구미호 쿠라마, 《이누야샤》와 《요괴소년 호야》, 《주술회전》과 《오카미》 등 수많은 작품에서 영리한 요술사이자 양면적인 정령 종족으로 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "여우 가면과 무녀·요술사 이미지가 결합해 일본 판타지·만화·게임 전반에서 가장 사랑받는 신화적 모티프가 됐다. 《나루토》의 구미호 쿠라마, 《이누야샤》와 《요괴소년 호야》, 《주술회전》과 《오카미》 등 수많은 작품에서 영리한 요술사이자 양면적인 정령 종족으로 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Kitsune', url: 'https://en.wikipedia.org/wiki/Kitsune' },
-        { label: '위키백과 — 키츠네', url: 'https://ko.wikipedia.org/wiki/%ED%82%A4%EC%B8%A0%EB%84%A4' },
-        { label: 'Wikipedia — Tamamo-no-Mae', url: 'https://en.wikipedia.org/wiki/Tamamo-no-Mae' },
-        { label: 'Wikimedia Commons — 요슈 치카노부 〈타마모노마에〉(1886)', url: 'https://commons.wikimedia.org/wiki/File:Tamamonomae.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Kitsune",
+          "url": "https://en.wikipedia.org/wiki/Kitsune"
+        },
+        {
+          "label": "위키백과 — 키츠네",
+          "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%EC%B8%A0%EB%84%A4"
+        },
+        {
+          "label": "Wikipedia — Tamamo-no-Mae",
+          "url": "https://en.wikipedia.org/wiki/Tamamo-no-Mae"
+        },
+        {
+          "label": "Wikimedia Commons — 요슈 치카노부 〈타마모노마에〉(1886)",
+          "url": "https://commons.wikimedia.org/wiki/File:Tamamonomae.jpg"
+        }
       ]
     }
   },
   {
-    id: 'yaksha',
-    no: 75,
-    nameKo: '야크샤',
-    nameEn: 'YAKSHA',
-    nameOrig: 'यक्ष (Yakṣa)',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'entity',
-    tags: ['인도', '요정'],
-    summary: '깊은 숲과 연못, 땅속 보물을 지키며 숭배와 두려움을 함께 받다가, 불교의 팔부신중 ‘야차’로까지 이어진 남아시아의 자연 정령.',
-    culture: ['고대 인도 베다·힌두·자이나·불교 수목 및 지신 신앙'],
-    origin: {
-      firstRecorded: '《아타르바베다(Atharvaveda)》 및 《마하바라타》 〈아란야카 파르바〉·〈야크샤 프라슈나〉',
-      culture: '인도 아대륙 토착 수목·수원·지하 보물 수호 정령 신앙',
-      spread: '남아시아 전역 및 불교 전파를 따라 동남아·중앙아·한중일(야차 夜叉)로 확산',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'rakshasa', type: 'influenced_by', confidence: 'confirmed', note: '《아타르바베다》와 《라마야나》·《마하바라타》에서 대자연과 광야의 정령·악귀 쌍으로 나란히 대비되며 왕권·혈통 서사를 공유함' }
+    "id": "yaksha",
+    "no": 75,
+    "nameKo": "야크샤",
+    "nameEn": "YAKSHA",
+    "nameOrig": "यक्ष (Yakṣa)",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "entity",
+    "tags": [
+      "인도",
+      "요정"
     ],
-    relatedIds: ['rakshasa'],
-    ready: true,
-    red: {
-      image: 'media/red/yaksha.webp',
-      epigraph: '반얀나무 아래선 대답을 내놓지 못한 길손이 멈춰 선다.',
-      paragraphs: [
-        '열대림 사찰 폐허를 답사하던 밤, 묵직한 석재 마찰음과 함께 낯선 억양의 짧은 질문이 울리자 숲속 개구리 소리가 일제히 뚝 끊겼다.',
-        '바람 한 점 없던 어둠 속에서 고목의 기근들이 뒤로 젖혀졌고, 손전등 불빛이 비춘 반얀나무 둥치는 숨을 들이쉬듯 거대한 흉부처럼 부풀어 오르고 있었다.'
+    "summary": "깊은 숲과 연못, 땅속 보물을 지키며 숭배와 두려움을 함께 받다가, 불교의 팔부신중 ‘야차’로까지 이어진 남아시아의 자연 정령.",
+    "culture": [
+      "고대 인도 베다·힌두·자이나·불교 수목 및 지신 신앙"
+    ],
+    "origin": {
+      "firstRecorded": "《아타르바베다(Atharvaveda)》 및 《마하바라타》 〈아란야카 파르바〉·〈야크샤 프라슈나〉",
+      "culture": "인도 아대륙 토착 수목·수원·지하 보물 수호 정령 신앙",
+      "spread": "남아시아 전역 및 불교 전파를 따라 동남아·중앙아·한중일(야차 夜叉)로 확산",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "rakshasa",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《아타르바베다》와 《라마야나》·《마하바라타》에서 대자연과 광야의 정령·악귀 쌍으로 나란히 대비되며 왕권·혈통 서사를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "rakshasa"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/yaksha.webp",
+      "epigraph": "반얀나무 아래선 대답을 내놓지 못한 길손이 멈춰 선다.",
+      "paragraphs": [
+        "열대림 사찰 폐허를 답사하던 밤, 묵직한 석재 마찰음과 함께 낯선 억양의 짧은 질문이 울리자 숲속 개구리 소리가 일제히 뚝 끊겼다.",
+        "바람 한 점 없던 어둠 속에서 고목의 기근들이 뒤로 젖혀졌고, 손전등 불빛이 비춘 반얀나무 둥치는 숨을 들이쉬듯 거대한 흉부처럼 부풀어 오르고 있었다."
       ]
     },
-    blue: {
-      image: 'media/blue/yaksha.webp',
-      caption: '기원전 150년경 마투라 파르캄(Parkham) 출토 거대 야크샤 마니바드라(Manibhadra) 사암 석상(마투라 박물관, CC BY 3.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/yaksha.webp",
+      "caption": "기원전 150년경 마투라 파르캄(Parkham) 출토 거대 야크샤 마니바드라(Manibhadra) 사암 석상(마투라 박물관, CC BY 3.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '야크샤(Yakṣa, 여성형 야크시니 Yakṣiṇī)는 고대 인도의 숲과 나무, 연못, 그리고 땅속에 묻힌 재보를 수호하는 자연 정령 종족이다. 순수한 경의를 바치는 이에게는 복을 내리지만 금기를 깨고 침범한 자는 시험에 들게 하거나 삼켜 버리는 두 얼굴의 지신(地神)이다.',
-            '남성 야크샤는 배가 불룩하고 보석 장식을 두른 강건한 거구로, 여성 야크시니는 풍요로운 나무·물의 정령 모습으로 조각되며, 때로는 날카로운 이빨을 드러낸 야성적 괴수로 변모해 숲과 보물을 수호한다.'
+          "title": "개요",
+          "paragraphs": [
+            "야크샤(Yakṣa, 여성형 야크시니 Yakṣiṇī)는 고대 인도의 숲과 나무, 연못, 그리고 땅속에 묻힌 재보를 수호하는 자연 정령 종족이다. 순수한 경의를 바치는 이에게는 복을 내리지만 금기를 깨고 침범한 자는 시험에 들게 하거나 삼켜 버리는 두 얼굴의 지신(地神)이다.",
+            "남성 야크샤는 배가 불룩하고 보석 장식을 두른 강건한 거구로, 여성 야크시니는 풍요로운 나무·물의 정령 모습으로 조각되며, 때로는 날카로운 이빨을 드러낸 야성적 괴수로 변모해 숲과 보물을 수호한다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '산스크리트어 ‘야크샤(यक्ष)’는 ‘경이로운 영적 존재·신속히 나타나는 정령’을 뜻하는 어근에서 비롯됐다. 기원전 베다 문헌 시대부터 《아타르바베다》에 영적 실체로 언급되며, 인도 토착의 수목·연못 숭배가 힌두교·자이나교·불교와 습합되면서 북방 재물신 쿠베라(비사문천)가 다스리는 호법 신중(팔부중의 ‘야차’)으로 격상되기도 했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "산스크리트어 ‘야크샤(यक्ष)’는 ‘경이로운 영적 존재·신속히 나타나는 정령’을 뜻하는 어근에서 비롯됐다. 기원전 베다 문헌 시대부터 《아타르바베다》에 영적 실체로 언급되며, 인도 토착의 수목·연못 숭배가 힌두교·자이나교·불교와 습합되면서 북방 재물신 쿠베라(비사문천)가 다스리는 호법 신중(팔부중의 ‘야차’)으로 격상되기도 했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '《마하바라타》의 유명한 〈야크샤 프라슈나〉 일화에서 숲속 맑은 연못을 지키던 학 형상의 야크샤(사실은 다르마 신)는 경고에 답하지 않고 물을 마신 판다바 형제들을 쓰러뜨린 뒤, 유디슈티라가 인간 본성과 도덕에 관한 100여 개의 난문을 모두 맞히자 형제들을 소생시켜 준다. 반면 민속과 불교 초기 경전에서는 인간의 정기를 노리거나 밤길을 막아서는 무시무시한 식인 정령으로 그려지기도 해 공경과 경계의 대상이 공존했다.'
+          "title": "전승",
+          "paragraphs": [
+            "《마하바라타》의 유명한 〈야크샤 프라슈나〉 일화에서 숲속 맑은 연못을 지키던 학 형상의 야크샤(사실은 다르마 신)는 경고에 답하지 않고 물을 마신 판다바 형제들을 쓰러뜨린 뒤, 유디슈티라가 인간 본성과 도덕에 관한 100여 개의 난문을 모두 맞히자 형제들을 소생시켜 준다. 반면 민속과 불교 초기 경전에서는 인간의 정기를 노리거나 밤길을 막아서는 무시무시한 식인 정령으로 그려지기도 해 공경과 경계의 대상이 공존했다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '산치 대탑과 바르후트 난순의 정령 조각들은 인도 고대 조각사의 출발점으로 평가받으며, 오늘날에는 불교계 호법신 ‘야차’와 현대 판타지 RPG 속 광야의 정령·무투가 클래스 이름으로 널리 쓰인다. 칼리다사의 서정시 《메가두타(구름의 사자)》의 주인공이자 《진 여신전생》, 각종 무협·인도 신화물에서도 빠지지 않고 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "산치 대탑과 바르후트 난순의 정령 조각들은 인도 고대 조각사의 출발점으로 평가받으며, 오늘날에는 불교계 호법신 ‘야차’와 현대 판타지 RPG 속 광야의 정령·무투가 클래스 이름으로 널리 쓰인다. 칼리다사의 서정시 《메가두타(구름의 사자)》의 주인공이자 《진 여신전생》, 각종 무협·인도 신화물에서도 빠지지 않고 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Yaksha', url: 'https://en.wikipedia.org/wiki/Yaksha' },
-        { label: 'Wikipedia — Atharvaveda', url: 'https://en.wikipedia.org/wiki/Atharvaveda' },
-        { label: '위키백과 — 야크샤', url: 'https://ko.wikipedia.org/wiki/%EC%95%BC%ED%81%AC%EC%83%A4' },
-        { label: 'Wikimedia Commons — 파르캄 야크샤 마니바드라 석상', url: 'https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Yaksha",
+          "url": "https://en.wikipedia.org/wiki/Yaksha"
+        },
+        {
+          "label": "Wikipedia — Atharvaveda",
+          "url": "https://en.wikipedia.org/wiki/Atharvaveda"
+        },
+        {
+          "label": "위키백과 — 야크샤",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%BC%ED%81%AC%EC%83%A4"
+        },
+        {
+          "label": "Wikimedia Commons — 파르캄 야크샤 마니바드라 석상",
+          "url": "https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg"
+        }
       ]
     }
   },
@@ -5805,72 +6463,96 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'sekhmet',
-    no: 95,
-    nameKo: '세크메트',
-    nameEn: 'SEKHMET',
-    nameOrig: 'Sḫmt (Sekhmet)',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'entity',
-    tags: ['이집트', '신격', '괴수'],
-    summary: '태양신 라의 눈에서 태어난 사자 머리의 여신으로, 오만한 인류를 피의 강에 잠기게 할 만큼 무섭게 학살하다가 붉은 술에 취해 가까스로 멈췄다는 이집트의 파괴신.',
-    culture: ['고대 이집트 멤피스 트리아드(프타-세크메트-네페르템) 및 라의 눈 신화'],
-    origin: {
-      firstRecorded: '신왕국 〈인류 파멸의 서(Book of the Heavenly Cow)〉(세티 1세·투탕카멘 무덤 벽문)',
-      culture: '고대 이집트 사막 열풍(역병의 바람)·왕권 수호 및 사자 여신 제의',
-      spread: '멤피스·카르나크 무트 신전(수백 기 섬록암 석상 봉헌) 등 이집트 전역 숭배',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'eye-of-horus', type: 'influenced_by', confidence: 'confirmed', note: '고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함' }
+    "id": "sekhmet",
+    "no": 95,
+    "nameKo": "세크메트",
+    "nameEn": "SEKHMET",
+    "nameOrig": "Sḫmt (Sekhmet)",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "entity",
+    "tags": [
+      "이집트",
+      "신격",
+      "괴수"
     ],
-    relatedIds: ['eye-of-horus'],
-    ready: true,
-    red: {
-      image: 'media/red/sekhmet.webp',
-      epigraph: '붉은 술이 넘치기 전엔 암사자의 이빨은 멎지 않았다.',
-      paragraphs: [
-        '이상 고온의 붉은 모래바람이 사흘째 멎지 않으며 인근 마을에 원인 불명의 고열이 번지던 밤, 방역 조사관은 사막 외곽 폐채석장에 붉은 발효주를 가득 채운 토기 단지 수십 개가 줄지어 놓여 있는 것을 발견했다.',
-        '모래먼지를 뚫고 찍힌 야간 카메라 컷에는 머리 위로 코브라가 감긴 원반을 인 암사자 머리의 장신 여인이 깨진 단지 사이 붉은 웅덩이 앞에 무릎을 꿇고 비스듬히 고개를 숙여 마시는 장면이 잡혔다. 이튿날 아침 열풍과 마을의 고열은 거짓말처럼 동시에 멎었으나, 현장 보고서에는 주민 미신에 의한 무단 투기로만 분류된 채 영상 원본은 첨부되지 않았다.'
+    "summary": "태양신 라의 눈에서 태어난 사자 머리의 여신으로, 오만한 인류를 피의 강에 잠기게 할 만큼 무섭게 학살하다가 붉은 술에 취해 가까스로 멈췄다는 이집트의 파괴신.",
+    "culture": [
+      "고대 이집트 멤피스 트리아드(프타-세크메트-네페르템) 및 라의 눈 신화"
+    ],
+    "origin": {
+      "firstRecorded": "신왕국 〈인류 파멸의 서(Book of the Heavenly Cow)〉(세티 1세·투탕카멘 무덤 벽문)",
+      "culture": "고대 이집트 사막 열풍(역병의 바람)·왕권 수호 및 사자 여신 제의",
+      "spread": "멤피스·카르나크 무트 신전(수백 기 섬록암 석상 봉헌) 등 이집트 전역 숭배",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "eye-of-horus",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "eye-of-horus"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/sekhmet.webp",
+      "epigraph": "열풍이 잦아들지 않으면 붉은 단지를 놓아두라.",
+      "paragraphs": [
+        "사흘째 이어진 붉은 모래바람과 원인 모를 집단 발열 속에서, 방역 반원은 폐채석장에 줄지어 놓인 붉은 발효주 단지 수십 개를 발견했다.",
+        "야간 촬영본엔 코브라 원반을 인 암사자 머리의 형상이 깨진 단지 틈에 무릎을 꿇고 웅덩이를 들이키는 장면이 찍혔다. 다음 날 바람과 발열은 동시에 멎었으나, 사건은 무단 투기로만 종결됐다."
       ]
     },
-    blue: {
-      image: 'media/blue/sekhmet.webp',
-      caption: '이집트 제18왕조 아멘호테프 3세 시기 제작된 검은 섬록암 세크메트 여신 좌상(루브르 박물관 소장, CC0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/sekhmet.webp",
+      "caption": "이집트 제18왕조 아멘호테프 3세 시기 제작된 검은 섬록암 세크메트 여신 좌상(루브르 박물관 소장, CC0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '세크메트(Sekhmet)는 고대 이집트 신화에서 전쟁과 사막의 열풍, 그리고 역병과 치유를 동시에 관장하는 암사자 머리의 여신이다.',
-            '암사자의 머리에 코브라(우라에우스)가 감긴 태양 원반을 이고 있으며, 파라오의 적을 불타는 입김으로 태워 버리는 파괴적 전사의 위상과 역병을 일으키고 달래는 이중적 권능을 함께 지닌다.'
+          "title": "개요",
+          "paragraphs": [
+            "세크메트(Sekhmet)는 고대 이집트 신화에서 전쟁과 사막의 열풍, 그리고 역병과 치유를 동시에 관장하는 암사자 머리의 여신이다.",
+            "암사자의 머리에 코브라(우라에우스)가 감긴 태양 원반을 이고 있으며, 파라오의 적을 불타는 입김으로 태워 버리는 파괴적 전사의 위상과 역병을 일으키고 달래는 이중적 권능을 함께 지닌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 이집트어 ‘세케메트(Sḫmt)’는 ‘강력한 여인(The Powerful One)’을 뜻하는 여성형 낱말이다. 멤피스 지역에서 창조신 프타(Ptah)의 아내이자 연꽃 신 네페르템의 어머니로 숭배되었으며, 해마다 사막에서 불어오는 뜨거운 모래바람(함신)과 전염병의 계절을 세크메트의 맹렬한 숨결로 여겨 매일 아침저녁 수백 기의 석상 앞에서 진정 제의를 올렸다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 이집트어 ‘세케메트(Sḫmt)’는 ‘강력한 여인(The Powerful One)’을 뜻하는 여성형 낱말이다. 멤피스 지역에서 창조신 프타(Ptah)의 아내이자 연꽃 신 네페르템의 어머니로 숭배되었으며, 해마다 사막에서 불어오는 뜨거운 모래바람(함신)과 전염병의 계절을 세크메트의 맹렬한 숨결로 여겨 매일 아침저녁 수백 기의 석상 앞에서 진정 제의를 올렸다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '신왕국 왕실 무덤에 새겨진 〈인류 파멸의 서〉에 따르면, 늙은 태양신 라에게 인간들이 반역을 꾀하자 격노한 라가 자신의 눈을 뽑아 사자 여신 세크메트를 만들어 지상으로 보냈다. 그녀는 인류를 무자비하게 도살하며 피 맛에 취해 갔고, 전멸을 걱정한 라가 석류 즙을 섞어 붉게 물들인 맥주 7,000단지를 들판에 쏟아붓자 이를 사람의 피로 착각해 마신 세크메트가 깊은 잠에 빠져 인류가 살아남았다고 전한다.'
+          "title": "전승",
+          "paragraphs": [
+            "신왕국 왕실 무덤에 새겨진 〈인류 파멸의 서〉에 따르면, 늙은 태양신 라에게 인간들이 반역을 꾀하자 격노한 라가 자신의 눈을 뽑아 사자 여신 세크메트를 만들어 지상으로 보냈다. 그녀는 인류를 무자비하게 도살하며 피 맛에 취해 갔고, 전멸을 걱정한 라가 석류 즙을 섞어 붉게 물들인 맥주 7,000단지를 들판에 쏟아붓자 이를 사람의 피로 착각해 마신 세크메트가 깊은 잠에 빠져 인류가 살아남았다고 전한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '‘피에 취한 사자 여신’과 ‘맥주 축제로 달래야만 잠드는 파괴신’이라는 강렬한 이중성 덕분에 오늘날 이집트 기반 판타지와 게임에서 널리 다뤄진다. 《스마이트(SMITE)》, 《에이지 오브 미쏠로지》, 《문나이트》 등 수많은 작품에서 태양열과 파괴, 야성의 힘을 휘두르는 여신으로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "‘피에 취한 사자 여신’과 ‘맥주 축제로 달래야만 잠드는 파괴신’이라는 강렬한 이중성 덕분에 오늘날 이집트 기반 판타지와 게임에서 널리 다뤄진다. 《스마이트(SMITE)》, 《에이지 오브 미쏠로지》, 《문나이트》 등 수많은 작품에서 태양열과 파괴, 야성의 힘을 휘두르는 여신으로 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Sekhmet', url: 'https://en.wikipedia.org/wiki/Sekhmet' },
-        { label: '위키백과 — 세크메트', url: 'https://ko.wikipedia.org/wiki/%EC%84%B8%ED%81%AC%EB%A9%94%ED%8A%B8' },
-        { label: 'Wikimedia Commons — 루브르 박물관 세크메트 석상(CC0)', url: 'https://commons.wikimedia.org/wiki/File:D%C3%A9esse_Sekhmet_-_18%C3%A8_dynastie.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Sekhmet",
+          "url": "https://en.wikipedia.org/wiki/Sekhmet"
+        },
+        {
+          "label": "위키백과 — 세크메트",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%ED%81%AC%EB%A9%94%ED%8A%B8"
+        },
+        {
+          "label": "Wikimedia Commons — 루브르 박물관 세크메트 석상(CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9esse_Sekhmet_-_18%C3%A8_dynastie.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'anzu',
@@ -6358,70 +7040,89 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'nishir-dak',
-    no: 103,
-    nameKo: '니시르 다크',
-    nameEn: 'NISHIR DAK',
-    nameOrig: 'নিশির ডাক (Nishir Dak)',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'phenomenon',
-    tags: ['인도', '악마', '괴담'],
-    summary: '한밤중 적막이 내린 집 밖에서 사랑하는 가족이나 이웃의 목소리를 완벽히 흉내 내 세 번 이름을 부르며, 세 번째 응답 전 문을 열면 영혼을 빼앗아 간다는 벵골의 밤 부름 현상.',
-    culture: ['인도 서벵골·방글라데시 민속 밤 악령(니시 Nishi) 구전 괴담'],
-    origin: {
-      firstRecorded: '19~20세기 초 벵골 민속 채록집(닥쉬나라냔 미트라 마줌다르 등 벵골 민담·루프코타 전통)',
-      culture: '벵골 농촌·열대 우림 밤길의 청각 환각 및 가족 목소리 사칭 경계 민속 금기',
-      spread: '인도 서벵골·아삼·방글라데시 전역 구전 괴담',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'churel', type: 'influenced_by', confidence: 'probable', note: '남아시아(인도 아대륙) 야간 민속 속에서 친숙한 인영이나 목소리로 밤길 행인을 홀려 숲이나 폐가로 끌어들이는 원혼 괴담 계보를 공유함' }
+    "id": "nishir-dak",
+    "no": 103,
+    "nameKo": "니시르 다크",
+    "nameEn": "NISHIR DAK",
+    "nameOrig": "নিশির ডাক (Nishir Dak)",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "phenomenon",
+    "tags": [
+      "인도",
+      "악마",
+      "괴담"
     ],
-    relatedIds: ['churel'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/nishir-dak.webp',
-      epigraph: '한밤중 문밖에서 들려오는 가장 친숙한 이의 부름은 세 번을 헤아리기 전에 문고리를 잡은 자의 숨을 거두었다.',
-      paragraphs: [
-        '외딴 습지 농가의 현관 인터컴과 출입문 CCTV에 새벽 2시경 실종 처리된 지 석 달 지난 딸의 목소리와 100% 일치하는 성문 파형이 녹음됐다. 적외선 화면 바깥 현관 계단엔 개미 한 마리 없는데도 스피커가 정확히 집주인의 이름을 세 차례 호명한 직후, 바깥쪽 문고리 표면에 살얼음이 돋으며 현관문 잠금장치가 안쪽에서 풀려 버렸다.'
+    "summary": "한밤중 적막이 내린 집 밖에서 사랑하는 가족이나 이웃의 목소리를 완벽히 흉내 내 세 번 이름을 부르며, 세 번째 응답 전 문을 열면 영혼을 빼앗아 간다는 벵골의 밤 부름 현상.",
+    "culture": [
+      "인도 서벵골·방글라데시 민속 밤 악령(니시 Nishi) 구전 괴담"
+    ],
+    "origin": {
+      "firstRecorded": "19~20세기 초 벵골 민속 채록집(닥쉬나라냔 미트라 마줌다르 등 벵골 민담·루프코타 전통)",
+      "culture": "벵골 농촌·열대 우림 밤길의 청각 환각 및 가족 목소리 사칭 경계 민속 금기",
+      "spread": "인도 서벵골·아삼·방글라데시 전역 구전 괴담",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "churel",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "남아시아(인도 아대륙) 야간 민속 속에서 친숙한 인영이나 목소리로 밤길 행인을 홀려 숲이나 폐가로 끌어들이는 원혼 괴담 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "churel"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/nishir-dak.webp",
+      "epigraph": "한밤중 문밖에서 들려오는 가장 친숙한 이의 부름은 세 번을 헤아리기 전에 문고리를 잡은 자의 숨을 거두었다.",
+      "paragraphs": [
+        "외딴 습지 농가의 현관 인터컴과 출입문 CCTV에 새벽 2시경 실종 처리된 지 석 달 지난 딸의 목소리와 100% 일치하는 성문 파형이 녹음됐다. 적외선 화면 바깥 현관 계단엔 개미 한 마리 없는데도 스피커가 정확히 집주인의 이름을 세 차례 호명한 직후, 바깥쪽 문고리 표면에 살얼음이 돋으며 현관문 잠금장치가 안쪽에서 풀려 버렸다."
       ]
     },
-    blue: {
-      image: null,
-      caption: '',
-      missingReason: '벵골 지역 구전 민담의 보이지 않는 청각 유인 현상(니시 Nishi)으로 전근대 고전 회화나 단독 역사 도판이 전해지지 않아 비워 두었습니다.',
-      sections: [
+    "blue": {
+      "image": null,
+      "caption": "",
+      "missingReason": "벵골 지역 구전 민담의 보이지 않는 청각 유인 현상(니시 Nishi)으로 전근대 고전 회화나 단독 역사 도판이 전해지지 않아 비워 두었습니다.",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '니시르 다크(Nishir Dak, ‘밤의 부름’)는 인도 서벵골과 방글라데시 민속에서 악령 ‘니시(Nishi)’가 밤중에 인간을 유인하는 야간 청각 괴현상이다.',
-            '적막한 밤 창문이나 대문 밖에서 사랑하는 가족·이웃의 목소리를 소름 끼치도록 완벽히 흉내 내어 피해자의 이름을 최대 세 번까지만 부르며, 세 번째 부름이 끝나기 전 대답하거나 문을 열면 최면에 걸려 영혼을 빼앗긴다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "니시르 다크(Nishir Dak, ‘밤의 부름’)는 인도 서벵골과 방글라데시 민속에서 악령 ‘니시(Nishi)’가 밤중에 인간을 유인하는 야간 청각 괴현상이다.",
+            "적막한 밤 창문이나 대문 밖에서 사랑하는 가족·이웃의 목소리를 소름 끼치도록 완벽히 흉내 내어 피해자의 이름을 최대 세 번까지만 부르며, 세 번째 부름이 끝나기 전 대답하거나 문을 열면 최면에 걸려 영혼을 빼앗긴다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '벵골어로 ‘니시(নিশি)’는 ‘깊은 밤’, ‘다크(ডাক)’는 ‘부름·외침’을 뜻한다. 전승에 따라 이 존재는 정해진 거처 없이 어둠 속을 떠도는 악령이나, 한밤중 숲에서 길을 잃거나 저주받은 망자가 제 대신 밤의 침묵을 채워 줄 동반자를 찾아 맴도는 존재로 해석되며, 농촌 사회에서 심야 외출과 낯선 노크를 경계하는 금기 전승으로 자리 잡았다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "벵골어로 ‘니시(নিশি)’는 ‘깊은 밤’, ‘다크(ডাক)’는 ‘부름·외침’을 뜻한다. 전승에 따라 이 존재는 정해진 거처 없이 어둠 속을 떠도는 악령이나, 한밤중 숲에서 길을 잃거나 저주받은 망자가 제 대신 밤의 침묵을 채워 줄 동반자를 찾아 맴도는 존재로 해석되며, 농촌 사회에서 심야 외출과 낯선 노크를 경계하는 금기 전승으로 자리 잡았다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '이 현상에는 매우 엄격한 민속 법칙이 전해진다. 니시는 한 사람당 최대 세 번까지만 이름을 부를 수 있기 때문에, 첫 번째나 두 번째 부름에 속아 “누구세요?” 하고 대답하거나 문을 열어 주면 곧장 최면에 걸려 집 밖으로 걸어 나가게 되며 다음 날 황량한 늪지나 폐허, 공동묘지에서 넋이 나간 채 또는 숨진 채 발견된다. 반면 벵골 노인들의 가르침대로 세 번째 부름이 완전히 지나갈 때까지 숨죽여 침묵을 지키면 그 악령은 힘을 잃고 물러난다고 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "이 현상에는 매우 엄격한 민속 법칙이 전해진다. 니시는 한 사람당 최대 세 번까지만 이름을 부를 수 있기 때문에, 첫 번째나 두 번째 부름에 속아 “누구세요?” 하고 대답하거나 문을 열어 주면 곧장 최면에 걸려 집 밖으로 걸어 나가게 되며 다음 날 황량한 늪지나 폐허, 공동묘지에서 넋이 나간 채 또는 숨진 채 발견된다. 반면 벵골 노인들의 가르침대로 세 번째 부름이 완전히 지나갈 때까지 숨죽여 침묵을 지키면 그 악령은 힘을 잃고 물러난다고 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '‘창문 밖 가족 목소리 3회 제한’이라는 정교한 공포 규칙 덕분에 현대 벵골 문학과 스릴러·오컬트 드라마(《Nishir Daak》 등), 남아시아 공포 팟캐스트 및 유튜브 괴담 아카이브에서 현대적 오디오 미믹(Voice Mimic) 괴담의 대표 고전 원형으로 널리 재조명된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "‘창문 밖 가족 목소리 3회 제한’이라는 정교한 공포 규칙 덕분에 현대 벵골 문학과 스릴러·오컬트 드라마(《Nishir Daak》 등), 남아시아 공포 팟캐스트 및 유튜브 괴담 아카이브에서 현대적 오디오 미믹(Voice Mimic) 괴담의 대표 고전 원형으로 널리 재조명된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Nishir Daak', url: 'https://en.wikipedia.org/wiki/Nishir_Daak' },
-        { label: 'Wikipedia — Bengali folklore', url: 'https://en.wikipedia.org/wiki/Bengali_folklore' }
+      "refs": [
+        {
+          "label": "Wikipedia — Nishir Daak",
+          "url": "https://en.wikipedia.org/wiki/Nishir_Daak"
+        },
+        {
+          "label": "Wikipedia — Bengali folklore",
+          "url": "https://en.wikipedia.org/wiki/Bengali_folklore"
+        }
       ]
     }
   },
@@ -6766,70 +7467,92 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'heart-scarab',
-    no: 109,
-    nameKo: '심장 스카라베',
-    nameEn: 'HEART SCARAB',
-    nameOrig: 'ib-ḫpr (Heart Scarab)',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'artifact',
-    tags: ['이집트', '유물', '언데드'],
-    summary: '심장의 무게를 다는 최후 심판의 날, 망자의 심장이 제 주인의 죄악을 증언하지 못하도록 침묵시키는 《사자의 서》 제30B장을 아랫면에 새겨 미라 가슴에 얹던 녹색 옥석 부적.',
-    culture: ['고대 이집트 중왕국~말기왕조 미라 장례 의례 및 《사자의 서》 제30B장'],
-    origin: {
-      firstRecorded: '제2중간기·신왕국 《사자의 서》 제30B장(기원전 16세기경 이후 미라 흉부 부장품)',
-      culture: '오시리스 사후 심판 시 심장이 배신하는 것을 봉쇄하려 했던 이집트 방어 주술',
-      spread: '이집트 전역 왕실·귀족 무덤 부장품(메트·대영박물관 다수 소장)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부' }
+    "id": "heart-scarab",
+    "no": 109,
+    "nameKo": "심장 스카라베",
+    "nameEn": "HEART SCARAB",
+    "nameOrig": "ib-ḫpr (Heart Scarab)",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "artifact",
+    "tags": [
+      "이집트",
+      "유물",
+      "언데드"
     ],
-    relatedIds: ['ammit'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/heart-scarab.webp',
-      epigraph: '푸른 돌에 새긴 침묵의 주문은 저울 앞에서조차 심장이 제 주인을 배반하지 못하도록 입을 틀어막았다.',
-      paragraphs: [
-        '유물 보존실 X선·매크로 촬영 카메라가 붕대가 일부 풀린 미라 흉부 위에 놓인 주먹 크기 녹색 석제 풍뎅이 부적을 근접 스캔했다. 연구원이 부적 뒷면에 음각된 침묵의 주문을 해독 녹음으로 재생한 찰나, 고요하던 전시관 생체 표본 데모용 맥박 계측기가 일제히 ‘0’으로 뚝 떨어지며 카메라 녹음 채널에 묵직한 심장 박동 한 번만 울렸다.'
+    "summary": "심장의 무게를 다는 최후 심판의 날, 망자의 심장이 제 주인의 죄악을 증언하지 못하도록 침묵시키는 《사자의 서》 제30B장을 아랫면에 새겨 미라 가슴에 얹던 녹색 옥석 부적.",
+    "culture": [
+      "고대 이집트 중왕국~말기왕조 미라 장례 의례 및 《사자의 서》 제30B장"
+    ],
+    "origin": {
+      "firstRecorded": "제2중간기·신왕국 《사자의 서》 제30B장(기원전 16세기경 이후 미라 흉부 부장품)",
+      "culture": "오시리스 사후 심판 시 심장이 배신하는 것을 봉쇄하려 했던 이집트 방어 주술",
+      "spread": "이집트 전역 왕실·귀족 무덤 부장품(메트·대영박물관 다수 소장)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ammit",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부"
+      }
+    ],
+    "relatedIds": [
+      "ammit"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/heart-scarab.webp",
+      "epigraph": "푸른 돌에 새긴 침묵의 주문은 저울 앞에서조차 심장이 제 주인을 배반하지 못하도록 입을 틀어막았다.",
+      "paragraphs": [
+        "유물 보존실 X선·매크로 촬영 카메라가 붕대가 일부 풀린 미라 흉부 위에 놓인 주먹 크기 녹색 석제 풍뎅이 부적을 근접 스캔했다. 연구원이 부적 뒷면에 음각된 침묵의 주문을 해독 녹음으로 재생한 찰나, 고요하던 전시관 생체 표본 데모용 맥박 계측기가 일제히 ‘0’으로 뚝 떨어지며 카메라 녹음 채널에 묵직한 심장 박동 한 번만 울렸다."
       ]
     },
-    blue: {
-      image: 'media/blue/heart-scarab.webp',
-      caption: '기원전 1550~1295년경 제18왕조 제작 녹색 석제 심장 스카라베(뉴욕 메트로폴리탄 미술관 26.7.730, CC0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/heart-scarab.webp",
+      "caption": "기원전 1550~1295년경 제18왕조 제작 녹색 석제 심장 스카라베(뉴욕 메트로폴리탄 미술관 26.7.730, CC0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '심장 스카라베(Heart Scarab)는 고대 이집트 장례에서 미라의 가슴(심장 부위) 위에 얹거나 붕대 속에 함께 감싸 묻던 타원형 쇠똥구리 모양 옥석 호부다.',
-            '짙은 녹색 사문석·현무암·벽옥으로 조각되며 평평한 아랫면에 《사자의 서》 제30B장 주문을 새겨, 최후 심판의 저울 앞에서 망자의 심장이 주인의 죄를 증언하지 못하게 침묵시키는 역할을 했다.'
+          "title": "개요",
+          "paragraphs": [
+            "심장 스카라베(Heart Scarab)는 고대 이집트 장례에서 미라의 가슴(심장 부위) 위에 얹거나 붕대 속에 함께 감싸 묻던 타원형 쇠똥구리 모양 옥석 호부다.",
+            "짙은 녹색 사문석·현무암·벽옥으로 조각되며 평평한 아랫면에 《사자의 서》 제30B장 주문을 새겨, 최후 심판의 저울 앞에서 망자의 심장이 주인의 죄를 증언하지 못하게 침묵시키는 역할을 했다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트인들은 굴리는 쇠똥 경단에서 태어나는 쇠똥구리(케프리 Khepri)를 스스로 부활하는 태양과 재생의 상징으로 여겼으며, 지성과 감정·양심의 좌소로 믿은 심장(입 Ib)이 훼손되거나 사후 심판에서 거짓 혹은 불리한 자백을 하는 일을 막기 위해 이 부적을 고안했다. 제2중간기 왕실 무덤(소베크엠사프 2세 등)에서 처음 본격 등장해 신왕국 이후 필수 장례 유물이 됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트인들은 굴리는 쇠똥 경단에서 태어나는 쇠똥구리(케프리 Khepri)를 스스로 부활하는 태양과 재생의 상징으로 여겼으며, 지성과 감정·양심의 좌소로 믿은 심장(입 Ib)이 훼손되거나 사후 심판에서 거짓 혹은 불리한 자백을 하는 일을 막기 위해 이 부적을 고안했다. 제2중간기 왕실 무덤(소베크엠사프 2세 등)에서 처음 본격 등장해 신왕국 이후 필수 장례 유물이 됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '심장 스카라베 평평한 아랫면에는 거의 예외 없이 《사자의 서》 제30B장 주문이 촘촘히 새겨져 있다. 그 내용은 “내 어머니에게서 받은 나의 심장이여, 증언의 자리에서 나에게 맞서 일어서지 말라. 심판관들 앞에서 나를 비난하지 말며, 저울의 수호자 앞에서 나를 해롭게 무겁게 만들지 말라”는 간절한 명령문으로, 마아트의 깃털과 무게를 겨루기 전 심장이 주인의 죄를 폭로하는 치명적 위기를 막아 아미트에게 먹히지 않게 하는 고대 이집트인들의 영적 방패였다.'
+          "title": "전승",
+          "paragraphs": [
+            "심장 스카라베 평평한 아랫면에는 거의 예외 없이 《사자의 서》 제30B장 주문이 촘촘히 새겨져 있다. 그 내용은 “내 어머니에게서 받은 나의 심장이여, 증언의 자리에서 나에게 맞서 일어서지 말라. 심판관들 앞에서 나를 비난하지 말며, 저울의 수호자 앞에서 나를 해롭게 무겁게 만들지 말라”는 간절한 명령문으로, 마아트의 깃털과 무게를 겨루기 전 심장이 주인의 죄를 폭로하는 치명적 위기를 막아 아미트에게 먹히지 않게 하는 고대 이집트인들의 영적 방패였다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '메트로폴리탄 미술관 소장품 등 소유자 이름 자리가 비워진 채 거래되었던 기성품 스카라베(예: 26.7.730)까지 다수 남아 고고학계에서 주목받으며, 영화 《미이라(1999)》의 식인 스카라베 군집 모티프와는 별개로 오컬트·미스터리 작품에서 ‘침묵과 양심을 강제로 봉인하는 영생 유물’로 다뤄진다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "메트로폴리탄 미술관 소장품 등 소유자 이름 자리가 비워진 채 거래되었던 기성품 스카라베(예: 26.7.730)까지 다수 남아 고고학계에서 주목받으며, 영화 《미이라(1999)》의 식인 스카라베 군집 모티프와는 별개로 오컬트·미스터리 작품에서 ‘침묵과 양심을 강제로 봉인하는 영생 유물’로 다뤄진다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikisource — The Papyrus of Ani', url: 'https://en.wikisource.org/wiki/The_Papyrus_of_Ani' },
-        { label: 'Wikipedia — Heart scarab', url: 'https://en.wikipedia.org/wiki/Heart_scarab' },
-        { label: 'Wikimedia Commons — 메트로폴리탄 미술관 심장 스카라베(26.7.730)', url: 'https://commons.wikimedia.org/wiki/File:Heart_Scarab_MET_26.7.730_EGDP012364.jpg' }
+      "refs": [
+        {
+          "label": "Wikisource — The Papyrus of Ani",
+          "url": "https://en.wikisource.org/wiki/The_Papyrus_of_Ani"
+        },
+        {
+          "label": "Wikipedia — Heart scarab",
+          "url": "https://en.wikipedia.org/wiki/Heart_scarab"
+        },
+        {
+          "label": "Wikimedia Commons — 메트로폴리탄 미술관 심장 스카라베(26.7.730)",
+          "url": "https://commons.wikimedia.org/wiki/File:Heart_Scarab_MET_26.7.730_EGDP012364.jpg"
+        }
       ]
     }
   },
@@ -7774,72 +8497,99 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'samjogo',
-    no: 124,
-    nameKo: '삼족오',
-    nameEn: 'SAMJOGO',
-    nameOrig: '三足烏',
-    region: 'east-asia',
-    regionLabel: 'KOREA',
-    caseType: 'entity',
-    tags: ['한국', '괴조', '신격'],
-    summary: '태양 중심에 깃들어 날개와 세 발로 천상과 지상을 잇는다는 고구려 벽화의 검은 태양 까마귀 신수.',
-    culture: ['고구려 고분 벽화·한국 고대 신화 및 동아시아 태양 숭배 문화권'],
-    origin: {
-      firstRecorded: '고구려 덕흥리·무용총·삼실총·오회분 4·5호묘 고분 벽화(4~6세기) 및 《산해경》·《회남자》',
-      culture: '동아시아 고대 태양 정령 숭배와 고구려 천손·왕권 상징 미술',
-      spread: '한반도 고대 벽화·금동 장식 및 동아시아 전역 태양 도상',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'amaterasu', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 태양 숭배 신화권에서 태양 속에 깃든 신성한 세 발 까마귀와 태양 여신·천조 신격 도상을 역사적으로 공유함' },
-      { targetId: 'xiwangmu', type: 'influenced_by', confidence: 'confirmed', note: '서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음' }
+    "id": "samjogo",
+    "no": 124,
+    "nameKo": "삼족오",
+    "nameEn": "SAMJOGO",
+    "nameOrig": "三足烏",
+    "region": "east-asia",
+    "regionLabel": "KOREA",
+    "caseType": "entity",
+    "tags": [
+      "한국",
+      "괴조",
+      "신격"
     ],
-    relatedIds: ['amaterasu', 'xiwangmu'],
-    ready: true,
-    red: {
-      image: 'media/red/samjogo.webp',
-      epigraph: '이글거리는 해 한복판에 세 발 달린 검은 새가 떴다.',
-      paragraphs: [
-        '정오 직전 폭풍 전야의 짙은 먹구름이 몰려든 고산 관측소에서 비정상적인 흑점 확장이 관측됐다. 관측용 감광 필터 너머 어둡게 가라앉은 햇무리 가장자리에 대형 검은 까마귀 형체가 비스듬히 걸려 있었다.',
-        '연속으로 확보된 세 장의 사진 모두 날개 아래로 선명히 세 개로 갈라진 다리 윤곽을 드러낸 채 구름 너머로 솟구치고 있었다.'
+    "summary": "태양 중심에 깃들어 날개와 세 발로 천상과 지상을 잇는다는 고구려 벽화의 검은 태양 까마귀 신수.",
+    "culture": [
+      "고구려 고분 벽화·한국 고대 신화 및 동아시아 태양 숭배 문화권"
+    ],
+    "origin": {
+      "firstRecorded": "고구려 덕흥리·무용총·삼실총·오회분 4·5호묘 고분 벽화(4~6세기) 및 《산해경》·《회남자》",
+      "culture": "동아시아 고대 태양 정령 숭배와 고구려 천손·왕권 상징 미술",
+      "spread": "한반도 고대 벽화·금동 장식 및 동아시아 전역 태양 도상",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "amaterasu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "동아시아 태양 숭배 신화권에서 태양 속에 깃든 신성한 세 발 까마귀와 태양 여신·천조 신격 도상을 역사적으로 공유함"
+      },
+      {
+        "targetId": "xiwangmu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음"
+      }
+    ],
+    "relatedIds": [
+      "amaterasu",
+      "xiwangmu"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/samjogo.webp",
+      "epigraph": "이글거리는 해 한복판에 세 발 달린 검은 새가 떴다.",
+      "paragraphs": [
+        "정오 직전 폭풍 전야의 짙은 먹구름이 몰려든 고산 관측소에서 비정상적인 흑점 확장이 관측됐다. 관측용 감광 필터 너머 어둡게 가라앉은 햇무리 가장자리에 대형 검은 까마귀 형체가 비스듬히 걸려 있었다.",
+        "연속으로 확보된 세 장의 사진 모두 날개 아래로 선명히 세 개로 갈라진 다리 윤곽을 드러낸 채 구름 너머로 솟구치고 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Korean_three-legged_bird_mural.jpg
-      image: 'media/blue/samjogo.webp',
-      caption: '고구려 고분 벽화(오회분 4호묘 천장부)에 그려진 붉은 태양 원반 속 세 발 달린 검은 까마귀 도상 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/samjogo.webp",
+      "caption": "고구려 고분 벽화(오회분 4호묘 천장부)에 그려진 붉은 태양 원반 속 세 발 달린 검은 까마귀 도상 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '삼족오(三足烏)는 동아시아 고대 신화에서 태양 안에 살고 있다고 여겨진 세 발 달린 신성한 검은 까마귀다. 고구려인의 우주관과 왕권 의식을 대표하는 상징으로 손꼽힌다.',
-            '주로 붉고 둥근 태양 원반 한가운데에서 머리에 벼슬을 쓰고 날개를 펼친 채 세 다리로 버틴 검은 까마귀 도상으로 묘사되어, 천상과 지상을 잇고 망자의 영혼을 인도하는 영수로 여겨졌다.'
+          "title": "개요",
+          "paragraphs": [
+            "삼족오(三足烏)는 동아시아 고대 신화에서 태양 안에 살고 있다고 여겨진 세 발 달린 신성한 검은 까마귀다. 고구려인의 우주관과 왕권 의식을 대표하는 상징으로 손꼽힌다.",
+            "주로 붉고 둥근 태양 원반 한가운데에서 머리에 벼슬을 쓰고 날개를 펼친 채 세 다리로 버틴 검은 까마귀 도상으로 묘사되어, 천상과 지상을 잇고 망자의 영혼을 인도하는 영수로 여겨졌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '‘삼족오’는 문자 그대로 ‘세 개의 발을 가진 까마귀’를 뜻한다. 동아시아 고대에는 숫자 ‘3’을 천(天)·지(地)·인(人) 또는 양(陽)의 완성 수로 중시했으며, 검은 깃털이 강렬한 태양열에 검게 그을린 흔적 혹은 태양이 지닌 흑점을 새의 형상으로 풀이했다는 해석이 따른다. 일본의 야타가라스(八咫烏), 중국 한대 화상석의 금오(金烏)와 같은 뿌리를 공유한다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘삼족오’는 문자 그대로 ‘세 개의 발을 가진 까마귀’를 뜻한다. 동아시아 고대에는 숫자 ‘3’을 천(天)·지(地)·인(人) 또는 양(陽)의 완성 수로 중시했으며, 검은 깃털이 강렬한 태양열에 검게 그을린 흔적 혹은 태양이 지닌 흑점을 새의 형상으로 풀이했다는 해석이 따른다. 일본의 야타가라스(八咫烏), 중국 한대 화상석의 금오(金烏)와 같은 뿌리를 공유한다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '덕흥리 고분·각저총·오회분 등 수많은 고구려 고분 벽화에서는 붉고 둥근 해의 테두리 안에 머리에 벼슬을 쓰고 세 다리로 버틴 검은 까마귀가 날개를 펼친 채 새겨져 있다. 이는 망자의 영혼을 천상으로 인도하고 해가 져도 다시 떠오르게 하는 불멸의 매개이자, 하늘의 선택을 받은 군주의 위상을 대변하는 천손 사상의 결정체였다.'
+          "title": "전승",
+          "paragraphs": [
+            "덕흥리 고분·각저총·오회분 등 수많은 고구려 고분 벽화에서는 붉고 둥근 해의 테두리 안에 머리에 벼슬을 쓰고 세 다리로 버틴 검은 까마귀가 날개를 펼친 채 새겨져 있다. 이는 망자의 영혼을 천상으로 인도하고 해가 져도 다시 떠오르게 하는 불멸의 매개이자, 하늘의 선택을 받은 군주의 위상을 대변하는 천손 사상의 결정체였다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '고구려의 기상과 주체성을 상징하는 문화 원형으로서 역사 드라마 《주몽》·《태왕사신기》의 핵심 문양으로 대중화되었고, 현대 게임과 판타지 문학에서도 태양불꽃·신탁·차원의 수호자로 빈번히 차용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "고구려의 기상과 주체성을 상징하는 문화 원형으로서 역사 드라마 《주몽》·《태왕사신기》의 핵심 문양으로 대중화되었고, 현대 게임과 판타지 문학에서도 태양불꽃·신탁·차원의 수호자로 빈번히 차용된다."
           ]
         }
       ],
-      refs: [
-        { label: '위키백과 — 삼족오', url: 'https://ko.wikipedia.org/wiki/%EC%82%BC%EC%A1%B1%EC%98%A4' },
-        { label: 'Wikipedia — Three-legged crow', url: 'https://en.wikipedia.org/wiki/Three-legged_crow' },
-        { label: 'Wikimedia Commons — 고구려 벽화 삼족오 도상', url: 'https://commons.wikimedia.org/wiki/File:Korean_three-legged_bird_mural.jpg' }
+      "refs": [
+        {
+          "label": "위키백과 — 삼족오",
+          "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%A1%B1%EC%98%A4"
+        },
+        {
+          "label": "Wikipedia — Three-legged crow",
+          "url": "https://en.wikipedia.org/wiki/Three-legged_crow"
+        },
+        {
+          "label": "Wikimedia Commons — 고구려 벽화 삼족오 도상",
+          "url": "https://commons.wikimedia.org/wiki/File:Korean_three-legged_bird_mural.jpg"
+        }
       ]
     }
   },
@@ -7913,76 +8663,99 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'tengu',
-    no: 126,
-    nameKo: '텐구',
-    nameEn: 'TENGU',
-    nameOrig: '天狗',
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '괴조', '요정', '괴담'],
-    summary: '새매의 부리나 비정상적으로 긴 붉은 코와 큰 검은 날개를 갖추고 깊은 삼나무 숲에 깃들어 나그네를 홀리거나 허공에서 돌을 던진다는 산악 요괴.',
-    culture: ['일본 고대 산악 신앙·슈겐도(修驗道) 및 에도 시대 요괴 전승'],
-    origin: {
-      firstRecorded: '《일본서기》 조메이 천황 9년조(637년 유성 ‘천구’) 및 헤이안 시대 《곤자쿠모노가타리슈》',
-      culture: '중국의 유성 괴이 ‘천구(天狗)’ 명칭과 일본 산신·산악 수행자(야마부시)·맹금 신앙의 결합',
-      spread: '교토 구라마산·다카오산 등 일본 열도 산악 영지 및 에도 우키요에 전반',
-      certainty: 'confirmed'
+    "id": "tengu",
+    "no": 126,
+    "nameKo": "텐구",
+    "nameEn": "TENGU",
+    "nameOrig": "天狗",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "괴조",
+      "요정",
+      "괴담"
+    ],
+    "summary": "새매의 부리나 비정상적으로 긴 붉은 코와 큰 검은 날개를 갖추고 깊은 삼나무 숲에 깃들어 나그네를 홀리거나 허공에서 돌을 던진다는 산악 요괴.",
+    "culture": [
+      "일본 고대 산악 신앙·슈겐도(修驗道) 및 에도 시대 요괴 전승"
+    ],
+    "origin": {
+      "firstRecorded": "《일본서기》 조메이 천황 9년조(637년 유성 ‘천구’) 및 헤이안 시대 《곤자쿠모노가타리슈》",
+      "culture": "중국의 유성 괴이 ‘천구(天狗)’ 명칭과 일본 산신·산악 수행자(야마부시)·맹금 신앙의 결합",
+      "spread": "교토 구라마산·다카오산 등 일본 열도 산악 영지 및 에도 우키요에 전반",
+      "certainty": "confirmed"
     },
-    relations: [
-      { targetId: 'hyakki-yagyo', type: 'influenced_by', confidence: 'confirmed', note: '일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음' },
+    "relations": [
       {
-        targetId: 'rokurokubi',
-        type: 'influenced_by',
-        confidence: 'confirmed',
-        note: '에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함'
+        "targetId": "hyakki-yagyo",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "일본 《화도백귀야행》 및 요괴 에마키 계보 속에서 대표적인 산악 야행 요괴 무리 가운데 하나로 자리잡음"
+      },
+      {
+        "targetId": "rokurokubi",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함"
       }
     ],
-    relatedIds: ['hyakki-yagyo', 'rokurokubi'],
-    ready: true,
-    red: {
-      image: 'media/red/tengu.webp',
-      epigraph: '삼나무 숲에서 돌풍이 쏟아지면 고개부터 숙여라.',
-      paragraphs: [
-        '임도 점검을 마치고 내려오던 작업자가 안개 낀 산속 사당 지붕 위에서 무언가를 발견해 급히 카메라를 들었다. 젖은 기와 용마루 끝에 걸터앉은 검은 인영은 양쪽으로 커다란 날개를 접은 채 아래를 내려다보고 있었고, 셔터가 눌린 직후 바람 한 점 없던 숲에서 부채질 같은 돌풍이 쏟아져 작업자가 주저앉았다. 고개를 들었을 때 지붕 위는 비어 있었고, 마당엔 검은 깃털 몇 개만 젖어 있었다.'
+    "relatedIds": [
+      "hyakki-yagyo",
+      "rokurokubi"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/tengu.webp",
+      "epigraph": "삼나무 숲에서 돌풍이 쏟아지면 고개부터 숙여라.",
+      "paragraphs": [
+        "임도 점검을 마치고 내려오던 작업자가 안개 낀 산속 사당 지붕 위에서 무언가를 발견해 급히 카메라를 들었다. 젖은 기와 용마루 끝에 걸터앉은 검은 인영은 양쪽으로 커다란 날개를 접은 채 아래를 내려다보고 있었고, 셔터가 눌린 직후 바람 한 점 없던 숲에서 부채질 같은 돌풍이 쏟아져 작업자가 주저앉았다. 고개를 들었을 때 지붕 위는 비어 있었고, 마당엔 검은 깃털 몇 개만 젖어 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:YoshitoshiTakatokiTengu.jpg
-      image: 'media/blue/tengu.webp',
-      caption: '쓰키오카 요시토시 〈호조 다카토키와 텐구〉(1885년경 우키요에 목판화) — 검은 날개와 부리·붉은 얼굴을 지닌 무리 도상 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/tengu.webp",
+      "caption": "쓰키오카 요시토시 〈호조 다카토키와 텐구〉(1885년경 우키요에 목판화) — 검은 날개와 부리·붉은 얼굴을 지닌 무리 도상 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '텐구(天狗)는 갓파·오니와 더불어 일본을 대표하는 3대 요괴이자 깊은 산속에 사는 초자연적 존재다.',
-            '초기에는 검은 매나 솔개의 부리와 날개를 지닌 가라스텐구 형태로 묘사되다가, 가마쿠라·무로마치 시대 이후 붉은 얼굴과 비정상적으로 긴 코, 야마부시(산악 수행자) 복장에 나막신과 깃털 부채를 든 다이텐구 도상으로 정형화되었다.'
+          "title": "개요",
+          "paragraphs": [
+            "텐구(天狗)는 갓파·오니와 더불어 일본을 대표하는 3대 요괴이자 깊은 산속에 사는 초자연적 존재다.",
+            "초기에는 검은 매나 솔개의 부리와 날개를 지닌 가라스텐구 형태로 묘사되다가, 가마쿠라·무로마치 시대 이후 붉은 얼굴과 비정상적으로 긴 코, 야마부시(산악 수행자) 복장에 나막신과 깃털 부채를 든 다이텐구 도상으로 정형화되었다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '한자 ‘천구(天狗)’는 본래 《사기》나 《일본서기》에서 거대한 소리를 내며 하늘을 가르는 유성(화구)을 가리키던 말이었다. 이것이 일본의 산신 숭배와 밀교계 산악 수행 집단 슈겐도(修驗道)에 흡수되면서, 교만하고 깨달음에서 벗어난 승려나 원령이 사후에 날개 달린 마물이나 산의 영물로 변한다는 불교적 괴이 관념으로 재편되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "한자 ‘천구(天狗)’는 본래 《사기》나 《일본서기》에서 거대한 소리를 내며 하늘을 가르는 유성(화구)을 가리키던 말이었다. 이것이 일본의 산신 숭배와 밀교계 산악 수행 집단 슈겐도(修驗道)에 흡수되면서, 교만하고 깨달음에서 벗어난 승려나 원령이 사후에 날개 달린 마물이나 산의 영물로 변한다는 불교적 괴이 관념으로 재편되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '민간에서는 인적 없는 삼나무 숲에서 갑작스레 나무 쓰러지는 굉음(‘텐구다이시’)이 울리거나 허공에서 돌멩이가 날아오면(‘텐구쓰부테’) 텐구의 장난으로 여겼다. 아이나 행인을 감쪽같이 사라지게 만드는 ‘카미카쿠시(신숨김)’의 주범으로 두려움의 대상이면서도, 동시에 미나모토노 요시쓰네에게 검술을 전수한 소조보 설화처럼 무예와 영험을 품은 수호적 산신으로도 경외받았다.'
+          "title": "전승",
+          "paragraphs": [
+            "민간에서는 인적 없는 삼나무 숲에서 갑작스레 나무 쓰러지는 굉음(‘텐구다이시’)이 울리거나 허공에서 돌멩이가 날아오면(‘텐구쓰부테’) 텐구의 장난으로 여겼다. 아이나 행인을 감쪽같이 사라지게 만드는 ‘카미카쿠시(신숨김)’의 주범으로 두려움의 대상이면서도, 동시에 미나모토노 요시쓰네에게 검술을 전수한 소조보 설화처럼 무예와 영험을 품은 수호적 산신으로도 경외받았다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '우치와(깃털 부채), 붉은 긴 코 가면, 날개 달린 검은 야마부시 복장은 일본 대중문화 전반의 대표 코드로 자리 잡아 《귀멸의 칼날》, 《동방 프로젝트》, 《나루토》, 《명탐정 코난》 등 수많은 만화·게임에서 폭풍과 검술, 신비로운 산악 사부의 모티프로 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "우치와(깃털 부채), 붉은 긴 코 가면, 날개 달린 검은 야마부시 복장은 일본 대중문화 전반의 대표 코드로 자리 잡아 《귀멸의 칼날》, 《동방 프로젝트》, 《나루토》, 《명탐정 코난》 등 수많은 만화·게임에서 폭풍과 검술, 신비로운 산악 사부의 모티프로 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Tengu', url: 'https://en.wikipedia.org/wiki/Tengu' },
-        { label: '위키백과 — 덴구', url: 'https://ko.wikipedia.org/wiki/%EB%8D%B4%EA%B5%AC' },
-        { label: 'Wikimedia Commons — 쓰키오카 요시토시 〈호조 다카토키와 텐구〉', url: 'https://commons.wikimedia.org/wiki/File:YoshitoshiTakatokiTengu.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Tengu",
+          "url": "https://en.wikipedia.org/wiki/Tengu"
+        },
+        {
+          "label": "위키백과 — 덴구",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8D%B4%EA%B5%AC"
+        },
+        {
+          "label": "Wikimedia Commons — 쓰키오카 요시토시 〈호조 다카토키와 텐구〉",
+          "url": "https://commons.wikimedia.org/wiki/File:YoshitoshiTakatokiTengu.jpg"
+        }
       ]
     }
   },
@@ -8620,70 +9393,89 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'churel',
-    no: 136,
-    nameKo: '추렐',
-    nameEn: 'CHUREL',
-    nameOrig: 'चुड़ैल (Churel)',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'entity',
-    tags: ['인도', '유령', '변신', '괴담'],
-    summary: '해산 중이나 부정한 의식 속에 죽은 여인의 한이 맺혀 탄생하며, 아름다운 모습으로 남자를 유혹하다가 뒤돌아서면 두 발끝이 뒤로 180도 꺾여 있다는 원혼.',
-    culture: ['인도 북부·파키스탄·네팔·방글라데시 남아시아 민속 구전'],
-    origin: {
-      firstRecorded: '19세기 영국령 인도 식민기 민속 조사서(윌리엄 크루크 등) 및 구전 민담',
-      culture: '남아시아 농촌의 출산 사망 금기와 장례 의례 누락에 따른 원혼 신앙',
-      spread: '북인도·펀자브·라자스탄·네팔·카리브해 인도계 이주민 사회까지 전파',
-      certainty: 'probable'
-    },
-    relations: [
-      { targetId: 'nishir-dak', type: 'influenced_by', confidence: 'probable', note: '남아시아(인도 아대륙) 야간 민속 속에서 친숙한 인영이나 목소리로 밤길 행인을 홀려 숲이나 폐가로 끌어들이는 원혼 괴담 계보를 공유함' }
+    "id": "churel",
+    "no": 136,
+    "nameKo": "추렐",
+    "nameEn": "CHUREL",
+    "nameOrig": "चुड़ैल (Churel)",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "entity",
+    "tags": [
+      "인도",
+      "유령",
+      "변신",
+      "괴담"
     ],
-    relatedIds: ['nishir-dak'],
-    ready: true,
-    red: {
-      image: 'media/red/churel.webp',
-      epigraph: '등을 돌리고 서 있었는데 발끝만은 이쪽을 향했다.',
-      paragraphs: [
-        '시골 비포장길 우측 갓길 수풀 경계에 흰 천을 두른 여인이 비스듬히 등을 돌린 채 서 있었다. 경적을 두 번 울렸는데도 비키지 않아 전조등을 상향으로 올렸다.',
-        '흙바닥에 닿을 듯 떠 있는 맨발의 열 발가락이 정반대 뒤쪽으로 돌아가 있었다. 그걸 본 뒤로 나는 오토바이 핸들을 꺾은 기억이 없다.'
+    "summary": "해산 중이나 부정한 의식 속에 죽은 여인의 한이 맺혀 탄생하며, 아름다운 모습으로 남자를 유혹하다가 뒤돌아서면 두 발끝이 뒤로 180도 꺾여 있다는 원혼.",
+    "culture": [
+      "인도 북부·파키스탄·네팔·방글라데시 남아시아 민속 구전"
+    ],
+    "origin": {
+      "firstRecorded": "19세기 영국령 인도 식민기 민속 조사서(윌리엄 크루크 등) 및 구전 민담",
+      "culture": "남아시아 농촌의 출산 사망 금기와 장례 의례 누락에 따른 원혼 신앙",
+      "spread": "북인도·펀자브·라자스탄·네팔·카리브해 인도계 이주민 사회까지 전파",
+      "certainty": "probable"
+    },
+    "relations": [
+      {
+        "targetId": "nishir-dak",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "남아시아(인도 아대륙) 야간 민속 속에서 친숙한 인영이나 목소리로 밤길 행인을 홀려 숲이나 폐가로 끌어들이는 원혼 괴담 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "nishir-dak"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/churel.webp",
+      "epigraph": "밤길에서 마주 친 등은 끝내 돌아보지 않는다.",
+      "paragraphs": [
+        "갓길 수풀로 돌진한 이륜차 운전자는 충돌 직전까지 사람을 피하려 핸들을 꺾었다고 진술했다. 블랙박스에 흰 천을 두른 뒷모습이 잡힌 건 맞았으나, 차체가 흔들리기 직전 프레임에 비친 것은 도로 쪽으로 향한 열 발가락이었다.",
+        "점검반은 해당 구간에 경고 표지판을 하나 추가하는 것으로 처리를 마쳤다."
       ]
     },
-    blue: {
-      image: null,
-      missingReason: '남아시아 지역의 19세기 민속 채록과 민간 구전으로 널리 전해지는 원혼이나, 특정 고전 경전 도판이나 근대 이전 공중도메인 판화·회화가 위키미디어 공용에 부재함.',
-      sections: [
+    "blue": {
+      "image": null,
+      "missingReason": "남아시아 지역의 19세기 민속 채록과 민간 구전으로 널리 전해지는 원혼이나, 특정 고전 경전 도판이나 근대 이전 공중도메인 판화·회화가 위키미디어 공용에 부재함.",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '추렐(Churel, 지역에 따라 추다일·차렐)은 인도·파키스탄·네팔 등 남아시아 민속에서 가장 악명 높고 공포스럽게 전해지는 여성형 악령이다.',
-            '출산이나 학대 끝에 한을 품고 숨진 여인의 원혼으로, 겉보기에는 매혹적인 여인으로 나타나 남자를 유혹하지만 두 발이 뒤쪽으로 180도 완전히 꺾여 있고 등 뒤는 시커멓게 썩어 뼈가 드러나 있다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "추렐(Churel, 지역에 따라 추다일·차렐)은 인도·파키스탄·네팔 등 남아시아 민속에서 가장 악명 높고 공포스럽게 전해지는 여성형 악령이다.",
+            "출산이나 학대 끝에 한을 품고 숨진 여인의 원혼으로, 겉보기에는 매혹적인 여인으로 나타나 남자를 유혹하지만 두 발이 뒤쪽으로 180도 완전히 꺾여 있고 등 뒤는 시커멓게 썩어 뼈가 드러나 있다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '힌디어 ‘추라일(चुड़ैल)’의 정확한 어원은 불분명하나 산스크리트어 ‘추타(cūta)’ 또는 ‘마녀·다키니’ 계통의 지역 방언과 결합한 이름으로 추정된다. 19세기 윌리엄 크루크(William Crooke)의 《북인도 민간 종교와 민속》 등 여러 민속학 채록에 상세한 퇴마 방법과 특징이 기록되면서 학술적으로 정리되었고, 남아시아 전역은 물론 트리니다드 토바고·수리남 등 인도계 디아스포라 지역까지 구전이 이어졌다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "힌디어 ‘추라일(चुड़ैल)’의 정확한 어원은 불분명하나 산스크리트어 ‘추타(cūta)’ 또는 ‘마녀·다키니’ 계통의 지역 방언과 결합한 이름으로 추정된다. 19세기 윌리엄 크루크(William Crooke)의 《북인도 민간 종교와 민속》 등 여러 민속학 채록에 상세한 퇴마 방법과 특징이 기록되면서 학술적으로 정리되었고, 남아시아 전역은 물론 트리니다드 토바고·수리남 등 인도계 디아스포라 지역까지 구전이 이어졌다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '추렐을 구별할 수 있는 가장 결정적이고 섬뜩한 특징은 모든 부위가 정상이지만 오직 **두 발이 뒤쪽(반대 방향)으로 180도 꺾여 있다**는 점과, 아름다운 앞모습과 달리 등을 돌리면 뼈가 드러나 시커멓게 썩어 있다는 점이다. 피팔나무(보리수) 근처에서 젊은 남자를 꾀어 생명력을 빨아들이거나 늙어 죽게 만들며, 이를 막기 위해 옛사람들은 임산부 시신의 발바닥에 쇠못을 박거나 무덤 주변에 겨자씨를 뿌려 밤새 씨앗을 세느라 돌아오지 못하게 막았다.'
+          "title": "전승",
+          "paragraphs": [
+            "추렐을 구별할 수 있는 가장 결정적이고 섬뜩한 특징은 모든 부위가 정상이지만 오직 **두 발이 뒤쪽(반대 방향)으로 180도 꺾여 있다**는 점과, 아름다운 앞모습과 달리 등을 돌리면 뼈가 드러나 시커멓게 썩어 있다는 점이다. 피팔나무(보리수) 근처에서 젊은 남자를 꾀어 생명력을 빨아들이거나 늙어 죽게 만들며, 이를 막기 위해 옛사람들은 임산부 시신의 발바닥에 쇠못을 박거나 무덤 주변에 겨자씨를 뿌려 밤새 씨앗을 세느라 돌아오지 못하게 막았다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '발리우드 공포 영화 《스트리(Stree)》, 《불불(Bulbbul)》, 《에크 티 다이안》 등 현대 남아시아 오컬트 시네마의 핵심 모티프로 쓰이며, 180도 뒤집힌 발이라는 독보적인 신체 괴이성 덕분에 세계 각국의 도시전설·인디 공포 게임에서도 자주 오마주된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "발리우드 공포 영화 《스트리(Stree)》, 《불불(Bulbbul)》, 《에크 티 다이안》 등 현대 남아시아 오컬트 시네마의 핵심 모티프로 쓰이며, 180도 뒤집힌 발이라는 독보적인 신체 괴이성 덕분에 세계 각국의 도시전설·인디 공포 게임에서도 자주 오마주된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Churel', url: 'https://en.wikipedia.org/wiki/Churel' }
+      "refs": [
+        {
+          "label": "Wikipedia — Churel",
+          "url": "https://en.wikipedia.org/wiki/Churel"
+        }
       ]
-    }
+    },
+    "hidden": false,
+    "aliases": []
   },
   {
     id: 'humbaba',
@@ -8755,72 +9547,99 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'lilith',
-    no: 138,
-    nameKo: '릴리트',
-    nameEn: 'LILITH',
-    nameOrig: 'לילית (Līlīṯ)',
-    region: 'middle-east',
-    regionLabel: 'MESOPOTAMIA',
-    caseType: 'entity',
-    tags: ['중동', '악마', '괴조'],
-    summary: '메소포타미아 밤바람의 여악령 릴리투에서 비롯되어 올빼미 날개와 새 발톱을 지니고 밤의 황무지와 고독한 자들을 배회한다는 여악마.',
-    culture: ['메소포타미아 릴리투·유대 바빌로니아 탈무드·《벤 시라의 알파벳》 전승'],
-    origin: {
-      firstRecorded: '기원전 3천년기 수메르어 《길가메시와 엔키두와 지하세계》(키-시키르-릴-라-케) 및 《이사야서》 34장 14절',
-      culture: '고대 메소포타미아 폭풍·밤의 유령 ‘릴루/릴리투’ 신앙과 고대 유대 외경·악령학',
-      spread: '바빌로니아 마법 사발 부적을 거쳐 중세 유대 카발라·근세 유럽 오컬트 문학 전반',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'lamashtu', type: 'influenced_by', confidence: 'confirmed', note: '고대 메소포타미아에서 밤에 찾아와 산모와 갓난아이를 위협하던 여악마 라마슈투와 릴리투·아르닷 릴리 계보를 역사적으로 공유함' },
-      { targetId: 'pazuzu', type: 'influenced_by', confidence: 'confirmed', note: '메소포타미아 바람·역병 악령학에서 파주주와 더불어 밤바람과 어둠의 재앙을 상징하며 부적과 주술의 대척·대상에 오름' }
+    "id": "lilith",
+    "no": 138,
+    "nameKo": "릴리트",
+    "nameEn": "LILITH",
+    "nameOrig": "לילית (Līlīṯ)",
+    "region": "middle-east",
+    "regionLabel": "MESOPOTAMIA",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "악마",
+      "괴조"
     ],
-    relatedIds: ['lamashtu', 'pazuzu'],
-    ready: true,
-    red: {
-      image: 'media/red/lilith.webp',
-      epigraph: '밤 올빼미 울음이 멎자 빈 요람만 차갑게 식었다.',
-      paragraphs: [
-        '사막 마을 외곽에서 갓난아기 셋이 같은 주에 원인 모를 질식으로 숨졌을 때, 노파들은 창틀마다 붉은 실과 쇠못을 걸었다. 밤마다 흙벽돌 폐허 쪽에서 올빼미 울음이 들린다는 이유였다.',
-        '인접 유적지 출입구 감시 화면에 남은 것은 새가 아니었다. 무너진 아치 그늘 아래 깃털 날개를 넓게 펼친 창백한 인영이 맹금류 발톱으로 돌덩이를 움켜쥔 채 마을 쪽을 바라보고 있었고, 화면이 흐려진 뒤엔 깃털 한 점도 남지 않았다.'
+    "summary": "메소포타미아 밤바람의 여악령 릴리투에서 비롯되어 올빼미 날개와 새 발톱을 지니고 밤의 황무지와 고독한 자들을 배회한다는 여악마.",
+    "culture": [
+      "메소포타미아 릴리투·유대 바빌로니아 탈무드·《벤 시라의 알파벳》 전승"
+    ],
+    "origin": {
+      "firstRecorded": "기원전 3천년기 수메르어 《길가메시와 엔키두와 지하세계》(키-시키르-릴-라-케) 및 《이사야서》 34장 14절",
+      "culture": "고대 메소포타미아 폭풍·밤의 유령 ‘릴루/릴리투’ 신앙과 고대 유대 외경·악령학",
+      "spread": "바빌로니아 마법 사발 부적을 거쳐 중세 유대 카발라·근세 유럽 오컬트 문학 전반",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "lamashtu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 메소포타미아에서 밤에 찾아와 산모와 갓난아이를 위협하던 여악마 라마슈투와 릴리투·아르닷 릴리 계보를 역사적으로 공유함"
+      },
+      {
+        "targetId": "pazuzu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "메소포타미아 바람·역병 악령학에서 파주주와 더불어 밤바람과 어둠의 재앙을 상징하며 부적과 주술의 대척·대상에 오름"
+      }
+    ],
+    "relatedIds": [
+      "lamashtu",
+      "pazuzu"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/lilith.webp",
+      "epigraph": "밤 올빼미 울음이 멎자 빈 요람만 차갑게 식었다.",
+      "paragraphs": [
+        "사막 마을 외곽에서 갓난아기 셋이 같은 주에 원인 모를 질식으로 숨졌을 때, 노파들은 창틀마다 붉은 실과 쇠못을 걸었다. 밤마다 흙벽돌 폐허 쪽에서 올빼미 울음이 들린다는 이유였다.",
+        "인접 유적지 출입구 감시 화면에 남은 것은 새가 아니었다. 무너진 아치 그늘 아래 깃털 날개를 넓게 펼친 창백한 인영이 맹금류 발톱으로 돌덩이를 움켜쥔 채 마을 쪽을 바라보고 있었고, 화면이 흐려진 뒤엔 깃털 한 점도 남지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Incantation_bowl_demon_Met_L1999.83.3.jpg (Public domain)
-      image: 'media/blue/lilith.webp',
-      caption: '기원후 6~7세기 메소포타미아 니푸르 출토 아람어 주술 사발(L.1999.83.3) — 릴리트(릴리투) 등 밤의 악령을 봉인하는 고대 퇴마 주문과 악령 도상, 메트로폴리탄 미술관 소장 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/lilith.webp",
+      "caption": "기원후 6~7세기 메소포타미아 니푸르 출토 아람어 주술 사발(L.1999.83.3) — 릴리트(릴리투) 등 밤의 악령을 봉인하는 고대 퇴마 주문과 악령 도상, 메트로폴리탄 미술관 소장 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '릴리트(Lilith)는 고대 메소포타미아의 밤바람 정령과 유대교의 바빌로니아 탈무드, 중세 외경 전승을 관통하는 가장 유명한 여성 악마다.',
-            '성경 외경 전승에서 에덴을 떠난 아담의 첫 번째 아내이자 마왕의 반려로 결합되었고, 올빼미나 맹금의 날개와 새 발톱을 지닌 채 밤의 황무지를 날아다니며 산모와 신생아·고독한 자들을 노리는 매혹적이고 위험한 밤의 여마왕으로 그려진다.'
+          "title": "개요",
+          "paragraphs": [
+            "릴리트(Lilith)는 고대 메소포타미아의 밤바람 정령과 유대교의 바빌로니아 탈무드, 중세 외경 전승을 관통하는 가장 유명한 여성 악마다.",
+            "성경 외경 전승에서 에덴을 떠난 아담의 첫 번째 아내이자 마왕의 반려로 결합되었고, 올빼미나 맹금의 날개와 새 발톱을 지닌 채 밤의 황무지를 날아다니며 산모와 신생아·고독한 자들을 노리는 매혹적이고 위험한 밤의 여마왕으로 그려진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '히브리어 ‘릴리트(לִילִית)’는 밤을 뜻하는 히브리어 ‘라일라’와 연결되기도 하지만, 언어학적으로는 아카드어 ‘릴리투(Līlītu)’와 수메르어 ‘릴(Líl·바람, 영혼)’에서 기원했다. 수메르의 〈훌루푸 나무〉 이야기에는 여신 이난나가 아끼던 나무의 줄기에 ‘밤의 처녀(키-시키르-릴-라-케)’가 집을 짓자 영웅 길가메시가 내쫓는 장면이 등장하며, 구약 《이사야서》 34장에서도 폐허가 된 에돔 땅에 올빼미·들짐승과 함께 깃드는 밤의 괴물로 언급된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "히브리어 ‘릴리트(לִילִית)’는 밤을 뜻하는 히브리어 ‘라일라’와 연결되기도 하지만, 언어학적으로는 아카드어 ‘릴리투(Līlītu)’와 수메르어 ‘릴(Líl·바람, 영혼)’에서 기원했다. 수메르의 〈훌루푸 나무〉 이야기에는 여신 이난나가 아끼던 나무의 줄기에 ‘밤의 처녀(키-시키르-릴-라-케)’가 집을 짓자 영웅 길가메시가 내쫓는 장면이 등장하며, 구약 《이사야서》 34장에서도 폐허가 된 에돔 땅에 올빼미·들짐승과 함께 깃드는 밤의 괴물로 언급된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '바빌로니아 시기 유대인들의 집터 바닥에 묻힌 ‘아람어 주술 사발’에는 릴리트에게 이혼 증서를 내밀어 집에서 추방하려는 주문이 빼곡히 적혀 있다. 이후 중세 풍자 외경 《벤 시라의 알파벳》을 통해 그녀가 “우리 둘은 똑같은 흙에서 빚어졌으므로 아담 아래 눕지 않겠다”며 신의 비밀 이름을 외쳐 날아갔고, 홍해에서 천사들의 추적을 거절한 대가로 매일 백 명의 자녀를 잃는 대신 신생아와 산모를 노리는 악령이 되었다는 서사가 완성되었다.'
+          "title": "전승",
+          "paragraphs": [
+            "바빌로니아 시기 유대인들의 집터 바닥에 묻힌 ‘아람어 주술 사발’에는 릴리트에게 이혼 증서를 내밀어 집에서 추방하려는 주문이 빼곡히 적혀 있다. 이후 중세 풍자 외경 《벤 시라의 알파벳》을 통해 그녀가 “우리 둘은 똑같은 흙에서 빚어졌으므로 아담 아래 눕지 않겠다”며 신의 비밀 이름을 외쳐 날아갔고, 홍해에서 천사들의 추적을 거절한 대가로 매일 백 명의 자녀를 잃는 대신 신생아와 산모를 노리는 악령이 되었다는 서사가 완성되었다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '19세기 라파엘 전파 화가들이 매혹적인 팜므 파탈로 재조명한 이후, 현대에는 《신세기 에반게리온》의 거인 ‘릴리스’, 블리자드 《디아블로 IV》의 최종 보스 ‘릴리트’, 페미니즘 문학과 다양한 오컬트 작품에서 금기를 깨는 원초적 자유와 밤의 공포를 상징하는 아이콘으로 끊임없이 재창조된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "19세기 라파엘 전파 화가들이 매혹적인 팜므 파탈로 재조명한 이후, 현대에는 《신세기 에반게리온》의 거인 ‘릴리스’, 블리자드 《디아블로 IV》의 최종 보스 ‘릴리트’, 페미니즘 문학과 다양한 오컬트 작품에서 금기를 깨는 원초적 자유와 밤의 공포를 상징하는 아이콘으로 끊임없이 재창조된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Lilith', url: 'https://en.wikipedia.org/wiki/Lilith' },
-        { label: '위키백과 — 릴리트', url: 'https://ko.wikipedia.org/wiki/%EB%A6%B4%EB%A6%AC%ED%8A%B8' },
-        { label: 'Wikimedia Commons — 대영박물관 밤의 여왕(버니 부조, CC0)', url: 'https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Lilith",
+          "url": "https://en.wikipedia.org/wiki/Lilith"
+        },
+        {
+          "label": "위키백과 — 릴리트",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%B4%EB%A6%AC%ED%8A%B8"
+        },
+        {
+          "label": "Wikimedia Commons — 대영박물관 밤의 여왕(버니 부조, CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Queen_of_the_Night.jpg"
+        }
       ]
     }
   },
@@ -9025,140 +9844,184 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'nuckelavee',
-    no: 142,
-    nameKo: '너클라비',
-    nameEn: 'NUCKELAVEE',
-    nameOrig: 'Nuckelavee',
-    region: 'europe',
-    regionLabel: 'SCOTLAND',
-    caseType: 'entity',
-    tags: ['유럽', '언데드', '수생', '괴수'],
-    summary: '피부 가죽이 한 점도 없이 붉은 근육과 검은 피가 흐르는 굵은 혈관이 그대로 드러난 말과 기수가 한 몸으로 붙은 채 해안 역병을 퍼뜨린다는 악령.',
-    culture: ['스코틀랜드 북부 오크니 제도(Orkney) 민속 · 노르드-켈트 혼합 전승'],
-    origin: {
-      firstRecorded: '1891~1893년 월터 트레일 데니슨 채록 《스코틀랜드 민담》 및 제임스 토랜스 삽화(1901)',
-      culture: '오크니 제도의 가혹한 해풍·농작물 마름병(해수 염해) 및 켈트 수생 마물과 노르드 해신 융합',
-      spread: '오크니 제도에서 스코틀랜드 및 영미권 괴담 문학 전반으로 전파',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'kelpie', type: 'influenced_by', confidence: 'confirmed', note: '스코틀랜드 본토와 오크니 제도 해안·수변 민속에서 밤바다나 강에서 올라와 인간을 위협하는 치명적인 말 형상 수생 악령 계보를 공유함' }
+    "id": "nuckelavee",
+    "no": 142,
+    "nameKo": "너클라비",
+    "nameEn": "NUCKELAVEE",
+    "nameOrig": "Nuckelavee",
+    "region": "europe",
+    "regionLabel": "SCOTLAND",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "언데드",
+      "수생",
+      "괴수"
     ],
-    relatedIds: ['kelpie'],
-    ready: true,
-    red: {
-      image: 'media/red/nuckelavee.webp',
-      epigraph: '가죽 없는 생살이 기어오르면 물가의 풀이 하얗게 시든다.',
-      paragraphs: [
-        '해풍과 물안개가 몰아친 이튿날, 해안 마을 가축이 피부만 녹아내린 채 떼로 죽어 있었다. 자갈밭에서는 전날 밤 실종된 어부의 깨진 단말기만 회수됐다.',
-        '마지막 영상에는 가죽 없이 붉은 근육과 검은 혈관이 드러난 말과 기수가 한 덩어리로 붙은 형상이 긴 팔을 땅에 끌며 파도 너머로 성큼 다가오고 있었다.'
+    "summary": "피부 가죽이 한 점도 없이 붉은 근육과 검은 피가 흐르는 굵은 혈관이 그대로 드러난 말과 기수가 한 몸으로 붙은 채 해안 역병을 퍼뜨린다는 악령.",
+    "culture": [
+      "스코틀랜드 북부 오크니 제도(Orkney) 민속 · 노르드-켈트 혼합 전승"
+    ],
+    "origin": {
+      "firstRecorded": "1891~1893년 월터 트레일 데니슨 채록 《스코틀랜드 민담》 및 제임스 토랜스 삽화(1901)",
+      "culture": "오크니 제도의 가혹한 해풍·농작물 마름병(해수 염해) 및 켈트 수생 마물과 노르드 해신 융합",
+      "spread": "오크니 제도에서 스코틀랜드 및 영미권 괴담 문학 전반으로 전파",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "kelpie",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "스코틀랜드 본토와 오크니 제도 해안·수변 민속에서 밤바다나 강에서 올라와 인간을 위협하는 치명적인 말 형상 수생 악령 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "kelpie"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/nuckelavee.webp",
+      "epigraph": "가죽 없는 생살이 기어오르면 물가의 풀이 하얗게 시든다.",
+      "paragraphs": [
+        "해풍과 물안개가 몰아친 이튿날, 해안 마을 가축이 피부만 녹아내린 채 떼로 죽어 있었다. 자갈밭에서는 전날 밤 실종된 어부의 깨진 단말기만 회수됐다.",
+        "마지막 영상에는 가죽 없이 붉은 근육과 검은 혈관이 드러난 말과 기수가 한 덩어리로 붙은 형상이 긴 팔을 땅에 끌며 파도 너머로 성큼 다가오고 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Douglas-Scottish_FFT(1901)-p162-Nuckalavee-illustr-J_Torrance_(cropped).jpg
-      image: 'media/blue/nuckelavee.webp',
-      caption: '조지 더글러스 편 《스코틀랜드 요정 민담집》(1901) 속 제임스 토랜스의 〈너클라비〉 펜화 — 기수와 말이 한 몸으로 엉킨 악령 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/nuckelavee.webp",
+      "caption": "조지 더글러스 편 《스코틀랜드 요정 민담집》(1901) 속 제임스 토랜스의 〈너클라비〉 펜화 — 기수와 말이 한 몸으로 엉킨 악령 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '너클라비(Nuckelavee, 혹은 누켈라비)는 스코틀랜드 최북단 오크니 제도의 민속에서 가장 사악하고 혐오스러운 바다 악령이다.',
-            '말의 등에 다리 없는 인간의 상반신이 한 몸으로 융합된 기형 괴물이며, 전신에 피부가 전혀 없어 붉게 드러난 생살과 노란 혈관 사이로 시커먼 피가 맥박 치듯 흐르고, 불타는 외눈의 말 머리와 땅에 닿는 긴 팔로 독기 역병을 퍼뜨리지만 민물만은 건너지 못한다.'
+          "title": "개요",
+          "paragraphs": [
+            "너클라비(Nuckelavee, 혹은 누켈라비)는 스코틀랜드 최북단 오크니 제도의 민속에서 가장 사악하고 혐오스러운 바다 악령이다.",
+            "말의 등에 다리 없는 인간의 상반신이 한 몸으로 융합된 기형 괴물이며, 전신에 피부가 전혀 없어 붉게 드러난 생살과 노란 혈관 사이로 시커먼 피가 맥박 치듯 흐르고, 불타는 외눈의 말 머리와 땅에 닿는 긴 팔로 독기 역병을 퍼뜨리지만 민물만은 건너지 못한다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '명칭 ‘너클라비’는 오크니 방언 ‘나키(Knucker·바다 괴물 또는 악마)’의 파생어로 ‘바다의 악마’라는 뜻이다. 학자들은 고대 켈트족의 수생 괴물 ‘켈피’ 전승과 바이킹 정착민들의 노르드 바다 정령 신화가 오크니 제도의 가혹한 환경 속에서 결합해, 가축 전염병과 가뭄, 바다 소금바람 피해를 일으키는 역병의 악마로 탄생했다고 해석한다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "명칭 ‘너클라비’는 오크니 방언 ‘나키(Knucker·바다 괴물 또는 악마)’의 파생어로 ‘바다의 악마’라는 뜻이다. 학자들은 고대 켈트족의 수생 괴물 ‘켈피’ 전승과 바이킹 정착민들의 노르드 바다 정령 신화가 오크니 제도의 가혹한 환경 속에서 결합해, 가축 전염병과 가뭄, 바다 소금바람 피해를 일으키는 역병의 악마로 탄생했다고 해석한다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '민담에 따르면 너클라비는 거대한 외눈이 붉게 불타는 말 머리 옆에 다리 없이 비정상적으로 크고 무거운 머리가 축 늘어진 기수 상체가 붙어 있고, 그 긴 팔은 땅바닥에 닿을 만큼 늘어져 있다. 그가 땅 위로 올라와 내뿜는 독기 숨결만으로도 곡식이 말라 죽고 가축이 쓰러진다. 단, 짠 바닷물에 속해 **민물(강물이나 빗물)을 극도로 혐오하고 건너지 못하기 때문에**, 오크니의 어부 타미(Tammy)가 쫓기던 중 좁은 개울을 건너 구사일생으로 살아남았다는 일화가 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "민담에 따르면 너클라비는 거대한 외눈이 붉게 불타는 말 머리 옆에 다리 없이 비정상적으로 크고 무거운 머리가 축 늘어진 기수 상체가 붙어 있고, 그 긴 팔은 땅바닥에 닿을 만큼 늘어져 있다. 그가 땅 위로 올라와 내뿜는 독기 숨결만으로도 곡식이 말라 죽고 가축이 쓰러진다. 단, 짠 바닷물에 속해 **민물(강물이나 빗물)을 극도로 혐오하고 건너지 못하기 때문에**, 오크니의 어부 타미(Tammy)가 쫓기던 중 좁은 개울을 건너 구사일생으로 살아남았다는 일화가 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '‘가죽 없는 생살의 해안 켄타우로스’라는 현대 크리처 호러 못지않은 강렬한 시각 설정 덕분에 웹 애니메이션 《RWBY》의 괴물 ‘누켈라비’, 《진 여신전생》, 《바즈 테일》 등 현대 다크 판타지와 공포 게임에서 가장 충격적인 디자인의 바다 괴수로 손꼽힌다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "‘가죽 없는 생살의 해안 켄타우로스’라는 현대 크리처 호러 못지않은 강렬한 시각 설정 덕분에 웹 애니메이션 《RWBY》의 괴물 ‘누켈라비’, 《진 여신전생》, 《바즈 테일》 등 현대 다크 판타지와 공포 게임에서 가장 충격적인 디자인의 바다 괴수로 손꼽힌다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Nuckelavee', url: 'https://en.wikipedia.org/wiki/Nuckelavee' },
-        { label: '위키백과 — 누켈라비', url: 'https://ko.wikipedia.org/wiki/%EB%88%84%EC%BC%88%EB%9D%BC%EB%B9%84' },
-        { label: 'Wikimedia Commons — 1901년 제임스 토랜스 〈너클라비〉 삽화', url: 'https://commons.wikimedia.org/wiki/File:Douglas-Scottish_FFT(1901)-p162-Nuckalavee-illustr-J_Torrance_(cropped).jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Nuckelavee",
+          "url": "https://en.wikipedia.org/wiki/Nuckelavee"
+        },
+        {
+          "label": "위키백과 — 누켈라비",
+          "url": "https://ko.wikipedia.org/wiki/%EB%88%84%EC%BC%88%EB%9D%BC%EB%B9%84"
+        },
+        {
+          "label": "Wikimedia Commons — 1901년 제임스 토랜스 〈너클라비〉 삽화",
+          "url": "https://commons.wikimedia.org/wiki/File:Douglas-Scottish_FFT(1901)-p162-Nuckalavee-illustr-J_Torrance_(cropped).jpg"
+        }
       ]
     }
   },
   {
-    id: 'krampus',
-    no: 143,
-    nameKo: '크람푸스',
-    nameEn: 'KRAMPUS',
-    nameOrig: 'Krampus',
-    region: 'europe',
-    regionLabel: 'ALPINE EUROPE',
-    caseType: 'entity',
-    tags: ['유럽', '악마', '요정', '괴담'],
-    summary: '성 니콜라우스의 동반자이자 반대편 그림자로서, 거친 염소 뿔과 긴 붉은 혀, 쇠사슬과 자작나무 회초리를 들고 한겨울 밤 말을 안 듣는 아이들을 자루에 담아 간다는 알프스의 반인반수 악마.',
-    culture: ['오스트리아·바이에른·북이탈리아·슬로베니아 등 알프스 산악 민속'],
-    origin: {
-      firstRecorded: '16~17세기 알프스 지역 가톨릭 성 니콜라우스 축일 행렬 기록 및 19세기 오스트리아 엽서',
-      culture: '기독교 이전 알프스 동지·겨울 숲 영령(페르히타·뿔 달린 숲 정령) 제의와 중세 악마 도상의 융합',
-      spread: '오스트리아·독일 남부·헝가리·크로아티아 등 중앙유럽 전역 및 현대 영어권',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'perchta', type: 'influenced_by', confidence: 'confirmed', note: '동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함' }
+    "id": "krampus",
+    "no": 143,
+    "nameKo": "크람푸스",
+    "nameEn": "KRAMPUS",
+    "nameOrig": "Krampus",
+    "region": "europe",
+    "regionLabel": "ALPINE EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "악마",
+      "요정",
+      "괴담"
     ],
-    relatedIds: ['perchta'],
-    ready: true,
-    red: {
-      image: 'media/red/krampus.webp',
-      epigraph: '쇠사슬 소리가 문 앞에서 멎으면 자루는 이미 찼다.',
-      paragraphs: [
-        '폭설이 쏟아지던 고산 마을에서 아이 한 명이 감쪽같이 사라진 밤, 쇠사슬 끌리는 소리에 2층 창문을 연 주민이 가로등 아래 골목을 내려다보았다.',
-        '가로등 역광을 등진 눈발 너머, 어깨에 눈이 수북이 얹힌 젖은 검은 털가죽의 거구가 염소 뿔을 치켜든 채, 안에서 무언가 버둥거리듯 흔들리는 등짐 바구니를 메고 골목 어둠 속으로 걸어가고 있었다.'
+    "summary": "성 니콜라우스의 동반자이자 반대편 그림자로서, 거친 염소 뿔과 긴 붉은 혀, 쇠사슬과 자작나무 회초리를 들고 한겨울 밤 말을 안 듣는 아이들을 자루에 담아 간다는 알프스의 반인반수 악마.",
+    "culture": [
+      "오스트리아·바이에른·북이탈리아·슬로베니아 등 알프스 산악 민속"
+    ],
+    "origin": {
+      "firstRecorded": "16~17세기 알프스 지역 가톨릭 성 니콜라우스 축일 행렬 기록 및 19세기 오스트리아 엽서",
+      "culture": "기독교 이전 알프스 동지·겨울 숲 영령(페르히타·뿔 달린 숲 정령) 제의와 중세 악마 도상의 융합",
+      "spread": "오스트리아·독일 남부·헝가리·크로아티아 등 중앙유럽 전역 및 현대 영어권",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "perchta",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "perchta"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/krampus.webp",
+      "epigraph": "쇠사슬 소리가 문 앞에서 멎으면 자루는 이미 찼다.",
+      "paragraphs": [
+        "폭설이 쏟아지던 고산 마을에서 아이 한 명이 감쪽같이 사라진 밤, 쇠사슬 끌리는 소리에 2층 창문을 연 주민이 가로등 아래 골목을 내려다보았다.",
+        "가로등 역광을 등진 눈발 너머, 어깨에 눈이 수북이 얹힌 젖은 검은 털가죽의 거구가 염소 뿔을 치켜든 채, 안에서 무언가 버둥거리듯 흔들리는 등짐 바구니를 메고 골목 어둠 속으로 걸어가고 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Gruss_vom_Krampus.jpg
-      image: 'media/blue/krampus.webp',
-      caption: '1900년경 오스트리아-헝가리 빈티지 엽서 〈크람푸스로부터의 인사(Gruss vom Krampus!)〉 — 뿔과 긴 혀·쇠사슬과 바구니 묘사 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/krampus.webp",
+      "caption": "1900년경 오스트리아-헝가리 빈티지 엽서 〈크람푸스로부터의 인사(Gruss vom Krampus!)〉 — 뿔과 긴 혀·쇠사슬과 바구니 묘사 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '크람푸스(Krampus)는 중앙유럽 알프스 문화권에서 매년 12월 성 니콜라우스 전야(크람푸스나흐트)에 선물을 주는 성자와 함께 나타나 말썽 부린 아이들을 징벌하는 알프스의 반인반수 악마 존재다.',
-            '짙은 털로 덮인 거친 몸체에 길게 휘어진 염소 뿔과 발굽, 비정상적으로 길게 내민 새빨간 혀를 지녔으며, 자작나무 회초리와 녹슨 쇠사슬·방울을 울리며 아이들을 자루나 버드나무 통에 담아 간다는 모습으로 전승된다.'
+          "title": "개요",
+          "paragraphs": [
+            "크람푸스(Krampus)는 중앙유럽 알프스 문화권에서 매년 12월 성 니콜라우스 전야(크람푸스나흐트)에 선물을 주는 성자와 함께 나타나 말썽 부린 아이들을 징벌하는 알프스의 반인반수 악마 존재다.",
+            "짙은 털로 덮인 거친 몸체에 길게 휘어진 염소 뿔과 발굽, 비정상적으로 길게 내민 새빨간 혀를 지녔으며, 자작나무 회초리와 녹슨 쇠사슬·방울을 울리며 아이들을 자루나 버드나무 통에 담아 간다는 모습으로 전승된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이름은 ‘갈퀴 발톱’을 뜻하는 고대 독일어 ‘크람펜(Krampen)’에서 유래했다. 기원 자체는 기독교 전래 이전 알프스 산악 민족들이 긴 겨울의 한가운데서 숲속 악령과 자연을 달래기 위해 털가죽과 뿔 탈을 쓰고 방울을 울리며 마을을 행진하던 겨울 축제 의식에서 비롯됐으며, 이후 기독교화 과정에서 악마의 도상을 입어 성 니콜라우스에게 길들여진 징벌자(쇠사슬을 찬 채 따르는 모습)로 통합됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름은 ‘갈퀴 발톱’을 뜻하는 고대 독일어 ‘크람펜(Krampen)’에서 유래했다. 기원 자체는 기독교 전래 이전 알프스 산악 민족들이 긴 겨울의 한가운데서 숲속 악령과 자연을 달래기 위해 털가죽과 뿔 탈을 쓰고 방울을 울리며 마을을 행진하던 겨울 축제 의식에서 비롯됐으며, 이후 기독교화 과정에서 악마의 도상을 입어 성 니콜라우스에게 길들여진 징벌자(쇠사슬을 찬 채 따르는 모습)로 통합됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '민속 행렬과 옛 엽서 속 크람푸스는 짙은 갈색 혹은 검은 털로 덮인 몸에 염소처럼 굽은 뒷다리와 긴 꼬리, 그리고 비정상적으로 길게 내민 새빨간 혀를 지니고 있다. 자작나무 회초리 묶음(루텐)과 녹슨 쇠사슬, 방울 소리로 밤 골목을 두려움에 떨게 만들며, 심한 말썽꾸러기는 등에 멘 버드나무 통이나 가죽 자루에 집어넣어 차가운 강물에 던지거나 어두운 산속 굴로 끌고 간다고 경고해 왔다.'
+          "title": "전승",
+          "paragraphs": [
+            "민속 행렬과 옛 엽서 속 크람푸스는 짙은 갈색 혹은 검은 털로 덮인 몸에 염소처럼 굽은 뒷다리와 긴 꼬리, 그리고 비정상적으로 길게 내민 새빨간 혀를 지니고 있다. 자작나무 회초리 묶음(루텐)과 녹슨 쇠사슬, 방울 소리로 밤 골목을 두려움에 떨게 만들며, 심한 말썽꾸러기는 등에 멘 버드나무 통이나 가죽 자루에 집어넣어 차가운 강물에 던지거나 어두운 산속 굴로 끌고 간다고 경고해 왔다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '오스트리아와 바이에른 지역의 유서 깊은 ‘크람푸스라우프(크람푸스 행진)’ 민속 축제가 세계에 알려지면서, 2015년 공포 영화 《크람푸스》를 비롯해 북미·유럽의 다크 크리스마스 호러 장르와 게임 이벤트에서 산타클로스의 섬뜩한 그림자를 상징하는 대표 괴수로 각광받고 있다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "오스트리아와 바이에른 지역의 유서 깊은 ‘크람푸스라우프(크람푸스 행진)’ 민속 축제가 세계에 알려지면서, 2015년 공포 영화 《크람푸스》를 비롯해 북미·유럽의 다크 크리스마스 호러 장르와 게임 이벤트에서 산타클로스의 섬뜩한 그림자를 상징하는 대표 괴수로 각광받고 있다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Krampus', url: 'https://en.wikipedia.org/wiki/Krampus' },
-        { label: '위키백과 — 크람푸스', url: 'https://ko.wikipedia.org/wiki/%ED%81%AC%EB%9E%8C%ED%91%B8%EC%8A%A4' },
-        { label: 'Wikimedia Commons — 1900s 〈크람푸스로부터의 인사〉 엽서(Public Domain)', url: 'https://commons.wikimedia.org/wiki/File:Gruss_vom_Krampus.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Krampus",
+          "url": "https://en.wikipedia.org/wiki/Krampus"
+        },
+        {
+          "label": "위키백과 — 크람푸스",
+          "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%9E%8C%ED%91%B8%EC%8A%A4"
+        },
+        {
+          "label": "Wikimedia Commons — 1900s 〈크람푸스로부터의 인사〉 엽서(Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Gruss_vom_Krampus.jpg"
+        }
       ]
     }
   },
@@ -9232,74 +10095,113 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'osiris',
-    no: 145,
-    nameKo: '오시리스',
-    nameEn: 'OSIRIS',
-    nameOrig: 'Wsjr (Osiris)',
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'phenomenon',
-    tags: ['이집트', '신격', '언데드'],
-    summary: '아우 세트에게 살해되어 열네 조각으로 흩어졌다가 이시스와 아누비스의 방부 의식으로 부활해 저승 두아트의 왕이 되었으며, 생명 발아와 죽음을 함께 관장하는 주신.',
-    culture: ['고대 이집트 헬리오폴리스 9주신·오시리스 비의 및 사후 심판 신학'],
-    origin: {
-      firstRecorded: '고왕국 제5왕조 〈피라미드 텍스트〉(기원전 24세기) 및 아비도스·필라에 신전 제의',
-      culture: '나일강의 주기적 범람에 따른 곡물 발아·소생과 왕실 미라 방부·부활 신앙',
-      spread: '이집트 전역에서 헬레니즘·로마 제국 시대(이시스-오시리스 비의)까지 전파',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'duat', type: 'origin', confidence: 'confirmed', note: '오시리스의 죽음과 부활 신화가 저승 두아트(Duat)의 통치 구조와 ‘오시리스화(모든 망자의 부활)’ 장례 체계의 근본 원형을 형성함' },
-      { targetId: 'ammit', type: 'influenced_by', confidence: 'confirmed', note: '두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함' },
-      { targetId: 'bennu', type: 'influenced_by', confidence: 'confirmed', note: '이집트 장례 신학에서 영혼 재생의 새 벤누가 부활하는 오시리스의 영혼(바)이자 화신으로 연결됨' },
-      { targetId: 'set', type: 'influenced_by', confidence: 'confirmed', note: '세트에게 살해·절단되어 나일강에 버려졌다가 부활하며 두 세계(지상-명계)의 질서가 갈라지는 오시리스 신화의 핵심 대립 서사' }
+    "id": "osiris",
+    "no": 145,
+    "nameKo": "오시리스",
+    "nameEn": "OSIRIS",
+    "nameOrig": "Wsjr (Osiris)",
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "phenomenon",
+    "tags": [
+      "이집트",
+      "신격",
+      "언데드"
     ],
-    relatedIds: ['duat', 'ammit', 'bennu', 'set'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/osiris.webp',
-      epigraph: '갈가리 흩어진 육신이 검은 땅에 스며들고서야 죽은 이들의 들판 위로 첫 푸른 싹이 돋아났다.',
-      paragraphs: [
-        '건조 지대 지하 석관실 보존 환경을 24시간 촬영하던 타임랩스 카메라가 수분 유입 경보 없이 일어난 기이한 생태 역전을 기록했다. 수천 년간 메말라 있던 석실 내벽과 붕대 조각 틈에서 검은 송진 수지가 거꾸로 솟아오르듯 번지더니, 불과 여섯 시간 만에 햇빛 한 줄기 없는 암흑 속에서 짙은 녹색 밀 싹과 이끼가 사방을 덮으며 모든 공기 센서가 산소 고갈 상태로 정지했다.'
+    "summary": "아우 세트에게 살해되어 열네 조각으로 흩어졌다가 이시스와 아누비스의 방부 의식으로 부활해 저승 두아트의 왕이 되었으며, 생명 발아와 죽음을 함께 관장하는 주신.",
+    "culture": [
+      "고대 이집트 헬리오폴리스 9주신·오시리스 비의 및 사후 심판 신학"
+    ],
+    "origin": {
+      "firstRecorded": "고왕국 제5왕조 〈피라미드 텍스트〉(기원전 24세기) 및 아비도스·필라에 신전 제의",
+      "culture": "나일강의 주기적 범람에 따른 곡물 발아·소생과 왕실 미라 방부·부활 신앙",
+      "spread": "이집트 전역에서 헬레니즘·로마 제국 시대(이시스-오시리스 비의)까지 전파",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "duat",
+        "type": "origin",
+        "confidence": "confirmed",
+        "note": "오시리스의 죽음과 부활 신화가 저승 두아트(Duat)의 통치 구조와 ‘오시리스화(모든 망자의 부활)’ 장례 체계의 근본 원형을 형성함"
+      },
+      {
+        "targetId": "ammit",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "두 마트의 홀 사후 심판정에서 오시리스가 심판을 주재하고 아미트가 죄인의 심장을 대기하는 동일 내세 심판 의례에 속함"
+      },
+      {
+        "targetId": "bennu",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "이집트 장례 신학에서 영혼 재생의 새 벤누가 부활하는 오시리스의 영혼(바)이자 화신으로 연결됨"
+      },
+      {
+        "targetId": "set",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "세트에게 살해·절단되어 나일강에 버려졌다가 부활하며 두 세계(지상-명계)의 질서가 갈라지는 오시리스 신화의 핵심 대립 서사"
+      }
+    ],
+    "relatedIds": [
+      "duat",
+      "ammit",
+      "bennu",
+      "set"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/osiris.webp",
+      "epigraph": "갈가리 흩어진 육신이 검은 땅에 스며들고서야 죽은 이들의 들판 위로 첫 푸른 싹이 돋아났다.",
+      "paragraphs": [
+        "건조 지대 지하 석관실 보존 환경을 24시간 촬영하던 타임랩스 카메라가 수분 유입 경보 없이 일어난 기이한 생태 역전을 기록했다. 수천 년간 메말라 있던 석실 내벽과 붕대 조각 틈에서 검은 송진 수지가 거꾸로 솟아오르듯 번지더니, 불과 여섯 시간 만에 햇빛 한 줄기 없는 암흑 속에서 짙은 녹색 밀 싹과 이끼가 사방을 덮으며 모든 공기 센서가 산소 고갈 상태로 정지했다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:BD_Ani_before_Osiris.jpg (Public domain)
-      image: 'media/blue/osiris.webp',
-      caption: '대영박물관 소장 《아니의 파피루스》(기원전 1250년경) 모사도 — 미라 붕대를 감고 녹색 피부·도리깨를 쥔 채 옥좌에 앉은 오시리스 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/osiris.webp",
+      "caption": "대영박물관 소장 《아니의 파피루스》(기원전 1250년경) 모사도 — 미라 붕대를 감고 녹색 피부·도리깨를 쥔 채 옥좌에 앉은 오시리스 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '오시리스(Osiris)는 고대 이집트 신화에서 죽음과 부활, 사후 세계 두아트의 심판, 그리고 곡식의 재생을 관장하는 최고위 신격 가운데 하나다.',
-            '흰 미라 붕대에 몸을 감싸고 생명·비옥한 진흙을 상징하는 짙은 녹색 또는 검은색 피부를 한 채 아테프 왕관과 지팡이·도리깨를 쥔 모습으로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "오시리스(Osiris)는 고대 이집트 신화에서 죽음과 부활, 사후 세계 두아트의 심판, 그리고 곡식의 재생을 관장하는 최고위 신격 가운데 하나다.",
+            "흰 미라 붕대에 몸을 감싸고 생명·비옥한 진흙을 상징하는 짙은 녹색 또는 검은색 피부를 한 채 아테프 왕관과 지팡이·도리깨를 쥔 모습으로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이집트어 표기 ‘우시르(Wsjr)’는 ‘강력한 자의 자리’ 또는 ‘눈을 빚는 자’ 등 여러 어원이 논의되며, 고왕국 제5왕조 〈피라미드 텍스트〉에 처음 등장해 본래 부시리스(델타)와 아비도스 지역에서 농경·장례 수호신으로 숭배됐다. 본래는 숨진 파라오만이 사후 오시리스와 하나가 되어 부활할 수 있었으나, 중왕국과 신왕국을 거치며 ‘모든 죽은 자가 심판을 통과해 오시리스가 된다’는 보편적 내세 구원 신앙으로 확장됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이집트어 표기 ‘우시르(Wsjr)’는 ‘강력한 자의 자리’ 또는 ‘눈을 빚는 자’ 등 여러 어원이 논의되며, 고왕국 제5왕조 〈피라미드 텍스트〉에 처음 등장해 본래 부시리스(델타)와 아비도스 지역에서 농경·장례 수호신으로 숭배됐다. 본래는 숨진 파라오만이 사후 오시리스와 하나가 되어 부활할 수 있었으나, 중왕국과 신왕국을 거치며 ‘모든 죽은 자가 심판을 통과해 오시리스가 된다’는 보편적 내세 구원 신앙으로 확장됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '신화에 따르면 한때 지상의 현명한 왕이었던 오시리스는 폭풍과 혼돈의 신이자 아우인 세트의 질투로 인해 관 속에 갇혀 나일강에 던져지고 시신이 열네 조각(혹은 열여섯 조각)으로 토막 나 이집트 전역에 흩어졌다. 아내 이시스와 네프티스가 흩어진 조각을 모아 아누비스와 함께 최초의 미라로 엮어 숨결을 불어넣자 다시 살아났고, 이후 아들 호루스에게 지상 왕권을 넘긴 채 영원한 명계의 왕이자 심판관이 되었다.'
+          "title": "전승",
+          "paragraphs": [
+            "신화에 따르면 한때 지상의 현명한 왕이었던 오시리스는 폭풍과 혼돈의 신이자 아우인 세트의 질투로 인해 관 속에 갇혀 나일강에 던져지고 시신이 열네 조각(혹은 열여섯 조각)으로 토막 나 이집트 전역에 흩어졌다. 아내 이시스와 네프티스가 흩어진 조각을 모아 아누비스와 함께 최초의 미라로 엮어 숨결을 불어넣자 다시 살아났고, 이후 아들 호루스에게 지상 왕권을 넘긴 채 영원한 명계의 왕이자 심판관이 되었다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '이집트 신화를 다루는 모든 문학·전시·게임의 핵심 축으로 기능하며, 《유희왕》 ‘오시리스의 천공룡’, 《에이지 오브 미쏠로지》, 《데스티니 2》 등에서 죽음을 넘어선 재생과 심판, 미라 제의의 정점을 상징하는 신격으로 끊임없이 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "이집트 신화를 다루는 모든 문학·전시·게임의 핵심 축으로 기능하며, 《유희왕》 ‘오시리스의 천공룡’, 《에이지 오브 미쏠로지》, 《데스티니 2》 등에서 죽음을 넘어선 재생과 심판, 미라 제의의 정점을 상징하는 신격으로 끊임없이 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikisource — The Papyrus of Ani', url: 'https://en.wikisource.org/wiki/The_Papyrus_of_Ani' },
-        { label: 'Wikipedia — Osiris', url: 'https://en.wikipedia.org/wiki/Osiris' },
-        { label: '위키백과 — 오시리스', url: 'https://ko.wikipedia.org/wiki/%EC%98%A4%EC%8B%9C%EB%A6%AC%EC%8A%A4' }
+      "refs": [
+        {
+          "label": "Wikisource — The Papyrus of Ani",
+          "url": "https://en.wikisource.org/wiki/The_Papyrus_of_Ani"
+        },
+        {
+          "label": "Wikipedia — Osiris",
+          "url": "https://en.wikipedia.org/wiki/Osiris"
+        },
+        {
+          "label": "위키백과 — 오시리스",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%8B%9C%EB%A6%AC%EC%8A%A4"
+        }
       ]
     }
   },
@@ -9513,71 +10415,92 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'kali',
-    no: 149,
-    nameKo: '칼리',
-    nameEn: 'KALI',
-    nameOrig: 'काली (Kālī)',
-    region: 'south-asia',
-    regionLabel: 'INDIA',
-    caseType: 'phenomenon',
-    tags: ['인도', '신격', '언데드'],
-    summary: '검푸른 피부에 잘린 악마의 머리와 해골 목걸이를 걸고 긴 붉은 혀를 내밀어, 시간의 흐름과 끝없는 환생의 에고를 삼키고 소멸시키는 파괴와 해방의 여신.',
-    culture: ['인도 힌두교 샤크티파(《데비 마하트먀》)·탄트라 및 벵골 숭배 전통'],
-    origin: {
-      firstRecorded: '서기 6세기경 《마르칸데야 푸라나》 속 〈데비 마하트먀(여신 찬가)〉',
-      culture: '고대 인도의 ‘시간(칼라)’ 개념과 전장의 여신 두르가 분노에서 솟은 파괴·재생 신앙',
-      spread: '벵골(콜카타 칼리가트)·인도 전역·네팔 및 탄트라 불교권(크로드하 칼리 계통)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'rakshasa', type: 'influenced_by', confidence: 'confirmed', note: '《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유' }
+    "id": "kali",
+    "no": 149,
+    "nameKo": "칼리",
+    "nameEn": "KALI",
+    "nameOrig": "काली (Kālī)",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "phenomenon",
+    "tags": [
+      "인도",
+      "신격",
+      "언데드"
     ],
-    relatedIds: ['rakshasa'],
-    ready: true,
-    hidden: true,
-    red: {
-      image: 'media/red/kali.webp',
-      epigraph: '잘린 목과 해골 목걸이를 매단 검은 여신의 발걸음이 빨라질수록 피에 젖은 땅 위에서는 시간마저 멈춰 섰다.',
-      paragraphs: [
-        '인적이 끊긴 오래된 석조 사당 내실 천장에 달아 둔 보안 감시 카메라가 정시 이후 이해할 수 없는 데이터 손상을 일으켰다. 전경의 깨진 봉헌 접시 너머 제단 좌대 위에서 붉은색 채도 노이즈가 검은 연기처럼 소용돌이쳐 솟구치는 동시에 화면 구석의 디지털 시간 표시가 거꾸로 11초 역행했으며, 석회암 바닥 틈새에서 진붉은 액체 얼룩이 사방으로 스며 번지는 장면 뒤로 녹화가 끊겼다.'
+    "summary": "검푸른 피부에 잘린 악마의 머리와 해골 목걸이를 걸고 긴 붉은 혀를 내밀어, 시간의 흐름과 끝없는 환생의 에고를 삼키고 소멸시키는 파괴와 해방의 여신.",
+    "culture": [
+      "인도 힌두교 샤크티파(《데비 마하트먀》)·탄트라 및 벵골 숭배 전통"
+    ],
+    "origin": {
+      "firstRecorded": "서기 6세기경 《마르칸데야 푸라나》 속 〈데비 마하트먀(여신 찬가)〉",
+      "culture": "고대 인도의 ‘시간(칼라)’ 개념과 전장의 여신 두르가 분노에서 솟은 파괴·재생 신앙",
+      "spread": "벵골(콜카타 칼리가트)·인도 전역·네팔 및 탄트라 불교권(크로드하 칼리 계통)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "rakshasa",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유"
+      }
+    ],
+    "relatedIds": [
+      "rakshasa"
+    ],
+    "ready": true,
+    "hidden": true,
+    "red": {
+      "image": "media/red/kali.webp",
+      "epigraph": "잘린 목과 해골 목걸이를 매단 검은 여신의 발걸음이 빨라질수록 피에 젖은 땅 위에서는 시간마저 멈춰 섰다.",
+      "paragraphs": [
+        "인적이 끊긴 오래된 석조 사당 내실 천장에 달아 둔 보안 감시 카메라가 정시 이후 이해할 수 없는 데이터 손상을 일으켰다. 전경의 깨진 봉헌 접시 너머 제단 좌대 위에서 붉은색 채도 노이즈가 검은 연기처럼 소용돌이쳐 솟구치는 동시에 화면 구석의 디지털 시간 표시가 거꾸로 11초 역행했으며, 석회암 바닥 틈새에서 진붉은 액체 얼룩이 사방으로 스며 번지는 장면 뒤로 녹화가 끊겼다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg
-      image: 'media/blue/kali.webp',
-      caption: '인도 근대 거장 라자 라비 바르마의 석판화 〈여신 칼리(Kali)〉(19세기 말) — 해골 목걸이와 잘린 머리·시바 위에 선 모습 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/kali.webp",
+      "caption": "인도 근대 거장 라자 라비 바르마의 석판화 〈여신 칼리(Kali)〉(19세기 말) — 해골 목걸이와 잘린 머리·시바 위에 선 모습 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '칼리(Kālī)는 힌두교에서 파괴와 시간의 순환, 그리고 무지와 에고로부터의 해방을 관장하는 가장 격렬하고 두려운 여신이다.',
-            '검푸른 피부에 헝클어진 머리, 잘린 손 허리띠와 50여 개의 해골 목걸이, 피 묻은 도끼·칼과 잘린 악마 머리를 든 여러 팔을 지니고 붉은 혀를 길게 내민 파격적인 도상으로 그려진다.'
+          "title": "개요",
+          "paragraphs": [
+            "칼리(Kālī)는 힌두교에서 파괴와 시간의 순환, 그리고 무지와 에고로부터의 해방을 관장하는 가장 격렬하고 두려운 여신이다.",
+            "검푸른 피부에 헝클어진 머리, 잘린 손 허리띠와 50여 개의 해골 목걸이, 피 묻은 도끼·칼과 잘린 악마 머리를 든 여러 팔을 지니고 붉은 혀를 길게 내민 파격적인 도상으로 그려진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '산스크리트어 ‘칼리(काली)’는 ‘검은 자’이자 동시에 ‘시간(칼라 Kāla)’과 ‘죽음’의 여성형에서 유래했다. 모든 색깔을 집어삼켜 하나로 녹이는 흑암(무한)처럼, 세상의 모든 물질과 시간이 결국 돌아가야 할 궁극적 원천이라는 의미를 담고 있다. 《마르칸데야 푸라나》에서 전사의 여신 두르가가 아수라 군단과 맞서다 극도로 분노했을 때 이마(눈썹 사이)에서 검은 형상으로 뛰쳐나와 탄생했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "산스크리트어 ‘칼리(काली)’는 ‘검은 자’이자 동시에 ‘시간(칼라 Kāla)’과 ‘죽음’의 여성형에서 유래했다. 모든 색깔을 집어삼켜 하나로 녹이는 흑암(무한)처럼, 세상의 모든 물질과 시간이 결국 돌아가야 할 궁극적 원천이라는 의미를 담고 있다. 《마르칸데야 푸라나》에서 전사의 여신 두르가가 아수라 군단과 맞서다 극도로 분노했을 때 이마(눈썹 사이)에서 검은 형상으로 뛰쳐나와 탄생했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '피가 땅에 한 방울 떨어질 때마다 똑같은 분신이 수천 마리로 복제되던 악마 락타비자를 상대할 때, 칼리는 그 거대한 혀를 대지 위에 길게 내밀어 떨어지는 핏방울을 땅에 닿기 전 모조리 핥아 먹음으로써 마물을 소멸시켰다. 이후 승리의 환희에 취해 대지를 파괴할 듯 춤을 추자 남편 시바가 그녀의 발밑에 스스로 드러누웠고, 남편의 가슴을 밟은 것을 깨달은 칼리가 부끄러움과 놀람으로 혀를 길게 내민 채 멈춰 섰다는 일화는 수많은 성화 도상의 핵심이 되었다.'
+          "title": "전승",
+          "paragraphs": [
+            "피가 땅에 한 방울 떨어질 때마다 똑같은 분신이 수천 마리로 복제되던 악마 락타비자를 상대할 때, 칼리는 그 거대한 혀를 대지 위에 길게 내밀어 떨어지는 핏방울을 땅에 닿기 전 모조리 핥아 먹음으로써 마물을 소멸시켰다. 이후 승리의 환희에 취해 대지를 파괴할 듯 춤을 추자 남편 시바가 그녀의 발밑에 스스로 드러누웠고, 남편의 가슴을 밟은 것을 깨달은 칼리가 부끄러움과 놀람으로 혀를 길게 내민 채 멈춰 섰다는 일화는 수많은 성화 도상의 핵심이 되었다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '파격적인 파괴 여신 이미지 때문에 1984년 영화 《인디아나 존스: 마궁의 사원》 등에서 다크 오컬트 제의의 상징으로 널리 알려졌으나, 힌두 신학과 인도 현대 문학·게임(《스마이트》, 《페이트》, 《진 여신전생》)에서는 ‘시간의 섭리와 재생을 위해 낡은 세계를 베어 내는 어머니 여신’이라는 본래 신학적 층위도 함께 다뤄진다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "파격적인 파괴 여신 이미지 때문에 1984년 영화 《인디아나 존스: 마궁의 사원》 등에서 다크 오컬트 제의의 상징으로 널리 알려졌으나, 힌두 신학과 인도 현대 문학·게임(《스마이트》, 《페이트》, 《진 여신전생》)에서는 ‘시간의 섭리와 재생을 위해 낡은 세계를 베어 내는 어머니 여신’이라는 본래 신학적 층위도 함께 다뤄진다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Kali', url: 'https://en.wikipedia.org/wiki/Kali' },
-        { label: '위키백과 — 칼리', url: 'https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A6%AC' },
-        { label: 'Wikimedia Commons — 라자 라비 바르마 〈여신 칼리〉 석판화(Public Domain)', url: 'https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Kali",
+          "url": "https://en.wikipedia.org/wiki/Kali"
+        },
+        {
+          "label": "위키백과 — 칼리",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A6%AC"
+        },
+        {
+          "label": "Wikimedia Commons — 라자 라비 바르마 〈여신 칼리〉 석판화(Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg"
+        }
       ]
     }
   },
@@ -9962,72 +10885,93 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'jeoseung-saja',
-    no: 155,
-    nameKo: '저승사자',
-    nameEn: 'JEOSEUNG SAJA',
-    nameOrig: '저승使者 / 陰差',
-    aliases: ['사자', '차사', '명부사자', '강림도령', 'Chasa'],
-    region: 'east-asia',
-    regionLabel: 'KOREA',
-    caseType: 'entity',
-    tags: ['한국', '유령', '신격'],
-    summary: '염라대왕과 명부의 명을 받아 임종을 앞둔 이의 넋을 이름 적힌 적패지(명부)대로 불러내어 저승으로 압송해 가는 한국 무속·불교·민간의 죽음 인도자.',
-    culture: ['한국(조선 후기 사자도·무속 차사본풀이·민속 저승관)'],
-    origin: {
-      firstRecorded: '조선 시대 시왕도·감로도 및 제주 무속 본풀이 〈차사본풀이(강림도령)〉·야담 문헌',
-      culture: '불교의 지장·시왕(十王) 신앙, 도교 명부관(무상귀), 한국 전통 무속의 사령(死靈) 인도 의례가 결합함',
-      spread: '한반도 전역 무속 굿(‘사자삼성’)·민간 장례 풍속(‘사잣밥’) 및 현대 K-오컬트 전반',
-      certainty: 'confirmed'
+    "id": "jeoseung-saja",
+    "no": 155,
+    "nameKo": "저승사자",
+    "nameEn": "JEOSEUNG SAJA",
+    "nameOrig": "저승使者 / 陰差",
+    "aliases": [
+      "사자",
+      "차사",
+      "명부사자",
+      "강림도령",
+      "Chasa"
+    ],
+    "region": "east-asia",
+    "regionLabel": "KOREA",
+    "caseType": "entity",
+    "tags": [
+      "한국",
+      "유령",
+      "신격"
+    ],
+    "summary": "염라대왕과 명부의 명을 받아 임종을 앞둔 이의 넋을 이름 적힌 적패지(명부)대로 불러내어 저승으로 압송해 가는 한국 무속·불교·민간의 죽음 인도자.",
+    "culture": [
+      "한국(조선 후기 사자도·무속 차사본풀이·민속 저승관)"
+    ],
+    "origin": {
+      "firstRecorded": "조선 시대 시왕도·감로도 및 제주 무속 본풀이 〈차사본풀이(강림도령)〉·야담 문헌",
+      "culture": "불교의 지장·시왕(十王) 신앙, 도교 명부관(무상귀), 한국 전통 무속의 사령(死靈) 인도 의례가 결합함",
+      "spread": "한반도 전역 무속 굿(‘사자삼성’)·민간 장례 풍속(‘사잣밥’) 및 현대 K-오컬트 전반",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/jeoseung-saja.webp',
-      epigraph: '문밖에서 젖은 명부를 펼치면 집 안 숨결이 멎는다.',
-      paragraphs: [
-        '야간 당직 간호사는 302호의 심전도 경보가 울리기 3분 전, 빗물 맺힌 현관 유리문 밖을 보고 잠시 걸음을 멈췄다. 우산도 없이 가로등 아래 선 장신의 사내가 검은 갓을 눌러쓴 채 붉은 종이 두루마리를 펼치고 있었다.',
-        '비를 맞으면서도 검은 두루마기 자락과 짚신 차림이 유독 낯설어 사진을 한 장 찍어 두었지만, 302호로 뛰어갔다 돌아왔을 때 현관 밖은 이미 비어 있었다. 가로등 불빛이 고인 빗물 위엔 발자국도, 그림자도 남지 않았다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/jeoseung-saja.webp",
+      "epigraph": "밤새 비가 내려도 그 발밑은 마른다.",
+      "paragraphs": [
+        "302호 심전도 경보가 울리기 3분 전, 병원 출입문 보안 화면에 우산 없는 검은 두루마기 차림의 사내가 붉은 종이를 펼쳐 보는 장면이 잡혔다. 갓 아래로 얼굴은 보이지 않았고 자동문은 열리지 않았다.",
+        "이튿날 아침 장대비에 젖은 현관 보도블록에서, 사내가 서 있던 자리만 마른 자국으로 남아 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg (CC BY 4.0)
-      image: 'media/blue/jeoseung-saja.webp',
-      caption: '조선 후기 불화 〈직부사자(直符使者)〉 — 국립중앙박물관 소장 (CC BY 4.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/jeoseung-saja.webp",
+      "caption": "조선 후기 불화 〈직부사자(直符使者)〉 — 국립중앙박물관 소장 (CC BY 4.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '저승사자(使者) 또는 차사(差使)는 한국 민간 신앙과 무속, 불교 명부 설화에서 수명이 다한 인간의 혼백을 저승으로 데려가는 저승의 관리이자 죽음의 인도자다.',
-            '낫을 든 서구권의 해골 사신과 달리 검은 갓과 두루마기(또는 붉은 관복과 전립) 차림에 이름 적힌 적패지·명부를 쥔 엄격한 공무 집행자의 형상으로 나타나며, 임종을 앞둔 이의 이름을 세 번 불러 넋을 거둔다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "저승사자(使者) 또는 차사(差使)는 한국 민간 신앙과 무속, 불교 명부 설화에서 수명이 다한 인간의 혼백을 저승으로 데려가는 저승의 관리이자 죽음의 인도자다.",
+            "낫을 든 서구권의 해골 사신과 달리 검은 갓과 두루마기(또는 붉은 관복과 전립) 차림에 이름 적힌 적패지·명부를 쥔 엄격한 공무 집행자의 형상으로 나타나며, 임종을 앞둔 이의 이름을 세 번 불러 넋을 거둔다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '‘사자(使者)’는 본래 임금이나 관청의 명을 받들어 파견되는 사신을 뜻하며, 불교의 시왕 신앙과 도교의 명부(음간) 관념이 조선 사회에 토착화되면서 저승 관청의 하급 관리인 일직사자·월직사자·감재사자 등으로 구체화되었다. 제주도의 대표적인 서사 무가 〈차사본풀이〉에서는 본래 인간 이방이던 ‘강림도령’이 지혜와 시련 끝에 염라대왕에게 발탁되어 최초의 저승 차사가 된 내력이 전해진다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘사자(使者)’는 본래 임금이나 관청의 명을 받들어 파견되는 사신을 뜻하며, 불교의 시왕 신앙과 도교의 명부(음간) 관념이 조선 사회에 토착화되면서 저승 관청의 하급 관리인 일직사자·월직사자·감재사자 등으로 구체화되었다. 제주도의 대표적인 서사 무가 〈차사본풀이〉에서는 본래 인간 이방이던 ‘강림도령’이 지혜와 시련 끝에 염라대왕에게 발탁되어 최초의 저승 차사가 된 내력이 전해진다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '옛 불화 속 사자들은 깃털 달린 전립을 쓰거나 붉은 관복과 갑옷 차림에 창·칼과 명패를 든 무인 형상이 많았으나, 조선 후기 민담과 현대 구술에서는 검은 갓과 검은 두루마기 차림의 창백하고 냉혹한 모습으로 굳어졌다. 전통 장례에서는 죽은 이의 혼을 데리러 온 사자들이 먼 길을 오느라 시장하고 노여울까 봐 대문 밖이나 마당에 세 그릇의 **사잣밥**과 짚신 세 켤레, 노잣돈을 놓아 잘 대접해 보내는 풍속이 오늘날까지도 지역에 따라 남아 있다.'
+          "title": "전승",
+          "paragraphs": [
+            "옛 불화 속 사자들은 깃털 달린 전립을 쓰거나 붉은 관복과 갑옷 차림에 창·칼과 명패를 든 무인 형상이 많았으나, 조선 후기 민담과 현대 구술에서는 검은 갓과 검은 두루마기 차림의 창백하고 냉혹한 모습으로 굳어졌다. 전통 장례에서는 죽은 이의 혼을 데리러 온 사자들이 먼 길을 오느라 시장하고 노여울까 봐 대문 밖이나 마당에 세 그릇의 **사잣밥**과 짚신 세 켤레, 노잣돈을 놓아 잘 대접해 보내는 풍속이 오늘날까지도 지역에 따라 남아 있다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '1970년대 KBS 《전설의 고향》에서 확정된 ‘검은 갓·검은 두루마기·창백한 안색’ 이미지가 이후 《도깨비》, 《신과함께》, 웹툰 《아홉수 우리들》·《차사강림》 등 현대 한국 드라마·영화·웹툰에서 K-오컬트 저승사자의 압도적인 표준 도상으로 자리매김했다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "1970년대 KBS 《전설의 고향》에서 확정된 ‘검은 갓·검은 두루마기·창백한 안색’ 이미지가 이후 《도깨비》, 《신과함께》, 웹툰 《아홉수 우리들》·《차사강림》 등 현대 한국 드라마·영화·웹툰에서 K-오컬트 저승사자의 압도적인 표준 도상으로 자리매김했다."
           ]
         }
       ],
-      refs: [
-        { label: '한국민속대백과사전 — 저승사자', url: 'https://folkency.nfm.go.kr/topic/detail/2252' },
-        { label: '위키백과 — 저승사자', url: 'https://ko.wikipedia.org/wiki/%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90' },
-        { label: 'Wikimedia Commons — 조선 후기 〈직부사자〉 (국립중앙박물관)', url: 'https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg' }
+      "refs": [
+        {
+          "label": "한국민속대백과사전 — 저승사자",
+          "url": "https://folkency.nfm.go.kr/topic/detail/2252"
+        },
+        {
+          "label": "위키백과 — 저승사자",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90"
+        },
+        {
+          "label": "Wikimedia Commons — 조선 후기 〈직부사자〉 (국립중앙박물관)",
+          "url": "https://commons.wikimedia.org/wiki/File:Jikbu-Saja,_Buddhist_emissary_of_death.jpg"
+        }
       ]
-    }
+    },
+    "hidden": true
   },
   {
     id: 'behemoth',
@@ -10332,93 +11276,113 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'taweret',
-    no: 160,
-    nameKo: '타웨레트',
-    nameEn: 'TAWERET',
-    nameOrig: 'tꜣ-wrt / Ταυέρετ',
-    aliases: ['타우에르트', '토에리스', 'Thoeris', 'Taurt'],
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'entity',
-    tags: ['이집트', '신격', '괴수', '키메라', '수생'],
-    summary: '임신한 하마의 몸통에 악어의 등판과 꼬리, 사자의 앞뒷발을 지닌 채 두 발로 직립해 악령을 위협하는 고대 이집트의 수호 괴수 여신.',
-    culture: [
-      '고대 이집트 고왕국~프톨레마이오스 왕조 가정 수호·출산 보호 신앙'
+    "id": "taweret",
+    "no": 160,
+    "nameKo": "타웨레트",
+    "nameEn": "TAWERET",
+    "nameOrig": "tꜣ-wrt / Ταυέρετ",
+    "aliases": [
+      "타우에르트",
+      "토에리스",
+      "Thoeris",
+      "Taurt"
     ],
-    origin: {
-      firstRecorded: '기원전 2400년경 고대 이집트 피라미드 텍스트 및 중왕국 상아 마술 지팡이·부적',
-      culture: '나일강에서 가장 위험한 맹수인 하마·악어·사자의 형상을 결합해 역으로 악령을 쫓아내는 벽사(僻邪) 신앙',
-      spread: '이집트 전역의 가정 부적과 신전 부조, 크레타 미노스 문명 인장 도상까지 전파',
-      certainty: 'confirmed'
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "entity",
+    "tags": [
+      "이집트",
+      "신격",
+      "괴수",
+      "키메라",
+      "수생"
+    ],
+    "summary": "임신한 하마의 몸통에 악어의 등판과 꼬리, 사자의 앞뒷발을 지닌 채 두 발로 직립해 악령을 위협하는 고대 이집트의 수호 괴수 여신.",
+    "culture": [
+      "고대 이집트 고왕국~프톨레마이오스 왕조 가정 수호·출산 보호 신앙"
+    ],
+    "origin": {
+      "firstRecorded": "기원전 2400년경 고대 이집트 피라미드 텍스트 및 중왕국 상아 마술 지팡이·부적",
+      "culture": "나일강에서 가장 위험한 맹수인 하마·악어·사자의 형상을 결합해 역으로 악령을 쫓아내는 벽사(僻邪) 신앙",
+      "spread": "이집트 전역의 가정 부적과 신전 부조, 크레타 미노스 문명 인장 도상까지 전파",
+      "certainty": "confirmed"
     },
-    relations: [
+    "relations": [
       {
-        targetId: 'ammit',
-        type: 'influenced_by',
-        confidence: 'confirmed',
-        note: '하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함'
+        "targetId": "ammit",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "하마·악어·사자 세 맹수의 해부학을 결합한 고대 이집트 대표 삼중 키메라 도상 계보를 공유함"
       },
       {
-        targetId: 'serpopard',
-        type: 'influenced_by',
-        confidence: 'confirmed',
-        note: '고대 이집트 상아 마술 지팡이와 수호 부적 도상에서 악령을 물리치는 합성 맹수 계보를 함께 이룸'
+        "targetId": "serpopard",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "고대 이집트 상아 마술 지팡이와 수호 부적 도상에서 악령을 물리치는 합성 맹수 계보를 함께 이룸"
       },
-      { targetId: 'serket', type: 'influenced_by', confidence: 'probable', note: '위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함' }
+      {
+        "targetId": "serket",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함"
+      }
     ],
-    relatedIds: ['ammit', 'serpopard', 'serket'],
-    ready: true,
-    red: {
-      image: 'media/red/taweret.webp',
-      epigraph: '가장 포악한 짐승의 형상이 오히려 산모와 갓난아이를 지켰다.',
-      paragraphs: [
-        '분만실 야간 근무자는 자정 이후 뒤편 수문 쪽 창문을 열지 말 것. 난간 위에 올라와 강을 등지고 서 있는 것에 손전등을 비추거나 경적을 울리지 말 것.',
-        '개원 이래 십 년간 이 병동 신생아 사망 건수는 0건이며, 퇴근 전 수문 방향 CCTV 영상은 별도 백업 없이 당일 삭제한다.'
+    "relatedIds": [
+      "ammit",
+      "serpopard",
+      "serket"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/taweret.webp",
+      "epigraph": "가장 포악한 짐승의 형상이 오히려 산모와 갓난아이를 지켰다.",
+      "paragraphs": [
+        "분만실 야간 근무자는 자정 이후 뒤편 수문 쪽 창문을 열지 말 것. 난간 위에 올라와 강을 등지고 서 있는 것에 손전등을 비추거나 경적을 울리지 말 것.",
+        "개원 이래 십 년간 이 병동 신생아 사망 건수는 0건이며, 퇴근 전 수문 방향 CCTV 영상은 별도 백업 없이 당일 삭제한다."
       ]
     },
-    blue: {
-      image: 'media/blue/taweret.webp',
-      caption: '고대 이집트 각력암(Breccia) 타웨레트 석상 — 대영박물관 소장 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/taweret.webp",
+      "caption": "고대 이집트 각력암(Breccia) 타웨레트 석상 — 대영박물관 소장 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '타웨레트(Taweret)는 고대 이집트에서 산모와 신생아, 가정을 악령으로부터 수호하는 여신이자 가장 강렬한 합성 괴수 도상을 지닌 존재다.',
-            '임신한 듯 배가 불룩한 하마의 몸통으로 두 발로 직립해 서 있고, 사자의 네 다리와 발톱, 등줄기부터 이어진 악어의 비늘과 꼬리, 인간의 유방과 가발을 결합한 모습으로 칼이나 보호의 ‘사(Sa)’ 매듭을 쥔 채 악령을 위협한다.'
+          "title": "개요",
+          "paragraphs": [
+            "타웨레트(Taweret)는 고대 이집트에서 산모와 신생아, 가정을 악령으로부터 수호하는 여신이자 가장 강렬한 합성 괴수 도상을 지닌 존재다.",
+            "임신한 듯 배가 불룩한 하마의 몸통으로 두 발로 직립해 서 있고, 사자의 네 다리와 발톱, 등줄기부터 이어진 악어의 비늘과 꼬리, 인간의 유방과 가발을 결합한 모습으로 칼이나 보호의 ‘사(Sa)’ 매듭을 쥔 채 악령을 위협한다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이름 ‘타웨레트(tꜣ-wrt)’는 고대 이집트어로 ‘위대한 여성(The Great One)’을 뜻한다. 고대 이집트인들은 나일강의 암컷 하마가 새끼를 지킬 때 보여주는 극도로 포악한 방어 본능과 악어·사자의 살상력을 결합해, 더 무서운 형상으로 악령과 질병을 쫓아내는 이독제독(以毒制毒)의 수호신으로 숭배했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름 ‘타웨레트(tꜣ-wrt)’는 고대 이집트어로 ‘위대한 여성(The Great One)’을 뜻한다. 고대 이집트인들은 나일강의 암컷 하마가 새끼를 지킬 때 보여주는 극도로 포악한 방어 본능과 악어·사자의 살상력을 결합해, 더 무서운 형상으로 악령과 질병을 쫓아내는 이독제독(以毒制毒)의 수호신으로 숭배했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '고왕국 시대 피라미드 텍스트에서 이미 등장하며, 중왕국과 신왕국 시대에는 거의 모든 가정의 침대 머리맡과 출산실에 부적·조각상·상아 마술 지팡이 형태로 비치되었다. 주로 보호의 상징인 ‘사(Sa)’ 매듭이나 칼·횃불을 쥔 모습으로 그려졌으며, 북쪽 밤하늘의 별자리(용자리 부근)를 지배하며 혼돈의 신 세트의 별자리를 묶어 두는 천문 수호자의 역할도 맡았다.'
+          "title": "전승",
+          "paragraphs": [
+            "고왕국 시대 피라미드 텍스트에서 이미 등장하며, 중왕국과 신왕국 시대에는 거의 모든 가정의 침대 머리맡과 출산실에 부적·조각상·상아 마술 지팡이 형태로 비치되었다. 주로 보호의 상징인 ‘사(Sa)’ 매듭이나 칼·횃불을 쥔 모습으로 그려졌으며, 북쪽 밤하늘의 별자리(용자리 부근)를 지배하며 혼돈의 신 세트의 별자리를 묶어 두는 천문 수호자의 역할도 맡았다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '미국 드라마 《로스트》에서 섬의 거대한 네 발가락 고대 석상으로 등장해 널리 알려졌으며, 마블 드라마 《문 나이트》에서는 내세로 인도하는 하마 여신으로 재해석되었다. 기괴한 외형과 모성적 수호라는 이중성 때문에 현대 신화 창작물에서도 자주 재조명된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "미국 드라마 《로스트》에서 섬의 거대한 네 발가락 고대 석상으로 등장해 널리 알려졌으며, 마블 드라마 《문 나이트》에서는 내세로 인도하는 하마 여신으로 재해석되었다. 기괴한 외형과 모성적 수호라는 이중성 때문에 현대 신화 창작물에서도 자주 재조명된다."
           ]
         }
       ],
-      refs: [
+      "refs": [
         {
-          label: 'Britannica — Taweret',
-          url: 'https://www.britannica.com/topic/Taweret'
+          "label": "Britannica — Taweret",
+          "url": "https://www.britannica.com/topic/Taweret"
         },
         {
-          label: 'Wikipedia — Taweret',
-          url: 'https://en.wikipedia.org/wiki/Taweret'
+          "label": "Wikipedia — Taweret",
+          "url": "https://en.wikipedia.org/wiki/Taweret"
         },
         {
-          label: 'Wikimedia Commons — 대영박물관 각력암 타웨레트 석상',
-          url: 'https://commons.wikimedia.org/wiki/File:Breccia_statue_of_the_goddess_Taweret,_British_Museum.jpg'
+          "label": "Wikimedia Commons — 대영박물관 각력암 타웨레트 석상",
+          "url": "https://commons.wikimedia.org/wiki/File:Breccia_statue_of_the_goddess_Taweret,_British_Museum.jpg"
         }
       ]
     }
@@ -11951,80 +12915,94 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'lindworm',
-    no: 180,
-    nameKo: '린트부름',
-    nameEn: 'LINDWORM',
-    nameOrig: 'Lindorm / Lindwurm',
-    aliases: ['린드웜', '린도름', 'Lindorm', 'Lindwurm'],
-    region: 'nordic',
-    regionLabel: 'NORDIC',
-    caseType: 'entity',
-    tags: ['북유럽', '유럽', '드래곤', '괴수'],
-    summary: '날개 없이 길게 늘어진 뱀 몸통에 튼튼한 앞다리 두 개만 달린 채 숲과 강가, 무덤터를 기어 다니는 북유럽·게르만 전승의 용.',
-    culture: ['스칸디나비아·노르드 민속', '게르만·알프스 전승'],
-    origin: {
-      firstRecorded: '11세기 스웨덴 룬석(람순드 암각 등) 및 중세 독일·북유럽 연대기·문장 도상(15세기 쉴트베르거 사본 등)',
-      culture: '스칸디나비아 및 중부 게르만 용 전승',
-      spread: '스웨덴·덴마크·노르웨이 및 독일·오스트리아(클라겐푸르트 등)',
-      certainty: 'confirmed'
+    "id": "lindworm",
+    "no": 180,
+    "nameKo": "린트부름",
+    "nameEn": "LINDWORM",
+    "nameOrig": "Lindorm / Lindwurm",
+    "aliases": [
+      "린드웜",
+      "린도름",
+      "Lindorm",
+      "Lindwurm"
+    ],
+    "region": "nordic",
+    "regionLabel": "NORDIC",
+    "caseType": "entity",
+    "tags": [
+      "북유럽",
+      "유럽",
+      "드래곤",
+      "괴수"
+    ],
+    "summary": "날개 없이 길게 늘어진 뱀 몸통에 튼튼한 앞다리 두 개만 달린 채 숲과 강가, 무덤터를 기어 다니는 북유럽·게르만 전승의 용.",
+    "culture": [
+      "스칸디나비아·노르드 민속",
+      "게르만·알프스 전승"
+    ],
+    "origin": {
+      "firstRecorded": "11세기 스웨덴 룬석(람순드 암각 등) 및 중세 독일·북유럽 연대기·문장 도상(15세기 쉴트베르거 사본 등)",
+      "culture": "스칸디나비아 및 중부 게르만 용 전승",
+      "spread": "스웨덴·덴마크·노르웨이 및 독일·오스트리아(클라겐푸르트 등)",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/lindworm.webp',
-      epigraph: '두 앞발로 땅을 긁고 간 자리에 가축 떼가 사라졌다.',
-      paragraphs: [
-        '밤사이 외양간 빗장이 꺾이고 송아지 여섯 마리가 자취를 감춘 북방 침엽수림 마을의 신고 이후, 목재 운반 트럭 블랙박스를 통해 임도 흔적의 정체가 드러났다.',
-        '눈밭 위엔 뒷발 자국 없이 폭 1미터가 넘는 끌린 흔적과 굵은 앞발톱 자국 두 줄만 이어져 있었고, 전조등이 커브를 도는 찰나 전봇대 길이의 날개 없는 녹갈색 뱀 몸통이 두 앞발만으로 자갈밭을 파헤치며 도로를 가로질렀다. 운전자가 경적을 울리자 짐승은 꼬리 끝을 입에 물고 거대한 바퀴처럼 몸을 말아 경사로를 굴러 내려와 순식간에 차 뒤를 쫓기 시작했다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/lindworm.webp",
+      "epigraph": "뒷발 자국이 없는데 길 위의 가축이 사라졌다.",
+      "paragraphs": [
+        "외양간 빗장이 꺾인 다음 날, 임도를 달리던 화물차 블랙박스에 낯선 궤적이 남았다. 눈밭 위엔 폭 1미터가 넘는 끌린 흔적과 앞발톱 자국 두 줄뿐이었다.",
+        "커브를 도는 전조등 앞으로 날개 없는 녹갈색 몸통이 두 앞발만으로 자갈밭을 파헤치며 가로질렀고, 경적이 울리자 몸을 둥글게 말아 비탈을 굴러 내려왔다."
       ]
     },
-    blue: {
-      image: 'media/blue/lindworm.webp',
-      caption: '요하네스 쉴트베르거 여행기 필사본(약 1477년)에 그려진 린트부름과 유니콘 — 날개 없이 길게 뻗은 뱀형 용의 도상 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/lindworm.webp",
+      "caption": "요하네스 쉴트베르거 여행기 필사본(약 1477년)에 그려진 린트부름과 유니콘 — 날개 없이 길게 뻗은 뱀형 용의 도상 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '린트부름(Lindworm, 스칸디나비아어 Lindorm)은 북유럽과 게르만 권역에 널리 전해지는 날개 없는 용(또는 거대 뱀형 괴수)이다.',
-            '네 다리와 날개를 지닌 서유럽 드래곤과 달리 기다란 뱀의 몸통에 굵은 앞다리 두 개만 달려 있거나 아예 다리가 없는 형상으로 묘사되며, 숲과 무덤터를 기어 다니며 꼬리를 물고 바퀴처럼 구른다는 전승도 지닌다.'
+          "title": "개요",
+          "paragraphs": [
+            "린트부름(Lindworm, 스칸디나비아어 Lindorm)은 북유럽과 게르만 권역에 널리 전해지는 날개 없는 용(또는 거대 뱀형 괴수)이다.",
+            "네 다리와 날개를 지닌 서유럽 드래곤과 달리 기다란 뱀의 몸통에 굵은 앞다리 두 개만 달려 있거나 아예 다리가 없는 형상으로 묘사되며, 숲과 무덤터를 기어 다니며 꼬리를 물고 바퀴처럼 구른다는 전승도 지닌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 노르드어 ‘린드오름르(linnormr)’와 고대 고지독일어 ‘린트부름(lintwurm)’은 ‘구불구불한 뱀(lind)’과 ‘벌레·뱀(ormr/wurm)’이 결합된 말로, 중세에는 피나무(Linde) 숲에 숨어 사는 용으로 민간 어원화되기도 했다. 11세기 스웨덴의 룬석 조각에서부터 15세기 독일 사본과 오스트리아 클라겐푸르트의 도시 문장·분수 조형에 이르기까지 뚜렷한 시각 계보를 남겼다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 노르드어 ‘린드오름르(linnormr)’와 고대 고지독일어 ‘린트부름(lintwurm)’은 ‘구불구불한 뱀(lind)’과 ‘벌레·뱀(ormr/wurm)’이 결합된 말로, 중세에는 피나무(Linde) 숲에 숨어 사는 용으로 민간 어원화되기도 했다. 11세기 스웨덴의 룬석 조각에서부터 15세기 독일 사본과 오스트리아 클라겐푸르트의 도시 문장·분수 조형에 이르기까지 뚜렷한 시각 계보를 남겼다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '스칸디나비아 민담에서 린트부름은 꼬리를 입에 물고 바퀴처럼 굴러 추적한다는 기괴한 습성으로 공포의 대상이 되었으며, 19세기 스웨덴 남부 스몰란드 지방에서는 실제 목격담과 현상금이 걸릴 정도로 민속적 실재감이 강했다. 덴마크 민담 〈린트부름 왕자〉에서는 뱀 허물을 벗지 못한 저주받은 왕자를 신부가 일곱 겹의 옷을 벗기며 구원하는 서사로도 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "스칸디나비아 민담에서 린트부름은 꼬리를 입에 물고 바퀴처럼 굴러 추적한다는 기괴한 습성으로 공포의 대상이 되었으며, 19세기 스웨덴 남부 스몰란드 지방에서는 실제 목격담과 현상금이 걸릴 정도로 민속적 실재감이 강했다. 덴마크 민담 〈린트부름 왕자〉에서는 뱀 허물을 벗지 못한 저주받은 왕자를 신부가 일곱 겹의 옷을 벗기며 구원하는 서사로도 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '서양 판타지 문학과 RPG에서 와이번·드레이크와 구별되는 ‘날개 없는 이족(二足) 장사형 용’ 분류로 정착했다. 《던전 앤 드래곤》·《패스파인더》·《배틀 브라더스》·《엘든 링》 등 다양한 게임에서 숲과 습지를 누비는 원시적 용족으로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "서양 판타지 문학과 RPG에서 와이번·드레이크와 구별되는 ‘날개 없는 이족(二足) 장사형 용’ 분류로 정착했다. 《던전 앤 드래곤》·《패스파인더》·《배틀 브라더스》·《엘든 링》 등 다양한 게임에서 숲과 습지를 누비는 원시적 용족으로 등장한다."
           ]
         }
       ],
-      refs: [
+      "refs": [
         {
-          label: 'Wikimedia Commons — Schiltberger Manuscript (c. 1477), Lindwurm',
-          url: 'https://commons.wikimedia.org/wiki/File:Schiltberger_Lindwurm_vnd_einhiren.jpg'
+          "label": "Wikimedia Commons — Schiltberger Manuscript (c. 1477), Lindwurm",
+          "url": "https://commons.wikimedia.org/wiki/File:Schiltberger_Lindwurm_vnd_einhiren.jpg"
         },
         {
-          label: 'Wikipedia — Lindworm',
-          url: 'https://en.wikipedia.org/wiki/Lindworm'
+          "label": "Wikipedia — Lindworm",
+          "url": "https://en.wikipedia.org/wiki/Lindworm"
         },
         {
-          label: '위키백과 — 린트부름',
-          url: 'https://ko.wikipedia.org/wiki/%EB%A6%B0%ED%8A%B8%EB%B6%80%EB%A6%84'
+          "label": "위키백과 — 린트부름",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%B0%ED%8A%B8%EB%B6%80%EB%A6%84"
         }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'vampire',
@@ -14276,76 +15254,89 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'cadejo',
-    no: 211,
-    nameKo: '카데호',
-    nameEn: 'CADEJO',
-    nameOrig: 'El Cadejo',
-    aliases: ['엘 카데호', '카데호스', 'El Cadejo', 'Cadejos'],
-    region: 'americas',
-    regionLabel: 'CENTRAL AMERICA',
-    caseType: 'entity',
-    tags: ['아메리카', '괴수', '유령', '괴담'],
-    summary: '밤늦게 홀로 걷는 나그네 뒤를 쇠사슬 끌리는 소리와 함께 조용히 따라붙으며, 흰 개는 지켜 주고 검은 개는 영혼을 빼앗아 간다는 중앙아메리카의 쌍둥이 영견.',
-    culture: ['중앙아메리카(과테말라·엘살바도르·온두라스·멕시코 남부) 민속'],
-    origin: {
-      firstRecorded: '중앙아메리카 마야 수호령(나우알) 신앙과 식민지기 스페인 민속의 결합(19~20세기 구비 채록)',
-      culture: '중앙아메리카 메스티소·마야 야간 수호/재앙 영견 전승',
-      spread: '멕시코 남부·과테말라·엘살바도르·니카라과·코스타리카 전역',
-      certainty: 'probable'
+    "id": "cadejo",
+    "no": 211,
+    "nameKo": "카데호",
+    "nameEn": "CADEJO",
+    "nameOrig": "El Cadejo",
+    "aliases": [
+      "엘 카데호",
+      "카데호스",
+      "El Cadejo",
+      "Cadejos"
+    ],
+    "region": "americas",
+    "regionLabel": "CENTRAL AMERICA",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "괴수",
+      "유령",
+      "괴담"
+    ],
+    "summary": "밤늦게 홀로 걷는 나그네 뒤를 쇠사슬 끌리는 소리와 함께 조용히 따라붙으며, 흰 개는 지켜 주고 검은 개는 영혼을 빼앗아 간다는 중앙아메리카의 쌍둥이 영견.",
+    "culture": [
+      "중앙아메리카(과테말라·엘살바도르·온두라스·멕시코 남부) 민속"
+    ],
+    "origin": {
+      "firstRecorded": "중앙아메리카 마야 수호령(나우알) 신앙과 식민지기 스페인 민속의 결합(19~20세기 구비 채록)",
+      "culture": "중앙아메리카 메스티소·마야 야간 수호/재앙 영견 전승",
+      "spread": "멕시코 남부·과테말라·엘살바도르·니카라과·코스타리카 전역",
+      "certainty": "probable"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/cadejo.webp',
-      epigraph: '밤길 뒤에서 쇠사슬 소리가 들려도 뒤돌아보지 마라.',
-      paragraphs: [
-        '“흰 놈이 앞을 가로막아 준 덕분에 살아서 돌아온 줄 아시오.” 자정 넘어 외곽 돌길을 걷던 취객의 휴대폰 영상을 확인한 파출소 순경은 서류를 접수하는 대신 그 말부터 꺼냈다.',
-        '가로등 불빛이 번진 젖은 골목 안쪽에서는 송아지만 한 흰 개 한 마리가 귀가자 뒤편에 바짝 붙어 어둠 쪽을 향해 낮게 으르렁거리고 있었고, 몇 걸음 떨어진 그늘 경계에는 목에 녹슨 쇠사슬을 감은 똑같은 크기의 검은 개가 염소 발굽 같은 앞발로 돌바닥을 긁으며 붉은 눈을 번뜩이고 있었다. 영상은 쇠사슬 끌리는 소리가 골목 모퉁이 너머로 물러난 뒤에야 끊겼으며, 이튿날 아침 문 앞에는 젖은 흰 털 몇 올과 갈라진 발굽 자국만 나란히 남아 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/cadejo.webp",
+      "epigraph": "밤길 뒤에서 사슬이 끌리면 결코 돌아보지 마라.",
+      "paragraphs": [
+        "심야 골목의 젖은 돌길을 비추던 방범 영상에 정체불명의 개 두 마리가 잡혔다.",
+        "귀가하는 보행자 뒤엔 흰 개가 바짝 붙어 걸었고, 맞은편 그늘 경계에는 녹슨 사슬을 감은 검은 개가 염소 발굽 같은 앞발로 바닥을 긁었다. 사슬 소리가 멀어지자 영상이 멈췄고, 이튿날 대문 앞엔 젖은 흰 털 몇 올과 갈라진 발굽 자국이 나란히 남았다."
       ]
     },
-    blue: {
-      image: null,
-      missingReason: '카데호는 중앙아메리카 구비 민담으로 전승된 야간 영견으로, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.',
-      sections: [
+    "blue": {
+      "image": null,
+      "missingReason": "카데호는 중앙아메리카 구비 민담으로 전승된 야간 영견으로, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 없어 도판을 비워 두었다.",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '카데호(El Cadejo)는 중앙아메리카 전역에서 밤늦게 홀로 걷는 나그네 뒤를 따라다니는 초자연적인 대형 개 형상의 정령이다.',
-            '선한 흰 카데호와 사악한 검은 카데호 한 쌍으로 나뉘며, 붉게 충혈된 눈과 염소 발굽, 목에 감긴 쇠사슬 끌리는 소리를 동반해 각각 나그네를 지켜 주거나 영혼을 빼앗아 간다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "카데호(El Cadejo)는 중앙아메리카 전역에서 밤늦게 홀로 걷는 나그네 뒤를 따라다니는 초자연적인 대형 개 형상의 정령이다.",
+            "선한 흰 카데호와 사악한 검은 카데호 한 쌍으로 나뉘며, 붉게 충혈된 눈과 염소 발굽, 목에 감긴 쇠사슬 끌리는 소리를 동반해 각각 나그네를 지켜 주거나 영혼을 빼앗아 간다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '스페인어 ‘카데호(cadejo, 엉킨 털뭉치·실타래)’에서 이름이 유래했다는 설이 있으며, 마야·나와 원주민의 동물 수호령(나우알) 신앙과 식민지 시대 스페인의 검은 개(블랙 독) 전설이 결합하면서 중앙아메리카 특유의 이원적 민속 존재로 정착했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "스페인어 ‘카데호(cadejo, 엉킨 털뭉치·실타래)’에서 이름이 유래했다는 설이 있으며, 마야·나와 원주민의 동물 수호령(나우알) 신앙과 식민지 시대 스페인의 검은 개(블랙 독) 전설이 결합하면서 중앙아메리카 특유의 이원적 민속 존재로 정착했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '흰 카데호는 밤늦게 귀가하는 취객이나 길을 잃은 나그네의 뒤를 묵묵히 따라가며 도적과 검은 카데호로부터 지켜 준다. 반면 검은 카데호는 술에 취해 방황하는 이에게 다가가 최면을 걸고 정신을 빼앗거나 영혼을 끌고 간다고 믿어졌다. 뒤를 따라오는 카데호에게 등을 돌리거나 말을 걸어서는 안 된다는 금기가 전한다.'
+          "title": "전승",
+          "paragraphs": [
+            "흰 카데호는 밤늦게 귀가하는 취객이나 길을 잃은 나그네의 뒤를 묵묵히 따라가며 도적과 검은 카데호로부터 지켜 준다. 반면 검은 카데호는 술에 취해 방황하는 이에게 다가가 최면을 걸고 정신을 빼앗거나 영혼을 끌고 간다고 믿어졌다. 뒤를 따라오는 카데호에게 등을 돌리거나 말을 걸어서는 안 된다는 금기가 전한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '과테말라의 노벨문학상 수상 작가 미겔 앙헬 아스투리아스의 《과테말라 전설집》(1930)에 수록되며 문학적 명성을 얻었고, 중남미 공포 영화와 애니메이션·게임에서 밤길의 기이한 추적자 모티프로 꾸준히 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "과테말라의 노벨문학상 수상 작가 미겔 앙헬 아스투리아스의 《과테말라 전설집》(1930)에 수록되며 문학적 명성을 얻었고, 중남미 공포 영화와 애니메이션·게임에서 밤길의 기이한 추적자 모티프로 꾸준히 재해석된다."
           ]
         }
       ],
-      refs: [
+      "refs": [
         {
-          label: 'Wikipedia — Cadejo',
-          url: 'https://en.wikipedia.org/wiki/Cadejo'
+          "label": "Wikipedia — Cadejo",
+          "url": "https://en.wikipedia.org/wiki/Cadejo"
         },
         {
-          label: 'Wikipedia (ES) — Cadejo',
-          url: 'https://es.wikipedia.org/wiki/Cadejo'
+          "label": "Wikipedia (ES) — Cadejo",
+          "url": "https://es.wikipedia.org/wiki/Cadejo"
         }
       ]
-    }
+    },
+    "hidden": true
   },
   {
     id: 'aswang',
@@ -14562,76 +15553,88 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'karkadann',
-    no: 215,
-    nameKo: '카르카단',
-    nameEn: 'KARKADANN',
-    nameOrig: 'کرگدن / Karkadann',
-    aliases: ['카르카잔', '페르시아 외뿔수', 'Karkadan', 'Kargadan'],
-    region: 'middle-east',
-    regionLabel: 'PERSIA · ARABIA',
-    caseType: 'entity',
-    tags: ['중동', '괴수', '키메라'],
-    summary: '이마에 솟은 거대한 검은 외뿔 하나로 코끼리를 들이받아 꿰고 다니다가 기름이 눈에 흘러내려야 비로소 멈춘다는 페르시아·아라비아의 흉포한 거수.',
-    culture: ['페르시아·아라비아·인도 이슬람 중세 박물지 전승'],
-    origin: {
-      firstRecorded: '10세기 이븐 파들란 여행기 · 11세기 알비루니 《인도지》 및 13세기 알카즈위니 《피조물의 경이》',
-      culture: '중세 페르시아·아라비아 박물지 및 《천일야화》 외뿔 거수 전승',
-      spread: '페르시아·아라비아·무굴 인도 및 유럽 유니콘 전설 형성에 영향',
-      certainty: 'confirmed'
+    "id": "karkadann",
+    "no": 215,
+    "nameKo": "카르카단",
+    "nameEn": "KARKADANN",
+    "nameOrig": "کرگدن / Karkadann",
+    "aliases": [
+      "카르카잔",
+      "페르시아 외뿔수",
+      "Karkadan",
+      "Kargadan"
+    ],
+    "region": "middle-east",
+    "regionLabel": "PERSIA · ARABIA",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "괴수",
+      "키메라"
+    ],
+    "summary": "이마에 솟은 거대한 검은 외뿔 하나로 코끼리를 들이받아 꿰고 다니다가 기름이 눈에 흘러내려야 비로소 멈춘다는 페르시아·아라비아의 흉포한 거수.",
+    "culture": [
+      "페르시아·아라비아·인도 이슬람 중세 박물지 전승"
+    ],
+    "origin": {
+      "firstRecorded": "10세기 이븐 파들란 여행기 · 11세기 알비루니 《인도지》 및 13세기 알카즈위니 《피조물의 경이》",
+      "culture": "중세 페르시아·아라비아 박물지 및 《천일야화》 외뿔 거수 전승",
+      "spread": "페르시아·아라비아·무굴 인도 및 유럽 유니콘 전설 형성에 영향",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/karkadann.webp',
-      epigraph: '안개 사이로 검은 외뿔이 솟자 들소 떼가 일제히 달아났다.',
-      paragraphs: [
-        '건조 지대 국립공원 외곽을 순찰하던 밀렵 감시 차량의 전방 카메라에 덤불 아래 쓰러진 다 자란 코끼리 사체가 먼저 잡혔다. 뼈까지 꿰뚫린 상처 위에는 사자 어깨와 영양 체형에 이마 검은 외뿔이 솟은 거수가 서서, 접근하는 레인저 차량의 철제 범퍼를 단숨에 찢을 듯 낮게 고개를 숙이고 있었다.',
-        '그러나 덤불 위 아카시아 가지에서 산비둘기 몇 마리가 날아오르며 구슬픈 울음을 떨구자 그 포악한 거수는 돌연 뒷걸음질 치며 눈을 감고 가만히 엎드렸고, 바람에 놀란 비둘기들이 흩어진 뒤에야 모래 먼지를 일으키며 자취를 감췄다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/karkadann.webp",
+      "epigraph": "검은 외뿔 앞에선 들소 떼조차 먼저 길을 비킨다.",
+      "paragraphs": [
+        "건조 지대 외곽 순찰 차량 카메라가 덤불 앞을 가로막은 짐승을 잡았다. 영양 체형에 사자 어깨와 검은 외뿔을 지닌 거수가 범퍼를 향해 고개를 숙인 찰나, 가지 위에서 산비둘기 몇 마리가 울며 날아올랐다.",
+        "그러자 짐승은 돌연 뒷걸음질 쳐 눈을 감고 엎드렸고, 새들이 흩어진 뒤에야 먼지를 남기고 사라졌다."
       ]
     },
-    blue: {
-      image: 'media/blue/karkadann.webp',
-      caption: '알카즈위니 《피조물의 경이》(1717년 필사본, 월터스 미술관 W.659) — 이마에 긴 외뿔을 지닌 카르카단 세밀화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/karkadann.webp",
+      "caption": "알카즈위니 《피조물의 경이》(1717년 필사본, 월터스 미술관 W.659) — 이마에 긴 외뿔을 지닌 카르카단 세밀화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '카르카단(Karkadann, کرگدن)은 중세 페르시아·아라비아와 인도 문헌에 등장하는 흉포한 외뿔 괴수다.',
-            '서유럽의 온순한 백마형 유니콘과 달리 코뿔소·물소·사자·영양의 특징이 섞인 난폭한 거수로 묘사되며, 이마의 거대한 검은 외뿔로 코끼리까지 들이받아 꿰고 다니다가 비둘기 소리에만 진정된다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "카르카단(Karkadann, کرگدن)은 중세 페르시아·아라비아와 인도 문헌에 등장하는 흉포한 외뿔 괴수다.",
+            "서유럽의 온순한 백마형 유니콘과 달리 코뿔소·물소·사자·영양의 특징이 섞인 난폭한 거수로 묘사되며, 이마의 거대한 검은 외뿔로 코끼리까지 들이받아 꿰고 다니다가 비둘기 소리에만 진정된다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '명칭은 산스크리트어 ‘카르가(khaḍga, 코뿔소·검)’와 페르시아어 ‘카르그(karg)’에서 유래했으며, 현대 페르시아어에서도 코뿔소를 뜻한다. 실제 인도코뿔소(Rhinoceros unicornis)에 대한 목격담이 이븐 파들란, 알비루니, 알카즈위니의 박물지와 《천일야화》 〈신드바드의 두 번째 항해〉를 거치며 신화적 괴수로 증폭됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "명칭은 산스크리트어 ‘카르가(khaḍga, 코뿔소·검)’와 페르시아어 ‘카르그(karg)’에서 유래했으며, 현대 페르시아어에서도 코뿔소를 뜻한다. 실제 인도코뿔소(Rhinoceros unicornis)에 대한 목격담이 이븐 파들란, 알비루니, 알카즈위니의 박물지와 《천일야화》 〈신드바드의 두 번째 항해〉를 거치며 신화적 괴수로 증폭됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '《천일야화》에서는 카르카단이 거대한 코끼리를 뿔에 꿰어 머리에 이고 다니다가, 뜨거운 햇볕에 코끼리의 기름이 녹아 눈을 덮어 앞이 보이지 않게 되면 하늘에서 내려온 거대 괴조 로크(Roc)에게 둘째 채로 낚아채여 둥지로 끌려간다는 장대한 생태 사슬이 묘사된다. 반면 비둘기의 울음소리를 들으면 흉포함이 가라앉는다는 기이한 약점도 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "《천일야화》에서는 카르카단이 거대한 코끼리를 뿔에 꿰어 머리에 이고 다니다가, 뜨거운 햇볕에 코끼리의 기름이 녹아 눈을 덮어 앞이 보이지 않게 되면 하늘에서 내려온 거대 괴조 로크(Roc)에게 둘째 채로 낚아채여 둥지로 끌려간다는 장대한 생태 사슬이 묘사된다. 반면 비둘기의 울음소리를 들으면 흉포함이 가라앉는다는 기이한 약점도 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '중세 이슬람 세밀화의 대표적 신화수로 미술사 연구에 자주 인용되며, 《던전 앤 드래곤》·《매직 더 개더링》·《파이널 판타지》 등 게임에서 페르시아계 외뿔 거수로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "중세 이슬람 세밀화의 대표적 신화수로 미술사 연구에 자주 인용되며, 《던전 앤 드래곤》·《매직 더 개더링》·《파이널 판타지》 등 게임에서 페르시아계 외뿔 거수로 등장한다."
           ]
         }
       ],
-      refs: [
+      "refs": [
         {
-          label: 'Wikimedia Commons — Walters W.659, Qazwini Manuscript (Karkadann)',
-          url: 'https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_A_Rhinoceros_-_Walters_W659112A_-_Full_Page.jpg'
+          "label": "Wikimedia Commons — Walters W.659, Qazwini Manuscript (Karkadann)",
+          "url": "https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_A_Rhinoceros_-_Walters_W659112A_-_Full_Page.jpg"
         },
         {
-          label: 'Wikipedia — Karkadann',
-          url: 'https://en.wikipedia.org/wiki/Karkadann'
+          "label": "Wikipedia — Karkadann",
+          "url": "https://en.wikipedia.org/wiki/Karkadann"
         }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'empusa',
@@ -16508,71 +17511,86 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'umibozu',
-    no: 243,
-    nameKo: '우미보즈',
-    nameEn: 'UMIBOZU',
-    nameOrig: '海坊主 / Umibōzu',
-    aliases: ['바다중', '해방주'],
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '수생', '거인'],
-    summary: '잔잔하던 밤바다에서 갑자기 솟아올라 거대한 민머리 검은 형체로 배를 뒤집는 일본 항해 민속의 바다 거인.',
-    culture: ['일본 민속'],
-    origin: {
-      firstRecorded: '에도 시대 항해 기담 및 우타가와 구니요시 《도카이도 오십삼대》(1845)',
-      culture: '일본 연안 어민 항해 금기·익사자 원혼 민속',
-      spread: '일본 연안 전역',
-      certainty: 'confirmed'
+    "id": "umibozu",
+    "no": 243,
+    "nameKo": "우미보즈",
+    "nameEn": "UMIBOZU",
+    "nameOrig": "海坊主 / Umibōzu",
+    "aliases": [
+      "바다중",
+      "해방주"
+    ],
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "수생",
+      "거인"
+    ],
+    "summary": "잔잔하던 밤바다에서 갑자기 솟아올라 거대한 민머리 검은 형체로 배를 뒤집는 일본 항해 민속의 바다 거인.",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "에도 시대 항해 기담 및 우타가와 구니요시 《도카이도 오십삼대》(1845)",
+      "culture": "일본 연안 어민 항해 금기·익사자 원혼 민속",
+      "spread": "일본 연안 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/umibozu.webp',
-      epigraph: '바다가 먹물처럼 잠잠해지면 뱃머리 앞에 민머리가 솟는다.',
-      paragraphs: [
-        '야간 연안 어선의 선교 감시 카메라에 포착된 마지막 6초다. 파도 하나 없던 수면이 둥글게 부풀어 오르더니, 선교 나트륨등 불빛이 비스듬히 걸린 물보라 너머로 배 마스트보다 높은 젖은 먹빛 민머리 형체가 상반신을 드러내며 두 흰 눈동자로 선교를 내려다봤다.',
-        '뱃전 아래로 물 퍼낼 통을 내놓으라는 듯 굵은 팔이 뻗어 오르자, 당황한 선원이 손에 잡힌 멀쩡한 양동이부터 물 위로 밀어 던졌다. 구조대가 예인한 선박은 선체 파손 흔적 하나 없이 기관실과 선창만 바닷물로 가득 찬 채 가라앉아 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/umibozu.webp",
+      "epigraph": "달라고 하는 건 멀쩡한 그릇이 아니다.",
+      "paragraphs": [
+        "파손 부위 없이 기관실과 선창만 해수로 가득 찬 채 인양된 어선의 선교 기록이다. 파도 없는 수면 위로 뱃전보다 높은 검은 민머리 형체가 솟은 6초 뒤, 선원 한 명이 뱃전 밖으로 양동이를 던지는 동작이 찍혀 있었다.",
+        "밑바닥이 온전한 통을 건넨 이유를 물을 사람은 배에 남지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg (Public domain)
-      image: 'media/blue/umibozu.webp',
-      caption: '우타가와 구니요시 《도카이도 오십삼대》(1845) 〈구와나 — 뱃사람 도쿠소와 바다 괴물(우미보즈)〉 우키요에 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/umibozu.webp",
+      "caption": "우타가와 구니요시 《도카이도 오십삼대》(1845) 〈구와나 — 뱃사람 도쿠소와 바다 괴물(우미보즈)〉 우키요에 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '우미보즈(海坊主)는 잔잔하던 밤바다에서 갑자기 솟아올라 배를 뒤집는 일본 근해 항해 민속의 바다 거인 요괴다.',
-            '삭발한 승려의 머리처럼 둥글고 매끈한 칠흑 같은 거구 형상으로 묘사되며, 뱃사람에게 물 퍼낼 국자나 통을 요구해 멀쩡한 통을 받으면 바닷물을 퍼 담아 배를 침몰시킨다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "우미보즈(海坊主)는 잔잔하던 밤바다에서 갑자기 솟아올라 배를 뒤집는 일본 근해 항해 민속의 바다 거인 요괴다.",
+            "삭발한 승려의 머리처럼 둥글고 매끈한 칠흑 같은 거구 형상으로 묘사되며, 뱃사람에게 물 퍼낼 국자나 통을 요구해 멀쩡한 통을 받으면 바닷물을 퍼 담아 배를 침몰시킨다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '바다에 빠져 죽어 제사를 받지 못한 승려나 어부들의 원혼이 모인 존재, 혹은 거대 해양 생물·해상 기상 착시가 민속화된 것으로 해석된다. 에도 시대 우키요에와 괴담집에 널리 실렸다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "바다에 빠져 죽어 제사를 받지 못한 승려나 어부들의 원혼이 모인 존재, 혹은 거대 해양 생물·해상 기상 착시가 민속화된 것으로 해석된다. 에도 시대 우키요에와 괴담집에 널리 실렸다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '우미보즈가 “물 퍼낼 국자(또는 통)를 달라”고 요구할 때 멀쩡한 통을 주면 그걸로 바닷물을 배에 퍼 담아 침몰시키므로, 반드시 밑바닥을 뚫은 통을 건네야 살아남는다는 대처법이 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "우미보즈가 “물 퍼낼 국자(또는 통)를 달라”고 요구할 때 멀쩡한 통을 주면 그걸로 바닷물을 배에 퍼 담아 침몰시키므로, 반드시 밑바닥을 뚫은 통을 건네야 살아남는다는 대처법이 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '일본 애니메이션 《모노노케》, 《원피스》, 게임 《인왕》 등에서 심해의 거대한 검은 괴수로 자주 차용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "일본 애니메이션 《모노노케》, 《원피스》, 게임 《인왕》 등에서 심해의 거대한 검은 괴수로 자주 차용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Umibōzu', url: 'https://en.wikipedia.org/wiki/Umib%C5%8Dzu' },
-        { label: 'Wikimedia Commons — Kuwana Umibozu by Kuniyoshi', url: 'https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Umibōzu",
+          "url": "https://en.wikipedia.org/wiki/Umib%C5%8Dzu"
+        },
+        {
+          "label": "Wikimedia Commons — Kuwana Umibozu by Kuniyoshi",
+          "url": "https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sailor_Tokuso_and_the_sea_monster.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'kamaitachi',
@@ -16910,71 +17928,86 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'wanyuudo',
-    no: 249,
-    nameKo: '와뉴도',
-    nameEn: 'WANYUUDO',
-    nameOrig: '輪入道 / Wanyūdō',
-    aliases: ['윤입도', '불수레바퀴 요괴'],
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '요정', '괴담'],
-    summary: '불타는 우차 바퀴 한가운데 거대한 승려의 얼굴이 박힌 채 밤거리를 굴러다니며 바라본 이의 영혼을 빼앗는 일본 요괴.',
-    culture: ['일본 민속'],
-    origin: {
-      firstRecorded: '《쇼코쿠 햐쿠모노가타리》(1677) 및 도리야마 세키엔 《금석화도속백귀》(1779)',
-      culture: '일본 에도 시대 교토 괴담·지옥 화차 전승',
-      spread: '일본 교토 및 전국',
-      certainty: 'confirmed'
+    "id": "wanyuudo",
+    "no": 249,
+    "nameKo": "와뉴도",
+    "nameEn": "WANYUUDO",
+    "nameOrig": "輪入道 / Wanyūdō",
+    "aliases": [
+      "윤입도",
+      "불수레바퀴 요괴"
+    ],
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "요정",
+      "괴담"
+    ],
+    "summary": "불타는 우차 바퀴 한가운데 거대한 승려의 얼굴이 박힌 채 밤거리를 굴러다니며 바라본 이의 영혼을 빼앗는 일본 요괴.",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "《쇼코쿠 햐쿠모노가타리》(1677) 및 도리야마 세키엔 《금석화도속백귀》(1779)",
+      "culture": "일본 에도 시대 교토 괴담·지옥 화차 전승",
+      "spread": "일본 교토 및 전국",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/wanyuudo.webp',
-      epigraph: '밤길 수레바퀴 소리가 들리면 문지방에 부적부터 붙여라.',
-      paragraphs: [
-        '오래된 목조 상가 골목의 심야 방범 CCTV에 불길한 주황빛 잔상이 스쳐 지나갔다. 자동차 한 대 지나갈 폭의 골목 왼쪽 처마를 스치며 불꽃에 휩싸인 2미터 높이의 나무 수레바퀴가 비스듬히 굴러 지나갔고, 스쳐 가는 바퀴살 틈새의 일그러진 민머리 얼굴이 곁눈으로 CCTV 쪽을 훑고 지나갔다.',
-        '그 소리에 2층 창을 열었던 주민 한 명이 그날 밤 외상 없이 동공 반사만 멎은 혼수상태에 빠졌고, 아스팔트 위에는 불에 그을린 좁은 바퀴 자국 한 줄만 길게 남아 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/wanyuudo.webp",
+      "epigraph": "밤길에서 바퀴 구르는 소리가 나면 창을 닫아라.",
+      "paragraphs": [
+        "심야 목조 골목 방범 카메라에 주황빛 잔상이 스쳤다. 처마를 스칠 만큼 큰 불타는 나무 수레바퀴가 비스듬히 굴러갔고, 바퀴살 틈새에 비친 민머리 얼굴이 카메라 방향을 짧게 훑고 지나갔다.",
+        "소리를 듣고 창을 연 주민 한 명은 이튿날까지 의식을 찾지 못했고, 노면 위엔 그을린 바퀴 자국 한 줄만 길게 남았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg (Public domain)
-      image: 'media/blue/wanyuudo.webp',
-      caption: '도리야마 세키엔 《금석화도속백귀》(1779)에 수록된 와뉴도(輪入道) 목판화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/wanyuudo.webp",
+      "caption": "도리야마 세키엔 《금석화도속백귀》(1779)에 수록된 와뉴도(輪入道) 목판화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '와뉴도(輪入道)는 밤마다 거리를 굴러다니며 자신을 바라본 사람의 영혼을 뽑아 가는 일본의 요괴다.',
-            '활활 불타는 거대한 우차 바퀴 한가운데에 험상궂은 대머리 승려의 얼굴이 통째로 박혀 있는 기괴한 모습으로 묘사되며, 대문에 부적 글귀를 붙여 막는다는 풍습이 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "와뉴도(輪入道)는 밤마다 거리를 굴러다니며 자신을 바라본 사람의 영혼을 뽑아 가는 일본의 요괴다.",
+            "활활 불타는 거대한 우차 바퀴 한가운데에 험상궂은 대머리 승려의 얼굴이 통째로 박혀 있는 기괴한 모습으로 묘사되며, 대문에 부적 글귀를 붙여 막는다는 풍습이 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '1677년 괴담집 《쇼코쿠 햐쿠모노가타리》에 교토 히가시노토인 거리에 나타난 괴이로 처음 기록되었고, 1779년 도리야마 세키엔의 《금석화도속백귀》에서 불타는 수레바퀴와 승려 얼굴 도상이 정립되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "1677년 괴담집 《쇼코쿠 햐쿠모노가타리》에 교토 히가시노토인 거리에 나타난 괴이로 처음 기록되었고, 1779년 도리야마 세키엔의 《금석화도속백귀》에서 불타는 수레바퀴와 승려 얼굴 도상이 정립되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '세키엔의 해설에 따르면 “이곳은 승모(勝母)의 마을”이라 적은 종이를 대문에 붙여 두면 접근하지 못한다고 하며, 몰래 훔쳐본 여인에게 “나를 볼 바엔 네 아이를 보라”고 외친 뒤 아이의 다리를 뜯어 갔다는 전승도 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "세키엔의 해설에 따르면 “이곳은 승모(勝母)의 마을”이라 적은 종이를 대문에 붙여 두면 접근하지 못한다고 하며, 몰래 훔쳐본 여인에게 “나를 볼 바엔 네 아이를 보라”고 외친 뒤 아이의 다리를 뜯어 갔다는 전승도 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '애니메이션 《지옥소녀》와 게임 《인왕》·《요괴워치》 등에서 불타는 바퀴 요괴로 자주 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "애니메이션 《지옥소녀》와 게임 《인왕》·《요괴워치》 등에서 불타는 바퀴 요괴로 자주 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Wanyūdō', url: 'https://en.wikipedia.org/wiki/Wany%C5%ABd%C5%8D' },
-        { label: 'Wikimedia Commons — SekienWanyudo.jpg', url: 'https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Wanyūdō",
+          "url": "https://en.wikipedia.org/wiki/Wany%C5%ABd%C5%8D"
+        },
+        {
+          "label": "Wikimedia Commons — SekienWanyudo.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:SekienWanyudo.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'amabie',
@@ -17044,71 +18077,92 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'futakuchi-onna',
-    no: 251,
-    nameKo: '후타쿠치온나',
-    nameEn: 'FUTAKUCHI-ONNA',
-    nameOrig: '二口女 / Futakuchi-onna',
-    aliases: ['두입녀', '이구녀'],
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '괴수', '괴담'],
-    summary: '평소에는 음식을 거의 먹지 않으나 뒤통수 머리카락 속에 숨겨진 두 번째 입으로 머리카락을 촉수처럼 뻗어 음식을 삼키는 일본 요괴.',
-    culture: ['일본 민속'],
-    origin: {
-      firstRecorded: '다케하라 슌센 《에혼 햐쿠모노가타리(絵本百物語)》(1841)',
-      culture: '일본 에도 시대 괴담·인과응보 요괴 문헌',
-      spread: '일본 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'ohaguro-bettari', type: 'influenced_by', confidence: 'probable', note: '비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴' }
+    "id": "futakuchi-onna",
+    "no": 251,
+    "nameKo": "후타쿠치온나",
+    "nameEn": "FUTAKUCHI-ONNA",
+    "nameOrig": "二口女 / Futakuchi-onna",
+    "aliases": [
+      "두입녀",
+      "이구녀"
     ],
-    relatedIds: ['ohaguro-bettari'],
-    ready: true,
-    red: {
-      image: 'media/red/futakuchi-onna.webp',
-      epigraph: '아내가 굶는데도 쌀독은 하룻밤에 바닥을 드러냈다.',
-      paragraphs: [
-        '식탁 앞에 등을 돌리고 앉은 여인이 밥 한 숟갈을 뜨는 동안, 뒤통수 쪽 머리카락이 뱀처럼 여러 가닥으로 갈라져 찬장 위 주먹밥을 하나씩 집어 뒷머리로 밀어 넣었다.',
-        '주방 천장 홈캠을 돌려 본 남편은 머리카락 사이 두개골 뒤편에서 고개가 천장 홈캠 쪽으로 비스듬히 젖혀지며 치열을 드러낸 두 번째 입이 쩍 벌어지는 찰나 재생을 멈췄다.'
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "괴수",
+      "괴담"
+    ],
+    "summary": "평소에는 음식을 거의 먹지 않으나 뒤통수 머리카락 속에 숨겨진 두 번째 입으로 머리카락을 촉수처럼 뻗어 음식을 삼키는 일본 요괴.",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "다케하라 슌센 《에혼 햐쿠모노가타리(絵本百物語)》(1841)",
+      "culture": "일본 에도 시대 괴담·인과응보 요괴 문헌",
+      "spread": "일본 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "ohaguro-bettari",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴"
+      }
+    ],
+    "relatedIds": [
+      "ohaguro-bettari"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/futakuchi-onna.webp",
+      "epigraph": "아내가 굶는데도 쌀독은 하룻밤에 바닥을 드러냈다.",
+      "paragraphs": [
+        "식탁 앞에 등을 돌리고 앉은 여인이 밥 한 숟갈을 뜨는 동안, 뒤통수 쪽 머리카락이 뱀처럼 여러 가닥으로 갈라져 찬장 위 주먹밥을 하나씩 집어 뒷머리로 밀어 넣었다.",
+        "주방 천장 홈캠을 돌려 본 남편은 머리카락 사이 두개골 뒤편에서 고개가 천장 홈캠 쪽으로 비스듬히 젖혀지며 치열을 드러낸 두 번째 입이 쩍 벌어지는 찰나 재생을 멈췄다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg (Public domain)
-      image: 'media/blue/futakuchi-onna.webp',
-      caption: '다케하라 슌센 《에혼 햐쿠모노가타리》(1841)에 수록된 후타쿠치온나(二口女) 목판화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/futakuchi-onna.webp",
+      "caption": "다케하라 슌센 《에혼 햐쿠모노가타리》(1841)에 수록된 후타쿠치온나(二口女) 목판화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '후타쿠치온나(二口女)는 겉보기에는 평범한 여인이지만 뒤통수 머리카락 속에 두 번째 입을 숨긴 일본의 요괴다.',
-            '사람 앞에서는 음식을 거의 먹지 않다가 혼자 있을 때 뒤통수 아래에 숨겨진 거대한 입이 비명을 지르면, 긴 머리카락을 촉수처럼 움직여 음식을 집어 삼킨다고 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "후타쿠치온나(二口女)는 겉보기에는 평범한 여인이지만 뒤통수 머리카락 속에 두 번째 입을 숨긴 일본의 요괴다.",
+            "사람 앞에서는 음식을 거의 먹지 않다가 혼자 있을 때 뒤통수 아래에 숨겨진 거대한 입이 비명을 지르면, 긴 머리카락을 촉수처럼 움직여 음식을 집어 삼킨다고 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '1841년 간행된 《에혼 햐쿠모노가타리》에 처음 도상과 함께 수록되었다. 의붓딸을 굶겨 죽인 계모가 그 업보로 뒤통수에 입이 돋아났다는 인과응보담, 또는 밥을 안 먹는 아내만 찾던 구두쇠 남자의 민담(‘밥 안 먹는 아내’)과 결합해 널리 알려졌다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "1841년 간행된 《에혼 햐쿠모노가타리》에 처음 도상과 함께 수록되었다. 의붓딸을 굶겨 죽인 계모가 그 업보로 뒤통수에 입이 돋아났다는 인과응보담, 또는 밥을 안 먹는 아내만 찾던 구두쇠 남자의 민담(‘밥 안 먹는 아내’)과 결합해 널리 알려졌다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '뒤통수의 입은 음식을 주지 않으면 끔찍한 비명을 지르거나 여인을 괴롭히며, 남들 앞에서는 얌전하다가 혼자 있을 때 머리카락을 뻗어 엄청난 양의 음식을 먹어 치운다고 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "뒤통수의 입은 음식을 주지 않으면 끔찍한 비명을 지르거나 여인을 괴롭히며, 남들 앞에서는 얌전하다가 혼자 있을 때 머리카락을 뻗어 엄청난 양의 음식을 먹어 치운다고 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '《포켓몬스터》의 입치트와 공포 만화·게임에서 뒤통수의 입과 살아 움직이는 머리카락 모티프로 널리 차용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "《포켓몬스터》의 입치트와 공포 만화·게임에서 뒤통수의 입과 살아 움직이는 머리카락 모티프로 널리 차용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Futakuchi-onna', url: 'https://en.wikipedia.org/wiki/Futakuchi-onna' },
-        { label: 'Wikimedia Commons — Futakuchi-onna.jpg', url: 'https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Futakuchi-onna",
+          "url": "https://en.wikipedia.org/wiki/Futakuchi-onna"
+        },
+        {
+          "label": "Wikimedia Commons — Futakuchi-onna.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg"
+        }
       ]
     }
   },
@@ -19190,71 +20244,92 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'echidna',
-    no: 283,
-    nameKo: '에키드나',
-    nameEn: 'ECHIDNA',
-    nameOrig: 'Ἔχιδνα / Ékhidna',
-    aliases: ['괴물들의 어머니', '반인반사 괴수'],
-    region: 'greco-roman',
-    regionLabel: 'GREECE',
-    caseType: 'entity',
-    tags: ['그리스', '괴수', '키메라'],
-    summary: '아름다운 여인의 상반신과 거대한 얼룩 뱀의 하반신을 지니고 티폰과의 사이에서 케르베로스·히드라·키메라를 낳은 그리스 신화의 ‘괴물들의 어머니’.',
-    culture: ['그리스 신화'],
-    origin: {
-      firstRecorded: '헤시오도스 《신통기》(기원전 8세기) 및 이탈리아 보마르초 정원 석조상(16세기)',
-      culture: '고대 그리스 지하 동굴 괴수 계보 신화',
-      spread: '고대 그리스·지중해 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'graeae', type: 'influenced_by', confidence: 'probable', note: '헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통' }
+    "id": "echidna",
+    "no": 283,
+    "nameKo": "에키드나",
+    "nameEn": "ECHIDNA",
+    "nameOrig": "Ἔχιδνα / Ékhidna",
+    "aliases": [
+      "괴물들의 어머니",
+      "반인반사 괴수"
     ],
-    relatedIds: ['graeae'],
-    ready: true,
-    red: {
-      image: 'media/red/echidna.webp',
-      epigraph: '고운 노랫소리 아래 바닥을 훑는 건 뱀의 두 꼬리였다.',
-      paragraphs: [
-        '수직 갱도 아래로 내려보낸 로프 카메라 케이블을 조사팀이 그 자리에서 끊어 버리고 입구를 영구 폐쇄한 건 화면 때문이 아니라 어둠 속 소리 때문이었다.',
-        '조명이 닿은 암반 선반 위에선 늙지 않은 여인의 상반신이 굵은 비늘 꼬리 두 갈래를 바위 틈에 휘감고 돌아섰으나, 그 등 뒤 칠흑 속에서는 서로 다른 짐승 수십 마리의 낮은 으르렁거림이 한꺼번에 밀려 나오고 있었다.'
+    "region": "greco-roman",
+    "regionLabel": "GREECE",
+    "caseType": "entity",
+    "tags": [
+      "그리스",
+      "괴수",
+      "키메라"
+    ],
+    "summary": "아름다운 여인의 상반신과 거대한 얼룩 뱀의 하반신을 지니고 티폰과의 사이에서 케르베로스·히드라·키메라를 낳은 그리스 신화의 ‘괴물들의 어머니’.",
+    "culture": [
+      "그리스 신화"
+    ],
+    "origin": {
+      "firstRecorded": "헤시오도스 《신통기》(기원전 8세기) 및 이탈리아 보마르초 정원 석조상(16세기)",
+      "culture": "고대 그리스 지하 동굴 괴수 계보 신화",
+      "spread": "고대 그리스·지중해 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "graeae",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통"
+      }
+    ],
+    "relatedIds": [
+      "graeae"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/echidna.webp",
+      "epigraph": "고운 노랫소리 아래 바닥을 훑는 건 뱀의 두 꼬리였다.",
+      "paragraphs": [
+        "수직 갱도 아래로 내려보낸 로프 카메라 케이블을 조사팀이 그 자리에서 끊어 버리고 입구를 영구 폐쇄한 건 화면 때문이 아니라 어둠 속 소리 때문이었다.",
+        "조명이 닿은 암반 선반 위에선 늙지 않은 여인의 상반신이 굵은 비늘 꼬리 두 갈래를 바위 틈에 휘감고 돌아섰으나, 그 등 뒤 칠흑 속에서는 서로 다른 짐승 수십 마리의 낮은 으르렁거림이 한꺼번에 밀려 나오고 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg (Public domain)
-      image: 'media/blue/echidna.webp',
-      caption: '이탈리아 보마르초 괴물의 정원(16세기)에 세워진 에키드나 석조 조각상 — 여인의 상반신과 두 갈래 뱀 꼬리 하반신 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/echidna.webp",
+      "caption": "이탈리아 보마르초 괴물의 정원(16세기)에 세워진 에키드나 석조 조각상 — 여인의 상반신과 두 갈래 뱀 꼬리 하반신 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '에키드나(Echidna, ‘독사’)는 그리스 신화에서 폭풍 거인 티폰과의 사이에서 케르베로스·히드라·키메라 등을 낳은 ‘괴물들의 어머니’다.',
-            '허리 위는 매혹적인 여인, 허리 아래는 거대한 얼룩 독사의 몸통을 지닌 불멸의 반인반사 괴수로, 어두운 지하 동굴에 깃들어 날고기를 먹는다고 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "에키드나(Echidna, ‘독사’)는 그리스 신화에서 폭풍 거인 티폰과의 사이에서 케르베로스·히드라·키메라 등을 낳은 ‘괴물들의 어머니’다.",
+            "허리 위는 매혹적인 여인, 허리 아래는 거대한 얼룩 독사의 몸통을 지닌 불멸의 반인반사 괴수로, 어두운 지하 동굴에 깃들어 날고기를 먹는다고 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '헤시오도스의 《신통기》에서 킬리키아의 아리마 지하 동굴에 살며 날고기를 먹는 존재로 묘사되었다. 폭풍 괴수 티폰(Typhon)의 배우자이다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "헤시오도스의 《신통기》에서 킬리키아의 아리마 지하 동굴에 살며 날고기를 먹는 존재로 묘사되었다. 폭풍 괴수 티폰(Typhon)의 배우자이다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '티폰과의 사이에서 케르베로스, 오르트로스, 레르나의 히드라, 키메라, 스핑크스, 네메아의 사자 등 그리스 신화 대표 괴수들을 낳았다. 아폴로도로스의 《비블리오테케》에 따르면 잠든 사이 백 눈의 거인 아르고스 파놉테스에게 죽음을 맞았다.'
+          "title": "전승",
+          "paragraphs": [
+            "티폰과의 사이에서 케르베로스, 오르트로스, 레르나의 히드라, 키메라, 스핑크스, 네메아의 사자 등 그리스 신화 대표 괴수들을 낳았다. 아폴로도로스의 《비블리오테케》에 따르면 잠든 사이 백 눈의 거인 아르고스 파놉테스에게 죽음을 맞았다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '고대 그리스 괴수 계보의 핵심 원형으로 판타지 게임·소설에서 반인반사 여왕이나 괴수들의 모신으로 자주 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "고대 그리스 괴수 계보의 핵심 원형으로 판타지 게임·소설에서 반인반사 여왕이나 괴수들의 모신으로 자주 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Echidna (mythology)', url: 'https://en.wikipedia.org/wiki/Echidna_(mythology)' },
-        { label: 'Wikimedia Commons — Echidna at Parco dei Mostri', url: 'https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Echidna (mythology)",
+          "url": "https://en.wikipedia.org/wiki/Echidna_(mythology)"
+        },
+        {
+          "label": "Wikimedia Commons — Echidna at Parco dei Mostri",
+          "url": "https://commons.wikimedia.org/wiki/File:Echidna_-_Parco_dei_Mostri_-_Bomarzo,_Italy_-_DSC02642.jpg"
+        }
       ]
     }
   },
@@ -20805,71 +21880,86 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'black-shuck',
-    no: 307,
-    nameKo: '블랙 셔크',
-    nameEn: 'BLACK SHUCK',
-    nameOrig: 'Black Shuck',
-    aliases: ['검은 개 유령', '벙게이 흑견'],
-    region: 'europe',
-    regionLabel: 'EUROPE',
-    caseType: 'entity',
-    tags: ['유럽', '유령', '괴담'],
-    summary: '송아지만 한 칠흑 같은 몸집에 불타는 붉은 눈을 번뜩이며 폭풍우 치는 밤 영국 동부 해안과 교회에 나타나 죽음을 예고하는 유령 흑견.',
-    culture: ['영국 민속'],
-    origin: {
-      firstRecorded: '에이브러햄 플레밍 1577년 팸플릿 《A Straunge and Terrible Wunder》(서퍽 벙게이 교회 사건)',
-      culture: '영국 이스트앵글리아(노퍽·서퍽·에식스) 유령 흑견 민속',
-      spread: '영국 동부 해안 및 잉글랜드 전역',
-      certainty: 'confirmed'
+    "id": "black-shuck",
+    "no": 307,
+    "nameKo": "블랙 셔크",
+    "nameEn": "BLACK SHUCK",
+    "nameOrig": "Black Shuck",
+    "aliases": [
+      "검은 개 유령",
+      "벙게이 흑견"
+    ],
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "유령",
+      "괴담"
+    ],
+    "summary": "송아지만 한 칠흑 같은 몸집에 불타는 붉은 눈을 번뜩이며 폭풍우 치는 밤 영국 동부 해안과 교회에 나타나 죽음을 예고하는 유령 흑견.",
+    "culture": [
+      "영국 민속"
+    ],
+    "origin": {
+      "firstRecorded": "에이브러햄 플레밍 1577년 팸플릿 《A Straunge and Terrible Wunder》(서퍽 벙게이 교회 사건)",
+      "culture": "영국 이스트앵글리아(노퍽·서퍽·에식스) 유령 흑견 민속",
+      "spread": "영국 동부 해안 및 잉글랜드 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/black-shuck.webp',
-      epigraph: '폭풍우 치는 밤길에 붉은 두 눈을 마주치면 해를 못 넘긴다.',
-      paragraphs: [
-        '해안 석조 교구 교회에서 폭풍우 직후 작성된 피해 조사서다. 자정 무렵 벼락과 함께 잠긴 참나무 정문이 폭발하듯 열렸고, 젖은 석조 바닥 위로 번개 섬광이 스친 예배당 안쪽 통로로, 빗물에 젖어 윤곽이 번들거리는 송아지 크기의 검은 개가 접시만 한 붉은 두 눈을 번뜩이며 비스듬히 질주해 들어왔다.',
-        '그 짐승과 눈이 마주친 종지기 한 명은 이듬해 같은 날 평소 지병 없이 급성 심정지로 숨졌고, 교회 문짝에는 불에 그을린 거대한 네 발톱 자국이 아직도 지워지지 않고 남아 있다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/black-shuck.webp",
+      "epigraph": "비바람 치는 밤길에 붉은 눈빛을 마주치지 마라.",
+      "paragraphs": [
+        "폭풍우 직후 해안 석조 교회에서 작성된 시설 피해 보고서다. 자정 무렵 잠긴 참나무 문이 거세게 열렸고, 번개 빛이 스친 통로 안으로 송아지 크기의 검은 개가 붉은 두 눈을 드러내며 달려 지나갔다.",
+        "기록상 침입 흔적이나 도난품은 없었으나, 참나무 문짝에 깊게 그을린 네 발톱 자국은 보수 뒤에도 지워지지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg (Public domain)
-      image: 'media/blue/black-shuck.webp',
-      caption: '1577년 에이브러햄 플레밍의 팸플릿 《A Straunge and Terrible Wunder》 목판화 — 1577년 8월 4일 벙게이 교회에 출현한 블랙 셔크 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/black-shuck.webp",
+      "caption": "1577년 에이브러햄 플레밍의 팸플릿 《A Straunge and Terrible Wunder》 목판화 — 1577년 8월 4일 벙게이 교회에 출현한 블랙 셔크 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '블랙 셔크(Black Shuck)는 잉글랜드 동부 이스트앵글리아 해안과 습지, 교회 묘지에 출몰한다고 전해지는 거대한 유령 검은 개이다.',
-            '송아지나 말만큼 거대한 칠흑 같은 몸집에 접시처럼 붉거나 초록빛으로 불타는 눈을 번뜩이며 폭풍우 치는 밤 발소리 없이 달려, 목격한 자에게 1년 내 죽음을 예고한다고 전해진다.'
+          "title": "개요",
+          "paragraphs": [
+            "블랙 셔크(Black Shuck)는 잉글랜드 동부 이스트앵글리아 해안과 습지, 교회 묘지에 출몰한다고 전해지는 거대한 유령 검은 개이다.",
+            "송아지나 말만큼 거대한 칠흑 같은 몸집에 접시처럼 붉거나 초록빛으로 불타는 눈을 번뜩이며 폭풍우 치는 밤 발소리 없이 달려, 목격한 자에게 1년 내 죽음을 예고한다고 전해진다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '이름 ‘셔크(Shuck)’는 고대 영어 ‘scucca(악령)’ 또는 지역 방언 ‘털이 덥수룩한(shucky)’에서 유래했다. 1577년 8월 4일 서퍽 벙게이(Bungay)와 블리스버그 교회에 폭풍우 속 검은 개가 난입해 신도들을 죽이고 문에 불탄 발톱 자국을 남겼다는 에이브러햄 플레밍의 당대 팸플릿 기록이 가장 유명하다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름 ‘셔크(Shuck)’는 고대 영어 ‘scucca(악령)’ 또는 지역 방언 ‘털이 덥수룩한(shucky)’에서 유래했다. 1577년 8월 4일 서퍽 벙게이(Bungay)와 블리스버그 교회에 폭풍우 속 검은 개가 난입해 신도들을 죽이고 문에 불탄 발톱 자국을 남겼다는 에이브러햄 플레밍의 당대 팸플릿 기록이 가장 유명하다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '송아지나 말만큼 거대한 덩치에 접시처럼 크고 붉거나 초록빛으로 불타는 눈을 지녔으며, 발소리 없이 안개 속을 달린다. 이를 목격한 사람은 1년 안에 죽음을 맞는다는 불길한 전조로 여겨진다.'
+          "title": "전승",
+          "paragraphs": [
+            "송아지나 말만큼 거대한 덩치에 접시처럼 크고 붉거나 초록빛으로 불타는 눈을 지녔으며, 발소리 없이 안개 속을 달린다. 이를 목격한 사람은 1년 안에 죽음을 맞는다는 불길한 전조로 여겨진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '아서 코난 도일의 소설 《바스커빌 가문의 개》와 현대 영국 고딕 호러, 게임의 헬하운드·유령 흑견 원형에 직접적인 영감을 주었다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "아서 코난 도일의 소설 《바스커빌 가문의 개》와 현대 영국 고딕 호러, 게임의 헬하운드·유령 흑견 원형에 직접적인 영감을 주었다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Black Shuck', url: 'https://en.wikipedia.org/wiki/Black_Shuck' },
-        { label: 'Wikimedia Commons — A Straunge and Terrible Wunder (1577)', url: 'https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Black Shuck",
+          "url": "https://en.wikipedia.org/wiki/Black_Shuck"
+        },
+        {
+          "label": "Wikimedia Commons — A Straunge and Terrible Wunder (1577)",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Staunge_and_terrible_Wunder.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'koschei',
@@ -21073,140 +22163,178 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'yale',
-    no: 311,
-    nameKo: '예일',
-    nameEn: 'YALE',
-    nameOrig: 'Eale / Centicore / Yale',
-    aliases: ['에알레', '회전뿔 환수'],
-    region: 'europe',
-    regionLabel: 'EUROPE',
-    caseType: 'entity',
-    tags: ['유럽', '괴수', '키메라'],
-    summary: '영양이나 염소의 몸에 멧돼지 엄니를 지니고, 머리에 달린 긴 두 뿔을 싸울 때 자유자재로 앞뒤로 회전시켜 공격과 방어에 쓰는 중세 문장학의 환수.',
-    culture: ['고대 로마 박물지', '영국 중세 문장학'],
-    origin: {
-      firstRecorded: '플리니우스 《박물지》 8권(1세기, Eale) 및 케임브리지 세인트존스 칼리지 정문 튜더 문장 조각(1511)',
-      culture: '고대 로마 박물학·중세 동물지·영국 튜더 왕실 문장학',
-      spread: '영국·유럽 전역',
-      certainty: 'confirmed'
+    "id": "yale",
+    "no": 311,
+    "nameKo": "예일",
+    "nameEn": "YALE",
+    "nameOrig": "Eale / Centicore / Yale",
+    "aliases": [
+      "에알레",
+      "회전뿔 환수"
+    ],
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "괴수",
+      "키메라"
+    ],
+    "summary": "영양이나 염소의 몸에 멧돼지 엄니를 지니고, 머리에 달린 긴 두 뿔을 싸울 때 자유자재로 앞뒤로 회전시켜 공격과 방어에 쓰는 중세 문장학의 환수.",
+    "culture": [
+      "고대 로마 박물지",
+      "영국 중세 문장학"
+    ],
+    "origin": {
+      "firstRecorded": "플리니우스 《박물지》 8권(1세기, Eale) 및 케임브리지 세인트존스 칼리지 정문 튜더 문장 조각(1511)",
+      "culture": "고대 로마 박물학·중세 동물지·영국 튜더 왕실 문장학",
+      "spread": "영국·유럽 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/yale.webp',
-      epigraph: '한쪽 뿔이 꺾이자 뒤에 있던 뿔이 앞으로 돌아와 겨누었다.',
-      paragraphs: [
-        '고대 석조 성문 복원 공사장 외곽의 야간 보안 카메라에 경비견 두 마리가 철제 펜스 쪽으로 뒷걸음질 치는 장면이 잡혔다.',
-        '담장을 넘어 들어온 말 크기의 황금 점박이 영양형 짐승이 돌벽을 들이받아 오른쪽 긴 뿔이 반쯤 꺾이자, 곧바로 등 뒤로 눕혀 두었던 왼쪽 뿔을 창처럼 정면으로 돌려 세워 겨누었다. 경비견들이 짖는 소리를 멈추고 엎드린 사이 짐승은 반쯤 꺾인 오른쪽 뿔과 왼쪽 뿔을 동시에 뒤로 젖힌 채 성벽 그림자 너머로 도약했고, 깨진 벽돌 턱에는 부러진 뿔 조각 없이 철제 쟁기로 판 듯한 깊은 홈만 남았다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/yale.webp",
+      "epigraph": "앞쪽 뿔이 꺾인다고 싸움이 끝나는 건 아니다.",
+      "paragraphs": [
+        "석조 성문 보수장 보안 영상에 말 크기의 점박이 짐승이 포착됐다. 담을 넘어온 개체가 돌벽을 들이받아 오른쪽 긴 뿔이 꺾이자, 등 뒤로 눕혀 두었던 왼쪽 뿔을 즉시 앞으로 돌려 세웠다.",
+        "경비견들이 짖기를 멈추고 물러선 사이 짐승은 어둠 속으로 사라졌고, 벽돌 턱엔 파편 없이 깊은 홈만 남았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg (Public domain)
-      image: 'media/blue/yale.webp',
-      caption: '1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/yale.webp",
+      "caption": "1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '예일(Yale, 라틴어 에알레·Eale, 센티코어·Centicore)은 고대 로마 박물지에서 출발해 유럽 문장학에 정착한 전설 짐승이다.',
-            '영양이나 염소의 몸에 멧돼지의 엄니와 코끼리 꼬리를 지니고, 머리에 달린 길고 유연한 두 뿔을 싸울 때 앞뒤로 자유자재로 회전시켜 공격과 방어에 번갈아 쓰는 독특한 특징을 지녔다.'
+          "title": "개요",
+          "paragraphs": [
+            "예일(Yale, 라틴어 에알레·Eale, 센티코어·Centicore)은 고대 로마 박물지에서 출발해 유럽 문장학에 정착한 전설 짐승이다.",
+            "영양이나 염소의 몸에 멧돼지의 엄니와 코끼리 꼬리를 지니고, 머리에 달린 길고 유연한 두 뿔을 싸울 때 앞뒤로 자유자재로 회전시켜 공격과 방어에 번갈아 쓰는 독특한 특징을 지녔다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '1세기 로마 박물학자 플리니우스의 《박물지》에 아프리카 에티오피아의 말 크기 짐승 ‘에알레’로 처음 기록되었으며, 중세 영국 동물지를 거치며 황금 점박이 털의 문장학 환수로 정착했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "1세기 로마 박물학자 플리니우스의 《박물지》에 아프리카 에티오피아의 말 크기 짐승 ‘에알레’로 처음 기록되었으며, 중세 영국 동물지를 거치며 황금 점박이 털의 문장학 환수로 정착했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '전투할 때 한쪽 뿔을 앞으로 내밀어 싸우고 다른 쪽 뿔은 등 뒤로 젖혀 보호했다가, 앞쪽 뿔이 부러지거나 닳으면 뒤쪽 뿔을 앞으로 돌려 교체해 싸운다고 전해진다. 영국 튜더 왕조(레이디 마거릿 보퍼트)의 상징 지지수로 널리 쓰였다.'
+          "title": "전승",
+          "paragraphs": [
+            "전투할 때 한쪽 뿔을 앞으로 내밀어 싸우고 다른 쪽 뿔은 등 뒤로 젖혀 보호했다가, 앞쪽 뿔이 부러지거나 닳으면 뒤쪽 뿔을 앞으로 돌려 교체해 싸운다고 전해진다. 영국 튜더 왕조(레이디 마거릿 보퍼트)의 상징 지지수로 널리 쓰였다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '영국 왕실의 ‘여왕의 열 짐승(Queen’s Beasts)’ 중 하나로 런던 큐 가든 등에 조각되어 있으며, 문장학·판타지 백과에서 독특한 기믹의 고전 환수로 소개된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "영국 왕실의 ‘여왕의 열 짐승(Queen’s Beasts)’ 중 하나로 런던 큐 가든 등에 조각되어 있으며, 문장학·판타지 백과에서 독특한 기믹의 고전 환수로 소개된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Yale (mythical creature)', url: 'https://en.wikipedia.org/wiki/Yale_(mythical_creature)' },
-        { label: 'Wikimedia Commons — St John\'s College Gate Yales (1511)', url: 'https://commons.wikimedia.org/wiki/File:Cambridge_St_John\'s_College_Main_Gate_02.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Yale (mythical creature)",
+          "url": "https://en.wikipedia.org/wiki/Yale_(mythical_creature)"
+        },
+        {
+          "label": "Wikimedia Commons — St John's College Gate Yales (1511)",
+          "url": "https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'coatlicue',
-    no: 312,
-    nameKo: '코아틀리쿠에',
-    nameEn: 'COATLICUE',
-    nameOrig: 'Cōātlīcue',
-    aliases: ['뱀 치마 여신', '아즈텍 대지모신'],
-    region: 'americas',
-    regionLabel: 'AMERICAS',
-    caseType: 'entity',
-    tags: ['아메리카', '신격', '괴수'],
-    summary: '잘린 목에서 솟구친 두 마리 방울뱀 머리가 마주 보고 뱀으로 짠 치마와 해골 목걸이를 두른 아즈텍 신화의 대지와 생사의 여신.',
-    culture: ['아즈텍 신화'],
-    origin: {
-      firstRecorded: '테노치티틀란 대석조 여신상(15세기 말, 멕시코 국립인류학박물관) 및 《피렌체 코덱스》',
-      culture: '메소아메리카 아즈텍(메시카) 대지·탄생·희생 신앙',
-      spread: '중앙 멕시코(테노치티틀란)',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'cihuateteo', type: 'influenced_by', confidence: 'confirmed', note: '아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함' }
+    "id": "coatlicue",
+    "no": 312,
+    "nameKo": "코아틀리쿠에",
+    "nameEn": "COATLICUE",
+    "nameOrig": "Cōātlīcue",
+    "aliases": [
+      "뱀 치마 여신",
+      "아즈텍 대지모신"
     ],
-    relatedIds: ['cihuateteo'],
-    ready: true,
-    red: {
-      image: 'media/red/coatlicue.webp',
-      epigraph: '생명을 낳는 어미는 심장과 손을 목에 건다.',
-      paragraphs: [
-        '비가 그친 밤, 고산의 무너진 돌계단에서 철수하던 조사원이 바닥에 놓인 흰 깃털 뭉치를 밟지 않으려 멈춰 섰다. 바로 그때 앞쪽 안개 속에서 낮고 건조한 마찰음이 연달아 울렸다.',
-        '어둠 속으로 터뜨린 플래시 사진에는 계단 위를 가로막고 선 2미터 넘는 거구의 여인이 찍혀 있었다. 얼굴이 있어야 할 잘린 목에서 핏기에 젖은 두 마리 방울뱀이 솟아올라 서로 마주 보고 있었고, 허리 아래는 살아 있는 뱀들이 치마처럼 촘촘히 얽힌 채 젖은 돌계단 위까지 늘어져 있었다. 놀라 뒷걸음질 친 조사원이 다시 불을 비췄을 때는, 텅 빈 계단에 짙은 흙비린내와 빗물에 번진 검붉은 핏자국만 남아 있었다.'
+    "region": "americas",
+    "regionLabel": "AMERICAS",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "신격",
+      "괴수"
+    ],
+    "summary": "잘린 목에서 솟구친 두 마리 방울뱀 머리가 마주 보고 뱀으로 짠 치마와 해골 목걸이를 두른 아즈텍 신화의 대지와 생사의 여신.",
+    "culture": [
+      "아즈텍 신화"
+    ],
+    "origin": {
+      "firstRecorded": "테노치티틀란 대석조 여신상(15세기 말, 멕시코 국립인류학박물관) 및 《피렌체 코덱스》",
+      "culture": "메소아메리카 아즈텍(메시카) 대지·탄생·희생 신앙",
+      "spread": "중앙 멕시코(테노치티틀란)",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "cihuateteo",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함"
+      }
+    ],
+    "relatedIds": [
+      "cihuateteo"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/coatlicue.webp",
+      "epigraph": "사당 계단 아래선 떨어진 깃털을 밟지 않는 법이다.",
+      "paragraphs": [
+        "안개 낀 고산 석계단을 내려오던 조사원이 흰 깃털 뭉치를 피해 발을 멈췄다.",
+        "앞쪽에서 건조한 비늘 마찰음이 울리자 터뜨린 플래시 한 장엔 목 위로 두 마리 뱀이 마주 솟고, 허리 아래를 얽힌 뱀으로 감싼 거구가 서 있었다. 손전등을 다시 비췄을 때 계단은 비어 있었고 짙은 흙비린내만 가시지 않았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Coatlicue.png (CC BY-SA 4.0)
-      image: 'media/blue/coatlicue.webp',
-      caption: '멕시코 국립인류학박물관 소장 아즈텍 코아틀리쿠에 거대 석조상 — 두 방울뱀 머리, 해골 허리띠, 뱀 치마 도상 (CC BY-SA 4.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/coatlicue.webp",
+      "caption": "멕시코 국립인류학박물관 소장 아즈텍 코아틀리쿠에 거대 석조상 — 두 방울뱀 머리, 해골 허리띠, 뱀 치마 도상 (CC BY-SA 4.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '코아틀리쿠에(Cōātlīcue, ‘뱀 치마를 입은 여인’)는 아즈텍 신화에서 삶과 죽음, 풍요와 파괴의 순환을 동시에 관장하는 대지모신이다.',
-            '거대 석조상에서는 잘린 목에서 피가 분출해 두 마리 방울뱀 머리가 마주 보며 얼굴을 이루고, 잘린 손과 심장으로 엮은 목걸이와 뱀 치마, 독수리·재규어 발톱을 지닌 장엄하고 두려운 형상으로 조각됐다.'
+          "title": "개요",
+          "paragraphs": [
+            "코아틀리쿠에(Cōātlīcue, ‘뱀 치마를 입은 여인’)는 아즈텍 신화에서 삶과 죽음, 풍요와 파괴의 순환을 동시에 관장하는 대지모신이다.",
+            "거대 석조상에서는 잘린 목에서 피가 분출해 두 마리 방울뱀 머리가 마주 보며 얼굴을 이루고, 잘린 손과 심장으로 엮은 목걸이와 뱀 치마, 독수리·재규어 발톱을 지닌 장엄하고 두려운 형상으로 조각됐다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '1790년 멕시코시티 소칼로 광장 지하에서 발굴된 높이 2.5미터의 거대 안산암 석조상이 가장 유명하다. 잘린 목에서 피가 분출해 두 마리 방울뱀 머리가 마주 보며 얼굴을 이루고, 잘린 손과 심장 목걸이, 뱀 치마, 재규어 발톱을 지녔다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "1790년 멕시코시티 소칼로 광장 지하에서 발굴된 높이 2.5미터의 거대 안산암 석조상이 가장 유명하다. 잘린 목에서 피가 분출해 두 마리 방울뱀 머리가 마주 보며 얼굴을 이루고, 잘린 손과 심장 목걸이, 뱀 치마, 재규어 발톱을 지녔다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '코아테펙 산에서 신전을 쓸다가 하늘에서 떨어진 깃털 뭉치를 품에 넣은 뒤 전쟁과 태양의 신 우이칠로포치틀리를 잉태했다. 이를 불명예로 여긴 딸 코욜샤우키와 400명의 아들이 어머니를 공격했으나, 완전 무장한 채 태어난 우이칠로포치틀리가 이들을 물리쳤다.'
+          "title": "전승",
+          "paragraphs": [
+            "코아테펙 산에서 신전을 쓸다가 하늘에서 떨어진 깃털 뭉치를 품에 넣은 뒤 전쟁과 태양의 신 우이칠로포치틀리를 잉태했다. 이를 불명예로 여긴 딸 코욜샤우키와 400명의 아들이 어머니를 공격했으나, 완전 무장한 채 태어난 우이칠로포치틀리가 이들을 물리쳤다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '메소아메리카 조각 예술의 최고 걸작으로 꼽히며, 라틴아메리카 문학과 현대 신화 창작물에서 태초 대지모신의 상징으로 인용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "메소아메리카 조각 예술의 최고 걸작으로 꼽히며, 라틴아메리카 문학과 현대 신화 창작물에서 태초 대지모신의 상징으로 인용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Cōātlīcue', url: 'https://en.wikipedia.org/wiki/C%C5%8D%C4%81tl%C4%ABcue' },
-        { label: 'Wikimedia Commons — Coatlicue statue (MNA Mexico)', url: 'https://commons.wikimedia.org/wiki/File:Coatlicue.png' }
+      "refs": [
+        {
+          "label": "Wikipedia — Cōātlīcue",
+          "url": "https://en.wikipedia.org/wiki/C%C5%8D%C4%81tl%C4%ABcue"
+        },
+        {
+          "label": "Wikimedia Commons — Coatlicue statue (MNA Mexico)",
+          "url": "https://commons.wikimedia.org/wiki/File:Coatlicue.png"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
     id: 'tlaltecuhtli',
@@ -21410,71 +22538,92 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'mictlantecuhtli',
-    no: 316,
-    nameKo: '믹틀란테쿠틀리',
-    nameEn: 'MICTLANTECUHTLI',
-    nameOrig: 'Mictlāntēcutli',
-    aliases: ['믹틀란의 주인', '아즈텍 해골신'],
-    region: 'americas',
-    regionLabel: 'AMERICAS',
-    caseType: 'entity',
-    tags: ['아메리카', '신격', '언데드'],
-    summary: '피 묻은 해골과 튀어나온 눈알, 뼈 장식을 두르고 지하 세계 최하층 믹틀란을 다스리며 올빼미·박쥐·거미를 거느리는 아즈텍 죽음의 왕.',
-    culture: ['아즈텍 신화'],
-    origin: {
-      firstRecorded: '15세기 《코덱스 보르기아》(56쪽) 및 템플로 마요르 독수리 전사의 집 대형 토우 조각',
-      culture: '메소아메리카 아즈텍 저승(믹틀란) 및 조상 제의 신앙',
-      spread: '중앙 멕시코 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'cihuateteo', type: 'influenced_by', confidence: 'probable', note: '해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재' }
+    "id": "mictlantecuhtli",
+    "no": 316,
+    "nameKo": "믹틀란테쿠틀리",
+    "nameEn": "MICTLANTECUHTLI",
+    "nameOrig": "Mictlāntēcutli",
+    "aliases": [
+      "믹틀란의 주인",
+      "아즈텍 해골신"
     ],
-    relatedIds: ['cihuateteo'],
-    ready: true,
-    red: {
-      image: 'media/red/mictlantecuhtli.webp',
-      epigraph: '아홉 겹 지하의 왕좌엔 눈알을 목에 건 해골이 앉아 있다.',
-      paragraphs: [
-        '“아홉 번째 수직 굴 바닥에 닿았을 때 헤드랜턴이 꺼졌습니다. 어둠 속에서 뼈 부딪치는 소리가 나기에 불을 켰더니, 살점 없는 갈비뼈 사이로 검은 간을 드러낸 해골 군주가 부엉이 깃털을 두른 채 앉아 있었습니다.”',
-        '구조대가 조난자를 끌어올린 뒤 확인한 심박 기록지에는, 그가 굴 바닥에 머문 4분 동안 맥박이 완전히 멎어 있었다.'
+    "region": "americas",
+    "regionLabel": "AMERICAS",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "신격",
+      "언데드"
+    ],
+    "summary": "피 묻은 해골과 튀어나온 눈알, 뼈 장식을 두르고 지하 세계 최하층 믹틀란을 다스리며 올빼미·박쥐·거미를 거느리는 아즈텍 죽음의 왕.",
+    "culture": [
+      "아즈텍 신화"
+    ],
+    "origin": {
+      "firstRecorded": "15세기 《코덱스 보르기아》(56쪽) 및 템플로 마요르 독수리 전사의 집 대형 토우 조각",
+      "culture": "메소아메리카 아즈텍 저승(믹틀란) 및 조상 제의 신앙",
+      "spread": "중앙 멕시코 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "cihuateteo",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재"
+      }
+    ],
+    "relatedIds": [
+      "cihuateteo"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/mictlantecuhtli.webp",
+      "epigraph": "아홉 겹 지하의 왕좌엔 눈알을 목에 건 해골이 앉아 있다.",
+      "paragraphs": [
+        "“아홉 번째 수직 굴 바닥에 닿았을 때 헤드랜턴이 꺼졌습니다. 어둠 속에서 뼈 부딪치는 소리가 나기에 불을 켰더니, 살점 없는 갈비뼈 사이로 검은 간을 드러낸 해골 군주가 부엉이 깃털을 두른 채 앉아 있었습니다.”",
+        "구조대가 조난자를 끌어올린 뒤 확인한 심박 기록지에는, 그가 굴 바닥에 머문 4분 동안 맥박이 완전히 멎어 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg (Public domain)
-      image: 'media/blue/mictlantecuhtli.webp',
-      caption: '15세기 채색 사본 《코덱스 보르기아》 56쪽 — 삶과 죽음의 순환을 상징하며 케찰코아틀과 등을 맞댄 해골 신 믹틀란테쿠틀리(좌측) (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/mictlantecuhtli.webp",
+      "caption": "15세기 채색 사본 《코덱스 보르기아》 56쪽 — 삶과 죽음의 순환을 상징하며 케찰코아틀과 등을 맞댄 해골 신 믹틀란테쿠틀리(좌측) (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '믹틀란테쿠틀리(Mictlāntēcutli, ‘믹틀란의 주인’)는 아즈텍 신화에서 죽은 자들의 영혼이 머무는 지하 세계 최하층 믹틀란을 다스리는 죽음의 왕이다.',
-            '살점이 벗겨져 피가 묻은 해골과 튀어나온 눈알, 뼈와 종이 깃발 장식을 두른 형상으로 묘사되며, 어둠 속에서 올빼미·박쥐·거미를 거느리는 존재로 그려졌다.'
+          "title": "개요",
+          "paragraphs": [
+            "믹틀란테쿠틀리(Mictlāntēcutli, ‘믹틀란의 주인’)는 아즈텍 신화에서 죽은 자들의 영혼이 머무는 지하 세계 최하층 믹틀란을 다스리는 죽음의 왕이다.",
+            "살점이 벗겨져 피가 묻은 해골과 튀어나온 눈알, 뼈와 종이 깃발 장식을 두른 형상으로 묘사되며, 어둠 속에서 올빼미·박쥐·거미를 거느리는 존재로 그려졌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '《코덱스 보르기아》와 《코덱스 페예르바리-마이어》, 테노치티틀란의 대형 점토 조각상에서 살점이 벗겨진 해골, 피 묻은 뼈, 눈알이 박힌 머리장식과 종이 깃발을 두른 모습으로 묘사된다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "《코덱스 보르기아》와 《코덱스 페예르바리-마이어》, 테노치티틀란의 대형 점토 조각상에서 살점이 벗겨진 해골, 피 묻은 뼈, 눈알이 박힌 머리장식과 종이 깃발을 두른 모습으로 묘사된다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '전사나 출산으로 죽지 않은 평범한 인간들은 사후 4년에 걸쳐 아홉 겹의 험난한 저승을 통과한 뒤 믹틀란테쿠틀리 앞에 이르러 영원한 안식에 들었다. 케찰코아틀이 인류를 다시 창조하기 위해 믹틀란에서 옛 인간의 뼈를 훔쳐 달아난 신화가 유명하다.'
+          "title": "전승",
+          "paragraphs": [
+            "전사나 출산으로 죽지 않은 평범한 인간들은 사후 4년에 걸쳐 아홉 겹의 험난한 저승을 통과한 뒤 믹틀란테쿠틀리 앞에 이르러 영원한 안식에 들었다. 케찰코아틀이 인류를 다시 창조하기 위해 믹틀란에서 옛 인간의 뼈를 훔쳐 달아난 신화가 유명하다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '멕시코 ‘죽은 자의 날(Día de los Muertos)’ 해골 문화의 고대적 뿌리 중 하나로 꼽히며, 현대 판타지와 게임에서 해골 군주 신격으로 자주 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "멕시코 ‘죽은 자의 날(Día de los Muertos)’ 해골 문화의 고대적 뿌리 중 하나로 꼽히며, 현대 판타지와 게임에서 해골 군주 신격으로 자주 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Mictlāntēcutli', url: 'https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli' },
-        { label: 'Codex Borgia (p.56) / Commons — Mictlantecuhtli & Quetzalcoatl', url: 'https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Mictlāntēcutli",
+          "url": "https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli"
+        },
+        {
+          "label": "Codex Borgia (p.56) / Commons — Mictlantecuhtli & Quetzalcoatl",
+          "url": "https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg"
+        }
       ]
     }
   },
@@ -21985,488 +23134,667 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'serket',
-    no: 324,
-    nameKo: '세르케트',
-    nameEn: 'SERKET',
-    nameOrig: 'Srqt / Serket',
-    aliases: ['셀케트', '셀키스', 'Selket', 'Selkis'],
-    region: 'egypt',
-    regionLabel: 'EGYPT',
-    caseType: 'entity',
-    tags: ['이집트', '신격', '괴수'],
-    summary: '정수리 위에 거대한 전갈 한 마리가 통째로 올라앉아 독침 꼬리를 치켜든 모습으로, 독충의 독을 다스리고 죽은 자의 숨통을 지켜 주던 고대 이집트의 전갈 여신.',
-    culture: ['고대 이집트'],
-    origin: {
-      firstRecorded: '고왕국 《피라미드 텍스트》 및 제1왕조 유물 (기원전 3천년기)',
-      culture: '고대 이집트 (하이집트 나일 삼각주 기원)',
-      spread: '이집트 전역 및 누비아',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'taweret', type: 'influenced_by', confidence: 'probable', note: '위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함' }
+    "id": "serket",
+    "no": 324,
+    "nameKo": "세르케트",
+    "nameEn": "SERKET",
+    "nameOrig": "Srqt / Serket",
+    "aliases": [
+      "셀케트",
+      "셀키스",
+      "Selket",
+      "Selkis"
     ],
-    relatedIds: ['taweret'],
-    ready: true,
-    red: {
-      image: 'media/red/serket.webp',
-      epigraph: '숨통을 조이는 독침이 곧 숨을 열어 주었다.',
-      paragraphs: [
-        '사막 암굴 탐사 중 독충에 쏘여 호흡이 멎어 가던 지질학자를 끌어내던 구조대원의 헬멧 영상이다. 어둠 속 석회암 벽면 앞에 선 마른 여인의 정수리 위로 커다란 검은 전갈 한 마리가 살아 꼬리를 치켜든 채 올라앉아 있었고, 여인이 양팔을 옆으로 넓게 펼친 순간 구조대의 산소포화도 경보가 돌연 정상 수치로 돌아왔다.',
-        '병원으로 옮겨진 학자의 발목 물린 자리는 흔적 없이 아물어 있었으나, 당직의는 저체온 착오로 기록을 덮었다.'
+    "region": "egypt",
+    "regionLabel": "EGYPT",
+    "caseType": "entity",
+    "tags": [
+      "이집트",
+      "신격",
+      "괴수"
+    ],
+    "summary": "정수리 위에 거대한 전갈 한 마리가 통째로 올라앉아 독침 꼬리를 치켜든 모습으로, 독충의 독을 다스리고 죽은 자의 숨통을 지켜 주던 고대 이집트의 전갈 여신.",
+    "culture": [
+      "고대 이집트"
+    ],
+    "origin": {
+      "firstRecorded": "고왕국 《피라미드 텍스트》 및 제1왕조 유물 (기원전 3천년기)",
+      "culture": "고대 이집트 (하이집트 나일 삼각주 기원)",
+      "spread": "이집트 전역 및 누비아",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "taweret",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함"
+      }
+    ],
+    "relatedIds": [
+      "taweret"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/serket.webp",
+      "epigraph": "독을 다스리는 자만이 독 앞의 숨을 허락한다.",
+      "paragraphs": [
+        "사막 암굴 탐사 중 독충에 쏘여 호흡이 멎어 가던 대원의 산소포화도가 이송 10분 전 정상으로 돌아왔다. 헬멧 영상에는 암벽 앞에 양팔을 벌린 여인의 정수리에서 검은 전갈이 꼬리를 치켜든 2초가 남았다.",
+        "병원은 발목 교상 흔적은 있으나 독소가 검출되지 않았다며 시료 혼입으로 정리했다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_Selket_als_beschermgodin,_GDE002122_(cropped).jpg (Public domain)
-      image: 'media/blue/serket.webp',
-      caption: '투탕카멘 무덤 카노푸스 성소 황금 세르케트 여신상 — 머리 위 전갈 도상 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/serket.webp",
+      "caption": "투탕카멘 무덤 카노푸스 성소 황금 세르케트 여신상 — 머리 위 전갈 도상 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '세르케트(Serket, 또는 셀케트 Selket)는 고대 이집트 신화에서 전갈과 독사 같은 독충의 독을 다스리고, 치유와 마법, 그리고 죽은 자의 장기를 수호하는 여신이다.',
-            '주로 정수리 위에 독침 꼬리를 치켜든 거대한 전갈 한 마리가 통째로 올라앉은 여인의 모습이나, 드물게 전갈의 몸통에 여인의 머리를 결합한 형상으로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "세르케트(Serket, 또는 셀케트 Selket)는 고대 이집트 신화에서 전갈과 독사 같은 독충의 독을 다스리고, 치유와 마법, 그리고 죽은 자의 장기를 수호하는 여신이다.",
+            "주로 정수리 위에 독침 꼬리를 치켜든 거대한 전갈 한 마리가 통째로 올라앉은 여인의 모습이나, 드물게 전갈의 몸통에 여인의 머리를 결합한 형상으로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 이집트어 원칭 ‘세르케트-헤티트(Srqt-ḥtyt)’는 ‘목구멍이 숨 쉬게 하는 여인’이라는 뜻을 지닌다. 전갈 독에 중독되면 호흡 곤란으로 질식하는 증상에서 비롯되어, 독을 내릴 수도 반대로 숨통을 트여 치유할 수도 있는 이독제독(以毒制毒)의 신격으로 숭배됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 이집트어 원칭 ‘세르케트-헤티트(Srqt-ḥtyt)’는 ‘목구멍이 숨 쉬게 하는 여인’이라는 뜻을 지닌다. 전갈 독에 중독되면 호흡 곤란으로 질식하는 증상에서 비롯되어, 독을 내릴 수도 반대로 숨통을 트여 치유할 수도 있는 이독제독(以毒制毒)의 신격으로 숭배됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '이시스·네프티스·네이트와 함께 망자의 네 장기를 지키는 사대 수호 여신을 이루며, 특히 창자를 담은 카노푸스 단지의 수호신 케베흐세누에프를 보호한다. 이시스가 어린 호루스를 숨겨 기를 때 일곱 마리 전갈을 보내 호위했으며, 밤의 명계에서는 혼돈의 뱀 아펩을 묶어 감시하는 역할도 맡았다.'
+          "title": "전승",
+          "paragraphs": [
+            "이시스·네프티스·네이트와 함께 망자의 네 장기를 지키는 사대 수호 여신을 이루며, 특히 창자를 담은 카노푸스 단지의 수호신 케베흐세누에프를 보호한다. 이시스가 어린 호루스를 숨겨 기를 때 일곱 마리 전갈을 보내 호위했으며, 밤의 명계에서는 혼돈의 뱀 아펩을 묶어 감시하는 역할도 맡았다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '투탕카멘 무덤에서 출토된 양팔을 벌린 황금 세르케트 입상이 세계적인 고대 이집트 대표 유물로 알려졌으며, 게임 《스마이트(SMITE)》와 《에이지 오브 미쏠로지》·판타지 작품에서 맹독과 치유를 동시에 다루는 전갈 여신으로 등장한다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "투탕카멘 무덤에서 출토된 양팔을 벌린 황금 세르케트 입상이 세계적인 고대 이집트 대표 유물로 알려졌으며, 게임 《스마이트(SMITE)》와 《에이지 오브 미쏠로지》·판타지 작품에서 맹독과 치유를 동시에 다루는 전갈 여신으로 등장한다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Serket', url: 'https://en.wikipedia.org/wiki/Serket' },
-        { label: 'Wikimedia Commons — Selket canopy shrine statue (Tutankhamun)', url: 'https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_Selket_als_beschermgodin,_GDE002122_(cropped).jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Serket",
+          "url": "https://en.wikipedia.org/wiki/Serket"
+        },
+        {
+          "label": "Wikimedia Commons — Selket canopy shrine statue (Tutankhamun)",
+          "url": "https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_Selket_als_beschermgodin,_GDE002122_(cropped).jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'cihuateteo',
-    no: 325,
-    nameKo: '시우아테테오',
-    nameEn: 'CIHUATETEO',
-    nameOrig: 'Cihuātēteoh',
-    aliases: ['시우아테오틀', 'Cihuateotl', 'Cihuateteo'],
-    region: 'americas',
-    regionLabel: 'AMERICAS',
-    caseType: 'entity',
-    tags: ['아메리카', '유령', '괴수'],
-    summary: '출산 중 숨져 전사처럼 신격화된 여인들의 원혼으로, 분필빛 해골 얼굴과 독수리 발톱을 지닌 채 밤마다 사거리에 출몰해 아이를 노린다는 아즈텍의 악령.',
-    culture: ['아즈텍 신화'],
-    origin: {
-      firstRecorded: '《피렌체 코덱스》, 《코덱스 보르기아》 및 15세기 아즈텍 석조상',
-      culture: '메소아메리카 아즈텍(메시카)',
-      spread: '중앙 멕시코 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'coatlicue', type: 'influenced_by', confidence: 'confirmed', note: '아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함' },
-      { targetId: 'mictlantecuhtli', type: 'influenced_by', confidence: 'probable', note: '해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재' }
+    "id": "cihuateteo",
+    "no": 325,
+    "nameKo": "시우아테테오",
+    "nameEn": "CIHUATETEO",
+    "nameOrig": "Cihuātēteoh",
+    "aliases": [
+      "시우아테오틀",
+      "Cihuateotl",
+      "Cihuateteo"
     ],
-    relatedIds: ['coatlicue', 'mictlantecuhtli'],
-    ready: true,
-    red: {
-      image: 'media/red/cihuateteo.webp',
-      epigraph: '해 진 뒤 네 갈래 길모퉁이엔 아이를 세우지 마라.',
-      paragraphs: [
-        '산간 마을 외곽 비포장 사거리에서 밤늦게 귀가하던 통근 차량의 블랙박스다. 전조등이 흙먼지를 가른 순간, 분필 가루를 뒤집어쓴 듯 하얀 해골 얼굴에 헝클어진 검은 머리를 늘어뜨린 여인이 길 한복판에 웅크리고 있었다.',
-        '차량이 급정거하자 여인이 독수리 발톱처럼 굽은 양손을 치켜든 채 갓길 어둠 속으로 비틀거리며 사라졌고, 조수석에 잠들어 있던 어린 아들은 이튿날 아침까지 한쪽 입꼬리가 굳은 채 깨어나지 못했다.'
+    "region": "americas",
+    "regionLabel": "AMERICAS",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "유령",
+      "괴수"
+    ],
+    "summary": "출산 중 숨져 전사처럼 신격화된 여인들의 원혼으로, 분필빛 해골 얼굴과 독수리 발톱을 지닌 채 밤마다 사거리에 출몰해 아이를 노린다는 아즈텍의 악령.",
+    "culture": [
+      "아즈텍 신화"
+    ],
+    "origin": {
+      "firstRecorded": "《피렌체 코덱스》, 《코덱스 보르기아》 및 15세기 아즈텍 석조상",
+      "culture": "메소아메리카 아즈텍(메시카)",
+      "spread": "중앙 멕시코 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "coatlicue",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함"
+      },
+      {
+        "targetId": "mictlantecuhtli",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재"
+      }
+    ],
+    "relatedIds": [
+      "coatlicue",
+      "mictlantecuhtli"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/cihuateteo.webp",
+      "epigraph": "해 진 뒤 네 갈래 길모퉁이엔 아이를 세우지 마라.",
+      "paragraphs": [
+        "비포장 사거리에서 급정거한 통근 차량 블랙박스다. 전조등 앞 길바닥에 분필처럼 창백한 얼굴의 여인이 웅크리고 있다가, 굽은 양손을 치켜든 채 갓길 어둠 속으로 비틀거리며 사라졌다.",
+        "조수석에 잠들어 있던 어린 아들은 이튿날 아침까지 한쪽 입꼬리가 굳은 채 깨어나지 못했다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg (CC0)
-      image: 'media/blue/cihuateteo.webp',
-      caption: '메트로폴리탄 미술관 소장 아즈텍 시우아테오틀(시우아테테오) 석조상 — 해골 얼굴과 발톱 손 (CC0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/cihuateteo.webp",
+      "caption": "메트로폴리탄 미술관 소장 아즈텍 시우아테오틀(시우아테테오) 석조상 — 해골 얼굴과 발톱 손 (CC0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '시우아테테오(Cihuātēteoh, 단수형 시우아테오틀 Cihuāteōtl)는 아즈텍 신화에서 출산 도중 목숨을 잃은 여인들의 영혼이 신격화된 두려운 밤의 악령들이다.',
-            '석조상과 사본에서는 분필처럼 하얗게 칠한 얼굴이나 살점이 벗겨진 해골 두상, 헝클어진 머리, 그리고 양손과 양발이 날카로운 독수리 발톱으로 변형된 채 웅크린 모습으로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "시우아테테오(Cihuātēteoh, 단수형 시우아테오틀 Cihuāteōtl)는 아즈텍 신화에서 출산 도중 목숨을 잃은 여인들의 영혼이 신격화된 두려운 밤의 악령들이다.",
+            "석조상과 사본에서는 분필처럼 하얗게 칠한 얼굴이나 살점이 벗겨진 해골 두상, 헝클어진 머리, 그리고 양손과 양발이 날카로운 독수리 발톱으로 변형된 채 웅크린 모습으로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '나와틀어로 ‘신성한 여인들(Divine Women)’을 뜻한다. 아즈텍 사회에서는 출산을 전장에서 포로를 잡는 전투와 동격으로 여겼기 때문에, 산고 끝에 숨진 여성은 전사자들과 마찬가지로 태양을 수행하는 영광을 얻어 정오부터 해 질 녘까지 서쪽 하늘로 태양을 호위했다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "나와틀어로 ‘신성한 여인들(Divine Women)’을 뜻한다. 아즈텍 사회에서는 출산을 전장에서 포로를 잡는 전투와 동격으로 여겼기 때문에, 산고 끝에 숨진 여성은 전사자들과 마찬가지로 태양을 수행하는 영광을 얻어 정오부터 해 질 녘까지 서쪽 하늘로 태양을 호위했다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '아즈텍 신성력(토날포우알리)에서 서쪽과 연결된 특정 다섯 날 밤이 되면 이들은 지상으로 내려와 사거리(교차로)에 숨어 있다가 어린아이를 훔치거나 지나가는 행인에게 발작·안면 마비·광기를 일으킨다고 믿어졌다. 이를 달래기 위해 아즈텍인들은 사거리에 사당을 세우고 빵과 제물을 바쳤으며, 전사들은 출산 사망 여인의 손가락이나 머리카락을 부적으로 훔치려 해 유족이 무덤을 밤새 지켰다.'
+          "title": "전승",
+          "paragraphs": [
+            "아즈텍 신성력(토날포우알리)에서 서쪽과 연결된 특정 다섯 날 밤이 되면 이들은 지상으로 내려와 사거리(교차로)에 숨어 있다가 어린아이를 훔치거나 지나가는 행인에게 발작·안면 마비·광기를 일으킨다고 믿어졌다. 이를 달래기 위해 아즈텍인들은 사거리에 사당을 세우고 빵과 제물을 바쳤으며, 전사들은 출산 사망 여인의 손가락이나 머리카락을 부적으로 훔치려 해 유족이 무덤을 밤새 지켰다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '후대 식민지 시기의 ‘라 요로나(우는 여인)’ 전설 형성에 깊은 영향을 준 선행 원형으로 연구되며, 메소아메리카 배경 다크 판타지와 TRPG·공포 게임에서 해골 얼굴과 발톱을 지닌 사거리 악령으로 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "후대 식민지 시기의 ‘라 요로나(우는 여인)’ 전설 형성에 깊은 영향을 준 선행 원형으로 연구되며, 메소아메리카 배경 다크 판타지와 TRPG·공포 게임에서 해골 얼굴과 발톱을 지닌 사거리 악령으로 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Cihuateteo', url: 'https://en.wikipedia.org/wiki/Cihuateteo' },
-        { label: 'Metropolitan Museum of Art — Cihuateotl (00.5.34)', url: 'https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Cihuateteo",
+          "url": "https://en.wikipedia.org/wiki/Cihuateteo"
+        },
+        {
+          "label": "Metropolitan Museum of Art — Cihuateotl (00.5.34)",
+          "url": "https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'ohaguro-bettari',
-    no: 326,
-    nameKo: '오하구로벳타리',
-    nameEn: 'OHAGURO-BETTARI',
-    nameOrig: 'お歯黒べったり / 歯黒べったり',
-    aliases: ['하구로벳타리', 'Ohaguro-bettari', 'Haguro-bettari'],
-    region: 'east-asia',
-    regionLabel: 'JAPAN',
-    caseType: 'entity',
-    tags: ['일본', '유령', '괴담'],
-    summary: '화려한 혼례 기모노 차림으로 신사 곁에 서 있다가 돌아보면, 눈과 코가 전혀 없는 얼굴에 검게 물든 치아의 거대한 입만 가로로 찢어져 웃는다는 일본의 요괴.',
-    culture: ['일본 민속'],
-    origin: {
-      firstRecorded: '다케하라 슌센 화·도산진 덴보 문 《에혼 햐쿠모노가타리》(1841)',
-      culture: '에도 시대 후기 일본 요괴 문학·민속',
-      spread: '일본 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'futakuchi-onna', type: 'influenced_by', confidence: 'probable', note: '비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴' }
+    "id": "ohaguro-bettari",
+    "no": 326,
+    "nameKo": "오하구로벳타리",
+    "nameEn": "OHAGURO-BETTARI",
+    "nameOrig": "お歯黒べったり / 歯黒べったり",
+    "aliases": [
+      "하구로벳타리",
+      "Ohaguro-bettari",
+      "Haguro-bettari"
     ],
-    relatedIds: ['futakuchi-onna'],
-    ready: true,
-    red: {
-      image: 'media/red/ohaguro-bettari.webp',
-      epigraph: '돌아본 신부의 얼굴엔 눈도 코도 없이 검은 치아만 웃었다.',
-      paragraphs: [
-        '비 내리는 밤 낡은 목조 사당 처마 밑에서 혼자 무릎을 꿇고 앉은 혼례복 차림의 여인을 보고, 지나가던 순찰원이 우산을 건네려 다가갔다.',
-        '어깨에 손을 얹자 여인이 천천히 고개를 돌렸는데, 젖은 백색 화장 아래 눈과 코가 있어야 할 자리는 달걀처럼 매끈히 비어 있었고 그 아래로 옻칠하듯 검게 물든 이빨이 빽빽한 거대한 입만 귀밑까지 벌어져 있었다. 놀라 뒤로 넘어진 순찰원의 스마트폰에는 초점이 흔들린 채 찢어진 검은 입과 흰 비단 옷깃만 찍혀 남았다.'
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "유령",
+      "괴담"
+    ],
+    "summary": "화려한 혼례 기모노 차림으로 신사 곁에 서 있다가 돌아보면, 눈과 코가 전혀 없는 얼굴에 검게 물든 치아의 거대한 입만 가로로 찢어져 웃는다는 일본의 요괴.",
+    "culture": [
+      "일본 민속"
+    ],
+    "origin": {
+      "firstRecorded": "다케하라 슌센 화·도산진 덴보 문 《에혼 햐쿠모노가타리》(1841)",
+      "culture": "에도 시대 후기 일본 요괴 문학·민속",
+      "spread": "일본 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "futakuchi-onna",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴"
+      }
+    ],
+    "relatedIds": [
+      "futakuchi-onna"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/ohaguro-bettari.webp",
+      "epigraph": "등을 보인 채 웃는 소리는 돌아보지 않는 게 낫다.",
+      "paragraphs": [
+        "비 오는 밤 사당 처마 아래 웅크린 혼례복 신고가 접수돼 순찰원이 바디캠을 켠 채 다가갔다. 대답 없이 고개만 돌리는 순간 영상은 백색 분칠과 검은 입 안쪽만 번진 채 바닥으로 굴렀다.",
+        "뒤따라온 지원팀은 젖은 비단 대신 옻칠 냄새만 짙게 남은 텅 빈 마루를 인계받았다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg (Public domain)
-      image: 'media/blue/ohaguro-bettari.webp',
-      caption: '다케하라 슌센 《에혼 햐쿠모노가타리》(1841) 〈하구로벳타리(歯黒べったり)〉 목판화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/ohaguro-bettari.webp",
+      "caption": "다케하라 슌센 《에혼 햐쿠모노가타리》(1841) 〈하구로벳타리(歯黒べったり)〉 목판화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '오하구로벳타리(お歯黒べったり)는 에도 시대 요괴 화집에 등장하는 일본의 얼굴 기형 요괴로, 주로 저녁이나 밤중 오래된 신사나 절 근처에 나타난다.',
-            '혼례용 쓰노카쿠시(흰 머리띠)와 화려한 기모노를 갖춰 입고 있으나, 돌아보면 눈과 코가 전혀 없는 밋밋한 얼굴 아래에 검게 물들인 치아(오하구로)를 드러낸 거대한 입 하나만 가로로 찢어진 모습으로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "오하구로벳타리(お歯黒べったり)는 에도 시대 요괴 화집에 등장하는 일본의 얼굴 기형 요괴로, 주로 저녁이나 밤중 오래된 신사나 절 근처에 나타난다.",
+            "혼례용 쓰노카쿠시(흰 머리띠)와 화려한 기모노를 갖춰 입고 있으나, 돌아보면 눈과 코가 전혀 없는 밋밋한 얼굴 아래에 검게 물들인 치아(오하구로)를 드러낸 거대한 입 하나만 가로로 찢어진 모습으로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '‘오하구로(お歯黒)’는 옛 일본에서 기혼 여성이 치아를 검게 물들이던 풍습을, ‘벳타리’는 찰싹 달라붙거나 얼굴이 납작하게 뭉개진 모양을 뜻한다. 1841년 간행된 《에혼 햐쿠모노가타리》에 ‘하구로벳타리(歯黒べったり)’라는 제목과 함께 도상이 처음 정립되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘오하구로(お歯黒)’는 옛 일본에서 기혼 여성이 치아를 검게 물들이던 풍습을, ‘벳타리’는 찰싹 달라붙거나 얼굴이 납작하게 뭉개진 모양을 뜻한다. 1841년 간행된 《에혼 햐쿠모노가타리》에 ‘하구로벳타리(歯黒べったり)’라는 제목과 함께 도상이 처음 정립되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '얼굴에 이목구비가 없는 놋페라보(のっぺらぼう)의 변종으로 분류되기도 한다. 《에혼 햐쿠모노가타리》 본문에서는 어떤 남자가 옛 신사 앞을 지나다 엎드려 있는 여인을 보고 장난스레 말을 걸었더니, 돌아본 얼굴에 눈·코 없이 큰 입만 남아 “게라게라” 하고 기괴하게 웃어 두 번 다시 쳐다볼 수 없었다고 전한다. 생전 혼인을 이루지 못한 여인의 원한이나 여우·너구리의 둔갑으로 해석되기도 했다.'
+          "title": "전승",
+          "paragraphs": [
+            "얼굴에 이목구비가 없는 놋페라보(のっぺらぼう)의 변종으로 분류되기도 한다. 《에혼 햐쿠모노가타리》 본문에서는 어떤 남자가 옛 신사 앞을 지나다 엎드려 있는 여인을 보고 장난스레 말을 걸었더니, 돌아본 얼굴에 눈·코 없이 큰 입만 남아 “게라게라” 하고 기괴하게 웃어 두 번 다시 쳐다볼 수 없었다고 전한다. 생전 혼인을 이루지 못한 여인의 원한이나 여우·너구리의 둔갑으로 해석되기도 했다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '미즈키 시게루의 《게게게의 키타로》를 비롯해 일본 요괴 도감, 공포 만화, 인디 호러 게임에서 ‘뒷모습은 아름다운 신부지만 앞모습은 거대한 검은 입뿐인 반전 공포’의 대표 아이콘으로 널리 쓰인다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "미즈키 시게루의 《게게게의 키타로》를 비롯해 일본 요괴 도감, 공포 만화, 인디 호러 게임에서 ‘뒷모습은 아름다운 신부지만 앞모습은 거대한 검은 입뿐인 반전 공포’의 대표 아이콘으로 널리 쓰인다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Ohaguro-bettari', url: 'https://en.wikipedia.org/wiki/Ohaguro-bettari' },
-        { label: 'Wikimedia Commons — Shunsen Hagurobettari (1841)', url: 'https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Ohaguro-bettari",
+          "url": "https://en.wikipedia.org/wiki/Ohaguro-bettari"
+        },
+        {
+          "label": "Wikimedia Commons — Shunsen Hagurobettari (1841)",
+          "url": "https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'perchta',
-    no: 327,
-    nameKo: '페르히타',
-    nameEn: 'PERCHTA',
-    nameOrig: 'Perchta / Berchta',
-    aliases: ['베르히타', '프라우 페르히타', 'Perchta', 'Berchta', 'Frau Perchta'],
-    region: 'europe',
-    regionLabel: 'EUROPE',
-    caseType: 'entity',
-    tags: ['유럽', '요정', '괴담'],
-    summary: '기형적으로 큰 거위 발 한쪽과 긴 칼을 지니고 한겨울 십이야(十二夜)에 농가를 돌며, 물레질 금기를 어긴 자의 배를 갈라 짚과 돌을 채운다는 알프스의 겨울 정령.',
-    culture: ['알프스·게르만 민속'],
-    origin: {
-      firstRecorded: '11~13세기 중세 독일 교회 설교문 및 19세기 야코프 그림 《독일 신화》',
-      culture: '오스트리아·바이에른·스위스 알프스 및 남부 독일 민속',
-      spread: '알프스 산악권 및 중앙유럽',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'krampus', type: 'influenced_by', confidence: 'confirmed', note: '동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함' },
-      { targetId: 'wild-hunt', type: 'influenced_by', confidence: 'probable', note: '겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨' }
+    "id": "perchta",
+    "no": 327,
+    "nameKo": "페르히타",
+    "nameEn": "PERCHTA",
+    "nameOrig": "Perchta / Berchta",
+    "aliases": [
+      "베르히타",
+      "프라우 페르히타",
+      "Perchta",
+      "Berchta",
+      "Frau Perchta"
     ],
-    relatedIds: ['krampus', 'wild-hunt'],
-    ready: true,
-    red: {
-      image: 'media/red/perchta.webp',
-      epigraph: '겨울밤 물레를 비워 두면 배 속에 돌과 짚이 찬다.',
-      paragraphs: [
-        '한겨울 산간 농가 헛간 입구에 설치해 둔 야생동물 감시용 적외선 카메라 기록이다. 폭설이 잦아든 새벽 두 시경, 낡은 모피와 누더기를 걸친 구부정한 노파가 긴 쇠칼을 쥔 채 눈밭을 가로질러 헛간 문 앞까지 다가섰다.',
-        '문턱을 밟은 왼쪽 발은 부츠였으나 오른쪽 발목 아래로는 기형적으로 거대한 물갈퀴 달린 거위 발이 드러나 있었다. 이튿날 아침 잠겨 있던 헛간 바닥에는 마른 짚단과 자갈 한 무더기만 문 안쪽에 가지런히 쌓여 있었다.'
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "요정",
+      "괴담"
+    ],
+    "summary": "기형적으로 큰 거위 발 한쪽과 긴 칼을 지니고 한겨울 십이야(十二夜)에 농가를 돌며, 물레질 금기를 어긴 자의 배를 갈라 짚과 돌을 채운다는 알프스의 겨울 정령.",
+    "culture": [
+      "알프스·게르만 민속"
+    ],
+    "origin": {
+      "firstRecorded": "11~13세기 중세 독일 교회 설교문 및 19세기 야코프 그림 《독일 신화》",
+      "culture": "오스트리아·바이에른·스위스 알프스 및 남부 독일 민속",
+      "spread": "알프스 산악권 및 중앙유럽",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "krampus",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함"
+      },
+      {
+        "targetId": "wild-hunt",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨"
+      }
+    ],
+    "relatedIds": [
+      "krampus",
+      "wild-hunt"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/perchta.webp",
+      "epigraph": "빈 물레 옆에 자고 든 밤은 편치 않다.",
+      "paragraphs": [
+        "폭설이 잦아든 새벽 농가 헛간 입구 적외선 카메라에 모피를 걸친 노파가 긴 쇠칼을 쥐고 다가오는 모습이 잡혔다. 문턱을 밟은 오른쪽 발목 아래가 커다란 물갈퀴 발이었다.",
+        "이튿날 아침 잠겨 있던 헛간 문 안쪽 바닥에는 마른 짚단과 자갈 한 무더기만 가지런히 쌓여 있었다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg (Public domain)
-      image: 'media/blue/perchta.webp',
-      caption: '오토 폰 라인스베르크-뒤링스펠트 《Das festliche Jahr》(1863) 〈프라우 홀레(페르히타)와 야간 영혼 행렬〉 목판 삽화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/perchta.webp",
+      "caption": "오토 폰 라인스베르크-뒤링스펠트 《Das festliche Jahr》(1863) 〈프라우 홀레(페르히타)와 야간 영혼 행렬〉 목판 삽화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '페르히타(Perchta, 또는 베르히타 Berchta)는 오스트리아와 바이에른·스위스 등 알프스 산악 문화권에서 동지와 주현절 사이의 ‘십이야(Rauhnächte)’에 나타나는 겨울의 초자연적 여성 존재다.',
-            '눈처럼 빛나는 아름다운 여인(‘쇤페르히트’)과 쇠로 된 긴 코·험악한 주름·기형적으로 큰 거위(또는 백조) 발 한쪽을 지닌 누더기 노파(‘쉬히페르히트’)라는 두 얼굴을 지니며, 근면한 자에게는 은화를 주지만 금기를 어긴 자에게는 가혹한 벌을 내린다.'
+          "title": "개요",
+          "paragraphs": [
+            "페르히타(Perchta, 또는 베르히타 Berchta)는 오스트리아와 바이에른·스위스 등 알프스 산악 문화권에서 동지와 주현절 사이의 ‘십이야(Rauhnächte)’에 나타나는 겨울의 초자연적 여성 존재다.",
+            "눈처럼 빛나는 아름다운 여인(‘쇤페르히트’)과 쇠로 된 긴 코·험악한 주름·기형적으로 큰 거위(또는 백조) 발 한쪽을 지닌 누더기 노파(‘쉬히페르히트’)라는 두 얼굴을 지니며, 근면한 자에게는 은화를 주지만 금기를 어긴 자에게는 가혹한 벌을 내린다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 고지독일어로 ‘빛나는 자’를 뜻하는 ‘베라흐트(beraht)’에서 유래했으며, 중부 독일의 ‘프라우 홀레(Frau Holle)’와 같은 뿌리를 공유한다. 19세기 야코프 그림의 《독일 신화》와 마리 안드레-아이스의 알프스 민속 채록을 통해 기독교 이전 겨울 여신 신앙의 잔재로 정리되었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 고지독일어로 ‘빛나는 자’를 뜻하는 ‘베라흐트(beraht)’에서 유래했으며, 중부 독일의 ‘프라우 홀레(Frau Holle)’와 같은 뿌리를 공유한다. 19세기 야코프 그림의 《독일 신화》와 마리 안드레-아이스의 알프스 민속 채록을 통해 기독교 이전 겨울 여신 신앙의 잔재로 정리되었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '민속에 따르면 페르히타는 1월 5~6일 밤 집집마다 찾아와 한 해 동안 아마실 물레질을 게을리했거나 축제 밤에 금지된 음식(전통 죽과 생선 외의 음식)을 먹었는지 검사한다. 규칙을 어긴 자를 발견하면 긴 칼로 배를 갈라 내장을 꺼낸 뒤 그 빈자리에 짚과 자갈을 채우고 다시 꿰매 놓는다는 잔혹한 경고담이 전해진다. 알프스 지방에서는 지금도 뿔과 험악한 가면을 쓴 ‘페르히텐라우프(Perchtenlauf)’ 행진으로 겨울 악령을 쫓는다.'
+          "title": "전승",
+          "paragraphs": [
+            "민속에 따르면 페르히타는 1월 5~6일 밤 집집마다 찾아와 한 해 동안 아마실 물레질을 게을리했거나 축제 밤에 금지된 음식(전통 죽과 생선 외의 음식)을 먹었는지 검사한다. 규칙을 어긴 자를 발견하면 긴 칼로 배를 갈라 내장을 꺼낸 뒤 그 빈자리에 짚과 자갈을 채우고 다시 꿰매 놓는다는 잔혹한 경고담이 전해진다. 알프스 지방에서는 지금도 뿔과 험악한 가면을 쓴 ‘페르히텐라우프(Perchtenlauf)’ 행진으로 겨울 악령을 쫓는다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '크람푸스와 함께 중앙유럽의 어두운 겨울 민속을 대표하는 아이콘으로 재조명되며, 공포 영화·소설과 《여신전생》·《던전 앤 드래곤》 계열 판타지에서 거위 발과 배를 가르는 칼을 지닌 겨울 마녀로 변주된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "크람푸스와 함께 중앙유럽의 어두운 겨울 민속을 대표하는 아이콘으로 재조명되며, 공포 영화·소설과 《여신전생》·《던전 앤 드래곤》 계열 판타지에서 거위 발과 배를 가르는 칼을 지닌 겨울 마녀로 변주된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Perchta', url: 'https://en.wikipedia.org/wiki/Perchta' },
-        { label: 'Wikimedia Commons — Das festliche Jahr (1863) Perchta', url: 'https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Perchta",
+          "url": "https://en.wikipedia.org/wiki/Perchta"
+        },
+        {
+          "label": "Wikimedia Commons — Das festliche Jahr (1863) Perchta",
+          "url": "https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'sedna',
-    no: 328,
-    nameKo: '세드나',
-    nameEn: 'SEDNA',
-    nameOrig: 'ᓴᓐᓇ / Sanna / Sedna',
-    aliases: ['산나', '누리아육', 'Sanna', 'Nuliajuk'],
-    region: 'americas',
-    regionLabel: 'AMERICAS',
-    caseType: 'entity',
-    tags: ['아메리카', '신격', '수생'],
-    summary: '아버지에게 손가락 마디가 잘려 바다로 떨어진 뒤, 잘린 손가락이 바다표범과 고래가 되고 자신은 해초 엉킨 머리카락으로 심해 생물을 다스리게 된 이누이트의 바다 여신.',
-    culture: ['이누이트 신화'],
-    origin: {
-      firstRecorded: '프란츠 보아스 《중앙 에스키모》(1888) 및 크누드 라스무센 민족지 채록',
-      culture: '북극권 캐나다·그린란드 이누이트 구전 신화',
-      spread: '배핀섬·허드슨만·그린란드 등 북극해 연안 전역',
-      certainty: 'confirmed'
+    "id": "sedna",
+    "no": 328,
+    "nameKo": "세드나",
+    "nameEn": "SEDNA",
+    "nameOrig": "ᓴᓐᓇ / Sanna / Sedna",
+    "aliases": [
+      "산나",
+      "누리아육",
+      "Sanna",
+      "Nuliajuk"
+    ],
+    "region": "americas",
+    "regionLabel": "AMERICAS",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "신격",
+      "수생"
+    ],
+    "summary": "아버지에게 손가락 마디가 잘려 바다로 떨어진 뒤, 잘린 손가락이 바다표범과 고래가 되고 자신은 해초 엉킨 머리카락으로 심해 생물을 다스리게 된 이누이트의 바다 여신.",
+    "culture": [
+      "이누이트 신화"
+    ],
+    "origin": {
+      "firstRecorded": "프란츠 보아스 《중앙 에스키모》(1888) 및 크누드 라스무센 민족지 채록",
+      "culture": "북극권 캐나다·그린란드 이누이트 구전 신화",
+      "spread": "배핀섬·허드슨만·그린란드 등 북극해 연안 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/sedna.webp',
-      epigraph: '잘린 열 손가락이 바다로 떨어져 짐승이 되었다.',
-      paragraphs: [
-        '빙해 아래 해저 지반을 점검하던 무인 잠수정 탐조등에 짙은 해초와 부유물이 기둥처럼 엉킨 덩어리가 잡혔다. 수심을 30미터 더 낮추자, 길게 엉킨 검은 머리칼 사이에 작은 물고기와 바다 생물들이 갇힌 채 허리 아래가 두꺼운 회색 바다표범 꼬리로 이어진 여인이 어둠 속에 떠 있었다.',
-        '잠수정 조명을 향해 들어 올린 양손은 첫째 마디부터 손가락이 모두 잘려 뭉툭했고, 잠수정이 급부상한 직후 해역 전체의 어군 탐지기 신호가 사흘간 완전히 끊겼다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/sedna.webp",
+      "epigraph": "잘린 열 마디가 돌아오지 않는 그물을 잡는다.",
+      "paragraphs": [
+        "빙해 아래 해저 지반을 점검하던 무인 잠수정 조명에 해초 기둥 같은 덩어리가 잡혔다. 수심을 낮추자 엉킨 머리칼 사이에 작은 물고기들이 갇힌 채 아래쪽이 회색 지느러미로 이어진 형체가 떠 있었다.",
+        "렌즈로 들어 올린 양손은 첫째 마디부터 잘려 뭉툭했고, 급부상 직후 해역 전체의 어군 탐지가 사흘간 끊겼다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Sanna_aux_doigts_coup%C3%A9s.jpg (CC BY-SA 4.0)
-      image: 'media/blue/sedna.webp',
-      caption: '이누이트 전통 동석 조각 〈손가락이 잘린 산나(세드나)〉 — 잘린 손과 바다짐승 꼬리 도상 (CC BY-SA 4.0)',
-      sections: [
+    "blue": {
+      "image": "media/blue/sedna.webp",
+      "caption": "이누이트 전통 동석 조각 〈손가락이 잘린 산나(세드나)〉 — 잘린 손과 바다짐승 꼬리 도상 (CC BY-SA 4.0)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '세드나(Sedna, 이누크티투트어 산나 Sanna)는 북극해 연안 이누이트 신화에서 바다와 모든 해양 포유류를 다스리는 최고위 심해 여신이다.',
-            '이누이트 조각과 구전에서는 허리 아래가 물고기나 바다표범의 꼬리로 이어진 모습, 그리고 손가락이 마디마다 잘려 뭉툭해진 양손과 바다 생물들이 엉겨 붙은 거대한 검은 머리카락을 지닌 존재로 묘사된다.'
+          "title": "개요",
+          "paragraphs": [
+            "세드나(Sedna, 이누크티투트어 산나 Sanna)는 북극해 연안 이누이트 신화에서 바다와 모든 해양 포유류를 다스리는 최고위 심해 여신이다.",
+            "이누이트 조각과 구전에서는 허리 아래가 물고기나 바다표범의 꼬리로 이어진 모습, 그리고 손가락이 마디마다 잘려 뭉툭해진 양손과 바다 생물들이 엉겨 붙은 거대한 검은 머리카락을 지닌 존재로 묘사된다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '‘산나(Sanna)’는 이누크티투트어로 ‘저 아래에 있는 자’를 뜻하며, 지역에 따라 ‘누리아육(Nuliajuk)’, ‘탈릴라육(Taleelayuk)’, ‘아르나쿠아그사크(Arnaqquassaaq)’ 등으로 불린다. 1888년 인류학자 프란츠 보아스의 배핀섬 채록을 통해 서구 학계에 널리 알려졌다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘산나(Sanna)’는 이누크티투트어로 ‘저 아래에 있는 자’를 뜻하며, 지역에 따라 ‘누리아육(Nuliajuk)’, ‘탈릴라육(Taleelayuk)’, ‘아르나쿠아그사크(Arnaqquassaaq)’ 등으로 불린다. 1888년 인류학자 프란츠 보아스의 배핀섬 채록을 통해 서구 학계에 널리 알려졌다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '대표 판본에 따르면 세드나는 폭풍우 속에서 배가 뒤집히려 하자 두려움에 휩싸인 아버지에게 바다로 던져졌다. 그녀가 카약 뱃전을 붙잡고 매달리자 아버지가 노나 칼로 손가락 마디를 차례로 베어 냈는데, 물에 떨어진 마디들은 바다표범·바다코끼리·고래가 되었고 세드나는 심해 바닥으로 가라앉아 바다의 주인이 되었다. 인간이 사냥 금기를 어기면 죄악이 그녀의 머리카락에 엉켜 사냥감을 가두기 때문에, 이누이트 주술사(앙각쿠크)가 영혼 여행으로 심해에 내려가 그녀의 머리를 빗겨 주어야만 굶주림이 풀린다고 믿어졌다.'
+          "title": "전승",
+          "paragraphs": [
+            "대표 판본에 따르면 세드나는 폭풍우 속에서 배가 뒤집히려 하자 두려움에 휩싸인 아버지에게 바다로 던져졌다. 그녀가 카약 뱃전을 붙잡고 매달리자 아버지가 노나 칼로 손가락 마디를 차례로 베어 냈는데, 물에 떨어진 마디들은 바다표범·바다코끼리·고래가 되었고 세드나는 심해 바닥으로 가라앉아 바다의 주인이 되었다. 인간이 사냥 금기를 어기면 죄악이 그녀의 머리카락에 엉켜 사냥감을 가두기 때문에, 이누이트 주술사(앙각쿠크)가 영혼 여행으로 심해에 내려가 그녀의 머리를 빗겨 주어야만 굶주림이 풀린다고 믿어졌다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '2003년 발견된 태양계 외곽 왜행성 후보 천체 ‘90377 세드나’의 이름이 그녀에게서 유래했다. 캐나다 이누이트 동석 조각의 대표 주제이자 현대 문학·생태 신화·판타지 게임에서 북극해의 비극적 여신으로 꾸준히 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "2003년 발견된 태양계 외곽 왜행성 후보 천체 ‘90377 세드나’의 이름이 그녀에게서 유래했다. 캐나다 이누이트 동석 조각의 대표 주제이자 현대 문학·생태 신화·판타지 게임에서 북극해의 비극적 여신으로 꾸준히 재해석된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Sedna (mythology)', url: 'https://en.wikipedia.org/wiki/Sedna_(mythology)' },
-        { label: 'Wikimedia Commons — Sanna aux doigts coupés (Inuit soapstone carving)', url: 'https://commons.wikimedia.org/wiki/File:Sanna_aux_doigts_coup%C3%A9s.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Sedna (mythology)",
+          "url": "https://en.wikipedia.org/wiki/Sedna_(mythology)"
+        },
+        {
+          "label": "Wikimedia Commons — Sanna aux doigts coupés (Inuit soapstone carving)",
+          "url": "https://commons.wikimedia.org/wiki/File:Sanna_aux_doigts_coup%C3%A9s.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'graeae',
-    no: 329,
-    nameKo: '그라이아이',
-    nameEn: 'GRAEAE',
-    nameOrig: 'Γραῖαι / Graeae',
-    aliases: ['그라이아', '포르키데스', 'Graiae', 'Phorcides'],
-    region: 'greco-roman',
-    regionLabel: 'GREECE',
-    caseType: 'entity',
-    tags: ['그리스', '괴수', '요정'],
-    summary: '태어날 때부터 백발의 노파 모습이었으며, 세 자매가 단 하나의 눈과 단 하나의 이빨을 서로 손으로 건네며 돌려 쓴다는 그리스 신화의 기형 삼자매.',
-    culture: ['그리스 신화'],
-    origin: {
-      firstRecorded: '헤시오도스 《신통기》(기원전 700년경) 및 아이스킬로스·아폴로도로스 《비블리오테케》',
-      culture: '고대 그리스 신화',
-      spread: '그리스·로마 지중해권 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'echidna', type: 'influenced_by', confidence: 'probable', note: '헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통' }
+    "id": "graeae",
+    "no": 329,
+    "nameKo": "그라이아이",
+    "nameEn": "GRAEAE",
+    "nameOrig": "Γραῖαι / Graeae",
+    "aliases": [
+      "그라이아",
+      "포르키데스",
+      "Graiae",
+      "Phorcides"
     ],
-    relatedIds: ['echidna'],
-    ready: true,
-    red: {
-      image: 'media/red/graeae.webp',
-      epigraph: '세 자매의 얼굴엔 눈도 이빨도 하나뿐이었다.',
-      paragraphs: [
-        '해무가 짙게 낀 갯바위 동굴 입구에서 철새를 찍던 탐조가의 캠코더에 낡은 회색 외투를 걸친 백발 노파 셋이 나란히 웅크린 모습이 담겼다. 세 사람 모두 양쪽 눈구멍이 텅 비어 있었으나, 가운데 노파가 마른 손가락으로 젖은 안구 하나를 빼내 오른쪽 노파의 빈 눈구멍으로 건네는 순간 세 고개가 동시에 카메라 쪽으로 꺾였다.',
-        '탐조가가 발을 헛디뎌 넘어지며 끊긴 테이프 끝에는, 이빨 하나뿐인 잇몸을 맞부딪치며 서로를 탓하는 세 쉰 목소리가 겹쳐 남아 있었다.'
+    "region": "greco-roman",
+    "regionLabel": "GREECE",
+    "caseType": "entity",
+    "tags": [
+      "그리스",
+      "괴수",
+      "요정"
+    ],
+    "summary": "태어날 때부터 백발의 노파 모습이었으며, 세 자매가 단 하나의 눈과 단 하나의 이빨을 서로 손으로 건네며 돌려 쓴다는 그리스 신화의 기형 삼자매.",
+    "culture": [
+      "그리스 신화"
+    ],
+    "origin": {
+      "firstRecorded": "헤시오도스 《신통기》(기원전 700년경) 및 아이스킬로스·아폴로도로스 《비블리오테케》",
+      "culture": "고대 그리스 신화",
+      "spread": "그리스·로마 지중해권 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "echidna",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통"
+      }
+    ],
+    "relatedIds": [
+      "echidna"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/graeae.webp",
+      "epigraph": "하나뿐인 것이 셋의 몫이었다.",
+      "paragraphs": [
+        "갯바위 동굴에서 철새를 찍던 캠코더에 회색 외투 차림의 노파 셋이 잡혔다. 텅 빈 눈구멍 사이로 젖은 안구 하나가 건네지던 순간 세 고개가 동시에 렌즈 쪽으로 꺾였다.",
+        "이어지는 음성에는 하나뿐인 이빨을 맞부딪치며 누가 먼저 볼 것인지 다투는 세 목소리가 겹쳐 남아 있다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg (Public domain)
-      image: 'media/blue/graeae.webp',
-      caption: '에드워드 번-존스 《페르세우스와 그라이아이》(1892) — 하나의 눈을 건네는 세 자매 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/graeae.webp",
+      "caption": "에드워드 번-존스 《페르세우스와 그라이아이》(1892) — 하나의 눈을 건네는 세 자매 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '그라이아이(Graeae, ‘백발의 노파들’)는 그리스 신화에서 바다 신 포르키스와 케토 사이에서 태어난 데이노·에니오·펨프레도 세 자매로, 고르곤 자매들의 언니이자 비밀의 수호자들이다.',
-            '태어날 때부터 늙고 흰머리를 지닌 모습에 세 자매 통틀어 단 하나의 눈과 단 하나의 이빨만을 공유하며, 필요할 때마다 서로 손에서 손으로 빼내어 돌려 끼우는 극도로 기이한 신체 특성을 지닌다.'
+          "title": "개요",
+          "paragraphs": [
+            "그라이아이(Graeae, ‘백발의 노파들’)는 그리스 신화에서 바다 신 포르키스와 케토 사이에서 태어난 데이노·에니오·펨프레도 세 자매로, 고르곤 자매들의 언니이자 비밀의 수호자들이다.",
+            "태어날 때부터 늙고 흰머리를 지닌 모습에 세 자매 통틀어 단 하나의 눈과 단 하나의 이빨만을 공유하며, 필요할 때마다 서로 손에서 손으로 빼내어 돌려 끼우는 극도로 기이한 신체 특성을 지닌다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '고대 그리스어 ‘그라이아(γραῖα)’는 ‘늙은 여인’을 뜻한다. 헤시오도스의 《신통기》에서는 ‘아름다운 뺨을 지녔으나 태생부터 백발인 자매’로 짧게 등장했고, 이후 아이스킬로스의 비극 《결박된 프로메테우스》와 아폴로도로스의 《비블리오테케》에서 하나의 눈과 이빨을 나눠 쓰는 흉측한 노파 삼자매(포르키데스) 도상이 확립됐다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "고대 그리스어 ‘그라이아(γραῖα)’는 ‘늙은 여인’을 뜻한다. 헤시오도스의 《신통기》에서는 ‘아름다운 뺨을 지녔으나 태생부터 백발인 자매’로 짧게 등장했고, 이후 아이스킬로스의 비극 《결박된 프로메테우스》와 아폴로도로스의 《비블리오테케》에서 하나의 눈과 이빨을 나눠 쓰는 흉측한 노파 삼자매(포르키데스) 도상이 확립됐다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '영웅 페르세우스가 메두사의 목을 베기 위해 고르곤들의 거처와 마법 도구(날개 달린 신발·하데스의 투구·주머니)를 지닌 님프들의 위치를 알아내려 했을 때, 오직 그라이아이만이 그 비밀을 알고 있었다. 페르세우스는 자매들이 하나의 눈을 건네받는 찰나를 노려 눈을 낚아챈 뒤, 길을 가르쳐 주지 않으면 호수에 던져 버리겠다고 위협해 답을 받아 냈다.'
+          "title": "전승",
+          "paragraphs": [
+            "영웅 페르세우스가 메두사의 목을 베기 위해 고르곤들의 거처와 마법 도구(날개 달린 신발·하데스의 투구·주머니)를 지닌 님프들의 위치를 알아내려 했을 때, 오직 그라이아이만이 그 비밀을 알고 있었다. 페르세우스는 자매들이 하나의 눈을 건네받는 찰나를 노려 눈을 낚아챈 뒤, 길을 가르쳐 주지 않으면 호수에 던져 버리겠다고 위협해 답을 받아 냈다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '에드워드 번-존스의 1892년 연작 회화를 거쳐 영화 《타이탄의 멸망》(1981·2010), 디즈니 《헤라클레스》(운명의 여신 모이라이와 결합), 소설 《퍼시 잭슨》 시리즈 등에서 눈 하나를 주고받는 기괴한 삼자매 예언자 원형으로 널리 차용된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "에드워드 번-존스의 1892년 연작 회화를 거쳐 영화 《타이탄의 멸망》(1981·2010), 디즈니 《헤라클레스》(운명의 여신 모이라이와 결합), 소설 《퍼시 잭슨》 시리즈 등에서 눈 하나를 주고받는 기괴한 삼자매 예언자 원형으로 널리 차용된다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Graeae', url: 'https://en.wikipedia.org/wiki/Graeae' },
-        { label: 'Wikimedia Commons — Edward Burne-Jones, Perseus and the Graiae (1892)', url: 'https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg' }
+      "refs": [
+        {
+          "label": "Wikipedia — Graeae",
+          "url": "https://en.wikipedia.org/wiki/Graeae"
+        },
+        {
+          "label": "Wikimedia Commons — Edward Burne-Jones, Perseus and the Graiae (1892)",
+          "url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg"
+        }
       ]
-    }
+    },
+    "hidden": false
   },
   {
-    id: 'xiwangmu',
-    no: 330,
-    nameKo: '서왕모',
-    nameEn: 'XIWANGMU',
-    nameOrig: '西王母',
-    aliases: ['곤륜 여신', 'Xiwangmu', 'Queen Mother of the West', '세이오보'],
-    region: 'east-asia',
-    regionLabel: 'CHINA',
-    caseType: 'entity',
-    tags: ['중국', '신격', '괴수'],
-    summary: '후대에는 불로 복숭아의 도교 여선으로 순화되었으나, 《산해경》 원전에서는 표범 꼬리와 호랑이 이빨을 지니고 천상의 역병과 형벌을 주관하던 고대 중국의 반인반수 여신.',
-    culture: ['중국 신화', '도교'],
-    origin: {
-      firstRecorded: '상대 갑골문 ‘서모(西母)’ 및 《산해경》 서산경·대황서경 (기원전 4~2세기)',
-      culture: '고대 중국 서북 곤륜산 신화 → 도교 최고 여신 체계',
-      spread: '중국·한국·일본 등 동아시아 전역',
-      certainty: 'confirmed'
-    },
-    relations: [
-      { targetId: 'taotie', type: 'influenced_by', confidence: 'probable', note: '동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함' },
-      { targetId: 'samjogo', type: 'influenced_by', confidence: 'confirmed', note: '서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음' }
+    "id": "xiwangmu",
+    "no": 330,
+    "nameKo": "서왕모",
+    "nameEn": "XIWANGMU",
+    "nameOrig": "西王母",
+    "aliases": [
+      "곤륜 여신",
+      "Xiwangmu",
+      "Queen Mother of the West",
+      "세이오보"
     ],
-    relatedIds: ['taotie', 'samjogo'],
-    ready: true,
-    red: {
-      image: 'media/red/xiwangmu.webp',
-      epigraph: '호랑이 이빨과 표범 꼬리로 천상의 역병을 다스렸다.',
-      paragraphs: [
-        '고산 석굴 유적 출입구를 비추는 야간 보안 카메라에 해 질 녘 짙은 붉은 노을 아래 낯선 여인이 포착됐다. 헝클어진 긴 검은 머리 위로 옥으로 깎은 굵은 머리장식이 꽂혀 있었고, 어두운 옷자락 뒤로 길고 얼룩진 표범 꼬리가 돌계단 위를 느리게 쓸고 지나갔다.',
-        '카메라 쪽을 돌아보며 입을 벌린 순간 날카로운 호랑이 송곳니가 드러났으며, 그날 밤 인근 고원 마을 가축 떼에 원인 모를 호흡기 역병이 번졌으나 당국은 황사 탓으로 보고서를 마감했다.'
+    "region": "east-asia",
+    "regionLabel": "CHINA",
+    "caseType": "entity",
+    "tags": [
+      "중국",
+      "신격",
+      "괴수"
+    ],
+    "summary": "후대에는 불로 복숭아의 도교 여선으로 순화되었으나, 《산해경》 원전에서는 표범 꼬리와 호랑이 이빨을 지니고 천상의 역병과 형벌을 주관하던 고대 중국의 반인반수 여신.",
+    "culture": [
+      "중국 신화",
+      "도교"
+    ],
+    "origin": {
+      "firstRecorded": "상대 갑골문 ‘서모(西母)’ 및 《산해경》 서산경·대황서경 (기원전 4~2세기)",
+      "culture": "고대 중국 서북 곤륜산 신화 → 도교 최고 여신 체계",
+      "spread": "중국·한국·일본 등 동아시아 전역",
+      "certainty": "confirmed"
+    },
+    "relations": [
+      {
+        "targetId": "taotie",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함"
+      },
+      {
+        "targetId": "samjogo",
+        "type": "influenced_by",
+        "confidence": "confirmed",
+        "note": "서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음"
+      }
+    ],
+    "relatedIds": [
+      "taotie",
+      "samjogo"
+    ],
+    "ready": true,
+    "red": {
+      "image": "media/red/xiwangmu.webp",
+      "epigraph": "재앙을 거두는 손과 내리는 손은 같다.",
+      "paragraphs": [
+        "고산 석굴 출입구의 야간 보안 화면에 해 질 녘 긴 머리장식을 꽂은 여인이 돌계단을 오르는 장면이 스쳤다. 입을 벌린 짧은 순간 송곳니만 희게 드러났을 뿐, 출입문 개폐 기록에는 아무 반응도 없었다.",
+        "사흘간 인근 마을 가축 수백 마리가 폐사했으나 방역 당국은 계절성 감염으로 종결했다."
       ]
     },
-    blue: {
-      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic18_-_%E8%A5%BF%E7%8E%8B%E6%AF%8D%E5%9C%96%EF%BC%88%E6%AD%A4%E5%9C%96%E6%93%9A%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83%EF%BC%89.png (Public domain)
-      image: 'media/blue/xiwangmu.webp',
-      caption: '청대 《고금도서집성》 신이전 〈서왕모도〉(《삼재도회》 기반) 목판화 (Public Domain)',
-      sections: [
+    "blue": {
+      "image": "media/blue/xiwangmu.webp",
+      "caption": "청대 《고금도서집성》 신이전 〈서왕모도〉(《삼재도회》 기반) 목판화 (Public Domain)",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '서왕모(西王母)는 고대 중국 서쪽 끝 곤륜산(또는 옥산)의 동굴에 거처하며 천상의 재앙·역병·형벌과 불사의 영약을 함께 관장한 여신이다.',
-            '《산해경》 원전에서는 사람의 형상에 표범의 꼬리와 호랑이의 이빨을 지니고 헝클어진 머리에 옥승(玉勝)을 꽂은 채 날카롭게 휘파람을 부는 야성적 반인반수로 기록되었으나, 한대 이후 도교가 성립하며 자애로운 최고 여선으로 도상이 순화되었다.'
+          "title": "개요",
+          "paragraphs": [
+            "서왕모(西王母)는 고대 중국 서쪽 끝 곤륜산(또는 옥산)의 동굴에 거처하며 천상의 재앙·역병·형벌과 불사의 영약을 함께 관장한 여신이다.",
+            "《산해경》 원전에서는 사람의 형상에 표범의 꼬리와 호랑이의 이빨을 지니고 헝클어진 머리에 옥승(玉勝)을 꽂은 채 날카롭게 휘파람을 부는 야성적 반인반수로 기록되었으나, 한대 이후 도교가 성립하며 자애로운 최고 여선으로 도상이 순화되었다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '상나라 갑골문에 제사 대상으로 등장하는 ‘서모(西母)’에서 기원을 찾는 학설이 유력하며, 《산해경》 〈서산경〉에서 “모양은 사람 같으나 표범 꼬리에 호랑이 이빨을 지니고 휘파람을 잘 불며, 하늘의 여(厲, 역병)와 오잔(五殘, 형벌)을 주관한다”고 최초의 구체적 모습을 적었다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "상나라 갑골문에 제사 대상으로 등장하는 ‘서모(西母)’에서 기원을 찾는 학설이 유력하며, 《산해경》 〈서산경〉에서 “모양은 사람 같으나 표범 꼬리에 호랑이 이빨을 지니고 휘파람을 잘 불며, 하늘의 여(厲, 역병)와 오잔(五殘, 형벌)을 주관한다”고 최초의 구체적 모습을 적었다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '《산해경》과 한대 화상석에서는 세 마리 푸른 새(삼청조)가 그녀에게 먹을 것을 나르고, 달의 두꺼비와 약 찧는 옥토끼·구미호가 곁을 지키는 불사 세계의 주재자로 그려진다. 영웅 예(羿)에게 불사약을 내렸다가 항아가 훔쳐 달로 달아난 이야기와, 주 목왕·한 무제에게 삼천 년에 한 번 열리는 불로 복숭아(반도)를 하사한 일화가 널리 전한다.'
+          "title": "전승",
+          "paragraphs": [
+            "《산해경》과 한대 화상석에서는 세 마리 푸른 새(삼청조)가 그녀에게 먹을 것을 나르고, 달의 두꺼비와 약 찧는 옥토끼·구미호가 곁을 지키는 불사 세계의 주재자로 그려진다. 영웅 예(羿)에게 불사약을 내렸다가 항아가 훔쳐 달로 달아난 이야기와, 주 목왕·한 무제에게 삼천 년에 한 번 열리는 불로 복숭아(반도)를 하사한 일화가 널리 전한다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '도교 신앙의 요지(瑤池) 여선 이미지가 대중적으로 굳어졌으나, 최근 《산해경》 원전 연구가 확산되며 《여신전생》 시리즈와 동아시아 다크 판타지에서 호랑이 이빨과 표범 꼬리를 지닌 고대 재앙·불사 여신의 이중 면모로 다시 조명되고 있다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "도교 신앙의 요지(瑤池) 여선 이미지가 대중적으로 굳어졌으나, 최근 《산해경》 원전 연구가 확산되며 《여신전생》 시리즈와 동아시아 다크 판타지에서 호랑이 이빨과 표범 꼬리를 지닌 고대 재앙·불사 여신의 이중 면모로 다시 조명되고 있다."
           ]
         }
       ],
-      refs: [
-        { label: 'Wikipedia — Queen Mother of the West', url: 'https://en.wikipedia.org/wiki/Queen_Mother_of_the_West' },
-        { label: 'Wikimedia Commons — 고금도서집성 〈서왕모도〉', url: 'https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic18_-_%E8%A5%BF%E7%8E%8B%E6%AF%8D%E5%9C%96%EF%BC%88%E6%AD%A4%E5%9C%96%E6%93%9A%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83%EF%BC%89.png' }
+      "refs": [
+        {
+          "label": "Wikipedia — Queen Mother of the West",
+          "url": "https://en.wikipedia.org/wiki/Queen_Mother_of_the_West"
+        },
+        {
+          "label": "Wikimedia Commons — 고금도서집성 〈서왕모도〉",
+          "url": "https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic18_-_%E8%A5%BF%E7%8E%8B%E6%AF%8D%E5%9C%96%EF%BC%88%E6%AD%A4%E5%9C%96%E6%93%9A%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83%EF%BC%89.png"
+        }
       ]
-    }
+    },
+    "hidden": false
   }
 ];
 
