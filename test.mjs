@@ -14,7 +14,12 @@ assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
 assert.equal(CASE_TYPES.length, 5, 'Expected 5 canonical observation case types');
 assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
+assert.ok(CULTURE_TAGS.includes('아프리카'), 'Expected 아프리카 in CULTURE_TAGS');
+assert.ok(CULTURE_TAGS.includes('오세아니아'), 'Expected 오세아니아 in CULTURE_TAGS');
 assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'americas'), 'Expected americas in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'africa'), 'Expected africa in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'oceania'), 'Expected oceania in REGIONS');
 assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types');
 assert.equal(Object.keys(CERTAINTY_LEVELS).length, 4, 'Expected 4 certainty levels');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
@@ -24,7 +29,7 @@ assert.equal(TRAIT_TAGS.includes('금기'), false, 'Deprecated tag 금기 should
 
 const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
-assert.equal(tagSet.size, 24, 'Expected 24 unified tags (10 culture + 12 type + 2 trait)');
+assert.equal(tagSet.size, 26, 'Expected 26 unified tags (12 culture + 12 type + 2 trait)');
 
 for (const e of ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);

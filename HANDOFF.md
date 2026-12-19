@@ -97,11 +97,11 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ## 4. 확정된 태그·권역·관측 유형·기원·관계 체계 (`dist/entries.js`)
 
-- **3축 단일 단어 통합 태그 (24종)**:
-  - **문화권 (`CULTURE_TAGS`, 10종)**: `한국`, `일본`, `중국`, `인도`, `이집트`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`
+- **3축 단일 단어 통합 태그 (26종)**:
+  - **문화권 (`CULTURE_TAGS`, 12종)**: `한국`, `일본`, `중국`, `인도`, `이집트`, `그리스`, `북유럽`, `유럽`, `중동`, `아메리카`, `아프리카`, `오세아니아`
   - **유형 (`TYPE_TAGS`, 12종)**: `신격`, `악마`, `괴수`, `드래곤`, `거인`, `키메라`, `괴조`, `수생`, `요정`, `언데드`, `유령`, `유물` (`인물`·`장소` 삭제됨)
   - **성질 (`TRAIT_TAGS`, 2종)**: `변신`, `괴담` (`자연`·`금기` 삭제됨)
-- **권역 필터 (`REGIONS`, 9종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas-other`(아메리카)
+- **권역 필터 (`REGIONS`, 11종)**: `all`(전체) · `east-asia`(동아시아) · `south-asia`(인도) · `egypt`(이집트) · `greco-roman`(그리스) · `nordic`(북유럽) · `europe`(유럽) · `middle-east`(중동) · `americas`(아메리카) · `africa`(아프리카) · `oceania`(오세아니아)
 - **관측 유형 (`CASE_TYPES` / `caseType`, 5종)**: `entity`(개체) · `phenomenon`(현상) · `site`(장소) · `artifact`(유물) · `remnant`(잔해) — 원전 본질 기준 분류 및 `사전 탐색`·`무작위 열람 필터` UI 연동(기존 24종 태그 및 형제 저장소 코어 계약 유지)
 - **비교민속학 메타 (`aliases` · `traditions` · `culture` · `origin` · `relations`, 블루 모드 중심)**:
   - `aliases` *(선택)*: 동일 존재의 다문화·다언어 별칭 배열(예: `['해태', '해치', 'Xiezhi', 'Haetae', '시에즈']`). `filterEntries`는 `nameKo`·`nameEn`·`nameOrig`·`aliases`·`summary`·`tags`를 모두 검색 대상으로 포함하며, 한글 별칭 역시 레드 본문 직접 노출 금지 대상이다.

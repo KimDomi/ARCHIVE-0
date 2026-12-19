@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=4d9826690366';
+} from './entries.js?v=6e916acc4c9c';
 import { PLATE_DIMS } from './plate-dims.js?v=746ffb206258';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
@@ -393,7 +393,8 @@ function toggleFilterTag(currentTags, nextTag) {
 function normalizeRandomFilter(raw) {
   const status = VALID_RANDOM_STATUSES.has(raw?.readStatus) ? raw.readStatus : 'all';
   const readStatus = status === 'hidden' && !devMode ? 'all' : status;
-  const region = raw?.region && REGIONS.some((r) => r.id === raw.region) ? raw.region : 'all';
+  const rawRegion = raw?.region === 'americas-other' ? 'americas' : raw?.region;
+  const region = rawRegion && REGIONS.some((r) => r.id === rawRegion) ? rawRegion : 'all';
   const caseType = raw?.caseType && CASE_TYPES.some((c) => c.id === raw.caseType) ? raw.caseType : 'all';
   const tags = normalizeFilterTags(raw?.tags, raw?.tag);
   return { readStatus, region, caseType, tags };
@@ -1336,7 +1337,7 @@ const REGION_ISO_MAP = {
   OCEANIA: 'OC',
   // Canonical region ID fallbacks & Korean labels
   'east-asia': 'EA', 'south-asia': 'IN', egypt: 'EG', 'greco-roman': 'GR',
-  nordic: 'NO', europe: 'EU', 'middle-east': 'ME', 'americas-other': 'AM',
+  nordic: 'NO', europe: 'EU', 'middle-east': 'ME', americas: 'AM', 'americas-other': 'AM', africa: 'AF', oceania: 'OC',
   '일본': 'JP', '한국': 'KR', '중국': 'CN', '그리스': 'GR', '북유럽': 'NO',
   '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'NA', '남미': 'SA',
   '중동': 'ME', '이집트': 'EG', '아프리카': 'AF', '인도': 'IN', '동남아': 'SEA', '오세아니아': 'OC'
