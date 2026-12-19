@@ -4361,7 +4361,7 @@ export const ENTRIES = [
         }
       ]
     },
-    "hidden": false,
+    "hidden": true,
     "aliases": []
   },
   {
