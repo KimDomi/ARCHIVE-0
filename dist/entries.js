@@ -12679,76 +12679,87 @@ export const ENTRIES = [
     }
   },
   {
-    id: 'curupira',
-    no: 190,
-    nameKo: '쿠루피라',
-    nameEn: 'CURUPIRA',
-    nameOrig: 'Curupira / Kurupira',
-    aliases: ['쿠루피라', '카이포라', 'Kurupira'],
-    region: 'americas-other',
-    regionLabel: 'SOUTH AMERICA',
-    caseType: 'entity',
-    tags: ['아메리카', '요정', '괴담'],
-    summary: '두 발이 정반대 뒤쪽으로 완전히 돌아가 있어 추적자들을 밀림 깊은 곳으로 미혹하고 밀렵꾼을 응징한다는 브라질 아마존의 숲 수호 괴이.',
-    culture: ['브라질 투피(Tupi) 원주민·아마존 민속'],
-    origin: {
-      firstRecorded: '1560년 예수회 선교사 조제 지 안시에타(José de Anchieta) 서한 기록',
-      culture: '브라질 투피-과라니 원주민 열대우림 수호 신앙',
-      spread: '브라질 아마존 및 남미 열대우림 전역',
-      certainty: 'confirmed'
+    "id": "curupira",
+    "no": 190,
+    "nameKo": "쿠루피라",
+    "nameEn": "CURUPIRA",
+    "nameOrig": "Curupira / Kurupira",
+    "aliases": [
+      "쿠루피라",
+      "카이포라",
+      "Kurupira"
+    ],
+    "region": "americas-other",
+    "regionLabel": "SOUTH AMERICA",
+    "caseType": "entity",
+    "tags": [
+      "아메리카",
+      "요정",
+      "괴담"
+    ],
+    "summary": "두 발이 정반대 뒤쪽으로 완전히 돌아가 있어 추적자들을 밀림 깊은 곳으로 미혹하고 밀렵꾼을 응징한다는 브라질 아마존의 숲 수호 괴이.",
+    "culture": [
+      "브라질 투피(Tupi) 원주민·아마존 민속"
+    ],
+    "origin": {
+      "firstRecorded": "1560년 예수회 선교사 조제 지 안시에타(José de Anchieta) 서한 기록",
+      "culture": "브라질 투피-과라니 원주민 열대우림 수호 신앙",
+      "spread": "브라질 아마존 및 남미 열대우림 전역",
+      "certainty": "confirmed"
     },
-    relations: [],
-    relatedIds: [],
-    ready: true,
-    red: {
-      image: 'media/red/curupira.webp',
-      epigraph: '발자국의 발끝이 뒤를 향한다면 그 길은 출구가 아니다.',
-      paragraphs: [
-        '불법 벌목 구역 늪가에서 회수된 밀렵꾼의 액션캠은 사흘 치 기록이 같은 나무 둘레를 맴도는 장면뿐이었다.',
-        '마지막 컷 진흙밭에 찍힌 맨발 자국은 발뒤꿈치가 앞을, 발가락이 뒤를 향하고 있었고, 나무 기둥 뒤 어둠에서 아이 키만 한 붉은 머리의 사내가 거꾸로 꺾인 발로 숲 안쪽을 향해 달려가고 있었다.'
+    "relations": [],
+    "relatedIds": [],
+    "ready": true,
+    "red": {
+      "image": "media/red/curupira.webp",
+      "epigraph": "발자국의 발끝이 뒤를 향한다면 그 길은 출구가 아니다.",
+      "paragraphs": [
+        "불법 벌목 구역 늪가에서 회수된 밀렵꾼의 액션캠은 사흘 치 기록이 같은 나무 둘레를 맴도는 장면뿐이었다.",
+        "마지막 컷 진흙밭에 찍힌 맨발 자국은 발뒤꿈치가 앞을, 발가락이 뒤를 향하고 있었고, 나무 기둥 뒤 어둠에서 아이 키만 한 붉은 머리의 사내가 거꾸로 꺾인 발로 숲 안쪽을 향해 달려가고 있었다."
       ]
     },
-    blue: {
-      image: null,
-      missingReason: '쿠루피라는 1560년 안시에타 선교사의 문헌 기록과 아마존 구비 민속으로 전승되었으나, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 확보되지 않아 도판을 비워 두었다.',
-      sections: [
+    "blue": {
+      "image": null,
+      "missingReason": "쿠루피라는 1560년 안시에타 선교사의 문헌 기록과 아마존 구비 민속으로 전승되었으나, 위키미디어 공용에 퍼블릭 도메인·CC로 검증된 고전 단독 삽화가 확보되지 않아 도판을 비워 두었다.",
+      "sections": [
         {
-          title: '개요',
-          paragraphs: [
-            '쿠루피라(Curupira)는 브라질 아마존 열대우림의 동식물을 수호하는 전승 속 숲의 정령이자 괴이다.',
-            '작은 체구에 불타는 듯한 붉은 머리칼을 지녔으며, 무엇보다 두 발이 발목에서 180도 뒤로 돌아가 발가락이 뒤쪽을 향하고 있어 추적자를 정반대 밀림으로 미혹하고 밀렵꾼을 응징하는 기이한 특징으로 알려져 있다.'
+          "title": "개요",
+          "paragraphs": [
+            "쿠루피라(Curupira)는 브라질 아마존 열대우림의 동식물을 수호하는 전승 속 숲의 정령이자 괴이다.",
+            "작은 체구에 불타는 듯한 붉은 머리칼을 지녔으며, 무엇보다 두 발이 발목에서 180도 뒤로 돌아가 발가락이 뒤쪽을 향하고 있어 추적자를 정반대 밀림으로 미혹하고 밀렵꾼을 응징하는 기이한 특징으로 알려져 있다."
           ]
         },
         {
-          title: '어원과 유래',
-          paragraphs: [
-            '브라질 원주민 투피(Tupi)어에서 비롯했으며, ‘물집으로 덮인 몸’ 또는 ‘소년의 몸’을 뜻한다는 설이 전한다. 1560년 5월 예수회 선교사 조제 지 안시에타가 상비센치에서 보낸 서한에 원주민들이 숲속에서 사람을 때리고 미치게 만드는 악령 ‘코루피라(Corupira)’를 두려워해 깃털과 화살을 바친다는 최초의 문헌 기록이 남아 있다.'
+          "title": "어원과 유래",
+          "paragraphs": [
+            "브라질 원주민 투피(Tupi)어에서 비롯했으며, ‘물집으로 덮인 몸’ 또는 ‘소년의 몸’을 뜻한다는 설이 전한다. 1560년 5월 예수회 선교사 조제 지 안시에타가 상비센치에서 보낸 서한에 원주민들이 숲속에서 사람을 때리고 미치게 만드는 악령 ‘코루피라(Corupira)’를 두려워해 깃털과 화살을 바친다는 최초의 문헌 기록이 남아 있다."
           ]
         },
         {
-          title: '전승',
-          paragraphs: [
-            '쿠루피라는 뒤로 돌아간 발로 발자국을 남겨 밀렵꾼이나 벌목꾼이 발자국을 따라가면 정반대 방향의 밀림 미로 속으로 빠져 영영 길을 잃게 만든다. 또한 날카로운 휘파람 소리로 방향 감각을 교란하고, 필요 이상으로 짐승을 사냥하거나 어미와 새끼를 해치는 자에게는 가혹한 저주를 내린다고 전해진다.'
+          "title": "전승",
+          "paragraphs": [
+            "쿠루피라는 뒤로 돌아간 발로 발자국을 남겨 밀렵꾼이나 벌목꾼이 발자국을 따라가면 정반대 방향의 밀림 미로 속으로 빠져 영영 길을 잃게 만든다. 또한 날카로운 휘파람 소리로 방향 감각을 교란하고, 필요 이상으로 짐승을 사냥하거나 어미와 새끼를 해치는 자에게는 가혹한 저주를 내린다고 전해진다."
           ]
         },
         {
-          title: '현대 미디어에서의 변주',
-          paragraphs: [
-            '브라질에서 환경 보호와 생태계의 상징적 민속 캐릭터로 사랑받으며, 넷플릭스 시리즈 《인비저블 시티(Cidade Invisível)》를 비롯해 남미 판타지 문학·애니메이션·게임에서 열대우림의 수호 괴이로 재해석된다.'
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "브라질에서 환경 보호와 생태계의 상징적 민속 캐릭터로 사랑받으며, 넷플릭스 시리즈 《인비저블 시티(Cidade Invisível)》를 비롯해 남미 판타지 문학·애니메이션·게임에서 열대우림의 수호 괴이로 재해석된다."
           ]
         }
       ],
-      refs: [
+      "refs": [
         {
-          label: 'Wikipedia — Curupira',
-          url: 'https://en.wikipedia.org/wiki/Curupira'
+          "label": "Wikipedia — Curupira",
+          "url": "https://en.wikipedia.org/wiki/Curupira"
         },
         {
-          label: 'Wikipédia (PT) — Curupira',
-          url: 'https://pt.wikipedia.org/wiki/Curupira'
+          "label": "Wikipédia (PT) — Curupira",
+          "url": "https://pt.wikipedia.org/wiki/Curupira"
         }
       ]
-    }
+    },
+    "hidden": true
   },
   {
     id: 'taniwha',
