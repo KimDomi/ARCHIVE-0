@@ -1,15 +1,15 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=dd01862c5bff';
-import { PLATE_DIMS } from './plate-dims.js?v=653498996e81';
-import { icon } from './icons.js?v=3677a356871b';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f7450d35cf56';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=1ac2137e14f6';
+} from './entries.js?v=f753bcf85ca9';
+import { PLATE_DIMS } from './plate-dims.js?v=0c2e39aa45c9';
+import { icon } from './icons.js?v=297f950fa0d3';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
-} from './native.js?v=28f341fc6c39';
+} from './native.js?v=882d3bd80c3a';
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
@@ -205,6 +205,18 @@ function loadDictionaryGridDensity() {
 function saveDictionaryGridDensity(density) {
   try { localStorage.setItem(DICT_GRID_DENSITY_KEY, density === 'compact' ? 'compact' : 'default'); } catch {}
 }
+const DICT_SORT_KEY = 'archive0-dict-sort-v1';
+function loadDictionarySort() {
+  try {
+    const saved = localStorage.getItem(DICT_SORT_KEY);
+    return saved === 'ko' || saved === 'seq' ? saved : 'en';
+  } catch {
+    return 'en';
+  }
+}
+function saveDictionarySort(sort) {
+  try { localStorage.setItem(DICT_SORT_KEY, sort === 'ko' || sort === 'seq' ? sort : 'en'); } catch {}
+}
 
 const MODE_HINT_SEEN_KEY = 'archive0-mode-hint-v1';
 let modeHintSeen = loadModeHintSeen();
@@ -324,7 +336,7 @@ const app = {
   tags: [],
   query: '',
   searchScope: 'all',         // 'all' | 'title' | 'body'
-  sort: 'en',                 // 'en' | 'ko' | 'seq'
+  sort: loadDictionarySort(), // 'en' | 'ko' | 'seq'
   galleryPage: 1
 };
 
@@ -2982,6 +2994,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'set-sort') {
     const nextSort = actionEl.dataset.sort;
     app.sort = nextSort === 'ko' || nextSort === 'seq' ? nextSort : 'en';
+    saveDictionarySort(app.sort);
     displayMenuOpen = false;
     updateDictionaryResults();
     if (event.detail > 0) document.getElementById('display-menu-btn')?.blur();
