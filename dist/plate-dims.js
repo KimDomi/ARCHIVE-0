@@ -692,6 +692,10 @@ export const PLATE_DIMS = {
     590,
     584
   ],
+  "media/blue/nurikabe.webp": [
+    1200,
+    899
+  ],
   "media/blue/ohaguro-bettari.webp": [
     400,
     505
@@ -3897,6 +3901,10 @@ export const PLATE_DIMS = {
     475
   ],
   "media/thumbs/nure-onna-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/nurikabe-blue.webp": [
     480,
     360
   ],
