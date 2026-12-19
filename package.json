@@ -10,6 +10,7 @@
     "check": "node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts-media.mjs && npm test",
     "deploy": "node scripts-versions.mjs && wrangler deploy",
     "android:sync": "node scripts-versions.mjs && cap sync android",
+    "stats": "node scripts-stats.mjs",
     "test": "node test.mjs && node test-backup.mjs && node test-native.mjs"
   },
   "devDependencies": {

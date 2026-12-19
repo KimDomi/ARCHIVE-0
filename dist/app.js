@@ -1,15 +1,15 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=ef6289984401';
-import { PLATE_DIMS } from './plate-dims.js?v=11bec6e67f7a';
-import { icon } from './icons.js?v=3677a356871b';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f7450d35cf56';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=1ac2137e14f6';
+} from './entries.js?v=5c5e0cdbdfc6';
+import { PLATE_DIMS } from './plate-dims.js?v=630df2be8174';
+import { icon } from './icons.js?v=297f950fa0d3';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
-} from './native.js?v=28f341fc6c39';
+} from './native.js?v=882d3bd80c3a';
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
@@ -1336,7 +1336,7 @@ const REGION_ISO_MAP = {
   'SOUTHERN AFRICA': 'ZA',
   OCEANIA: 'OC',
   // Canonical region ID fallbacks & Korean labels
-  'east-asia': 'EA', 'south-asia': 'IN', egypt: 'EG', 'greco-roman': 'GR',
+  'east-asia': 'EA', 'south-asia': 'IN', 'southeast-asia': 'SEA', egypt: 'EG', 'greco-roman': 'GR',
   nordic: 'NO', europe: 'EU', 'middle-east': 'ME', americas: 'AM', 'americas-other': 'AM', africa: 'AF', oceania: 'OC',
   '일본': 'JP', '한국': 'KR', '중국': 'CN', '그리스': 'GR', '북유럽': 'NO',
   '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'NA', '남미': 'SA',

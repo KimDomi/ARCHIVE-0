@@ -1,5 +1,5 @@
-export const CULTURE_TAGS = ['한국', '일본', '중국', '인도', '이집트', '그리스', '북유럽', '유럽', '중동', '아메리카', '아프리카', '오세아니아'];
-export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '요정', '언데드', '유령', '유물'];
+export const CULTURE_TAGS = ['한국', '일본', '중국', '인도', '동남아', '이집트', '그리스', '북유럽', '유럽', '중동', '아메리카', '아프리카', '오세아니아'];
+export const TYPE_TAGS = ['신격', '악마', '괴수', '드래곤', '거인', '키메라', '괴조', '수생', '정령', '식생', '언데드', '유령', '유물'];
 export const TRAIT_TAGS = ['변신', '괴담'];
 export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
 
@@ -7,6 +7,7 @@ export const REGIONS = [
   { id: 'all', label: '전체' },
   { id: 'east-asia', label: '동아시아' },
   { id: 'south-asia', label: '인도' },
+  { id: 'southeast-asia', label: '동남아' },
   { id: 'egypt', label: '이집트' },
   { id: 'greco-roman', label: '그리스' },
   { id: 'nordic', label: '북유럽' },
@@ -51,7 +52,7 @@ export const ENTRIES = [
     nameOrig: 'Ζεύς / Zeus',
     region: 'greco-roman',
     regionLabel: 'GREECE',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['그리스', '신격', '변신'],
     summary: '폭풍과 백조·황소의 형상으로 내려와 필멸자의 삶에 개입하는 천공의 신격.',
     culture: ['고대 그리스'],
@@ -284,7 +285,7 @@ export const ENTRIES = [
     nameOrig: '天照大御神',
     region: 'east-asia',
     regionLabel: 'JAPAN',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['일본', '신격'],
     summary: '바위 동굴 뒤로 숨는 순간 세상의 모든 빛을 거두어 암흑으로 가두는 태양의 주재신.',
     culture: ['일본 신토'],
@@ -872,7 +873,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "유럽",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.",
@@ -1723,7 +1724,7 @@ export const ENTRIES = [
     "nameOrig": "Inpu / Ἄνουβις",
     "region": "egypt",
     "regionLabel": "EGYPT",
-    "caseType": "phenomenon",
+    "caseType": "entity",
     "tags": [
       "이집트",
       "신격"
@@ -2326,7 +2327,7 @@ export const ENTRIES = [
     "nameOrig": "Rꜥ / Ra",
     "region": "egypt",
     "regionLabel": "EGYPT",
-    "caseType": "phenomenon",
+    "caseType": "entity",
     "tags": [
       "이집트",
       "신격"
@@ -3201,7 +3202,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'SLAVIC',
     caseType: 'entity',
-    tags: ['유럽', '요정', '변신'],
+    tags: ['유럽', '정령', '변신'],
     summary: '숲 안에서는 나무만큼 커지고 풀밭에서는 풀잎만큼 작아지며 휘파람과 지인의 목소리로 길손을 유인해 길을 잃게 만드는 슬라브 숲의 정령.',
     culture: ['슬라브·러시아 민간 숲 정령 전승'],
     origin: {
@@ -3605,7 +3606,7 @@ export const ENTRIES = [
     region: 'middle-east',
     regionLabel: 'MIDDLE EAST',
     caseType: 'remnant',
-    tags: ['중동', '거인'],
+    tags: ['중동'],
     summary: '인류가 하늘에 닿으려 시날 평야에 쌓아 올렸으나 신의 개입으로 언어가 흩어지며 미완의 폐허로 남았다는 구약성경 속 거대 탑 잔해.',
     culture: ['고대 근동 메소포타미아 지구라트 건축', '구약성경 창세기 전승'],
     origin: {
@@ -3673,7 +3674,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'remnant',
-    tags: ['그리스', '유물'],
+    tags: ['그리스'],
     summary: '크레타 미궁을 탈출하려 새 깃털과 밀랍으로 빚었으나 태양 가까이 날아오른 오만 끝에 바다 위로 녹아 흩어졌다는 인공 날개 잔해.',
     culture: ['고대 그리스·로마 신화(오비디우스 《변신 이야기》)'],
     origin: {
@@ -4431,7 +4432,7 @@ export const ENTRIES = [
     nameOrig: 'राहु / Rāhu',
     region: 'south-asia',
     regionLabel: 'INDIA',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['인도', '신격'],
     summary: '불멸의 감로수를 훔쳐 마시다 목이 잘린 뒤에도 허공을 떠돌며 해와 달을 삼켜 일식·월식을 일으킨다는 그림자 존재.',
     culture: ['인도 힌두·베다 천문학(나바그라하) 및 불교(나후라) 전승'],
@@ -4571,7 +4572,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'site',
-    tags: ['그리스', '유물'],
+    tags: ['그리스'],
     summary: '반우반인 괴물 미노타우로스를 가두기 위해 장인 다이달로스가 한 번 들어가면 빠져나올 수 없게 지었다는 크레타의 미궁.',
     culture: ['고대 크레타·그리스 신화'],
     origin: {
@@ -4642,7 +4643,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'remnant',
-    tags: ['그리스', '유물'],
+    tags: ['그리스'],
     summary: '동심원 운하와 오리할콘 성벽을 두른 채 번영하다 오만에 빠져 하룻밤 지진 끝에 대양 밑으로 가라앉았다는 전설의 섬.',
     culture: ['고대 그리스 플라톤 문헌 및 근현대 해양 전승'],
     origin: {
@@ -4712,8 +4713,7 @@ export const ENTRIES = [
     "caseType": "artifact",
     "tags": [
       "이집트",
-      "유물",
-      "신격"
+      "유물"
     ],
     "summary": "세트와의 혈투 중 여섯 조각으로 찢겼으나 토트의 치유로 온전해진 뒤 산 자와 망자를 지키는 호부가 된 고대 이집트의 신성한 눈.",
     "culture": [
@@ -4894,7 +4894,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "한국",
-      "요정",
+      "정령",
       "변신",
       "괴담"
     ],
@@ -4978,7 +4978,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "일본",
-      "요정",
+      "정령",
       "변신",
       "괴담"
     ],
@@ -5080,7 +5080,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "인도",
-      "요정"
+      "정령"
     ],
     "summary": "깊은 숲과 연못, 땅속 보물을 지키며 숭배와 두려움을 함께 받다가, 불교의 팔부신중 ‘야차’로까지 이어진 남아시아의 자연 정령.",
     "culture": [
@@ -5510,7 +5510,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'phenomenon',
-    tags: ['유럽', '요정', '괴담'],
+    tags: ['유럽', '정령', '괴담'],
     summary: '바다와 빙해의 수평선 위로 공중 누각과 거꾸로 매달린 유령 함선을 띄워 선원들을 암초로 유인한다는 요정 여왕 모건의 신기루 현상.',
     culture: ['이탈리아 남부 메시나 해협 뱃사람 민속 및 아서왕 마녀 전설'],
     origin: {
@@ -5578,7 +5578,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'phenomenon',
-    tags: ['북유럽', '신격'],
+    tags: ['북유럽'],
     summary: '인간의 땅 미드가르드와 신들의 요새 아스가르드를 잇는 붉은 불꽃의 무지개 다리이자, 종말의 날 무스펠의 자식들 발밑에서 무너져 내리는 우주 경계.',
     culture: ['북유럽 에다(Edda) 우주론 및 라그나로크 종말 전승'],
     origin: {
@@ -5647,7 +5647,7 @@ export const ENTRIES = [
     nameOrig: 'Tzitzimimeh',
     region: 'americas',
     regionLabel: 'MESOAMERICA',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['아메리카', '악마', '언데드'],
     summary: '개기일식으로 태양이 어둠에 갇히거나 52년 주기의 시대가 끝날 때, 깃털과 해골 모습으로 하늘에서 내려와 지상의 인간을 집어삼킨다는 아즈텍의 별 악령.',
     culture: ['아즈텍(메시카) 5대 태양 우주론 및 신성력 새 불(New Fire) 의례'],
@@ -5719,7 +5719,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'remnant',
-    tags: ['일본', '유물', '괴담'],
+    tags: ['일본', '괴담'],
     summary: '정체를 들킨 구미호의 원념이 뭉쳐 굳어졌다고 전해지며, 다가서는 새와 짐승, 행인의 숨을 앗아 갔다는 나스노하라 화산 지대의 독석.',
     culture: ['일본 도치기현 나스 유황 온천 지대 전승 및 노(能)·가부키 문학'],
     origin: {
@@ -5787,7 +5787,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'site',
-    tags: ['유럽', '요정', '유물'],
+    tags: ['유럽', '정령'],
     summary: '두터운 안개 너머에 가려져 늙음과 굶주림이 없으며, 아서왕의 명검이 벼려진 땅이자 치명상을 입은 왕이 귀환을 기다리며 잠든 사과 섬.',
     culture: ['중세 웨일스·브리튼 아서왕 로망스 및 켈트 이계(Otherworld) 전승'],
     origin: {
@@ -5927,7 +5927,7 @@ export const ENTRIES = [
     region: 'americas',
     regionLabel: 'SOUTH AMERICA',
     caseType: 'site',
-    tags: ['아메리카', '유물', '수생'],
+    tags: ['아메리카', '수생'],
     summary: '원래는 온몸에 금가루를 바르고 신성한 호수로 뛰어들던 무이스카 족장의 의식이었으나, 정복자들의 욕망 속에서 안데스 깊은 곳에 숨겨진 황금 도시로 변모한 신기루 유적.',
     culture: ['콜롬비아 안데스 무이스카(Muisca) 호수 제의 및 대항해시대 탐험 전설'],
     origin: {
@@ -6837,7 +6837,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'phenomenon',
-    tags: ['북유럽', '신격'],
+    tags: ['북유럽'],
     summary: '중간에 단 한 번의 여름도 끼지 않은 채 세 해의 매서운 겨울이 연달아 몰아쳐, 대지가 얼어붙고 형제끼리 칼을 겨누며 종말을 부른다는 북유럽의 대혹한.',
     culture: ['북유럽 에다(Edda) 라그나로크 종말론 및 스칸디나비아 기후 위기 기억'],
     origin: {
@@ -7136,7 +7136,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'site',
-    tags: ['인도', '유물'],
+    tags: ['인도'],
     summary: '여덟 송이 연꽃잎 모양 설산 장벽 너머 숨겨져 있어 세속의 지도에는 잡히지 않으며, 탐욕을 품고 경계를 넘은 자를 백설 폭풍 속에 가둔다는 히말라야의 숨겨진 성역.',
     culture: ['인도-티베트 불교 《칼라차크라 탄트라(시륜금강)》 및 《비슈누 푸라나》'],
     origin: {
@@ -7202,7 +7202,7 @@ export const ENTRIES = [
     region: 'egypt',
     regionLabel: 'EGYPT',
     caseType: 'site',
-    tags: ['이집트', '언데드', '신격'],
+    tags: ['이집트', '언데드'],
     summary: '열두 밤 시간의 관문마다 불 뿜는 뱀과 악마가 도사리고 있어, 해 진 뒤 태양신 라와 망자의 영혼이 반드시 지나가야만 새벽 부활에 닿는다는 고대 이집트의 지하세계.',
     culture: ['고대 이집트 신왕국 왕가의 계곡 《암두앗》·《관문의 서》 내세 지형학'],
     origin: {
@@ -7410,7 +7410,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'CHINA',
     caseType: 'artifact',
-    tags: ['중국', '유물', '신격'],
+    tags: ['중국', '유물'],
     summary: '우왕이 천하 구주의 쇠를 모아 요괴와 산천 귀신의 모습을 주조해 새겨 넣었으며, 주나라 몰락과 함께 강물에 가라앉아 영영 행방을 감췄다는 고대 중국 천자의 아홉 신정.',
     culture: ['고대 중국 하·상·주 천자 천명(天命) 정통성 및 진시황 《사수노정》 전설'],
     origin: {
@@ -7566,7 +7566,7 @@ export const ENTRIES = [
     region: 'americas',
     regionLabel: 'MESOAMERICA',
     caseType: 'artifact',
-    tags: ['아메리카', '유물', '신격'],
+    tags: ['아메리카', '유물'],
     summary: '매끄럽게 간 검은 흑요석 원반 표면에 인간의 얼굴 대신 세상의 죄악과 다가올 왕조의 파멸을 검은 연기와 함께 비춰 보인다는 아즈텍 신 테스카틀리포카의 점복 거울.',
     culture: ['아즈텍·톨텍 점복 사제 의례 및 테스카틀리포카(‘연기 나는 거울’) 신앙'],
     origin: {
@@ -7636,7 +7636,7 @@ export const ENTRIES = [
     region: 'middle-east',
     regionLabel: 'MESOPOTAMIA',
     caseType: 'artifact',
-    tags: ['중동', '유물', '신격'],
+    tags: ['중동', '유물'],
     summary: '가슴에 품은 자에게 우주 질서와 모든 신들을 호령하는 절대 명령권을 부여해, 한 번 빼앗길 때마다 천지가 뒤집히는 내전이 벌어졌다는 메소포타미아의 점토 성판.',
     culture: ['고대 수메르·바빌로니아·아시리아 《에누마 엘리시》 및 《안주 서사시》'],
     origin: {
@@ -7770,7 +7770,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'artifact',
-    tags: ['북유럽', '유물', '신격'],
+    tags: ['북유럽', '유물'],
     summary: '에시르·바니르 전쟁의 희생양이 되어 잘린 지혜의 거인 미미르의 머리를 오딘이 약초와 룬 주술로 방부 처리해 두고 비밀과 미래의 예언을 묻곤 했다는 북유럽의 금기 두상.',
     culture: ['고대 북유럽 《고 에다》 〈무녀의 예언〉·《산문 에다》·《헤임스크링글라》'],
     origin: {
@@ -8041,7 +8041,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'artifact',
-    tags: ['그리스', '유물', '신격'],
+    tags: ['그리스', '유물'],
     summary: '대장장이 신 헤파이스토스가 아프로디테의 불륜에 복수하려 저주를 담아 빚어내어, 손에 넣는 여인과 왕가마다 배신과 살육을 불렀다는 그리스 신화의 치명적 황금 목걸이.',
     culture: ['고대 그리스 《비블리오테케》·아이스킬로스·에우리피데스·스타티우스 《테바이스》'],
     origin: {
@@ -8108,7 +8108,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '유물'],
+    tags: ['유럽', '식생'],
     summary: '두 갈래 뿌리가 헐벗은 사람 다리처럼 뻗어 있고, 땅속에서 뽑아 올리는 순간 사람 목청처럼 끔찍한 비명을 질러 듣는 자를 즉사시키거나 미치게 만든다는 유럽의 요초.',
     culture: ['고대 지중해 요세푸스·플리니우스 기록 및 중세~근세 유럽 약초서(《오르투스 사니타티스》) 민속'],
     origin: {
@@ -8175,7 +8175,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'site',
-    tags: ['일본', '언데드', '신격'],
+    tags: ['일본', '언데드'],
     summary: '부패한 여신 이자나미를 피해 도망친 이자나기가 천 명이 겨우 밀 거대한 바위로 입구를 틀어막으며 이승과 죽음의 나라 황천을 영구히 단절시킨 기괴한 경계 비탈길.',
     culture: ['고대 일본 《고사기》 상권(712) 황천국 방문 신화 및 이즈모(시마네현) 전승'],
     origin: {
@@ -8243,7 +8243,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'site',
-    tags: ['그리스', '유물', '신격'],
+    tags: ['그리스'],
     summary: '고대 그리스인들이 신탁을 구하러 거꾸로 기어 들어갔다 나오면, 며칠 동안 넋이 나가 공포에 질린 채 평생 다시는 웃지 못하게 된다는 보이오티아 레바데이아의 지하 신탁 굴.',
     culture: ['고대 그리스 파우사니아스 《그리스 기행》 제9권 및 플루타르코스·아리스토파네스 문헌'],
     origin: {
@@ -8308,7 +8308,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'ROME',
     caseType: 'site',
-    tags: ['그리스', '유물'],
+    tags: ['그리스'],
     summary: '수면에서 뿜어져 나오는 시커먼 유황·유독 기체 탓에 위를 날아가던 새들이 숨이 막혀 그대로 떨어져 죽으며 고대 로마인들이 저승으로 내려가는 입구로 여긴 화구호.',
     culture: ['고대 로마 베르길리우스 《아에네이스》 제6권 및 루크레티우스·스트라본 지리지'],
     origin: {
@@ -8508,8 +8508,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "한국",
-      "괴조",
-      "신격"
+      "괴조"
     ],
     "summary": "태양 중심에 깃들어 날개와 세 발로 천상과 지상을 잇는다는 고구려 벽화의 검은 태양 까마귀 신수.",
     "culture": [
@@ -8675,7 +8674,7 @@ export const ENTRIES = [
     "tags": [
       "일본",
       "괴조",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "새매의 부리나 비정상적으로 긴 붉은 코와 큰 검은 날개를 갖추고 깊은 삼나무 숲에 깃들어 나그네를 홀리거나 허공에서 돌을 던진다는 산악 요괴.",
@@ -8838,7 +8837,7 @@ export const ENTRIES = [
     region: 'egypt',
     regionLabel: 'EGYPT',
     caseType: 'entity',
-    tags: ['이집트', '괴조', '신격'],
+    tags: ['이집트', '괴조'],
     summary: '태초의 혼돈 물결 위로 솟은 언덕에 내려앉아 첫 빛과 나일강의 범람·태양 순환을 알리며, 훗날 그리스 불사조(피닉스) 전설의 원형이 된 이집트의 왜가리 신수.',
     culture: ['고대 이집트 헬리오폴리스 창세 신화 및 《사자의 서》'],
     origin: {
@@ -9947,7 +9946,7 @@ export const ENTRIES = [
     "tags": [
       "유럽",
       "악마",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "성 니콜라우스의 동반자이자 반대편 그림자로서, 거친 염소 뿔과 긴 붉은 혀, 쇠사슬과 자작나무 회초리를 들고 한겨울 밤 말을 안 듣는 아이들을 자루에 담아 간다는 알프스의 반인반수 악마.",
@@ -10034,7 +10033,7 @@ export const ENTRIES = [
     nameOrig: '燭龍 (燭陰)',
     region: 'east-asia',
     regionLabel: 'CHINA',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['중국', '드래곤', '거인'],
     summary: '사람 얼굴에 천 리 길이 붉은 뱀 몸통으로 종산 아래 거하며, 눈을 뜨면 낮이 되고 감으면 밤이 되며 숨을 내쉬면 계절과 폭풍이 바뀐다는 극지의 신격.',
     culture: ['고대 중국 《산해경》·《초사》〈천문〉 천체·극야 신화'],
@@ -10103,7 +10102,7 @@ export const ENTRIES = [
     "nameOrig": "Wsjr (Osiris)",
     "region": "egypt",
     "regionLabel": "EGYPT",
-    "caseType": "phenomenon",
+    "caseType": "entity",
     "tags": [
       "이집트",
       "신격",
@@ -10214,7 +10213,7 @@ export const ENTRIES = [
     nameOrig: 'Stḫ (Set)',
     region: 'egypt',
     regionLabel: 'EGYPT',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['이집트', '신격'],
     summary: '고대인들이 정체를 밝히지 못한 기괴한 짐승의 머리를 지니고, 불모의 사막과 붉은 모래폭풍·천둥과 혼돈을 부르면서도 한편으론 태양선 앞에서 아펩과 맞섰다는 신격.',
     culture: ['고대 이집트 상이집트 옴보스(나카다) 토착 신앙 및 헬리오폴리스 신화'],
@@ -10284,7 +10283,7 @@ export const ENTRIES = [
     nameOrig: 'Surtr',
     region: 'nordic',
     regionLabel: 'NORDIC',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['북유럽', '거인'],
     summary: '태초부터 남방의 불꽃 세계 무스펠스하임을 지키다가 라그나로크가 도래하면 불타는 검을 휘두르며 아홉 세계를 거대한 화염 속에 불태운다는 종말의 불 거인.',
     culture: ['북유럽(노르드) 신화 《고 에다》〈무녀의 예언〉·《산문 에다》'],
@@ -10354,7 +10353,7 @@ export const ENTRIES = [
     nameOrig: 'Ἑκάτη (Hekate)',
     region: 'greco-roman',
     regionLabel: 'GREECE',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['그리스', '신격', '유령'],
     summary: '길 세 갈래가 만나는 한밤중 삼거리에서 두 개의 횃불과 세 몸·세 머리로 나타나 유령과 짖는 개 떼를 거느린다는 주술·경계·어둠의 여신.',
     culture: ['고대 아나톨리아(카리아)·그리스 삼거리 제의 및 고전 문학(호메로스 찬가·헤시오도스·《아르고나우티카》)'],
@@ -10423,7 +10422,7 @@ export const ENTRIES = [
     "nameOrig": "काली (Kālī)",
     "region": "south-asia",
     "regionLabel": "INDIA",
-    "caseType": "phenomenon",
+    "caseType": "entity",
     "tags": [
       "인도",
       "신격",
@@ -10513,7 +10512,7 @@ export const ENTRIES = [
     nameOrig: 'Tezcatlipoca',
     region: 'americas',
     regionLabel: 'MESOAMERICA',
-    caseType: 'phenomenon',
+    caseType: 'entity',
     tags: ['아메리카', '신격', '변신'],
     summary: '오른발 대신 연기 나는 검은 흑요석 거울을 달고 밤하늘과 별자리, 재규어, 그리고 왕조와 시대의 운명을 뒤바꾸는 불화를 지배하는 아즈텍의 주신.',
     culture: ['메소아메리카 아즈텍·톨텍 신화 및 《코덱스 보르기아》·《피렌체 코덱스》'],
@@ -10586,7 +10585,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'IRELAND',
     caseType: 'entity',
-    tags: ['유럽', '요정', '유령', '괴담'],
+    tags: ['유럽', '정령', '유령', '괴담'],
     summary: '잘린 자신의 머리를 옆구리에 낀 채 목 없는 검은 군마를 몰고 밤길을 질주하며, 멈춰 서서 이름을 부르는 자의 죽음을 고지한다는 아일랜드의 요정.',
     culture: ['아일랜드 게일(켈트) 민속 아오스 시(Aos Sí) 및 죽음의 마차(코이슈터 보하르) 전승'],
     origin: {
@@ -10656,7 +10655,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '거인', '요정'],
+    tags: ['북유럽', '거인', '정령'],
     summary: '노르딕 숲과 바위산 동굴에 숨어 살며 괴력과 투박한 거구를 지녔으나 햇빛을 받으면 순식간에 돌로 굳어 버린다는 스칸디나비아의 야성적 괴수.',
     culture: ['스칸디나비아(노르웨이·스웨덴·덴마크) 민간 설화 및 고대 노르드 전승'],
     origin: {
@@ -10798,7 +10797,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'EAST ASIA',
     caseType: 'entity',
-    tags: ['중국', '일본', '괴수', '신격'],
+    tags: ['중국', '일본', '괴수'],
     summary: '동해 바닷가에서 황제를 만나 천하 1만 1,520종 귀신의 이름과 물리치는 법을 일러주었다고 전해지는, 인간의 말을 이해하는 동아시아의 신성한 상서(祥瑞) 괴수.',
     culture: ['중국(고대 황제 설화·《백택도》 벽사 전통)', '일본(에도 시대 《화한삼재도회》·《금석백귀습유》 하쿠타쿠 역병 부적 전통)'],
     origin: {
@@ -10903,8 +10902,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "한국",
-      "유령",
-      "신격"
+      "유령"
     ],
     "summary": "염라대왕과 명부의 명을 받아 임종을 앞둔 이의 넋을 이름 적힌 적패지(명부)대로 불러내어 저승으로 압송해 가는 한국 무속·불교·민간의 죽음 인도자.",
     "culture": [
@@ -11395,10 +11393,10 @@ export const ENTRIES = [
     nameEn: 'KRASUE',
     nameOrig: 'กระสือ / Penanggalan',
     aliases: ['페낭갈란', '마나낭갈', 'Penanggalan', 'Manananggal', 'Kasu'],
-    region: 'south-asia',
+    region: 'southeast-asia',
     regionLabel: 'SOUTHEAST ASIA',
     caseType: 'entity',
-    tags: ['인도', '유령', '언데드', '괴담'],
+    tags: ['동남아', '유령', '언데드', '괴담'],
     summary: '낮에는 평범한 여인으로 지내다 밤이 되면 목에서 머리만 분리되어 심장과 폐·창자를 길게 매단 채 허공을 떠다니며 피와 오물을 탐한다는 동남아시아의 야행성 괴이.',
     culture: [
       '태국·라오스·캄보디아·말레이시아·인도네시아·필리핀 동남아시아 전역의 야행성 분리 신체 괴담'
@@ -11570,7 +11568,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '신격'],
+    tags: ['북유럽', '괴수'],
     summary: '여덟 개의 다리를 지닌 채 하늘과 바다, 저승 헬헤임까지 거침없이 질주한다는 북유럽 신화 오딘의 거대한 회색 군마.',
     culture: [
       '북유럽(아이슬란드·스칸디나비아) 고대 에다 신화 및 바이킹 시대 그림돌 도상'
@@ -11655,7 +11653,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '요정', '괴담'],
+    tags: ['북유럽', '정령', '괴담'],
     summary: '앞모습은 아름다운 숲속 여인이지만 등 뒤로 소의 꼬리가 달려 있고, 등이 썩은 나무껍질처럼 텅 비어 있다는 스칸디나비아의 숲 요정.',
     culture: ['노르웨이·스웨덴·덴마크 스칸디나비아 산림 민간 신앙'],
     origin: {
@@ -11811,7 +11809,7 @@ export const ENTRIES = [
     region: 'africa',
     regionLabel: 'AFRICA',
     caseType: 'entity',
-    tags: ['아프리카', '신격', '수생', '요정'],
+    tags: ['아프리카', '신격', '수생', '정령'],
     summary: '어깨와 목에 거대한 비단뱀을 휘감고 거울과 빗을 든 채 바다와 강에서 나타나, 신봉자에게 막대한 부를 주는 대신 엄격한 금기와 헌신을 요구하는 서·중앙아프리카의 수생 영령.',
     culture: [
       '서아프리카·중앙아프리카 해안(나이지리아·가나·토고·베냉·카메룬·콩고) 및 카리브해 디아스포라 수생 정령 신앙'
@@ -12386,7 +12384,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'entity',
-    tags: ['일본', '유령', '요정', '괴담'],
+    tags: ['일본', '유령', '정령', '괴담'],
     summary: '폭설이 몰아치는 산길이나 오두막에 흰 기모노 차림으로 나타나 차가운 입김으로 나그네를 얼려 죽인다는 일본의 설녀 요괴.',
     culture: ['일본 민속·에도 괴담 전승'],
     origin: {
@@ -12540,7 +12538,7 @@ export const ENTRIES = [
     region: 'egypt',
     regionLabel: 'EGYPT',
     caseType: 'entity',
-    tags: ['이집트', '요정', '괴수'],
+    tags: ['이집트', '정령', '괴수'],
     summary: '사자 갈기와 왜소한 다리, 길게 내민 혀와 험상궂은 정면 얼굴로 악령과 뱀을 쫓으며 가정과 산모를 지켰다는 고대 이집트의 수호 정령.',
     culture: ['고대 이집트 민간 신앙', '누비아·지중해 전승'],
     origin: {
@@ -12689,10 +12687,10 @@ export const ENTRIES = [
     nameEn: 'RANGDA',
     nameOrig: 'Rangda',
     aliases: ['칼론 아랑', 'Calon Arang'],
-    region: 'south-asia',
+    region: 'southeast-asia',
     regionLabel: 'INDONESIA',
     caseType: 'entity',
-    tags: ['인도', '악마', '괴담'],
+    tags: ['동남아', '악마', '괴담'],
     summary: '길게 늘어진 혀와 휘어진 송곳니, 헝클어진 백발로 묘지와 숲에서 흑마술 악령 군단을 이끈다는 발리 힌두 신화의 마녀 여왕.',
     culture: ['인도네시아 발리 힌두 신화·민속'],
     origin: {
@@ -13544,7 +13542,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '요정', '수생', '변신'],
+    tags: ['북유럽', '정령', '수생', '변신'],
     summary: '안개 낀 호수와 폭포 바위 위에서 홀리는 바이올린 선율을 연주해 사람과 아이들을 깊은 물속으로 끌어들인다는 스칸디나비아의 수중 정령.',
     culture: ['스칸디나비아·노르웨이·스웨덴 민속'],
     origin: {
@@ -13617,7 +13615,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'SLAVIC',
     caseType: 'entity',
-    tags: ['유럽', '요정', '수생', '괴담'],
+    tags: ['유럽', '정령', '수생', '괴담'],
     summary: '이끼와 물풀로 뒤덮인 부푼 노인의 모습으로 늪과 물레방아 아래 숨어 살며, 어부와 방앗간 주인의 제물이 끊기면 둑을 무너뜨리고 사람을 익사시킨다는 슬라브의 수령.',
     culture: ['동슬라브·러시아·체코 민속'],
     origin: {
@@ -13701,7 +13699,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "아메리카",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "두 발이 정반대 뒤쪽으로 완전히 돌아가 있어 추적자들을 밀림 깊은 곳으로 미혹하고 밀렵꾼을 응징한다는 브라질 아마존의 숲 수호 괴이.",
@@ -14152,7 +14150,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'entity',
-    tags: ['그리스', '키메라', '요정'],
+    tags: ['그리스', '키메라', '정령'],
     summary: '뾰족한 귀와 작은 뿔, 털북숭이 염소 다리와 발굽을 지니고 야밤의 숲속에서 피리를 불며 광란의 무리를 이룬다는 그리스의 야생 반인반수.',
     culture: ['고대 그리스·로마 신화'],
     origin: {
@@ -14377,7 +14375,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'SLAVIC',
     caseType: 'entity',
-    tags: ['유럽', '요정', '변신', '괴담'],
+    tags: ['유럽', '정령', '변신', '괴담'],
     summary: '난로 뒤와 문지방, 다락방 어둠 속에 숨어 살며 집안을 돌보기도 하고 화가 나면 가구를 두드리고 잠든 이의 가슴을 누른다는 슬라브의 가택 정령.',
     culture: ['동슬라브·러시아·우크라이나 민속'],
     origin: {
@@ -14527,7 +14525,7 @@ export const ENTRIES = [
     region: 'africa',
     regionLabel: 'SOUTHERN AFRICA',
     caseType: 'entity',
-    tags: ['아프리카', '악마', '요정', '괴담'],
+    tags: ['아프리카', '악마', '정령', '괴담'],
     summary: '입에 자갈을 물면 모습을 감추고 밤마다 침대 밑으로 기어들어 잠든 사람의 숨을 조르거나 저주를 퍼뜨린다는 남아프리카 줄루·코사 전승의 소형 악령.',
     culture: ['남아프리카 줄루(Zulu)·코사(Xhosa) 민속'],
     origin: {
@@ -14890,10 +14888,10 @@ export const ENTRIES = [
     nameEn: 'BARONG',
     nameOrig: 'Barong',
     aliases: ['바롱 케트', '바롱 마찬', 'Barong Ket'],
-    region: 'south-asia',
+    region: 'southeast-asia',
     regionLabel: 'INDONESIA',
     caseType: 'entity',
-    tags: ['인도', '괴수', '요정'],
+    tags: ['동남아', '괴수', '정령'],
     summary: '두꺼운 털갈기와 붉은 얼굴, 튀어나온 눈과 턱수염을 지닌 사자·호랑이 형상으로 숲의 정령들을 이끌고 흑마술 여왕 랑다와 맞선다는 발리의 수호 영수.',
     culture: ['인도네시아 발리 힌두 신화·민속'],
     origin: {
@@ -15192,7 +15190,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'SCOTLAND',
     caseType: 'entity',
-    tags: ['유럽', '요정', '악마', '괴담'],
+    tags: ['유럽', '정령', '악마', '괴담'],
     summary: '잉글랜드와 스코틀랜드 국경의 폐허 성채에 살며, 모자의 핏빛이 마르면 죽기 때문에 여행자를 습격해 피로 모자를 적신다는 쇠부츠 난쟁이 악귀.',
     culture: ['스코틀랜드·잉글랜드 국경(보더스) 민속'],
     origin: {
@@ -15346,10 +15344,10 @@ export const ENTRIES = [
     nameEn: 'ASWANG',
     nameOrig: 'Aswang',
     aliases: ['티크티크', '왁왁', 'Tiktik', 'Wakwak'],
-    region: 'south-asia',
+    region: 'southeast-asia',
     regionLabel: 'PHILIPPINES',
     caseType: 'entity',
-    tags: ['인도', '악마', '변신', '괴담'],
+    tags: ['동남아', '악마', '변신', '괴담'],
     summary: '낮에는 평범한 이웃으로 지내다 밤이 되면 거대한 들개나 기형 야수로 변해 지붕 위로 올라가 임산부와 병자의 피·내장을 노린다는 필리핀의 변신 식인귀.',
     culture: ['필리핀 비사야·타갈로그 민속'],
     origin: {
@@ -15418,10 +15416,10 @@ export const ENTRIES = [
     nameEn: 'PONTIANAK',
     nameOrig: 'Pontianak / Kuntilanak',
     aliases: ['쿤틸라낙', '마티아낙', 'Kuntilanak', 'Matianak'],
-    region: 'south-asia',
+    region: 'southeast-asia',
     regionLabel: 'SOUTHEAST ASIA',
     caseType: 'entity',
-    tags: ['인도', '유령', '언데드', '괴담'],
+    tags: ['동남아', '유령', '언데드', '괴담'],
     summary: '출산 중 숨진 여인의 원혼으로, 보름달 아래 바나나나무 숲에서 달콤한 꽃향기 뒤에 썩은 악취를 풍기며 긴 손톱으로 남성을 습격한다는 말레이·인도네시아의 원령.',
     culture: ['말레이시아·인도네시아·싱가포르 말레이 민속'],
     origin: {
@@ -15795,7 +15793,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '요정'],
+    tags: ['북유럽', '괴수', '정령'],
     summary: '세계수 이그드라실의 줄기를 쉴 새 없이 오르내리며 꼭대기의 독수리와 뿌리 아래 용 니드호그 사이에 험담과 저주를 옮긴다는 북유럽 신화의 기형 다람쥐.',
     culture: ['북유럽·노르드 에다(Edda) 신화'],
     origin: {
@@ -17387,7 +17385,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'entity',
-    tags: ['일본', '요정', '괴담'],
+    tags: ['일본', '정령', '괴담'],
     summary: '표주박처럼 길게 부푼 민머리 노인 모습으로 에도 화권에 전해졌으며, 근대 이후 남의 집에 들어와 주인 행세를 하며 차를 마신다는 설정이 덧붙은 일본 요괴.',
     culture: ['일본 민속'],
     origin: {
@@ -17944,7 +17942,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "일본",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "불타는 우차 바퀴 한가운데 거대한 승려의 얼굴이 박힌 채 밤거리를 굴러다니며 바라본 이의 영혼을 빼앗는 일본 요괴.",
@@ -18021,7 +18019,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'entity',
-    tags: ['일본', '수생', '요정'],
+    tags: ['일본', '수생', '정령'],
     summary: '긴 머리와 새 부리, 비늘 몸통과 세 갈래 지느러미를 지니고 빛나는 바다에서 나타나 역병과 풍년을 예언한 일본의 반어 요괴.',
     culture: ['일본 민속'],
     origin: {
@@ -18178,7 +18176,7 @@ export const ENTRIES = [
     region: 'east-asia',
     regionLabel: 'JAPAN',
     caseType: 'entity',
-    tags: ['일본', '요정', '괴담'],
+    tags: ['일본', '정령', '괴담'],
     summary: '삭발한 어린 승려의 모습을 하고 이마 한가운데 거대한 외눈 하나만 달린 채 밤길 행인을 놀라게 하는 일본의 요괴.',
     culture: ['일본 민속'],
     origin: {
@@ -18914,7 +18912,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'entity',
-    tags: ['인도', '괴수', '신격'],
+    tags: ['인도', '괴수'],
     summary: '시바의 분노로 태어나 굶주림 끝에 자기 몸을 먹어 치우고 턱 없는 사자 괴수 얼굴만 남아 사원 문설주를 지키는 힌두 벽사 신수.',
     culture: ['인도 신화', '동남아시아 불교·힌두 미술'],
     origin: {
@@ -18981,7 +18979,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'entity',
-    tags: ['인도', '괴수', '신격'],
+    tags: ['인도', '괴수'],
     summary: '우유 바다 휘젓기에서 태어나 네 개의 엄니와 여러 개의 머리를 지니고 천둥의 신 인드라를 태워 비구름을 부르는 흰 코끼리 신수.',
     culture: ['인도 신화', '동남아시아 불교·힌두 전승'],
     origin: {
@@ -19048,7 +19046,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'entity',
-    tags: ['인도', '괴조', '요정'],
+    tags: ['인도', '괴조', '정령'],
     summary: '상반신은 아름다운 인간, 하반신은 새의 날개와 다리를 지니고 히말라야 숲에서 천상의 음악을 연주하는 힌두·불교 신화의 반인반조.',
     culture: ['인도 신화', '불교 전승', '동남아시아 민속'],
     origin: {
@@ -19249,7 +19247,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'entity',
-    tags: ['인도', '신격', '괴수'],
+    tags: ['인도', '괴수'],
     summary: '우유 바다에서 탄생해 주인이 바라는 모든 음식과 보물, 군대까지 베풀어 주며 온몸에 모든 신들이 깃들어 있다는 힌두 신화의 신성한 암소.',
     culture: ['인도 신화'],
     origin: {
@@ -19450,7 +19448,7 @@ export const ENTRIES = [
     region: 'south-asia',
     regionLabel: 'INDIA',
     caseType: 'entity',
-    tags: ['인도', '신격', '요정'],
+    tags: ['인도', '신격', '정령'],
     summary: '화장터와 하늘을 자유롭게 날아다니며 인간의 집착을 베어 내고 깨달음의 지혜를 전하는 힌두 탄트라와 티베트 밀교의 초자연적 여성 존재.',
     culture: ['인도 신화', '티베트 불교', '일본 밀교'],
     origin: {
@@ -20053,7 +20051,7 @@ export const ENTRIES = [
     region: 'middle-east',
     regionLabel: 'MIDDLE EAST',
     caseType: 'entity',
-    tags: ['중동', '키메라', '신격'],
+    tags: ['중동', '키메라'],
     summary: '번개처럼 빠른 속도로 시선이 닿는 지평선 끝까지 한 걸음에 도약하며, 인간의 얼굴과 날개, 공작 꼬리를 지닌 이슬람 전승의 천마.',
     culture: ['이슬람 전승', '페르시아·무굴 미술'],
     origin: {
@@ -20187,7 +20185,7 @@ export const ENTRIES = [
     region: 'greco-roman',
     regionLabel: 'GREECE',
     caseType: 'entity',
-    tags: ['그리스', '괴수', '신격'],
+    tags: ['그리스', '괴수'],
     summary: '메두사의 목에서 솟아올라 영웅 벨레로폰과 함께 키메라를 무찌르고, 발굽으로 바위를 차 영감의 샘을 열었다는 그리스 신화의 순백 천마.',
     culture: ['그리스 신화'],
     origin: {
@@ -20948,7 +20946,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴조', '신격'],
+    tags: ['북유럽', '괴조'],
     summary: '매일 새벽 아홉 세계를 날아다니며 모든 소식을 듣고 돌아와 오딘의 양어깨에 앉아 속삭이는 ‘생각’과 ‘기억’이라는 이름의 두 까마귀.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21016,7 +21014,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '신격', '요정'],
+    tags: ['북유럽', '신격', '정령'],
     summary: '세계수 이그드라실의 뿌리 아래 우르드의 샘에 앉아 신과 인간 모두의 운명의 실을 잣고 새기는 북유럽 신화의 운명 여신들.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21083,7 +21081,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '신격'],
+    tags: ['북유럽', '괴수'],
     summary: '드워프 브로크와 신드리가 용광로에서 벼려 낸 황금 털의 멧돼지로, 칠흑 같은 밤에도 대낮처럼 빛나며 하늘과 바다를 말보다 빠르게 달리는 프레이르의 신수.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21150,7 +21148,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '신격'],
+    tags: ['북유럽', '괴수'],
     summary: '태초의 얼음이 녹으며 생겨나 젖 네 줄기로 거인 이미르를 기르고, 소금기 서린 얼음 바위를 핥아 신들의 조상 부리를 탄생시킨 북유럽 창세의 암소.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21285,7 +21283,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '신격'],
+    tags: ['북유럽', '괴수'],
     summary: '발할라 지붕 위에 서서 세계수의 잎을 뜯어 먹으며, 그 거대한 뿔에서 떨어지는 물방울이 지하의 샘 흐베르겔미르와 세상의 모든 강을 이룬다는 북유럽 신화의 거대 사슴.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21352,7 +21350,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '괴수', '신격'],
+    tags: ['북유럽', '괴수'],
     summary: '천둥의 신 토르의 전차를 끌며, 밤에 잡아먹은 뒤 가죽 위에 뼈만 온전히 모아 묠니르로 축복하면 다음 날 아침 멀쩡히 되살아나는 두 신수 염소.',
     culture: ['북유럽 신화'],
     origin: {
@@ -21420,7 +21418,7 @@ export const ENTRIES = [
     region: 'nordic',
     regionLabel: 'NORDIC',
     caseType: 'entity',
-    tags: ['북유럽', '요정', '괴담'],
+    tags: ['북유럽', '정령', '괴담'],
     summary: '고깔모자를 쓴 작은 노인 모습으로 농장과 마구간을 돌봐 주지만, 동짓날 버터 얹은 죽을 잊거나 홀대하면 끔찍한 앙갚음을 하는 북유럽의 가택 요정.',
     culture: ['북유럽 민속'],
     origin: {
@@ -21487,7 +21485,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '괴수', '요정'],
+    tags: ['유럽', '괴수', '정령'],
     summary: '이마 한가운데 나선형 외뿔 하나를 지니고 사냥꾼에게는 결코 잡히지 않으나, 독을 정화하는 뿔의 힘으로 숭배된 유럽 전승의 영수.',
     culture: ['유럽 중세 민속', '고대 그리스·로마 박물지'],
     origin: {
@@ -21554,7 +21552,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '괴조', '신격'],
+    tags: ['유럽', '괴조'],
     summary: '수백 년의 수명을 마칠 때 향나무 둥지 위에서 스스로 불타 재가 된 뒤, 그 재 속에서 다시 태어나는 불멸과 부활의 신화적 영조.',
     culture: ['고대 그리스·로마 신화', '유럽 중세 동물지'],
     origin: {
@@ -21822,7 +21820,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '요정', '괴담'],
+    tags: ['유럽', '정령', '괴담'],
     summary: '요정이나 트롤이 인간의 갓난아기를 몰래 데려가고 그 요람에 대신 남겨 두고 간 늙고 기이한 요정 아이.',
     culture: ['유럽 민속', '켈트·게르만 민속'],
     origin: {
@@ -22039,7 +22037,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '요정', '변신'],
+    tags: ['유럽', '정령', '변신'],
     summary: '매주 토요일마다 허리 아래가 거대한 뱀이나 쌍꼬리 인어로 변하는 비밀을 지닌 채 성채와 가문을 번영시켰던 중세 유럽의 물요정.',
     culture: ['프랑스 민속', '유럽 중세 기사문학'],
     origin: {
@@ -22106,7 +22104,7 @@ export const ENTRIES = [
     region: 'europe',
     regionLabel: 'EUROPE',
     caseType: 'entity',
-    tags: ['유럽', '괴수', '요정'],
+    tags: ['유럽', '괴수', '정령'],
     summary: '타오르는 용광로와 불길 속에서 전혀 타지 않고 오히려 불을 먹고 살며 불꽃을 꺼뜨린다고 믿어진 고대 박물지와 연금술의 불 정령.',
     culture: ['고대 그리스·로마 박물지', '유럽 연금술'],
     origin: {
@@ -22414,7 +22412,7 @@ export const ENTRIES = [
     region: 'americas',
     regionLabel: 'AMERICAS',
     caseType: 'entity',
-    tags: ['아메리카', '드래곤', '신격'],
+    tags: ['아메리카', '드래곤'],
     summary: '굽은 코와 마디진 꼬리에서 타오르는 불꽃을 뿜으며 태양신 우이칠로포치틀리의 살아 있는 화염 무기로 휘둘러진 아즈텍의 터키석 불뱀.',
     culture: ['아즈텍 신화'],
     origin: {
@@ -23444,7 +23442,7 @@ export const ENTRIES = [
     "caseType": "entity",
     "tags": [
       "유럽",
-      "요정",
+      "정령",
       "괴담"
     ],
     "summary": "기형적으로 큰 거위 발 한쪽과 긴 칼을 지니고 한겨울 십이야(十二夜)에 농가를 돌며, 물레질 금기를 어긴 자의 배를 갈라 짚과 돌을 채운다는 알프스의 겨울 정령.",
@@ -23629,7 +23627,7 @@ export const ENTRIES = [
     "tags": [
       "그리스",
       "괴수",
-      "요정"
+      "정령"
     ],
     "summary": "태어날 때부터 백발의 노파 모습이었으며, 세 자매가 단 하나의 눈과 단 하나의 이빨을 서로 손으로 건네며 돌려 쓴다는 그리스 신화의 기형 삼자매.",
     "culture": [

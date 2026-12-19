@@ -14,9 +14,11 @@ assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
 assert.equal(CASE_TYPES.length, 5, 'Expected 5 canonical observation case types');
 assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
+assert.ok(CULTURE_TAGS.includes('동남아'), 'Expected 동남아 in CULTURE_TAGS');
 assert.ok(CULTURE_TAGS.includes('아프리카'), 'Expected 아프리카 in CULTURE_TAGS');
 assert.ok(CULTURE_TAGS.includes('오세아니아'), 'Expected 오세아니아 in CULTURE_TAGS');
 assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'southeast-asia'), 'Expected southeast-asia in REGIONS');
 assert.ok(REGIONS.some((r) => r.id === 'americas'), 'Expected americas in REGIONS');
 assert.ok(REGIONS.some((r) => r.id === 'africa'), 'Expected africa in REGIONS');
 assert.ok(REGIONS.some((r) => r.id === 'oceania'), 'Expected oceania in REGIONS');
@@ -24,12 +26,15 @@ assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types')
 assert.equal(Object.keys(CERTAINTY_LEVELS).length, 4, 'Expected 4 certainty levels');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
 assert.equal(TYPE_TAGS.includes('장소'), false, 'Deprecated tag 장소 should not exist');
+assert.equal(TYPE_TAGS.includes('요정'), false, 'Renamed tag 요정 should not exist (use 정령)');
+assert.ok(TYPE_TAGS.includes('정령'), 'Expected 정령 in TYPE_TAGS');
+assert.ok(TYPE_TAGS.includes('식생'), 'Expected 식생 in TYPE_TAGS');
 assert.equal(TRAIT_TAGS.includes('자연'), false, 'Deprecated tag 자연 should not exist');
 assert.equal(TRAIT_TAGS.includes('금기'), false, 'Deprecated tag 금기 should not exist');
 
 const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
-assert.equal(tagSet.size, 26, 'Expected 26 unified tags (12 culture + 12 type + 2 trait)');
+assert.equal(tagSet.size, 28, 'Expected 28 unified tags (13 culture + 13 type + 2 trait)');
 
 for (const e of ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
@@ -71,7 +76,8 @@ for (const e of ENTRIES) {
   }
   assert.deepEqual(e.relatedIds, e.relations.map((r) => r.targetId), `relatedIds must mirror relations on ${e.id}`);
   assert.ok(!/[\u{12000}-\u{123FF}]/u.test(e.nameOrig || ''), `Unsupported cuneiform glyph in nameOrig on ${e.id}`);
-  assert.ok(Array.isArray(e.tags) && e.tags.length >= 2, `Missing tags on ${e.id}`);
+  const minTags = e.caseType === 'entity' ? 2 : 1;
+  assert.ok(Array.isArray(e.tags) && e.tags.length >= minTags, `Expected at least ${minTags} tag(s) on ${e.id} (${e.caseType})`);
   for (const t of e.tags) {
     assert.ok(tagSet.has(t), `Invalid tag "${t}" on ${e.id}`);
   }
@@ -151,7 +157,12 @@ assert.ok(filterEntries({ region: 'egypt', hiddenMode: modeOf('sekhmet') }).some
 assert.ok(filterEntries({ tag: '이집트', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('flying-dutchman') }).some((e) => e.id === 'flying-dutchman'));
-assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('zeus') }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('doppelganger') }).some((e) => e.id === 'doppelganger'));
+assert.ok(filterEntries({ caseType: 'entity', hiddenMode: modeOf('zeus') }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ region: 'southeast-asia', hiddenMode: modeOf('krasue') }).some((e) => e.id === 'krasue'));
+assert.ok(filterEntries({ tag: '동남아', hiddenMode: modeOf('rangda') }).some((e) => e.id === 'rangda'));
+assert.ok(filterEntries({ tag: '정령', hiddenMode: modeOf('leshy') }).some((e) => e.id === 'leshy'));
+assert.ok(filterEntries({ tag: '식생', hiddenMode: modeOf('mandrake') }).some((e) => e.id === 'mandrake'));
 assert.equal(filterEntries({ caseType: 'site' }).length, 0, 'All site entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
