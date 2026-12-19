@@ -23890,6 +23890,233 @@ export const ENTRIES = [
     "relatedIds": [],
     "hidden": false,
     "aliases": []
+  },
+  {
+    "id": "kaim",
+    "nameKo": "카임",
+    "nameEn": "Kaim",
+    "nameOrig": "卡姆",
+    "region": "middle-east",
+    "regionLabel": "중동",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "신격"
+    ],
+    "summary": "중동 신화에 등장하는 신비로운 존재",
+    "culture": [
+      "중동 민속"
+    ],
+    "origin": {
+      "firstRecorded": "고대 문헌",
+      "culture": "아랍 문화권",
+      "spread": "구전",
+      "certainty": "probable"
+    },
+    "red": {
+      "image": "media/red/kaim.webp",
+      "epigraph": "모든 존재의 근원이 되는 빛",
+      "paragraphs": [
+        "세상의 시작과 끝을 관장하는 존재",
+        "창조와 파괴의 이중성을 지닌 신성"
+      ]
+    },
+    "blue": {
+      "image": null,
+      "missingReason": "검증된 당사자 고전·역사 도판이 아직 확보되지 않아 보류 중입니다.",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중동 신화에서 중요한 위치를 차지하는 존재로, 우주와 생명의 질서를 상징합니다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "히브리어와 아랍어 계열에서 유래하였으며, '영원성'과 '완전함'을 의미하는 어원을 가집니다."
+          ]
+        },
+        {
+          "title": "전승과 특징",
+          "paragraphs": [
+            "변화무쌍한 형상으로 묘사되며, 특히 지혜와 통찰력의 상징으로 여겨집니다.",
+            "많은 문화권에서 조화와 균형을 수호하는 존재로 숭배받았습니다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "판타지 소설과 게임 등 현대 매체에서 신비로운 힘을 가진 존재로 자주 등장합니다.",
+            "최근에는 우주적 존재나 마법적 힘의 근원으로 재해석되기도 합니다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "위키백과 — 카임",
+          "url": "https://ko.wikipedia.org/wiki/"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 332,
+    "ready": true,
+    "relatedIds": []
+  },
+  {
+    "id": "paimon",
+    "nameKo": "파이몬",
+    "nameEn": "Paimon",
+    "nameOrig": "Paimon",
+    "region": "middle-east",
+    "regionLabel": "중동",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "신격",
+      "악마"
+    ],
+    "summary": "지옥의 왕 중 하나로, 음악과 지혜를 관장하는 강력한 악마.",
+    "culture": [
+      "유대교",
+      "기독교",
+      "이슬람교"
+    ],
+    "origin": {
+      "firstRecorded": "솔로몬의 72성",
+      "culture": "히브리",
+      "spread": "전승",
+      "certainty": "probable"
+    },
+    "red": {
+      "image": "media/red/paimon.webp",
+      "epigraph": "지상의 모든 소리를 지배하는 자",
+      "paragraphs": [
+        "그는 인간의 언어를 통해 세상을 노래하며, 지혜와 예술의 근원을 수호합니다.",
+        "그의 목소리는 우주의 조화와 질서를 상징하는 가장 완벽한 화음으로 묘사됩니다."
+      ]
+    },
+    "blue": {
+      "image": null,
+      "missingReason": "검증된 당사자 고전·역사 도판이 아직 확보되지 않아 보류 중입니다.",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "솔로몬의 72성 중 하나로, 지옥의 왕들 중 가장 높은 위계를 차지하는 존재 중 하나입니다.",
+            "지혜와 음악의 수호자로 알려져 있으며, 인간에게 지식과 예술적 영감을 부여하는 역할을 합니다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "히브리어로 '파이몬'은 '입(mouth)' 또는 '말(word)'을 의미하며, 이는 그가 소통과 언어의 주인임을 시사합니다.",
+            "전승에 따르면 그는 신의 목소리를 전달하는 가장 중요한 매개체 중 하나로 여겨집니다."
+          ]
+        },
+        {
+          "title": "전승과 특징",
+          "paragraphs": [
+            "그는 인간의 모습으로 나타날 때 거대한 황소의 머리에 인간의 몸을 가진 형상으로 묘사되곤 합니다.",
+            "그는 지상에서 가장 높은 곳에 위치한 왕 중 하나이며, 그가 말하는 것은 곧 진리가 되며 인간은 그 말을 거부할 수 없습니다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "게임 '메이플스토리'에서 강력한 마법사 캐릭터로 등장하며 대중적인 인지도를 얻었습니다.",
+            "판타지 소설과 애니메이션 등 다양한 매체에서 지혜로운 조언자나 화려한 마법의 주인으로 자주 등장합니다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "위키백과 — 파이몬",
+          "url": "https://ko.wikipedia.org/wiki/파이몬"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 333,
+    "ready": true,
+    "relatedIds": []
+  },
+  {
+    "id": "abraxas",
+    "nameKo": "아브락사스",
+    "nameEn": "Abraxas",
+    "nameOrig": "Abraxas",
+    "region": "greco-roman",
+    "regionLabel": "그리스-로마",
+    "caseType": "entity",
+    "tags": [
+      "그리스",
+      "신격"
+    ],
+    "summary": "창조와 파괴를 동시에 상징하는 신비로운 신성",
+    "culture": [
+      "그리스 신화",
+      "영지주의"
+    ],
+    "origin": {
+      "firstRecorded": "신플라톤주의 문헌",
+      "culture": "그리스",
+      "spread": "지중해 전역",
+      "certainty": "probable"
+    },
+    "red": {
+      "image": "media/red/abraxas.webp",
+      "epigraph": "알파와 오메가의 조화",
+      "paragraphs": [
+        "창조의 근원이자 우주의 질서를 관장하는 존재",
+        "빛과 어둠, 선과 악을 통합하는 양성적 성질"
+      ]
+    },
+    "blue": {
+      "image": null,
+      "missingReason": "검증된 당사자 고전·역사 도판이 아직 확보되지 않아 보류 중입니다.",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "그리스 신화와 영지주의에서 중요한 위치를 차지하는 신성으로, 우주의 근원적 힘을 상징합니다.",
+            "주로 수탉의 머리와 뿔이 달린 인간의 형상으로 묘사되며, 세상의 모든 모순을 하나로 통합하는 존재로 여겨집니다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "그리스어 '아브라크스(Abraxas)'에서 유래하며, '신성한 힘' 또는 '지배적인 자'를 의미합니다.",
+            "그리스 문자의 수치 체계에서 700번째 숫자에 해당하며, 이는 우주의 완성을 상징하는 중요한 수치로 인식됩니다."
+          ]
+        },
+        {
+          "title": "전승과 특징",
+          "paragraphs": [
+            "영지주의에서는 신성한 지혜를 상징하며, 세상을 창조하고 유지하는 핵심적인 동력으로 묘사됩니다.",
+            "동물적 본능과 인간의 이성을 동시에 지닌 존재으로, 수탉의 머리는 깨어있는 의식을, 뿔은 풍요와 힘을 상징합니다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "현대 예술과 문학에서 신비주의적 상징으로 자주 등장하며, 특히 현대 철학과 종교학에서 중요하게 다뤄집니다.",
+            "상징주의와 초현실주의 예술가들에게 영감을 주었으며, 현대 판타지 장르에서도 우주적 질서를 대변하는 존재로 빈번하게 등장합니다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "위키백과 — 아브락사스",
+          "url": "https://ko.wikipedia.org/wiki/아브락사스"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 334,
+    "ready": true,
+    "relatedIds": []
   }
 ];
 

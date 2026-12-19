@@ -1156,6 +1156,10 @@ export const PLATE_DIMS = {
     1068,
     679
   ],
+  "media/red/abraxas.webp": [
+    960,
+    717
+  ],
   "media/red/ahuizotl.webp": [
     960,
     720
@@ -1656,6 +1660,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/kaim.webp": [
+    960,
+    717
+  ],
   "media/red/kali.webp": [
     960,
     717
@@ -1971,6 +1979,10 @@ export const PLATE_DIMS = {
   "media/red/ouroboros.webp": [
     960,
     720
+  ],
+  "media/red/paimon.webp": [
+    960,
+    717
   ],
   "media/red/pandoras-box.webp": [
     960,
@@ -2431,6 +2443,10 @@ export const PLATE_DIMS = {
   "media/red/ziz.webp": [
     960,
     720
+  ],
+  "media/thumbs/abraxas-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/ahuizotl-blue.webp": [
     480,
@@ -3360,6 +3376,10 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/kaim-red.webp": [
+    480,
+    358
+  ],
   "media/thumbs/kali-blue.webp": [
     461,
     640
@@ -3967,6 +3987,10 @@ export const PLATE_DIMS = {
   "media/thumbs/ouroboros-red.webp": [
     480,
     360
+  ],
+  "media/thumbs/paimon-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/pandoras-box-blue.webp": [
     375,
