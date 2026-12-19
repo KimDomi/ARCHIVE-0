@@ -97,7 +97,7 @@ export const PLATE_DIMS = {
     820
   ],
   "media/blue/baphomet.webp": [
-    911,
+    809,
     1200
   ],
   "media/blue/barong.webp": [
@@ -1149,7 +1149,7 @@ export const PLATE_DIMS = {
     1200
   ],
   "media/blue/zhuyan.webp": [
-    795,
+    830,
     1200
   ],
   "media/blue/ziz.webp": [
@@ -2637,8 +2637,8 @@ export const PLATE_DIMS = {
     360
   ],
   "media/thumbs/baphomet-blue.webp": [
-    480,
-    632
+    431,
+    640
   ],
   "media/thumbs/baphomet-red.webp": [
     480,
@@ -4849,7 +4849,7 @@ export const PLATE_DIMS = {
     360
   ],
   "media/thumbs/zhuyan-blue.webp": [
-    424,
+    443,
     640
   ],
   "media/thumbs/zhuyan-red.webp": [
