@@ -3250,7 +3250,7 @@ html[data-font-size="large"] {
 }
 html[data-fontsize="large"] .red-epigraph,
 html[data-font-size="large"] .red-epigraph {
-  font-size: 16px;
+  font-size: 15.5px;
 }
 html[data-fontsize="large"] .blue-title,
 html[data-font-size="large"] .blue-title {
@@ -3915,13 +3915,13 @@ html[data-pill="red"][data-font-size="large"] .prose-stack p {
   font-size: 15.5px;
 }
 html[data-pill="red"] .red-epigraph {
-  font-size: 14px;
+  font-size: 13.5px;
   letter-spacing: 0.01em;
   line-height: 1.76;
 }
 html[data-pill="red"][data-fontsize="large"] .red-epigraph,
 html[data-pill="red"][data-font-size="large"] .red-epigraph {
-  font-size: 16px;
+  font-size: 15.5px;
 }
 
 /* Blue Mode: IBM Plex Sans KR (Titles, Body & UI) */
