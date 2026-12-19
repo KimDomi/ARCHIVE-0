@@ -15,12 +15,12 @@
   --accent: #e8ece6;
   --plate-bg: #111316;
   --plate-border: rgba(255, 255, 255, 0.14);
-  --body-size: 0.96rem;
+  --body-size: 14.5px;
   --body-lh: 1.92;
 }
 
-html[data-fontsize="normal"] { --body-size: 0.96rem; --body-lh: 1.92; }
-html[data-fontsize="large"] { --body-size: 1.08rem; --body-lh: 1.98; }
+html[data-fontsize="normal"] { --body-size: 14.5px; --body-lh: 1.92; }
+html[data-fontsize="large"] { --body-size: 16.5px; --body-lh: 1.96; }
 
 html[data-pill="blue"][data-theme="light"] {
   --bg: #f6f2e9;
@@ -3245,12 +3245,12 @@ html[data-pill="blue"][data-theme="light"] ::-webkit-scrollbar-thumb:hover {
 /* === FONT SIZE FIX (normal / large) === */
 html[data-fontsize="large"],
 html[data-font-size="large"] {
-  --body-size: 1.12rem;
+  --body-size: 16.5px;
   --body-lh: 1.96;
 }
 html[data-fontsize="large"] .red-epigraph,
 html[data-font-size="large"] .red-epigraph {
-  font-size: 1.08rem;
+  font-size: 16px;
 }
 html[data-fontsize="large"] .blue-title,
 html[data-font-size="large"] .blue-title {
@@ -3906,14 +3906,22 @@ html[data-pill="red"] .tape-code {
   letter-spacing: 0.16em;
 }
 html[data-pill="red"] .prose-stack p {
-  font-size: calc(var(--body-size) * 0.94);
+  font-size: 13.5px;
   letter-spacing: 0.01em;
   line-height: 1.84;
 }
+html[data-pill="red"][data-fontsize="large"] .prose-stack p,
+html[data-pill="red"][data-font-size="large"] .prose-stack p {
+  font-size: 15.5px;
+}
 html[data-pill="red"] .red-epigraph {
-  font-size: 0.94rem;
+  font-size: 14px;
   letter-spacing: 0.01em;
   line-height: 1.76;
+}
+html[data-pill="red"][data-fontsize="large"] .red-epigraph,
+html[data-pill="red"][data-font-size="large"] .red-epigraph {
+  font-size: 16px;
 }
 
 /* Blue Mode: IBM Plex Sans KR (Titles, Body & UI) */
