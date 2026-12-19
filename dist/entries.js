@@ -2236,9 +2236,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'xingtian', type: 'influenced_by', confidence: 'confirmed', note: '《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무신/무두)을 공유함' },
-      { targetId: 'hundun', type: 'influenced_by', confidence: 'confirmed', note: '《춘추좌씨전》과 고대 중국 전승에서 도철·혼돈·궁기·도올이 세상을 어지럽히는 ‘사흉(四凶)’ 계보로 묶여 전해짐' }
+      { targetId: 'hundun', type: 'influenced_by', confidence: 'confirmed', note: '《춘추좌씨전》과 고대 중국 전승에서 도철·혼돈·궁기·도올이 세상을 어지럽히는 ‘사흉(四凶)’ 계보로 묶여 전해짐' },
+      { targetId: 'xiwangmu', type: 'influenced_by', confidence: 'probable', note: '동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함' }
     ],
-    relatedIds: ['xingtian', 'hundun'],
+    relatedIds: ['xingtian', 'hundun', 'xiwangmu'],
     ready: true,
     red: {
       image: 'media/red/taotie.webp',
@@ -3374,9 +3375,10 @@ export const ENTRIES = [
     },
     relations: [
       { targetId: 'fenrir', type: 'influenced_by', confidence: 'probable', note: '북유럽 오딘 신화 및 폭풍 밤의 종말 사냥 무리 모티프를 공유함' },
-      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침' }
+      { targetId: 'hyakki-yagyo', type: 'similar_to', confidence: 'probable', note: '한밤중 초자연적 망령·요괴 무리가 떼 지어 지나가며 목격자에게 대면·시선 금기를 강요하는 야행 행렬로 직접 겹침' },
+      { targetId: 'perchta', type: 'influenced_by', confidence: 'probable', note: '겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨' }
     ],
-    relatedIds: ['fenrir', 'hyakki-yagyo'],
+    relatedIds: ['fenrir', 'hyakki-yagyo', 'perchta'],
     ready: true,
     red: {
       image: 'media/red/wild-hunt.webp',
@@ -7770,9 +7772,10 @@ export const ENTRIES = [
       certainty: 'confirmed'
     },
     relations: [
-      { targetId: 'amaterasu', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 태양 숭배 신화권에서 태양 속에 깃든 신성한 세 발 까마귀와 태양 여신·천조 신격 도상을 역사적으로 공유함' }
+      { targetId: 'amaterasu', type: 'influenced_by', confidence: 'confirmed', note: '동아시아 태양 숭배 신화권에서 태양 속에 깃든 신성한 세 발 까마귀와 태양 여신·천조 신격 도상을 역사적으로 공유함' },
+      { targetId: 'xiwangmu', type: 'influenced_by', confidence: 'confirmed', note: '서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음' }
     ],
-    relatedIds: ['amaterasu'],
+    relatedIds: ['amaterasu', 'xiwangmu'],
     ready: true,
     red: {
       image: 'media/red/samjogo.webp',
@@ -9088,8 +9091,10 @@ export const ENTRIES = [
       spread: '오스트리아·독일 남부·헝가리·크로아티아 등 중앙유럽 전역 및 현대 영어권',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'perchta', type: 'influenced_by', confidence: 'confirmed', note: '동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함' }
+    ],
+    relatedIds: ['perchta'],
     ready: true,
     red: {
       image: 'media/red/krampus.webp',
@@ -10339,9 +10344,10 @@ export const ENTRIES = [
         type: 'influenced_by',
         confidence: 'confirmed',
         note: '고대 이집트 상아 마술 지팡이와 수호 부적 도상에서 악령을 물리치는 합성 맹수 계보를 함께 이룸'
-      }
+      },
+      { targetId: 'serket', type: 'influenced_by', confidence: 'probable', note: '위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함' }
     ],
-    relatedIds: ['ammit', 'serpopard'],
+    relatedIds: ['ammit', 'serpopard', 'serket'],
     ready: true,
     red: {
       image: 'media/red/taweret.webp',
@@ -10837,7 +10843,7 @@ export const ENTRIES = [
         type: 'syncretized_with',
         confidence: 'confirmed',
         note: '대서양 항해기 유럽 선박의 인어·세이렌 선수상 도상이 서아프리카 토착 물의 영령 신앙과 결합해 현대 마미 와타의 반인반어 이미지를 형성함'
-      }
+      },
     ],
     relatedIds: ['siren'],
     ready: true,
@@ -11252,7 +11258,7 @@ export const ENTRIES = [
         type: 'influenced_by',
         confidence: 'confirmed',
         note: '에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함'
-      }
+      },
     ],
     relatedIds: ['tengu'],
     ready: true,
@@ -11480,8 +11486,10 @@ export const ENTRIES = [
       spread: '일본 전역(특히 이즈 조렌 폭포 등 지명 전설)',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'arachne', type: 'similar_to', confidence: 'probable', note: '여인과 거미가 결합되어 실로 상대를 얽매는 동서양 거미 괴이 모티프의 대표적 대응 사례' }
+    ],
+    relatedIds: ['arachne'],
     ready: true,
     red: {
       image: 'media/red/jorogumo.webp',
@@ -17034,8 +17042,10 @@ export const ENTRIES = [
       spread: '일본 전역',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'ohaguro-bettari', type: 'influenced_by', confidence: 'probable', note: '비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴' }
+    ],
+    relatedIds: ['ohaguro-bettari'],
     ready: true,
     red: {
       image: 'media/red/futakuchi-onna.webp',
@@ -19178,8 +19188,10 @@ export const ENTRIES = [
       spread: '고대 그리스·지중해 전역',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'graeae', type: 'influenced_by', confidence: 'probable', note: '헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통' }
+    ],
+    relatedIds: ['graeae'],
     ready: true,
     red: {
       image: 'media/red/echidna.webp',
@@ -21126,8 +21138,10 @@ export const ENTRIES = [
       spread: '중앙 멕시코(테노치티틀란)',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'cihuateteo', type: 'influenced_by', confidence: 'confirmed', note: '아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함' }
+    ],
+    relatedIds: ['cihuateteo'],
     ready: true,
     red: {
       image: 'media/red/coatlicue.webp',
@@ -21394,8 +21408,10 @@ export const ENTRIES = [
       spread: '중앙 멕시코 전역',
       certainty: 'confirmed'
     },
-    relations: [],
-    relatedIds: [],
+    relations: [
+      { targetId: 'cihuateteo', type: 'influenced_by', confidence: 'probable', note: '해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재' }
+    ],
+    relatedIds: ['cihuateteo'],
     ready: true,
     red: {
       image: 'media/red/mictlantecuhtli.webp',
@@ -21880,6 +21896,559 @@ export const ENTRIES = [
     },
     "hidden": true,
     "no": 322
+  },
+  {
+    id: 'arachne',
+    no: 323,
+    nameKo: '아라크네',
+    nameEn: 'ARACHNE',
+    nameOrig: 'Ἀράχνη / Arachne',
+    aliases: ['Arachne', '거미 여인'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '변신'],
+    summary: '베짜기 솜씨로 아테나에게 도전했다가 저주를 받아 거미로 변해 영원히 실을 뽑게 되었다는 그리스 신화의 직조 괴수.',
+    culture: ['그리스·로마 신화'],
+    origin: {
+      firstRecorded: '베르길리우스 《농경시》 및 오비디우스 《변신 이야기》 제6권 (기원전 1세기~기원후 1세기)',
+      culture: '고대 그리스·로마 신화 (리디아 지역 배경)',
+      spread: '지중해권 및 서구 문학·미술 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'jorogumo', type: 'similar_to', confidence: 'probable', note: '여인과 거미가 결합되어 실로 상대를 얽매는 동서양 거미 괴이 모티프의 대표적 대응 사례' }
+    ],
+    relatedIds: ['jorogumo'],
+    ready: true,
+    red: {
+      image: 'media/red/arachne.webp',
+      epigraph: '신을 능가한 손끝은 끝내 제 배에서 실을 뽑았다.',
+      paragraphs: [
+        '폐업한 석조 방직공장 철거 전 안전 점검 기록이다. 천장 대들보 사이로 강철선처럼 팽팽한 거미줄이 얽혀 있었고, 철거 감독관의 필름 사진 한 컷에는 낡은 목재 베틀 위에 엎드린 여인의 상반신 아래로 부풀어 오른 검은 거미 복부와 마디진 여덟 다리가 기둥을 움켜쥔 모습이 찍혀 있었다.',
+        '철거는 구조물 노후를 이유로 사흘 미뤄졌고, 작업이 재개된 날 공장 천장에는 빈 허물과 잘린 실타래만 늘어져 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Athena_Changing_Arachne_into_a_Spider_LACMA_65.37.138.jpg (Public domain)
+      image: 'media/blue/arachne.webp',
+      caption: '안토니오 템페스타 《아테나에 의해 거미로 변하는 아라크네》(1606, LACMA 소장) 동판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '아라크네(Arachne)는 그리스·로마 신화에서 지혜와 직조의 여신 아테나에게 베짜기 솜씨로 도전했다가 저주를 받아 거미로 변한 리디아의 직조공이자 신화적 변신 존재다.',
+            '고전 문학에서는 머리와 몸이 오그라들어 배에서 실을 뽑아내는 거미로 묘사되었으며, 중세 이후 회화와 판화에서는 여인의 상반신과 거대한 거미의 하반신·여덟 다리가 결합된 반인반거미 도상으로 널리 그려졌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘아라크네(ἀράχνη)’는 문자 그대로 ‘거미’를 뜻하며, 오늘날 거미강을 뜻하는 생물학 분류명 ‘아라크니다(Arachnida)’와 거미 공포증(Arachnophobia)의 직접적 어원이 되었다. 베르길리우스의 《농경시》에 짧게 언급된 뒤, 오비디우스의 《변신 이야기》 제6권에서 서사가 완성되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '염색공의 딸 아라크네는 자신의 직조 실력이 아테나보다 낫다고 공언하자, 노파로 변장해 경고하던 아테나가 정체를 드러내며 경합이 벌어졌다. 아테나가 신들의 위엄을 짠 반면 아라크네는 제우스 등 신들의 부도덕한 변신과 기만을 흠잡을 데 없이 직조했고, 분노한 아테나가 베틀을 부수자 아라크네가 목을 매려 했다. 아테나는 그녀를 살려 두는 대신 약초 즙을 뿌려 거미로 바꾸어 영원히 허공에 매달려 실을 잣게 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '단테 《신곡》 연옥편에서 오만의 본보기로 등장한 이래 디에고 벨라스케스의 명화 〈실 잣는 여인들〉로 재조명됐으며, 현대 판타지 RPG와 게임에서는 조로구모와 함께 반인반거미 몬스터의 대표 원형으로 자리 잡았다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Arachne', url: 'https://en.wikipedia.org/wiki/Arachne' },
+        { label: 'LACMA — Athena Changing Arachne into a Spider', url: 'https://commons.wikimedia.org/wiki/File:Athena_Changing_Arachne_into_a_Spider_LACMA_65.37.138.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'serket',
+    no: 324,
+    nameKo: '세르케트',
+    nameEn: 'SERKET',
+    nameOrig: 'Srqt / Serket',
+    aliases: ['셀케트', '셀키스', 'Selket', 'Selkis'],
+    region: 'egypt',
+    regionLabel: 'EGYPT',
+    caseType: 'entity',
+    tags: ['이집트', '신격', '괴수'],
+    summary: '정수리 위에 거대한 전갈 한 마리가 통째로 올라앉아 독침 꼬리를 치켜든 모습으로, 독충의 독을 다스리고 죽은 자의 숨통을 지켜 주던 고대 이집트의 전갈 여신.',
+    culture: ['고대 이집트'],
+    origin: {
+      firstRecorded: '고왕국 《피라미드 텍스트》 및 제1왕조 유물 (기원전 3천년기)',
+      culture: '고대 이집트 (하이집트 나일 삼각주 기원)',
+      spread: '이집트 전역 및 누비아',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'taweret', type: 'influenced_by', confidence: 'probable', note: '위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함' }
+    ],
+    relatedIds: ['taweret'],
+    ready: true,
+    red: {
+      image: 'media/red/serket.webp',
+      epigraph: '숨통을 조이는 독침이 곧 숨을 열어 주었다.',
+      paragraphs: [
+        '사막 암굴 탐사 중 독충에 쏘여 호흡이 멎어 가던 지질학자를 끌어내던 구조대원의 헬멧 영상이다. 어둠 속 석회암 벽면 앞에 선 마른 여인의 정수리 위로 커다란 검은 전갈 한 마리가 살아 꼬리를 치켜든 채 올라앉아 있었고, 여인이 양팔을 옆으로 넓게 펼친 순간 구조대의 산소포화도 경보가 돌연 정상 수치로 돌아왔다.',
+        '병원으로 옮겨진 학자의 발목 물린 자리는 흔적 없이 아물어 있었으나, 당직의는 저체온 착오로 기록을 덮었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_Selket_als_beschermgodin,_GDE002122_(cropped).jpg (Public domain)
+      image: 'media/blue/serket.webp',
+      caption: '투탕카멘 무덤 카노푸스 성소 황금 세르케트 여신상 — 머리 위 전갈 도상 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '세르케트(Serket, 또는 셀케트 Selket)는 고대 이집트 신화에서 전갈과 독사 같은 독충의 독을 다스리고, 치유와 마법, 그리고 죽은 자의 장기를 수호하는 여신이다.',
+            '주로 정수리 위에 독침 꼬리를 치켜든 거대한 전갈 한 마리가 통째로 올라앉은 여인의 모습이나, 드물게 전갈의 몸통에 여인의 머리를 결합한 형상으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 이집트어 원칭 ‘세르케트-헤티트(Srqt-ḥtyt)’는 ‘목구멍이 숨 쉬게 하는 여인’이라는 뜻을 지닌다. 전갈 독에 중독되면 호흡 곤란으로 질식하는 증상에서 비롯되어, 독을 내릴 수도 반대로 숨통을 트여 치유할 수도 있는 이독제독(以毒制毒)의 신격으로 숭배됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '이시스·네프티스·네이트와 함께 망자의 네 장기를 지키는 사대 수호 여신을 이루며, 특히 창자를 담은 카노푸스 단지의 수호신 케베흐세누에프를 보호한다. 이시스가 어린 호루스를 숨겨 기를 때 일곱 마리 전갈을 보내 호위했으며, 밤의 명계에서는 혼돈의 뱀 아펩을 묶어 감시하는 역할도 맡았다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '투탕카멘 무덤에서 출토된 양팔을 벌린 황금 세르케트 입상이 세계적인 고대 이집트 대표 유물로 알려졌으며, 게임 《스마이트(SMITE)》와 《에이지 오브 미쏠로지》·판타지 작품에서 맹독과 치유를 동시에 다루는 전갈 여신으로 등장한다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Serket', url: 'https://en.wikipedia.org/wiki/Serket' },
+        { label: 'Wikimedia Commons — Selket canopy shrine statue (Tutankhamun)', url: 'https://commons.wikimedia.org/wiki/File:Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_Selket_als_beschermgodin,_GDE002122_(cropped).jpg' }
+      ]
+    }
+  },
+  {
+    id: 'cihuateteo',
+    no: 325,
+    nameKo: '시우아테테오',
+    nameEn: 'CIHUATETEO',
+    nameOrig: 'Cihuātēteoh',
+    aliases: ['시우아테오틀', 'Cihuateotl', 'Cihuateteo'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '유령', '괴수'],
+    summary: '출산 중 숨져 전사처럼 신격화된 여인들의 원혼으로, 분필빛 해골 얼굴과 독수리 발톱을 지닌 채 밤마다 사거리에 출몰해 아이를 노린다는 아즈텍의 악령.',
+    culture: ['아즈텍 신화'],
+    origin: {
+      firstRecorded: '《피렌체 코덱스》, 《코덱스 보르기아》 및 15세기 아즈텍 석조상',
+      culture: '메소아메리카 아즈텍(메시카)',
+      spread: '중앙 멕시코 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'coatlicue', type: 'influenced_by', confidence: 'confirmed', note: '아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함' },
+      { targetId: 'mictlantecuhtli', type: 'influenced_by', confidence: 'probable', note: '해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재' }
+    ],
+    relatedIds: ['coatlicue', 'mictlantecuhtli'],
+    ready: true,
+    red: {
+      image: 'media/red/cihuateteo.webp',
+      epigraph: '해 진 뒤 네 갈래 길모퉁이엔 아이를 세우지 마라.',
+      paragraphs: [
+        '산간 마을 외곽 비포장 사거리에서 밤늦게 귀가하던 통근 차량의 블랙박스다. 전조등이 흙먼지를 가른 순간, 분필 가루를 뒤집어쓴 듯 하얀 해골 얼굴에 헝클어진 검은 머리를 늘어뜨린 여인이 길 한복판에 웅크리고 있었다.',
+        '차량이 급정거하자 여인이 독수리 발톱처럼 굽은 양손을 치켜든 채 갓길 어둠 속으로 비틀거리며 사라졌고, 조수석에 잠들어 있던 어린 아들은 이튿날 아침까지 한쪽 입꼬리가 굳은 채 깨어나지 못했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg (CC0)
+      image: 'media/blue/cihuateteo.webp',
+      caption: '메트로폴리탄 미술관 소장 아즈텍 시우아테오틀(시우아테테오) 석조상 — 해골 얼굴과 발톱 손 (CC0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '시우아테테오(Cihuātēteoh, 단수형 시우아테오틀 Cihuāteōtl)는 아즈텍 신화에서 출산 도중 목숨을 잃은 여인들의 영혼이 신격화된 두려운 밤의 악령들이다.',
+            '석조상과 사본에서는 분필처럼 하얗게 칠한 얼굴이나 살점이 벗겨진 해골 두상, 헝클어진 머리, 그리고 양손과 양발이 날카로운 독수리 발톱으로 변형된 채 웅크린 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '나와틀어로 ‘신성한 여인들(Divine Women)’을 뜻한다. 아즈텍 사회에서는 출산을 전장에서 포로를 잡는 전투와 동격으로 여겼기 때문에, 산고 끝에 숨진 여성은 전사자들과 마찬가지로 태양을 수행하는 영광을 얻어 정오부터 해 질 녘까지 서쪽 하늘로 태양을 호위했다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '아즈텍 신성력(토날포우알리)에서 서쪽과 연결된 특정 다섯 날 밤이 되면 이들은 지상으로 내려와 사거리(교차로)에 숨어 있다가 어린아이를 훔치거나 지나가는 행인에게 발작·안면 마비·광기를 일으킨다고 믿어졌다. 이를 달래기 위해 아즈텍인들은 사거리에 사당을 세우고 빵과 제물을 바쳤으며, 전사들은 출산 사망 여인의 손가락이나 머리카락을 부적으로 훔치려 해 유족이 무덤을 밤새 지켰다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '후대 식민지 시기의 ‘라 요로나(우는 여인)’ 전설 형성에 깊은 영향을 준 선행 원형으로 연구되며, 메소아메리카 배경 다크 판타지와 TRPG·공포 게임에서 해골 얼굴과 발톱을 지닌 사거리 악령으로 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Cihuateteo', url: 'https://en.wikipedia.org/wiki/Cihuateteo' },
+        { label: 'Metropolitan Museum of Art — Cihuateotl (00.5.34)', url: 'https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'ohaguro-bettari',
+    no: 326,
+    nameKo: '오하구로벳타리',
+    nameEn: 'OHAGURO-BETTARI',
+    nameOrig: 'お歯黒べったり / 歯黒べったり',
+    aliases: ['하구로벳타리', 'Ohaguro-bettari', 'Haguro-bettari'],
+    region: 'east-asia',
+    regionLabel: 'JAPAN',
+    caseType: 'entity',
+    tags: ['일본', '유령', '괴담'],
+    summary: '화려한 혼례 기모노 차림으로 신사 곁에 서 있다가 돌아보면, 눈과 코가 전혀 없는 얼굴에 검게 물든 치아의 거대한 입만 가로로 찢어져 웃는다는 일본의 요괴.',
+    culture: ['일본 민속'],
+    origin: {
+      firstRecorded: '다케하라 슌센 화·도산진 덴보 문 《에혼 햐쿠모노가타리》(1841)',
+      culture: '에도 시대 후기 일본 요괴 문학·민속',
+      spread: '일본 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'futakuchi-onna', type: 'influenced_by', confidence: 'probable', note: '비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴' }
+    ],
+    relatedIds: ['futakuchi-onna'],
+    ready: true,
+    red: {
+      image: 'media/red/ohaguro-bettari.webp',
+      epigraph: '돌아본 신부의 얼굴엔 눈도 코도 없이 검은 치아만 웃었다.',
+      paragraphs: [
+        '비 내리는 밤 낡은 목조 사당 처마 밑에서 혼자 무릎을 꿇고 앉은 혼례복 차림의 여인을 보고, 지나가던 순찰원이 우산을 건네려 다가갔다.',
+        '어깨에 손을 얹자 여인이 천천히 고개를 돌렸는데, 젖은 백색 화장 아래 눈과 코가 있어야 할 자리는 달걀처럼 매끈히 비어 있었고 그 아래로 옻칠하듯 검게 물든 이빨이 빽빽한 거대한 입만 귀밑까지 벌어져 있었다. 놀라 뒤로 넘어진 순찰원의 스마트폰에는 초점이 흔들린 채 찢어진 검은 입과 흰 비단 옷깃만 찍혀 남았다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg (Public domain)
+      image: 'media/blue/ohaguro-bettari.webp',
+      caption: '다케하라 슌센 《에혼 햐쿠모노가타리》(1841) 〈하구로벳타리(歯黒べったり)〉 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '오하구로벳타리(お歯黒べったり)는 에도 시대 요괴 화집에 등장하는 일본의 얼굴 기형 요괴로, 주로 저녁이나 밤중 오래된 신사나 절 근처에 나타난다.',
+            '혼례용 쓰노카쿠시(흰 머리띠)와 화려한 기모노를 갖춰 입고 있으나, 돌아보면 눈과 코가 전혀 없는 밋밋한 얼굴 아래에 검게 물들인 치아(오하구로)를 드러낸 거대한 입 하나만 가로로 찢어진 모습으로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘오하구로(お歯黒)’는 옛 일본에서 기혼 여성이 치아를 검게 물들이던 풍습을, ‘벳타리’는 찰싹 달라붙거나 얼굴이 납작하게 뭉개진 모양을 뜻한다. 1841년 간행된 《에혼 햐쿠모노가타리》에 ‘하구로벳타리(歯黒べったり)’라는 제목과 함께 도상이 처음 정립되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '얼굴에 이목구비가 없는 놋페라보(のっぺらぼう)의 변종으로 분류되기도 한다. 《에혼 햐쿠모노가타리》 본문에서는 어떤 남자가 옛 신사 앞을 지나다 엎드려 있는 여인을 보고 장난스레 말을 걸었더니, 돌아본 얼굴에 눈·코 없이 큰 입만 남아 “게라게라” 하고 기괴하게 웃어 두 번 다시 쳐다볼 수 없었다고 전한다. 생전 혼인을 이루지 못한 여인의 원한이나 여우·너구리의 둔갑으로 해석되기도 했다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '미즈키 시게루의 《게게게의 키타로》를 비롯해 일본 요괴 도감, 공포 만화, 인디 호러 게임에서 ‘뒷모습은 아름다운 신부지만 앞모습은 거대한 검은 입뿐인 반전 공포’의 대표 아이콘으로 널리 쓰인다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Ohaguro-bettari', url: 'https://en.wikipedia.org/wiki/Ohaguro-bettari' },
+        { label: 'Wikimedia Commons — Shunsen Hagurobettari (1841)', url: 'https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'perchta',
+    no: 327,
+    nameKo: '페르히타',
+    nameEn: 'PERCHTA',
+    nameOrig: 'Perchta / Berchta',
+    aliases: ['베르히타', '프라우 페르히타', 'Perchta', 'Berchta', 'Frau Perchta'],
+    region: 'europe',
+    regionLabel: 'EUROPE',
+    caseType: 'entity',
+    tags: ['유럽', '요정', '괴담'],
+    summary: '기형적으로 큰 거위 발 한쪽과 긴 칼을 지니고 한겨울 십이야(十二夜)에 농가를 돌며, 물레질 금기를 어긴 자의 배를 갈라 짚과 돌을 채운다는 알프스의 겨울 정령.',
+    culture: ['알프스·게르만 민속'],
+    origin: {
+      firstRecorded: '11~13세기 중세 독일 교회 설교문 및 19세기 야코프 그림 《독일 신화》',
+      culture: '오스트리아·바이에른·스위스 알프스 및 남부 독일 민속',
+      spread: '알프스 산악권 및 중앙유럽',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'krampus', type: 'influenced_by', confidence: 'confirmed', note: '동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함' },
+      { targetId: 'wild-hunt', type: 'influenced_by', confidence: 'probable', note: '겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨' }
+    ],
+    relatedIds: ['krampus', 'wild-hunt'],
+    ready: true,
+    red: {
+      image: 'media/red/perchta.webp',
+      epigraph: '겨울밤 물레를 비워 두면 배 속에 돌과 짚이 찬다.',
+      paragraphs: [
+        '한겨울 산간 농가 헛간 입구에 설치해 둔 야생동물 감시용 적외선 카메라 기록이다. 폭설이 잦아든 새벽 두 시경, 낡은 모피와 누더기를 걸친 구부정한 노파가 긴 쇠칼을 쥔 채 눈밭을 가로질러 헛간 문 앞까지 다가섰다.',
+        '문턱을 밟은 왼쪽 발은 부츠였으나 오른쪽 발목 아래로는 기형적으로 거대한 물갈퀴 달린 거위 발이 드러나 있었다. 이튿날 아침 잠겨 있던 헛간 바닥에는 마른 짚단과 자갈 한 무더기만 문 안쪽에 가지런히 쌓여 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg (Public domain)
+      image: 'media/blue/perchta.webp',
+      caption: '오토 폰 라인스베르크-뒤링스펠트 《Das festliche Jahr》(1863) 〈프라우 홀레(페르히타)와 야간 영혼 행렬〉 목판 삽화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '페르히타(Perchta, 또는 베르히타 Berchta)는 오스트리아와 바이에른·스위스 등 알프스 산악 문화권에서 동지와 주현절 사이의 ‘십이야(Rauhnächte)’에 나타나는 겨울의 초자연적 여성 존재다.',
+            '눈처럼 빛나는 아름다운 여인(‘쇤페르히트’)과 쇠로 된 긴 코·험악한 주름·기형적으로 큰 거위(또는 백조) 발 한쪽을 지닌 누더기 노파(‘쉬히페르히트’)라는 두 얼굴을 지니며, 근면한 자에게는 은화를 주지만 금기를 어긴 자에게는 가혹한 벌을 내린다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 고지독일어로 ‘빛나는 자’를 뜻하는 ‘베라흐트(beraht)’에서 유래했으며, 중부 독일의 ‘프라우 홀레(Frau Holle)’와 같은 뿌리를 공유한다. 19세기 야코프 그림의 《독일 신화》와 마리 안드레-아이스의 알프스 민속 채록을 통해 기독교 이전 겨울 여신 신앙의 잔재로 정리되었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '민속에 따르면 페르히타는 1월 5~6일 밤 집집마다 찾아와 한 해 동안 아마실 물레질을 게을리했거나 축제 밤에 금지된 음식(전통 죽과 생선 외의 음식)을 먹었는지 검사한다. 규칙을 어긴 자를 발견하면 긴 칼로 배를 갈라 내장을 꺼낸 뒤 그 빈자리에 짚과 자갈을 채우고 다시 꿰매 놓는다는 잔혹한 경고담이 전해진다. 알프스 지방에서는 지금도 뿔과 험악한 가면을 쓴 ‘페르히텐라우프(Perchtenlauf)’ 행진으로 겨울 악령을 쫓는다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '크람푸스와 함께 중앙유럽의 어두운 겨울 민속을 대표하는 아이콘으로 재조명되며, 공포 영화·소설과 《여신전생》·《던전 앤 드래곤》 계열 판타지에서 거위 발과 배를 가르는 칼을 지닌 겨울 마녀로 변주된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Perchta', url: 'https://en.wikipedia.org/wiki/Perchta' },
+        { label: 'Wikimedia Commons — Das festliche Jahr (1863) Perchta', url: 'https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg' }
+      ]
+    }
+  },
+  {
+    id: 'sedna',
+    no: 328,
+    nameKo: '세드나',
+    nameEn: 'SEDNA',
+    nameOrig: 'ᓴᓐᓇ / Sanna / Sedna',
+    aliases: ['산나', '누리아육', 'Sanna', 'Nuliajuk'],
+    region: 'americas-other',
+    regionLabel: 'AMERICAS',
+    caseType: 'entity',
+    tags: ['아메리카', '신격', '수생'],
+    summary: '아버지에게 손가락 마디가 잘려 바다로 떨어진 뒤, 잘린 손가락이 바다표범과 고래가 되고 자신은 해초 엉킨 머리카락으로 심해 생물을 다스리게 된 이누이트의 바다 여신.',
+    culture: ['이누이트 신화'],
+    origin: {
+      firstRecorded: '프란츠 보아스 《중앙 에스키모》(1888) 및 크누드 라스무센 민족지 채록',
+      culture: '북극권 캐나다·그린란드 이누이트 구전 신화',
+      spread: '배핀섬·허드슨만·그린란드 등 북극해 연안 전역',
+      certainty: 'confirmed'
+    },
+    relations: [],
+    relatedIds: [],
+    ready: true,
+    red: {
+      image: 'media/red/sedna.webp',
+      epigraph: '잘린 열 손가락이 바다로 떨어져 짐승이 되었다.',
+      paragraphs: [
+        '빙해 아래 해저 지반을 점검하던 무인 잠수정 탐조등에 짙은 해초와 부유물이 기둥처럼 엉킨 덩어리가 잡혔다. 수심을 30미터 더 낮추자, 길게 엉킨 검은 머리칼 사이에 작은 물고기와 바다 생물들이 갇힌 채 허리 아래가 두꺼운 회색 바다표범 꼬리로 이어진 여인이 어둠 속에 떠 있었다.',
+        '잠수정 조명을 향해 들어 올린 양손은 첫째 마디부터 손가락이 모두 잘려 뭉툭했고, 잠수정이 급부상한 직후 해역 전체의 어군 탐지기 신호가 사흘간 완전히 끊겼다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Sanna_aux_doigts_coup%C3%A9s.jpg (CC BY-SA 4.0)
+      image: 'media/blue/sedna.webp',
+      caption: '이누이트 전통 동석 조각 〈손가락이 잘린 산나(세드나)〉 — 잘린 손과 바다짐승 꼬리 도상 (CC BY-SA 4.0)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '세드나(Sedna, 이누크티투트어 산나 Sanna)는 북극해 연안 이누이트 신화에서 바다와 모든 해양 포유류를 다스리는 최고위 심해 여신이다.',
+            '이누이트 조각과 구전에서는 허리 아래가 물고기나 바다표범의 꼬리로 이어진 모습, 그리고 손가락이 마디마다 잘려 뭉툭해진 양손과 바다 생물들이 엉겨 붙은 거대한 검은 머리카락을 지닌 존재로 묘사된다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '‘산나(Sanna)’는 이누크티투트어로 ‘저 아래에 있는 자’를 뜻하며, 지역에 따라 ‘누리아육(Nuliajuk)’, ‘탈릴라육(Taleelayuk)’, ‘아르나쿠아그사크(Arnaqquassaaq)’ 등으로 불린다. 1888년 인류학자 프란츠 보아스의 배핀섬 채록을 통해 서구 학계에 널리 알려졌다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '대표 판본에 따르면 세드나는 폭풍우 속에서 배가 뒤집히려 하자 두려움에 휩싸인 아버지에게 바다로 던져졌다. 그녀가 카약 뱃전을 붙잡고 매달리자 아버지가 노나 칼로 손가락 마디를 차례로 베어 냈는데, 물에 떨어진 마디들은 바다표범·바다코끼리·고래가 되었고 세드나는 심해 바닥으로 가라앉아 바다의 주인이 되었다. 인간이 사냥 금기를 어기면 죄악이 그녀의 머리카락에 엉켜 사냥감을 가두기 때문에, 이누이트 주술사(앙각쿠크)가 영혼 여행으로 심해에 내려가 그녀의 머리를 빗겨 주어야만 굶주림이 풀린다고 믿어졌다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '2003년 발견된 태양계 외곽 왜행성 후보 천체 ‘90377 세드나’의 이름이 그녀에게서 유래했다. 캐나다 이누이트 동석 조각의 대표 주제이자 현대 문학·생태 신화·판타지 게임에서 북극해의 비극적 여신으로 꾸준히 재해석된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Sedna (mythology)', url: 'https://en.wikipedia.org/wiki/Sedna_(mythology)' },
+        { label: 'Wikimedia Commons — Sanna aux doigts coupés (Inuit soapstone carving)', url: 'https://commons.wikimedia.org/wiki/File:Sanna_aux_doigts_coup%C3%A9s.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'graeae',
+    no: 329,
+    nameKo: '그라이아이',
+    nameEn: 'GRAEAE',
+    nameOrig: 'Γραῖαι / Graeae',
+    aliases: ['그라이아', '포르키데스', 'Graiae', 'Phorcides'],
+    region: 'greco-roman',
+    regionLabel: 'GREECE',
+    caseType: 'entity',
+    tags: ['그리스', '괴수', '요정'],
+    summary: '태어날 때부터 백발의 노파 모습이었으며, 세 자매가 단 하나의 눈과 단 하나의 이빨을 서로 손으로 건네며 돌려 쓴다는 그리스 신화의 기형 삼자매.',
+    culture: ['그리스 신화'],
+    origin: {
+      firstRecorded: '헤시오도스 《신통기》(기원전 700년경) 및 아이스킬로스·아폴로도로스 《비블리오테케》',
+      culture: '고대 그리스 신화',
+      spread: '그리스·로마 지중해권 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'echidna', type: 'influenced_by', confidence: 'probable', note: '헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통' }
+    ],
+    relatedIds: ['echidna'],
+    ready: true,
+    red: {
+      image: 'media/red/graeae.webp',
+      epigraph: '세 자매의 얼굴엔 눈도 이빨도 하나뿐이었다.',
+      paragraphs: [
+        '해무가 짙게 낀 갯바위 동굴 입구에서 철새를 찍던 탐조가의 캠코더에 낡은 회색 외투를 걸친 백발 노파 셋이 나란히 웅크린 모습이 담겼다. 세 사람 모두 양쪽 눈구멍이 텅 비어 있었으나, 가운데 노파가 마른 손가락으로 젖은 안구 하나를 빼내 오른쪽 노파의 빈 눈구멍으로 건네는 순간 세 고개가 동시에 카메라 쪽으로 꺾였다.',
+        '탐조가가 발을 헛디뎌 넘어지며 끊긴 테이프 끝에는, 이빨 하나뿐인 잇몸을 맞부딪치며 서로를 탓하는 세 쉰 목소리가 겹쳐 남아 있었다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg (Public domain)
+      image: 'media/blue/graeae.webp',
+      caption: '에드워드 번-존스 《페르세우스와 그라이아이》(1892) — 하나의 눈을 건네는 세 자매 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '그라이아이(Graeae, ‘백발의 노파들’)는 그리스 신화에서 바다 신 포르키스와 케토 사이에서 태어난 데이노·에니오·펨프레도 세 자매로, 고르곤 자매들의 언니이자 비밀의 수호자들이다.',
+            '태어날 때부터 늙고 흰머리를 지닌 모습에 세 자매 통틀어 단 하나의 눈과 단 하나의 이빨만을 공유하며, 필요할 때마다 서로 손에서 손으로 빼내어 돌려 끼우는 극도로 기이한 신체 특성을 지닌다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '고대 그리스어 ‘그라이아(γραῖα)’는 ‘늙은 여인’을 뜻한다. 헤시오도스의 《신통기》에서는 ‘아름다운 뺨을 지녔으나 태생부터 백발인 자매’로 짧게 등장했고, 이후 아이스킬로스의 비극 《결박된 프로메테우스》와 아폴로도로스의 《비블리오테케》에서 하나의 눈과 이빨을 나눠 쓰는 흉측한 노파 삼자매(포르키데스) 도상이 확립됐다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '영웅 페르세우스가 메두사의 목을 베기 위해 고르곤들의 거처와 마법 도구(날개 달린 신발·하데스의 투구·주머니)를 지닌 님프들의 위치를 알아내려 했을 때, 오직 그라이아이만이 그 비밀을 알고 있었다. 페르세우스는 자매들이 하나의 눈을 건네받는 찰나를 노려 눈을 낚아챈 뒤, 길을 가르쳐 주지 않으면 호수에 던져 버리겠다고 위협해 답을 받아 냈다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '에드워드 번-존스의 1892년 연작 회화를 거쳐 영화 《타이탄의 멸망》(1981·2010), 디즈니 《헤라클레스》(운명의 여신 모이라이와 결합), 소설 《퍼시 잭슨》 시리즈 등에서 눈 하나를 주고받는 기괴한 삼자매 예언자 원형으로 널리 차용된다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Graeae', url: 'https://en.wikipedia.org/wiki/Graeae' },
+        { label: 'Wikimedia Commons — Edward Burne-Jones, Perseus and the Graiae (1892)', url: 'https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg' }
+      ]
+    }
+  },
+  {
+    id: 'xiwangmu',
+    no: 330,
+    nameKo: '서왕모',
+    nameEn: 'XIWANGMU',
+    nameOrig: '西王母',
+    aliases: ['곤륜 여신', 'Xiwangmu', 'Queen Mother of the West', '세이오보'],
+    region: 'east-asia',
+    regionLabel: 'CHINA',
+    caseType: 'entity',
+    tags: ['중국', '신격', '괴수'],
+    summary: '후대에는 불로 복숭아의 도교 여선으로 순화되었으나, 《산해경》 원전에서는 표범 꼬리와 호랑이 이빨을 지니고 천상의 역병과 형벌을 주관하던 고대 중국의 반인반수 여신.',
+    culture: ['중국 신화', '도교'],
+    origin: {
+      firstRecorded: '상대 갑골문 ‘서모(西母)’ 및 《산해경》 서산경·대황서경 (기원전 4~2세기)',
+      culture: '고대 중국 서북 곤륜산 신화 → 도교 최고 여신 체계',
+      spread: '중국·한국·일본 등 동아시아 전역',
+      certainty: 'confirmed'
+    },
+    relations: [
+      { targetId: 'taotie', type: 'influenced_by', confidence: 'probable', note: '동일한 《산해경》 고대 반인반수 신격·괴수 문헌 계보를 공유함' },
+      { targetId: 'samjogo', type: 'influenced_by', confidence: 'confirmed', note: '서왕모를 위해 음식을 나르는 세 마리 푸른 새(삼청조) 전승이 동아시아 태양·신조 도상과 깊이 맞닿음' }
+    ],
+    relatedIds: ['taotie', 'samjogo'],
+    ready: true,
+    red: {
+      image: 'media/red/xiwangmu.webp',
+      epigraph: '호랑이 이빨과 표범 꼬리로 천상의 역병을 다스렸다.',
+      paragraphs: [
+        '고산 석굴 유적 출입구를 비추는 야간 보안 카메라에 해 질 녘 짙은 붉은 노을 아래 낯선 여인이 포착됐다. 헝클어진 긴 검은 머리 위로 옥으로 깎은 굵은 머리장식이 꽂혀 있었고, 어두운 옷자락 뒤로 길고 얼룩진 표범 꼬리가 돌계단 위를 느리게 쓸고 지나갔다.',
+        '카메라 쪽을 돌아보며 입을 벌린 순간 날카로운 호랑이 송곳니가 드러났으며, 그날 밤 인근 고원 마을 가축 떼에 원인 모를 호흡기 역병이 번졌으나 당국은 황사 탓으로 보고서를 마감했다.'
+      ]
+    },
+    blue: {
+      // Source: https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic18_-_%E8%A5%BF%E7%8E%8B%E6%AF%8D%E5%9C%96%EF%BC%88%E6%AD%A4%E5%9C%96%E6%93%9A%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83%EF%BC%89.png (Public domain)
+      image: 'media/blue/xiwangmu.webp',
+      caption: '청대 《고금도서집성》 신이전 〈서왕모도〉(《삼재도회》 기반) 목판화 (Public Domain)',
+      sections: [
+        {
+          title: '개요',
+          paragraphs: [
+            '서왕모(西王母)는 고대 중국 서쪽 끝 곤륜산(또는 옥산)의 동굴에 거처하며 천상의 재앙·역병·형벌과 불사의 영약을 함께 관장한 여신이다.',
+            '《산해경》 원전에서는 사람의 형상에 표범의 꼬리와 호랑이의 이빨을 지니고 헝클어진 머리에 옥승(玉勝)을 꽂은 채 날카롭게 휘파람을 부는 야성적 반인반수로 기록되었으나, 한대 이후 도교가 성립하며 자애로운 최고 여선으로 도상이 순화되었다.'
+          ]
+        },
+        {
+          title: '어원과 유래',
+          paragraphs: [
+            '상나라 갑골문에 제사 대상으로 등장하는 ‘서모(西母)’에서 기원을 찾는 학설이 유력하며, 《산해경》 〈서산경〉에서 “모양은 사람 같으나 표범 꼬리에 호랑이 이빨을 지니고 휘파람을 잘 불며, 하늘의 여(厲, 역병)와 오잔(五殘, 형벌)을 주관한다”고 최초의 구체적 모습을 적었다.'
+          ]
+        },
+        {
+          title: '전승',
+          paragraphs: [
+            '《산해경》과 한대 화상석에서는 세 마리 푸른 새(삼청조)가 그녀에게 먹을 것을 나르고, 달의 두꺼비와 약 찧는 옥토끼·구미호가 곁을 지키는 불사 세계의 주재자로 그려진다. 영웅 예(羿)에게 불사약을 내렸다가 항아가 훔쳐 달로 달아난 이야기와, 주 목왕·한 무제에게 삼천 년에 한 번 열리는 불로 복숭아(반도)를 하사한 일화가 널리 전한다.'
+          ]
+        },
+        {
+          title: '현대 미디어에서의 변주',
+          paragraphs: [
+            '도교 신앙의 요지(瑤池) 여선 이미지가 대중적으로 굳어졌으나, 최근 《산해경》 원전 연구가 확산되며 《여신전생》 시리즈와 동아시아 다크 판타지에서 호랑이 이빨과 표범 꼬리를 지닌 고대 재앙·불사 여신의 이중 면모로 다시 조명되고 있다.'
+          ]
+        }
+      ],
+      refs: [
+        { label: 'Wikipedia — Queen Mother of the West', url: 'https://en.wikipedia.org/wiki/Queen_Mother_of_the_West' },
+        { label: 'Wikimedia Commons — 고금도서집성 〈서왕모도〉', url: 'https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Spirits_and_the_Supernatural_-_pic18_-_%E8%A5%BF%E7%8E%8B%E6%AF%8D%E5%9C%96%EF%BC%88%E6%AD%A4%E5%9C%96%E6%93%9A%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83%EF%BC%89.png' }
+      ]
+    }
   }
 ];
 

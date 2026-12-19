@@ -40,6 +40,10 @@ export const PLATE_DIMS = {
     1200,
     947
   ],
+  "media/blue/arachne.webp": [
+    1200,
+    1053
+  ],
   "media/blue/argus-panoptes.webp": [
     1200,
     983
@@ -176,6 +180,10 @@ export const PLATE_DIMS = {
     1200,
     867
   ],
+  "media/blue/cihuateteo.webp": [
+    959,
+    1200
+  ],
   "media/blue/cipactli.webp": [
     301,
     361
@@ -303,6 +311,10 @@ export const PLATE_DIMS = {
   "media/blue/golem.webp": [
     835,
     1200
+  ],
+  "media/blue/graeae.webp": [
+    1024,
+    916
   ],
   "media/blue/griffin.webp": [
     1200,
@@ -680,6 +692,10 @@ export const PLATE_DIMS = {
     590,
     584
   ],
+  "media/blue/ohaguro-bettari.webp": [
+    400,
+    505
+  ],
   "media/blue/oni.webp": [
     800,
     545
@@ -711,6 +727,10 @@ export const PLATE_DIMS = {
   "media/blue/peng.webp": [
     368,
     506
+  ],
+  "media/blue/perchta.webp": [
+    646,
+    744
   ],
   "media/blue/philosophers-stone.webp": [
     925,
@@ -812,9 +832,17 @@ export const PLATE_DIMS = {
     1200,
     996
   ],
+  "media/blue/sedna.webp": [
+    675,
+    1200
+  ],
   "media/blue/sekhmet.webp": [
     1200,
     797
+  ],
+  "media/blue/serket.webp": [
+    868,
+    1200
   ],
   "media/blue/serpopard.webp": [
     813,
@@ -1060,6 +1088,10 @@ export const PLATE_DIMS = {
     900,
     1200
   ],
+  "media/blue/xiwangmu.webp": [
+    810,
+    1200
+  ],
   "media/blue/xolotl.webp": [
     590,
     559
@@ -1157,6 +1189,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/apep.webp": [
+    960,
+    720
+  ],
+  "media/red/arachne.webp": [
     960,
     720
   ],
@@ -1328,6 +1364,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/cihuateteo.webp": [
+    960,
+    720
+  ],
   "media/red/cipactli.webp": [
     960,
     720
@@ -1477,6 +1517,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/golem.webp": [
+    960,
+    720
+  ],
+  "media/red/graeae.webp": [
     960,
     720
   ],
@@ -1896,6 +1940,10 @@ export const PLATE_DIMS = {
     960,
     717
   ],
+  "media/red/ohaguro-bettari.webp": [
+    960,
+    720
+  ],
   "media/red/oni.webp": [
     960,
     720
@@ -1925,6 +1973,10 @@ export const PLATE_DIMS = {
     720
   ],
   "media/red/peng.webp": [
+    960,
+    720
+  ],
+  "media/red/perchta.webp": [
     960,
     720
   ],
@@ -2036,11 +2088,19 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/sedna.webp": [
+    960,
+    720
+  ],
   "media/red/sekhmet.webp": [
     960,
     720
   ],
   "media/red/selkie.webp": [
+    960,
+    720
+  ],
+  "media/red/serket.webp": [
     960,
     720
   ],
@@ -2296,6 +2356,10 @@ export const PLATE_DIMS = {
     960,
     720
   ],
+  "media/red/xiwangmu.webp": [
+    960,
+    720
+  ],
   "media/red/xolotl.webp": [
     960,
     720
@@ -2437,6 +2501,14 @@ export const PLATE_DIMS = {
     379
   ],
   "media/thumbs/apep-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/arachne-blue.webp": [
+    480,
+    421
+  ],
+  "media/thumbs/arachne-red.webp": [
     480,
     360
   ],
@@ -2744,6 +2816,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/cihuateteo-blue.webp": [
+    480,
+    600
+  ],
+  "media/thumbs/cihuateteo-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/cipactli-blue.webp": [
     301,
     361
@@ -3021,6 +3101,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/golem-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/graeae-blue.webp": [
+    480,
+    429
+  ],
+  "media/thumbs/graeae-red.webp": [
     480,
     360
   ],
@@ -3816,6 +3904,14 @@ export const PLATE_DIMS = {
     480,
     358
   ],
+  "media/thumbs/ohaguro-bettari-blue.webp": [
+    400,
+    505
+  ],
+  "media/thumbs/ohaguro-bettari-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/oni-blue.webp": [
     480,
     327
@@ -3877,6 +3973,14 @@ export const PLATE_DIMS = {
     506
   ],
   "media/thumbs/peng-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/perchta-blue.webp": [
+    480,
+    553
+  ],
+  "media/thumbs/perchta-red.webp": [
     480,
     360
   ],
@@ -4088,6 +4192,14 @@ export const PLATE_DIMS = {
     480,
     360
   ],
+  "media/thumbs/sedna-blue.webp": [
+    360,
+    640
+  ],
+  "media/thumbs/sedna-red.webp": [
+    480,
+    360
+  ],
   "media/thumbs/sekhmet-blue.webp": [
     480,
     319
@@ -4097,6 +4209,14 @@ export const PLATE_DIMS = {
     360
   ],
   "media/thumbs/selkie-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/serket-blue.webp": [
+    463,
+    640
+  ],
+  "media/thumbs/serket-red.webp": [
     480,
     360
   ],
@@ -4593,6 +4713,14 @@ export const PLATE_DIMS = {
     640
   ],
   "media/thumbs/xiuhcoatl-red.webp": [
+    480,
+    360
+  ],
+  "media/thumbs/xiwangmu-blue.webp": [
+    432,
+    640
+  ],
+  "media/thumbs/xiwangmu-red.webp": [
     480,
     360
   ],
