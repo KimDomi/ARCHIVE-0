@@ -23068,8 +23068,9 @@ export const ENTRIES = [
         }
       ]
     },
-    "hidden": true,
-    "no": 322
+    "hidden": false,
+    "no": 322,
+    "aliases": []
   },
   {
     id: 'arachne',
@@ -23802,6 +23803,84 @@ export const ENTRIES = [
       ]
     },
     "hidden": false
+  },
+  {
+    "id": "baphomet",
+    "nameKo": "바포메트",
+    "nameEn": "Baphomet",
+    "nameOrig": "Baphomet",
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "악마",
+      "신격"
+    ],
+    "summary": "대립과 조화의 상징이자 지혜의 수호자",
+    "culture": [
+      "유럽 민속",
+      "오컬트"
+    ],
+    "origin": {
+      "firstRecorded": "중세 문헌",
+      "culture": "유럽",
+      "spread": "전방위적",
+      "certainty": "probable"
+    },
+    "red": {
+      "image": "media/red/baphomet.webp",
+      "epigraph": "상반된 것들의 완벽한 조화",
+      "paragraphs": [
+        "남성성과 여성성의 결합을 상징하는 존재",
+        "지혜와 지식의 집약체로서의 상징성"
+      ]
+    },
+    "blue": {
+      "image": "media/blue/baphomet.webp",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중세 유럽에서 시작되어 현대 오컬트와 신비주의에서 핵심적인 위치를 차지하는 존재입니다.",
+            "동물의 특징과 인간의 지성을 동시에 지닌 신비로운 형상으로 묘사됩니다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "본래 '바-메트'라는 이름에서 유래했으며, 초기에는 염소의 머리를 한 존재로 묘사되었습니다.",
+            "후대에 신비주의와 연금술이 발전하며 인간의 지혜를 상징하는 복합적인 존재로 정립되었습니다."
+          ]
+        },
+        {
+          "title": "전승과 특징",
+          "paragraphs": [
+            "양손에 든 성배와 홀은 물질적, 정신적 세계의 조화를 상징합니다.",
+            "정면을 향한 얼굴은 지혜를, 뒤로 굽은 뿔은 세속적인 욕망과 영적인 성찰을 동시에 나타냅니다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "판타지 소설과 게임 등 현대 서브컬처에서 마법적 존재나 신비로운 수호자로 자주 등장합니다.",
+            "특히 '악마'의 상징으로서 중세적 가치관과 결합하여 다양한 예술 작품에서 변주됩니다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "위키백과 — 바포메트",
+          "url": "https://ko.wikipedia.org/wiki/바포메트"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 331,
+    "ready": true,
+    "relatedIds": [],
+    "hidden": false,
+    "aliases": []
   }
 ];
 

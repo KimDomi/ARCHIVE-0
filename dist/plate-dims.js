@@ -96,6 +96,10 @@ export const PLATE_DIMS = {
     1200,
     820
   ],
+  "media/blue/baphomet.webp": [
+    911,
+    1200
+  ],
   "media/blue/barong.webp": [
     600,
     800
@@ -1259,6 +1263,10 @@ export const PLATE_DIMS = {
   "media/red/banshee.webp": [
     960,
     720
+  ],
+  "media/red/baphomet.webp": [
+    960,
+    717
   ],
   "media/red/barong.webp": [
     960,
@@ -2627,6 +2635,14 @@ export const PLATE_DIMS = {
   "media/thumbs/banshee-red.webp": [
     480,
     360
+  ],
+  "media/thumbs/baphomet-blue.webp": [
+    480,
+    632
+  ],
+  "media/thumbs/baphomet-red.webp": [
+    480,
+    358
   ],
   "media/thumbs/barong-blue.webp": [
     480,
