@@ -1,15 +1,15 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=3bd80cbbc891';
-import { PLATE_DIMS } from './plate-dims.js?v=42818a4dd111';
-import { icon } from './icons.js?v=3677a356871b';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=f7450d35cf56';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=1ac2137e14f6';
+} from './entries.js?v=6e916acc4c9c';
+import { PLATE_DIMS } from './plate-dims.js?v=746ffb206258';
+import { icon } from './icons.js?v=297f950fa0d3';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
-} from './native.js?v=28f341fc6c39';
+} from './native.js?v=882d3bd80c3a';
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
@@ -2580,8 +2580,11 @@ function switchPill(mode) {
   triggerVhsTransition();
 }
 
+const SESSION_TAB_KEY = 'archive0-session-tab-v1';
+
 function render(scrollTopTarget = 0, { skipScroll = false } = {}) {
   scrollRestoreToken += 1;
+  try { sessionStorage.setItem(SESSION_TAB_KEY, app.activeTab); } catch {}
   if (app.activeEntryId) renderDetailView(mainEl);
   else if (app.activeTab === 'index') renderIndexView(mainEl);
   else if (app.activeTab === 'settings') renderSettingsView(mainEl);
@@ -3393,7 +3396,16 @@ if (typeof window !== 'undefined' && window.history && 'scrollRestoration' in wi
 }
 const navEntry = window.performance?.getEntriesByType?.('navigation')?.[0];
 const isReloadNav = navEntry?.type === 'reload' || window.performance?.navigation?.type === 1;
-if (!isReloadNav) {
+if (isReloadNav) {
+  const hsTab = window.history?.state?.tab;
+  let ssTab = null;
+  try { ssTab = sessionStorage.getItem(SESSION_TAB_KEY); } catch {}
+  const restoredTab = hsTab || ssTab;
+  if (restoredTab === 'index' || restoredTab === 'random' || restoredTab === 'settings') {
+    app.activeTab = restoredTab;
+    app.activeEntryId = null;
+  }
+} else {
   applyHashLocation(window.location.hash);
 }
 if (app.activeTab === 'random' && !app.activeEntryId) {
