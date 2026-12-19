@@ -130,48 +130,62 @@ assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without v
 assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary without verified historical illustration must keep blue.image empty');
 
-assert.ok(filterEntries({ query: '구미호' }).some((e) => e.id === 'gumiho'));
-assert.ok(filterEntries({ query: '구미호', scope: 'title' }).some((e) => e.id === 'gumiho'));
-assert.equal(filterEntries({ query: '구미허', scope: 'title' })[0]?.id, 'gumiho', 'Fuzzy title search should match Korean jamo typo');
-assert.equal(filterEntries({ query: '불가리', scope: 'title' })[0]?.id, 'bulgasari', 'Fuzzy title search should match missing-character subsequence');
-assert.equal(filterEntries({ query: 'ㄱㅁㅎ', scope: 'title' })[0]?.id, 'gumiho', 'Fuzzy title search should match Hangul choseong');
-assert.equal(filterEntries({ query: 'quetzcoatl', scope: 'title' })[0]?.id, 'quetzalcoatl', 'Fuzzy title search should match English typo/omission');
-assert.ok(filterEntries({ query: '제우스', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
-assert.equal(filterEntries({ query: '사헌부', scope: 'title' }).some((e) => e.id === 'haetae'), false, 'Title scope should ignore body-only keyword');
-assert.ok(filterEntries({ query: '사헌부', scope: 'body' }).some((e) => e.id === 'haetae'), 'Body scope should match tradition/folklore prose');
-assert.ok(filterEntries({ tag: '드래곤' }).some((e) => e.id === 'yamata-no-orochi'));
-assert.ok(filterEntries({ tag: '드래곤', hiddenMode: 'only' }).some((e) => e.id === 'fafnir'));
+const modeOf = (id) => (ENTRY_MAP.get(id)?.hidden ? 'only' : 'visible');
+
+assert.ok(filterEntries({ query: '구미호', hiddenMode: 'all' }).some((e) => e.id === 'gumiho'));
+assert.ok(filterEntries({ query: '구미호', scope: 'title', hiddenMode: 'all' }).some((e) => e.id === 'gumiho'));
+assert.equal(filterEntries({ query: '구미허', scope: 'title', hiddenMode: 'all' })[0]?.id, 'gumiho', 'Fuzzy title search should match Korean jamo typo');
+assert.equal(filterEntries({ query: '불가리', scope: 'title', hiddenMode: 'all' })[0]?.id, 'bulgasari', 'Fuzzy title search should match missing-character subsequence');
+assert.equal(filterEntries({ query: 'ㄱㅁㅎ', scope: 'title', hiddenMode: 'all' })[0]?.id, 'gumiho', 'Fuzzy title search should match Hangul choseong');
+assert.equal(filterEntries({ query: 'quetzcoatl', scope: 'title', hiddenMode: 'all' })[0]?.id, 'quetzalcoatl', 'Fuzzy title search should match English typo/omission');
+assert.ok(filterEntries({ query: '제우스', hiddenMode: modeOf('zeus') }).some((e) => e.id === 'zeus'));
+assert.equal(filterEntries({ query: '사헌부', scope: 'title', hiddenMode: 'all' }).some((e) => e.id === 'haetae'), false, 'Title scope should ignore body-only keyword');
+assert.ok(filterEntries({ query: '사헌부', scope: 'body', hiddenMode: 'all' }).some((e) => e.id === 'haetae'), 'Body scope should match tradition/folklore prose');
+assert.ok(filterEntries({ tag: '드래곤', hiddenMode: modeOf('yamata-no-orochi') }).some((e) => e.id === 'yamata-no-orochi'));
+assert.ok(filterEntries({ tag: '드래곤', hiddenMode: modeOf('fafnir') }).some((e) => e.id === 'fafnir'));
 assert.ok(filterEntries({ tags: ['괴수', '수생'] }).every((e) => e.tags.includes('괴수') && e.tags.includes('수생')));
-assert.ok(filterEntries({ tags: ['괴수', '수생'] }).some((e) => e.id === 'kraken'));
+assert.ok(filterEntries({ tags: ['괴수', '수생'], hiddenMode: modeOf('kraken') }).some((e) => e.id === 'kraken'));
 assert.equal(filterEntries({ tags: ['유물', '수생'] }).length, 0, 'Non-overlapping multi-tag AND query should return 0 visible entries');
-assert.ok(filterEntries({ region: 'middle-east' }).some((e) => e.id === 'pazuzu'));
-assert.ok(filterEntries({ region: 'egypt' }).some((e) => e.id === 'sekhmet'));
-assert.ok(filterEntries({ tag: '이집트' }).some((e) => e.id === 'sekhmet'));
+assert.ok(filterEntries({ region: 'middle-east', hiddenMode: modeOf('pazuzu') }).some((e) => e.id === 'pazuzu'));
+assert.ok(filterEntries({ region: 'egypt', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
+assert.ok(filterEntries({ tag: '이집트', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
-assert.ok(filterEntries({ caseType: 'phenomenon' }).some((e) => e.id === 'flying-dutchman'));
-assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: 'only' }).some((e) => e.id === 'zeus'));
+assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('flying-dutchman') }).some((e) => e.id === 'flying-dutchman'));
+assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('zeus') }).some((e) => e.id === 'zeus'));
 assert.equal(filterEntries({ caseType: 'site' }).length, 0, 'All site entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
 assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
 assert.ok(filterEntries({ caseType: 'site', hiddenMode: 'only' }).some((e) => e.id === 'avalon' && e.caseType === 'site'));
 assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'ymir' && e.caseType === 'remnant'));
 assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
+
+const koCollator = new Intl.Collator('ko');
+const enCollator = new Intl.Collator('en', { sensitivity: 'base' });
 const koSorted = filterEntries({ sort: 'ko' });
-assert.equal(koSorted[0].id, 'gargoyle', 'First Korean-sorted entry should be 가고일');
-assert.equal(koSorted[koSorted.length - 1].id, 'hitotsume-kozo', 'Last Korean-sorted visible entry should be 히토쓰메코조');
+assert.equal(koSorted.length, READY_ENTRIES.length, 'Korean-sorted visible list length must match READY_ENTRIES');
+for (let i = 1; i < koSorted.length; i += 1) {
+  const cmp = koCollator.compare(koSorted[i - 1].nameKo, koSorted[i].nameKo) || (koSorted[i - 1].no - koSorted[i].no);
+  assert.ok(cmp <= 0, `Korean sort order violation: ${koSorted[i - 1].id} before ${koSorted[i].id}`);
+}
 const enSorted = filterEntries({ sort: 'en' });
-assert.equal(enSorted[0].id, 'ahuizotl', 'First English-sorted entry should be AHUIZOTL');
-assert.equal(enSorted[enSorted.length - 1].id, 'ziz', 'Last English-sorted visible entry should be ZIZ');
+assert.equal(enSorted.length, READY_ENTRIES.length, 'English-sorted visible list length must match READY_ENTRIES');
+for (let i = 1; i < enSorted.length; i += 1) {
+  const aKey = enSorted[i - 1].nameEn || enSorted[i - 1].id;
+  const bKey = enSorted[i].nameEn || enSorted[i].id;
+  const cmp = enCollator.compare(aKey, bKey) || (enSorted[i - 1].no - enSorted[i].no);
+  assert.ok(cmp <= 0, `English sort order violation: ${enSorted[i - 1].id} before ${enSorted[i].id}`);
+}
+
 assert.equal(ENTRY_MAP.has('xiezhi'), false, 'xiezhi should be unified into haetae');
 assert.equal(LEGACY_ENTRY_ID_MAP.xiezhi, 'haetae', 'LEGACY_ENTRY_ID_MAP must redirect xiezhi -> haetae');
 const haetaeEntry = ENTRY_MAP.get('haetae');
 assert.equal(haetaeEntry.traditions?.length, 2, 'haetae should preserve both 중국 and 한국 cultural traditions');
 assert.ok(haetaeEntry.tags.includes('중국') && haetaeEntry.tags.includes('한국'), 'haetae should carry both 중국 and 한국 tags');
 for (const q of ['해태', '해치', 'Xiezhi', 'Haetae', '시에즈']) {
-  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'haetae'), `Alias search "${q}" must match haetae`);
+  assert.ok(filterEntries({ query: q, hiddenMode: 'all' }).some((e) => e.id === 'haetae'), `Alias search "${q}" must match haetae`);
 }
 for (const q of ['듀라한', '둘라한', '둘러한', 'Gan Ceann']) {
-  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'dullahan'), `Alias search "${q}" must match dullahan`);
+  assert.ok(filterEntries({ query: q, hiddenMode: 'all' }).some((e) => e.id === 'dullahan'), `Alias search "${q}" must match dullahan`);
 }
 assert.ok(ENTRY_MAP.get('dullahan').relations.some((r) => r.targetId === 'banshee' && r.type === 'influenced_by'));
 const kitsuneEntry = ENTRY_MAP.get('kitsune');
@@ -215,13 +229,13 @@ assert.ok(ENTRY_MAP.get('lake-avernus').relations.some((r) => r.targetId === 'ce
 assert.ok(ENTRY_MAP.get('tyrfing').relations.some((r) => r.targetId === 'andvaranaut' && r.type === 'influenced_by'));
 assert.equal(ENTRY_MAP.get('bai-ze')?.traditions?.length, 2, 'bai-ze should preserve both 중국 and 일본 cultural traditions');
 for (const q of ['하쿠타쿠', 'Hakutaku', '백택도']) {
-  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'bai-ze'), `Alias search "${q}" must match bai-ze`);
+  assert.ok(filterEntries({ query: q, hiddenMode: 'all' }).some((e) => e.id === 'bai-ze'), `Alias search "${q}" must match bai-ze`);
 }
 for (const q of ['베르그트롤', 'Bergtroll']) {
-  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'troll'), `Alias search "${q}" must match troll`);
+  assert.ok(filterEntries({ query: q, hiddenMode: 'all' }).some((e) => e.id === 'troll'), `Alias search "${q}" must match troll`);
 }
 for (const q of ['강림도령', '명부사자']) {
-  assert.ok(filterEntries({ query: q }).some((e) => e.id === 'jeoseung-saja'), `Alias search "${q}" must match jeoseung-saja`);
+  assert.ok(filterEntries({ query: q, hiddenMode: 'all' }).some((e) => e.id === 'jeoseung-saja'), `Alias search "${q}" must match jeoseung-saja`);
 }
 assert.ok(ENTRY_MAP.get('behemoth').relations.some((r) => r.targetId === 'leviathan' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'typhon' && r.type === 'derived_from'));

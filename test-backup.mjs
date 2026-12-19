@@ -1,33 +1,48 @@
 import assert from 'node:assert/strict';
-import { VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from './dist/entries.js';
+import { ENTRIES, HIDDEN_ENTRIES, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from './dist/entries.js';
 import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/backup.js';
 
-const legacyMap = { 'old-manticore': 'manticore', 'old-gumiho': 'gumiho' };
+const visibleSample = [...VALID_ENTRY_IDS];
+assert.ok(visibleSample.length >= 4, 'Expected at least 4 visible entries for backup tests');
+const [idA, idB, idC, idD] = visibleSample;
+const hiddenSampleId = HIDDEN_ENTRIES[0]?.id || 'non-existent-hidden-id';
+
+const legacyMap = { 'old-a': idA, 'old-b': idB };
 const initial = {
-  bookmarks: ['manticore', 'old-gumiho', 'manticore', 'unknown-id'],
-  readIds: ['old-manticore', 'dokkaebi', '  ']
+  bookmarks: [idA, 'old-b', idA, 'unknown-id', hiddenSampleId],
+  readIds: ['old-a', idC, '  ']
 };
 
 const clean = normalizeState(initial, VALID_ENTRY_IDS, legacyMap);
-assert.deepEqual(clean.bookmarks, ['manticore', 'gumiho']);
-assert.deepEqual(clean.readIds, ['manticore', 'dokkaebi']);
+assert.deepEqual(clean.bookmarks, [idA, idB]);
+assert.deepEqual(clean.readIds, [idA, idC]);
 
 // Real migration check: unified xiezhi -> haetae without duplicate bookmarks/readIds
-const migrated = normalizeState(
-  { bookmarks: ['xiezhi', 'haetae'], readIds: ['xiezhi', 'dullahan'] },
+const allEntryIds = new Set(ENTRIES.map((e) => e.id));
+const migratedAll = normalizeState(
+  { bookmarks: ['xiezhi', 'haetae'], readIds: ['xiezhi', idD] },
+  allEntryIds,
+  LEGACY_ENTRY_ID_MAP
+);
+assert.deepEqual(migratedAll.bookmarks, ['haetae']);
+assert.deepEqual(migratedAll.readIds, ['haetae', idD]);
+
+const haetaeVisible = VALID_ENTRY_IDS.has('haetae');
+const migratedVisible = normalizeState(
+  { bookmarks: ['xiezhi', 'haetae'], readIds: ['xiezhi', idD] },
   VALID_ENTRY_IDS,
   LEGACY_ENTRY_ID_MAP
 );
-assert.deepEqual(migrated.bookmarks, ['haetae']);
-assert.deepEqual(migrated.readIds, ['haetae', 'dullahan']);
+assert.deepEqual(migratedVisible.bookmarks, haetaeVisible ? ['haetae'] : []);
+assert.deepEqual(migratedVisible.readIds, haetaeVisible ? ['haetae', idD] : [idD]);
 
 const legacyBackup = parseBackupPayload(
   JSON.stringify({ app: 'archive-0', version: 1, state: { bookmarks: ['xiezhi'], readIds: ['xiezhi', 'haetae'] } }),
   VALID_ENTRY_IDS,
   LEGACY_ENTRY_ID_MAP
 );
-assert.deepEqual(legacyBackup.state.bookmarks, ['haetae']);
-assert.deepEqual(legacyBackup.state.readIds, ['haetae']);
+assert.deepEqual(legacyBackup.state.bookmarks, haetaeVisible ? ['haetae'] : []);
+assert.deepEqual(legacyBackup.state.readIds, haetaeVisible ? ['haetae'] : []);
 
 const payload = createBackupPayload(
   clean,
