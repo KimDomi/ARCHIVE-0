@@ -1796,15 +1796,33 @@ function renderGalleryPaginationHtml(page, totalPages) {
   `;
 }
 
+function renderTopPaginationHtml(page, totalPages) {
+  if (totalPages < 1) return '';
+  return `
+    <nav class="summary-pager" aria-label="상단 도감 페이지 이동">
+      <button type="button" class="summary-page-btn" data-action="set-gallery-page" data-page="${page - 1}" aria-label="이전 페이지" title="이전 페이지"${page <= 1 ? ' disabled' : ''}>${icon('chevron-left')}</button>
+      <span class="summary-page-num" aria-live="polite"><strong>${page}</strong> / ${totalPages}</span>
+      <button type="button" class="summary-page-btn" data-action="set-gallery-page" data-page="${page + 1}" aria-label="다음 페이지" title="다음 페이지"${page >= totalPages ? ' disabled' : ''}>${icon('chevron-right')}</button>
+    </nav>
+  `;
+}
+
 function renderDictionaryResultsHtml(list) {
   const totalCount = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES.length : READY_ENTRIES.length;
   const hasFilter = hasAnyIndexResettable();
-  const buildSummaryBarHtml = (pageMeta = '') => `
-    <div class="summary-bar">
-      <span id="dict-count" class="summary-count">일치 <strong>${list.length.toLocaleString()}</strong> / ${totalCount.toLocaleString()}편${pageMeta}</span>
-      ${hasFilter ? '<span class="summary-bar-right"><button type="button" class="summary-reset-btn" data-action="clear-filters" aria-label="필터 초기화">필터 초기화</button></span>' : ''}
-    </div>
-  `;
+  const buildSummaryBarHtml = (pagerHtml = '') => {
+    const rightParts = [];
+    if (hasFilter) {
+      rightParts.push('<button type="button" class="summary-reset-btn" data-action="clear-filters" aria-label="필터 초기화">필터 초기화</button>');
+    }
+    if (pagerHtml) rightParts.push(pagerHtml);
+    return `
+      <div class="summary-bar">
+        <span id="dict-count" class="summary-count">일치 <strong>${list.length.toLocaleString()}</strong> / ${totalCount.toLocaleString()}편</span>
+        ${rightParts.length ? `<span class="summary-bar-right">${rightParts.join('')}</span>` : ''}
+      </div>
+    `;
+  };
 
   if (dictionaryViewMode === 'grid') {
     const mode = settings.pillMode;
@@ -1827,9 +1845,8 @@ function renderDictionaryResultsHtml(list) {
         ? { id: e.id, mode: 'red', name: getCaseName(e), tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.red?.image ? getThumbSrc(e, 'red') : null }
         : { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null }
     ));
-    const pageMeta = totalPages > 1 ? `<span class="summary-page-meta"> · ${page} / ${totalPages}쪽</span>` : '';
     return `
-      ${buildSummaryBarHtml(pageMeta)}
+      ${buildSummaryBarHtml(renderTopPaginationHtml(page, totalPages))}
       <div class="gallery-grid is-chamfer-grid${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
         ${cards.map((c) => {
           const isLoading = c.src && !loadedImageSrcs.has(c.src) ? ' data-img-loading="1"' : '';
