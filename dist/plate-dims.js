@@ -1282,7 +1282,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/baphomet.webp": [
     960,
-    717
+    720
   ],
   "media/red/barong.webp": [
     960,
@@ -1674,7 +1674,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/kaim.webp": [
     960,
-    717
+    720
   ],
   "media/red/kali.webp": [
     960,
@@ -1970,7 +1970,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/nurikabe.webp": [
     960,
-    717
+    720
   ],
   "media/red/ohaguro-bettari.webp": [
     960,
@@ -1994,7 +1994,7 @@ export const PLATE_DIMS = {
   ],
   "media/red/paimon.webp": [
     960,
-    717
+    720
   ],
   "media/red/pandoras-box.webp": [
     960,
@@ -2674,7 +2674,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/baphomet-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/barong-blue.webp": [
     480,
@@ -3398,7 +3398,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/kaim-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/kali-blue.webp": [
     461,
@@ -3966,7 +3966,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/nurikabe-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/ohaguro-bettari-blue.webp": [
     400,
@@ -4014,7 +4014,7 @@ export const PLATE_DIMS = {
   ],
   "media/thumbs/paimon-red.webp": [
     480,
-    358
+    360
   ],
   "media/thumbs/pandoras-box-blue.webp": [
     375,
