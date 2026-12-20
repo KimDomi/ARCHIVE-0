@@ -23957,12 +23957,12 @@ export const ENTRIES = [
       ],
       "refs": [
         {
-          "label": "Caim — Myth and Folklore Wiki",
-          "url": "https://mythus.fandom.com/wiki/Caim"
+          "label": "Pseudomonarchia Daemonum (Johann Weyer, 1577) — Esoteric Archives",
+          "url": "https://www.esotericarchives.com/solomon/weyer.htm"
         },
         {
-          "label": "Caim — Deities Wiki",
-          "url": "https://deities.fandom.com/wiki/Caim"
+          "label": "List of demons in the Ars Goetia — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_demons_in_the_Ars_Goetia"
         },
         {
           "label": "Wikimedia Commons — Caim in bird form (1863)",
