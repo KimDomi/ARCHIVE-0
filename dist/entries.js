@@ -24148,6 +24148,997 @@ export const ENTRIES = [
       "Abrasax"
     ],
     "relatedIds": []
+  },
+  {
+    "id": "anansi",
+    "nameKo": "아난시",
+    "nameEn": "Anansi",
+    "nameOrig": "Kwaku Ananse",
+    "region": "africa",
+    "regionLabel": "WEST AFRICA",
+    "caseType": "entity",
+    "tags": [
+      "아프리카",
+      "신격",
+      "정령",
+      "변신"
+    ],
+    "summary": "아칸족 구전 설화에서 지혜와 이야기의 주인으로 전해지는 거미 트릭스터 신격. 인간과 거미의 모습을 오가며 꾀와 말재주로 힘센 존재들을 굴복시킨다.",
+    "culture": [
+      "아칸족",
+      "서아프리카",
+      "카리브해"
+    ],
+    "origin": {
+      "firstRecorded": "아칸족 구전 전승 · 19세기 말 서아프리카·자메이카 민속 채록집",
+      "culture": "가나 아칸족",
+      "spread": "서아프리카 구전 설화 → 대서양 노예무역을 통해 카리브해·남미·북미 남부로 전파",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/anansi.webp",
+      "epigraph": "모든 이야기는 한 줄의 거미줄에 매달려 있다.",
+      "paragraphs": [
+        "구술 녹취 파일 여섯 개가 하룻밤 새 같은 목소리로 덮어씌워졌다. 원본 화자는 모두 달랐으나, 재생할 때마다 마디가 여덟 개인 손가락이 책상을 두드리는 잡음 뒤로 누구도 기록하지 않은 우화가 이어졌다.",
+        "백업 테이프를 꺼낸 기록관은 보관함 모서리에서 사람 머리카락과 뒤엉킨 굵은 거미줄만 떼어 냈다. 그날 이후 녹음실 화이트보드의 사건 목록은 매일 아침 순서가 바뀌어 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/anansi.webp",
+      "caption": "파멜라 콜먼 스미스(Pamela Colman Smith)의 《Annancy Stories》(1899/1905) 삽화 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "가나를 중심으로 한 서아프리카 아칸족(Akan) 신화와 민담의 핵심 존재로, 지혜·이야기·교활함을 관장하는 거미 신격이자 트릭스터다.",
+            "도상과 설화 속에서는 거미 본체로 나타나기도 하고, 가느다란 팔다리와 거미의 습성을 지닌 인간 남성의 모습으로 변신해 상대를 속이기도 한다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "아칸어(트위어)에서 ‘아난세(Ananse)’는 문자 그대로 ‘거미’를 뜻하며, 수요일에 태어난 남자아이를 뜻하는 ‘콰쿠(Kwaku)’를 붙여 ‘콰쿠 아난세’로 부르기도 한다.",
+            "본래 구전 문화 속에서 전승되다가 대서양 노예무역 시기에 아칸족 이주민들과 함께 카리브해와 아메리카 대륙으로 건너가 ‘낸시(Nancy)’·‘브러 아난시(Brer Anancy)’ 등의 이름으로 자리 잡았다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "가장 유명한 설화는 하늘신 냐메(Nyame)가 독점하던 세상의 모든 이야기를 얻기 위해 거대한 비단뱀 오니니, 말벌 떼, 표범 오세보, 보이지 않는 요정 음모아티아를 기지로 사로잡아 바친 일화다.",
+            "세상의 지혜를 호리병에 담아 독차지하려다 나무에 오르지 못해 병을 깨뜨려 온 세상에 지혜가 퍼졌다는 이야기도 널리 전해진다. 선악이 단선적이지 않으며 욕심과 재치가 공존하는 인물로 그려진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "닐 게이먼의 소설 《신들의 전쟁》과 《아난시 보이즈》에서 현대 사회에 섞여 사는 노신사 트릭스터 ‘미스터 낸시’로 재해석되며 대중적 인지도를 넓혔다.",
+            "카리브해·아프리카계 디아스포라 문학과 애니메이션에서는 억압에 맞서는 지혜와 언어의 생존 전략을 상징하는 원형으로 자주 소환된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Anansi",
+          "url": "https://www.britannica.com/topic/Anansi"
+        },
+        {
+          "label": "Anansi — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anansi"
+        },
+        {
+          "label": "Wikimedia Commons — Anansi-34.png (Pamela Colman Smith)",
+          "url": "https://commons.wikimedia.org/wiki/File:Anansi-34.png"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 335,
+    "ready": true,
+    "aliases": [
+      "아난세",
+      "콰쿠 아난세",
+      "Ananse",
+      "Kwaku Ananse"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "eshu",
+    "nameKo": "에슈",
+    "nameEn": "Eshu",
+    "nameOrig": "Èṣù / Elegba",
+    "region": "africa",
+    "regionLabel": "WEST AFRICA",
+    "caseType": "entity",
+    "tags": [
+      "아프리카",
+      "신격",
+      "변신"
+    ],
+    "summary": "요루바 신화에서 갈림길과 언어, 점술의 문을 관장하는 오리샤(Orisha) 신격. 신과 인간 사이의 전령이자 예측 불가능한 시험을 던지는 트릭스터로 숭배된다.",
+    "culture": [
+      "요루바",
+      "서아프리카",
+      "아프로-아메리카"
+    ],
+    "origin": {
+      "firstRecorded": "요루바 이파(Ifá) 구전 경전 · 19세기 서아프리카 민속·박물관 유물",
+      "culture": "나이지리아·베냉 요루바족",
+      "spread": "서아프리카 요루바 신앙 → 쿠바 산테리아(엘레구아)·브라질 칸돔블레(에슈)·아이티 부두(파파 레그바)",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/eshu.webp",
+      "epigraph": "같은 모자를 보고도 두 사람은 서로를 찔렀다.",
+      "paragraphs": [
+        "사거리 교통사고 조서 두 건이 같은 시각에 접수됐다. 동쪽에서 걸어온 목격자는 붉은 모자를 쓴 남자가 지나갔다고 적었고, 서쪽 운전자는 분명 검은 모자였다며 진술서 서명을 거부했다.",
+        "교차로 중앙 화단에서는 붉은 흙과 검은 숯이 반씩 칠해진 작은 나무 조각만 수거됐다. 분실물 대장에는 작성자 없는 서명이 양쪽 난에 똑같이 남아 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/eshu.webp",
+      "caption": "나이지리아 요루바족 〈에슈(Eshu)〉 목조상 (19세기 말, 뮌헨 오대륙박물관 소장) — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "서아프리카 요루바(Yoruba) 종교에서 교차로·문턱·언어·질서와 혼돈의 경계를 다스리는 핵심 신격(오리샤)이다.",
+            "도상에서는 뒤로 길게 뻗은 머리장식이나 붉은색과 검은색이 반씩 배색된 모자·지팡이를 지닌 모습으로 표현되며, 의례 시작 전 반드시 가장 먼저 공물을 바쳐 길을 열어야 하는 존재로 여겨진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "요루바어 ‘에슈(Èṣù)’는 ‘구체(球體)’, ‘모으는 자’ 등 다양한 어원이 제시되며, 다호메이·폰족 전통의 ‘레그바(Legba)’, 쿠바의 ‘엘레구아(Eleguá)’와 긴밀한 계통을 이룬다.",
+            "유럽 선교사들이 번역 과정에서 기독교의 악마(Devil)에 대응시키며 오해가 퍼졌으나, 본래 요루바 신앙에서는 악의 화신이 아니라 신탁과 운명의 균형을 시험하는 중립적 심판자에 가깝다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "대표적인 일화로 한쪽은 붉고 다른 쪽은 검은 모자를 쓴 채 평생 의형제처럼 지내던 두 농부 사이를 걸어가, 각자 본 색깔을 두고 다투다 파국에 이르게 만든 이야기가 유명하다.",
+            "이는 인간의 시야가 지닌 한계와 절대적 확신의 위험을 일깨우는 가르침으로 해석된다. 또한 이파(Ifá) 점술 체계에서 신들의 뜻을 인간에게 전달하는 필수 통역자 역할을 맡는다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "헨리 루이스 게이츠 주니어의 문학 비평서 《The Signifying Monkey》에서 아프리카계 문학의 언어유희와 이중 의미를 상징하는 핵심 원형으로 분석되었다.",
+            "현대 판타지 소설과 드라마에서는 교차로에서 거래와 선택을 유도하는 수수께끼의 문지기 캐릭터로 자주 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Eshu",
+          "url": "https://www.britannica.com/topic/Eshu"
+        },
+        {
+          "label": "Eshu — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eshu"
+        },
+        {
+          "label": "Wikimedia Commons — Figure of deity Eshu, Yoruba (19th c.)",
+          "url": "https://commons.wikimedia.org/wiki/File:Figure_of_deity_Eshu,_Yoruba,_Nigeria,_end_of_19th_century_-_Staatliches_Museum_f%C3%BCr_V%C3%B6lkerkunde_M%C3%BCnchen_-_DSC08551.JPG"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 336,
+    "ready": true,
+    "aliases": [
+      "엘레그바",
+      "엘레구아",
+      "Elegba",
+      "Elegua",
+      "Exu"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "nommo",
+    "nameKo": "놈모",
+    "nameEn": "Nommo",
+    "nameOrig": "Nommo",
+    "region": "africa",
+    "regionLabel": "WEST AFRICA",
+    "caseType": "entity",
+    "tags": [
+      "아프리카",
+      "신격",
+      "수생",
+      "정령"
+    ],
+    "summary": "말리 도곤족 창세 신화에 등장하는 원초적 물의 조상령. 양서류나 어류의 유연한 형질을 지닌 쌍둥이 존재로, 비와 말씀, 생명의 질서를 관장한다.",
+    "culture": [
+      "도곤족",
+      "서아프리카"
+    ],
+    "origin": {
+      "firstRecorded": "도곤족 구전 신화 · 11~15세기 반디아가라 절벽 목조 유물 · 20세기 마르셀 그리올 민족지",
+      "culture": "말리 도곤족",
+      "spread": "서아프리카 말리 도곤 지역 전통 신앙 → 20세기 비교신화학·인류학 담론",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/nommo.webp",
+      "epigraph": "마른 절벽에 두 팔을 치켜든 그림자가 고였다.",
+      "paragraphs": [
+        "건기 저수지 수위 측정기에 자정 무렵 급격한 수압 상승이 찍혔다. 현장에 도착한 관리인은 마른 바닥에 물기 없이 젖은 발자국 두 쌍과 양팔을 하늘로 치켜든 가느다란 그림자를 보았다고 보고했다.",
+        "다음 날 새벽 빗방울 하나 내리지 않았는데도 수로 벽면에는 비늘 문양의 물때가 허리 높이까지 차올라 있었다. 측정 로그는 정상 수치로 덮여 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/nommo.webp",
+      "caption": "말리 도곤·텔렘 양식 〈양팔을 든 놈모(Nommo) 목조상〉 (브루클린 박물관 소장) — CC BY 3.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "서아프리카 말리의 반디아가라 절벽 일대에 거주하는 도곤족(Dogon)의 우주론에서 창조신 암마(Amma)가 최초로 빚어낸 원초적 조상령이자 물의 수호자다.",
+            "전통 조각에서는 비를 기원하듯 두 팔을 머리 위로 곧게 치켜든 세장한 인체나, 남녀 양성과 어류·파충류의 유연한 지느러미·비늘 속성을 겸비한 존재로 묘사된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘놈모(Nommo)’라는 명칭은 도곤어로 ‘마시게 하다’라는 동사에서 유래했다고 전해지며, 생명의 근원인 물과 습기 그 자체를 가리킨다.",
+            "반디아가라 절벽의 선주민 텔렘(Tellem)과 도곤족의 11~15세기 목조 제단상에서 양팔을 든 전형적인 도상이 확인되며, 1930~40년대 프랑스 인류학자 마르셀 그리올의 현지 조사를 통해 서구 학계에 널리 알려졌다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "도곤 신화에서 암마가 창조한 놈모는 본래 완벽한 쌍둥이 존재로서 물과 빛, 그리고 인간에게 언어와 직조 기술을 전하는 질서의 수호자 역할을 맡았다.",
+            "형제 중 하나인 오고(유루구)의 반란으로 세상이 무질서에 빠지자, 놈모 중 하나가 스스로 희생되어 사지가 흩어짐으로써 대지를 정화하고 인간 문명의 토대를 세웠다고 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "20세기 후반 시리우스 B성 전승을 둘러싼 논쟁이 대중 서적에 소개되면서, SF와 오컬트 장르에서는 별에서 내려온 수생 외계 지성체라는 현대적 재해석이 덧붙었다.",
+            "그러나 현대 인류학과 아프리카 미술사에서는 외계인 가설을 배제하고, 가뭄이 잦은 사헬 지대의 강우 기원과 쌍둥이 우주론을 집약한 고유 신화로 연구한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Brooklyn Museum — Nommo Figure with Raised Arms",
+          "url": "https://www.brooklynmuseum.org/opencollection/objects/121942"
+        },
+        {
+          "label": "Nommo — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nommo"
+        },
+        {
+          "label": "Wikimedia Commons — Brooklyn Museum 1989.51.39 Nommo Figure",
+          "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_1989.51.39_Nommo_Figure_with_Raised_Arms.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 337,
+    "ready": true,
+    "aliases": [
+      "노모",
+      "Nommos"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "wandjina",
+    "nameKo": "완지나",
+    "nameEn": "Wandjina",
+    "nameOrig": "Wandjina / Wanjina",
+    "region": "oceania",
+    "regionLabel": "AUSTRALIA",
+    "caseType": "entity",
+    "tags": [
+      "오세아니아",
+      "신격",
+      "정령"
+    ],
+    "summary": "서호주 킴벌리 지역 원주민 신화에서 구름과 계절풍, 비를 다스리는 창조 정령. 입이 없는 하얀 얼굴과 커다란 검은 눈, 후광 같은 머리띠가 그려진 고대 암각화로 유명하다.",
+    "culture": [
+      "호주 원주민",
+      "오세아니아"
+    ],
+    "origin": {
+      "firstRecorded": "서호주 킴벌리 지역 고대 암각화 (최소 수천 년 전) · 1838년 조지 그레이 탐사 기록",
+      "culture": "호주 킴벌리 원주민(워로라·응가리닌·우눔불족)",
+      "spread": "서호주 킴벌리 전역 동굴·암벽 성소 → 현대 원주민 회화·민속학 기록",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/wandjina.webp",
+      "epigraph": "입이 없는 얼굴은 말 대신 비를 쏟아 낸다.",
+      "paragraphs": [
+        "지질 조사팀이 출입 금지 표지 너머 암벽에서 흰 안료로 그려진 입 없는 얼굴을 플래시로 촬영했다. 셔터를 누른 직후 맑던 하늘에 먹구름이 몰려들며 계곡 수위가 십 분 만에 허리까지 차올랐다.",
+        "장비 가방을 챙겨 철수한 뒤 현상된 사진에는 암벽 위의 커다란 검은 눈 두 쌍이 선명했지만, 정작 대원들이 서 있던 바닥만 빗물에 완전히 지워져 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/wandjina.webp",
+      "caption": "서호주 킴벌리 지역의 고대 〈완지나(Wandjina)〉 암각화 — CC BY 2.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "서호주 킴벌리(Kimberley) 지역의 워로라·응가리닌·우눔불 원주민 전승에서 대지를 빚고 우기의 비와 생명을 내리는 최고위 창조 정령이다.",
+            "동굴 천장과 사암 절벽에 그려진 도상은 눈과 코만 크고 입이 전혀 없는 창백한 얼굴, 그리고 번개나 깃털·구름을 상징하는 붉은 방사형 머리 장식으로 즉시 식별된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘완지나(Wandjina/Wanjina)’는 킴벌리 지역 원주민 언어에서 ‘물의 근원 가까이에 머무는 존재’라는 뜻과 연결된다.",
+            "암각화 연대 측정상 수천 년 전부터 반복 덧칠되며 전승되어 왔으며, 외부 세계에는 1838년 탐험가 조지 그레이가 글레넬그강 인근 동굴에서 발견해 스케치로 보고하면서 처음 알려졌다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "전승에 따르면 완지나는 입을 열면 너무 강한 힘으로 끝없는 홍수가 쏟아지기 때문에 아예 입이 없는 모습으로 존재한다.",
+            "창조의 일을 마친 완지나들은 자신의 형상을 동굴 바위 위에 남기고 인근 연못 속으로 들어갔다고 하며, 원주민 장로들이 우기 직전 정해진 의례에 따라 암각화의 색을 새로 칠해야 적절한 비가 내리고 질서가 유지된다고 믿는다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "입 없는 얼굴과 후광 같은 도상 때문에 20세기 후반 유사역사학에서는 우주복 헬멧을 쓴 외계인으로 오독되기도 했으나, 학계와 원주민 공동체는 이를 명백한 문화적 왜곡으로 반박한다.",
+            "2000년 시드니 올림픽 개막식에서 거대한 완지나 형상이 등장하는 등 호주 원주민의 신성한 자연관을 대표하는 상징으로 자리 잡았다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Wandjina — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wandjina"
+        },
+        {
+          "label": "National Museum of Australia — Wandjina",
+          "url": "https://www.nma.gov.au/explore/collection/highlights/wandjina-painting"
+        },
+        {
+          "label": "Wikimedia Commons — Wandjina rock art painting",
+          "url": "https://commons.wikimedia.org/wiki/File:Wandjina_rock_art_painting.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 338,
+    "ready": true,
+    "aliases": [
+      "원지나",
+      "Wanjina",
+      "Wondjina"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "mimi",
+    "nameKo": "미미",
+    "nameEn": "Mimi",
+    "nameOrig": "Mimih",
+    "region": "oceania",
+    "regionLabel": "AUSTRALIA",
+    "caseType": "entity",
+    "tags": [
+      "오세아니아",
+      "정령",
+      "괴담"
+    ],
+    "summary": "호주 북부 아넘랜드 원주민 전승에서 암벽 틈새에 거주하는 극도로 가늘고 긴 요정형 정령. 바람이 조금만 세게 불어도 목이 꺾일 만큼 연약해 고요한 날에만 모습을 드러낸다.",
+    "culture": [
+      "호주 원주민",
+      "오세아니아"
+    ],
+    "origin": {
+      "firstRecorded": "호주 북부 아넘랜드·카카두 고대 암각화(동적 인물화 양식)",
+      "culture": "호주 아넘랜드 원주민(비닌지·쿤윈쿠족)",
+      "spread": "호주 북부 아넘랜드·카카두 절벽 전역 암각화 및 구전 전승",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/mimi.webp",
+      "epigraph": "바람이 멎으면 바위 틈에서 긴 그림자가 걸어 나온다.",
+      "paragraphs": [
+        "야간 야생동물 감시 카메라에 바위 틈새에서 빠져나온 가느다란 인영 셋이 포착됐다. 키는 성인보다 컸지만 팔다리가 나뭇가지처럼 가늘었고, 바람이 불자마자 다시 좁은 균열 속으로 미끄러져 사라졌다.",
+        "다음 날 암벽을 점검한 조사원은 성인 손바닥조차 들어가지 않는 바위 틈 안에서 붉은 황토 가루와 얇은 뼈바늘 자국만 확인했다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/mimi.webp",
+      "caption": "호주 카카두 국립공원 아방방(Anbangbang) 암벽의 고대 〈미미(Mimi)〉 정령 암각화 — CC BY-SA 2.5",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "호주 북부 아넘랜드(Arnhem Land) 원주민 전승에서 사암 절벽과 바위 틈새 속에 숨어 사는 가늘고 길쭉한 자연 정령이다.",
+            "수천 년 된 암각화 속에서 창과 부메랑을 들고 달리거나 춤추는 극도로 세장한 막대 모양의 인체로 그려지며, 수줍지만 때로는 장난스럽고 변덕스러운 성격으로 묘사된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "아넘랜드 원주민 언어에서 ‘미미(Mimih)’로 불리며, 고고학계에서는 이들을 묘사한 오래된 단색 붉은 암각화를 ‘동적 인물화(Dynamic Figures)’ 양식으로 분류한다.",
+            "원주민 구전에서는 인간이 아넘랜드에 도착하기 전부터 미미가 이미 바위 위에 그림을 그렸으며, 인간에게 사냥법과 요리법, 노래와 그림을 가르쳐 주었다고 전한다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "미미는 몸이 너무 가늘고 여려서 강한 바람이 불면 목이 부러질 수 있기 때문에, 평소에는 바위 틈새 깊은 곳의 지하 세계에 숨어 지낸다.",
+            "인간이 가까이 다가가면 바위 틈을 열어 순식간에 숨어 버리며, 간혹 홀로 바위 지대를 걷는 사냥꾼을 유인해 동굴 속으로 데려가거나 길을 잃게 만든다는 괴담도 함께 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "현대 호주 원주민 작가들의 목조 조각과 나무껍질 회화(Bark Painting)에서 아넘랜드 예술을 상징하는 대표 모티프로 활발히 제작된다.",
+            "판타지 백과와 게임 등에서는 바위 틈과 바람을 다루는 고대 정령으로 소개된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Mimi (folklore) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mimi_(folklore)"
+        },
+        {
+          "label": "National Gallery of Australia — Mimih Spirits",
+          "url": "https://nga.gov.au/art-artists/works/mimih-spirit/"
+        },
+        {
+          "label": "Wikimedia Commons — Anbangbang gallery Mimi rock art",
+          "url": "https://commons.wikimedia.org/wiki/File:Anbangbang_gallery_Mimi_rock_art_cropped.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 339,
+    "ready": true,
+    "aliases": [
+      "미미 정령",
+      "Mimih"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "sarimanok",
+    "nameKo": "사리마녹",
+    "nameEn": "Sarimanok",
+    "nameOrig": "Sarimanok / Papanok",
+    "region": "southeast-asia",
+    "regionLabel": "PHILIPPINES",
+    "caseType": "entity",
+    "tags": [
+      "동남아",
+      "괴조"
+    ],
+    "summary": "필리핀 민다나오 마라나오족 전승의 상서로운 전설의 새. 화려한 깃털과 정교한 볏을 지니고 부리나 발톱에 물고기를 움켜쥔 도상으로 널리 알려졌다.",
+    "culture": [
+      "마라나오족",
+      "필리핀",
+      "동남아"
+    ],
+    "origin": {
+      "firstRecorded": "마라나오족 구전 설화 · 오키르(Okir) 전통 목조·금속 공예 유물",
+      "culture": "필리핀 민다나오 마라나오족",
+      "spread": "민다나오 라나오 호수 일대 전통 왕실 의례 → 필리핀 전역 상징 도상",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/sarimanok.webp",
+      "epigraph": "물고기를 놓지 않는 새가 지나가면 호수가 먼저 마른다.",
+      "paragraphs": [
+        "새벽 해안 관측 카메라에 발톱으로 은빛 물고기를 움켜쥔 대형 조류가 스쳤다. 깃털은 야간 적외선 화면에서도 비정상적으로 밝은 파동을 띠었다.",
+        "그날 아침 인근 양식장 그물은 찢어진 흔적 없이 텅 비어 있었고, 선착장 나무 기둥 끝에는 젖은 비늘과 오색 깃털 한 가닥만 걸려 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/sarimanok.webp",
+      "caption": "필리핀 국립박물관 소장 마라나오족 전통 〈사리마녹(Sarimanok)〉 목조 조각 — CC0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "필리핀 남부 민다나오섬 라나오 호수 일대의 마라나오족(Maranao) 신화와 전통 예술을 대표하는 전설 속 영조(靈鳥)다.",
+            "화려한 다색 깃털과 말려 올라간 장식 볏·꼬리를 지닌 수탉 또는 물총새 형상으로 묘사되며, 거의 언제나 부리에 물고기를 물고 있거나 발톱으로 물고기 위를 딛고 선 모습으로 조형된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘사리마녹(Sarimanok)’은 마라나오어로 ‘옷감·다양한 색채’를 뜻하는 ‘사리(sari)’와 ‘닭·새’를 뜻하는 ‘마녹(manok)’의 합성어이며, 원래 토착 명칭은 ‘파파녹(Papanok)’으로 전해진다.",
+            "이슬람 이전 토착 정령 신앙의 토템 조류에서 출발해, 훗날 이슬람 전래 이후 무함마드의 승천 설화에 등장하는 천상의 수탉 도상과 결합하며 마라나오족의 곡선 문양 예술(오키르, Okir)의 정수로 정착했다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "대표적인 설화에서는 라나오의 술탄 딸인 사리(Sari)가 성인식 잔치 날 하늘에서 내려온 거대한 수탉에 이끌려 사라지자, 술탄이 딸을 기리며 그 새의 형상을 나무로 깎아 세웠다고 전한다.",
+            "또 다른 전승에서는 달의 여신을 사랑한 젊은이 라자 인다라파트라가 거대한 새의 도움을 받아 달로 올라갔다고 하며, 오늘날까지도 행운·권위·영혼의 인도를 상징하는 길조로 숭상된다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "필리핀 방송국 로고와 국영 행사, 현대 회화·조각에서 필리핀 남부 전통문화를 대표하는 아이콘으로 널리 쓰인다.",
+            "동남아시아 신화를 다루는 판타지 작품에서는 하늘과 물의 경계를 오가며 길흉을 알리는 신수로 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Sarimanok — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarimanok"
+        },
+        {
+          "label": "National Museum of the Philippines — Maranao Okir & Sarimanok",
+          "url": "https://www.nationalmuseum.gov.ph/"
+        },
+        {
+          "label": "Wikimedia Commons — Mindanao Bangsamoro Islamic Art (Sarimanok)",
+          "url": "https://commons.wikimedia.org/wiki/File:Mindanao_Bangsamoro_Islamic_Art_-_24556180573.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 340,
+    "ready": true,
+    "aliases": [
+      "파파녹",
+      "Papanok"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "jinmenju",
+    "nameKo": "인면수",
+    "nameEn": "Jinmenju",
+    "nameOrig": "人面樹",
+    "region": "east-asia",
+    "regionLabel": "EAST ASIA",
+    "caseType": "entity",
+    "tags": [
+      "중국",
+      "일본",
+      "식생",
+      "괴담"
+    ],
+    "summary": "중국 명대 백과사전과 일본 에도 시대 요괴 화집에 기록된 괴목. 가지마다 사람 얼굴을 닮은 열매가 달려 말은 못 하고 웃기만 하다가, 지나치게 웃으면 땅에 떨어져 시든다고 전해진다.",
+    "culture": [
+      "중국",
+      "일본"
+    ],
+    "origin": {
+      "firstRecorded": "명대 왕기 《삼재도회(三才圖會)》(1609) · 일본 《화한삼재도회》(1712) · 토리야마 세키엔 《금석화도속백귀》(1781)",
+      "culture": "중국(원전) · 일본(에도 요괴 도감 정착)",
+      "spread": "중국 명대 지리·박물 백과 → 일본 에도 시대 요괴 판화·괴담",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/jinmenju.webp",
+      "epigraph": "웃음이 멈추면 열매가 먼저 떨어진다.",
+      "paragraphs": [
+        "수목원 격리 온실의 음향 센서가 사흘째 밤마다 어린아이 웃음소리를 감지했다. 출입 기록이 비어 있는 시간대였으나, 관리인이 아침에 문을 열자 바닥에는 눈과 입처럼 패인 덜 익은 과실 일곱 알이 굴러 있었다.",
+        "가지에 남은 마지막 열매 하나를 채집 가위로 잘라 내려던 순간, 과피가 양옆으로 벌어지며 마른 웃음 같은 바람 소리가 새어 나왔다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/jinmenju.webp",
+      "caption": "토리야마 세키엔(鳥山石燕) 《금석화도속백귀(今昔百鬼拾遺)》(1781)의 〈인면수(人面樹)〉 목판화 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중국 명대의 백과사전과 일본 에도 시대의 요괴 도감에 걸쳐 전해지는 사람 얼굴 열매가 열리는 전설의 나무다.",
+            "줄기와 잎은 일반 교목과 비슷하나 가지 끝에 사람 두상 모양의 꽃이나 열매가 주렁주렁 매달리며, 소리를 내어 말하지는 못하고 사람을 보면 그저 미소 짓거나 소리 내어 웃는 특징을 지닌다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "한자 표기 ‘인면수(人面樹)’는 말 그대로 ‘사람 얼굴이 열리는 나무’를 뜻하며, 일본어로는 ‘진멘주’ 또는 ‘닌멘주’로 읽는다.",
+            "1609년 중국 왕기의 《삼재도회》에 대식국(아라비아·서역)의 기이한 나무로 처음 도해되었고, 1712년 데라지마 료안의 《화한삼재도회》를 거쳐 1781년 토리야마 세키엔의 《금석화도속백귀》에 수록되면서 일본 요괴 도상의 정전으로 굳어졌다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "《삼재도회》와 《금석화도속백귀》의 해설에 따르면, 이 나무의 열매는 말을 걸어도 대답하지 않고 오직 웃기만 하며, 지나치게 오래 웃으면 꼭지가 떨어져 그대로 시들어 버린다고 한다.",
+            "일부 학자들은 아라비아 전승의 ‘와크와크 나무(Waqwaq)’ 이야기가 실크로드와 해상 교역을 통해 동아시아로 전해지며 변용된 결과로 추정한다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "일본 괴담 만화와 요괴 사전, 다크 판타지 게임에서 시체나 영혼을 양분으로 삼는 불길한 식생 괴이로 자주 변주된다.",
+            "고전 원전의 묘사 자체는 공격성이 없는 기이한 박물지적 존재였으나, 현대 매체에서는 사람을 유혹하거나 공포를 주는 호러 요소가 강화되었다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Jinmenju — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jinmenju"
+        },
+        {
+          "label": "Wikimedia Commons — SekienNinmenju.jpg (Toriyama Sekien, 1781)",
+          "url": "https://commons.wikimedia.org/wiki/File:SekienNinmenju.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 341,
+    "ready": true,
+    "aliases": [
+      "진멘주",
+      "닌멘주",
+      "Ninmenju"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "kodama",
+    "nameKo": "코다마",
+    "nameEn": "Kodama",
+    "nameOrig": "木霊 / 木魅",
+    "region": "east-asia",
+    "regionLabel": "JAPAN",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "정령",
+      "식생"
+    ],
+    "summary": "일본 신도와 민속 전승에서 오랜 고목에 깃드는 나무의 정령. 산속 메아리의 원인으로 여겨졌으며, 정령이 깃든 나무를 함부로 베면 재앙이 닥친다고 전해진다.",
+    "culture": [
+      "일본"
+    ],
+    "origin": {
+      "firstRecorded": "《고사기(古事記)》(712) 나무신 쿠쿠노치 · 《화명유취초(和名類聚抄)》(10세기) · 토리야마 세키엔 《화도백귀야행》(1776)",
+      "culture": "일본",
+      "spread": "일본 전역 산악·신목(神木) 신앙 → 에도 시대 요괴 화집 → 현대 애니메이션",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/kodama.webp",
+      "epigraph": "베어 낸 나무의 메아리가 다음 날까지 돌아왔다.",
+      "paragraphs": [
+        "임도 확장 공사에서 수령을 알 수 없는 삼나무 한 그루를 벌목한 날, 작업반장의 무전기에 자신의 톱질 소리가 세 박자 늦게 되돌아왔다. 절단면에서는 송진 대신 붉고 묽은 수액이 멎지 않고 흘렀다.",
+        "이튿날 공사 구간은 지반 침하로 폐쇄됐다. 철수하던 인부가 뒤돌아본 그루터기 옆에는 노인 두 사람이 서 있는 듯한 마른 등걸 그림자만 길게 누워 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/kodama.webp",
+      "caption": "토리야마 세키엔(鳥山石燕) 《화도백귀야행(画図百鬼夜行)》(1776)의 〈코다마(木魅)〉 목판화 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "일본 고대 신앙과 민속에서 깊은 산속의 오래된 거목에 깃들어 숲의 영력을 지키는 나무 정령(목령)이다.",
+            "에도 시대 토리야마 세키엔의 판화에서는 고목 아래 서 있는 노부부 형상으로 그려졌으며, 전승에 따라 투명한 빛이나 노인, 혹은 형태 없는 목소리·메아리 자체로 인식된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘코다마(こだま)’는 ‘나무의 혼’을 뜻하는 ‘목령(木霊)’·‘목매(木魅)’로 표기하며, 동시에 산울림(메아리)을 가리키는 단어이기도 하다.",
+            "10세기 사전 《화명유취초》에는 나무 정령을 뜻하는 ‘고다마(古多萬)’가 이미 기록되어 있고, 《겐지모노가타리》 등 헤이안 시대 문학에서도 숲속의 신비로운 영적 존재로 자주 언급된다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "옛사람들은 산에서 소리를 질렀을 때 메아리가 돌아오는 현상을 나무에 깃든 코다마가 응답하는 것으로 여겼다.",
+            "정령이 깃든 신목에는 금줄(시메나와)을 둘러 경외했으며, 이를 함부로 베면 나무에서 피가 흐르거나 벌목꾼과 마을 전체에 원인 모를 병과 흉사가 닥친다는 금기가 일본 각지에 남아 있다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "미야자키 하야오의 애니메이션 《모노노케 히메》에서 머리를 달그락거리며 흔드는 작고 하얀 인형 같은 숲의 정령으로 시각화되어 전 세계적으로 대중적 이미지가 각인되었다.",
+            "게임과 판타지 문학에서도 고목과 생태계의 건강함을 가늠하는 지표 존재로 빈번히 차용된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Kodama (spirit) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kodama_(spirit)"
+        },
+        {
+          "label": "Wikimedia Commons — SekienKodama.jpg (Toriyama Sekien, 1776)",
+          "url": "https://commons.wikimedia.org/wiki/File:SekienKodama.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 342,
+    "ready": true,
+    "aliases": [
+      "고다마",
+      "목령",
+      "목매"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "vegetable-lamb",
+    "nameKo": "타타르의 식물양",
+    "nameEn": "Vegetable Lamb of Tartary",
+    "nameOrig": "Agnus Scythicus / Barometz",
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "식생",
+      "키메라"
+    ],
+    "summary": "중세와 근세 유럽 박물지에 기록된 중앙아시아의 전설적 식생 괴이. 땅에서 솟은 줄기 끝 꼬투리나 탯줄에 살아 있는 어린 양이 매달려 자라며, 주변 풀을 다 뜯어 먹으면 시들어 죽는다고 전해졌다.",
+    "culture": [
+      "유럽",
+      "중앙아시아"
+    ],
+    "origin": {
+      "firstRecorded": "탈무드 야두아(Yadua) 주석 · 14세기 오도리코·존 맨더빌 여행기 · 1605년 클로드 뒤레 《식물경이지》",
+      "culture": "중세·근세 유럽 박물학(중앙아시아·스키타이 전언 기반)",
+      "spread": "유라시아 교역로 목화·양치식물 전언 → 16~17세기 유럽 본초서·왕립학회 표본 논쟁",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/vegetable-lamb.webp",
+      "epigraph": "탯줄이 닿는 반경의 풀부터 먼저 사라진다.",
+      "paragraphs": [
+        "식물원 수장고에서 세기말 채집 표본 상자를 개봉하던 연구원이 작업을 중단했다. 건조된 고사리 뿌리줄기라 적힌 표본은 젖은 양털에 덮인 네 발 짐승의 형상이었고, 배 한가운데에는 굵은 목질 줄기가 그대로 붙어 있었다.",
+        "유리 진열장을 닫은 뒤에도 표본 주변 1미터 안의 화분 잎들은 일주일 만에 모두 갉아먹힌 듯 말라붙었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/vegetable-lamb.webp",
+      "caption": "헨리 리(Henry Lee) 《The Vegetable Lamb of Tartary》(1887)에 수록된 〈바로메츠(Barometz)〉 판화 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중세 말부터 17세기까지 유럽의 여행기와 본초학 문헌에 실재하는 동식물 중간체(Zoophyte)로 기록된 전설의 생물이다.",
+            "박 모양의 열매가 터지며 작은 어린 양이 나오거나, 부드러운 줄기 끝에 배꼽으로 연결된 양 한 마리가 매달려 몸을 숙여 주변 풀을 뜯어 먹는 기묘한 도상으로 널리 그려졌다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "라틴어로는 ‘스키타이의 양(Agnus Scythicus)’, 러시아어 ‘바란(어린 양)’에서 유래한 ‘바로메츠(Barometz)’로도 불렸다.",
+            "14세기 프란치스코회 선교사 오도리코와 《존 맨더빌의 여행기》가 동방의 목화나무를 과장해 전하면서 유럽에 퍼졌으며, 실제로는 부드러운 갈색 털로 덮인 아열대 양치식물 금모구척(Cibotium barometz)의 뿌리줄기를 뒤집어 다듬은 표본이 ‘식물양’으로 거래되기도 했다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "1605년 클로드 뒤레와 1629년 존 파킨슨의 저작 등은 이 양이 진짜 피와 살을 지녔으며 늑대만이 유일한 천적이라고 진지하게 기록했다.",
+            "줄기가 닿는 반경의 풀을 모두 먹어 치우면 더 이상 먹이를 구하지 못해 식물과 양이 함께 시들어 죽는다는 설정이 대표적이며, 17세기 말 한스 슬론 경이 영국 왕립학회에 실물 양치식물 표본을 검증·보고하면서 신화의 정체가 밝혀졌다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "호르헤 루이스 보르헤스의 《상상동물사전》에 수록되며 문학계에서 기이한 박물지적 상상력의 대표 사례로 재조명되었다.",
+            "판타지 게임과 일러스트에서는 면화·양치식물과 양이 결합된 환상 종족이나 연금술 소재로 종종 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Vegetable Lamb of Tartary — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary"
+        },
+        {
+          "label": "Henry Lee, The Vegetable Lamb of Tartary (1887) — Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/43343"
+        },
+        {
+          "label": "Wikimedia Commons — Vegetable lamb (Lee, 1887)",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_lamb_(Lee,_1887).jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 343,
+    "ready": true,
+    "aliases": [
+      "바로메츠",
+      "스키타이의 양",
+      "Barometz",
+      "Agnus Scythicus"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "dryad",
+    "nameKo": "드리아스",
+    "nameEn": "Dryad",
+    "nameOrig": "Δρυάς / Δρυάδες",
+    "region": "greco-roman",
+    "regionLabel": "GREECE",
+    "caseType": "entity",
+    "tags": [
+      "그리스",
+      "정령",
+      "식생"
+    ],
+    "summary": "그리스 신화에서 참나무를 비롯한 숲의 수목에 깃들어 사는 님프 정령. 특히 하마드리아스는 특정 나무와 생명을 완전히 공유해 나무가 베이면 함께 목숨을 잃는다.",
+    "culture": [
+      "그리스",
+      "로마"
+    ],
+    "origin": {
+      "firstRecorded": "고대 그리스 서사시·호메로스 찬가 · 오비디우스 《변신 이야기》",
+      "culture": "고대 그리스",
+      "spread": "고대 그리스·로마 신화 → 르네상스·19세기 라파엘전파 회화 → 현대 판타지",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/dryad.webp",
+      "epigraph": "껍질을 벗기자 안쪽에서 숨소리가 멈췄다.",
+      "paragraphs": [
+        "보호수 고사 원인을 조사하던 산림 감시원이 굵은 참나무 밑동에 박힌 도끼 자국을 발견했다. 상처 부위에서는 붉은 수액과 함께 마른 갈색 머리카락 뭉치가 껍질 사이로 밀려 나와 있었다.",
+        "그날 밤 벌목 허가서를 결재한 담당자의 자택 마당에 있던 묘목들이 뿌리째 뒤틀린 채 말라 죽었다. 감시원의 현장 사진 속 나무줄기에는 두 팔을 감싼 채 고개를 숙인 윤곽이 남아 있다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/dryad.webp",
+      "caption": "에블린 드 모건(Evelyn De Morgan)의 유화 〈드리아스(The Dryad)〉 (1884–1885) — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "고대 그리스 신화에서 참나무(δρῦς)를 비롯한 숲의 나무들에 깃들어 수호하는 여성형 수목 정령(님프)이다.",
+            "일반적으로 나뭇잎이나 녹색 천을 두르고 나무줄기에서 몸을 드러내는 우아한 젊은 여인의 모습으로 그려지며, 신들과 달리 불멸이 아니라 나무의 수명과 운명을 함께한다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "그리스어 ‘드리아스(Δρυάς)’는 ‘참나무’를 뜻하는 ‘드리스(δρῦς)’에서 유래했다. 초기에는 참나무 정령만을 가리켰으나 점차 모든 수목 정령을 아우르는 명칭으로 확장되었다.",
+            "그중에서도 ‘함께’라는 접두어(ἅμα)가 붙은 ‘하마드리아스(Hamadryad)’는 한 그루의 특정 나무와 육체·생명이 일체화되어 나무를 떠날 수 없는 존재를 가리킨다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "오비디우스의 《변신 이야기》에서 테살리아의 왕 에뤼시크톤이 데메테르의 신성한 참나무를 도끼로 찍자, 나무에서 피가 솟구치며 안에 깃든 드리아스가 비명을 지르고 저주를 내린 뒤 숨을 거둔다.",
+            "오르페우스의 아내 에우리디케 역시 전승에 따라 드리아스로 묘사되며, 숲의 나무를 해치는 자에게는 혹독한 응보를, 나무를 보호해 준 이에게는 보답을 내리는 수호 정령으로 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "19세기 낭만주의와 라파엘전파 회화에서 자연과 인간의 경계를 상징하는 서정적 도상으로 즐겨 그려졌다.",
+            "현대 판타지 소설과 RPG에서는 숲의 결계를 지키며 식물 마법을 부리는 수목 종족의 전형으로 자리 잡았다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Dryad",
+          "url": "https://www.britannica.com/topic/dryad"
+        },
+        {
+          "label": "Dryad — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dryad"
+        },
+        {
+          "label": "Wikimedia Commons — Evelyn De Morgan, The Dryad (1884–1885)",
+          "url": "https://commons.wikimedia.org/wiki/File:Evelyn_De_Morgan_-_The_Dryad.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 344,
+    "ready": true,
+    "aliases": [
+      "드라이어드",
+      "하마드리아스",
+      "Hamadryad",
+      "Dryades"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "barnacle-goose-tree",
+    "nameKo": "따개비 거위 나무",
+    "nameEn": "Barnacle Goose Tree",
+    "nameOrig": "Arbor Anatifera",
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "식생",
+      "괴조"
+    ],
+    "summary": "중세 유럽 박물지와 연대기에 기록된 해안의 기이한 나무. 가지에 달린 조개껍데기 모양 열매가 물 위로 떨어지면 그 안에서 어린 기러기가 깨어나 헤엄쳐 나간다고 믿어졌다.",
+    "culture": [
+      "유럽",
+      "영국",
+      "아일랜드"
+    ],
+    "origin": {
+      "firstRecorded": "12세기 제럴드 오브 웨일스 《아일랜드 지리지》 · 1552년 뮌스터 《우주지》 · 1597년 존 제라드 《본초서》",
+      "culture": "중세·근세 서유럽(영국·아일랜드·독일)",
+      "spread": "북대서양 해안 유목(流木)·거북손 관측 → 중세 기독교 박물학·단식 규정 논쟁",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/barnacle-goose-tree.webp",
+      "epigraph": "껍질이 벌어지면 물새가 젖은 깃털을 털며 떨어진다.",
+      "paragraphs": [
+        "폭풍 뒤 해안 방파제에 떠밀려 온 고목 가지마다 흰 조개껍데기가 수십 개씩 매달려 있었다. 생태 조사원이 표본을 채집하려 껍질 하나를 벌리자, 안에서 젖은 솜털과 작은 물갈퀴가 달린 어린 새가 꿈틀거리며 물속으로 떨어졌다.",
+        "인근 갯벌에서 회수한 껍질들은 성분 분석 결과 패류도 식물도 아닌 미분류 각질로 기록됐고, 다음 만조 때 고목은 흔적 없이 사라졌다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/barnacle-goose-tree.webp",
+      "caption": "존 제라드(John Gerard) 《본초서》(1597) 계통의 〈거위 나무(The Goose Tree)〉 목판화 복각 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중세부터 근세 초까지 서유럽에서 흰뺨기러기(Barnacle goose)가 어미 알이 아니라 해안 나무의 열매나 조개껍데기에서 태어난다고 믿었던 전설 속 식생 괴이다.",
+            "고전 목판화에서는 물가에 자란 나무의 가지 끝에 껍데기 모양의 꼬투리가 매달려 있고, 껍질이 벌어지며 부리와 날개가 돋은 어린 새들이 수면으로 떨어져 헤엄치는 모습으로 그려진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "라틴어 문헌에서는 ‘오리를 낳는 나무’라는 뜻의 ‘아르보르 아나티페라(Arbor Anatifera)’로 기록되었다.",
+            "실제로 흰뺨기러기는 북극권에서 번식한 뒤 겨울에만 서유럽에 나타나므로 중세인들은 둥지와 알을 본 적이 없었고, 바다에 떠밀려 온 유목(流木)에 다닥다닥 붙어 흔들리는 조개따개비(거북손)의 촉수를 새의 깃털로 오인하면서 이 신화가 생겨났다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "12세기 제럴드 오브 웨일스는 《아일랜드 지리지》에서 나무와 조개에서 자란 새는 ‘살과 피에서 태어난 육류’가 아니라는 이유로 성직자들이 사순절 단식 기간에도 먹었다고 기록했으며, 1215년 제4차 라테라노 공의회에서 이를 금지하는 논쟁까지 벌어졌다.",
+            "1552년 세바스티안 뮌스터의 《우주지》와 1597년 존 제라드의 《본초서》까지도 목격담과 정교한 판화를 실어 실재를 주장했으나, 16세기 말 네덜란드 북극 탐험대가 북극 섬에서 흰뺨기러기 둥지와 알을 직접 확인하며 전설은 막을 내렸다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "오늘날에도 영어권에서 흰뺨기러기를 ‘바너클 구스(Barnacle goose)’, 거북손류를 ‘구스 바너클(Goose barnacle)’이라 부르며 중세 신화의 흔적이 생물학 명칭에 그대로 남아 있다.",
+            "박물학사와 상상동물 도감에서는 ‘타타르의 식물양’과 함께 중세 유럽의 동식물 경계 상상력을 대표하는 쌍벽으로 꼽힌다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Barnacle goose myth — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barnacle_goose_myth"
+        },
+        {
+          "label": "Encyclopaedia Britannica — Barnacle goose",
+          "url": "https://www.britannica.com/animal/barnacle-goose"
+        },
+        {
+          "label": "Wikimedia Commons — PSM V04 D585 The goose tree",
+          "url": "https://commons.wikimedia.org/wiki/File:PSM_V04_D585_The_goose_tree.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 345,
+    "ready": true,
+    "aliases": [
+      "거위 나무",
+      "거위나무",
+      "아르보르 아나티페라",
+      "Goose Tree",
+      "Arbor Anatifera"
+    ],
+    "relatedIds": []
   }
 ];
 
