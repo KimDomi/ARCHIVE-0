@@ -24764,7 +24764,14 @@ export const ENTRIES = [
         }
       ]
     },
-    "relations": [],
+    "relations": [
+      {
+        "targetId": "waqwaq",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "명대 《삼재도회》가 인면수를 대식국(아라비아)의 기이한 나무로 기록한 점에서 중세 아랍 와크와크 나무 전승의 영향이 추정된다."
+      }
+    ],
     "no": 341,
     "ready": true,
     "aliases": [
@@ -24772,7 +24779,9 @@ export const ENTRIES = [
       "닌멘주",
       "Ninmenju"
     ],
-    "relatedIds": []
+    "relatedIds": [
+      "waqwaq"
+    ]
   },
   {
     "id": "kodama",
@@ -25131,6 +25140,903 @@ export const ENTRIES = [
       "아르보르 아나티페라",
       "Goose Tree",
       "Arbor Anatifera"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "shango",
+    "nameKo": "샹고",
+    "nameEn": "Shango",
+    "nameOrig": "Ṣàngó",
+    "region": "africa",
+    "regionLabel": "WEST AFRICA",
+    "caseType": "entity",
+    "tags": [
+      "아프리카",
+      "신격"
+    ],
+    "summary": "요루바 신화에서 천둥과 번개, 불과 정의를 다스리는 오리샤(Orisha) 신격. 신격화된 오요 제국의 왕으로 전해지며 양날 도끼(오셰 샹고)와 벼락돌을 상징으로 지닌다.",
+    "culture": [
+      "요루바",
+      "서아프리카",
+      "아프로-아메리카"
+    ],
+    "origin": {
+      "firstRecorded": "요루바 구전 왕조 신화 · 19세기 오셰 샹고(Oshé Shango) 목조 의례 유물",
+      "culture": "나이지리아 요루바족(오요 제국)",
+      "spread": "서아프리카 요루바 신앙 → 쿠바 산테리아·브라질 칸돔블레·트리니다드 오리샤 신앙",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/shango.webp",
+      "epigraph": "거짓 맹세 위에는 마른하늘에서도 불이 떨어진다.",
+      "paragraphs": [
+        "구름 한 점 없던 오후, 폐공장 지붕 한가운데로 마른번개가 꽂혔다. 화재 감식반은 잿더미에서 녹아내린 도난 장부와 함께 양날 도끼 모양으로 갈라진 검은 벼락돌 하나를 수거했다. 진화용 소방수가 닿자마자 그 돌 주변 물만 다시 끓어올랐으나, 조사서는 단순 낙뢰 화재로 종결됐다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/shango.webp",
+      "caption": "나이지리아 요루바족 〈오셰 샹고(Oshé Shango)〉 의례 지팡이 (리버풀 월드 뮤지엄 소장) — CC BY-SA 3.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "서아프리카 요루바(Yoruba) 종교에서 천둥·번개·불·춤·정의의 심판을 관장하는 대표적 오리샤(Orisha) 신격이다.",
+            "도상에서는 머리 위에 양날 도끼(오셰 샹고)를 이고 있는 형상으로 표현되며, 붉은색과 흰색 구슬·북소리·벼락돌(에둔 아라, edun ara)이 그의 임재를 상징한다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "요루바 구전 역사에 따르면 샹고는 본래 오요(Oyo) 제국의 제3대 또는 제4대 왕(알라핀)으로 실존했던 호전적이고 강력한 통치자였다.",
+            "생전 번개를 불러내는 주술을 다루다 비극적 최후를 맞은 뒤 신격화되었으며, 대서양 노예무역을 거쳐 쿠바 산테리아와 브라질 칸돔블레에서도 핵심 신격으로 숭배된다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "전승에서 샹고는 거짓말쟁이와 도둑, 맹세를 어긴 자에게 하늘에서 벼락돌을 던져 응징하는 준엄한 심판자로 묘사된다.",
+            "번개가 떨어진 자리에서 발견되는 신석기 시대 마제석기를 샹고가 던진 벼락돌(에둔 아라)로 여겨 신단에 모시며, 동시에 쌍둥이의 수호자이자 생명력과 풍요를 주는 신격으로도 기린다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "아프리카계 디아스포라 문학과 현대 판타지·그래픽노블에서 번개와 북소리를 다루는 카리스마 넘치는 전사 신으로 자주 등장한다.",
+            "비교신화학에서는 북유럽의 토르, 그리스의 제우스와 함께 세계 각지의 뇌신(雷神) 원형을 비교할 때 빠지지 않는 사례로 다뤄진다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Shango",
+          "url": "https://www.britannica.com/topic/Shango"
+        },
+        {
+          "label": "Shango — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shango"
+        },
+        {
+          "label": "Wikimedia Commons — Shango staff, World Museum Liverpool",
+          "url": "https://commons.wikimedia.org/wiki/File:Shango_staff,_oshe_Shango,_World_Museum_Liverpool.JPG"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 346,
+    "ready": true,
+    "aliases": [
+      "산고",
+      "창고",
+      "Sango",
+      "Changó"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "chi-wara",
+    "nameKo": "치와라",
+    "nameEn": "Chi Wara",
+    "nameOrig": "Ci Wara",
+    "region": "africa",
+    "regionLabel": "WEST AFRICA",
+    "caseType": "entity",
+    "tags": [
+      "아프리카",
+      "정령",
+      "키메라"
+    ],
+    "summary": "말리 밤바라족 신화에서 인류에게 농사법을 가르친 농경 정령. 영양의 긴 뿔과 천산갑·땅돼지의 속성이 결합된 모습으로, 언제나 암수 한 쌍의 의례 가면으로 표현된다.",
+    "culture": [
+      "밤바라족",
+      "서아프리카"
+    ],
+    "origin": {
+      "firstRecorded": "말리 밤바라족 구전 신화 · 19~20세기 목조 치와라(Ci Wara) 머리장식 유물",
+      "culture": "말리 밤바라족(Bamana)",
+      "spread": "서아프리카 말리 세구·니제르강 유역 농경 의례 → 세계 박물관 아프리카 미술 대표 도상",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/chi-wara.webp",
+      "epigraph": "뿔로 대지를 긁는 자의 발끝에서 이랑이 열린다.",
+      "paragraphs": [
+        "가뭄으로 버려진 경작지 위성 사진에 밤사이 곧게 파인 이랑 열두 줄이 새로 잡혔다. 트랙터 진입 흔적은 없었고, 흙 위에는 나란히 이어진 발굽 자국 두 줄과 뿔 끝으로 깊게 긁고 지나간 흔적만 남아 있었다.",
+        "측량팀이 흙 시료를 떠 간 주에 그 구획에서만 비 없이 싹이 올라왔다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/chi-wara.webp",
+      "caption": "말리 밤바라족 〈치와라(Chi Wara)〉 목조 머리장식 (브루클린 박물관 소장) — CC BY 3.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "서아프리카 말리의 밤바라족(Bamana) 전승에서 인간에게 땅을 일구고 곡식을 기르는 법을 전해 준 반인반수 농경 정령이다.",
+            "조각 도상에서는 태양을 상징하는 길고 곡선미 있는 영양의 뿔과 갈기, 땅을 파는 땅돼지·천산갑의 신체 특징을 결합한 세장한 목조 머리장식으로 표현되며, 반드시 수컷과 새끼를 업은 암컷 한 쌍으로 짝을 이룬다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "밤바라어로 ‘치(ci)’는 ‘노동·경작’을, ‘와라(wara)’는 ‘야생 짐승’을 뜻해, ‘농사짓는 야수’ 또는 ‘노동의 영수’라는 의미를 지닌다.",
+            "실제 의례에서는 파종기와 수확기에 청년들이 나무로 깎은 치와라 머리장식을 쓰고 라피아 섬유로 몸을 덮은 채, 지팡이로 땅을 긁으며 영양처럼 도약하는 춤을 춘다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "신화에 따르면 치와라는 하늘의 여신 무소 코로니(Muso Koroni)와 대지의 뱀 사이에서 태어난 존재로, 날카로운 발톱과 뿔로 메마른 땅을 갈아엎어 잡초를 곡식으로 바꾸는 법을 인간에게 가르쳤다.",
+            "그러나 인간들이 풍요에 취해 곡식을 낭비하고 교만해지자 치와라는 땅속으로 모습을 감추었으며, 밤바라족은 그의 영을 기리고 풍년을 기원하기 위해 치와라 가면을 깎아 의례를 이어 갔다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "유려한 기하학적 뿔과 투각 조형미 덕분에 20세기 초 유럽 모더니즘 조각가들에게 큰 영감을 주었으며, 아프리카 전통 예술을 대표하는 상징 중 하나로 꼽힌다.",
+            "현대 판타지 세계관에서는 대지와 수확을 관장하는 뿔 달린 정령의 원형으로 참조된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Chi Wara",
+          "url": "https://www.britannica.com/art/chi-wara"
+        },
+        {
+          "label": "Chiwara — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chiwara"
+        },
+        {
+          "label": "Wikimedia Commons — Brooklyn Museum 1989.51.13 Chi Wara Headdress",
+          "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_1989.51.13_Chi_Wara_Headdress.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 347,
+    "ready": true,
+    "aliases": [
+      "시와라",
+      "Ci Wara",
+      "Chiwara"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "pele",
+    "nameKo": "펠레",
+    "nameEn": "Pele",
+    "nameOrig": "Pelehonuamea",
+    "region": "oceania",
+    "regionLabel": "HAWAII",
+    "caseType": "entity",
+    "tags": [
+      "오세아니아",
+      "신격",
+      "변신"
+    ],
+    "summary": "하와이 신화에서 화산과 용암, 불, 번개를 다스리는 여신. 킬라우에아 화산의 할레마우마우 분화구에 거주하며 젊은 여인이나 흰머리 노파로 변신해 인간을 시험한다고 전해진다.",
+    "culture": [
+      "하와이",
+      "폴리네시아",
+      "오세아니아"
+    ],
+    "origin": {
+      "firstRecorded": "하와이 구전 찬가(멜레)·훌라 전승 · 19세기 선교사·지질학자 채록 기록",
+      "culture": "하와이 원주민(폴리네시아)",
+      "spread": "하와이 제도 화산 신앙·훌라 의례 → 현대 하와이 민속·화산학 용어",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/pele.webp",
+      "epigraph": "검은 돌을 품고 떠난 길은 끝내 돌아오게 되어 있다.",
+      "paragraphs": [
+        "화산 국립공원 안내소로 발신인 없는 소포가 주마다 대여섯 건씩 도착한다. 상자 안에는 검은 현무암 조각과 함께 “가져간 뒤로 집안에 불이 끊이지 않는다”는 짧은 사과 메모가 들어 있다.",
+        "분류 담당자는 돌을 바구니에 털어 넣으며, 상자 틈에 엉긴 가느다란 유리질 황금 실오라기만 핀셋으로 골라냈다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/pele.webp",
+      "caption": "데이비드 하워드 히치콕(David Howard Hitchcock)의 유화 〈펠레(Pele)〉 (1929년경) — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "하와이 신화에서 화산과 불, 번개, 바람을 관장하며 용암으로 하와이 제도의 섬들을 빚어낸 창조이자 파괴의 여신이다.",
+            "분출하는 용암 속에서 긴 머리카락을 휘날리는 여인의 모습으로 묘사되며, 일상에서는 아름다운 젊은 여성이나 흰머리 노파, 때로는 흰 개를 데리고 걷는 나그네로 변신해 나타난다고 믿어진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "정식 신명 중 하나인 ‘펠레호누아메아(Pelehonuamea)’는 ‘신성한 대지를 빚는 펠레’를 뜻하며, 하와이어 ‘펠레(pele)’ 자체가 용암과 화산을 가리킨다.",
+            "전승에 따르면 펠레는 남쪽의 신화적 고향 카히키(Kahiki)에서 카누를 타고 항해해 카우아이섬부터 오아후·마우이를 거쳐 마침내 하와이섬의 킬라우에아 화산에 정착했다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "바다의 여신인 언니 나마카(Nāmaka)와의 격렬한 대립, 눈의 여신 폴리아후(Poliʻahu)와의 썰매 경주, 그리고 동생 히이아카(Hiʻiaka)와 관련된 사랑과 질투의 서사가 훌라(Hula) 찬가로 전해진다.",
+            "현대 하와이에서도 화산 지대의 용암석이나 검은 모래를 함부로 가져가면 불운이 닥친다는 ‘펠레의 저주’가 널리 알려져 있으며, 실제로 국립공원으로 반송되는 돌 소포가 끊이지 않는다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "실제 화산학에서도 용암 방울이 바람에 가늘게 늘어나 굳은 유리질 섬유를 ‘펠레의 머리카락(Pele's hair)’, 눈물방울 모양 용암 입자를 ‘펠레의 눈물(Pele's tears)’이라 공식 명명했다.",
+            "게임과 애니메이션에서는 화산과 열정을 상징하는 대표적인 폴리네시아 여신으로 빈번히 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Pele",
+          "url": "https://www.britannica.com/topic/Pele-Hawaiian-deity"
+        },
+        {
+          "label": "Pele (deity) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pele_(deity)"
+        },
+        {
+          "label": "Wikimedia Commons — 'Pele' by D. Howard Hitchcock, c. 1929",
+          "url": "https://commons.wikimedia.org/wiki/File:%27Pele%27_by_D._Howard_Hitchcock,_c._1929.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 348,
+    "ready": true,
+    "aliases": [
+      "마담 펠레",
+      "펠레호누아메아",
+      "Pelehonuamea"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "tangaroa",
+    "nameKo": "탕가로아",
+    "nameEn": "Tangaroa",
+    "nameOrig": "Tangaroa / Taʻaroa",
+    "region": "oceania",
+    "regionLabel": "POLYNESIA",
+    "caseType": "entity",
+    "tags": [
+      "오세아니아",
+      "신격",
+      "수생"
+    ],
+    "summary": "폴리네시아 전역에서 바다와 어류, 나아가 우주 창조를 관장하는 최고위 신격. 지역에 따라 타아로아·카날로아 등으로 불리며, 수많은 작은 신들을 몸 표면과 빈 등판 안에 품은 루루투섬 목조 신상으로 유명하다.",
+    "culture": [
+      "폴리네시아",
+      "마오리",
+      "오세아니아"
+    ],
+    "origin": {
+      "firstRecorded": "폴리네시아 구전 창세 신화 · 16~17세기 루루투섬 목조 신상(대영박물관 소장)",
+      "culture": "폴리네시아(타히티·오스트랄 제도·마오리·하와이)",
+      "spread": "중앙 폴리네시아 창조신 타아로아 → 뉴질랜드 마오리(탕가로아)·하와이(카날로아)",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/tangaroa.webp",
+      "epigraph": "비어 있는 등 안쪽에서 바다의 이름들이 자라난다.",
+      "paragraphs": [
+        "보존실 X선 촬영 중, 오래된 목조 신상의 텅 빈 등판 안쪽에서 목록에 없는 작은 인형 스물넷이 잡혔다.",
+        "표면에 돋아난 미세한 돌기들마다 염분이 배어 나와 있었고, 제습기를 최대치로 돌려도 진열장 바닥에는 얇은 바닷물 자국이 고였다.",
+        "촬영 직후 등판 덮개는 봉인됐으나, 다음 점검 때 안쪽 개수는 스물여섯으로 늘어 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/tangaroa.webp",
+      "caption": "폴리네시아 루루투섬 〈아아(A'a) / 타아로아〉 목조 신상 (16~17세기, 대영박물관 소장) — CC BY 2.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "태평양 폴리네시아 신화 전반에서 대양과 바다 생물, 혹은 세계 자체를 낳은 최고 창조신으로 숭배되는 핵심 신격이다.",
+            "오스트랄 제도 루루투섬에서 전해진 대표 목조 신상은 높이 1.17미터의 인체 표면 곳곳에 약 30개의 작은 신들이 돋아나 있고, 탈착 가능한 등판 안쪽이 비어 있어 그 안에 수많은 소형 신상을 품고 있던 독창적 구조로 알려져 있다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "폴리네시아 제언어에 걸쳐 뉴질랜드 마오리에서는 ‘탕가로아(Tangaroa)’, 타히티·소시에테 제도에서는 ‘타아로아(Taʻaroa)’, 사모아에서는 ‘타갈로아(Tagaloa)’, 하와이에서는 ‘카날로아(Kanaloa)’로 분화되었다.",
+            "대영박물관에 소장된 루루투섬의 목조 신상 ‘아아(A'a)’는 1821년 런던선교회에 인도될 당시 몸체 안쪽에서 24개의 작은 신상이 발견되었으며, 19세기 기록에서는 타아로아와 동일시되기도 했다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "타히티 창세 신화에서 타아로아는 태초에 껍질(루미아) 속에 홀로 존재하다가 껍질을 깨고 나와 스스로의 몸과 껍질로 하늘과 바다, 대지를 빚어냈다.",
+            "마오리 신화에서는 하늘 아버지 랑기누이와 대지 어머니 파파투아누쿠의 아들 중 하나로, 바다와 물고기·파충류의 주인이 되어 숲의 신 타네와 영원한 대립을 이어 간다고 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "루루투섬의 목조 신상은 헨리 무어와 파블로 피카소 등 20세기 서구 거장들이 극찬하며 현대 조각사에 깊은 인상을 남겼다.",
+            "대양을 무대로 한 현대 소설과 게임에서는 파도와 심해, 항해를 다스리는 폴리네시아 바다 신의 원형으로 자주 등장한다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Encyclopaedia Britannica — Tangaroa",
+          "url": "https://www.britannica.com/topic/Tangaroa"
+        },
+        {
+          "label": "Tangaroa — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tangaroa"
+        },
+        {
+          "label": "Wikimedia Commons — Wooden figure of A'a, British Museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Wooden_figure_of_A%27a_British_Museum_(2082156178).jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 349,
+    "ready": true,
+    "aliases": [
+      "타아로아",
+      "카날로아",
+      "아아",
+      "Taaroa",
+      "Kanaloa",
+      "Tagaloa"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "phra-mae-thorani",
+    "nameKo": "프라 매 토라니",
+    "nameEn": "Phra Mae Thorani",
+    "nameOrig": "พระแม่ธรณี / ព្រះម៉ែធរណី",
+    "region": "southeast-asia",
+    "regionLabel": "SOUTHEAST ASIA",
+    "caseType": "entity",
+    "tags": [
+      "동남아",
+      "신격",
+      "수생"
+    ],
+    "summary": "태국·캄보디아·라오스·미얀마의 상좌부 불교와 민속에서 숭배되는 대지의 여신. 긴 머리카락을 비틀어 짜내어 거대한 홍수를 일으켜 악마 마라의 군대를 쓸어버린 일화로 널리 알려졌다.",
+    "culture": [
+      "태국",
+      "캄보디아",
+      "라오스",
+      "동남아"
+    ],
+    "origin": {
+      "firstRecorded": "동남아 상좌부 불교 전승(《파타마삼보디》 등) · 아유타야·앙코르 시기 사원 벽화 및 청동상",
+      "culture": "동남아 상좌부 불교권(태국·캄보디아·라오스·미얀마)",
+      "spread": "인도 대지 여신 프리티비·바순다라 계통 → 동남아 독자 도상(머리카락 짜는 여신) 정착",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/phra-mae-thorani.webp",
+      "epigraph": "젖은 머리칼을 비틀어 짜면 대지가 먼저 증언한다.",
+      "paragraphs": [
+        "폐사원 법당에 침입해 불단 아래를 파헤치던 절도범 둘이 원인 불명의 급류에 휩쓸려 밖으로 밀려났다. 반경 수 킬로미터에 강우 기록은 없었으나, 법당 바닥은 무릎 높이까지 맑은 물이 차올랐다가 문턱 앞에서 선을 그은 듯 멎어 있었다. 출동 경찰은 배수관 파열로 종결하며 불단 옆에 엉긴 젖은 긴 머리카락 뭉치만 폐기했다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/phra-mae-thorani.webp",
+      "caption": "방콕 국립박물관 소장 〈프라 매 토라니(Phra Mae Thorani)〉 청동상 — CC BY-SA 3.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "태국·캄보디아·라오스·미얀마 등 동남아시아 상좌부 불교권 전역에서 대지와 공덕의 증인으로 숭배되는 여신이다.",
+            "사원 벽화와 조각에서는 아름다운 젊은 여인이 무릎을 꿇거나 선 자세로 허리까지 내려오는 긴 검은 머리카락을 두 손으로 비틀어 짜내고, 그 끝에서 거센 물줄기가 쏟아져 나오는 독특한 도상으로 묘사된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘프라 매 토라니(Phra Mae Thorani)’는 태국어로 ‘성스러운 대지의 어머니’를 뜻하며, ‘토라니’는 ‘대지·지탱하는 자’를 의미하는 산스크리트어·팔리어 ‘다라니(Dharaṇī)’에서 유래했다.",
+            "고대 인도의 대지 여신 프리티비(Prithvi)와 불교의 견뢰지신(堅牢地神)에서 출발했으나, 긴 머리카락을 짜 홍수를 일으키는 극적인 도상은 인도 본토가 아니라 동남아시아에서 독자적으로 발전·확립되었다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "보리수 아래에서 깨달음을 얻으려던 붓다를 악마 마라(Māra)와 마군이 위협하자, 붓다는 오른손으로 땅을 짚어(항마촉지인) 대지를 증인으로 불렀다.",
+            "이때 땅에서 솟아오른 프라 매 토라니가 붓다가 전생에 공덕을 쌓으며 땅에 부어 온 정화수(관수 의례의 물)를 머리카락에 머금고 있다가 힘껏 짜내자, 거대한 홍수가 쏟아져 마라의 군대를 모두 휩쓸어 버렸다고 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "오늘날에도 태국과 캄보디아의 사원 분수, 도시 광장 기념비, 수자원 기관의 상징 문장으로 널리 조성되어 있다.",
+            "동남아시아를 배경으로 한 현대 작품에서는 대지와 물의 정화를 동시에 상징하는 수호 여신으로 재해석된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Phra Mae Thorani — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Phra_Mae_Thorani"
+        },
+        {
+          "label": "Wikimedia Commons — Phra Mae Thorani bronze statuette, Bangkok National Museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Phra_Mae_Thorani_815.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 350,
+    "ready": true,
+    "aliases": [
+      "토라니",
+      "다라니",
+      "Preah Mae Thorani",
+      "Nang Thorani"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "suvannamaccha",
+    "nameKo": "수완나맛차",
+    "nameEn": "Suvannamaccha",
+    "nameOrig": "สุพรรณมัจฉา / សុវណ្ណមច្ឆា",
+    "region": "southeast-asia",
+    "regionLabel": "SOUTHEAST ASIA",
+    "caseType": "entity",
+    "tags": [
+      "동남아",
+      "수생",
+      "정령"
+    ],
+    "summary": "태국 《라마키엔》과 캄보디아 《레암케르》에 등장하는 황금 인어 공주. 악마왕 토사칸의 딸로, 원숭이 군대가 바다에 쌓은 돌다리의 돌을 물고기 떼와 함께 밤마다 몰래 치우는 일화로 유명하다.",
+    "culture": [
+      "태국",
+      "캄보디아",
+      "동남아"
+    ],
+    "origin": {
+      "firstRecorded": "태국 서사시 《라마키엔(Ramakien)》 · 캄보디아 《레암케르(Reamker)》 · 방콕 왓 프라깨우 회랑 벽화",
+      "culture": "태국·캄보디아(동남아 라마야나 전통)",
+      "spread": "인도 《라마야나》의 동남아 토착화 → 태국·캄보디아·라오스 궁정 무극(콘)·사원 벽화·민간 부적",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/suvannamaccha.webp",
+      "epigraph": "물밑에 쌓은 돌은 밤이 지나면 제자리에 남지 않는다.",
+      "paragraphs": [
+        "방파제 기초 공사가 사흘째 제자리걸음이다. 낮에 바지선으로 쏟아부은 사석 수십 톤이 새벽만 되면 감쪽같이 해저 바깥쪽으로 밀려나 있었다.",
+        "잠수 점검을 마친 현장 소장은 조류 탓이라 적었지만, 수중 카메라 영상 끝부분에는 금빛 비늘 꼬리를 흔들며 돌을 떠미는 여인의 등 뒤로 물고기 떼가 일제히 흩어지는 장면이 남아 있다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/suvannamaccha.webp",
+      "caption": "방콕 왓 프라깨우 회랑의 《라마키엔》 벽화 〈하누만과 수완나맛차〉 — CC BY 2.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "태국의 국민 서사시 《라마키엔》과 캄보디아의 《레암케르》에 등장하는 황금빛 인어 공주이자 바다 생물들의 우두머리다.",
+            "벽화와 전통 가면극에서는 황금 장신구와 뾰족한 왕관을 쓴 아름다운 여인의 상반신에, 찬란한 금빛 비늘과 지느러미가 달린 물고기 하반신을 지닌 모습으로 그려진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름 ‘수완나맛차(Suvannamaccha)’는 산스크리트어·팔리어로 ‘황금’을 뜻하는 ‘수바르나(suvarṇa)’와 ‘물고기’를 뜻하는 ‘마트스야(matsya)’가 합쳐져 ‘황금 물고기’라는 의미를 지닌다.",
+            "원전인 인도 발미키의 《라마야나》에는 없는 인물로, 동남아시아로 서사시가 전래되어 현지 해양 민속과 결합하면서 탄생한 독자적 캐릭터다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "랑카섬을 정복하기 위해 하누만과 원숭이 군대가 바다에 돌을 던져 다리를 놓기 시작하자, 랑카의 왕 토사칸(라바나)은 딸 수완나맛차에게 다리 건설을 방해하라고 명한다.",
+            "수완나맛차는 물고기 떼를 이끌고 밤마다 바닷속으로 던져진 돌들을 모두 멀리 옮겨 놓았으나, 물속으로 뛰어든 하누만에게 붙잡힌 뒤 마음을 돌려 돌을 되돌려 놓아 주었고 훗날 두 사람 사이에서 반인반어 영웅 맛차누(Macchanu)가 태어난다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "태국 민간 신앙에서는 상점과 배에 수완나맛차 그림이나 깃발을 걸어 두면 행운과 풍요, 순조로운 항해를 가져다준다고 여긴다.",
+            "현대 동남아 대중문화와 판타지 게임에서는 서양의 세이렌·인어와 구분되는 동남아 고유의 황금 인어 도상으로 널리 소개된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Suvannamaccha — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Suvannamaccha"
+        },
+        {
+          "label": "Wikimedia Commons — Ramakien Mural of Suvannamaccha, Wat Phra Kaew",
+          "url": "https://commons.wikimedia.org/wiki/File:072_Ramakien_Murals_(9150815520).jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 351,
+    "ready": true,
+    "aliases": [
+      "수판나맛차",
+      "Suphannamatcha"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "waqwaq",
+    "nameKo": "와크와크 나무",
+    "nameEn": "Waqwaq Tree",
+    "nameOrig": "شجرة الواق واق / درخت واق‌واق",
+    "region": "middle-east",
+    "regionLabel": "MIDDLE EAST",
+    "caseType": "entity",
+    "tags": [
+      "중동",
+      "식생",
+      "괴담"
+    ],
+    "summary": "중세 아랍과 페르시아 지리지·《천일야화》에 등장하는 전설의 섬 와크와크에 자라는 괴목. 가지 끝에 사람이나 짐승의 형상이 열매처럼 매달려 동틀 녘 ‘와크, 와크’ 하고 울다 떨어져 시든다고 전해진다.",
+    "culture": [
+      "아랍",
+      "페르시아",
+      "이슬람권"
+    ],
+    "origin": {
+      "firstRecorded": "9~10세기 이븐 후르다드비·알마수디 지리지 · 14세기 《경이의 서(Kitab al-Bulhan)》 · 《천일야화》",
+      "culture": "중세 아랍·페르시아 이슬람 문헌",
+      "spread": "중세 이슬람 지리지·세밀화 → 인도 무굴·데칸 회화 → 동아시아 《삼재도회》 인면수 전승에 영향 추정",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/waqwaq.webp",
+      "epigraph": "동틀 녘 가지 끝에서 제 이름을 부르는 열매가 떨어진다.",
+      "paragraphs": [
+        "검역 온실에 반입된 미확인 묘목에서 해 뜰 무렵마다 두 음절의 쉰 울음소리가 녹음됐다. 출입문이 잠긴 상태였고, 가지 끝에는 사람 두상과 짐승 주둥이를 닮은 주먹만 한 열매가 매달려 있었다.",
+        "소리가 멎은 직후 열매 세 알이 바닥으로 떨어지며 껍질이 검게 오그라들었고, 음향 분석실은 녹음 파일을 조류 혼입으로 분류했다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/waqwaq.webp",
+      "caption": "17세기 초 골콘다(Golconda) 세밀화 〈와크와크 섬의 나무〉 (베를린 이슬람미술관 소장) — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중세 아랍과 페르시아의 지리지, 《천일야화》, 《샤나메》 등에 기록된 전설의 땅 ‘알와크와크(al-Wāqwāq)’에 자라는 기이한 나무다.",
+            "이슬람 세밀화와 페르시아·데칸 회화에서는 뒤엉킨 나뭇가지 끝마다 여인의 몸이나 사람 얼굴, 그리고 온갖 짐승의 머리가 꽃과 열매처럼 주렁주렁 피어나는 화려하고 기괴한 도상으로 그려진다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "‘와크와크(Waqwaq)’라는 이름은 이 나무의 열매가 바람에 흔들리거나 익어 떨어질 때 내는 울음소리 “와크, 와크”에서 유래했다고 전해진다.",
+            "중세 아랍 지리학자들은 와크와크를 인도양 동쪽 끝(동남아·일본·마다가스카르 등 설이 분분함)에 위치한 미지의 군도로 비정했으며, 실제로는 중국·일본·동남아 해상 교역로에서 들려온 이국적 풍문이 결합된 지리적 상상물로 분석된다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "14세기 《경이의 서》와 《천일야화》의 〈바스라의 하산〉 이야기 등에 따르면, 이 나무에는 머리카락이 가지에 매달린 여인이나 짐승 모양의 열매가 열려 해가 뜰 때 “와크, 와크” 하고 외친다.",
+            "열매가 가지에서 떨어지면 하루를 넘기지 못하고 시들어 죽으며, 페르시아 서사시 《샤나메》에서는 알렉산드로스 대왕(이스칸다르)이 세상의 끝에서 이 말하는 나무로부터 자신의 죽음을 예언받는 장면으로 등장한다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "동아시아 《삼재도회》와 에도 시대 《금석화도속백귀》에 실린 ‘인면수(人面樹)’ 전승의 원류 중 하나로 자주 비교된다.",
+            "현대 판타지와 일러스트에서는 중동·페르시아 세밀화 특유의 아라베스크 식생 괴이 도상으로 재조명되고 있다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Al-Wakwak — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Al-Wakwak"
+        },
+        {
+          "label": "Wikimedia Commons — Tree on the Island of Waqwaq, Golconda (17th c.)",
+          "url": "https://commons.wikimedia.org/wiki/File:Tree_on_the_Island_of_Waqwaq._Golconda,_early_17th_century_Ink,_opaque_watercolor,_and_gold_on_paper_Museum_f%C3%BCr_Islamische_Kunst,_Staatliche_Museen_zu_Berlin.Crop.jpg"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "targetId": "jinmenju",
+        "type": "influenced_by",
+        "confidence": "probable",
+        "note": "중세 아랍의 와크와크 나무 전승이 해상·실크로드 교역을 통해 명대 《삼재도회》의 대식국 인면수 기록에 영향을 준 것으로 추정된다."
+      }
+    ],
+    "no": 352,
+    "ready": true,
+    "aliases": [
+      "와크와크",
+      "알와크와크",
+      "Waqwaq",
+      "Al-Wakwak"
+    ],
+    "relatedIds": [
+      "jinmenju"
+    ]
+  },
+  {
+    "id": "green-man",
+    "nameKo": "그린 맨",
+    "nameEn": "Green Man",
+    "nameOrig": "Foliate Head / Green Man",
+    "region": "europe",
+    "regionLabel": "EUROPE",
+    "caseType": "entity",
+    "tags": [
+      "유럽",
+      "정령",
+      "식생"
+    ],
+    "summary": "중세 유럽 성당과 수도원의 석조 조각에 널리 나타나는 잎사귀 얼굴 도상. 사람의 얼굴이 나뭇잎으로 덮여 있거나 입과 콧구멍에서 덩굴과 가지가 뿜어져 나오는 모습으로, 숲의 재생과 자연령을 상징한다.",
+    "culture": [
+      "영국",
+      "서유럽",
+      "유럽"
+    ],
+    "origin": {
+      "firstRecorded": "고대 로마 잎사귀 가면 부조 · 11~16세기 유럽 로마네스크·고딕 성당 석조 조각 · 1939년 레이디 래글런 명명",
+      "culture": "중세 서유럽(영국·프랑스·독일)",
+      "spread": "고대 지중해 건축 장식 → 중세 유럽 교회 주두·천장 보스 조각 → 근현대 영국 민속·네오페이거니즘",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/green-man.webp",
+      "epigraph": "돌로 깎은 입안에서도 덩굴은 숨을 쉰다.",
+      "paragraphs": [
+        "오래된 석조 성당 천장의 나뭇잎이 얽힌 얼굴 부조를 보수하던 석공이 작업을 중단하고 내려왔다.",
+        "석회 먼지를 털어 내자 조각의 벌어진 입과 콧구멍 안쪽에서 축축한 생덩굴이 손가락 굵기로 밀려 나왔다는 진술이었다.",
+        "비계 위에 남은 끌 끝에는 흙 대신 풋내 나는 진액이 묻어 있었고, 부조의 눈자위 주변 이끼가 하루 만에 다시 입술까지 덮었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/green-man.webp",
+      "caption": "영국 킬펙(Kilpeck) 성 마리아·성 다윗 교회의 12세기 로마네스크 〈그린 맨〉 석조 부조 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "중세 유럽의 대성당과 교구 교회, 수도원 기둥머리와 천장 장식(보스)에 널리 새겨진 잎사귀 얼굴(Foliate Head) 존재다.",
+            "도상은 크게 ① 얼굴 자체가 나뭇잎으로 이루어진 형태, ② 입에서 덩굴과 가지를 토해 내는 형태, ③ 눈·코·귀 등 얼굴의 모든 구멍에서 식물이 솟아 나오는 형태 세 가지로 분류된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "중세 당시에는 특정 고유명사 없이 건축 장식 도상으로 제작되었으나, 1939년 민속학자 레이디 래글런(Lady Raglan)이 학술지 《Folklore》에서 이를 영국 선술집 간판과 오월제 민속의 ‘그린 맨(Green Man)’과 연결하며 현재의 명칭이 정착되었다.",
+            "미술사학계에서는 켈트 이교 신의 직접적 생존이라기보다 고대 로마의 디오니소스·아칸서스 잎사귀 가면 장식이 중세 기독교 건축에서 죄·부활·자연의 순환을 상징하는 모티프로 변용된 결과로 본다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "영국과 서유럽 민간에서는 봄철 오월제(May Day)에 온몸을 나뭇잎으로 감싸고 행진하는 ‘잭 인 더 그린(Jack-in-the-Green)’이나 중세 로망스 《가웨인 경과 녹색 기사》와 겹쳐지며 숲의 수호령·재생의 정령으로 인식되었다.",
+            "성당의 가장 높고 어두운 천장 구석이나 기둥 뒤편에서 인간을 내려다보는 기묘한 시선 덕분에, 돌 속에 깃든 숲의 감시자라는 현대 민속 이미지도 강하게 형성되었다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "20세기 후반 판타지 문학과 생태주의 예술에서 숲의 의지를 대변하는 고대 수목 정령의 대표 도상으로 자리 잡았다.",
+            "영국 포크 호러 영화와 소설에서는 문명의 석조 건축을 잠식하며 되돌아오는 야생 자연의 불길한 상징으로 자주 활용된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Green Man — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Green_Man"
+        },
+        {
+          "label": "Wikimedia Commons — Kilpeck Green Man (12th century)",
+          "url": "https://commons.wikimedia.org/wiki/File:Kilpeck_Green_Man.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 353,
+    "ready": true,
+    "aliases": [
+      "그린맨",
+      "잎사귀 얼굴",
+      "Foliate Head"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "kalpavriksha",
+    "nameKo": "칼파브릭샤",
+    "nameEn": "Kalpavriksha",
+    "nameOrig": "कल्पवृक्ष",
+    "region": "south-asia",
+    "regionLabel": "INDIA",
+    "caseType": "entity",
+    "tags": [
+      "인도",
+      "식생"
+    ],
+    "summary": "힌두교·불교·자이나교 신화에 공통으로 등장하는 소원을 이루어 주는 신목. 우유 바다 휘젓기에서 솟아나 천계에 심어졌으며, 그 그늘 아래에서 품은 모든 생각과 바람을 현실로 구현한다고 전해진다.",
+    "culture": [
+      "인도",
+      "힌두교",
+      "불교"
+    ],
+    "origin": {
+      "firstRecorded": "기원전 2세기 베스나가르 석조 주두(콜카타 인도 박물관 소장) · 《푸라나》·《마하바라타》 우유 바다 휘젓기 신화",
+      "culture": "고대 인도",
+      "spread": "인도 힌두·불교·자이나교 경전 → 동남아·티베트 불교 미술(여의수·보수)",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/kalpavriksha.webp",
+      "epigraph": "그늘 아래서는 스쳐 지나간 생각조차 가려 품어야 한다.",
+      "paragraphs": [
+        "출입 통제 수칙 제4조: 고목 그늘 반경 십 미터 안에서는 사적인 바람이나 불안을 입 밖에 내지 말 것. 지난달 야간 순찰자 한 명이 “이 구역이 아예 사라졌으면 좋겠다”고 중얼거린 직후 초소 외벽과 진입로 표지판이 흔적 없이 지워졌다. 현장에 출입하는 인원은 반드시 표준 점검 문구만 낭독한다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/kalpavriksha.webp",
+      "caption": "기원전 2세기 베스나가르(Besnagar) 출토 〈칼파브릭샤〉 석조 유물 (콜카타 인도 박물관 소장) — CC BY 3.0",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "인도의 힌두교·불교·자이나교 전통에서 아래에 선 자의 모든 소원을 그대로 이루어 주는 신성한 나무(여의수, 如意樹)다.",
+            "고대 조각과 사원 부조에서는 거대한 반얀나무(벵골보리수)의 공중 뿌리와 가지 사이에 보물 주머니, 소라, 연꽃, 황금 화병이 주렁주렁 매달려 있는 풍요로운 도상으로 표현된다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "산스크리트어 ‘칼파브릭샤(Kalpavṛkṣa)’는 ‘겁(우주적 시간 주기)’ 또는 ‘소원·의지’를 뜻하는 ‘칼파(kalpa)’와 ‘나무’를 뜻하는 ‘브릭샤(vṛkṣa)’의 합성어이며, ‘칼파드루마(Kalpadruma)’라고도 불린다.",
+            "인도 마디아프라데시주 베스나가르에서 출토된 기원전 2세기 석조 주두(콜카타 인도 박물관 소장)에 이미 보물이 매달린 반얀나무 형태로 정교하게 조각되어 있다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "《푸라나》의 우유 바다 휘젓기(사무드라 만타나) 신화에서 불로초 암리타, 신수 카마데누 등과 함께 바다에서 솟아올라 신들의 왕 인드라의 천계 정원에 옮겨 심어졌다.",
+            "민담에서는 나그네가 나무 그늘 아래에서 목마름과 배고픔을 해결한 뒤, “혹시 호랑이가 나타나 나를 잡아먹으면 어쩌지” 하고 불길한 상상을 떠올리자 그 생각마저 즉시 현실이 되어 화를 입었다는 우화가 널리 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "인도 문화권에서는 풍요와 자비의 상징으로 사원 문양과 현대 디자인에 널리 쓰이며, 반얀나무나 코코넛야자를 지상의 칼파브릭샤에 빗대어 부르기도 한다.",
+            "판타지 창작물에서는 소원의 대가나 무의식적 욕망을 그대로 투영해 파국을 부르는 양면적 신목으로 자주 변주된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Kalpavriksha — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kalpavriksha"
+        },
+        {
+          "label": "Wikimedia Commons — Wish fulfilling tree (Kalpavriksha), Indian Museum Kolkata",
+          "url": "https://commons.wikimedia.org/wiki/File:Wish_fulfilling_tree_in_Indian_Museum,_Kolkata.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 354,
+    "ready": true,
+    "aliases": [
+      "칼파드루마",
+      "여의수",
+      "Kalpadruma",
+      "Kalpataru"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "basho-no-sei",
+    "nameKo": "파초정",
+    "nameEn": "Basho-no-Sei",
+    "nameOrig": "芭蕉精 / 芭蕉の精",
+    "region": "east-asia",
+    "regionLabel": "EAST ASIA",
+    "caseType": "entity",
+    "tags": [
+      "일본",
+      "정령",
+      "식생"
+    ],
+    "summary": "중국 명·청대 괴이담과 일본 에도 시대 요괴 화집에 기록된 파초(바나나잎)의 정령. 밤마다 녹색 옷을 입은 여인이나 승려의 모습으로 나타나며, 상처를 입히면 다음 날 파초 잎에 같은 자국이 남는다고 전해진다.",
+    "culture": [
+      "일본",
+      "중국"
+    ],
+    "origin": {
+      "firstRecorded": "명대 《전등신화》·청대 《요재지이》 계통 파초 정령담 · 1781년 토리야마 세키엔 《금석화도속백귀》",
+      "culture": "중국·일본(에도 시대 요괴 도감 정착)",
+      "spread": "중국 고전 필기소설 → 일본 무로마치 노(能) 〈파초〉·에도 시대 괴담 및 세키엔 판화",
+      "certainty": "confirmed"
+    },
+    "red": {
+      "image": "media/red/basho-no-sei.webp",
+      "epigraph": "밤마다 푸른 옷자락이 스치는 자리에는 잎맥이 젖어 있다.",
+      "paragraphs": [
+        "아침 순찰 중 안뜰의 오래된 파초 잎 한가운데가 깊게 찢기고 꺾인 채 맑은 수액이 뚝뚝 흐르고 있는 것이 발견됐다.",
+        "야간 경비 일지를 대조해 보니, 자정 무렵 녹색 긴 옷을 입은 여인이 마당을 서성이다 경비원의 삼단봉에 어깨를 맞은 뒤 담장 쪽으로 사라졌다는 기록이 남아 있었다."
+      ]
+    },
+    "blue": {
+      "image": "media/blue/basho-no-sei.webp",
+      "caption": "토리야마 세키엔(鳥山石燕) 《금석화도속백귀(今昔百鬼拾遺)》(1781)의 〈파초정(芭蕉の精)〉 목판화 — Public Domain",
+      "sections": [
+        {
+          "title": "개요",
+          "paragraphs": [
+            "오래 자란 파초(芭蕉)에 영력이 깃들어 사람의 모습으로 화하는 동아시아의 식물 정령이다.",
+            "토리야마 세키엔의 판화에서는 커다란 파초 잎 사이로 홀연히 모습을 드러내는 여인의 형상으로 그려지며, 설화 속에서는 대개 푸른빛이나 녹색 옷을 입은 여인 또는 스님의 차림으로 밤에 나타난다."
+          ]
+        },
+        {
+          "title": "어원과 유래",
+          "paragraphs": [
+            "이름 ‘파초정(芭蕉精)’은 파초 나무의 정령을 뜻하며 일본어로는 ‘바쇼노세이(芭蕉の精)’라고 읽는다.",
+            "중국 고전 괴이담에서 서생의 서재를 찾아오는 녹의 여인 이야기로 전승되다가, 일본 무로마치 시대의 노(能) 작품 〈파초(芭蕉)〉와 에도 시대 《금석화도속백귀》(1781)를 거치며 대표적인 식생 요괴로 자리 잡았다."
+          ]
+        },
+        {
+          "title": "전승",
+          "paragraphs": [
+            "전승에서는 한밤중 서재나 정원을 찾아온 낯선 여인을 의심해 칼로 베거나 쫓아낸 뒤, 다음 날 아침 뜰에 심어진 파초를 살펴보면 잎이 똑같이 베어져 있고 맑은 수액이 흘러내리고 있었다는 결말이 자주 나타난다.",
+            "오키나와 류큐 전승에서는 임신부가 밤에 파초 나무 아래를 지나면 파초의 정령이 뱃속으로 들어온다는 민간 금기로도 전해진다."
+          ]
+        },
+        {
+          "title": "현대 미디어에서의 변주",
+          "paragraphs": [
+            "일본 요괴 도감과 괴담 소설에서는 바람에 쉽게 찢어지는 파초 잎의 무상함과 서늘한 아름다움을 상징하는 정령으로 묘사된다.",
+            "현대 게임과 판타지에서도 녹색 잎을 두른 식물형 정령 캐릭터의 모티프로 종종 차용된다."
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "label": "Konjaku Hyakki Shūi (Bashō-no-Sei) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konjaku_Hyakki_Sh%C5%ABi"
+        },
+        {
+          "label": "Wikimedia Commons — SekienBasho-no-Sei.jpg (Toriyama Sekien, 1781)",
+          "url": "https://commons.wikimedia.org/wiki/File:SekienBasho-no-Sei.jpg"
+        }
+      ]
+    },
+    "relations": [],
+    "no": 355,
+    "ready": true,
+    "aliases": [
+      "파초의 정령",
+      "바쇼노세이",
+      "Bashō-no-Sei"
     ],
     "relatedIds": []
   }
