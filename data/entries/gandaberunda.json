@@ -1,0 +1,92 @@
+{
+  "id": "gandaberunda",
+  "no": 185,
+  "nameKo": "간다베룬다",
+  "nameEn": "Gandaberunda",
+  "nameOrig": "गण्डभेरुण्ड",
+  "aliases": [
+    "베룬다",
+    "쌍두수리",
+    "Berunda",
+    "Bherunda"
+  ],
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "괴조",
+    "괴수"
+  ],
+  "summary": "두 개의 맹금 머리와 압도적인 날개로 코끼리와 사자를 양 발톱에 하나씩 낚아채 날아오른다는 인도 신화의 거대 쌍두 괴조.",
+  "culture": [
+    "남인도 힌두 신화·사원 조각 전승"
+  ],
+  "origin": {
+    "firstRecorded": "중세 힌두 푸라나 문헌 및 11~16세기 남인도 호이살라·비자야나가라·켈라디 사원 석조 부조",
+    "culture": "인도 비슈누파·남인도(카르나타카) 왕권 상징 신화",
+    "spread": "인도 남부 전역(마이소르 왕국 및 카르나타카주 공식 문장)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "sharabha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽"
+    }
+  ],
+  "relatedIds": [
+    "sharabha"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/gandaberunda.webp",
+    "epigraph": "두 부리가 구름을 가르자 강가의 거수도 들려 올랐다.",
+    "paragraphs": [
+      "몬순 폭우 직전 추락한 산림청 드론이 마지막으로 보낸 한 컷에는 송전탑 폭을 넘는 검은 날개 아래로 굵은 목 둘을 갈라 맹금 머리 두 개를 단 거조가 비구름을 찢고 있었다.",
+      "양쪽 발톱에 하나씩 움켜쥐고 올라가는 것은 다 자란 소 한 마리씩이었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/gandaberunda.webp",
+    "caption": "인도 카르나타카주 켈라디 라메슈와라 사원 천장의 간다베룬다 석조 부조 — 양 발톱과 부리에 코끼리·사자를 움켜쥔 쌍두 괴조 도상 (CC BY-SA 3.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "간다베룬다(Gaṇḍabheruṇḍa)는 인도 힌두 신화에 등장하는 두 개의 머리를 지닌 초대형 맹금 괴수다.",
+          "압도적인 날개와 완력을 갖춘 쌍두의 거대 맹금으로서 양쪽 발톱에 거대한 코끼리나 사자를 한 마리씩 움켜쥔 채 하늘로 솟구치는 도상으로 왕권과 무적의 힘을 상징했다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘간다(gaṇḍa, 강력한·거대한)’와 ‘베룬다(bheruṇḍa, 무시무시한 맹금)’가 합쳐진 이름이다. 비슈누파와 시바파 사이의 신화적 우위 경쟁 속에서, 시바의 분신인 여덟 다리 괴수 샤라바(Sharabha)를 제압하기 위해 비슈누(나라심하)가 현현한 궁극의 쌍두 맹금 형상으로 체계화됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에서 간다베룬다는 샤라바와 18일간 격전을 벌인 끝에 승리했다고 전해지며, 무적의 힘과 왕권을 상징하는 도상으로 찰루키아·호이살라·비자야나가라 제국과 마이소르 왕국의 금화·사원 천장 부조·군기에 널리 새겨졌다. 오늘날에도 인도 카르나타카주의 공식 주 문장으로 사용되고 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인도 남부의 전통 건축과 문장학에서 살아 있는 상징으로 이어지며, 현대 판타지 게임과 《여신전생》 계열 신화 도감, 인도 서사 판타지 소설에서 최상위 거대 괴조로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Gandaberunda Relief, Rameshwara Temple, Keladi",
+        "url": "https://commons.wikimedia.org/wiki/File:Relief_of_Gandaberunda_bird_(two_headed)_in_the_Rameshwara_temple_at_Keladi.jpg"
+      },
+      {
+        "label": "Wikipedia — Gandaberunda",
+        "url": "https://en.wikipedia.org/wiki/Gandaberunda"
+      }
+    ]
+  }
+}

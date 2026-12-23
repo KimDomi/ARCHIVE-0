@@ -1,0 +1,82 @@
+{
+  "id": "wadjet",
+  "no": 254,
+  "nameKo": "와제트",
+  "nameEn": "Wadjet",
+  "nameOrig": "Wꜣḏyt",
+  "aliases": [
+    "우아제트",
+    "우라에우스 여신",
+    "코브라 여신"
+  ],
+  "region": "egypt",
+  "regionLabel": "EGYPT",
+  "caseType": "entity",
+  "tags": [
+    "이집트",
+    "신격",
+    "괴수"
+  ],
+  "summary": "파라오의 이마 위 우라에우스 코브라로 똬리를 틀어 왕권을 수호하고 적에게 불길을 뿜는 하이집트의 수호 여신.",
+  "culture": [
+    "고대 이집트 신화"
+  ],
+  "origin": {
+    "firstRecorded": "이집트 초기 왕조 부토(Buto) 신앙 및 메트로폴리탄 미술관 청동 소상(제3중간기)",
+    "culture": "고대 이집트 하이집트 수호·왕권 우라에우스 신앙",
+    "spread": "하이집트 나일 삼각주 및 이집트 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/wadjet.webp",
+    "epigraph": "왕관 위의 황금 뱀이 목을 부풀리자 불꽃이 쏟아졌다.",
+    "paragraphs": [
+      "봉인된 사막 왕묘 석실 안에선 불씨 하나 나오지 않았는데도 도굴꾼 둘의 눈꺼풀과 손바닥이 백열에 지져진 듯 검게 타 있었다.",
+      "유일하게 살아남은 공범은 황금 왕관 부조를 건드리자마자 어둠에서 목을 부풀린 코브라가 치솟더니 독 대신 흰 불길을 뿜었다고 진술한 뒤 끝내 시력을 되찾지 못했다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/wadjet.webp",
+    "caption": "메트로폴리탄 미술관 소장 와제트 청동 소상 — 태양 원반과 우라에우스 코브라를 이마에 얹은 사자 머리 여신 형상 (CC0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "와제트(Wadjet)는 나일 삼각주 부토 지역에서 기원한 하이집트의 수호 여신이다.",
+          "똬리를 틀고 목을 세운 이집트 코브라나 태양 원반을 쓴 사자 머리 여신으로 그려지며, 파라오의 왕관 정면에서 적에게 불길과 독을 뿜어 왕권을 수호하는 우라에우스(Uraeus)의 주체로 숭배됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 ‘파피루스 빛깔의 녹색 여인’을 뜻한다. 나일 삼각주의 고대 도시 부토(페르-와제트)에서 기원해, 상이집트의 독수리 여신 네크베트와 함께 통일 이집트 왕권을 상징하는 ‘두 여인(네브티)’을 이루었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "파라오의 왕관 정면에 장식된 우라에우스(Uraeus)로서 왕의 적에게 불길과 독을 뿜어 물리친다고 믿어졌으며, ‘라의 눈’으로서 태양신을 수호하는 역할도 맡았다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "파라오 왕관의 코브라 장식과 ‘호루스의 눈(우자트)’ 모티프를 통해 고대 이집트 배경의 영화와 게임 전반에 상징적으로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Wadjet",
+        "url": "https://en.wikipedia.org/wiki/Wadjet"
+      },
+      {
+        "label": "The Met Museum — Statuette of Wadjet (35.9.2)",
+        "url": "https://www.metmuseum.org/art/collection/search/544880"
+      }
+    ]
+  }
+}

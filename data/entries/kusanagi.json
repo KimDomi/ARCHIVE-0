@@ -1,0 +1,101 @@
+{
+  "id": "kusanagi",
+  "no": 55,
+  "nameKo": "쿠사나기노쓰루기",
+  "nameEn": "Kusanagi",
+  "nameOrig": "草薙剣",
+  "region": "east-asia",
+  "regionLabel": "JAPAN",
+  "caseType": "artifact",
+  "tags": [
+    "일본",
+    "유물",
+    "드래곤"
+  ],
+  "summary": "야마타노오로치의 꼬리에서 발견돼 아마테라스에게 바쳐졌으며 바람과 불길을 다스렸다고 전해지는 일본 삼종신기의 신검.",
+  "culture": [
+    "일본 고대 《고사기》·《일본서기》 신화"
+  ],
+  "origin": {
+    "firstRecorded": "일본 고대 사서 《고사기》(712년) 및 《일본서기》(720년)",
+    "culture": "일본 야마토 왕권 삼종신기·아쓰타 신궁 신앙",
+    "spread": "일본 열도 전역(이세 신궁·아쓰타 신궁 전승)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "amaterasu",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "스사노오가 여덟 머리 뱀의 꼬리에서 얻어 누이 아마테라스에게 바친 삼종신기 신검에서 유래"
+    },
+    {
+      "targetId": "yamata-no-orochi",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "스사노오가 야마타노오로치를 베어 마지막 꼬리 속에서 꺼낸 신검에서 직접 유래함"
+    }
+  ],
+  "relatedIds": [
+    "amaterasu",
+    "yamata-no-orochi"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/kusanagi.webp",
+    "epigraph": "칼날이 풀을 베자 불길이 바람을 거슬렀다.",
+    "paragraphs": [
+      "산불 저지선을 순찰하던 현장 감시 드론이 거센 맞바람 속에서도 잿더미 한가운데만 타지 않고 남는 이상 구역을 잡아냈다. 현장 소방대원의 바디캠이 엉킨 마른 풀뿌리 틈에 꽂힌 낡은 검신 조각을 비춘 찰나, 열기류 방향이 거꾸로 꺾이며 카메라 마이크 너머로 뱀이 쉿 소리를 내듯 거센 강풍이 몰아쳤다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/kusanagi.webp",
+    "caption": "쓰키오카 요시토시 우키요에 〈이즈모 히카와 상류에서 야마타노오로치를 베는 스사노오〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "쿠사나기노쓰루기(草薙剣)는 야타노카가미(거울)·야사카니노마가타마(곡옥)와 함께 일본 왕실의 삼종신기를 이루는 전설의 보검이다.",
+          "야마타노오로치의 꼬리 속에서 발견되어 ‘아메노무라쿠모(하늘의 뭉친 구름)’라 불렸고, 위기 때 풀을 베어 바람과 불길을 되돌리는 영험한 힘을 발휘했으며, 일반에 공개되지 않는 비공개 신물로 봉안되어 있다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《고사기》와 《일본서기》에 따르면 폭풍의 신 스사노오가 독한 술로 취하게 만든 여덟 머리 거대 뱀 야마타노오로치를 베다가 꼬리 중간에서 칼날이 이가 빠지자, 꼬리를 갈라 그 안에서 나온 신검을 꺼내 하늘의 아마테라스에게 바쳤다고 전한다. 뱀이 있던 곳 위로 항상 구름이 모여 있어 ‘아메노무라쿠모(天叢雲)’라 불렀다는 설명이 전한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "후대 야마토타케루 노 미코토가 동국 정벌에 나섰을 때, 적이 마른 들판에 불을 놓아 그를 가두자 이 검으로 불탄 풀을 베고 부싯돌로 맞불을 놓았다. 그러자 바람이 적진 쪽으로 역류하며 불길을 되돌렸고, 이때부터 ‘쿠사나기(초치검)’라는 이름을 얻었다. 이후 나고야의 아쓰타 신궁에 신령한 신체로 봉안되었다고 전해지며, 실물은 일반에 공개되지 않는 엄격한 비공개 금기 유물로 남아 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "일본 신화의 대표 보검으로서 만화·애니메이션과 격투·롤플레잉 게임 전반에서 광범위하게 인용된다. 《더 킹 오브 파이터즈》의 주인공 쿠사나기 쿄 일족의 불꽃 기술명과 《나루토》의 마검, 《오오카미》·《여신전생》 시리즈의 핵심 무기로도 널리 알려졌다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Nihongi (Book I)",
+        "url": "https://en.wikisource.org/wiki/Nihongi/Book_I"
+      },
+      {
+        "label": "Wikisource — Kojiki / The Eight-Forked Serpent",
+        "url": "https://en.wikisource.org/wiki/Shinto:_The_Way_of_the_Gods/Chapter_6"
+      },
+      {
+        "label": "위키백과 — 쿠사나기노쓰루기",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EC%82%AC%EB%82%98%EA%B8%B0%EB%85%B8%EC%93%B0%EB%A3%A8%EA%B8%B0"
+      },
+      {
+        "label": "Wikipedia — Kusanagi no Tsurugi",
+        "url": "https://en.wikipedia.org/wiki/Kusanagi_no_Tsurugi"
+      }
+    ]
+  }
+}

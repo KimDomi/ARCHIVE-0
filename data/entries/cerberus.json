@@ -1,0 +1,115 @@
+{
+  "id": "cerberus",
+  "no": 64,
+  "nameKo": "케르베로스",
+  "nameEn": "Cerberus",
+  "nameOrig": "Κέρβερος",
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "괴수",
+    "키메라"
+  ],
+  "summary": "죽은 자들이 지하세계에서 빠져나오지 못하도록 세 개의 머리와 뱀 꼬리로 저승 문을 지키던 그리스 신화의 사냥개.",
+  "culture": [
+    "고대 그리스·로마 신화"
+  ],
+  "origin": {
+    "firstRecorded": "호메로스 《일리아스》·《오디세이아》 및 헤시오도스 《신통기》(기원전 8~7세기)",
+    "culture": "고대 그리스 하데스·타르타로스 내세 문지기 전승",
+    "spread": "그리스·로마 및 중세 단테 《신곡》 지옥편으로 계승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "medusa",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》 동일 고대 그리스 저승·괴수 계보를 공유함"
+    },
+    {
+      "targetId": "sphinx",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》 동일 에키드나·튀폰 혈통 계열 괴수 계보를 공유함"
+    },
+    {
+      "targetId": "typhon",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보"
+    },
+    {
+      "targetId": "lake-avernus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "베르길리우스 《아에네이스》 제6권에서 아이네이아스가 아베르누스 호수 입구를 거쳐 저승에 내려가 케르베로스를 마주함"
+    }
+  ],
+  "relatedIds": [
+    "medusa",
+    "sphinx",
+    "typhon",
+    "lake-avernus"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/cerberus.webp",
+    "epigraph": "들어올 땐 꼬리를 쳐도 돌아설 땐 발목을 놓지 않았다.",
+    "paragraphs": [
+      "폐쇄된 탄광 입구의 철제 격자가 바깥쪽으로 꺾여 있었다.",
+      "탐사자의 헬멧 영상엔 어둠 속에서 굵은 목 셋에 달린 검은 개 머리들과 살아 움직이는 독사 꼬리가 나란히 고개를 드는 순간이 남았다. 짖는 소리보다 쇠창살을 긁는 발톱 소리가 길었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/cerberus.webp",
+    "caption": "기원전 510년경 로도스 카메이로스 출토 아티카 흑회식 암포라(루브르 박물관 A481) — 아테나와 헤라클레스 앞에 묶인 케르베로스 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "케르베로스(Cerberus, 그리스어 Κέρβερος)는 그리스 신화에서 저승 신 하데스가 다스리는 지하세계 입구를 지키는 거대한 파수견이다. 들어가는 망자는 반기되 밖으로 도망치려는 자는 결코 놓아 보내지 않았다.",
+          "보통 사납게 짖는 세 개의 머리(헤시오도스 문헌에서는 쉰 개)에 살아 꿈틀대는 뱀의 꼬리, 등줄기와 목덜미를 따라 솟은 독사 갈기를 지닌 거대한 검은 개로 묘사되며, 입에서 떨어지는 침이 맹독 풀 투구꽃을 피운다는 전승을 지닌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "가장 이른 문헌은 호메로스 《일리아스》·《오디세이아》에서 ‘하데스의 개’로 언급된 대목이며, 헤시오도스 《신통기》(310~312행)는 괴수 에키드나와 튀폰 사이에서 태어나 ‘청동 목소리를 내는 쉰 개의 머리’를 가졌다고 적었다. 후대 서사와 도기 미술에서 세 개의 머리 도상으로 정립됐으며, 인도유럽어족의 개 형태 저승 수호신(*ḱérberos, ‘얼룩진 자’)에서 유래했다는 비교언어학 가설도 제기된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "산 자 가운데 케르베로스를 통과한 사례는 극소수였다. 오르페우스는 리라 연주로 짐승을 잠재웠고, 프시케와 아이네이아스는 꿀이 섞인 수면 과자를 던져 재웠다. 가장 유명한 일화는 헤라클레스의 열두 번째 과업으로, 하데스의 허락 아래 무기 없이 맨손으로 케르베로스의 목을 제압해 지상으로 끌고 나갔다 돌아온 전승이다. 이때 케르베로스가 지상 햇빛을 보며 흘린 침에서 맹독 식물 투구꽃(아코니툼)이 자라났다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "단테의 《신곡》 지옥편(탐식 지옥의 괴수)과 밀턴의 문학을 거쳐 오늘날까지 ‘삼두(三頭) 지옥견’의 원형으로 확고하다. 《해리 포터와 마법사의 돌》의 세 머리 개 ‘플러피’부터 《데빌 메이 크라이》·《하데스》·《갓 오브 워》 등 여러 게임과 판타지 작품에서 저승이나 금역의 문지기로 끊임없이 재등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Hesiod, Theogony",
+        "url": "https://en.wikisource.org/wiki/Theogony"
+      },
+      {
+        "label": "Wikimedia Commons — Herakles & Cerberus (Louvre A481)",
+        "url": "https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Louvre_A481.jpg"
+      },
+      {
+        "label": "위키백과 — 케르베로스",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BC%80%EB%A5%B4%EB%B2%A0%EB%A1%9C%EC%8A%A4"
+      },
+      {
+        "label": "Wikipedia — Cerberus",
+        "url": "https://en.wikipedia.org/wiki/Cerberus"
+      }
+    ]
+  }
+}

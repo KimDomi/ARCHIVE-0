@@ -1,0 +1,94 @@
+{
+  "id": "sleipnir",
+  "no": 163,
+  "nameKo": "슬레이프니르",
+  "nameEn": "Sleipnir",
+  "nameOrig": "Sleipnir",
+  "aliases": [
+    "슬레이프니르",
+    "팔족마",
+    "Odin's Steed"
+  ],
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "entity",
+  "tags": [
+    "북유럽",
+    "괴수"
+  ],
+  "summary": "여덟 개의 다리를 지닌 채 하늘과 바다, 저승 헬헤임까지 거침없이 질주한다는 북유럽 신화 오딘의 거대한 회색 군마.",
+  "culture": [
+    "북유럽(아이슬란드·스칸디나비아) 고대 에다 신화 및 바이킹 시대 그림돌 도상"
+  ],
+  "origin": {
+    "firstRecorded": "8세기 스웨덴 고틀란드 〈쳉비데 그림돌〉 및 13세기 《고 에다》·《산문 에다》",
+    "culture": "오딘과 로키 신화, 그리고 샤먼이 여덟 다리 말을 타고 저승을 오가는 북방 유라시아 샤머니즘 모티프가 결합됨",
+    "spread": "아이슬란드·노르웨이·스웨덴·덴마크 전역의 바이킹 시대 유물 및 중세 문헌",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "hel",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산문 에다》에서 동일하게 로키의 소생으로 기록되며, 헤르모드가 헬헤임의 헬에게 발드르를 데려오러 갈 때 타고 간 군마로 직접 연결됨"
+    }
+  ],
+  "relatedIds": [
+    "hel"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/sleipnir.webp",
+    "epigraph": "바람을 가른 말 한 마리의 발자국이 왜 여덟 줄인가?",
+    "paragraphs": [
+      "야간 폭설 중 도로를 가로지른 대형 말을 피하려다 가드레일을 들이받은 화물차 운전자의 보험 청구가 반려됐다.",
+      "제출된 블랙박스 정지 컷을 확대한 심사팀은 말의 다리가 여덟 개로 찍힌 장면을 “합성 및 영상 변조 의심”으로 기재하고 사건을 종결했다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/sleipnir.webp",
+    "caption": "8세기 스웨덴 고틀란드 〈쳉비데 그림돌(Tjängvide image stone)〉에 새겨진 여덟 다리 말 슬레이프니르 — 스웨덴 역사박물관 소장 (CC BY 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "슬레이프니르(Sleipnir)는 북유럽 신화에서 최고신 오딘이 타고 다니는 회색의 여덟 다리 군마다.",
+          "여덟 개의 다리가 교차하며 대지뿐 아니라 허공과 거친 바다 위, 심지어 죽은 자들의 세계 헬헤임의 높은 성문까지 막힘없이 질주할 수 있는 모든 말 중 가장 빠르고 뛰어난 신수로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어 ‘슬레이프니르(Sleipnir)’는 ‘미끄러지듯 달리는 자(The Slippy / The Glider)’를 뜻한다. 13세기 문헌보다 훨씬 앞선 8세기 스웨덴 고틀란드 섬의 〈쳉비데 그림돌〉과 〈아르드레 그림돌〉에 이미 여덟 다리 말을 탄 기사가 선명하게 새겨져 있으며, 학계에서는 시베리아·북방 샤머니즘의 영혼 운반자나 장례 시 네 명이 메는 관(여덟 개의 다리)의 상징과도 연결 짓는다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《산문 에다》 〈길피의 속임수〉에 따르면, 한 거인이 아스가르드 성벽을 기한 안에 쌓는 대가로 태양과 달, 프레이야를 요구하자 신들은 로키에게 방해를 맡겼다. 로키가 암말로 변신해 거인의 종마 스바딜파리를 유인해 임신한 끝에 낳은 회색 망아지가 바로 여덟 다리의 슬레이프니르다. 이후 오딘에게 바쳐졌으며, 발드르가 죽었을 때 헤르모드가 이 말을 타고 9일 밤낮을 달려 저승 헬헤임의 높은 성문을 뛰어넘었다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "게임 《파이널 판타지》 시리즈의 오딘의 군마, 《갓 오브 워》, 《여신전생》 시리즈와 마블 영화 《토르》 등 북유럽 신화를 차용한 거의 모든 작품에서 상징적인 팔족마로 등장한다. 여덟 다리가 교차하는 초현실적 실루엣 덕분에 현대 크리처 아트에서도 독보적 위치를 차지한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Britannica — Sleipnir",
+        "url": "https://www.britannica.com/topic/Sleipnir"
+      },
+      {
+        "label": "Wikipedia — Sleipnir",
+        "url": "https://en.wikipedia.org/wiki/Sleipnir"
+      },
+      {
+        "label": "Wikimedia Commons — 〈쳉비데 그림돌〉 슬레이프니르 부조",
+        "url": "https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide_bildsten_-_Historiska_museet_-_108203_HST_-_14081.jpg"
+      }
+    ]
+  }
+}

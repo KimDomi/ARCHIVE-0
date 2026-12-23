@@ -1,0 +1,86 @@
+{
+  "id": "cyclops",
+  "no": 179,
+  "nameKo": "키클롭스",
+  "nameEn": "Cyclops",
+  "nameOrig": "Κύκλωψ",
+  "aliases": [
+    "사이클롭스",
+    "폴리페모스",
+    "Polyphemus"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "거인",
+    "괴수"
+  ],
+  "summary": "이마 한가운데 거대한 외눈 하나만을 지닌 채 동굴에서 양 떼를 치며 표류한 선원들을 산 채로 잡아먹는다는 그리스 신화의 거인족.",
+  "culture": [
+    "고대 그리스·로마 신화"
+  ],
+  "origin": {
+    "firstRecorded": "호메로스 《오디세이아》 제9권 및 헤시오도스 《신통기》(기원전 8~7세기)",
+    "culture": "고대 그리스 서사시 및 지중해 화산·동굴 민속",
+    "spread": "그리스·로마 고전 문학 및 서구 판타지 전반",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/cyclops.webp",
+    "epigraph": "아무도 아니라는 외침 뒤에 동굴 입구가 막혔다.",
+    "paragraphs": [
+      "해안 석회암 동굴에서 실종된 다이버의 방수 카메라가 사흘 뒤 밀려왔다.",
+      "마지막 사 초 분량에는 천장에 등이 닿는 거대한 상반신이 어둠 속에 앉아 있었고, 양쪽 눈구멍이 매끈하게 닫힌 이마 한가운데서 흉터 진 외눈 하나가 손전등 빛을 향해 천천히 떠졌다. 이후 수색은 기상 악화로 무기한 중단됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/cyclops.webp",
+    "caption": "기원전 650년경 ‘폴리페모스 화가’의 엘레우시스 원아티카 암포라 — 오디세우스 일행이 외눈 거인 폴리페모스의 눈을 찌르는 《오디세이아》 원전 도기, 엘레우시스 고고학박물관 소장 (CC BY-SA 2.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "키클롭스(Κύκλωψ, 복수형 키클로페스)는 그리스 신화에 등장하는 거대한 외눈박이 거인 종족이다.",
+          "이마 한가운데 커다란 둥근 눈 하나만을 지녔으며, 신들의 벼락과 삼지창을 벼린 대장장이 거인 삼형제와 동굴에서 양 떼를 치며 선원들을 잡아먹던 야만적인 식인 목동 폴리페모스 계통으로 나뉜다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 그리스어 ‘키클롭스(Κύκλωψ)’는 ‘둥근(kyklos)’과 ‘눈(ōps)’의 합성어로 ‘둥근 눈을 가진 자’를 뜻한다. 현대 고생물학에서는 지중해 시칠리아·크레타·키프로스 등지의 동굴에서 발견된 멸종 난쟁이코끼리(Palaeoloxodon)의 두개골 가운데에 뚫린 거대한 비강(코 구멍)을 고대인들이 외눈 거인의 안와로 오인한 데서 신화가 싹텄다는 가설이 유력하게 제시된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "헤시오도스 《신통기》의 브론테스·스테로페스·아르게스 삼형제는 우라노스와 가이아의 자식으로, 제우스의 벼락과 포세이돈의 삼지창, 하데스의 투구를 벼려 주었다. 반면 《오디세이아》 제9권의 폴리페모스는 포세이돈의 아들로, 동굴에 갇힌 오디세우스의 부하들을 잡아먹다 스스로를 ‘아무도 아닌 자(우티스)’라 칭한 오디세우스에게 불타는 올리브 나무 말뚝으로 외눈을 찔려 실명한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "레이 해리하우젠의 《신밧드의 7번째 모험》(1958) 속 스톱모션 거인을 비롯해 《던전 앤 드래곤》, 《갓 오브 워》, 《드래곤즈 도그마》 등 수많은 영화와 게임에서 압도적인 완력과 외눈이라는 취약점을 동시에 지닌 고전적 거인 괴수로 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Homer, Odyssey Book 9 (Cyclops)",
+        "url": "https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_IX"
+      },
+      {
+        "label": "Wikimedia Commons — Odilon Redon, The Cyclops (c. 1914)",
+        "url": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg"
+      },
+      {
+        "label": "Wikipedia — Cyclopes",
+        "url": "https://en.wikipedia.org/wiki/Cyclopes"
+      }
+    ]
+  }
+}

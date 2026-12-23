@@ -1,0 +1,86 @@
+{
+  "id": "garmr",
+  "no": 197,
+  "nameKo": "가르므",
+  "nameEn": "Garmr",
+  "nameOrig": "Garmr",
+  "aliases": [
+    "가름",
+    "헬하운드",
+    "Garm"
+  ],
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "entity",
+  "tags": [
+    "북유럽",
+    "괴수",
+    "언데드"
+  ],
+  "summary": "피로 흥건히 젖은 가슴을 드러낸 채 헬헤임의 동굴 그니파헬리르 앞에 묶여 짖다가 라그나로크에 풀려나 티르와 동귀어진한다는 북유럽의 명계 늑대.",
+  "culture": [
+    "북유럽·노르드 에다(Edda) 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》 〈무녀의 예언〉·〈발드르의 꿈〉 및 스노리 스투를루손 《산문 에다》(약 1220년)",
+    "culture": "중세 아이슬란드·스칸디나비아 노르드 명계·종말 신화",
+    "spread": "북유럽 전역 및 현대 판타지·게임 문헌",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/garmr.webp",
+    "epigraph": "얼어붙은 동굴 앞 사냥개의 가슴은 왜 마르지 않는가?",
+    "paragraphs": [
+      "폐광 갱도 진입로 CCTV에 끊어진 녹슨 사슬을 목에 감은 송아지만 한 검은 개가 사흘째 같은 자리에 앉아 있다.",
+      "영하 20도의 추위에도 턱 아래부터 앞가슴 털 전체가 검붉게 흥건히 젖어 얼지 않았고, 갱도 관리소에는 “저 개가 짖기 시작하면 출입구를 폭파하라”는 구두 지시만 남아 있다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/garmr.webp",
+    "caption": "로렌츠 프뢸리히 《고 에다》 〈발드르의 꿈〉 목판 삽화(1895) — 오딘·슬레이프니르와 마주한 명계의 지옥견 가르므(Helhund) 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "가르므(Garmr)는 북유럽 신화에서 저승 헬헤임으로 통하는 동굴 그니파헬리르 앞을 지키는 거대한 명계의 사냥개이자 늑대다.",
+          "앞가슴이 피로 흠뻑 젖은 사나운 늑대·번견으로 동굴 앞에 묶여 짖다가, 라그나로크가 도래하면 속박을 끊고 해방되어 전쟁신 티르와 동귀어진하는 최후의 흉수로 전승된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《고 에다》 〈무녀의 예언(Völuspá)〉에서 “가르므가 그니파헬리르 앞에서 사납게 짖는다 / 족쇄가 끊어지고 늑대가 달린다”는 후렴구가 반복되며 종말의 임박을 알린다. 〈발드르의 꿈〉에서는 오딘이 헬헤임으로 내려갈 때 피 묻은 가슴의 개가 앞길을 가로막으며 짖어 댔다는 장면이 등장한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "일부 신화학자들은 〈무녀의 예언〉의 문맥을 근거로 가르므가 본래 펜리르의 또 다른 이름이었을 가능성을 제기하기도 하지만, 스노리 스투를루손의 《산문 에다》에서는 펜리르(오딘과 대결)와 가르므(티르와 대결)를 명확히 분리된 별개의 괴수로 기록해 두 계보가 확고히 나뉘었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "그리스 신화의 케르베로스에 대응하는 북유럽 명계의 번견으로서 《갓 오브 워 라그나로크》, 《헬블레이드: 세누아의 희생》, 《라그나로크 온라인》, 《페이트》 시리즈 등에서 압도적인 명계 마수로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Johannes Gehrts, Hel (1889, with Garmr)",
+        "url": "https://commons.wikimedia.org/wiki/File:Hel_(1889)_by_Johannes_Gehrts.jpg"
+      },
+      {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "Wikipedia — Garmr",
+        "url": "https://en.wikipedia.org/wiki/Garmr"
+      }
+    ]
+  }
+}

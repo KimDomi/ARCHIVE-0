@@ -1,0 +1,99 @@
+{
+  "id": "bifrost",
+  "no": 82,
+  "nameKo": "비프로스트",
+  "nameEn": "Bifrost",
+  "nameOrig": "Bifrǫst",
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "phenomenon",
+  "tags": [
+    "북유럽"
+  ],
+  "summary": "인간의 땅 미드가르드와 신들의 요새 아스가르드를 잇는 붉은 불꽃의 무지개 다리이자, 종말의 날 무스펠의 자식들 발밑에서 무너져 내리는 우주 경계.",
+  "culture": [
+    "북유럽 에다(Edda) 우주론 및 라그나로크 종말 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》 〈그림니르가 말하기를〉·〈파프니르가 말하기를〉 및 《산문 에다》 〈귈피의 속임수〉(13세기)",
+    "culture": "게르만·노르드 신화의 신계·인간계 연결 무지개 다리 우주관",
+    "spread": "아이슬란드·스칸디나비아 에다 필사본을 거쳐 현대 북유럽 신화 연구 전반으로 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "naglfar",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《고 에다》와 《산문 에다》에서 나글파르의 출항과 함께 라그나로크가 도래할 때 불길 속에 붕괴하는 종말의 무대 계보를 함께 이룸"
+    },
+    {
+      "targetId": "surtr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산문 에다》에서 수르트가 무스펠의 아들들을 이끌고 진군하여 말굽으로 무지개 다리 비프로스트를 무너뜨리는 서사"
+    }
+  ],
+  "relatedIds": [
+    "naglfar",
+    "surtr"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/bifrost.webp",
+    "epigraph": "삼색 무지개 다리는 발굽 아래 무너질 운명이다.",
+    "paragraphs": [
+      "고위도 기상 관측소의 전천후 광학 카메라가 자정 무렵 지평선 끝에서 천정까지 일직선으로 뻗은 붉은 극광 띠를 포착했다. 일반 오로라와 달리 아치 띠가 걸린 방위에서 이상 대기 복사열이 폭주해 외부 대기 온도 센서가 측정 한계를 넘긴 채 녹아내렸고, 띠 상부가 두 동강 나듯 꺾이는 순간 모든 고압 계전기가 일제히 터졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/bifrost.webp",
+    "caption": "에밀 되플러(Emil Doepler) 《하늘다리 앞의 헤임달》(1905년경 『발할라(Walhall)』 삽화, Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "비프로스트(Bifrǫst)는 북유럽 신화에서 인간의 땅 미드가르드와 신들의 거처 아스가르드를 잇는 거대한 무지개 다리다.",
+          "불·물·공기의 세 가닥 빛깔 중 붉게 이글거리는 불꽃 방벽으로 거인들의 침입을 막는 우주 경계 구조물이지만, 종말의 날 라그나로크가 닥치면 무스펠의 군세 아래 산산이 무너질 유한한 질서로 예언됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어 표기는 ‘일렁이는 길(Bifrǫst)’과 ‘신들의 길(Bilrǫst)’ 두 가지가 병존한다. 〈귈피의 속임수〉에서는 신들이 천지창조 때 불(붉은빛)과 물, 공기의 세 가닥 빛깔로 다리를 세웠다고 설명하며, 특히 붉게 이글거리는 대목은 거인 무리(흐림투르사르)가 감히 발을 들이지 못하도록 타오르는 화염의 방벽 구실을 한다고 기록됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "비프로스트 끝자락의 ‘히민뵤르그(하늘산)’에는 잠도 거의 자지 않는 파수꾼 신 헤임달이 걀라르호른을 쥐고 지키며 침입자를 감시한다. 신들은 매일 말을 타고 비프로스트를 건너 우르드 샘의 심판장까지 오갔으나, 천둥의 신 토르만큼은 발걸음이 너무 무겁고 다리 위 불길에 물이 끓어 넘칠 우려가 있어 걸어서 강을 건넜다고 전한다. 그리고 최후의 날 무스펠헤임의 불의 거인들이 말을 타고 돌진하는 순간, 비프로스트는 무게를 견디지 못하고 산산이 무너져 내린다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "마블 시네마틱 유니버스(MCU)의 《토르》 시리즈에서 아홉 왕국을 순식간에 연결하는 양자 광선 다리로 시각화되며 현대 대중에게 각인됐다. 또한 게임 《갓 오브 워 라그나로크》, 《어쌔신 크리드 발할라》, 《발하임》 등 북유럽 신화 기반 판타지에서는 세계와 차원을 잇는 신화적 관문 모티프로 빠짐없이 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "Wikipedia — Bifröst",
+        "url": "https://en.wikipedia.org/wiki/Bifr%C3%B6st"
+      },
+      {
+        "label": "위키백과 — 비프로스트",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8A%B8"
+      },
+      {
+        "label": "Wikimedia Commons — 에밀 되플러 〈하늘다리의 헤임달〉(c.1905)",
+        "url": "https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbr%C3%BCcke_by_E._Doepler.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "nekomata",
+  "no": 247,
+  "nameKo": "네코마타",
+  "nameEn": "Nekomata",
+  "nameOrig": "猫又",
+  "aliases": [
+    "두꼬리 고양이",
+    "묘우"
+  ],
+  "region": "east-asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "괴수",
+    "변신"
+  ],
+  "summary": "오래 묵은 고양이가 꼬리가 두 갈래로 갈라지며 두 발로 서서 사람의 말을 하고 시신을 조종한다는 일본의 고양이 요괴.",
+  "culture": [
+    "일본 민속"
+  ],
+  "origin": {
+    "firstRecorded": "후지와라노 데이카 《명월기(明月記)》(1233) 및 사와키 스우시 《백괴도권》(1737)",
+    "culture": "일본 가마쿠라·에도 시대 고양이 요괴 민속",
+    "spread": "일본 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/nekomata.webp",
+    "epigraph": "꼬리가 갈라지자 밤마다 낯익은 목소리가 들렸다.",
+    "paragraphs": [
+      "단독 주택 현관 보안 카메라에 자정 직후 찍힌 11초 영상이다. 중형견 크기의 얼룩 고양이가 뒷발만으로 서서 앞발로 손잡이를 돌렸고, 등 뒤로는 정확히 두 갈래로 갈라진 긴 꼬리가 좌우로 흔들렸다.",
+      "위층 창을 열자 입이 벌어지며 집주인 목소리를 똑같이 흉내 냈고, 다음 날 집 안의 늙은 고양이는 사라져 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/nekomata.webp",
+    "caption": "사와키 스우시 《백괴도권》(1737)에 묘사된 네코마타(猫また) — 기모노를 입고 샤미센을 타는 두 꼬리 고양이 요괴 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "네코마타(猫又)는 일본 전승에서 산속에 사는 사나운 거대 고양이 또는 오래 기른 집고양이가 요력을 얻어 변한 고양이 요괴다.",
+          "꼬리가 두 갈래로 갈라진 것이 가장 뚜렷한 특징이며, 뒷다리로 두 발 서기를 하고 사람의 말을 하거나 불덩이를 부리고 죽은 사람의 시신을 조종해 춤추게 한다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1233년 공경 후지와라노 데이카의 일기 《명월기》에 산속의 ‘네코마타’가 사람을 잡아먹었다는 기록이 최초이며, 요시다 겐코의 《쓰레즈레구사》에도 등장한다. 에도 시대 이후 집고양이 변이형과 샤미센을 타는 기모노 도상이 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "인간으로 둔갑하거나 불덩이를 일으키고, 죽은 사람의 시신을 조종해 춤추게 한다는 이야기가 에도 괴담집 곳곳에 실려 있다. 이 때문에 오래 키운 고양이를 경계하는 민속이 생겼다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《이누야샤》, 《요괴워치》, 《여신전생》 시리즈 등 일본 만화·게임에서 가장 친숙한 요괴 캐릭터 중 하나로 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Nekomata",
+        "url": "https://en.wikipedia.org/wiki/Nekomata"
+      },
+      {
+        "label": "Wikimedia Commons — Suushi Nekomata.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Suushi_Nekomata.jpg"
+      }
+    ]
+  }
+}

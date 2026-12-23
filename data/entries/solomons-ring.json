@@ -1,0 +1,94 @@
+{
+  "id": "solomons-ring",
+  "no": 91,
+  "nameKo": "솔로몬의 반지",
+  "nameEn": "Solomon'S Ring",
+  "nameOrig": "חֹתָם שְׁלֹמֹה",
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "artifact",
+  "tags": [
+    "중동",
+    "유물",
+    "악마"
+  ],
+  "summary": "황동과 쇠에 신의 이름이 새겨진 인장 반지로, 이를 낀 왕에게 하늘과 땅의 악령·진을 굴복시켜 사역할 권능을 부여했다는 중세 아브라함계 비전의 인장.",
+  "culture": [
+    "고대 후기 유대 미드라시·《솔로몬의 유언》 및 중세 이슬람·서구 마법서 전통"
+  ],
+  "origin": {
+    "firstRecorded": "헬레니즘 유대 외경 《솔로몬의 유언(Testament of Solomon)》(1~5세기경), 바빌로니아 《탈무드》(기틴 68a) 및 중세 이슬람 해설서",
+    "culture": "성전 건축 설화와 지중해·근동 인장(Seal) 주술·퇴마 비전의 결합",
+    "spread": "유대교·기독교 외경과 이슬람 설화를 거쳐 중세·르네상스 서유럽 오컬트 마법서(《레메게톤》)로 확산",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "djinn",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "중세 이슬람 설화와 《천일야화》 등에서 진(Djinn)과 악령을 제압하고 구리 항아리에 봉인하는 권능의 매개인 인장 반지"
+    }
+  ],
+  "relatedIds": [
+    "djinn"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/solomons-ring.webp",
+    "epigraph": "밀랍 위 인장이 찍힐 때마다 영들이 꿇었다.",
+    "paragraphs": [
+      "고고학 유물 세척실의 좁은 작업대 위 매크로 검사 카메라가 녹슨 청동 인장 반지의 육각별 음각면을 비추는 동안, 작업실 구석 봉인 납단지 뚜껑 틈에서 쇳가루가 기둥처럼 솟구쳤다. 확성기가 연결되지 않았는데도 마이크로폰 오디오 파형에만 일흔두 겹으로 겹친 거친 숨소리가 번졌고, 인장이 거꾸로 회전하자 카메라 화면의 시간 표시가 아예 멎어 버렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/solomons-ring.webp",
+    "caption": "대영도서관 소장 히브리어 마법 필사본 《클라비쿨라 살로모니스(솔로몬의 열쇠)》 제35a엽 인장도(BL Oriental MS 14759, Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "솔로몬의 반지(Seal of Solomon)는 지혜로운 왕 솔로몬이 신으로부터 부여받아 악령과 진(Djinn)을 굴복시키고 사역할 수 있게 해 주었다는 전설의 인장 반지다.",
+          "신의 이름과 오각성·육각성 인장 문양이 새겨진 황동과 무쇠(두 금속의 결합) 반지로 전해지며, 선한 진과 사악한 악령을 나누어 제어하고 새와 짐승의 언어를 알아듣는 권능을 부여한다고 묘사됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "유대교와 초기 기독교권의 《솔로몬의 유언(Testament of Solomon)》에서는 대천사 미카엘이 솔로몬에게 야훼의 신명(神名)이 새겨진 반지를 건네주어 성전 건축을 방해하는 악령들을 굴복시켰다고 기록된다. 이슬람 전통(‘카탐 술라이만’)에서는 황동과 무쇠 두 금속으로 이루어져 선한 진은 황동 면으로, 사악한 악령은 무쇠 면으로 다스렸다는 설화가 덧붙었으며, 상징 도형으로는 주로 오각성(펜타그램)이나 육각성(헥사그램·훗날 다윗의 별)이 그려졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "반지에 관한 대표적 구전으로 《탈무드》와 이슬람 주석에 실린 ‘아스모데우스(또는 사크르) 찬탈담’이 유명하다. 솔로몬이 교만해지자 악령 왕이 그를 속여 반지를 빼앗은 뒤 솔로몬 행세를 하며 40일간 왕좌에 앉았고, 왕위를 잃고 떠돌던 솔로몬은 악령이 깊은 바다에 내던진 반지를 삼킨 물고기 배 속에서 기적처럼 되찾아 왕좌를 회복했다. 《천일야화》의 놋쇠 항아리 봉인 역시 바로 이 솔로몬의 납 인장으로 막혀 있었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "중세 마법서 《클라비쿨라 살로모니스》와 17세기 《솔로몬의 작은 열쇠(레메게톤)》를 통해 서구 오컬트 마법진과 72악마 소환술의 근간이 됐으며, 모로코 국기와 오컬트 만화·판타지 《마기》, 《페이트》 시리즈의 72주 마신 소환 모티프로 끊임없이 재창조되고 있다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Testament of Solomon",
+        "url": "https://en.wikipedia.org/wiki/Testament_of_Solomon"
+      },
+      {
+        "label": "Wikipedia — Seal of Solomon",
+        "url": "https://en.wikipedia.org/wiki/Seal_of_Solomon"
+      },
+      {
+        "label": "위키백과 — 솔로몬",
+        "url": "https://ko.wikipedia.org/wiki/%EC%86%94%EB%A1%9C%EB%AA%AC"
+      },
+      {
+        "label": "Wikimedia Commons — 《솔로몬의 열쇠》 히브리 필사본 BL Or. 14759",
+        "url": "https://commons.wikimedia.org/wiki/File:Clavicula_Salomonis_BL_Oriental_14759_35a.jpg"
+      }
+    ]
+  }
+}

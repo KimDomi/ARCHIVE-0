@@ -1,0 +1,111 @@
+{
+  "id": "rakshasa",
+  "no": 65,
+  "nameKo": "라크샤사",
+  "nameEn": "Rakshasa",
+  "nameOrig": "राक्षस",
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "악마",
+    "변신",
+    "괴담"
+  ],
+  "summary": "밤이 깊어질수록 기력이 치솟으며 사람과 짐승으로 둔갑해 제사를 방해하고 산 자를 덮친다는 인도 신화의 악귀 종족.",
+  "culture": [
+    "인도 베다·힌두 서사시 및 불교(나찰) 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《리그베다》·《아타르바베다》 및 서사시 《라마야나》·《마하바라타》",
+    "culture": "고대 인도 아대륙 밤의 악령·식인 정령 신앙",
+    "spread": "남아시아·동남아시아 힌두-불교 문화권(한역 ‘나찰 羅刹’)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "vetala",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함"
+    },
+    {
+      "targetId": "yaksha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《아타르바베다》와 《라마야나》·《마하바라타》에서 대자연과 광야의 정령·악귀 쌍으로 나란히 대비되며 왕권·혈통 서사를 공유함"
+    },
+    {
+      "targetId": "kali",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유"
+    }
+  ],
+  "relatedIds": [
+    "vetala",
+    "yaksha",
+    "kali"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/rakshasa.webp",
+    "epigraph": "재가 식지 않은 밤엔 누가 먼저 웃는가.",
+    "paragraphs": [
+      "“재가 덜 식은 밤이면 담장 밖에 키 큰 손님이 서 있소. 말을 걸면 고개부터 뒤로 젖히며 웃더군.” 화장터 관리인이 사직서 여백에 남긴 메모다.",
+      "며칠 뒤 시신 훼손 신고로 출동한 순찰 대원의 마지막 화면에도, 연기 낀 담장 위 허공에 두 발이 뜬 검은 인영이 그대로 찍혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/rakshasa.webp",
+    "caption": "18세기 인도 파하리(만디) 양식 《라마야나》 채색 세밀화 — 라크샤사 왕 라바나가 악귀 대군과 회의를 여는 장면, 보스턴 미술관 소장 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "라크샤사(Rākṣasa, 여성형 라크샤시)는 힌두교와 불교·자이나교 전승에 두루 등장하는 초자연적 존재로, 불교 한역 경전에서는 ‘나찰(羅刹)’로 음역됐다. 주로 밤과 화장터·어두운 숲에 출몰해 제사의식을 훼방 놓고 인간을 해치는 사나운 종족으로 묘사된다.",
+          "험상궂은 얼굴과 밖으로 삐죽 솟은 송곳니, 독이 밴 긴 손톱, 붉은 눈을 지닌 거구로 그려지는 한편, 자유자재로 인간이나 미녀로 둔갑하고 공중을 날며 환술을 부리는 힘이 한밤중에 절정에 달한다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘라크샤스(rakṣas)’는 ‘해치다·파괴하다’ 또는 반대로 ‘경계하며 지키다(rakṣ-)’에서 유래했다는 설이 공존하며, 브라흐마가 태초의 물을 지키기 위해 빚어낸 존재 가운데 굶주림으로 서로를 물려 한 무리가 라크샤사가 되었다는 설화가 《비슈누 푸라나》 등에 전한다. 《리그베다》에서부터 밤에 활동하며 새나 개 모습으로 변신하는 위험한 영적 존재로 기록됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "대서사시 《라마야나》는 랑카 섬의 열 머리 왕 라바나와 거인 동생 쿰바카르나, 황금 사슴으로 변해 라마와 시타를 유인한 마리차 등 수많은 라크샤사의 변신술과 무력을 집대성했다. 이들은 해가 진 뒤 자정에 가장 강해지며, 독이 묻은 손톱과 뾰족한 송곳니, 공중 비행 능력과 환술을 부리는 반면 새벽빛과 맹렬한 신성 의례에는 약한 것으로 그려진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "서구 판타지 《던전 앤 드래곤》에서 호랑이 머리와 거꾸로 꺾인 손바닥을 지닌 지능적 환술 악마로 정립되며 전 세계 RPG에 퍼졌고, 드라마 《수퍼내추럴》이나 《여신전생》·《파스모포비아》 같은 게임·호러 매체에서도 변신과 기만으로 사냥하는 괴이로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Ramayana",
+        "url": "https://en.wikisource.org/wiki/The_Ramayana"
+      },
+      {
+        "label": "Project Gutenberg — The Rámáyan of Válmíki (Griffith)",
+        "url": "https://www.gutenberg.org/ebooks/24869"
+      },
+      {
+        "label": "Wikimedia Commons — Ravana and the Rakshasas (MFA Boston)",
+        "url": "https://commons.wikimedia.org/wiki/File:Army_of_ravana.jpg"
+      },
+      {
+        "label": "위키백과 — 라크샤사",
+        "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%81%AC%EC%83%A4%EC%82%AC"
+      }
+    ]
+  },
+  "hidden": false,
+  "aliases": []
+}

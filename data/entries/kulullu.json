@@ -1,0 +1,81 @@
+{
+  "id": "kulullu",
+  "no": 277,
+  "nameKo": "쿨룰루",
+  "nameEn": "Kulullu",
+  "nameOrig": "Kulullû",
+  "aliases": [
+    "어인 수호령",
+    "바빌로니아 인어"
+  ],
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "수생",
+    "키메라"
+  ],
+  "summary": "뿔 달린 신관을 쓴 수염 난 인간의 상반신에 잉어 비늘의 물고기 하반신을 지니고 물과 지혜의 신 에아를 보좌하는 메소포타미아의 어인 수호령.",
+  "culture": [
+    "메소포타미아 신화"
+  ],
+  "origin": {
+    "firstRecorded": "고대 바빌로니아·신아시리아 코르사바드(두르샤루킨) 궁전 부조 및 주술 인형",
+    "culture": "고대 메소포타미아 엔키·에아(Ea) 심연의 물 신앙",
+    "spread": "메소포타미아 전역(바빌로니아·아시리아)",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/kulullu.webp",
+    "epigraph": "검은 물길이 열리자 수염 난 상반신이 손을 들었다.",
+    "paragraphs": [
+      "고대 운하 지하 배수로에서 유독 가스가 뿜어져 나오기 2분 전, 수중 로봇은 이미 낯선 인영이 손짓해 준 우회 통로 쪽으로 방향을 틀어 대피 경로를 확보한 뒤였다.",
+      "회수 뒤 돌려 본 2초 분량의 수중 영상에는 탁한 물속 굵은 잉어 비늘 하반신 위로, 길게 땋은 수염과 원뿔 관을 쓴 상반신이 두 팔을 들어 수문을 가리키는 모습이 담겨 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/kulullu.webp",
+    "caption": "고대 아시리아 궁전 부조를 모사한 19세기 고전 판화 〈쿨룰루(Kulullû)〉 — 뿔 달린 신관을 쓴 수염 난 어인 수호령 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "쿨룰루(Kulullû, 여성형 쿨릴투·Kuliltu)는 고대 바빌로니아와 아시리아 신화에서 지혜와 심연의 신 에아(엔키)를 보좌하는 반인반어(半人半魚) 수호 존재다.",
+          "뿔 달린 신관을 쓴 수염 난 인간의 상반신에 잉어 비늘로 덮인 거대한 물고기 하반신을 지녔으며, 악령을 막고 집안과 항해에 번영을 가져다주는 벽사 수호령으로 숭배되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "기원전 2천년기 바빌로니아 문헌과 신아시리아 사르곤 2세의 코르사바드(두르샤루킨) 궁전 해상 수송 부조에 선명하게 새겨져 있으며, 후대 유럽 인어(머맨) 도상의 가장 이른 조상 중 하나로 꼽힌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "지혜와 심연의 물(압수)을 관장하는 신 에아(수메르어 엔키)의 수행원으로, 악령을 막고 집안과 항해에 번영과 평안을 가져다주는 벽사 수호령으로 숭배되어 점토 소상을 집 바닥에 묻는 의례가 행해졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "초기 고고학계에서 서셈족의 신 ‘다곤(Dagon)’과 혼동되며 러브크래프트 신화의 심해 어인 모티프에도 간접적인 영향을 주었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Kulullû",
+        "url": "https://en.wikipedia.org/wiki/Kulull%C3%BB"
+      },
+      {
+        "label": "Wikimedia Commons — Fig39dagon knecht.png",
+        "url": "https://commons.wikimedia.org/wiki/File:Fig39dagon_knecht.png"
+      }
+    ]
+  }
+}

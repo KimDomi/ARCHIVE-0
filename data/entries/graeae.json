@@ -1,0 +1,93 @@
+{
+  "id": "graeae",
+  "no": 329,
+  "nameKo": "그라이아이",
+  "nameEn": "Graeae",
+  "nameOrig": "Γραῖαι",
+  "aliases": [
+    "그라이아",
+    "포르키데스",
+    "Graiae",
+    "Phorcides"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "괴수",
+    "정령"
+  ],
+  "summary": "태어날 때부터 백발의 노파 모습이었으며, 세 자매가 단 하나의 눈과 단 하나의 이빨을 서로 손으로 건네며 돌려 쓴다는 그리스 신화의 기형 삼자매.",
+  "culture": [
+    "그리스 신화"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 《신통기》(기원전 700년경) 및 아이스킬로스·아폴로도로스 《비블리오테케》",
+    "culture": "고대 그리스 신화",
+    "spread": "그리스·로마 지중해권 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "echidna",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통"
+    }
+  ],
+  "relatedIds": [
+    "echidna"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/graeae.webp",
+    "epigraph": "하나뿐인 것이 셋의 몫이었다.",
+    "paragraphs": [
+      "갯바위 동굴에서 철새를 찍던 캠코더에 회색 외투 차림의 노파 셋이 잡혔다. 텅 빈 눈구멍 사이로 젖은 안구 하나가 건네지던 순간 세 고개가 동시에 렌즈 쪽으로 꺾였다.",
+      "이어지는 음성에는 하나뿐인 이빨을 맞부딪치며 누가 먼저 볼 것인지 다투는 세 목소리가 겹쳐 남아 있다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/graeae.webp",
+    "caption": "에드워드 번-존스 《페르세우스와 그라이아이》(1892) — 하나의 눈을 건네는 세 자매 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "그라이아이(Graeae, ‘백발의 노파들’)는 그리스 신화에서 바다 신 포르키스와 케토 사이에서 태어난 데이노·에니오·펨프레도 세 자매로, 고르곤 자매들의 언니이자 비밀의 수호자들이다.",
+          "태어날 때부터 늙고 흰머리를 지닌 모습에 세 자매 통틀어 단 하나의 눈과 단 하나의 이빨만을 공유하며, 필요할 때마다 서로 손에서 손으로 빼내어 돌려 끼우는 극도로 기이한 신체 특성을 지닌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 그리스어 ‘그라이아(γραῖα)’는 ‘늙은 여인’을 뜻한다. 헤시오도스의 《신통기》에서는 ‘아름다운 뺨을 지녔으나 태생부터 백발인 자매’로 짧게 등장했고, 이후 아이스킬로스의 비극 《결박된 프로메테우스》와 아폴로도로스의 《비블리오테케》에서 하나의 눈과 이빨을 나눠 쓰는 흉측한 노파 삼자매(포르키데스) 도상이 확립됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "영웅 페르세우스가 메두사의 목을 베기 위해 고르곤들의 거처와 마법 도구(날개 달린 신발·하데스의 투구·주머니)를 지닌 님프들의 위치를 알아내려 했을 때, 오직 그라이아이만이 그 비밀을 알고 있었다. 페르세우스는 자매들이 하나의 눈을 건네받는 찰나를 노려 눈을 낚아챈 뒤, 길을 가르쳐 주지 않으면 호수에 던져 버리겠다고 위협해 답을 받아 냈다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "에드워드 번-존스의 1892년 연작 회화를 거쳐 영화 《타이탄의 멸망》(1981·2010), 디즈니 《헤라클레스》(운명의 여신 모이라이와 결합), 소설 《퍼시 잭슨》 시리즈 등에서 눈 하나를 주고받는 기괴한 삼자매 예언자 원형으로 널리 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Graeae",
+        "url": "https://en.wikipedia.org/wiki/Graeae"
+      },
+      {
+        "label": "Wikimedia Commons — Edward Burne-Jones, Perseus and the Graiae (1892)",
+        "url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Perseus_and_the_Graiae,_1892.jpg"
+      }
+    ]
+  },
+  "hidden": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "banshee",
+  "no": 23,
+  "nameKo": "밴시",
+  "nameEn": "Banshee",
+  "nameOrig": "Bean Sí",
+  "region": "europe",
+  "regionLabel": "IRELAND",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "정령",
+    "괴담"
+  ],
+  "summary": "고대 아일랜드 게일 혈통의 죽음을 앞두고 밤새 비통하게 곡을 하며 예고하는 여성 요정.",
+  "culture": [
+    "아일랜드·스코틀랜드 게일(켈트) 민속"
+  ],
+  "origin": {
+    "firstRecorded": "아일랜드 곡비(bean chaointe) 장례 풍습 · 18~19세기 민속 채록",
+    "culture": "게일·켈트 민속",
+    "spread": "아일랜드·스코틀랜드 하이랜드",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "kelpie",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아일랜드·스코틀랜드 게일(켈트) 민속권의 수변·죽음 예고 전승을 공유함"
+    },
+    {
+      "targetId": "dullahan",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아일랜드 민속에서 죽음이 임박한 개인이나 가문 앞에 밤중에 나타나 죽음을 고지하는 요정(아오스 시) 계보를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "kelpie",
+    "dullahan"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/banshee.webp",
+    "epigraph": "새벽 냇가의 빨래 소리가 수의를 가리킨다.",
+    "paragraphs": [
+      "늪지 끝 허물어진 석조 성채 일대의 들개들이 한꺼번에 짖기를 멈춘 새벽, 채집된 음향 파형은 사람의 성대 음역을 한참 벗어나 있었다.",
+      "고사목 아래로 손전등을 비추자 긴 머리로 얼굴을 가린 여인이 물에 젖은 흰 천을 두드리며 흐느끼고 있었다. 형체가 안개 속으로 물러난 이튿날, 성채 가문의 마지막 남은 이마저 침상에서 차갑게 식은 채 발견됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/banshee.webp",
+    "caption": "토머스 크로프턴 크로커 《아일랜드 남부의 요정 전설과 구전》(1825·1834) W. H. 브룩 삽화 〈번워스의 밴시〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "밴시(Banshee)는 아일랜드와 스코틀랜드 게일 문화권에서 특정 가문의 죽음을 통곡으로 예고한다고 전해지는 여성 요정(아오스 시)이다.",
+          "초록 드레스와 회색 망토의 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리 여인 모습으로 밤중 냇가나 고사목·성터에 나타나 비통하게 곡을 하며 임박한 부고를 알린다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "명칭은 고대 아일랜드어로 ‘요정 언덕의 여인’을 뜻하는 ‘벤 시데(ben síde)’가 현대 아일랜드어 ‘반 시(bean sí)’를 거쳐 영어화된 것이다. 아일랜드 장례 풍습에서 시신을 앞에 두고 슬픈 곡을 하던 전문 곡비 ‘반 킨터(bean chaointe)’의 전통이 요정 전승과 결합해 형성된 것으로 본다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에 따라 초록 드레스에 회색 망토를 걸친 노파, 혹은 수의를 두른 창백한 처녀나 붉은 머리의 여인 등 다양한 모습으로 묘사된다. 주로 밤중에 냇가나 고사목 아래, 성터 부근에 나타나 비통하게 울부짖으며, 여러 명의 밴시가 함께 나타나면 위대한 인물이나 성자의 죽음을 뜻한다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "19세기 낭만주의 민속 수집과 W. B. 예이츠의 저술을 통해 널리 알려진 뒤, 현대 판타지 소설과 RPG에서는 비명으로 적을 무력화하는 언데드형 몬스터로 자주 재해석되었다. 《던전 앤 드래곤》, 《워크래프트》 시리즈의 실바나스 윈드러너, 《페이트》 시리즈 등 수많은 작품에 차용되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "위키백과 — 반시 (요정)",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B0%98%EC%8B%9C_(%EC%9A%94%EC%A0%95)"
+      },
+      {
+        "label": "Encyclopædia Britannica — Banshee",
+        "url": "https://www.britannica.com/topic/banshee"
+      }
+    ]
+  }
+}

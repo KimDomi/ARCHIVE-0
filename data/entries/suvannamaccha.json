@@ -1,0 +1,86 @@
+{
+  "id": "suvannamaccha",
+  "nameKo": "수완나맛차",
+  "nameEn": "Suvannamaccha",
+  "nameOrig": "สุพรรณมัจฉา",
+  "region": "southeast-asia",
+  "regionLabel": "SOUTHEAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "동남아",
+    "수생",
+    "정령"
+  ],
+  "summary": "태국 《라마키엔》과 캄보디아 《레암케르》에 등장하는 황금 인어 공주. 악마왕 토사칸의 딸로, 원숭이 군대가 바다에 쌓은 돌다리의 돌을 물고기 떼와 함께 밤마다 몰래 치우는 일화로 유명하다.",
+  "culture": [
+    "태국",
+    "캄보디아",
+    "동남아"
+  ],
+  "origin": {
+    "firstRecorded": "태국 서사시 《라마키엔(Ramakien)》 · 캄보디아 《레암케르(Reamker)》 · 방콕 왓 프라깨우 회랑 벽화",
+    "culture": "태국·캄보디아(동남아 라마야나 전통)",
+    "spread": "인도 《라마야나》의 동남아 토착화 → 태국·캄보디아·라오스 궁정 무극(콘)·사원 벽화·민간 부적",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/suvannamaccha.webp",
+    "epigraph": "물밑에 쌓은 돌은 밤이 지나면 제자리에 남지 않는다.",
+    "paragraphs": [
+      "방파제 기초 공사가 사흘째 제자리걸음이다. 낮에 바지선으로 쏟아부은 사석 수십 톤이 새벽만 되면 감쪽같이 해저 바깥쪽으로 밀려나 있었다.",
+      "잠수 점검을 마친 현장 소장은 조류 탓이라 적었지만, 수중 카메라 영상 끝부분에는 금빛 비늘 꼬리를 흔들며 돌을 떠미는 여인의 등 뒤로 물고기 떼가 일제히 흩어지는 장면이 남아 있다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/suvannamaccha.webp",
+    "caption": "방콕 왓 프라깨우 회랑의 《라마키엔》 벽화 〈하누만과 수완나맛차〉 — CC BY 2.0",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "태국의 국민 서사시 《라마키엔》과 캄보디아의 《레암케르》에 등장하는 황금빛 인어 공주이자 바다 생물들의 우두머리다.",
+          "벽화와 전통 가면극에서는 황금 장신구와 뾰족한 왕관을 쓴 아름다운 여인의 상반신에, 찬란한 금빛 비늘과 지느러미가 달린 물고기 하반신을 지닌 모습으로 그려진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름 ‘수완나맛차(Suvannamaccha)’는 산스크리트어·팔리어로 ‘황금’을 뜻하는 ‘수바르나(suvarṇa)’와 ‘물고기’를 뜻하는 ‘마트스야(matsya)’가 합쳐져 ‘황금 물고기’라는 의미를 지닌다.",
+          "원전인 인도 발미키의 《라마야나》에는 없는 인물로, 동남아시아로 서사시가 전래되어 현지 해양 민속과 결합하면서 탄생한 독자적 캐릭터다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "랑카섬을 정복하기 위해 하누만과 원숭이 군대가 바다에 돌을 던져 다리를 놓기 시작하자, 랑카의 왕 토사칸(라바나)은 딸 수완나맛차에게 다리 건설을 방해하라고 명한다.",
+          "수완나맛차는 물고기 떼를 이끌고 밤마다 바닷속으로 던져진 돌들을 모두 멀리 옮겨 놓았으나, 물속으로 뛰어든 하누만에게 붙잡힌 뒤 마음을 돌려 돌을 되돌려 놓아 주었고 훗날 두 사람 사이에서 반인반어 영웅 맛차누(Macchanu)가 태어난다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "태국 민간 신앙에서는 상점과 배에 수완나맛차 그림이나 깃발을 걸어 두면 행운과 풍요, 순조로운 항해를 가져다준다고 여긴다.",
+          "현대 동남아 대중문화와 판타지 게임에서는 서양의 세이렌·인어와 구분되는 동남아 고유의 황금 인어 도상으로 널리 소개된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Suvannamaccha — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suvannamaccha"
+      },
+      {
+        "label": "Wikimedia Commons — Ramakien Mural of Suvannamaccha, Wat Phra Kaew",
+        "url": "https://commons.wikimedia.org/wiki/File:072_Ramakien_Murals_(9150815520).jpg"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 351,
+  "ready": true,
+  "aliases": [
+    "수판나맛차",
+    "Suphannamatcha"
+  ],
+  "relatedIds": []
+}

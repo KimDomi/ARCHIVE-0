@@ -1,0 +1,82 @@
+{
+  "id": "koschei",
+  "no": 308,
+  "nameKo": "코셰이",
+  "nameEn": "Koschei",
+  "nameOrig": "Кощей Бессмертный",
+  "aliases": [
+    "불사신 코셰이",
+    "카셰이"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "언데드",
+    "악마"
+  ],
+  "summary": "자신의 죽음(영혼)을 바늘 끝에 숨겨 달걀·오리·토끼·철궤·참나무 속에 겹겹이 봉인해 두고 결코 죽지 않는 슬라브 민담의 불사 마법사.",
+  "culture": [
+    "슬라브 민속",
+    "러시아 민담"
+  ],
+  "origin": {
+    "firstRecorded": "알렉산드르 아파나시예프 《러시아 민담집》(19세기) 및 빅토르 바스네초프 유화(1917~1926)",
+    "culture": "동슬라브(러시아·우크라이나·벨라루스) 민담 불사 악역 전승",
+    "spread": "러시아 및 동유럽 슬라브권 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/koschei.webp",
+    "epigraph": "바늘이 부러지기 전엔 심장도 멈추지 않는다.",
+    "paragraphs": [
+      "바다 건너 외딴섬 고목 아래에서 녹슨 철궤를 파낸 항해사의 유고다. “궤짝 속 오리 배를 가르자 돌달걀이 나왔고, 달걀 안의 녹슨 바늘 끝을 부러뜨린 순간 귓가에 늙은 왕의 비명이 울렸다.”",
+      "항해사가 배로 돌아왔을 때, 수십 년간 그 섬을 지배하며 화살도 칼도 통하지 않던 앙상한 해골 군주는 갑판 위에서 한 줌의 회색 재로 무너져 내려 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/koschei.webp",
+    "caption": "빅토르 바스네초프(Viktor Vasnetsov)의 유화 〈불사신 코셰이〉(1917~1926) — 보물과 검에 둘러싸인 앙상한 불사 마법사 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "코셰이(Koschei the Deathless, 러시아어 코셰이 베스메르트니)는 슬라브 민담에서 공주를 납치하고 영웅을 시험하는 불사의 마법사 악역이다.",
+          "뼈가 드러날 만큼 앙상하게 마른 노인 마법사의 모습을 지녔으나, 자신의 죽음(영혼)을 몸 밖에 있는 바늘 끝—달걀·오리·토끼·철궤·참나무 속—에 겹겹이 봉인해 어떤 무기로도 죽일 수 없다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 슬라브어로 ‘뼈(kost)’에서 유래해 ‘뼈만 남은 자’로 해석되거나, 고대 튀르크어 ‘포로·노예(košči)’에서 비롯되었다는 설이 있다. 19세기 아파나시예프의 《러시아 민담집》에 여러 판본이 채록되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "육신 안에 영혼(죽음)이 없어 어떤 칼과 화살로도 죽일 수 없다. 그의 죽음은 먼 바다 부얀섬의 참나무 아래 묻힌 궤짝 속 토끼 안의 오리, 그 오리 속 달걀 안에 든 바늘 끝에 숨겨져 있어, 오직 그 바늘을 부러뜨려야만 쓰러뜨릴 수 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "영혼을 외부 물건(성물함)에 숨겨 불사가 되는 설정은 현대 판타지의 ‘리치(Lich)’와 《해리 포터》의 호크룩스 모티프의 고전적 원형으로 꼽힌다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Koschei",
+        "url": "https://en.wikipedia.org/wiki/Koschei"
+      },
+      {
+        "label": "Wikimedia Commons — Viktor Vasnetsov Kashchey the Immortal",
+        "url": "https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_Kashchey_the_Immortal.jpg"
+      }
+    ]
+  }
+}

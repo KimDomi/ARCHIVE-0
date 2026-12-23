@@ -1,0 +1,82 @@
+{
+  "id": "wyvern",
+  "no": 304,
+  "nameKo": "와이번",
+  "nameEn": "Wyvern",
+  "nameOrig": "Wivre",
+  "aliases": [
+    "비룡",
+    "두 발 용"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "드래곤",
+    "괴수"
+  ],
+  "summary": "네 발 달린 전통 드래곤과 달리 두 개의 뒷다리와 거대한 박쥐 날개, 화살촉 모양 독침 꼬리를 지닌 중세 유럽 문장학과 민속의 비룡.",
+  "culture": [
+    "유럽 중세 문장학",
+    "웨일스·영국 민속"
+  ],
+  "origin": {
+    "firstRecorded": "13세기 중세 웨일스 필사본(페니아스 28, f.21r) 및 16~17세기 영국 문장학 문헌",
+    "culture": "중세 영국·웨일스·프랑스 문장학 및 전설 비룡 전승",
+    "spread": "영국·프랑스·유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/wyvern.webp",
+    "epigraph": "앞다리 대신 가죽 날개를 편 그것은 가시 꼬리를 휘둘렀다.",
+    "paragraphs": [
+      "고산 풍력 발전소 상공을 가로지른 날개폭 9미터짜리 회갈색 파충류는 앞다리 없이 두 날개 관절과 맹금 뒷다리만으로 암봉 끝에 내려앉았다.",
+      "쇠화살촉 같은 꼬리 가시를 흔들던 짐승이 바람을 타고 협곡 아래로 활강하자, 인근 목장 양 떼가 일제히 울타리를 부수고 흩어졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/wyvern.webp",
+    "caption": "13세기 웨일스 법률 필사본(Peniarth MS 28, f.21r, 웨일스 국립도서관 소장) — 두 다리와 날개, 꼬리를 지닌 초기 와이번 삽화 (CC0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "와이번(Wyvern)은 유럽 중세 문장학과 전승에서 역병과 용맹, 악의를 상징하는 두 다리 날개 용이다.",
+          "네 발과 날개를 모두 지닌 전통 드래곤과 구별되어 두 개의 튼튼한 뒷다리와 한 쌍의 거대한 박쥐 날개, 그리고 끝에 화살촉·가시 모양 독침이 달린 긴 뱀 꼬리를 지닌 것이 특징이다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 라틴어 ‘비페라(vipera, 독사)’에서 고대 프랑스어 ‘위브르(wivre)’를 거쳐 중세 영어 ‘와이버(wyver)’로 변했다. 16세기 영국 문장학에서 네 발의 드래곤과 두 발의 와이번이 엄격히 구분되기 시작했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "웨섹스 왕국과 웨일스의 군기·문장으로 널리 쓰였으며, 용맹과 인내, 때로는 역병과 악의를 상징했다. 꼬리 끝이 화살촉이나 가시 모양으로 묘사되는 경우가 많다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《왕좌의 게임》, 《몬스터 헌터》, 《던전 앤 드래곤》 등에서 두 발과 날개를 지닌 현실적 비룡 체형의 표준으로 널리 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Wyvern",
+        "url": "https://en.wikipedia.org/wiki/Wyvern"
+      },
+      {
+        "label": "National Library of Wales / Commons — Peniarth 28 Wyvern",
+        "url": "https://commons.wikimedia.org/wiki/File:F._21r._Wyvern.jpg"
+      }
+    ]
+  }
+}

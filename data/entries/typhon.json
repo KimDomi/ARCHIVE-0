@@ -1,0 +1,108 @@
+{
+  "id": "typhon",
+  "no": 97,
+  "nameKo": "티폰",
+  "nameEn": "Typhon",
+  "nameOrig": "Τυφῶν",
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "거인",
+    "괴수"
+  ],
+  "summary": "별들에 머리가 닿을 만큼 거대한 몸에 어깨마다 백 개의 독사 머리가 솟아올라, 화염과 광풍을 내뿜으며 올림포스 신들마저 쫓아낸 그리스 최악의 폭풍 거인.",
+  "culture": [
+    "고대 그리스 신화(헤시오도스 《신통기》·아폴로도로스 《비블리오테케》)"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 《신통기(Theogony)》 820~880행(기원전 8~7세기경) 및 호메로스 《일리아스》",
+    "culture": "지진·화산 폭발(에트나산)·지중해 태풍을 인격화한 그리스 우주 질서 최후의 적대 거인 전승",
+    "spread": "그리스·시칠리아(에트나 화산 봉인설) 및 로마 제국 문학 전반",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "cerberus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》 등에서 거인 괴수 티폰과 에키드나 사이에서 태어나 저승 관문을 지키는 자손 케르베로스의 직접 혈통 계보"
+    },
+    {
+      "targetId": "hydra",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어난 괴수 가운데 하나이자 헤라가 길러 낸 괴물"
+    },
+    {
+      "targetId": "chimera",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어나 아미소다로스가 기른 불 뿜는 괴수"
+    }
+  ],
+  "relatedIds": [
+    "cerberus",
+    "hydra",
+    "chimera"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/typhon.webp",
+    "epigraph": "백 개의 뱀 입이 불을 토하자 신들도 흩어졌다.",
+    "paragraphs": [
+      "맑은 밤 활화산 분화구 외곽 지진계의 관측 바늘이 한계선 너머에서 부러진 채 멈췄다. 지각 심부에서 거대한 금속이 찢어지는 듯한 굉음과 함께 화산재 기둥이 솟구친 직후였다.",
+      "야간 관측 화면 속 연무 한가운데에는 거인의 어깨처럼 솟은 검은 윤곽 양쪽으로 수십 갈래 뱀 모양 화염 혀가 동시에 날름거리며 뻗어 나가고 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/typhon.webp",
+    "caption": "기원전 540~530년경 제작된 고대 그리스 칼키스식 흑회식 히드리아 도기에 그려진 날개와 뱀 하반신을 지닌 티폰(뮌헨 고대 유물 박물관 596, Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "티폰(Typhon, 또는 티포에우스 Typhoeus)은 그리스 신화에서 올림포스의 패권에 마지막으로 도전한 대지 여신 가이아와 나락 타르타로스의 가장 거대하고 흉포한 아들이다.",
+          "머리는 하늘의 별들에 닿고 팔은 동서 지평선 끝까지 뻗었으며, 하반신은 똬리를 튼 독사 덩어리로 이루어지고 어깨마다 백 개의 용과 뱀 머리가 번갈아 불꽃과 굉음을 내뿜는 우주적 괴수로 묘사됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 그리스어 ‘튀폰(Τυφῶν)’은 ‘연기를 뿜는 자·소용돌이 열풍’에서 유래했으며 훗날 대서양·태평양의 ‘태풍(Typhoon)’ 어원과 음운적으로 결합해 널리 쓰이게 됐다. 히타이트·근동 신화의 용 괴물 ‘일루얀카’나 폭풍신 대결 신화 계보가 아나톨리아를 거쳐 초기 그리스 문학으로 유입되어 에트나 화산 지진 설화와 융합됐다는 학설이 유력하다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《신통기》와 《비블리오테케》에 따르면 티폰이 맹렬한 화염과 바위를 내던지며 진격하자 제우스를 제외한 모든 올림포스 신들이 공포에 질려 이집트로 도망쳐 동물 모습으로 숨었다. 제우스 역시 첫 교전에서 손발의 힘줄을 빼앗겨 동굴에 갇혔으나, 헤르메스가 힘줄을 되찾아 준 덕분에 마침내 전차를 몰아 벼락을 퍼부었고, 도망치던 티폰을 시칠리아의 에트나 화산 아래 짓눌러 봉인했다. 이후 화산에서 뿜어져 나오는 용암과 연기는 모두 묻힌 티폰의 숨결로 여겨졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "괴수의 여왕 에키드나와의 사이에서 케르베로스·히드라·키메라·네메아의 사자 등을 낳아 ‘모든 괴물의 아버지’로 불리며, 《퍼시 잭슨과 올림포스의 신》, 《갓 오브 워》, 《이모탈 피닉스 라이징》 등에서 올림포스 신계를 멸망 직전까지 몰아넣은 최종 재앙 거신으로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Theogony (Hesiod)",
+        "url": "https://en.wikisource.org/wiki/Theogony"
+      },
+      {
+        "label": "Wikipedia — Typhon",
+        "url": "https://en.wikipedia.org/wiki/Typhon"
+      },
+      {
+        "label": "위키백과 — 티폰",
+        "url": "https://ko.wikipedia.org/wiki/%ED%8B%B0%ED%8F%B0"
+      },
+      {
+        "label": "Wikimedia Commons — 뮌헨 고대 도기 티폰 도판",
+        "url": "https://commons.wikimedia.org/wiki/File:Typhon_Staatliche_Antikensammlungen_596.jpg"
+      }
+    ]
+  }
+}

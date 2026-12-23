@@ -1,0 +1,81 @@
+{
+  "id": "nure-onna",
+  "no": 245,
+  "nameKo": "누레온나",
+  "nameEn": "Nure-Onna",
+  "nameOrig": "濡女",
+  "aliases": [
+    "젖은 여자",
+    "이소온나"
+  ],
+  "region": "east-asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "수생",
+    "괴수"
+  ],
+  "summary": "젖은 긴 머리를 늘어뜨린 여인의 머리에 거대한 뱀의 몸을 지니고 물가에서 사람의 피를 빨아먹는 일본의 수생 요괴.",
+  "culture": [
+    "일본 민속"
+  ],
+  "origin": {
+    "firstRecorded": "사와키 스우시 《백괴도권》(1737) 및 규슈·서일본 연안 어민 전승",
+    "culture": "일본 서부 연안·강변 수생 요괴 민속",
+    "spread": "일본 규슈·시코쿠·혼슈 연안",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/nure-onna.webp",
+    "epigraph": "물가 여인의 목 아래엔 검은 비늘이 똬리를 틀고 있었다.",
+    "paragraphs": [
+      "태풍 주의보가 내려진 밤 방파제 끝단 감시 카메라가 빗줄기 너머 갯바위 위의 인영을 잡았다. 바닷물에 흠뻑 젖은 긴 검은 머리를 바위 위로 늘어뜨린 여인의 목 아래로, 팔다리 대신 굵은 검은 뱀 몸통이 갯바위 세 개를 가로질러 감고 있었다.",
+      "파도가 한 차례 덮치고 시야가 열렸을 때 바위 위에는 비린 점액질과 긴 검은 머리카락 뭉치만 얽혀 남아 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/nure-onna.webp",
+    "caption": "사와키 스우시 《백괴도권》(1737)에 그려진 누레온나(濡女) — 여인의 머리와 긴 뱀의 몸을 지닌 수생 요괴 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "누레온나(濡女)는 강가나 바닷가에 나타나 지나가는 이의 피를 빨아먹는 일본의 수생 요괴다.",
+          "물에 젖은 긴 흑발을 늘어뜨린 창백한 여인의 머리에 갈라진 붉은 혀, 그리고 거대한 뱀의 몸통이 결합된 반인반사 형상으로 묘사되며, 우부메처럼 아기를 건네 움직임을 묶어 두고 피를 빤다고도 전한다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1737년 《백괴도권》에 여인 머리와 뱀 몸체, 갈라진 붉은 혀를 지닌 모습으로 그려져 대표 도상이 확립되었다. 규슈 지방에서는 ‘이소온나(磯女)’와 같은 계보로 전승된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "때로는 우부메처럼 아기를 안아 달라고 건넨 뒤 행인이 움직이지 못하게 묶어 두고 긴 혀로 피를 빤다고 하며, 우시오니(牛鬼)와 짝을 지어 해변에서 사람을 사냥한다는 이야기도 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "게임 《인왕 2》와 일본 괴담 만화에서 물가에서 매복하는 뱀 하반신 요괴로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Nure-onna",
+        "url": "https://en.wikipedia.org/wiki/Nure-onna"
+      },
+      {
+        "label": "Wikimedia Commons — Suushi Nure-onna.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Suushi_Nure-onna.jpg"
+      }
+    ]
+  }
+}

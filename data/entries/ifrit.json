@@ -1,0 +1,82 @@
+{
+  "id": "ifrit",
+  "no": 273,
+  "nameKo": "이프리트",
+  "nameEn": "Ifrit",
+  "nameOrig": "عفريت",
+  "aliases": [
+    "에프리트",
+    "불의 진"
+  ],
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "악마",
+    "변신"
+  ],
+  "summary": "연기 없는 불과 검은 연기에서 태어나 교활하고 막강한 화염의 힘을 휘두르는 아랍·이슬람 전승의 지하 마령.",
+  "culture": [
+    "아랍 민속",
+    "이슬람 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《쿠란》 수라 27:39 및 《천일야화》·《키탑 알불한》(14세기 사본)",
+    "culture": "아랍·이슬람 진(Jinn) 및 지하 화령 전승",
+    "spread": "아라비아반도·중동·북아프리카 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/ifrit.webp",
+    "epigraph": "연기 없는 불꽃이 솟으면 뿔 달린 그림자가 값을 묻는다.",
+    "paragraphs": [
+      "사막 유전 폭발 직전 화염 속에서 작업자들이 화상 없이 빠져나온 뒤, 시추 파이프 안쪽 강철 벽면에서 쇠를 움켜쥔 채 녹여 낸 다섯 손가락 자국이 나왔다.",
+      "직전 3초간 열화상 카메라엔 주황빛 불기둥 한가운데로 검은 숯빛 피부에 굽은 뿔 둘을 단 상반신이 입에서 화염을 뿜으며 솟구친 장면이 남아 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ifrit.webp",
+    "caption": "14세기 아랍 필사본 《키탑 알불한(경이의 서)》 세밀화 — 뿔을 달고 입에서 불길을 뿜는 검은 마령(이프리트·진) 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "이프리트(ʿIfrīt)는 아랍과 이슬람 전승에서 연기 없는 불과 검은 연기에서 태어난 거대하고 교활한 지하·폐허의 마령이다.",
+          "진(Jinn) 가운데서도 가장 강력하고 막강한 화염의 힘을 지닌 존재로, 자유자재로 변신하거나 구리 항아리 속에 봉인되어 있다가 연기 거인으로 솟아올라 맹세의 빈틈을 노린다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《쿠란》 27장 39절에서 솔로몬 왕에게 시바 여왕의 옥좌를 눈 깜짝할 사이에 가져오겠다고 나선 ‘진 가운데 이프리트’로 처음 문헌에 기록되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《천일야화》에서는 구리 항아리에 봉인된 거대한 연기 거인이나 지하 궁전에 사는 강력한 마령으로 등장한다. 자유자재로 변신하며 마법 반지나 주술로 속박할 수 있으나, 맹세의 빈틈을 노려 복수하는 성격으로 그려진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《파이널 판타지》의 화염 소환수와 《던전 앤 드래곤》의 불의 정령계 군주 등 현대 판타지 화염 마신의 대표적 원형이 되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Ifrit",
+        "url": "https://en.wikipedia.org/wiki/Ifrit"
+      },
+      {
+        "label": "Bodleian Library / Commons — Kitab al-Bulhan",
+        "url": "https://commons.wikimedia.org/wiki/File:Kitab_al-Bulhan_---_devils_talking.jpg"
+      }
+    ]
+  }
+}

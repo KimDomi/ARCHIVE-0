@@ -1,0 +1,100 @@
+{
+  "id": "mjolnir",
+  "no": 71,
+  "nameKo": "묠니르",
+  "nameEn": "Mjolnir",
+  "nameOrig": "Mjǫllnir",
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "artifact",
+  "tags": [
+    "북유럽",
+    "유물"
+  ],
+  "summary": "난쟁이 장인이 벼려낸 짧은 자루의 천둥 망치로, 목표를 부순 뒤 주인의 손으로 되돌아와 아스가르드와 미드가르드를 지켰다는 북유럽 신화의 신기.",
+  "culture": [
+    "북유럽·노르드 에다(Edda) 신화 및 바이킹 시대 호부"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》 〈스림의 노래〉·〈바프스루드니르가 말하기를〉 및 《산문 에다》 〈시어법〉(약 1220년)",
+    "culture": "게르만·노르드 천둥신 토르 신앙 및 스칸디나비아 은제 망치 펜던트 전통",
+    "spread": "아이슬란드·스칸디나비아·영국 데인로(Danelaw) 등 바이킹 문화권 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "jormungandr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《고 에다》·《산문 에다》에서 토르가 묠니르를 휘둘러 요르문간드와 라그나로크까지 격돌하는 직접 대립 숙적 무기"
+    },
+    {
+      "targetId": "ymir",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산문 에다》 서리 거인들을 타도하고 북유럽 세계 질서를 지키는 동일 에다 계보를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "jormungandr",
+    "ymir"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/mjolnir.webp",
+    "epigraph": "번개를 가른 망치는 어김없이 손으로 돌아왔다.",
+    "paragraphs": [
+      "고위도 고원 지대의 낙뢰 감시 고속 카메라가 마른하늘 한 점에 수십 차례 연속 내리꽂힌 이상 방전 지점을 촬영했다. 현장 드론 카메라가 유리질로 녹아내린 분화구 틈새를 비추자 인력으로 도저히 들 수 없을 만큼 거대하고 묵직한 단조 쇠망치 머리가 암반을 찢고 드러났고, 동시에 폭주한 정전기가 드론 회로를 태우며 일대 나침반을 전부 마비시켰다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/mjolnir.webp",
+    "caption": "스웨덴 스코네(Skåne) 출토 바이킹 시대 은제 세공 묠니르 펜던트(스톡홀름 스웨덴 역사박물관 SHM 9822:810)의 1895년 목판 도판 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "묠니르(Mjǫllnir)는 북유럽 신화의 천둥과 폭풍의 신 토르가 지닌 무쇠 망치다. 신들과 인간의 세계를 거인과 괴수로부터 지키는 최강의 무기이자 축복의 의례 도구로 숭배됐다.",
+          "난쟁이 장인이 벼려 내던 중 파리의 방해로 자루가 유독 짧게 완성되었으나, 어떤 방패도 부수며 던진 뒤에는 부메랑처럼 반드시 주인의 손으로 되돌아오는 권능을 지녔다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어 ‘묠니르(Mjǫllnir)’는 ‘부수는 자·분쇄자’ 또는 번개의 섬광(‘빛나는 것’)과 어원이 닿아 있는 것으로 해석된다. 《산문 에다》 〈시어법〉에 따르면 로키의 계략으로 시프의 황금 머리카락을 되갚아야 했을 때, 난쟁이 대장장이 브로크와 에이트리가 목숨을 건 내기 끝에 쇠망치를 벼려냈으나 파리(로키의 변신)가 풀무질하던 브로크의 눈꺼풀을 물어 자루가 유독 짧게 완성됐다고 기록됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "묠니르는 파괴의 무기인 동시에 축복과 정화의 의례 도구이기도 했다. 토르는 자신의 염소 탕그리스니르와 탕그뇨스트의 뼈 위에 묠니르를 휘둘러 되살렸으며, 〈스림의 노래〉에서는 거인 왕 스림이 묠니르를 훔쳐 가자 토르가 여신 프레이야로 여장하고 잠입해 결혼식 축성 순간 망치를 되찾아 거인 일족을 전멸시켰다. 바이킹 시대에는 기독교 십자가에 맞서는 수호 부적으로 스칸디나비아 전역에서 은·청동 묠니르 목걸이를 널리 착용했다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "마블 코믹스와 마블 시네마틱 유니버스(MCU)에서 ‘고결한 자격자만 들 수 있는 마법 망치’로 각색되며 현대 대중에게 가장 널리 알려진 신화 무기가 됐다. 이 밖에도 《갓 오브 워 라그나로크》와 《트와일라잇》·《리그 오브 레전드》·《에이지 오브 미쏠로지》 등 수많은 작품에서 번개·천둥 무기의 대표 원형으로 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Prose Edda (Skáldskaparmál)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l"
+      },
+      {
+        "label": "Wikimedia Commons — Silver Thor's Hammer from Skåne (1895)",
+        "url": "https://commons.wikimedia.org/wiki/File:Torshammare_fr_Sk%C3%A5ne_(KVHoA_Akademiens_M%C3%A5nadsblad_1895_s102_fig82)_vit_bakgr.jpg"
+      },
+      {
+        "label": "위키백과 — 묠니르",
+        "url": "https://ko.wikipedia.org/wiki/%EB%AC%A0%EB%8B%88%EB%A5%B4"
+      },
+      {
+        "label": "Wikipedia — Mjölnir",
+        "url": "https://en.wikipedia.org/wiki/Mj%C3%B6lnir"
+      }
+    ]
+  }
+}

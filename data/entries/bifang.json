@@ -1,0 +1,80 @@
+{
+  "id": "bifang",
+  "no": 233,
+  "nameKo": "필방",
+  "nameEn": "Bifang",
+  "nameOrig": "畢方",
+  "aliases": [
+    "필방조",
+    "목정화조"
+  ],
+  "region": "east-asia",
+  "regionLabel": "CHINA",
+  "caseType": "entity",
+  "tags": [
+    "중국",
+    "괴조"
+  ],
+  "summary": "푸른 깃털에 붉은 무늬와 흰 부리를 지닌 외다리 학 모습의 새로, 나타나면 원인 모를 큰 불이 난다는 중국 신화의 화조.",
+  "culture": [
+    "중국 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《산해경》 서산경(西山經) 및 《회남자》 범론훈",
+    "culture": "고대 중국 《산해경》 화재 징조·목정(木精) 전승",
+    "spread": "중국 및 동아시아 박물학 문헌",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/bifang.webp",
+    "epigraph": "외다리 학이 제 이름을 부르는 밤, 불씨 없이 불이 난다.",
+    "paragraphs": [
+      "원인 불명의 연쇄 화재가 난 목조 창고 처마 끝에 외다리 푸른 새가 흰 부리를 벌린 채 미동 없이 서 있었다.",
+      "소방대원이 방수포를 겨누자 새가 날아올랐고, 물줄기가 닿은 젖은 기둥 안쪽에서 거꾸로 시뻘건 불길이 터져 나왔다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/bifang.webp",
+    "caption": "청대 《고금도서집성》(1726) 금충전에 수록된 외다리 화조 〈필방도(畢方圖)〉 목판화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "필방(畢方)은 《산해경》에 기록된 중국 고대의 외다리 괴조로, 나타나는 고을마다 원인 모를 큰 불을 몰고 온다는 화조다.",
+          "학과 비슷한 체형에 푸른 바탕 깃털과 붉은 무늬, 흰 부리를 지닌 외다리 새의 모습을 하고 있으며, 곡식을 먹지 않고 오직 불꽃만 삼키고 제 이름을 부르듯 운다고 기록됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《산해경》 서산경은 장아산(章莪山)에 외다리 새 필방이 살며 제 이름을 부르듯 울고, 그것이 보이는 고을에는 괴이한 불이 난다고 적었다. 《회남자》에서는 나무의 정령(木精)으로 풀이한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "곡식을 먹지 않고 오직 불꽃만 삼킨다는 전승이 있으며, 《한비자》에서는 황제가 태산에 올라 귀신들을 모을 때 필방이 수레 곁을 호위했다는 기록도 남아 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "중국 신화 기반 애니메이션·게임에서 화재와 재앙을 부르는 외다리 불새 요괴로 널리 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — 산해경(山海經) 서산경",
+        "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E8%A5%BF%E5%B1%B1%E7%B6%93"
+      },
+      {
+        "label": "Wikimedia Commons — 고금도서집성 필방도",
+        "url": "https://commons.wikimedia.org/wiki/File:Imperial_Encyclopaedia_-_Animal_Kingdom_-_pic113_-_%E7%95%A2%E6%96%B9%E5%9C%96.png"
+      }
+    ]
+  }
+}

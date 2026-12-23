@@ -1,0 +1,92 @@
+{
+  "id": "ohaguro-bettari",
+  "no": 326,
+  "nameKo": "오하구로벳타리",
+  "nameEn": "Ohaguro-Bettari",
+  "nameOrig": "お歯黒べったり",
+  "aliases": [
+    "하구로벳타리",
+    "Ohaguro-bettari",
+    "Haguro-bettari"
+  ],
+  "region": "east-asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "유령",
+    "괴담"
+  ],
+  "summary": "화려한 혼례 기모노 차림으로 신사 곁에 서 있다가 돌아보면, 눈과 코가 전혀 없는 얼굴에 검게 물든 치아의 거대한 입만 가로로 찢어져 웃는다는 일본의 요괴.",
+  "culture": [
+    "일본 민속"
+  ],
+  "origin": {
+    "firstRecorded": "다케하라 슌센 화·도산진 덴보 문 《에혼 햐쿠모노가타리》(1841)",
+    "culture": "에도 시대 후기 일본 요괴 문학·민속",
+    "spread": "일본 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "futakuchi-onna",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴"
+    }
+  ],
+  "relatedIds": [
+    "futakuchi-onna"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/ohaguro-bettari.webp",
+    "epigraph": "등을 보인 채 웃는 소리는 돌아보지 않는 게 낫다.",
+    "paragraphs": [
+      "비 오는 밤 사당 처마 아래 웅크린 혼례복 신고가 접수돼 순찰원이 바디캠을 켠 채 다가갔다. 대답 없이 고개만 돌리는 순간 영상은 백색 분칠과 검은 입 안쪽만 번진 채 바닥으로 굴렀다.",
+      "뒤따라온 지원팀은 젖은 비단 대신 옻칠 냄새만 짙게 남은 텅 빈 마루를 인계받았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ohaguro-bettari.webp",
+    "caption": "다케하라 슌센 《에혼 햐쿠모노가타리》(1841) 〈하구로벳타리(歯黒べったり)〉 목판화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "오하구로벳타리(お歯黒べったり)는 에도 시대 요괴 화집에 등장하는 일본의 얼굴 기형 요괴로, 주로 저녁이나 밤중 오래된 신사나 절 근처에 나타난다.",
+          "혼례용 쓰노카쿠시(흰 머리띠)와 화려한 기모노를 갖춰 입고 있으나, 돌아보면 눈과 코가 전혀 없는 밋밋한 얼굴 아래에 검게 물들인 치아(오하구로)를 드러낸 거대한 입 하나만 가로로 찢어진 모습으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘오하구로(お歯黒)’는 옛 일본에서 기혼 여성이 치아를 검게 물들이던 풍습을, ‘벳타리’는 찰싹 달라붙거나 얼굴이 납작하게 뭉개진 모양을 뜻한다. 1841년 간행된 《에혼 햐쿠모노가타리》에 ‘하구로벳타리(歯黒べったり)’라는 제목과 함께 도상이 처음 정립되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "얼굴에 이목구비가 없는 놋페라보(のっぺらぼう)의 변종으로 분류되기도 한다. 《에혼 햐쿠모노가타리》 본문에서는 어떤 남자가 옛 신사 앞을 지나다 엎드려 있는 여인을 보고 장난스레 말을 걸었더니, 돌아본 얼굴에 눈·코 없이 큰 입만 남아 “게라게라” 하고 기괴하게 웃어 두 번 다시 쳐다볼 수 없었다고 전한다. 생전 혼인을 이루지 못한 여인의 원한이나 여우·너구리의 둔갑으로 해석되기도 했다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "미즈키 시게루의 《게게게의 키타로》를 비롯해 일본 요괴 도감, 공포 만화, 인디 호러 게임에서 ‘뒷모습은 아름다운 신부지만 앞모습은 거대한 검은 입뿐인 반전 공포’의 대표 아이콘으로 널리 쓰인다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Ohaguro-bettari",
+        "url": "https://en.wikipedia.org/wiki/Ohaguro-bettari"
+      },
+      {
+        "label": "Wikimedia Commons — Shunsen Hagurobettari (1841)",
+        "url": "https://commons.wikimedia.org/wiki/File:ShunsenHagurobettari.jpg"
+      }
+    ]
+  },
+  "hidden": false
+}

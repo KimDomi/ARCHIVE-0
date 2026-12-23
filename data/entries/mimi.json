@@ -1,0 +1,90 @@
+{
+  "id": "mimi",
+  "nameKo": "미미",
+  "nameEn": "Mimi",
+  "nameOrig": "Mimih",
+  "region": "oceania",
+  "regionLabel": "AUSTRALIA",
+  "caseType": "entity",
+  "tags": [
+    "오세아니아",
+    "정령",
+    "괴담"
+  ],
+  "summary": "호주 북부 아넘랜드 원주민 전승에서 암벽 틈새에 거주하는 극도로 가늘고 긴 요정형 정령. 바람이 조금만 세게 불어도 목이 꺾일 만큼 연약해 고요한 날에만 모습을 드러낸다.",
+  "culture": [
+    "호주 원주민",
+    "오세아니아"
+  ],
+  "origin": {
+    "firstRecorded": "호주 북부 아넘랜드·카카두 고대 암각화(동적 인물화 양식)",
+    "culture": "호주 아넘랜드 원주민(비닌지·쿤윈쿠족)",
+    "spread": "호주 북부 아넘랜드·카카두 절벽 전역 암각화 및 구전 전승",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/mimi.webp",
+    "epigraph": "바람이 멎은 밤에만 바위 틈이 조금 넓어진다.",
+    "paragraphs": [
+      "무풍 상태이던 새벽, 야생동물 감시 카메라에 바위 틈에서 빠져나온 가느다란 인영 셋이 잡혔다.",
+      "키는 성인을 넘겼지만 팔다리가 나뭇가지처럼 가늘었고, 골짜기 바람이 일자마자 좁은 균열 속으로 미끄러져 들어갔다.",
+      "낮에 확인한 균열은 손바닥조차 들어가지 않는 폭이었으나, 안쪽 벽면에는 마른 황토 가루가 새로 묻어 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/mimi.webp",
+    "caption": "호주 카카두 국립공원 아방방(Anbangbang) 암벽의 고대 〈미미(Mimi)〉 정령 암각화 — CC BY-SA 2.5",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "호주 북부 아넘랜드(Arnhem Land) 원주민 전승에서 사암 절벽과 바위 틈새 속에 숨어 사는 가늘고 길쭉한 자연 정령이다.",
+          "수천 년 된 암각화 속에서 창과 부메랑을 들고 달리거나 춤추는 극도로 세장한 막대 모양의 인체로 그려지며, 수줍지만 때로는 장난스럽고 변덕스러운 성격으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "아넘랜드 원주민 언어에서 ‘미미(Mimih)’로 불리며, 고고학계에서는 이들을 묘사한 오래된 단색 붉은 암각화를 ‘동적 인물화(Dynamic Figures)’ 양식으로 분류한다.",
+          "원주민 구전에서는 인간이 아넘랜드에 도착하기 전부터 미미가 이미 바위 위에 그림을 그렸으며, 인간에게 사냥법과 요리법, 노래와 그림을 가르쳐 주었다고 전한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "미미는 몸이 너무 가늘고 여려서 강한 바람이 불면 목이 부러질 수 있기 때문에, 평소에는 바위 틈새 깊은 곳의 지하 세계에 숨어 지낸다.",
+          "인간이 가까이 다가가면 바위 틈을 열어 순식간에 숨어 버리며, 간혹 홀로 바위 지대를 걷는 사냥꾼을 유인해 동굴 속으로 데려가거나 길을 잃게 만든다는 괴담도 함께 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "현대 호주 원주민 작가들의 목조 조각과 나무껍질 회화(Bark Painting)에서 아넘랜드 예술을 상징하는 대표 모티프로 활발히 제작된다.",
+          "판타지 백과와 게임 등에서는 바위 틈과 바람을 다루는 고대 정령으로 소개된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Mimi (folklore) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mimi_(folklore)"
+      },
+      {
+        "label": "National Gallery of Australia — Alive and Spirited (Mimih Spirits)",
+        "url": "https://nga.gov.au/exhibitions/alive-and-spirited/"
+      },
+      {
+        "label": "Wikimedia Commons — Anbangbang gallery Mimi rock art",
+        "url": "https://commons.wikimedia.org/wiki/File:Anbangbang_gallery_Mimi_rock_art_cropped.jpg"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 339,
+  "ready": true,
+  "aliases": [
+    "미미 정령",
+    "Mimih"
+  ],
+  "relatedIds": []
+}

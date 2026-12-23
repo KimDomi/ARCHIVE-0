@@ -1,0 +1,94 @@
+{
+  "id": "rangda",
+  "no": 177,
+  "nameKo": "랑다",
+  "nameEn": "Rangda",
+  "nameOrig": "Rangda",
+  "aliases": [
+    "칼론 아랑",
+    "Calon Arang"
+  ],
+  "region": "southeast-asia",
+  "regionLabel": "INDONESIA",
+  "caseType": "entity",
+  "tags": [
+    "동남아",
+    "악마",
+    "괴담"
+  ],
+  "summary": "길게 늘어진 혀와 휘어진 송곳니, 헝클어진 백발로 묘지와 숲에서 흑마술 악령 군단을 이끈다는 발리 힌두 신화의 마녀 여왕.",
+  "culture": [
+    "인도네시아 발리 힌두 신화·민속"
+  ],
+  "origin": {
+    "firstRecorded": "11세기 자바 아이를랑가 왕 시대 《칼론 아랑》 설화 및 발리 전통 바롱·랑다 가면극",
+    "culture": "인도네시아 자바·발리 힌두 민속",
+    "spread": "발리 전역의 사원 의례 및 인도네시아 민간 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "barong",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "발리 힌두 가면극의 르와 비네다 이원 균형에서 대립하는 쌍벽"
+    }
+  ],
+  "relatedIds": [
+    "barong"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/rangda.webp",
+    "epigraph": "밤마다 묘지 위로 긴 백발이 풀리면 문부터 잠가라.",
+    "paragraphs": [
+      "민속학자가 사원 묘지 반얀나무 아래서 찍은 캠코더 정지 컷에는 발목까지 백발을 늘어뜨린 마른 노파가 가슴까지 처진 혀와 굽은 송곳니를 드러낸 채 허공에 손을 젓고 있었다.",
+      "이튿날 마을 우물 세 곳이 검게 변하고 가축 열두 마리가 고열로 쓰러졌으나, 사원 사제는 “균형이 어긋났을 뿐”이라며 가면함 문만 다시 잠갔다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/rangda.webp",
+    "caption": "발리 우붓 세티아 다르마 가면 박물관 소장 전통 랑다 가면 — 튀어나온 눈, 굽은 송곳니, 길게 늘어진 혀가 특징이다 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "랑다(Rangda)는 인도네시아 발리 힌두 신화에서 어둠과 흑마술, 역병을 주관하는 악령 여왕이자 악귀 군단 ‘레약(Leyak)’의 우두머리다.",
+          "튀어나온 붉은 눈, 입 밖으로 굽어 나온 거대한 송곳니, 가슴까지 길게 늘어진 혀와 바닥에 끌리는 백발, 긴 손톱을 지닌 노파의 형상으로 숲의 영수 바롱과 영원한 균형 싸움을 벌인다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 자바어·발리어에서 ‘랑다(Rangda)’는 본래 ‘과부’를 뜻한다. 11세기 동자바 카후리판 왕국의 아일랑가 왕 치세에 전해지는 《칼론 아랑(Calon Arang)》 설화에서, 딸의 혼사가 막히자 여신 두르가에게 흑마술을 빌어 나라에 역병을 퍼뜨린 과부 마녀의 이야기가 발리의 사원 의례와 결합하며 현재의 도상으로 확립됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "발리 전통 가면극에서 랑다는 선과 숲의 수호 영수인 바롱(Barong)과 끝없는 싸움을 벌인다. 흥미로운 점은 발리 힌두 세계관의 ‘르와 비네다(Rwa Bhineda, 이원적 균형)’ 원리에 따라 랑다가 완전히 소멸되는 악이 아니라 파괴와 재생의 한 축으로 존중받으며, 사원의 신성한 랑다 가면 자체에도 영력이 깃든다고 믿어 함부로 다루지 않는 금기가 따른다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "발리 전통 예술의 가장 강렬한 시각 아이콘으로서 《여신전생》·《페르소나》 시리즈의 물리 반사 악마, 《파이널 판타지》·《던전 앤 드래곤》 계열 작품과 동남아 공포 영화에서 흑마술과 저주를 상징하는 존재로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Rangda Mask, Setia Darma House, Ubud",
+        "url": "https://commons.wikimedia.org/wiki/File:078_Rangda,_Widow,_Setia_Darma_Mask_and_Puppet_House,_Ubud,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Rangda",
+        "url": "https://www.britannica.com/topic/Rangda"
+      },
+      {
+        "label": "Wikipedia — Rangda",
+        "url": "https://en.wikipedia.org/wiki/Rangda"
+      }
+    ]
+  }
+}

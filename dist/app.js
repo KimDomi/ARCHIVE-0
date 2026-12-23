@@ -1,7 +1,8 @@
 import {
-  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
-  REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=42eda349a94f';
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
+  mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
+} from './entries.js?v=b2641abf9825';
 import { PLATE_DIMS } from './plate-dims.js?v=3f4dbbf05d4a';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
@@ -10,6 +11,61 @@ import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
 } from './native.js?v=882d3bd80c3a';
+
+// Lazy per-entry detail & body search index loaders
+const detailPromises = new Map();
+const detailLoadFailed = new Set();
+let bodySearchPromise = null;
+
+function ensureEntryDetail(id) {
+  const entry = ENTRY_MAP.get(id);
+  if (!entry) return Promise.resolve(null);
+  if (entry.detailLoaded) return Promise.resolve(entry);
+  if (detailPromises.has(id)) return detailPromises.get(id);
+  detailLoadFailed.delete(id);
+  const url = `./data/entries/${encodeURIComponent(id)}.json?v=${encodeURIComponent(DATA_VERSION)}`;
+  const p = fetch(url)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((detail) => mergeEntryDetail(id, detail))
+    .catch(() => {
+      detailLoadFailed.add(id);
+      return null;
+    })
+    .finally(() => {
+      detailPromises.delete(id);
+    });
+  detailPromises.set(id, p);
+  return p;
+}
+
+function prefetchEntryDetail(id) {
+  const entry = ENTRY_MAP.get(id);
+  if (!entry || entry.detailLoaded || detailPromises.has(id)) return;
+  ensureEntryDetail(id);
+}
+
+function ensureBodySearchIndex() {
+  if (hasBodySearchIndex()) return Promise.resolve(true);
+  if (bodySearchPromise) return bodySearchPromise;
+  const url = `./data/search-body.json?v=${encodeURIComponent(DATA_VERSION)}`;
+  bodySearchPromise = fetch(url)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((data) => {
+      setBodySearchIndex(data);
+      return true;
+    })
+    .catch(() => false)
+    .finally(() => {
+      bodySearchPromise = null;
+    });
+  return bodySearchPromise;
+}
 
 // Image preloading, dimensions & progressive loading state
 const preloadedImages = new Set();
@@ -141,7 +197,10 @@ function prefetchEntryImages(entry) {
   if (app.activeTab === 'random') {
     if (randomHistoryIndex > 0) {
       const prevRand = ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]);
-      if (isEntryAccessible(prevRand)) preloadAllEntryPlates(prevRand);
+      if (isEntryAccessible(prevRand)) {
+        preloadAllEntryPlates(prevRand);
+        prefetchEntryDetail(prevRand.id);
+      }
     }
     ensureQueuedRandomNext(entry.id);
     return;
@@ -151,7 +210,10 @@ function prefetchEntryImages(entry) {
   if (idx >= 0) {
     for (const offset of [1, -1, 2, -2]) {
       const adj = ordered[idx + offset];
-      if (adj) preloadAllEntryPlates(adj);
+      if (adj) {
+        preloadAllEntryPlates(adj);
+        if (Math.abs(offset) === 1) prefetchEntryDetail(adj.id);
+      }
     }
   }
 }
@@ -567,7 +629,10 @@ function ensureQueuedRandomNext(excludeId = app.currentId) {
   }
   const picked = peekNextFromRandomDeck(pool, excludeId);
   queuedRandomNextId = picked ? picked.id : null;
-  if (picked) preloadAllEntryPlates(picked);
+  if (picked) {
+    preloadAllEntryPlates(picked);
+    prefetchEntryDetail(picked.id);
+  }
   return picked;
 }
 
@@ -1074,6 +1139,13 @@ function hasActiveRandomFilter() {
 }
 
 function getDictionaryFilteredLists() {
+  if (app.query.trim() && app.searchScope !== 'title' && !hasBodySearchIndex() && !bodySearchPromise) {
+    ensureBodySearchIndex().then((loaded) => {
+      if (loaded && !app.activeEntryId && app.activeTab === 'index' && app.query.trim() && app.searchScope !== 'title') {
+        updateDictionaryResults({ resetPage: false });
+      }
+    });
+  }
   const hiddenMode = devMode && app.readStatus === 'hidden' ? 'only' : 'visible';
   const baseList = filterEntries({
     region: app.region,
@@ -1556,6 +1628,22 @@ function renderDetailView(main) {
   document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
   prefetchEntryImages(entry);
 
+  const detailReady = Boolean(entry.detailLoaded);
+  const detailFailed = !detailReady && detailLoadFailed.has(entry.id);
+  if (!detailReady && !detailFailed) {
+    ensureEntryDetail(entry.id).then(() => {
+      if (app.activeEntryId === entry.id) {
+        render(window.scrollY || 0, { skipScroll: true });
+      }
+    });
+  }
+  const detailPlaceholderHtml = detailFailed
+    ? `<div class="detail-loading is-error">
+        <p>기록 본문을 불러오지 못했습니다.</p>
+        <button type="button" class="empty-reset-btn" data-action="retry-entry-detail" data-entry-id="${escapeHtml(entry.id)}">다시 불러오기</button>
+      </div>`
+    : '<p class="detail-loading">기록을 불러오는 중…</p>';
+
   if (settings.pillMode === 'red') {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
@@ -1578,13 +1666,15 @@ function renderDetailView(main) {
           <div class="red-body-wrap">
             <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
             <div class="prose-stack">
-              ${entry.red.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+              ${detailReady
+                ? (entry.red.paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('')
+                : detailPlaceholderHtml}
             </div>
             <div class="surveillance-strip" aria-hidden="true">
               <span id="surv-access">MIRROR // --:--:--</span>
               <span class="surveillance-status"><span class="surveillance-dot"></span><span id="surv-state">T+00:00</span></span>
             </div>
-            <div class="read-sentinel" aria-hidden="true"></div>
+            ${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}
             ${renderDetailPagerHtml(entry.id)}
           </div>
         </article>
@@ -1592,12 +1682,14 @@ function renderDetailView(main) {
       </section>
     `;
   } else {
-    const relations = (
-      entry.relations?.length
-        ? entry.relations
-        : (entry.relatedIds || []).map((id) => ({ targetId: id, type: 'similar_to', confidence: 'uncertain', note: '' }))
-    ).map((r) => ({ ...r, target: ENTRY_MAP.get(r.targetId) })).filter((r) => isEntryAccessible(r.target));
-    const origin = entry.origin;
+    const relations = detailReady
+      ? (
+        entry.relations?.length
+          ? entry.relations
+          : (entry.relatedIds || []).map((id) => ({ targetId: id, type: 'similar_to', confidence: 'uncertain', note: '' }))
+      ).map((r) => ({ ...r, target: ENTRY_MAP.get(r.targetId) })).filter((r) => isEntryAccessible(r.target))
+      : [];
+    const origin = detailReady ? entry.origin : null;
     const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
     const blueImg = entry.blue.image;
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
@@ -1615,19 +1707,21 @@ function renderDetailView(main) {
               </button>
               ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
             </figure>
-          ` : `
+          ` : (detailReady ? `
             <aside class="blue-no-plate" aria-label="고전 도판 미수록 안내">
               <span class="blue-no-plate-kicker">도판 미수록</span>
               <p class="blue-no-plate-reason">${escapeHtml(entry.blue.missingReason || '이 항목은 당사자를 직접 다룬 검증된 고전·역사 도판이 확인되지 않아 도판 영역을 비워 두었습니다.')}</p>
             </aside>
-          `}
+          ` : '')}
           <div class="prose-stack">
-            ${entry.blue.sections.map((sec) => `
+            ${detailReady
+              ? (entry.blue.sections || []).map((sec) => `
               <section class="blue-section">
                 <h2>${escapeHtml(sec.title)}</h2>
                 ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
               </section>
-            `).join('')}
+            `).join('')
+              : detailPlaceholderHtml}
             ${entry.traditions?.length ? `
               <section class="blue-section">
                 <h2>문화권별 전승</h2>
@@ -1745,14 +1839,14 @@ function renderDetailView(main) {
               </section>
             ` : ''}
           </div>
-          <div class="read-sentinel" aria-hidden="true"></div>
+          ${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}
           ${renderDetailPagerHtml(entry.id)}
         </article>
         ${pageHintBtnHtml}
       </section>
     `;
   }
-  attachReadSentinel();
+  if (detailReady) attachReadSentinel();
 }
 
 function renderCardQuickActionsHtml(entryId) {
@@ -1894,11 +1988,12 @@ function renderDictionaryResultsHtml(list) {
   const summaryBarHtml = buildSummaryBarHtml();
 
   if (!list.length) {
+    const waitingBodyIndex = Boolean(app.query.trim() && app.searchScope !== 'title' && !hasBodySearchIndex() && bodySearchPromise);
     return `
       ${summaryBarHtml}
       <div class="empty-state">
-        <p class="empty-msg">일치하는 기록이 없습니다.</p>
-        ${hasFilter ? '<button type="button" class="empty-reset-btn" data-action="clear-filters">필터 초기화</button>' : ''}
+        <p class="empty-msg">${waitingBodyIndex ? '본문 검색 색인을 불러오는 중…' : '일치하는 기록이 없습니다.'}</p>
+        ${!waitingBodyIndex && hasFilter ? '<button type="button" class="empty-reset-btn" data-action="clear-filters">필터 초기화</button>' : ''}
       </div>
     `;
   }
@@ -1909,7 +2004,7 @@ function renderDictionaryResultsHtml(list) {
         const safeId = escapeHtml(e.id);
         const rowSummary = settings.pillMode === 'red'
           ? (e.red?.epigraph || '')
-          : (e.blue?.sections?.[0]?.paragraphs?.[0] || '');
+          : (e.blue?.rowSummary || e.blue?.sections?.[0]?.paragraphs?.[0] || '');
         const rowThumb = settings.pillMode === 'red'
           ? (e.red?.image ? getThumbSrc(e, 'red') : '')
           : (e.blue?.image ? getThumbSrc(e, 'blue') : '');
@@ -2959,6 +3054,12 @@ document.addEventListener('click', (event) => {
     event.preventDefault();
     event.stopPropagation();
     closeModalWithZoom();
+  } else if (action === 'retry-entry-detail') {
+    const id = actionEl.dataset.entryId || app.activeEntryId;
+    if (id) {
+      detailLoadFailed.delete(id);
+      render(window.scrollY || 0, { skipScroll: true });
+    }
   } else if (action === 'clear-search') {
     clearTimeout(searchDebounceTimer);
     searchDebounceTimer = 0;

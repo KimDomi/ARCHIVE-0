@@ -1,0 +1,86 @@
+{
+  "id": "talos",
+  "no": 217,
+  "nameKo": "탈로스",
+  "nameEn": "Talos",
+  "nameOrig": "Τάλως",
+  "aliases": [
+    "청동 거인",
+    "크레타의 거인",
+    "Talon"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "거인",
+    "괴수"
+  ],
+  "summary": "하루 세 번 크레타 해안을 순찰하며 침입하는 배에 거대한 바위를 던지거나 몸을 달궈 껴안아 태워 죽였다는 고대 그리스 신화의 거대 청동 자동인형.",
+  "culture": [
+    "고대 그리스·크레타 신화"
+  ],
+  "origin": {
+    "firstRecorded": "기원전 5세기 말 루보 디 풀리아 ‘탈로스 크라테르’ 도기화 및 아폴로니오스 《아르고나우티카》(기원전 3세기)",
+    "culture": "고대 크레타(미노스)·그리스 청동 자동인형(오토마타) 신화",
+    "spread": "그리스·로마 고전 문학 및 현대 로봇공학·SF 원형",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/talos.webp",
+    "epigraph": "청동 발목의 못이 뽑히자 검은 액체가 쏟아졌다.",
+    "paragraphs": [
+      "해무 너머 절벽 위에 등대 높이의 산화 금속 거구가 서 있었다. 삐걱거리는 관절로 큰 바위를 들었고, 발목 뒤엔 검붉게 굳은 얼룩 위로 굵은 청동 마개가 박혀 있었다.",
+      "거구가 바위를 수면으로 던지자 파도가 치솟으며 화면이 끊겼다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/talos.webp",
+    "caption": "기원전 400년경 ‘탈로스 화가’의 아티카 적회식 크라테르(루보 디 풀리아 야타 국립고고학박물관) — 쓰러지는 청동 거인 탈로스 도상 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "탈로스(Τάλως)는 대장장이 신 헤파이스토스가 청동으로 벼려 내어 크레타 섬을 순찰하던 고대 그리스 신화의 거대한 인공 거인(오토마타)이다.",
+          "몸속에 목부터 발목까지 이어진 단 하나의 혈관과 신들의 피 ‘이코르’가 흐르며 발목 끝이 청동 못 하나로 막혀 있고, 침입하는 배에 바위를 던지거나 몸을 불에 달궈 상대를 껴안아 태워 죽였다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "기원전 400년경 아티카 도기 ‘탈로스 크라테르’와 기원전 4세기 파이스토스 은화에 날개 달린 청동 거인으로 새겨졌으며, 기원전 3세기 로도스의 아폴로니오스가 쓴 서사시 《아르고나우티카》 제4권에서 서사가 완성됐다. 인류 문학사에서 ‘인공지능·로봇’ 개념의 가장 오래된 신화적 원형 중 하나로 평가받는다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "탈로스의 몸속에는 목에서 발목까지 이어지는 단 하나의 혈관이 있었고, 그 안에는 신들의 피인 ‘이코르(ichor)’가 흐르며 발목 끝이 단 하나의 청동 못으로 막혀 있었다. 아르고 호 원정대가 크레타에 접근했을 때, 마녀 메데이아가 환각과 주술로 탈로스를 미혹해 발목의 못이 바위에 부딪혀 빠지게 만들자 이코르가 모두 쏟아져 나와 거대한 청동 몸체가 무너져 내렸다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "레이 해리하우젠의 고전 영화 《아르고 황금 대탐험》(1963)의 명장면으로 불멸의 인상을 남겼으며, 게임 《탈로스 법칙(The Talos Principle)》·《엘더 스크롤》·《갓 오브 워》 등 현대 SF와 판타지에서 거대 청동 자동인형의 대명사가 되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Talos Krater, Ruvo di Puglia",
+        "url": "https://commons.wikimedia.org/wiki/File:Vase_de_Talos_%C3%A0_Ruvo_di_Puglia.jpg"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Talos",
+        "url": "https://www.britannica.com/topic/Talos"
+      },
+      {
+        "label": "Wikipedia — Talos",
+        "url": "https://en.wikipedia.org/wiki/Talos"
+      }
+    ]
+  }
+}

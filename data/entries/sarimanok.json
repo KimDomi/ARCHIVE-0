@@ -1,0 +1,89 @@
+{
+  "id": "sarimanok",
+  "nameKo": "사리마녹",
+  "nameEn": "Sarimanok",
+  "nameOrig": "Papanok",
+  "region": "southeast-asia",
+  "regionLabel": "PHILIPPINES",
+  "caseType": "entity",
+  "tags": [
+    "동남아",
+    "괴조"
+  ],
+  "summary": "필리핀 민다나오 마라나오족 전승의 상서로운 전설의 새. 화려한 깃털과 정교한 볏을 지니고 부리나 발톱에 물고기를 움켜쥔 도상으로 널리 알려졌다.",
+  "culture": [
+    "마라나오족",
+    "필리핀",
+    "동남아"
+  ],
+  "origin": {
+    "firstRecorded": "마라나오족 구전 설화 · 오키르(Okir) 전통 목조·금속 공예 유물",
+    "culture": "필리핀 민다나오 마라나오족",
+    "spread": "민다나오 라나오 호수 일대 전통 왕실 의례 → 필리핀 전역 상징 도상",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/sarimanok.webp",
+    "epigraph": "물고기를 문 화려한 날개는 머물 자리를 고른다.",
+    "paragraphs": [
+      "호숫가 마을 잔칫날, 성인식을 마친 소녀가 행방불명됐다. 수색대가 마지막으로 확인한 항구 감시 화면에는 오색 깃털과 긴 볏을 세운 대형 조류가 은빛 물고기를 발톱에 쥔 채 부두 상공을 한 바퀴 돌고 사라지는 장면뿐이었다.",
+      "소녀의 흔적은 끝내 나오지 않았으나, 잔치 마당 중앙 기둥 위에는 조각칼 자국 없는 오색 깃털 한 가닥이 꽂혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/sarimanok.webp",
+    "caption": "필리핀 국립박물관 소장 마라나오족 전통 〈사리마녹(Sarimanok)〉 목조 조각 — CC0",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "필리핀 남부 민다나오섬 라나오 호수 일대의 마라나오족(Maranao) 신화와 전통 예술을 대표하는 전설 속 영조(靈鳥)다.",
+          "화려한 다색 깃털과 말려 올라간 장식 볏·꼬리를 지닌 수탉 또는 물총새 형상으로 묘사되며, 거의 언제나 부리에 물고기를 물고 있거나 발톱으로 물고기 위를 딛고 선 모습으로 조형된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘사리마녹(Sarimanok)’은 마라나오어로 ‘옷감·다양한 색채’를 뜻하는 ‘사리(sari)’와 ‘닭·새’를 뜻하는 ‘마녹(manok)’의 합성어이며, 원래 토착 명칭은 ‘파파녹(Papanok)’으로 전해진다.",
+          "이슬람 이전 토착 정령 신앙의 토템 조류에서 출발해, 훗날 이슬람 전래 이후 무함마드의 승천 설화에 등장하는 천상의 수탉 도상과 결합하며 마라나오족의 곡선 문양 예술(오키르, Okir)의 정수로 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "대표적인 설화에서는 라나오의 술탄 딸인 사리(Sari)가 성인식 잔치 날 하늘에서 내려온 거대한 수탉에 이끌려 사라지자, 술탄이 딸을 기리며 그 새의 형상을 나무로 깎아 세웠다고 전한다.",
+          "또 다른 전승에서는 달의 여신을 사랑한 젊은이 라자 인다라파트라가 거대한 새의 도움을 받아 달로 올라갔다고 하며, 오늘날까지도 행운·권위·영혼의 인도를 상징하는 길조로 숭상된다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "필리핀 방송국 로고와 국영 행사, 현대 회화·조각에서 필리핀 남부 전통문화를 대표하는 아이콘으로 널리 쓰인다.",
+          "동남아시아 신화를 다루는 판타지 작품에서는 하늘과 물의 경계를 오가며 길흉을 알리는 신수로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Sarimanok — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarimanok"
+      },
+      {
+        "label": "National Museum of the Philippines — Maranao Okir & Sarimanok",
+        "url": "https://www.nationalmuseum.gov.ph/"
+      },
+      {
+        "label": "Wikimedia Commons — Mindanao Bangsamoro Islamic Art (Sarimanok)",
+        "url": "https://commons.wikimedia.org/wiki/File:Mindanao_Bangsamoro_Islamic_Art_-_24556180573.jpg"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 340,
+  "ready": true,
+  "aliases": [
+    "파파녹",
+    "Papanok"
+  ],
+  "relatedIds": []
+}

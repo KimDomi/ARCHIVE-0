@@ -1,0 +1,89 @@
+{
+  "id": "qilin",
+  "no": 183,
+  "nameKo": "기린",
+  "nameEn": "Qilin",
+  "nameOrig": "麒麟",
+  "aliases": [
+    "키린",
+    "인수",
+    "Kirin",
+    "Kylin"
+  ],
+  "region": "east-asia",
+  "regionLabel": "EAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "중국",
+    "한국",
+    "일본",
+    "괴수"
+  ],
+  "summary": "사슴의 몸과 소의 꼬리, 비늘 덮인 가죽과 살로 감싼 외뿔을 지니고 성인이 나타날 때만 모습을 드러낸다는 동아시아의 영수.",
+  "culture": [
+    "중국 고대 유가·서수 전승",
+    "한국·일본 동아시아 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《시경》 〈인지지〉 · 《춘추좌씨전》(애공 14년) 및 《설문해자》(후한)",
+    "culture": "중국 선진(先秦) 시대 사령(四靈) 신앙",
+    "spread": "중국·한국·일본·베트남 등 동아시아 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/qilin.webp",
+    "epigraph": "풀잎 하나 꺾지 않는 발굽이 스친 자리는 늘 푸르렀다.",
+    "paragraphs": [
+      "고산 보호구역 야간 트레일캠 사진 속 사족 동물은 사슴보다 훨씬 크고 등줄기에 두꺼운 비늘이 겹쳐 있었으며, 이마 한가운데 살로 덮인 듯 뭉툭한 외뿔이 돋아 있었다.",
+      "생태팀은 다음 날 현장을 밟고 지나간 흔적을 찾지 못했다. 발굽이 스친 고사목 세 그루에서만 계절에 맞지 않는 새순이 돋아 있었을 뿐이다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/qilin.webp",
+    "caption": "18~19세기 청대 화첩 〈공자가 사냥터에서 기린을 알아보다〉 — 비늘과 뿔을 지닌 동아시아 고전 기린 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "기린(麒麟)은 용·봉황·거북과 함께 동아시아 ‘사령(四靈)’으로 꼽히는 상서로운 상상 동물로, 수컷을 기(麒), 암컷을 린(麟)이라 한다.",
+          "사슴의 몸체에 소의 꼬리, 말의 발굽, 용과 닮은 머리와 살로 감싼 이마의 외뿔, 온몸을 덮은 비늘을 지녔으며, 살아 있는 풀이나 벌레를 해치지 않고 오직 성군이나 성인이 날 때만 모습을 드러낸다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《시경》과 《춘추》, 후한 허신의 《설문해자》에서 ‘인수(仁獸, 어진 짐승)’로 정의됐으며, 뿔 끝에 부드러운 살이 덮여 있어 다른 생물을 찌르지 않는다고 기록됐다. 15세기 명나라 정화의 원정대가 동아프리카에서 실제 기린(Giraffe)을 데려오자 이를 전설의 기린으로 여겼고, 이 때문에 한국어·일본어에서는 지금도 그 동물을 기린이라 부른다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "살아 있는 풀을 밟지 않고 산 벌레를 먹지 않을 만큼 살생을 피하며, 오직 덕이 높은 성군이나 성인이 세상에 나타날 때만 모습을 드러낸다고 믿어졌다. 공자가 태어날 때 기린이 옥서를 물고 나타났고, 노나라 사냥터에서 다친 기린이 잡히자 공자가 자신의 도가 다했음을 탄식하며 《춘추》 집필을 멈췄다는 ‘획린절필(獲麟絕筆)’ 고사가 유명하다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "동아시아 건축 조각과 문장 도상으로 널리 쓰이며, 게임 《몬스터 헌터》의 고룡 키린, 《포켓몬스터》, 《십이국기》 등 현대 판타지에서는 번개나 신성력을 다루는 고고한 영수로 자주 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Confucius identifying a qilin (18th–19th c.)",
+        "url": "https://commons.wikimedia.org/wiki/File:Confucius_identifying_a_qilin_during_a_hunt_(18th-19th_century)_-_%27Anedoctes_from_the_life_of_Confucius%27,_after_Qiu_Ying_(1494-1554)_and_Wen_Zhengming_(1470-1559).jpg"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Qilin",
+        "url": "https://www.britannica.com/topic/qilin"
+      },
+      {
+        "label": "Wikipedia — Qilin",
+        "url": "https://en.wikipedia.org/wiki/Qilin"
+      }
+    ]
+  }
+}

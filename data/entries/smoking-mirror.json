@@ -1,0 +1,103 @@
+{
+  "id": "smoking-mirror",
+  "no": 110,
+  "nameKo": "연기의 거울",
+  "nameEn": "Smoking Mirror",
+  "nameOrig": "Tezcatlipōca",
+  "region": "americas",
+  "regionLabel": "MESOAMERICA",
+  "caseType": "artifact",
+  "tags": [
+    "아메리카",
+    "유물"
+  ],
+  "summary": "매끄럽게 간 검은 흑요석 원반 표면에 인간의 얼굴 대신 세상의 죄악과 다가올 왕조의 파멸을 검은 연기와 함께 비춰 보인다는 아즈텍 신 테스카틀리포카의 점복 거울.",
+  "culture": [
+    "아즈텍·톨텍 점복 사제 의례 및 테스카틀리포카(‘연기 나는 거울’) 신앙"
+  ],
+  "origin": {
+    "firstRecorded": "《코덱스 보르기아》 제17엽·《플로렌스 코덱스》 및 스페인 연대기(디에고 두란 기록, 16세기)",
+    "culture": "메소아메리카 흑요석·황철석 거울을 통한 지하계 교신·미래 투시 의례",
+    "spread": "멕시코 중앙 고원 및 16세기 유럽 오컬트(존 디 John Dee의 아즈텍 흑요석 점술 거울 소장)로 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "quetzalcoatl",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "톨텍·아즈텍 전승에서 테스카틀리포카가 연기의 거울로 케찰코아틀의 추한 늙은 모습을 비춰 타락·추방시킨 직접적 숙적 매개물"
+    },
+    {
+      "targetId": "cipactli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "태초 괴수 시파크틀리와의 창세 전투에서 잘린 테스카틀리포카의 오른발 자리에 연기의 거울이 대체 장착되었다는 동일 창세 계보"
+    },
+    {
+      "targetId": "tezcatlipoca",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "‘연기 나는 거울’이라는 이름 자체가 테스카틀리포카의 잘린 오른발을 대신하는 흑요석 점복 거울이자 신격 현현의 본질"
+    }
+  ],
+  "relatedIds": [
+    "quetzalcoatl",
+    "cipactli",
+    "tezcatlipoca"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/smoking-mirror.webp",
+    "epigraph": "검은 유리엔 얼굴 대신 멸망의 연기가 비쳤다.",
+    "paragraphs": [
+      "고고학 유물 촬영실 삼각대 위의 미러리스 카메라가 지름 20센티미터 남짓한 칠흑색 원반형 흑요석 거울 정면을 비췄다. 셔터를 누르자 거울 표면에는 맞은편 삼각대나 촬영자의 모습 대신 정체 모를 짙은 검은 연기가 피어오르며 불타는 계단식 석조 건물의 잔상만 거울 안쪽에 갇힌 듯 선명하게 찍혀 나왔다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/smoking-mirror.webp",
+    "caption": "전식민기 《코덱스 보르기아》에 묘사된 검은 테스카틀리포카: 잘린 오른발과 관자놀이 대신 연기 피어오르는 흑요석 거울이 결합되어 있다 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "연기의 거울(Smoking Mirror)은 멕시코 흑요석(화산 유리)을 거울면이 나오게 갈아 닦아 만든 아즈텍의 신성한 점복 유물이다.",
+          "테스카틀리포카의 본체이자 권능의 도구로서, 매끄러운 검은 원반 표면에 인간의 얼굴 대신 세상의 숨은 죄악과 다가올 파멸을 검은 연기와 함께 비춰 보인다고 전해졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "아즈텍 화가들은 테스카틀리포카의 관자놀이와, 창세 괴수 시파크틀리에게 물어뜯긴 오른발을 대신하는 발목 끝에 검은 연기와 물 문양이 감도는 원형 거울을 반드시 그려 넣었다. 아즈텍의 왕들은 양면 흑요석 거울을 지니고 다니며 한쪽 면으로 백성의 은밀한 속내를 살피고 신들의 뜻을 점쳤다고 스페인 연대기자 디에고 두란이 기록했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "톨텍 전설에서 테스카틀리포카는 평화롭던 툴라의 지도자 케찰코아틀을 몰락시키기 위해 손바닥만 한 ‘연기의 거울’을 들고 늙은 의사로 변장해 접근했다. 케찰코아틀이 거울을 들여다보자 그 안에는 자신의 주름지고 부은 끔찍한 늙은 얼굴이 비쳤고, 절망에 빠진 케찰코아틀이 술에 취해 금기를 어기고 결국 동쪽 바다로 추방당했다는 이야기가 전한다. 놀랍게도 실제로 멕시코에서 반출된 아즈텍 흑요석 원반 거울 한 점이 16세기 엘리자베스 1세 여왕의 궁정 마법사 존 디(John Dee) 손에 들어가 천사 소환 점술용 거울(‘Show-stone’)로 쓰이다 현재 대영박물관에 소장되어 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "대영박물관에 실존하는 ‘존 디의 아즈텍 흑요석 거울’ 사연이 얽히면서 오컬트 역사 다큐멘터리와 판타지 소설에서 가장 인기 있는 실존 마법 유물 중 하나가 됐으며, 게임 《사이버펑크 2077》·《페이트/그랜드 오더》 등에서도 미래와 파국을 비추는 검은 점술 거울 모티프로 널리 쓰인다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Mirrors in Mesoamerican culture",
+        "url": "https://en.wikipedia.org/wiki/Mirrors_in_Mesoamerican_culture"
+      },
+      {
+        "label": "Wikipedia — Tezcatlipoca",
+        "url": "https://en.wikipedia.org/wiki/Tezcatlipoca"
+      },
+      {
+        "label": "Wikimedia Commons — 《코덱스 보르기아》 검은 테스카틀리포카",
+        "url": "https://commons.wikimedia.org/wiki/File:Black_Tezcatlipoca.jpg"
+      }
+    ]
+  }
+}

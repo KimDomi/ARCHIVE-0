@@ -1,0 +1,81 @@
+{
+  "id": "hecatoncheires",
+  "no": 287,
+  "nameKo": "헤카톤케이레스",
+  "nameEn": "Hecatoncheires",
+  "nameOrig": "Ἑκατόγχειρες",
+  "aliases": [
+    "백수거인",
+    "브리아레오스"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "거인",
+    "신격"
+  ],
+  "summary": "백 개의 팔과 쉰 개의 머리를 지니고 티타노마키아에서 산봉우리를 집어 던져 제우스의 승리를 이끌고 타르타로스의 간수가 된 태초의 거인 삼형제.",
+  "culture": [
+    "그리스 신화"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 《신통기》·호메로스 《일리아스》 1권 및 존 플랙스먼 판화(1795)",
+    "culture": "고대 그리스 태초 신화·티타노마키아 전승",
+    "spread": "고대 그리스·유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/hecatoncheires.webp",
+    "epigraph": "지하 감옥의 청동 문은 백 개의 손이 붙들고 있었다.",
+    "paragraphs": [
+      "심해 해저 케이블 탐사선이 규모 6.4 지진 직후 포착한 소나 기록이다. 깊은 단층 절벽 틈새에서 거대한 두상 주위로 셀 수 없이 많은 팔들이 부채꼴로 뻗어 나와 무너지는 해저 암반 수십 개를 동시에 붙잡고 있었다.",
+      "그 수많은 팔이 심연 아래로 가라앉자 여진은 일순간 멎었고, 수중 청음기에는 거대한 지하 감옥의 철문을 닫는 듯한 쇠사슬 마찰음만 길게 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/hecatoncheires.webp",
+    "caption": "존 플랙스먼 《일리아스》 동판화(1795) — 테티스의 부름을 받고 바다에서 수많은 팔을 뻗으며 솟아오르는 백수거인 브리아레오스 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "헤카톤케이레스(Hecatoncheires, ‘백 개의 손을 가진 자들’)는 우라노스와 가이아 사이에서 태어난 브리아레오스·코토스·기에스 세 거인 형제다.",
+          "각자 백 개의 팔과 쉰 개의 머리를 지닌 태초의 거구로서 한 번에 바위 삼백 개를 산봉우리째 던지는 가공할 힘을 휘둘렀으며, 티타노마키아 승리 후 타르타로스의 간수가 되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "헤시오도스의 《신통기》에서 흉측한 모습과 가공할 힘 때문에 아버지 우라노스에게 땅속 타르타로스에 감금되었으나, 티탄족과의 전쟁(티타노마키아) 때 제우스가 이들을 해방했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "삼형제는 백 개의 손으로 한 번에 바위 삼백 개를 티탄족에게 퍼부어 올림포스 신들의 승리를 결정지었고, 전쟁 후 패배한 티탄들이 갇힌 타르타로스의 간수가 되었다. 《일리아스》에서는 브리아레오스가 신들의 반란에서 제우스를 구해 낸다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "수많은 팔을 지닌 초거대 거인의 원형으로 《파이널 판타지》·《여신전생》·《갓 오브 워》 등 현대 게임과 문학에 널리 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Hecatoncheires",
+        "url": "https://en.wikipedia.org/wiki/Hecatoncheires"
+      },
+      {
+        "label": "Wikimedia Commons — Flaxman Iliad Briareus (1795)",
+        "url": "https://commons.wikimedia.org/wiki/File:(2)_Flaxman_Ilias_1793,_gestochen_1795,_185_x_251_mm.jpg"
+      }
+    ]
+  }
+}

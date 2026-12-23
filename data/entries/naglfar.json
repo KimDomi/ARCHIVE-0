@@ -1,0 +1,94 @@
+{
+  "id": "naglfar",
+  "no": 86,
+  "nameKo": "나글파르",
+  "nameEn": "Naglfar",
+  "nameOrig": "Naglfar",
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "artifact",
+  "tags": [
+    "북유럽",
+    "언데드",
+    "수생"
+  ],
+  "summary": "세상을 떠난 자들의 깎이지 않은 손톱과 발톱을 모아 건조되어, 라그나로크의 홍수가 닥칠 때 거인 무리를 싣고 출항한다는 거대한 망자의 전함.",
+  "culture": [
+    "북유럽 에다(Edda) 종말론 및 장례 손톱 정돈 관습"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》 〈무녀의 예언(Völuspá)〉 제50연 및 《산문 에다》 〈귈피의 속임수〉(13세기)",
+    "culture": "시신의 손·발톱을 깎아 종말의 배 완성을 늦추려 했던 스칸디나비아·게르만 장례 금기",
+    "spread": "아이슬란드·스웨덴(툴스토르프 룬스톤 등 바이킹 석각)을 비롯한 북유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "bifrost",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《고 에다》와 《산문 에다》에서 라그나로크가 도래할 때 나글파르가 닻을 풀고 무스펠의 자식들이 비프로스트를 무너뜨리며 동시 진격하는 종말 쌍"
+    }
+  ],
+  "relatedIds": [
+    "bifrost"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/naglfar.webp",
+    "epigraph": "깎지 않은 손발톱으로 엮은 배가 닻을 풀었다.",
+    "paragraphs": [
+      "유빙이 밀려드는 극지 해역의 탐사 잠수정 수중 광학 카메라가 빙하 하부 해저에 좌초된 선체 잔해를 비췄다. 목재나 강철 대신 켜켜이 압착되어 황백색 각질 비늘처럼 중첩된 수백만 조각의 판들이 선체 늑골을 이루고 있었으며, 탐조등 빛이 닿자 선체에 붙은 수많은 손톱 조각들이 물살 없이 동시에 떨리며 수압 센서를 과부하시켰다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/naglfar.webp",
+    "caption": "10세기 말 스웨덴 스코네 툴스토르프 룬스톤(DR 271)에 새겨진 나글파르 추정 늑대·선박 석각 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "나글파르(Naglfar)는 북유럽 신화의 최후 전쟁 라그나로크 때 요툰헤임 혹은 헬헤임에서 거인과 망자 군세를 싣고 아스가르드로 출항하는 신화 속 전함이다.",
+          "쇠나 참나무가 아니라 오직 죽은 사람의 잘리지 않은 손톱과 발톱만으로 건조되는 거대한 배이며, 홍수가 닥쳐 닻줄이 풀릴 때까지 신들이 완공을 늦추려 장례 시 손발톱을 깎게 만든 불길한 유물이다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어 ‘나글(Nagl, 손톱/발톱)’과 ‘파르(Far, 항해선)’가 합쳐져 직역하면 ‘손톱 배(Nail-farer)’가 된다. 스노리 스투를루손의 《산문 에다》 〈귈피의 속임수〉에서는 나글파르의 완공을 늦추기 위해선 사람이 숨을 거두기 전 반드시 손발톱을 짧게 깎아 주어야 한다는 장례 윤리로 연결지었으며, 학계에서는 인도유럽어권 고대 사체 훼손 방지·주술 금기 전통에서 기원했다고 본다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "〈무녀의 예언〉에 따르면 미드가르드 뱀 요르문간드가 몸을 뒤틀어 온 대지에 대홍수를 일으키면 뭍에 묶여 있던 나글파르의 닻줄이 풀리며 물 위로 떠오른다. 〈무녀의 예언〉에서는 거인 흐륌(Hrym)이, 스노리의 《산문 에다》에서는 포박에서 풀려난 로키가 키를 잡고 무스펠과 헬의 전사들을 이끌어 비그리드(Vígríðr) 평원으로 진격한다고 전한다. 스웨덴 스코네에 서 있는 바이킹 시대 툴스토르프 룬스톤의 짐승 뱃머리 선박 부조가 나글파르를 새긴 유적이라는 해석도 널리 알려져 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "‘죽은 자의 손톱으로 만든 거대 유령 전함’이라는 기괴하고 강렬한 이미지 덕분에 현대 다크 판타지와 게임에서 단골로 호출된다. 《더 위쳐 3: 와일드 헌트》에서 차원을 넘어오는 와일드 헌트의 해골 기함, 《월드 오브 워크래프트》의 망자의 항해 던전, 《파이어 엠블렘》 및 릭 라이어던의 소설 등에서 공포의 항해선으로 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "Wikisource — Poetic Edda",
+        "url": "https://en.wikisource.org/wiki/Poetic_Edda"
+      },
+      {
+        "label": "Wikipedia — Naglfar",
+        "url": "https://en.wikipedia.org/wiki/Naglfar"
+      },
+      {
+        "label": "Wikimedia Commons — 툴스토르프 룬스톤 나글파르 추정 부조",
+        "url": "https://commons.wikimedia.org/wiki/File:Tullstorpstenen,_DR_271,Tullstorp_1-1,_Runristning_(Nagelfar).jpg"
+      }
+    ]
+  }
+}

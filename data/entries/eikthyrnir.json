@@ -1,0 +1,80 @@
+{
+  "id": "eikthyrnir",
+  "no": 298,
+  "nameKo": "에이크쉬르니르",
+  "nameEn": "Eikthyrnir",
+  "nameOrig": "Eikþyrnir",
+  "aliases": [
+    "참나무 뿔 사슴",
+    "발할라의 사슴"
+  ],
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "entity",
+  "tags": [
+    "북유럽",
+    "괴수"
+  ],
+  "summary": "발할라 지붕 위에 서서 세계수의 잎을 뜯어 먹으며, 그 거대한 뿔에서 떨어지는 물방울이 지하의 샘 흐베르겔미르와 세상의 모든 강을 이룬다는 북유럽 신화의 거대 사슴.",
+  "culture": [
+    "북유럽 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》(그림니르가 말하기를)·《산문 에다》 및 17세기 아이슬란드 필사본(AM 738 4to)",
+    "culture": "고대 북유럽 발할라·세계수·수원(水源) 우주론",
+    "spread": "스칸디나비아·아이슬란드",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/eikthyrnir.webp",
+    "epigraph": "넓은 사슴 뿔 끝의 물방울이 마른 계곡을 채웠다.",
+    "paragraphs": [
+      "비 한 방울 내리지 않은 밤인데도 말라붙었던 협곡 바닥으로 불과 두 시간 만에 얼음처럼 차가운 강물이 넘쳐흘렀다.",
+      "망원경에 잡힌 절벽 위 고목 가지 사이에는 참나무처럼 넓게 갈라진 뿔을 인 거대한 수사슴이 잎을 뜯어 먹고 있었고, 그 뿔 끝에서 맑은 물줄기가 폭포처럼 쏟아져 내리고 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/eikthyrnir.webp",
+    "caption": "17세기 아이슬란드 필사본(AM 738 4to) 삽화 — 발할라 지붕 위에서 나무 잎을 뜯는 사슴 에이크쉬르니르(좌)와 산양 헤이드룬(우) (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "에이크쉬르니르(Eikþyrnir, ‘참나무 가시 뿔’)는 북유럽 신화에서 발할라의 지붕 위에 서서 세계수의 잎을 뜯어 먹는 신성한 거대 사슴이다.",
+          "그 거대하고 무성한 뿔에서 맑은 물방울이 끊임없이 흘러내려 니플헤임의 태초 샘 흐베르겔미르와 세상의 모든 강·지하 수맥을 이룬다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《고 에다》의 〈그림니르가 말하기를〉과 《산문 에다》에 발할라의 산양 헤이드룬과 나란히 기록되어 있으며, 17세기 아이슬란드 필사본 AM 738 4to에 고전 도상이 남아 있다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "에이크쉬르니르의 거대한 뿔에서는 끊임없이 맑은 물방울이 흘러내려 니플헤임의 태초 샘 흐베르겔미르(Hvergelmir)로 떨어지며, 거기서 세상의 모든 신성한 강과 지하 수맥이 뻗어 나간다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "게임 《발헤임(Valheim)》의 첫 보스 에이크쉬르와 북유럽 판타지 작품의 신성한 거대 사슴 원형으로 널리 알려져 있다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Eikþyrnir",
+        "url": "https://en.wikipedia.org/wiki/Eik%C3%BEyrnir"
+      },
+      {
+        "label": "Icelandic MS AM 738 4to / Commons — Eikthyrnir & Heidrun",
+        "url": "https://commons.wikimedia.org/wiki/File:AM_738_4to_Eikthyrnir_Heidrun.jpg"
+      }
+    ]
+  }
+}

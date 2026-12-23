@@ -1,0 +1,80 @@
+{
+  "id": "kamadhenu",
+  "no": 268,
+  "nameKo": "카마데누",
+  "nameEn": "Kamadhenu",
+  "nameOrig": "कामधेनु",
+  "aliases": [
+    "수라비",
+    "소원의 암소"
+  ],
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "괴수"
+  ],
+  "summary": "우유 바다에서 탄생해 주인이 바라는 모든 음식과 보물, 군대까지 베풀어 주며 온몸에 모든 신들이 깃들어 있다는 힌두 신화의 신성한 암소.",
+  "culture": [
+    "인도 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《마하바라타》·《라마야나》 및 남인도 15~17세기 석조 조각상(넬슨-앳킨스 미술관)",
+    "culture": "인도 힌두교 풍요·성우(聖牛) 숭배 신앙",
+    "spread": "인도 전역 및 네팔",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/kamadhenu.webp",
+    "epigraph": "고삐를 빼앗으려 들자 암소의 콧김에서 창병이 쏟아졌다.",
+    "paragraphs": [
+      "무장 밀렵꾼 다섯 명을 쫓아낸 건 사람이 아니라 외딴 암자 뒤편 안개 속에서 걸어 나온 한 무리의 창병들이었다.",
+      "체포된 밀렵꾼들은 여인의 얼굴과 공작 꼬리, 양어깨에 깃털 날개를 단 흰 암소를 포획하려다 암소가 울자 안개 속에서 병사들이 끝없이 솟아났다고 진술했으나, 진흙 바닥엔 소 발굽 자국 외에 어떤 군화 흔적도 남지 않았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/kamadhenu.webp",
+    "caption": "넬슨-앳킨스 미술관 소장 남인도(카르나타카 추정, 15~17세기) 카마데누 석조 조각상 — 화려한 장신구로 꾸며진 소원의 암소 (CC0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "카마데누(Kāmadhenu, 별칭 수라비·Surabhi)는 힌두 신화에서 모든 소의 어머니이자 주인이 바라는 모든 것을 이루어 주는 ‘소원의 암소’이다.",
+          "순백의 성스러운 암소로 묘사되며 후대 도상에서는 여성의 머리와 공작의 날개를 달고 온몸 안에 33억 신들이 모두 깃든 모습으로 그려져, 음식·보물은 물론 전사 군대까지 몸에서 창조하는 풍요의 화신이다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘욕망·소원(Kāma)이 흘러나오는 암소(Dhenu)’라는 뜻이며, 우유 바다 휘젓기(사무드라 만타나)에서 태어나 현자 바시슈타에게 맡겨졌다고 전해진다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《라마야나》와 《마하바라타》에서 탐욕스러운 왕들이 카마데누를 강탈하려 하자, 암소는 자기 몸에서 전사 군대를 창조해 왕의 군대를 물리쳤다. 후대 도상에서는 여성의 머리와 공작 날개, 33억 신들이 깃든 몸으로 그려지기도 한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인도 문화에서 풍요와 모성, 성스러운 소의 원형으로 통하며 신화 백과와 창작물에서 만능의 풍요 수호수로 인용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Kamadhenu",
+        "url": "https://en.wikipedia.org/wiki/Kamadhenu"
+      },
+      {
+        "label": "Nelson-Atkins Museum of Art — Kamadhenu sculpture",
+        "url": "https://commons.wikimedia.org/wiki/File:Kamadhenu,_the_Wish-Granting_Cow,_South_India_possibly_Karnataka,_15th_to_17th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09156.JPG"
+      }
+    ]
+  }
+}

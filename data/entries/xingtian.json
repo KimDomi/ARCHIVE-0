@@ -1,0 +1,101 @@
+{
+  "id": "xingtian",
+  "no": 60,
+  "nameKo": "형천",
+  "nameEn": "Xingtian",
+  "nameOrig": "刑天",
+  "region": "east-asia",
+  "regionLabel": "CHINA",
+  "caseType": "entity",
+  "tags": [
+    "중국",
+    "거인",
+    "괴수"
+  ],
+  "summary": "천제와 겨루다 목이 잘린 뒤에도 양 젖꼭지를 눈으로, 배꼽을 입으로 삼아 방패와 도끼를 휘두르며 계속 싸웠다는 중국 《산해경》의 거인.",
+  "culture": [
+    "중국 고대 《산해경》 신화 계보"
+  ],
+  "origin": {
+    "firstRecorded": "선진·한대 지리 신화서 《산해경》 해외서경(海外西經) 및 《회남자》",
+    "culture": "고대 중국 염제-황제 신화 및 굴하지 않는 저항 정신 서사",
+    "spread": "중국 전역(도연명 시·곽박 찬 및 명·청대 목판 삽화)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "taotie",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산해경》·선진 문헌 계보 속에서 머리·몸통이 전복된 기괴 신체 도상(무두/무신)을 공유함"
+    },
+    {
+      "targetId": "zhulong",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산해경》 해외경·대황경 계열의 고대 중국 신화 속에서 초자연적 신체 척도와 세계의 원리를 체현한 거대 신격 계보를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "taotie",
+    "zhulong"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/xingtian.webp",
+    "epigraph": "머리를 잃은 거인은 가슴의 두 눈으로 도끼를 쥐었다.",
+    "paragraphs": [
+      "야간 종주 중 구조된 등산객은 쫓긴 게 아니라고 했다. 능선 풀숲 한가운데 무언가가 서서 허공을 향해 묵직한 도끼와 방패를 번갈아 휘두르고 있었다는 말만 되풀이했다.",
+      "캠코더 마지막 구간에는 조명 너머 목이 없는 거구가 잡혀 있었다. 방패를 든 흉부 한가운데가 가로로 갈라지며 벌어지는 순간, 렌즈가 처박히며 녹화가 끊겼다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/xingtian.webp",
+    "caption": "청대 장응호(蔣應鎬) 판본 《산해경》 목판 삽화 〈형천〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "형천(刑天)은 고대 중국 지리·신화서 《산해경》에 실린 머리 없는 거인 신이자 전사다. 최고의 지위를 두고 천제와 싸우다 목을 잃었으나 죽지 않고 끝없는 항전을 이어 간 존재로 전해진다.",
+          "잘린 목 대신 가슴의 양 젖꼭지가 두 눈으로 뜨이고 배꼽이 입으로 벌어져 포효하며, 왼손에는 방패, 오른손에는 큰 도끼 간척(干戚)을 쥔 채 춤추듯 싸움을 멈추지 않는 강렬한 형상으로 기록됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘형천(刑天)’이라는 이름은 본래 천제(황제)에게 목 베이는 형벌을 받았다 하여 붙여졌으며, 한대 문헌 《회남자》에서는 ‘형잔지시(형벌로 몸이 상한 시신)’로도 기록된다. 가장 이른 정전 문헌인 《산해경》 해외서경에는 단 몇 줄의 간결하면서도 강렬한 기록으로 남아 후대 시인과 주석가들의 찬탄을 받았다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《산해경》에 따르면 형천은 염제(또는 황제)와 지위를 다투다 천제가 그의 머리를 베어 상양산(常羊之山) 아래에 묻어 버렸다. 그러자 형천은 머리가 묻힌 산을 뒤로한 채 양 젖꼭지를 두 눈으로 삼고 배꼽을 입으로 변형시켜(以乳為目, 以臍為口), 방패와 도끼를 휘두르며 맹렬히 춤추고 싸웠다고 전한다. 진(晉)나라 시인 도연명은 〈독산해경〉에서 정위새와 함께 끝내 뜻을 꺾지 않는 기개의 상징으로 노래했다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "도철·사흉과 함께 《산해경》을 대표하는 가장 파격적인 실루엣 덕분에 중국·동아시아 판타지 매체에서 널리 재해석된다. 《여신전생》과 《스마이트》·《페이트》 시리즈 및 무협·선협 게임에서 불굴의 광전사나 머리 없는 거인 보스 몬스터로 꾸준히 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "中國哲學書電子化計劃 — 《산해경》 해외서경(형천)",
+        "url": "https://ctext.org/shan-hai-jing/hai-wai-xi-jing/zh"
+      },
+      {
+        "label": "Wikimedia Commons — Jiang Yinghao, Xingtian",
+        "url": "https://commons.wikimedia.org/wiki/File:Jiang_Yinghao_-_Xingtian.jpg"
+      },
+      {
+        "label": "위키백과 — 형천",
+        "url": "https://ko.wikipedia.org/wiki/%ED%98%95%EC%B2%9C"
+      },
+      {
+        "label": "Wikipedia — Xingtian",
+        "url": "https://en.wikipedia.org/wiki/Xingtian"
+      }
+    ]
+  }
+}

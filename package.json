@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "node serve.mjs",
+    "build-data": "node scripts-build-data.mjs --clean",
     "media": "node scripts-media.mjs --clean",
     "version-assets": "node scripts-versions.mjs",
-    "check": "node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts-media.mjs && npm test",
-    "deploy": "node scripts-versions.mjs && wrangler deploy",
-    "android:sync": "node scripts-versions.mjs && cap sync android",
+    "check": "node --check data/schema.mjs && node --check data/load-entries.mjs && node --check scripts-build-data.mjs && node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts-media.mjs && npm test",
+    "deploy": "node scripts-build-data.mjs --clean && node scripts-versions.mjs && wrangler deploy",
+    "android:sync": "node scripts-build-data.mjs --clean && node scripts-versions.mjs && cap sync android",
     "stats": "node scripts-stats.mjs",
     "test": "node test.mjs && node test-backup.mjs && node test-native.mjs"
   },

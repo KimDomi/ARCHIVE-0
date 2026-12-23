@@ -1,0 +1,94 @@
+{
+  "id": "baihu",
+  "no": 235,
+  "nameKo": "백호",
+  "nameEn": "Baihu",
+  "nameOrig": "白虎",
+  "aliases": [
+    "서방신수",
+    "White Tiger",
+    "Byakko"
+  ],
+  "region": "east-asia",
+  "regionLabel": "EAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "한국",
+    "중국",
+    "괴수"
+  ],
+  "summary": "서쪽 방위와 가을·쇠의 기운을 다스리며 사악한 기운을 물리치는 동아시아 사신(四神)의 흰 호랑이.",
+  "culture": [
+    "한국 민속",
+    "중국 신화",
+    "일본 민속"
+  ],
+  "origin": {
+    "firstRecorded": "전국시대 천문 성수(서방칠수) 및 한대·고구려 강서대묘 사신도 벽화",
+    "culture": "동아시아 사방신·천문 오행 신앙",
+    "spread": "한국·중국·일본 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "qinglong",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "동아시아 사신(四神) 체계에서 서쪽과 동쪽 방위를 짝지어 수호하는 핵심 방위신수"
+    }
+  ],
+  "relatedIds": [
+    "qinglong"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/baihu.webp",
+    "epigraph": "눈보라 속에 흰 털이 섞여 들면, 총구가 먼저 얼어붙는다.",
+    "paragraphs": [
+      "겨울철 고산 능선 야생동물 조사대가 설치한 적외선 트레일캠 사진이다. 무릎 높이 눈밭 너머로 길고 가느다란 허리에 긴 꼬리를 세운 거대한 흰 맹수가 서쪽 능선을 따라 미끄러지듯 걸어가고 있다.",
+      "그 발자국을 따라가던 조사원 두 명은 바위 그늘에서 발자국이 허공으로 끊긴 지점을 발견했고, 장비 가방 속 쇠붙이들이 모두 강한 자성을 띤 채 달라붙어 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/baihu.webp",
+    "caption": "고구려 강서대묘 서벽 〈백호도〉 모사 도판(《조선고적도보》, 1915, Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "백호(白虎)는 동아시아 사신(四神) 중 서쪽 방위를 맡는 신수로, 오행의 금(金)과 가을, 강직한 무위(武威)를 상징한다.",
+          "서쪽 밤하늘 일곱 별자리(서방칠수)에서 비롯되어 흰 털과 긴 몸통, 날개 같은 갈기를 휘날리는 신령한 호랑이로 묘사되며, 도둑과 역병·악귀를 물리치는 벽사 영수로 쓰였다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "서쪽 밤하늘의 일곱 별자리(서방칠수)에서 유래했으며, 고구려 강서대묘 서벽 벽화에서는 일반 호랑이보다 목과 몸통이 길고 날개 같은 갈기가 휘날리는 신령한 모습으로 그려졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "풍수지리의 ‘우백호’로 명당의 오른쪽을 수호하며, 민간에서는 도둑과 역병, 악귀를 쫓는 강력한 벽사(辟邪)의 영수로 여겨 대문이나 무덤 서벽에 새겼다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "사방신 계열 작품과 게임에서 강철·바람·무력을 관장하는 흰 영수로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "한국민족문화대백과사전 — 사신도(四神圖)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0025799"
+      },
+      {
+        "label": "Wikipedia — White Tiger (mythology)",
+        "url": "https://en.wikipedia.org/wiki/White_Tiger_(mythology)"
+      }
+    ]
+  }
+}

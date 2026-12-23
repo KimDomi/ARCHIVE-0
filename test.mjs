@@ -1,15 +1,23 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadSourceEntries } from './data/load-entries.mjs';
 import {
-  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
-  CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
+  CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
+  mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
 } from './dist/entries.js';
 import { PLATE_DIMS } from './dist/plate-dims.js';
 import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 
+const SOURCE_ENTRIES = loadSourceEntries();
+const SOURCE_MAP = new Map(SOURCE_ENTRIES.map((e) => [e.id, e]));
+const SOURCE_READY = SOURCE_ENTRIES.filter((e) => e.ready && !e.hidden);
+
+assert.ok(DATA_VERSION && typeof DATA_VERSION === 'string', 'Expected non-empty DATA_VERSION');
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
+assert.equal(ENTRIES.length, SOURCE_ENTRIES.length, 'Built dist/entries.js count must match data/entries/*.json (run npm run build-data)');
 assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
 assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
 assert.equal(CASE_TYPES.length, 5, 'Expected 5 canonical observation case types');
@@ -36,8 +44,24 @@ const tagSet = new Set(UNIFIED_TAGS);
 assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.length);
 assert.equal(tagSet.size, 28, 'Expected 28 unified tags (13 culture + 13 type + 2 trait)');
 
-for (const e of ENTRIES) {
+// Verify split search-body.json artifact and load it into runtime search index
+const searchBodyPath = path.join('dist', 'data', 'search-body.json');
+assert.ok(fs.existsSync(searchBodyPath), 'Missing built dist/data/search-body.json (run npm run build-data)');
+const searchBodyMap = JSON.parse(fs.readFileSync(searchBodyPath, 'utf8'));
+assert.equal(Object.keys(searchBodyMap).length, SOURCE_ENTRIES.length, 'search-body.json entry count mismatch');
+assert.equal(hasBodySearchIndex(), false, 'Body search index should start unloaded');
+setBodySearchIndex(searchBodyMap);
+assert.equal(hasBodySearchIndex(), true, 'Body search index should be marked loaded after setBodySearchIndex');
+
+for (const e of SOURCE_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
+  assert.ok(ENTRY_MAP.has(e.id), `Missing index entry for ${e.id} in dist/entries.js`);
+  const detailPath = path.join('dist', 'data', 'entries', `${e.id}.json`);
+  assert.ok(fs.existsSync(detailPath), `Missing built detail file ${detailPath}`);
+  const detailObj = JSON.parse(fs.readFileSync(detailPath, 'utf8'));
+  assert.equal(detailObj.id, e.id, `Detail JSON id mismatch on ${e.id}`);
+  assert.ok(typeof searchBodyMap[e.id] === 'string', `Missing search-body text for ${e.id}`);
+
   assert.ok(VALID_CASE_TYPE_IDS.has(e.caseType), `Invalid or missing caseType "${e.caseType}" on ${e.id}`);
   assert.ok(Array.isArray(e.culture) && e.culture.length >= 1, `Missing culture array on ${e.id}`);
   if (e.aliases !== undefined) {
@@ -57,13 +81,13 @@ for (const e of ENTRIES) {
   assert.ok(Array.isArray(e.relations) && e.relations.length <= 4, `Expected 0-4 relations on ${e.id}, got ${e.relations?.length}`);
   const seenTargets = new Set();
   for (const rel of e.relations) {
-    assert.ok(ENTRY_MAP.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
+    assert.ok(SOURCE_MAP.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
     assert.ok(!seenTargets.has(rel.targetId), `Duplicate relation targetId "${rel.targetId}" on ${e.id}`);
     seenTargets.add(rel.targetId);
     assert.ok(RELATION_TYPES[rel.type], `Invalid relation type "${rel.type}" on ${e.id}`);
     assert.ok(CERTAINTY_LEVELS[rel.confidence], `Invalid relation confidence "${rel.confidence}" on ${e.id}`);
     assert.ok(rel.note && rel.note.trim().length >= 15, `Relation note too short on ${e.id} -> ${rel.targetId}`);
-    const rev = ENTRY_MAP.get(rel.targetId)?.relations?.find((r) => r.targetId === e.id);
+    const rev = SOURCE_MAP.get(rel.targetId)?.relations?.find((r) => r.targetId === e.id);
     assert.ok(rev, `Missing symmetric reverse relation ${rel.targetId} -> ${e.id}`);
     assert.equal(rev.confidence, rel.confidence, `Confidence mismatch ${e.id} (${rel.confidence}) <-> ${rel.targetId} (${rev.confidence})`);
     const inverseValid = (
@@ -100,9 +124,14 @@ for (const e of ENTRIES) {
   for (const r of e.blue.refs) {
     assert.match(r.url, /^https?:\/\//, `Invalid ref URL on ${e.id}`);
   }
+
+  // Verify mergeEntryDetail hydrates index entry cleanly
+  const hydrated = mergeEntryDetail(e.id, detailObj);
+  assert.equal(hydrated.detailLoaded, true, `mergeEntryDetail must set detailLoaded=true on ${e.id}`);
+  assert.equal(hydrated.blue.sections.length, 4, `mergeEntryDetail must hydrate blue.sections on ${e.id}`);
 }
 
-for (const e of ENTRIES) {
+for (const e of SOURCE_ENTRIES) {
   const requiredMedia = [e.red.image, `media/thumbs/${e.id}-red.webp`];
   if (e.blue?.image) {
     requiredMedia.push(e.blue.image, `media/thumbs/${e.id}-blue.webp`);
@@ -118,7 +147,7 @@ for (const e of ENTRIES) {
   }
 }
 
-const allRelations = READY_ENTRIES.flatMap((e) => e.relations.filter((r) => VALID_ENTRY_IDS.has(r.targetId)));
+const allRelations = SOURCE_READY.flatMap((e) => e.relations.filter((r) => VALID_ENTRY_IDS.has(r.targetId)));
 const similarRatio = allRelations.filter((r) => r.type === 'similar_to').length / allRelations.length;
 const uncertainRatio = allRelations.filter((r) => r.confidence === 'uncertain').length / allRelations.length;
 assert.ok(similarRatio <= 0.15, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep <= 15%`);

@@ -1,8 +1,12 @@
+import { loadSourceEntries } from './data/load-entries.mjs';
 import {
-  ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
   REGIONS, CASE_TYPES
-} from './dist/entries.js';
+} from './data/schema.mjs';
+
+const ENTRIES = loadSourceEntries();
+const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);
+const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden);
 
 const readyFalse = ENTRIES.filter((e) => !e.ready);
 console.log('=== ARCHIVE 0 LIVE STATS ===');

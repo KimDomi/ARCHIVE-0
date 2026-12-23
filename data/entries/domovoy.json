@@ -1,0 +1,97 @@
+{
+  "id": "domovoy",
+  "no": 199,
+  "nameKo": "도모보이",
+  "nameEn": "Domovoy",
+  "nameOrig": "Домовой",
+  "aliases": [
+    "도모비크",
+    "데두슈카",
+    "Domovoi",
+    "Domovik"
+  ],
+  "region": "europe",
+  "regionLabel": "SLAVIC",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "정령",
+    "변신",
+    "괴담"
+  ],
+  "summary": "난로 뒤와 문지방, 다락방 어둠 속에 숨어 살며 집안을 돌보기도 하고 화가 나면 가구를 두드리고 잠든 이의 가슴을 누른다는 슬라브의 가택 정령.",
+  "culture": [
+    "동슬라브·러시아·우크라이나 민속"
+  ],
+  "origin": {
+    "firstRecorded": "17~19세기 러시아 민속 채록(블라디미르 달·알렉산드르 아파나시예프) 및 이반 빌리빈 삽화(1934)",
+    "culture": "슬라브 조상령·화덕 수호 가택 신앙",
+    "spread": "러시아·우크라이나·벨라루스 및 동유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "vodyanoy",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "슬라브 자연·가택 정령 체계에서 물과 집안을 각각 관장하는 대응 정령"
+    }
+  ],
+  "relatedIds": [
+    "vodyanoy"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/domovoy.webp",
+    "epigraph": "집을 떠날 땐 마른 재를 남기지 말고 반드시 데려가라.",
+    "paragraphs": [
+      "철거 예정인 오래된 목조 농가 부엌에 남겨 둔 움직임 감지 카메라에 벽돌 난로 뒤 그늘이 찍혔다. 무릎 높이의 털북숭이 작은 노인이 재투성이 손으로 아궁이 문고리를 꽉 쥔 채 웅크리고 있다.",
+      "집주인은 이사할 때 일부러 부엌 빗자루를 두고 떠났다고 했고, 철거반이 난로를 헐기 시작한 날 밤 불씨조차 남기지 않은 화재가 두 번 연달아 났다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/domovoy.webp",
+    "caption": "이반 빌리빈 〈도모보이〉(1934) — 집안 어둠 속 촛불 곁에 나타난 털북숭이 가택 정령 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "도모보이(Домовой)는 동슬라브 민속에서 집안의 화덕 뒤나 문지방 아래, 다락방에 거주하며 가족과 가축을 수호하는 작은 가택 정령이다.",
+          "온몸이 부드럽거나 덥수룩한 털로 덮인 작은 늙은 남자의 모습(또는 집주인을 닮은 얼굴이나 고양이·개 형상)으로 나타나, 화가 나면 가구를 두드리고 잠든 이의 가슴을 누른다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "슬라브어로 ‘집’을 뜻하는 ‘돔(дом)’에서 유래했으며, 친근하게는 ‘할아버지(데두슈카)’나 ‘집주인(호자인)’이라 불렸다. 고대 슬라브의 조상 숭배와 화덕 신앙에서 비롯되어, 집을 새로 짓거나 이사를 갈 때는 반드시 빗자루나 숯불을 옮기며 도모보이를 새집으로 정중히 초대하는 의식을 치렀다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "집안이 청결하고 가족이 화목하면 가축을 돌보고 위험을 미리 알려 주지만, 집을 어지럽히거나 욕설을 일삼으면 밤마다 그릇을 깨뜨리고 잠든 사람의 가슴을 짓눌러 가위눌림을 일으킨다. 잠결에 부드러운 털손으로 쓰다듬으면 길조, 차갑고 거친 손으로 누르면 집안에 불행이나 죽음이 닥칠 흉조로 해석됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "스코틀랜드의 브라우니(Brownie)나 북유럽의 니스(Nisse)와 함께 유럽 대표 가택 요정으로 꼽히며, 러시아 애니메이션 《도모뵤노크 쿠쟈》와 《위쳐》·《던전 앤 드래곤》·슬라브 판타지 소설에서 친숙하면서도 까다로운 집안 수호령으로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Ivan Bilibin, Domovoi (1934)",
+        "url": "https://commons.wikimedia.org/wiki/File:Domovoi_Bilibin.jpg"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Domovoy",
+        "url": "https://www.britannica.com/topic/domovoy"
+      },
+      {
+        "label": "Wikipedia — Domovoy",
+        "url": "https://en.wikipedia.org/wiki/Domovoy"
+      }
+    ]
+  }
+}

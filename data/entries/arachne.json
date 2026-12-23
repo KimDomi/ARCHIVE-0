@@ -1,0 +1,90 @@
+{
+  "id": "arachne",
+  "no": 323,
+  "nameKo": "아라크네",
+  "nameEn": "Arachne",
+  "nameOrig": "Ἀράχνη",
+  "aliases": [
+    "Arachne",
+    "거미 여인"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "괴수",
+    "변신"
+  ],
+  "summary": "베짜기 솜씨로 아테나에게 도전했다가 저주를 받아 거미로 변해 영원히 실을 뽑게 되었다는 그리스 신화의 직조 괴수.",
+  "culture": [
+    "그리스·로마 신화"
+  ],
+  "origin": {
+    "firstRecorded": "베르길리우스 《농경시》 및 오비디우스 《변신 이야기》 제6권 (기원전 1세기~기원후 1세기)",
+    "culture": "고대 그리스·로마 신화 (리디아 지역 배경)",
+    "spread": "지중해권 및 서구 문학·미술 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "jorogumo",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "여인과 거미가 결합되어 실로 상대를 얽매는 동서양 거미 괴이 모티프의 대표적 대응 사례"
+    }
+  ],
+  "relatedIds": [
+    "jorogumo"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/arachne.webp",
+    "epigraph": "신을 능가한 손끝은 끝내 제 배에서 실을 뽑았다.",
+    "paragraphs": [
+      "폐업한 석조 방직공장 철거 전 점검 기록이다. 천장 대들보 사이로 강철선 같은 거미줄이 얽혀 있었고, 필름 사진 한 컷엔 낡은 베틀에 엎드린 여인의 상반신 아래로 부푼 검은 거미 복부와 여덟 다리가 기둥을 움켜쥔 모습이 찍혔다.",
+      "철거는 사흘 미뤄졌고, 작업이 재개된 날 천장엔 빈 허물과 잘린 실타래만 늘어져 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/arachne.webp",
+    "caption": "안토니오 템페스타 《아테나에 의해 거미로 변하는 아라크네》(1606, LACMA 소장) 동판화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아라크네(Arachne)는 그리스·로마 신화에서 지혜와 직조의 여신 아테나에게 베짜기 솜씨로 도전했다가 저주를 받아 거미로 변한 리디아의 직조공이자 신화적 변신 존재다.",
+          "고전 문학에서는 머리와 몸이 오그라들어 배에서 실을 뽑아내는 거미로 묘사되었으며, 중세 이후 회화와 판화에서는 여인의 상반신과 거대한 거미의 하반신·여덟 다리가 결합된 반인반거미 도상으로 널리 그려졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 그리스어 ‘아라크네(ἀράχνη)’는 문자 그대로 ‘거미’를 뜻하며, 오늘날 거미강을 뜻하는 생물학 분류명 ‘아라크니다(Arachnida)’와 거미 공포증(Arachnophobia)의 직접적 어원이 되었다. 베르길리우스의 《농경시》에 짧게 언급된 뒤, 오비디우스의 《변신 이야기》 제6권에서 서사가 완성되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "염색공의 딸 아라크네는 자신의 직조 실력이 아테나보다 낫다고 공언하자, 노파로 변장해 경고하던 아테나가 정체를 드러내며 경합이 벌어졌다. 아테나가 신들의 위엄을 짠 반면 아라크네는 제우스 등 신들의 부도덕한 변신과 기만을 흠잡을 데 없이 직조했고, 분노한 아테나가 베틀을 부수자 아라크네가 목을 매려 했다. 아테나는 그녀를 살려 두는 대신 약초 즙을 뿌려 거미로 바꾸어 영원히 허공에 매달려 실을 잣게 했다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "단테 《신곡》 연옥편에서 오만의 본보기로 등장한 이래 디에고 벨라스케스의 명화 〈실 잣는 여인들〉로 재조명됐으며, 현대 판타지 RPG와 게임에서는 조로구모와 함께 반인반거미 몬스터의 대표 원형으로 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Arachne",
+        "url": "https://en.wikipedia.org/wiki/Arachne"
+      },
+      {
+        "label": "LACMA — Athena Changing Arachne into a Spider",
+        "url": "https://commons.wikimedia.org/wiki/File:Athena_Changing_Arachne_into_a_Spider_LACMA_65.37.138.jpg"
+      }
+    ]
+  }
+}

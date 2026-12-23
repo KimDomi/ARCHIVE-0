@@ -1,0 +1,86 @@
+{
+  "id": "orthrus",
+  "no": 208,
+  "nameKo": "오르트로스",
+  "nameEn": "Orthrus",
+  "nameOrig": "Ὄρθρος",
+  "aliases": [
+    "오르토스",
+    "오르투스",
+    "Orthos"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "괴수",
+    "키메라"
+  ],
+  "summary": "두 개의 사나운 개 머리와 뱀이 꿈틀거리는 꼬리를 지니고 거인 게리온의 붉은 소 떼를 지키다 헤라클레스에게 쓰러진 그리스 신화의 쌍두 번견.",
+  "culture": [
+    "고대 그리스 신화"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 《신통기》(기원전 7세기) 및 기원전 6세기 아티카 적회식 도기(에우프로니오스 킬릭스)",
+    "culture": "고대 그리스 헤라클레스 12과업 및 티폰·에키드나 괴수 계보",
+    "spread": "그리스·로마 고전 문학 및 서구 판타지 도감",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/orthrus.webp",
+    "epigraph": "하나의 목에서 두 주둥이가 동시에 짖었다.",
+    "paragraphs": [
+      "해안 목초지에서 가축 습격 신고가 접수된 밤, 농장주가 울타리 너머를 비춘 스마트폰 사진이다.",
+      "안개 속 목책 바깥에 대형 맹견 체격의 어두운 개과 짐승이 목에서 두 갈래로 갈라진 머리를 낮게 숙여 으르렁거리고 있었고, 등 뒤로 뻗은 매끈한 꼬리 끝은 뱀처럼 고개를 쳐든 채 좌우로 흔들렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/orthrus.webp",
+    "caption": "기원전 500년경 에우프로니오스 작 아티카 적회식 도기(뮌헨 고대유물박물관 2620) — 헤라클레스에게 쓰러진 쌍두 번견 오르트로스 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "오르트로스(Ὄρθρος, 또는 오르토스)는 그리스 신화에서 티폰과 에키드나 사이에서 태어난 두 머리의 거대한 사냥개이자 거인 게리온의 붉은 소 떼를 지키던 번견이다.",
+          "저승 파수견 케르베로스의 형제로서 사나운 두 개의 개 머리와 살아 꿈틀거리는 뱀 꼬리를 지닌 모습으로 고대 그리스 도기화에 그려졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 고대 그리스어로 ‘이른 새벽’을 뜻하는 ‘오르트로스(ὄρθρος)’와 연결되며, 비교신화학에서는 인도 《리그베다》의 폭풍 악마 브리트라(Vṛtra)와 어원을 공유한다는 설도 제기된다. 헤시오도스의 《신통기》에서 스핑크스와 네메아의 사자의 아비로도 언급된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "오르트로스는 세상의 서쪽 끝 에리테이아 섬에서 세 몸의 거인 게리온의 붉은 소 떼를 지키는 번견이었다. 헤라클레스의 열 번째 과업 때 소 떼를 훔치러 온 헤라클레스에게 덤벼들었으나, 올리브 나무 몽둥이에 두 머리를 강타당해 목동 에우리티온과 함께 최후를 맞았다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "케르베로스의 동생이자 쌍두 사냥개라는 선명한 특징 덕분에 《여신전생》·《페르소나》·《파이널 판타지》·《던전 앤 드래곤》 등 수많은 RPG 게임에서 화염이나 명계 속성의 쌍두 마수로 꾸준히 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Euphronios Cup, Orthrus (Staatliche Antikensammlungen 2620)",
+        "url": "https://commons.wikimedia.org/wiki/File:Orthos_Staatliche_Antikensammlungen_2620.jpg"
+      },
+      {
+        "label": "Wikisource — Hesiod, Theogony",
+        "url": "https://en.wikisource.org/wiki/Theogony"
+      },
+      {
+        "label": "Wikipedia — Orthrus",
+        "url": "https://en.wikipedia.org/wiki/Orthrus"
+      }
+    ]
+  }
+}

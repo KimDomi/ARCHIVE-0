@@ -1,0 +1,85 @@
+{
+  "id": "camazotz",
+  "no": 79,
+  "nameKo": "카마소츠",
+  "nameEn": "Camazotz",
+  "nameOrig": "Camazotz",
+  "region": "americas",
+  "regionLabel": "MESOAMERICA",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "악마",
+    "괴수"
+  ],
+  "summary": "지하세계 시발바의 칠흑 같은 박쥐의 집을 지키며 칼날처럼 날카로운 주둥이로 영웅의 머리를 베어 갔다는 고대 마야의 죽음의 박쥐 신.",
+  "culture": [
+    "고대 마야 신화 및 《포폴 부(Popol Vuh)》 지하계 전승"
+  ],
+  "origin": {
+    "firstRecorded": "키체 마야 성전 《포폴 부(Popol Vuh)》(구전 전승·16세기 알파벳 채록 및 프란시스코 히메네스 필사본)",
+    "culture": "고전기 마야·메소아메리카 동굴·야간·참수 제의와 박쥐 숭배",
+    "spread": "과테말라·치아파스·온두라스 코판 유적 및 사포텍 박쥐 신 도상권",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/camazotz.webp",
+    "epigraph": "동굴 천장 날갯짓이 멎거든 목덜미부터 가려라.",
+    "paragraphs": [
+      "석회암 수직 동굴 하층부 바닥으로 굴러떨어진 동료 대원의 노란 헬멧은 예리한 날붙이로 벤 듯 턱끈이 말끔히 절단돼 있었다. 초음파 거리 센서가 0.2미터 오차를 띄우며 멎은 직후였다.",
+      "조명이 천장 종유석 틈을 스친 찰나, 날개폭 3미터가 넘는 검은 피막 덩어리가 바위 벽면에 매달린 채 아래를 내려다보고 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/camazotz.webp",
+    "caption": "독일 마야학자 에두아르트 젤러 《멕시코와 중앙아메리카의 고대 유물·역법 연구》(1904)에 수록된 마야 박쥐 신(소츠) 토기 모사도 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "카마소츠(Camazotz)는 키체 마야족의 신화서 《포폴 부(Popol Vuh)》에 등장하는 밤과 동굴, 희생 제의, 그리고 갑작스러운 죽음을 상징하는 거대 박쥐 괴신이다.",
+          "거대한 박쥐의 날개와 칼날 같은 주둥이를 지닌 채 한 손에는 제물용 흑요석 칼, 다른 손에는 인간의 머리를 쥔 모습으로 도자기·부조에 새겨졌으며, 지하세계 ‘시발바(Xibalba)’의 가장 치명적인 관문을 다스렸다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 키체 마야어로 ‘죽음·파멸’을 뜻하는 ‘카메(kame)’와 ‘박쥐’를 뜻하는 ‘소츠(sotz')’가 합쳐져 ‘죽음의 박쥐(Death Bat)’를 의미한다. 실제로 중남미 서식 대형 육식성 창코박쥐(*Chrotopterus auritus*) 또는 흡혈박쥐에서 모티프를 얻은 것으로 보이며, 오아하카 지역의 사포텍 문명과 코판 마야 유적에서 동굴과 야간 희생의 신으로 오랫동안 숭배됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《포폴 부》에서 마야의 쌍둥이 영웅 후나푸와 슈발란케는 시발바 군주들이 내린 시련을 견디기 위해 좁고 어두운 ‘박쥐의 집(Zotzilaha)’에서 취침용 바람총 속으로 숨어들어 하룻밤을 버틴다. 그러나 동이 트려는지 살피려 후나푸가 바람총 밖으로 머리를 살짝 내민 순간, 어둠 속에서 덮친 카마소츠가 그의 머리를 단숨에 베어 구기 경기장 공으로 걸어 버렸으며, 동생 슈발란케가 거북 등껍질과 호박으로 형의 가짜 머리를 빚어 되살려 냈다는 기이한 일화가 전한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "메소아메리카 신화를 다룬 판타지와 게임에서 거대 박쥐 군주 또는 지하 동굴의 암살자로 폭넓게 등장한다. 온라인 게임 《스마이트(SMITE)》의 플레이어블 신, 《페이트/그랜드 오더》의 묵시록적 존재, 그리고 배트맨의 마야풍 디자인 모티프 등 대중문화 속 박쥐 신화의 대표 원형으로 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Popol Vuh",
+        "url": "https://en.wikipedia.org/wiki/Popol_Vuh"
+      },
+      {
+        "label": "Wikipedia — Camazotz",
+        "url": "https://en.wikipedia.org/wiki/Camazotz"
+      },
+      {
+        "label": "위키백과 — 카마소츠",
+        "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A7%88%EC%86%8C%EC%B8%A0"
+      },
+      {
+        "label": "Wikimedia Commons — 젤러 《중앙아메리카 고대 유물》 마야 박쥐 신(1904)",
+        "url": "https://commons.wikimedia.org/wiki/File:Mexican_and_Central_American_antiquities,_calendar_systems,_and_history;_(1904)_(14594695129).jpg"
+      }
+    ]
+  }
+}

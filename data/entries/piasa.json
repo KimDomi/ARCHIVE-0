@@ -1,0 +1,81 @@
+{
+  "id": "piasa",
+  "no": 318,
+  "nameKo": "피아사",
+  "nameEn": "Piasa",
+  "nameOrig": "Païssa",
+  "aliases": [
+    "피아사 새",
+    "인면익룡"
+  ],
+  "region": "americas",
+  "regionLabel": "AMERICAS",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "드래곤",
+    "키메라"
+  ],
+  "summary": "사슴의 뿔과 수염 난 사람의 얼굴, 비늘 몸통, 거대한 날개, 몸을 휘감는 긴 꼬리를 지닌 채 미시시피강 절벽 암각화로 기록된 북미 원주민의 식인 괴수.",
+  "culture": [
+    "북미 원주민 민속(일리니·마이애미족)"
+  ],
+  "origin": {
+    "firstRecorded": "자크 마르케트 신부 1673년 미시시피강 탐험 일지 및 윌리엄 맥애덤스 판화(1887)",
+    "culture": "북미 미시시피강 유역 일리니족(Illiniwek) 암각화·수중표범(Underwater Panther) 전승",
+    "spread": "미국 일리노이 알턴 및 미시시피강 상류",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/piasa.webp",
+    "epigraph": "절벽에 그려진 뿔 달린 날개가 카누 위로 발톱을 내렸다.",
+    "paragraphs": [
+      "강폭 1킬로미터의 하천 상공을 가로질러 사슴 뿔을 단 날개 생물이 몸통 두 배 길이의 비늘 꼬리를 휘감고 저공으로 스쳐 지나갔다.",
+      "야간 선박 갑판에서 그 그림자가 사라지는 쪽을 추적해 다음 날 절벽 아래 낡은 광산 갱도 입구를 살폈을 땐, 사람 몸통 폭만 한 맹금류 발톱 자국 옆에 뜯긴 사슴 뼈들만 흩어져 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/piasa.webp",
+    "caption": "윌리엄 맥애덤스(William McAdams)의 1887년 저서 《고대 민족의 기록》 동판화 〈피아사(THE PIASA)〉 — 사슴 뿔, 수염 난 얼굴, 날개와 긴 꼬리를 지닌 괴수 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "피아사(Piasa, ‘인간을 삼키는 새’)는 북미 일리노이주 미시시피강 석회암 절벽 암각화로 기록된 원주민 전승의 식인 괴수이다.",
+          "사슴의 뿔과 붉은 눈, 수염 난 사람의 얼굴에 비늘 덮인 몸, 거대한 날개와 독수리 발톱, 온몸을 휘감고 다리 사이로 빠져나오는 긴 물고기·용 꼬리를 지닌 복합 괴수로 기록됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1673년 프랑스 탐험가 자크 마르케트 신부가 미시시피강을 내려가다 절벽에 붉은색·녹색·검은색으로 선명히 그려진 두 마리의 괴수 암각화를 목격하고 상세히 기록한 것이 최초의 문헌이다. 원본 암각화는 19세기 채석 작업으로 소실되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "사슴의 뿔, 붉은 눈, 수염 난 얼굴, 비늘로 덮인 몸, 독수리 발톱, 그리고 온몸을 휘감아 다리 사이로 빠져나오는 긴 물고기 꼬리를 지녔다고 묘사된다. 일리니족 전설에서는 추장 와토가가 독화살로 이 식인 괴수를 퇴치했다고 전해지며, 북미 원주민의 ‘수중 표범’ 신앙과 연결된다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "알턴 절벽에 대형 복원 벽화가 그려져 지역 상징이 되었으며, 북미 대표 드래곤형 키메라로 신화 백과와 창작물에 널리 소개된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Piasa",
+        "url": "https://en.wikipedia.org/wiki/Piasa"
+      },
+      {
+        "label": "Wikimedia Commons — McAdams (1887) The Piasa",
+        "url": "https://commons.wikimedia.org/wiki/File:McAdams(1887)-p007-Piasa.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "tokoloshe",
+  "no": 201,
+  "nameKo": "토콜로시",
+  "nameEn": "Tokoloshe",
+  "nameOrig": "Tikoloshe",
+  "aliases": [
+    "티콜로시",
+    "힐리",
+    "Tikoloshe",
+    "Thokolosi"
+  ],
+  "region": "africa",
+  "regionLabel": "SOUTHERN AFRICA",
+  "caseType": "entity",
+  "tags": [
+    "아프리카",
+    "악마",
+    "정령",
+    "괴담"
+  ],
+  "summary": "입에 자갈을 물면 모습을 감추고 밤마다 침대 밑으로 기어들어 잠든 사람의 숨을 조르거나 저주를 퍼뜨린다는 남아프리카 줄루·코사 전승의 소형 악령.",
+  "culture": [
+    "남아프리카 줄루(Zulu)·코사(Xhosa) 민속"
+  ],
+  "origin": {
+    "firstRecorded": "19세기 남아프리카 식민지 민족지 채록(헨리 캘러웨이 등) 및 줄루·코사 구비 전승",
+    "culture": "남아프리카 응구니(Nguni)계 수령·주술 악령 신앙",
+    "spread": "남아프리카공화국·레소토·에스와티니·짐바브웨 등 남부 아프리카 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/tokoloshe.webp",
+    "epigraph": "왜 이곳 사람들은 유독 잠자리를 높게 띄워 두는가?",
+    "paragraphs": [
+      "농촌 가옥 방범 카메라가 벽돌을 괴어 높인 침대 밑을 비추고 있다. 어둠 속 바닥에 무릎 높이의 털북숭이 작은 그림자가 웅크려 긴 손가락으로 침대 틀을 더듬다가, 입에서 젖은 조약돌 하나를 떨어뜨린 순간 모습째 사라졌다.",
+      "집주인은 “어른 눈엔 안 보여도 아이는 다 본다”며 다음 날 침대 다리 밑에 벽돌을 두 장 더 괴었다."
+    ]
+  },
+  "blue": {
+    "image": null,
+    "missingReason": "토콜로시는 남아프리카 줄루·코사족의 구비 민속과 생활 금기로 전승된 존재로, 위키미디어 공용에 검증된 고전 단독 삽화가 존재하지 않아 도판을 비워 두었다.",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "토콜로시(Tokoloshe, 코사어 Thikoloshe)는 남아프리카 줄루족과 코사족 전승에서 가장 널리 두려움의 대상이 되는 소형 물 정령이자 악령이다.",
+          "어린아이 무릎 높이의 털북숭이 원숭이나 난쟁이 모습으로 입에 마법 자갈을 물면 어른 눈에 보이지 않게 되며, 밤마다 침대 밑으로 기어들어 잠든 사람의 숨을 조른다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "코사어·줄루어에서 ‘티콜로시(Thikoloshe)’ 또는 ‘힐리(Hili)’로 불리며, 본래 강과 습지에 사는 장난기 많고 변덕스러운 물의 정령이었다가 19세기 이후 주술과 저주를 수행하는 위험한 사역령 성격이 강해졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에 따르면 토콜로시는 입에 마법의 조약돌을 물면 어른의 눈에는 보이지 않게 되며, 오직 어린아이의 눈에만 그 모습이 비친다. 키가 작기 때문에 잠든 사람의 목을 조르거나 숨을 빼앗지 못하도록 남아프리카 곳곳에서는 지금도 침대 다리 밑에 벽돌을 여러 장 괴어 잠자리를 높이는 생활 풍습이 널리 남아 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "남아프리카 공포 영화 《더 토콜로시》(2018)를 비롯해 다큐멘터리, 소설, 《던전 앤 드래곤》 계열 아프리카 신화 자료집에서 남부 아프리카 민속 호러의 대표 존재로 소개된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Tikoloshe",
+        "url": "https://en.wikipedia.org/wiki/Tikoloshe"
+      },
+      {
+        "label": "South African History Online — Tokoloshe Folklore",
+        "url": "https://www.sahistory.org.za/"
+      }
+    ]
+  }
+}

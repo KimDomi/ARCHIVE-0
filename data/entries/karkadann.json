@@ -1,0 +1,84 @@
+{
+  "id": "karkadann",
+  "no": 215,
+  "nameKo": "카르카단",
+  "nameEn": "Karkadann",
+  "nameOrig": "کرگدن",
+  "aliases": [
+    "카르카잔",
+    "페르시아 외뿔수",
+    "Karkadan",
+    "Kargadan"
+  ],
+  "region": "middle-east",
+  "regionLabel": "PERSIA · ARABIA",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "괴수",
+    "키메라"
+  ],
+  "summary": "이마에 솟은 거대한 검은 외뿔 하나로 코끼리를 들이받아 꿰고 다니다가 기름이 눈에 흘러내려야 비로소 멈춘다는 페르시아·아라비아의 흉포한 거수.",
+  "culture": [
+    "페르시아·아라비아·인도 이슬람 중세 박물지 전승"
+  ],
+  "origin": {
+    "firstRecorded": "10세기 이븐 파들란 여행기 · 11세기 알비루니 《인도지》 및 13세기 알카즈위니 《피조물의 경이》",
+    "culture": "중세 페르시아·아라비아 박물지 및 《천일야화》 외뿔 거수 전승",
+    "spread": "페르시아·아라비아·무굴 인도 및 유럽 유니콘 전설 형성에 영향",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/karkadann.webp",
+    "epigraph": "검은 외뿔 앞에선 들소 떼조차 먼저 길을 비킨다.",
+    "paragraphs": [
+      "건조 지대 외곽 순찰 차량 카메라가 덤불 앞을 가로막은 짐승을 잡았다. 영양 체형에 사자 어깨와 검은 외뿔을 지닌 거수가 범퍼를 향해 고개를 숙인 찰나, 가지 위에서 산비둘기 몇 마리가 울며 날아올랐다.",
+      "그러자 짐승은 돌연 뒷걸음질 쳐 눈을 감고 엎드렸고, 새들이 흩어진 뒤에야 먼지를 남기고 사라졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/karkadann.webp",
+    "caption": "알카즈위니 《피조물의 경이》(1717년 필사본, 월터스 미술관 W.659) — 이마에 긴 외뿔을 지닌 카르카단 세밀화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "카르카단(Karkadann, کرگدن)은 중세 페르시아·아라비아와 인도 문헌에 등장하는 흉포한 외뿔 괴수다.",
+          "서유럽의 온순한 백마형 유니콘과 달리 코뿔소·물소·사자·영양의 특징이 섞인 난폭한 거수로 묘사되며, 이마의 거대한 검은 외뿔로 코끼리까지 들이받아 꿰고 다니다가 비둘기 소리에만 진정된다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "명칭은 산스크리트어 ‘카르가(khaḍga, 코뿔소·검)’와 페르시아어 ‘카르그(karg)’에서 유래했으며, 현대 페르시아어에서도 코뿔소를 뜻한다. 실제 인도코뿔소(Rhinoceros unicornis)에 대한 목격담이 이븐 파들란, 알비루니, 알카즈위니의 박물지와 《천일야화》 〈신드바드의 두 번째 항해〉를 거치며 신화적 괴수로 증폭됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《천일야화》에서는 카르카단이 거대한 코끼리를 뿔에 꿰어 머리에 이고 다니다가, 뜨거운 햇볕에 코끼리의 기름이 녹아 눈을 덮어 앞이 보이지 않게 되면 하늘에서 내려온 거대 괴조 로크(Roc)에게 둘째 채로 낚아채여 둥지로 끌려간다는 장대한 생태 사슬이 묘사된다. 반면 비둘기의 울음소리를 들으면 흉포함이 가라앉는다는 기이한 약점도 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "중세 이슬람 세밀화의 대표적 신화수로 미술사 연구에 자주 인용되며, 《던전 앤 드래곤》·《매직 더 개더링》·《파이널 판타지》 등 게임에서 페르시아계 외뿔 거수로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Walters W.659, Qazwini Manuscript (Karkadann)",
+        "url": "https://commons.wikimedia.org/wiki/File:Zakariya_ibn_Muhammad_Qazwini_-_A_Rhinoceros_-_Walters_W659112A_-_Full_Page.jpg"
+      },
+      {
+        "label": "Wikipedia — Karkadann",
+        "url": "https://en.wikipedia.org/wiki/Karkadann"
+      }
+    ]
+  },
+  "hidden": false
+}

@@ -1,0 +1,90 @@
+{
+  "id": "shango",
+  "nameKo": "샹고",
+  "nameEn": "Shango",
+  "nameOrig": "Ṣàngó",
+  "region": "africa",
+  "regionLabel": "WEST AFRICA",
+  "caseType": "entity",
+  "tags": [
+    "아프리카",
+    "신격"
+  ],
+  "summary": "요루바 신화에서 천둥과 번개, 불과 정의를 다스리는 오리샤(Orisha) 신격. 신격화된 오요 제국의 왕으로 전해지며 양날 도끼(오셰 샹고)와 벼락돌을 상징으로 지닌다.",
+  "culture": [
+    "요루바",
+    "서아프리카",
+    "아프로-아메리카"
+  ],
+  "origin": {
+    "firstRecorded": "요루바 구전 왕조 신화 · 19세기 오셰 샹고(Oshé Shango) 목조 의례 유물",
+    "culture": "나이지리아 요루바족(오요 제국)",
+    "spread": "서아프리카 요루바 신앙 → 쿠바 산테리아·브라질 칸돔블레·트리니다드 오리샤 신앙",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/shango.webp",
+    "epigraph": "거짓 맹세 위에는 마른하늘에서도 불이 떨어진다.",
+    "paragraphs": [
+      "구름 한 점 없던 오후, 폐공장 지붕 한가운데로 마른번개가 꽂혔다. 화재 감식반은 잿더미에서 녹아내린 도난 장부와 함께 양날 도끼 모양으로 갈라진 검은 벼락돌 하나를 수거했다. 진화용 소방수가 닿자마자 그 돌 주변 물만 다시 끓어올랐으나, 조사서는 단순 낙뢰 화재로 종결됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/shango.webp",
+    "caption": "나이지리아 요루바족 〈오셰 샹고(Oshé Shango)〉 의례 지팡이 (리버풀 월드 뮤지엄 소장) — CC BY-SA 3.0",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "서아프리카 요루바(Yoruba) 종교에서 천둥·번개·불·춤·정의의 심판을 관장하는 대표적 오리샤(Orisha) 신격이다.",
+          "도상에서는 머리 위에 양날 도끼(오셰 샹고)를 이고 있는 형상으로 표현되며, 붉은색과 흰색 구슬·북소리·벼락돌(에둔 아라, edun ara)이 그의 임재를 상징한다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "요루바 구전 역사에 따르면 샹고는 본래 오요(Oyo) 제국의 제3대 또는 제4대 왕(알라핀)으로 실존했던 호전적이고 강력한 통치자였다.",
+          "생전 번개를 불러내는 주술을 다루다 비극적 최후를 맞은 뒤 신격화되었으며, 대서양 노예무역을 거쳐 쿠바 산테리아와 브라질 칸돔블레에서도 핵심 신격으로 숭배된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에서 샹고는 거짓말쟁이와 도둑, 맹세를 어긴 자에게 하늘에서 벼락돌을 던져 응징하는 준엄한 심판자로 묘사된다.",
+          "번개가 떨어진 자리에서 발견되는 신석기 시대 마제석기를 샹고가 던진 벼락돌(에둔 아라)로 여겨 신단에 모시며, 동시에 쌍둥이의 수호자이자 생명력과 풍요를 주는 신격으로도 기린다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "아프리카계 디아스포라 문학과 현대 판타지·그래픽노블에서 번개와 북소리를 다루는 카리스마 넘치는 전사 신으로 자주 등장한다.",
+          "비교신화학에서는 북유럽의 토르, 그리스의 제우스와 함께 세계 각지의 뇌신(雷神) 원형을 비교할 때 빠지지 않는 사례로 다뤄진다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopaedia Britannica — Shango",
+        "url": "https://www.britannica.com/topic/Shango"
+      },
+      {
+        "label": "Shango — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shango"
+      },
+      {
+        "label": "Wikimedia Commons — Shango staff, World Museum Liverpool",
+        "url": "https://commons.wikimedia.org/wiki/File:Shango_staff,_oshe_Shango,_World_Museum_Liverpool.JPG"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 346,
+  "ready": true,
+  "aliases": [
+    "산고",
+    "창고",
+    "Sango",
+    "Changó"
+  ],
+  "relatedIds": []
+}

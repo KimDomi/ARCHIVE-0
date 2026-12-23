@@ -1,0 +1,85 @@
+{
+  "id": "thunderbird",
+  "no": 21,
+  "nameKo": "선더버드",
+  "nameEn": "Thunderbird",
+  "nameOrig": "Thunderbird",
+  "region": "americas",
+  "regionLabel": "NORTH AMERICA",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "괴조"
+  ],
+  "summary": "거대한 날갯짓으로 천둥과 폭풍을 일으키며 하늘을 수호하는 북미 원주민 신화의 전설적 거대 맹금.",
+  "culture": [
+    "북미 원주민 공통 전승"
+  ],
+  "origin": {
+    "firstRecorded": "북미 원주민 구전 · 19세기 민족학국 도판 기록",
+    "culture": "북아메리카 원주민 신화",
+    "spread": "태평양 북서부 연안·대평원·오대호",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "roc",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "하늘을 뒤덮을 만큼 거대한 맹금류 괴조라는 핵심 외형·전승 도상이 겹쳐 서로 혼동·병치되기 쉬움"
+    }
+  ],
+  "relatedIds": [
+    "roc"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/thunderbird.webp",
+    "epigraph": "날갯짓 한 번에 고래가 산꼭대기로 올라왔다.",
+    "paragraphs": [
+      "바다가 보이지 않는 내륙 정상 숲에서 젖은 해조류와 고래 뼈가 수거된 밤, 능선을 따라 마른번개가 연쇄로 내리꽂혔다. 산불 감시탑 당직자는 굉음에 밖을 내다보았다.",
+      "보랏빛 번개가 먹구름을 가른 찰나, 산등성이 전체를 덮을 검은 맹금의 두 날개가 구름 아래 펼쳐져 있었다. 폭풍은 십 분 만에 멎었으나 무전기는 잡음만 내뱉었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/thunderbird.webp",
+    "caption": "하이다족 쌍두 선더버드 전통 문양 도판 — 스미스소니언 민족학국 연보(1888) 수록 원주민 미술 기록 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "선더버드(Thunderbird, 천둥새)는 북아메리카 전역의 여러 원주민 부족(태평양 북서부 연안, 대평원, 오대호 일대 등) 신화에 공통적으로 등장하는 거대한 영적 조류다. 단순한 괴수를 넘어 하늘과 폭풍, 비를 관장하는 강력한 신격이자 수호령으로 숭배된다.",
+          "거대한 독수리나 매를 닮은 형상에 부족에 따라 뿔이나 깃털 장식을 더한 모습으로 토템 기둥 꼭대기에 새겨지며, 날갯짓으로 천둥과 먹구름을 일으키고 눈이나 부리에서 번개를 뿜는다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘선더버드’라는 이름은 날갯짓 소리에서 천둥이 울리고 눈을 깜빡이거나 부리를 열 때 번개가 뿜어져 나온다는 원주민 전승에서 비롯되었다. 태평양 북서부 부족의 토템폴 최상단에 새겨지는 대표적 상징 가운데 하나이며, 지역에 따라 폭풍을 부르는 거대한 독수리나 매의 형상으로 묘사된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승 속에서 선더버드는 하늘의 질서를 지키며 땅과 물 아래에 도사린 사악한 정령·괴수들과 맞서는 존재다. 19세기 이후 미국과 캐나다 각지에서 하늘을 가리는 초대형 새를 보았다는 목격담이 이어지면서, 신화적 존재인 동시에 현대 미확인생물학(크립티드) 영역에서도 널리 거론된다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "현대 대중문화에서는 《포켓몬스터》의 전설의 포켓몬 ‘썬더’와 토템 모티프의 ‘네이티오’, 《디지몬》 시리즈의 ‘선더버드몬’, 그리고 게임 《레인보우 식스 시즈》의 원주민 출신 오퍼레이터 코드명 ‘선더버드’ 등 수많은 작품에 번개와 수호의 상징으로 변주되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "The Canadian Encyclopedia — Thunderbird",
+        "url": "https://www.thecanadianencyclopedia.ca/en/article/thunderbird"
+      },
+      {
+        "label": "Wikipedia — Thunderbird (mythology)",
+        "url": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
+      }
+    ]
+  }
+}

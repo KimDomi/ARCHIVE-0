@@ -1,0 +1,102 @@
+{
+  "id": "vetala",
+  "no": 49,
+  "nameKo": "베탈라",
+  "nameEn": "Vetala",
+  "nameOrig": "वेताल",
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "언데드",
+    "유령",
+    "괴담"
+  ],
+  "summary": "화장터의 시신에 깃들어 나무에 거꾸로 매달린 채 산 자에게 도덕적 난제를 던진다는 인도 설화의 시귀(屍鬼).",
+  "culture": [
+    "인도 산스크리트 문학·힌두 민속 설화"
+  ],
+  "origin": {
+    "firstRecorded": "소마데바 《카타사리트사가》(11세기) 수록 《베탈라판차빈샤티》 및 산스크리트 설화집",
+    "culture": "고대·중세 인도 화장터 영혼·시귀 민속",
+    "spread": "인도 전역 및 티베트·히말라야 불교 설화권",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "naga",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "《카타사리트사가》를 비롯한 고대·중세 인도 산스크리트 설화·힌두 민속 문헌권을 공유함"
+    },
+    {
+      "targetId": "rakshasa",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "naga",
+    "rakshasa"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/vetala.webp",
+    "epigraph": "거꾸로 매달린 입술이 열리면 넋이 어깨를 파고든다.",
+    "paragraphs": [
+      "바람 한 점 없던 자정, 마을 외곽 고목의 굵은 가지 아래로 수의에 싸인 인영 하나가 거꾸로 매달린 채 천천히 흔들리고 있었다.",
+      "조명을 비추자 찢어진 옷자락 사이로 흰자위가 드러나며 거친 쇳소리가 겹쳐졌고, 눈을 깜박인 사이 나뭇가지 아래에는 밧줄 흔적조차 없이 빈 어둠만 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/vetala.webp",
+    "caption": "인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "베탈라(Vetāla)는 힌두 신화와 인도 민간 설화에서 묘지나 화장터에 버려진 시체에 깃들어 활동하는 초자연적 존재다.",
+          "시신의 부패를 멈춘 채 박쥐처럼 나무에 거꾸로 매달려 지내며, 기괴하게 뒤틀리거나 빛나는 눈을 한 시체 형상으로 나타나 생전 이상의 지혜와 과거·미래를 꿰뚫는 수수께끼로 인간과 지략을 겨룬다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘베탈라(वेताल)’는 ‘시신을 차지해 움직이는 영’을 가리키며, 근대 영어권 번역 과정에서 뱀파이어(Vampire)나 구울(Ghoul)에 빗대어 소개되기도 했다. 가장 이른 문학적 결실로는 11세기 카슈미르의 시인 소마데바가 엮은 설화 대집 《카타사리트사가(이야기의 바다)》 속 《베탈라판차빈샤티(베탈라의 25가지 이야기)》가 꼽힌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전설에 따르면 비크라마디티야 왕은 한 주술사의 부탁을 받고 화장터의 시리샤 나무에 거꾸로 매달린 시신을 등에 업어 옮기려 했다. 그러나 시신 속 베탈라는 묵언의 계율을 틈타 기묘한 이야기를 들려준 뒤 마지막마다 도덕적 수수께끼를 던졌고, 왕이 답을 말하는 순간 시신은 다시 나무 위로 날아가 매달리곤 했다. 스물다섯 번째 질문 끝에 왕이 침묵하자 베탈라는 왕의 지혜를 인정하고 주술사의 흉계를 미리 일러주었다고 한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "리처드 프랜시스 버턴의 영문 번역본 《비크람과 뱀파이어》(1870)를 통해 서구에도 널리 알려졌고, 인도에서는 1985년 인기 TV 드라마 《비크람 아우르 베탈》로 방영돼 국민적 설화로 자리 잡았다. 《던전 앤 드래곤》과 《여신전생》·《페이트》 등 현대 게임에서도 시체에 깃든 영적 언데드나 지적인 요괴로 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Medieval Vetal sculpture from Sarzora, Goa",
+        "url": "https://commons.wikimedia.org/wiki/File:Vetal,_epoca_medievale,_da_sarzora,_goa.jpg"
+      },
+      {
+        "label": "Project Gutenberg — Vikram and the Vampire (Burton, 1870)",
+        "url": "https://www.gutenberg.org/files/2400/2400-h/2400-h.htm"
+      },
+      {
+        "label": "Wikipedia — Vetala",
+        "url": "https://en.wikipedia.org/wiki/Vetala"
+      },
+      {
+        "label": "Wikipedia — Vetala Panchavimshati",
+        "url": "https://en.wikipedia.org/wiki/Vetala_Panchavimshati"
+      }
+    ]
+  }
+}

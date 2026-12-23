@@ -1,0 +1,84 @@
+{
+  "id": "el-dorado",
+  "no": 87,
+  "nameKo": "엘도라도",
+  "nameEn": "El Dorado",
+  "nameOrig": "El Dorado",
+  "region": "americas",
+  "regionLabel": "SOUTH AMERICA",
+  "caseType": "site",
+  "tags": [
+    "아메리카",
+    "수생"
+  ],
+  "summary": "원래는 온몸에 금가루를 바르고 신성한 호수로 뛰어들던 무이스카 족장의 의식이었으나, 정복자들의 욕망 속에서 안데스 깊은 곳에 숨겨진 황금 도시로 변모한 신기루 유적.",
+  "culture": [
+    "콜롬비아 안데스 무이스카(Muisca) 호수 제의 및 대항해시대 탐험 전설"
+  ],
+  "origin": {
+    "firstRecorded": "16세기 스페인 정복 연대기(곤살로 히메네스 데 케사다 원정대 및 후안 데 카스테야노스·프라이 페드로 시몬 기록)",
+    "culture": "안데스 산맥 구아타비타(Guatavita) 호수의 무이스카 신성 왕권 정화 의식과 유럽 황금향 환상",
+    "spread": "남아메리카 안데스·아마존·오리노코 유역 전역의 정복 탐험을 거쳐 세계적 유토피아·탐욕 신화로 확산",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/el-dorado.webp",
+    "epigraph": "황금 가루 의식은 헛된 도시의 전설이 되었다.",
+    "paragraphs": [
+      "고산 칼데라 호수 바닥을 탐사하던 잠수정 조종석 캠에 퇴적토 사이로 깎은 석재 계단이 찍혔다. 로봇 팔이 황금 뗏목 조각을 건져 선실로 들이자마자 미세한 물방울 틈으로 번진 씻기지 않는 점성 수지와 금분이 잠수정 창과 조종사의 맨손등을 뒤덮었고, 조종사는 심박 경보가 울리는 가운데 방향 감각을 잃은 채 GPS가 가리킨 오지 수심으로 기수를 꺾었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/el-dorado.webp",
+    "caption": "테오도르 드 브리(Theodor de Bry)의 《아메리카》 제8부 수록 무이스카 ‘황금 인간(El Dorado)’ 동판화(1599, Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "엘도라도(El Dorado)는 본디 장소가 아니라 스페인어로 온몸에 금가루를 바른 ‘황금 인간(도금된 족장)’을 가리키던 호칭이었다.",
+          "무이스카 족장이 순금 가루를 바르고 호수로 뛰어들던 의식이 정복자들의 욕망 속에서 부풀어 올라, 결국 안데스와 아마존 정글 어딘가에 순금으로 지어진 미지의 제국과 유적이 숨겨져 있다는 신기루 도시 전설로 변모했다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "역사적 기원은 오늘날 콜롬비아 보고타 북동쪽 안데스 고산의 구아타비타 호수(Laguna de Guatavita)에서 행해진 무이스카 족의 즉위식이었다. 새 족장(지파 Zipa)은 온몸에 송진 기름을 바른 뒤 순금 가루를 뿌려 황금빛 몸을 만들고, 에메랄드와 황금 공물을 가득 실은 갈대 뗏목을 타고 호수 한가운데로 나아가 보물을 물속에 바친 뒤 몸을 씻어 내렸는데, 이 의식을 목격한 스페인 탐험가들의 구전이 신화의 씨앗이 됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "곤살로 피사로, 프란시스코 데 오레야나, 안토니오 데 베리오, 그리고 영국의 월터 롤리 경에 이르기까지 수백 명의 탐험대가 안데스 고원과 오리노코강·아마존 정글을 헤매며 엘도라도의 기원지 ‘마노아(Manoa)’ 혹은 호수 ‘파리메(Parime)’를 찾았으나 수많은 이들이 풍토병과 기아 속에 목숨을 잃었다. 이 과정에서 원래의 족장 의식은 지도 위를 떠다니는 유령 도시 전설로 뒤바뀌었으며, 1969년 보고타 인근 동굴에서 황금 뗏목 유물(‘무이스카 황금 뗏목’)이 출토되며 실제 역사적 의식의 존재가 재확인됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "에드거 앨런 포의 시 〈엘도라도〉와 볼테르의 《캉디드》에서 부질없는 욕망의 알레고리로 쓰인 이래, 드림웍스 애니메이션 《엘도라도》, 《언차티드: 엘도라도의 보물》, 《인디아나 존스》 시리즈 등에서 탐험가들이 목숨을 거는 잃어버린 황금 문명의 대명사로 활용되고 있다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — El Dorado",
+        "url": "https://en.wikipedia.org/wiki/El_Dorado"
+      },
+      {
+        "label": "Wikipedia — Muisca raft",
+        "url": "https://en.wikipedia.org/wiki/Muisca_raft"
+      },
+      {
+        "label": "위키백과 — 엘도라도",
+        "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%8F%84%EB%9D%BC%EB%8F%84"
+      },
+      {
+        "label": "Wikimedia Commons — 테오도르 드 브리 〈황금 인간〉(1599)",
+        "url": "https://commons.wikimedia.org/wiki/File:Theodor_de_Bry%27s_Golden_Man.png"
+      }
+    ]
+  }
+}

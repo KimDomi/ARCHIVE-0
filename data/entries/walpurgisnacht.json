@@ -1,0 +1,81 @@
+{
+  "id": "walpurgisnacht",
+  "no": 102,
+  "nameKo": "발푸르기스의 밤",
+  "nameEn": "Walpurgisnacht",
+  "nameOrig": "Walpurgisnacht",
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "phenomenon",
+  "tags": [
+    "유럽",
+    "악마",
+    "괴담"
+  ],
+  "summary": "봄의 문턱인 4월 마지막 날 밤, 하르츠 산맥 브로켄 정상의 짙은 안개와 강풍 속으로 수많은 마녀와 악령이 몰려들어 광란의 축제를 벌인다는 유럽의 봄밤 괴현상.",
+  "culture": [
+    "중부·북유럽 게르만 민속 및 요한 볼프강 폰 괴테 《파우스트》 전승"
+  ],
+  "origin": {
+    "firstRecorded": "요하네스 프라이토리우스 《브로켄 산의 행위(Blockes-Berges Verrichtung)》(1668년) 및 괴테 《파우스트 제1부》(1808년)",
+    "culture": "게르만 이교 봄맞이 화톳불·브로켄 산의 거대 그림자 광학(브로켄의 요괴) 현상과 중세 마녀 집회(사바트) 민속 결합",
+    "spread": "독일 하르츠 산맥에서 스칸디나비아·중앙유럽 전역의 봄밤 민속 의례로 확산",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/walpurgisnacht.webp",
+    "epigraph": "오월 전야 산정 안개 위로 그림자들이 솟았다.",
+    "paragraphs": [
+      "안개 낀 고산 송신탑 외벽에 설치된 타임랩스 카메라가 돌풍 속에서 산 정상을 향해 거꾸로 뻗은 기이한 무지개 테두리와 수십 개의 거대 인체 그림자(브로켄 현상)가 원을 그리며 회전하는 장면을 포착했다. 송신탑 주변에 단 한 명의 등산객도 없었는데, 무인 기상 라디오 녹음 채널에는 다성 합창과 염소 울음 같은 불협화음이 밤새 겹쳐 입력됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/walpurgisnacht.webp",
+    "caption": "요하네스 프라이토리우스 《브로켄 산의 행위(Blockes-Berges Verrichtung)》(1668년 라이프치히 출판)에 수록된 발푸르기스의 밤 마녀 집회 목판화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "발푸르기스의 밤(Walpurgisnacht)은 매년 4월 30일 밤 독일 하르츠 산맥 최고봉 브로켄 산 정상에서 마녀와 악령들이 모여 광란의 축제를 벌인다는 유럽 민속의 초자연 현상이다.",
+          "짙은 안개와 강풍이 부는 산 정상으로 빗자루와 검은 염소를 탄 무리가 모여 화톳불을 피우며 봄 농사를 해칠 주문을 외운다고 전해져, 산기슭 마을에서는 대문에 성수와 마가목 가지를 걸어 막았다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "5월 1일이 축일인 8세기 잉글랜드 출신 수녀 성녀 발푸르가(Saint Walpurga)의 이름에서 유래했다. 본래 게르만 민족이 겨울의 악령을 몰아내고 봄의 다산을 기원하던 벨테인(Beltane)·오월제 전야의 산불 축제와, 구름 위로 관측자의 거대한 그림자에 무지개 띠가 맺히는 브로켄 산 특유의 기상 광학 현상(‘브로켄의 요괴’)이 중세 마녀사냥 담론과 결합되며 완성됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "민속 전승에 따르면 이날 밤 마녀들은 빗자루나 검은 숫염소를 타고 밤하늘을 날아 브로켄(속칭 블록스베르크) 정상에 모여 화톳불을 피우고 악마를 숭배한 뒤 봄 농사를 망칠 주문을 외운다. 이 때문에 산기슭 마을 주민들은 집 앞 대문에 성수를 뿌리고 십자가를 걸거나 문설주에 마가목 가지를 꽂아 두었으며, 1808년 괴테가 희곡 《파우스트》에서 메피스토펠레스가 파우스트를 이 광란의 밤으로 데려가는 명장면을 쓰며 불멸의 문학적 원형이 됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "오늘날 하르츠 산맥 지역에서는 매년 관광객과 민속 축제가 열리는 문화 유산으로 남았으며, 브람 스퇴커의 단편 〈드라큘라의 손님〉, 애니메이션 《마법소녀 마도카☆마기카》의 최강 마녀 ‘발푸르기스의 밤’, 소설 《거장과 마르가리타》 등에서 혼돈과 마법이 극대화되는 밤의 상징으로 꾸준히 재창조되고 있다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Walpurgis Night",
+        "url": "https://en.wikipedia.org/wiki/Walpurgis_Night"
+      },
+      {
+        "label": "위키백과 — 발푸르기스의 밤",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B0%9C%ED%91%B8%EB%A5%B4%EA%B8%B0%EC%8A%A4%EC%9D%98_%EB%B0%A4"
+      },
+      {
+        "label": "Wikimedia Commons — 프라이토리우스 〈브로켄 산의 행위〉(1668)",
+        "url": "https://commons.wikimedia.org/wiki/File:Praetorius_Blocksberg.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "futakuchi-onna",
+  "no": 251,
+  "nameKo": "후타쿠치온나",
+  "nameEn": "Futakuchi-Onna",
+  "nameOrig": "二口女",
+  "aliases": [
+    "두입녀",
+    "이구녀"
+  ],
+  "region": "east-asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "괴수",
+    "괴담"
+  ],
+  "summary": "평소에는 음식을 거의 먹지 않으나 뒤통수 머리카락 속에 숨겨진 두 번째 입으로 머리카락을 촉수처럼 뻗어 음식을 삼키는 일본 요괴.",
+  "culture": [
+    "일본 민속"
+  ],
+  "origin": {
+    "firstRecorded": "다케하라 슌센 《에혼 햐쿠모노가타리(絵本百物語)》(1841)",
+    "culture": "일본 에도 시대 괴담·인과응보 요괴 문헌",
+    "spread": "일본 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "ohaguro-bettari",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "비정상적인 입의 과장과 기괴한 안면 변형 공포를 공유하는 《에혼 햐쿠모노가타리》 동시대 요괴"
+    }
+  ],
+  "relatedIds": [
+    "ohaguro-bettari"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/futakuchi-onna.webp",
+    "epigraph": "아내가 굶는데도 쌀독은 하룻밤에 바닥을 드러냈다.",
+    "paragraphs": [
+      "식탁 앞에 등을 돌리고 앉은 여인이 밥 한 숟갈을 뜨는 동안, 뒤통수 쪽 머리카락이 뱀처럼 여러 가닥으로 갈라져 찬장 위 주먹밥을 하나씩 집어 뒷머리로 밀어 넣었다.",
+      "주방 천장 홈캠을 돌려 본 남편은 머리카락 사이 두개골 뒤편에서 고개가 천장 홈캠 쪽으로 비스듬히 젖혀지며 치열을 드러낸 두 번째 입이 쩍 벌어지는 찰나 재생을 멈췄다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/futakuchi-onna.webp",
+    "caption": "다케하라 슌센 《에혼 햐쿠모노가타리》(1841)에 수록된 후타쿠치온나(二口女) 목판화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "후타쿠치온나(二口女)는 겉보기에는 평범한 여인이지만 뒤통수 머리카락 속에 두 번째 입을 숨긴 일본의 요괴다.",
+          "사람 앞에서는 음식을 거의 먹지 않다가 혼자 있을 때 뒤통수 아래에 숨겨진 거대한 입이 비명을 지르면, 긴 머리카락을 촉수처럼 움직여 음식을 집어 삼킨다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1841년 간행된 《에혼 햐쿠모노가타리》에 처음 도상과 함께 수록되었다. 의붓딸을 굶겨 죽인 계모가 그 업보로 뒤통수에 입이 돋아났다는 인과응보담, 또는 밥을 안 먹는 아내만 찾던 구두쇠 남자의 민담(‘밥 안 먹는 아내’)과 결합해 널리 알려졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "뒤통수의 입은 음식을 주지 않으면 끔찍한 비명을 지르거나 여인을 괴롭히며, 남들 앞에서는 얌전하다가 혼자 있을 때 머리카락을 뻗어 엄청난 양의 음식을 먹어 치운다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《포켓몬스터》의 입치트와 공포 만화·게임에서 뒤통수의 입과 살아 움직이는 머리카락 모티프로 널리 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Futakuchi-onna",
+        "url": "https://en.wikipedia.org/wiki/Futakuchi-onna"
+      },
+      {
+        "label": "Wikimedia Commons — Futakuchi-onna.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Futakuchi-onna.jpg"
+      }
+    ]
+  }
+}

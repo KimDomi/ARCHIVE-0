@@ -1,0 +1,86 @@
+{
+  "id": "kalpavriksha",
+  "nameKo": "칼파브릭샤",
+  "nameEn": "Kalpavriksha",
+  "nameOrig": "कल्पवृक्ष",
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "식생"
+  ],
+  "summary": "힌두교·불교·자이나교 신화에 공통으로 등장하는 소원을 이루어 주는 신목. 우유 바다 휘젓기에서 솟아나 천계에 심어졌으며, 그 그늘 아래에서 품은 모든 생각과 바람을 현실로 구현한다고 전해진다.",
+  "culture": [
+    "인도",
+    "힌두교",
+    "불교"
+  ],
+  "origin": {
+    "firstRecorded": "기원전 2세기 베스나가르 석조 주두(콜카타 인도 박물관 소장) · 《푸라나》·《마하바라타》 우유 바다 휘젓기 신화",
+    "culture": "고대 인도",
+    "spread": "인도 힌두·불교·자이나교 경전 → 동남아·티베트 불교 미술(여의수·보수)",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/kalpavriksha.webp",
+    "epigraph": "그늘 아래서는 스쳐 지나간 생각조차 가려 품어야 한다.",
+    "paragraphs": [
+      "출입 통제 수칙 제4조: 고목 그늘 반경 십 미터 안에서는 사적인 바람이나 불안을 입 밖에 내지 말 것. 지난달 야간 순찰자 한 명이 “이 구역이 아예 사라졌으면 좋겠다”고 중얼거린 직후 초소 외벽과 진입로 표지판이 흔적 없이 지워졌다. 현장에 출입하는 인원은 반드시 표준 점검 문구만 낭독한다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/kalpavriksha.webp",
+    "caption": "기원전 2세기 베스나가르(Besnagar) 출토 〈칼파브릭샤〉 석조 유물 (콜카타 인도 박물관 소장) — CC BY 3.0",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "인도의 힌두교·불교·자이나교 전통에서 아래에 선 자의 모든 소원을 그대로 이루어 주는 신성한 나무(여의수, 如意樹)다.",
+          "고대 조각과 사원 부조에서는 거대한 반얀나무(벵골보리수)의 공중 뿌리와 가지 사이에 보물 주머니, 소라, 연꽃, 황금 화병이 주렁주렁 매달려 있는 풍요로운 도상으로 표현된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘칼파브릭샤(Kalpavṛkṣa)’는 ‘겁(우주적 시간 주기)’ 또는 ‘소원·의지’를 뜻하는 ‘칼파(kalpa)’와 ‘나무’를 뜻하는 ‘브릭샤(vṛkṣa)’의 합성어이며, ‘칼파드루마(Kalpadruma)’라고도 불린다.",
+          "인도 마디아프라데시주 베스나가르에서 출토된 기원전 2세기 석조 주두(콜카타 인도 박물관 소장)에 이미 보물이 매달린 반얀나무 형태로 정교하게 조각되어 있다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《푸라나》의 우유 바다 휘젓기(사무드라 만타나) 신화에서 불로초 암리타, 신수 카마데누 등과 함께 바다에서 솟아올라 신들의 왕 인드라의 천계 정원에 옮겨 심어졌다.",
+          "민담에서는 나그네가 나무 그늘 아래에서 목마름과 배고픔을 해결한 뒤, “혹시 호랑이가 나타나 나를 잡아먹으면 어쩌지” 하고 불길한 상상을 떠올리자 그 생각마저 즉시 현실이 되어 화를 입었다는 우화가 널리 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인도 문화권에서는 풍요와 자비의 상징으로 사원 문양과 현대 디자인에 널리 쓰이며, 반얀나무나 코코넛야자를 지상의 칼파브릭샤에 빗대어 부르기도 한다.",
+          "판타지 창작물에서는 소원의 대가나 무의식적 욕망을 그대로 투영해 파국을 부르는 양면적 신목으로 자주 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Kalpavriksha — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalpavriksha"
+      },
+      {
+        "label": "Wikimedia Commons — Wish fulfilling tree (Kalpavriksha), Indian Museum Kolkata",
+        "url": "https://commons.wikimedia.org/wiki/File:Wish_fulfilling_tree_in_Indian_Museum,_Kolkata.jpg"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 354,
+  "ready": true,
+  "aliases": [
+    "칼파드루마",
+    "여의수",
+    "Kalpadruma",
+    "Kalpataru"
+  ],
+  "relatedIds": []
+}

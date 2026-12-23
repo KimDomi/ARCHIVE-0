@@ -1,0 +1,114 @@
+{
+  "id": "fenrir",
+  "no": 47,
+  "nameKo": "펜리르",
+  "nameEn": "Fenrir",
+  "nameOrig": "Fenrisúlfr",
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "entity",
+  "tags": [
+    "북유럽",
+    "괴수"
+  ],
+  "summary": "신들의 기만으로 쇠사슬과 마법 끈에 묶였으나 라그나로크의 날 풀려나 최고신 오딘을 삼킨다는 북유럽 신화의 거대 늑대.",
+  "culture": [
+    "북유럽·노르드 에다(Edda) 신화 계보"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》(무녀의 예언 등 9~13세기 전승) 및 스노리 스투를루손 《산문 에다》 〈길피의 속임수〉(약 1220년)",
+    "culture": "중세 아이슬란드·스칸디나비아 게르만·노르드 종말 신화",
+    "spread": "북유럽 전역 및 현대 게르만·영미권 문헌 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "ymir",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《고 에다》·《산문 에다》 북유럽 우주론 및 거인·괴수 혈통 맥락을 공유함"
+    },
+    {
+      "targetId": "fafnir",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "동일 북유럽 에다·사가 전승에 수록된 대표적 종말·파멸의 괴수 계보"
+    },
+    {
+      "targetId": "jormungandr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "로키와 앙그르보다의 자식으로 라그나로크에서 나란히 신들과 맞서는 형제 흉수"
+    },
+    {
+      "targetId": "wild-hunt",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "북유럽 오딘 신화와 폭풍 밤의 늑대·사냥 행렬 모티프를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "ymir",
+    "fafnir",
+    "jormungandr",
+    "wild-hunt"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/fenrir.webp",
+    "epigraph": "여섯 재료의 끈마저 끝내 그 턱을 묶지 못했다.",
+    "paragraphs": [
+      "폭설과 지반 진동이 겹친 밤, 빙하 협곡 안쪽 암반 앵커에 매여 있던 얇은 회색 합성 끈이 팽팽한 소리를 내며 끊어졌다.",
+      "삼십 년 전부터 통로 입구를 가로질러 두었던 그 매듭선은 결국 끝까지 버티지 못했다. 끊긴 줄 너머 눈보라 속으로 턱에 젖은 거품을 문 거대한 늑대가 비탈을 넘어 사라졌고, 다음 날 아침 당국은 낙석 사고를 이유로 협곡을 메워 버렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/fenrir.webp",
+    "caption": "아이슬란드 필사본 SÁM 66(78v, 1765~1766년, 야코프 시구르드손)에 묘사된 펜리르와 티르 — 늑대의 입 안에 오른손을 넣은 티르가 그려져 있다 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "펜리르(Fenrir) 또는 펜리스울프르(Fenrisúlfr)는 북유럽 신화에서 로키와 여거인 앙그르보다 사이에서 태어난 거대한 늑대다. 라그나로크가 도래하면 속박을 끊고 최고신 오딘을 삼키는 종말 서사의 핵심 파멸수로 전승된다.",
+          "날이 갈수록 감당할 수 없을 만큼 거대하게 자라 입을 벌리면 아래턱은 땅에 닿고 위턱은 하늘에 닿는다고 묘사되며, 어떤 쇠사슬도 끊어 버리는 괴력과 송곳니 사이에 검을 물려 고정된 입에서 강줄기를 이루며 흐르는 거품을 지닌 것으로 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어 ‘펜리르’는 ‘늪(fen)에 사는 자’라는 뜻으로 해석되며, 문헌에서는 ‘명성 높은 늑대’를 뜻하는 흐로드비트니르(Hróðvitnir)나 ‘반(Ván) 강의 괴물’을 가리키는 바나간드르(Vánagandr)로도 불린다. 《고 에다》의 〈무녀의 예언〉과 〈바프스루드니르가 말하기를〉에 예언의 일부가 전하며, 스노리 스투를루손이 1220년경 집필한 《산문 에다》 〈길피의 속임수〉에서 포박과 최후가 가장 상세히 체계화됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "아스가르드의 신들은 펜리르가 하루가 다르게 거대해지고 불길한 예언이 따르자, 힘겨루기 놀이로 속여 쇠사슬 레딩그와 드로미를 차례로 채웠으나 펜리르는 모두 손쉽게 끊어 버렸다. 결국 난쟁이들이 고양이 발소리·여자의 수염·산의 뿌리 등 존재하지 않는 여섯 가지 재료로 벼린 마법의 비단 끈 글레이프니르가 동원됐고, 의심을 품은 펜리르를 안심시키려 전쟁신 티르가 오른손을 입 안에 담보로 넣었다가 맹약이 깨지자 손목을 잃고 말았다. 입에 칼이 괴어진 채 바위 깊이 묶인 펜리르는 입에서 거품과 강물 ‘반’을 흘리다 라그나로크의 대지진과 함께 풀려나 오딘을 쓰러뜨린 뒤 비다르에게 턱이 찢겨 최후를 맞는다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "막강한 힘과 배신의 상처, 종말을 예고하는 속박된 야수라는 서사 덕분에 판타지 문학과 게임에서 가장 널리 재해석되는 신화 괴수 중 하나다. 《파이널 판타지》 시리즈의 소환수와 《갓 오브 워 라그나로크》의 거대 늑대, 마블 코믹스 및 《페이트》 시리즈의 영령·마수 설정 등 수많은 현대 매체에서 강렬한 원형으로 자리 잡았다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "MyNDIR (UVic) — SÁM 66, f. 78v The Binding of Fenrir",
+        "url": "https://myndir.uvic.ca/SAM66-078v.html"
+      },
+      {
+        "label": "위키백과 — 펜리르",
+        "url": "https://ko.wikipedia.org/wiki/%ED%8E%9C%EB%A6%AC%EB%A5%B4"
+      },
+      {
+        "label": "Wikipedia — Fenrir",
+        "url": "https://en.wikipedia.org/wiki/Fenrir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "am-heh",
+  "no": 203,
+  "nameKo": "암헤흐",
+  "nameEn": "Am-Heh",
+  "nameOrig": "ꜥm-ḥḥ",
+  "aliases": [
+    "암헤",
+    "영원의 포식자",
+    "Amheh"
+  ],
+  "region": "egypt",
+  "regionLabel": "EGYPT",
+  "caseType": "entity",
+  "tags": [
+    "이집트",
+    "악마",
+    "키메라",
+    "괴수"
+  ],
+  "summary": "사납게 짖는 사냥개의 머리와 인간의 몸을 지니고 명계의 불의 호수에 살며 수백만의 영혼을 삼킨다는 고대 이집트의 명계 포식자.",
+  "culture": [
+    "고대 이집트 명계·장례 문헌"
+  ],
+  "origin": {
+    "firstRecorded": "신왕국 시대 《사자의 서》 제175장 및 왕들의 계곡 호렘헤브 무덤(KV57) 벽화",
+    "culture": "고대 이집트 명계(두아트) 심판·처벌 신앙",
+    "spread": "이집트 테베·왕들의 계곡 장례 문헌 및 파피루스",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "babi",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고대 이집트 《사자의 서》 불의 호수에서 악인의 영혼을 탐식하는 명계 포식자 계보"
+    }
+  ],
+  "relatedIds": [
+    "babi"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/am-heh.webp",
+    "epigraph": "불길 어린 지하에서 개 머리의 그림자가 고개를 돌렸다.",
+    "paragraphs": [
+      "사막 지하 온천 동굴의 유독가스 점검 대원이 헬멧캠을 켜 둔 채 입구로 되돌아 나왔다.",
+      "붉은 수증기가 피어오르는 뜨거운 지하 못 가에 마른 인간의 몸통과 검은 사냥개 머리가 결합된 존재가 웅크려 수면을 내려다보고 있었다. 대원은 “불이 없는데도 물 표면이 숯불처럼 끓고 있었다”고만 적었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/am-heh.webp",
+    "caption": "왕들의 계곡 호렘헤브 무덤(KV57) 벽화에 묘사된 사냥개 머리의 명계 수호·포식 존재 암헤흐 (CC BY 2.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "암헤흐(Am-heh)는 고대 이집트 명계(두아트)의 ‘불의 호수’에 서식하며 수백만의 영혼을 삼킨다고 전해지는 위험한 명계 악령이다.",
+          "인간의 신체에 사납게 짖는 사냥개(또는 자칼)의 머리를 지닌 포식자 형상으로 묘사되며, 심판에서 탈락한 영혼들을 불의 호수로 끌어들이고 오직 창조신 아툼만이 제압할 수 있다고 기록됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 이집트어 ‘암-헤흐(ꜥm-ḥḥ)’는 ‘수백만을 삼키는 자’ 또는 ‘영원을 집어삼키는 자’라는 뜻이다. 신왕국 시대의 《사자의 서》 제175장과 《관문의 서》 등 장례 문헌에서 망자가 명계를 통과할 때 반드시 주문을 외워 피해야 하는 공포의 포식자로 등장한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에서 암헤흐는 명계의 심판을 통과하지 못한 영혼들을 불의 호수로 끌어들이는 존재로, 심장을 삼키는 아미트(Ammit)와 함께 고대 이집트인들이 내세에서 가장 두려워한 ‘완전한 소멸(두 번째 죽음)’을 상징했다. 호렘헤브의 무덤(KV57) 벽화에도 명계의 위험한 문지기 중 하나로 그려져 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "이집트 신화 전문 백과와 오컬트·판타지 테이블탑 게임에서 아미트와 나란히 명계의 불타는 호수를 지키는 개 머리 악령으로 간간이 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Tomb of Horemheb (KV57), Am-heh",
+        "url": "https://commons.wikimedia.org/wiki/File:La_Tombe_de_Horemheb_cropped.jpg"
+      },
+      {
+        "label": "Wikipedia — Am-heh",
+        "url": "https://en.wikipedia.org/wiki/Am-heh"
+      }
+    ]
+  }
+}

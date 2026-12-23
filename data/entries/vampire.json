@@ -1,0 +1,90 @@
+{
+  "id": "vampire",
+  "no": 181,
+  "nameKo": "뱀파이어",
+  "nameEn": "Vampire",
+  "nameOrig": "Вампир",
+  "aliases": [
+    "흡혈귀",
+    "스트리고이",
+    "우피르",
+    "Strigoi",
+    "Upir"
+  ],
+  "region": "europe",
+  "regionLabel": "EASTERN EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "언데드",
+    "변신",
+    "괴담"
+  ],
+  "summary": "무덤 속에서 썩지 않고 부풀어 오른 채 밤마다 걸어 나와 산 자와 가축의 피를 빨아들이는 동유럽·발칸 민속의 흡혈 시귀.",
+  "culture": [
+    "슬라브·발칸·동유럽 민속",
+    "서구 고딕 문학"
+  ],
+  "origin": {
+    "firstRecorded": "11세기 고대 러시아 ‘우피르(Upir)’ 기록 및 1725~1732년 세르비아 페타르 블라고예비치·아르놀트 파올레 오스트리아 군의관 공식 보고서",
+    "culture": "동유럽 슬라브·발칸(세르비아·루마니아·불가리아) 장례 민속",
+    "spread": "18세기 서유럽 계몽기 논쟁 및 전 세계 대중문화",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/vampire.webp",
+    "epigraph": "무덤에서 나온 시신은 썩지 않고 입가만 붉었다.",
+    "paragraphs": [
+      "매장 석 달째인 시신이 관 뚜껑을 밀고 나온 채 발견됐다. 부패는 전혀 없었고 복부가 팽창한 채 안면이 검붉게 충혈되어 있었다.",
+      "순찰대 바디캠엔 흙 묻은 수의의 시신이 목덜미 찢어진 염소 위에 엎드려 있다가 빛을 받자 굳은 관절을 꺾으며 묘비 뒤로 물러나는 2초가 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/vampire.webp",
+    "caption": "로버트 시모어 《공포의 전설(Legends of Terror!)》(1826, p.129) 〈죽은 자를 깨우지 말라〉 목판화 — 무덤에서 창백한 모습으로 일어서는 고전 흡혈귀 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "뱀파이어(Vampire)는 죽은 자가 무덤에서 되살아나 밤중에 산 사람이나 가축의 피와 생기를 빨아먹는다고 믿어진 동유럽·발칸 민속의 불사(언데드) 존재다.",
+          "19세기 고딕 문학의 창백한 귀족 이미지와 달리 원전 민속에서는 피를 머금어 얼굴이 검붉고 배가 부푼 채 흙 묻은 수의를 입은 투박한 시신에 가까웠으며, 말뚝·마늘·화장으로 제압된다고 여겨졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "어원은 슬라브어 ‘우피르(upyr)’와 발칸·세르비아어 ‘밤피르(vampir)’에서 유래했으며, 루마니아에서는 ‘스트리고이(strigoi)’, 그리스에서는 ‘브리콜라카스(vrykolakas)’로 불렸다. 1725년 세르비아의 페타르 블라고예비치와 1732년 아르놀트 파올레 사건에서 오스트리아 제국 군의관들이 직접 무덤을 파헤쳐 작성한 공식 검시 보고서가 서유럽에 번역되며 ‘뱀파이어’라는 단어가 전 유럽으로 확산됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "발칸 민속에서는 매장 의식이 어긋나거나 고양이가 시신을 뛰어넘는 경우, 혹은 생전에 마술을 부리거나 비명횡사한 이가 시귀로 되살아난다고 여겼다. 이를 막기 위해 관 속에 마늘·겨자씨·철못을 넣거나, 부패하지 않고 입가에 피가 고인 시신을 발견하면 산사나무·물푸레나무 말뚝으로 심장을 꿰뚫고 목을 베어 화장하는 제령 의식을 치렀다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "존 폴리도리의 《뱀파이어》(1819), 셰리든 르 파뉴의 《카르밀라》(1872), 브램 스토커의 《드라큘라》(1897)를 거치며 매혹적이고 귀족적인 밤의 지배자 원형이 확립됐다. 이후 영화 《노스페라투》, 《뱀파이어와의 인터뷰》, 게임 《캐슬바니아》 등 전 세계 호러·판타지 문화의 핵심 축이 되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Execution of the Vampire by René de Moraine (1851)",
+        "url": "https://commons.wikimedia.org/wiki/File:Execution_of_the_Vampire_by_Ren%C3%A9_de_Moraine.png"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Vampire",
+        "url": "https://www.britannica.com/topic/vampire"
+      },
+      {
+        "label": "Wikipedia — Vampire",
+        "url": "https://en.wikipedia.org/wiki/Vampire"
+      }
+    ]
+  }
+}

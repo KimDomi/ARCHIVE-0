@@ -1,0 +1,93 @@
+{
+  "id": "eshu",
+  "nameKo": "에슈",
+  "nameEn": "Eshu",
+  "nameOrig": "Èṣù",
+  "region": "africa",
+  "regionLabel": "WEST AFRICA",
+  "caseType": "entity",
+  "tags": [
+    "아프리카",
+    "신격",
+    "변신"
+  ],
+  "summary": "요루바 신화에서 갈림길과 언어, 점술의 문을 관장하는 오리샤(Orisha) 신격. 신과 인간 사이의 전령이자 예측 불가능한 시험을 던지는 트릭스터로 숭배된다.",
+  "culture": [
+    "요루바",
+    "서아프리카",
+    "아프로-아메리카"
+  ],
+  "origin": {
+    "firstRecorded": "요루바 이파(Ifá) 구전 경전 · 19세기 서아프리카 민속·박물관 유물",
+    "culture": "나이지리아·베냉 요루바족",
+    "spread": "서아프리카 요루바 신앙 → 쿠바 산테리아(엘레구아)·브라질 칸돔블레(에슈)·아이티 부두(파파 레그바)",
+    "certainty": "confirmed"
+  },
+  "red": {
+    "image": "media/red/eshu.webp",
+    "epigraph": "같은 길목에서 본 모자가 왜 둘로 나뉘었는가?",
+    "paragraphs": [
+      "사거리 폭행 조서 두 건이 같은 시각에 접수됐다. 동쪽에서 걸어온 목격자는 붉은 모자를 쓴 남자가 지나갔다고 진술했고, 서쪽 운전자는 분명 검은 모자였다며 조서 서명을 거부했다.",
+      "현장 수색에서는 붉은 흙과 검은 숯이 반씩 칠해진 나무 조각 하나만 수거됐다. 분실물 대장 양쪽 난에는 담당자도 모르는 동일한 필체의 서명이 남아 있어 단순 오기로 종결됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/eshu.webp",
+    "caption": "나이지리아 요루바족 〈에슈(Eshu)〉 목조상 (19세기 말, 뮌헨 오대륙박물관 소장) — Public Domain",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "서아프리카 요루바(Yoruba) 종교에서 교차로·문턱·언어·질서와 혼돈의 경계를 다스리는 핵심 신격(오리샤)이다.",
+          "도상에서는 뒤로 길게 뻗은 머리장식이나 붉은색과 검은색이 반씩 배색된 모자·지팡이를 지닌 모습으로 표현되며, 의례 시작 전 반드시 가장 먼저 공물을 바쳐 길을 열어야 하는 존재로 여겨진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "요루바어 ‘에슈(Èṣù)’는 ‘구체(球體)’, ‘모으는 자’ 등 다양한 어원이 제시되며, 다호메이·폰족 전통의 ‘레그바(Legba)’, 쿠바의 ‘엘레구아(Eleguá)’와 긴밀한 계통을 이룬다.",
+          "유럽 선교사들이 번역 과정에서 기독교의 악마(Devil)에 대응시키며 오해가 퍼졌으나, 본래 요루바 신앙에서는 악의 화신이 아니라 신탁과 운명의 균형을 시험하는 중립적 심판자에 가깝다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "대표적인 일화로 한쪽은 붉고 다른 쪽은 검은 모자를 쓴 채 평생 의형제처럼 지내던 두 농부 사이를 걸어가, 각자 본 색깔을 두고 다투다 파국에 이르게 만든 이야기가 유명하다.",
+          "이는 인간의 시야가 지닌 한계와 절대적 확신의 위험을 일깨우는 가르침으로 해석된다. 또한 이파(Ifá) 점술 체계에서 신들의 뜻을 인간에게 전달하는 필수 통역자 역할을 맡는다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "헨리 루이스 게이츠 주니어의 문학 비평서 《The Signifying Monkey》에서 아프리카계 문학의 언어유희와 이중 의미를 상징하는 핵심 원형으로 분석되었다.",
+          "현대 판타지 소설과 드라마에서는 교차로에서 거래와 선택을 유도하는 수수께끼의 문지기 캐릭터로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopaedia Britannica — Eshu",
+        "url": "https://www.britannica.com/topic/Eshu"
+      },
+      {
+        "label": "Eshu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eshu"
+      },
+      {
+        "label": "Wikimedia Commons — Figure of deity Eshu, Yoruba (19th c.)",
+        "url": "https://commons.wikimedia.org/wiki/File:Figure_of_deity_Eshu,_Yoruba,_Nigeria,_end_of_19th_century_-_Staatliches_Museum_f%C3%BCr_V%C3%B6lkerkunde_M%C3%BCnchen_-_DSC08551.JPG"
+      }
+    ]
+  },
+  "relations": [],
+  "no": 336,
+  "ready": true,
+  "aliases": [
+    "엘레그바",
+    "엘레구아",
+    "Elegba",
+    "Elegua",
+    "Exu"
+  ],
+  "relatedIds": []
+}

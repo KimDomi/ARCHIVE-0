@@ -1,0 +1,92 @@
+{
+  "id": "sharabha",
+  "no": 194,
+  "nameKo": "샤라바",
+  "nameEn": "Sharabha",
+  "nameOrig": "शरभ",
+  "aliases": [
+    "사라바",
+    "샤라베슈와라",
+    "Sarabha",
+    "Sharabheshwara"
+  ],
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "키메라",
+    "괴수"
+  ],
+  "summary": "여덟 개의 다리와 사자의 몸통, 맹금의 날개와 부리를 지니고 코끼리와 사자마저 단숨에 제압한다는 인도 신화의 최상위 포식 괴수.",
+  "culture": [
+    "인도 힌두·불교·자이나 문헌 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《마하바라타》 및 《시바 푸라나》·《링가 푸라나》, 8~12세기 인도 사원 석조 부조",
+    "culture": "고대 인도 산악 맹수 설화 및 시바파 신화",
+    "spread": "인도 전역(특히 타밀나두·카르나타카 사원 조각) 및 티베트 불교",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "gandaberunda",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽"
+    }
+  ],
+  "relatedIds": [
+    "gandaberunda"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/sharabha.webp",
+    "epigraph": "여덟 발톱이 능선을 딛자 골짜기 울음이 멎었다.",
+    "paragraphs": [
+      "고산 국립공원 산악 도로에서 사자 사체 두 구가 목이 부러진 채 발견된 밤, 순찰차 블랙박스에 절벽을 뛰어넘는 대형 짐승이 걸렸다.",
+      "깃털 날개를 반쯤 펼친 사자만 한 짐승이었으나, 전조등에 비친 배 아래쪽에는 네 개가 아니라 여덟 개의 발톱 달린 다리가 엇갈려 접혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/sharabha.webp",
+    "caption": "19세기 인도 전통 회화에 묘사된 샤라바 — 여덟 다리와 날개, 사자·맹금이 결합된 시바의 화신 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "샤라바(Śarabha)는 인도 힌두 신화와 고전 문헌에 등장하는 여덟 다리의 최상위 포식 괴수다.",
+          "초기 서사시의 여덟 다리 사슴·야수에서 중세 시바파 문헌의 사자 몸통·맹금 날개와 부리·여덟 다리를 지닌 합성 괴수로 발전했으며, 단 한 번의 도약으로 계곡을 넘고 코끼리와 사자까지 제압한다고 묘사됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "초기 베다와 서사시 《마하바라타》에서는 히말라야 산악 지대에 서식하며 사자를 잡아먹는 여덟 다리 사슴·야수로 묘사됐다. 이후 중세 시바파 푸라나 문헌(《시바 푸라나》·《링가 푸라나》)에서 폭주하는 비슈누의 화신 나라심하(사자 머리 신)를 진정시키기 위해 시바 신이 변신한 날개 달린 여덟 다리 사자·맹금 괴수 ‘샤라베슈와라’로 격상됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "시바파 전승에서는 샤라바가 날카로운 부리와 발톱으로 나라심하의 분노를 가라앉혔다고 전하며, 이에 맞선 비슈누파 전승에서는 나라심하가 다시 쌍두 맹금 간다베룬다로 변해 샤라바와 맞섰다는 대결 서사가 이어졌다. 불교 자타카(본생담)에서는 자비로운 여덟 다리 사슴으로 등장해 사냥꾼 왕을 구해 주는 전승도 전한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "남인도 촐라 왕조 사원의 화려한 조각 예술로 남아 있으며, 현대 판타지 RPG와 인도 신화 기반 웹툰·게임에서 다지(多肢) 맹수 괴수의 원형으로 참고된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Sharabha (19th-century Indian painting)",
+        "url": "https://commons.wikimedia.org/wiki/File:Sharabha.jpg"
+      },
+      {
+        "label": "Wikipedia — Sharabha",
+        "url": "https://en.wikipedia.org/wiki/Sharabha"
+      }
+    ]
+  }
+}

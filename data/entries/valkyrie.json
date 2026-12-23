@@ -1,0 +1,81 @@
+{
+  "id": "valkyrie",
+  "no": 292,
+  "nameKo": "발키리",
+  "nameEn": "Valkyrie",
+  "nameOrig": "Valkyrja",
+  "aliases": [
+    "발퀴레",
+    "전사 선택자"
+  ],
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "entity",
+  "tags": [
+    "북유럽",
+    "신격",
+    "유령"
+  ],
+  "summary": "전장 상공을 날며 쓰러질 영웅을 선택해 오딘의 전당 발할라로 인도하는 북유럽 신화의 여전사들.",
+  "culture": [
+    "북유럽 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》·《산문 에다》(13세기) 및 로렌츠 프뢸리히 삽화(1895)",
+    "culture": "고대 북유럽 전사 사후세계(발할라·에인헤랴르) 신앙",
+    "spread": "스칸디나비아·아이슬란드·게르만 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/valkyrie.webp",
+    "epigraph": "부러진 칼 곁에선 죽은 이의 이름만 먼저 불렸다.",
+    "paragraphs": [
+      "극지 산악 수색대의 야간 헬기 관측 영상이다. 조난된 대원 한 명이 마지막 숨을 거둔 직후, 영하 30도의 눈보라 속에서 투구와 창을 든 세 여성의 창백한 형상이 공중에 머문 채 쓰러진 대원 위로 손을 뻗었다.",
+      "헬기가 착륙했을 때 시신 위 눈밭에는 말발굽도 발자국도 없었고, 얼어붙은 대원의 표정만 전장에 나서는 이처럼 담담하게 풀려 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/valkyrie.webp",
+    "caption": "로렌츠 프뢸리히(Lorenz Frølich)의 1895년 삽화 〈발키리 힐드·스루드·흘뢰크〉 — 날개와 투구를 쓰고 발할라의 술잔을 나르는 발키리들 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "발키리(Valkyrie, 고대 노르드어 발키랴·Valkyrja)는 ‘전사자를 선택하는 자’라는 뜻으로, 전장에서 용맹하게 죽을 영웅을 가려내어 오딘의 발할라로 인도하는 북유럽 신화의 여성 존재들이다.",
+          "백조 깃털 옷을 입거나 하늘을 달리는 군마를 타고 전장 상공을 날며 창과 갑옷으로 무장한 여전사 모습으로 묘사되며, 발할라에서는 영웅들에게 봉밀주를 따라 준다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《고 에다》와 스노리 스투를루손의 《산문 에다》에 힐드, 스루드, 브륀힐드, 군느 등 다양한 이름으로 기록되었다. 초기 게르만 전승에서는 전장의 운명을 짜는 무서운 존재였으나 점차 고귀한 여전사상으로 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "라그나로크 최후의 전투에 대비해 오딘의 군대(에인헤랴르)를 모으며, 발할라에서는 영웅들에게 봉밀주를 따라 주는 역할도 맡는다. 백조 깃털 옷을 입거나 하늘을 달리는 말을 탄 모습으로 그려진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "바그너의 오페라 《발퀴레》를 거쳐 현대 판타지 문학·만화·게임에서 가장 널리 알려진 북유럽 여전사 원형이 되었다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Valkyrie",
+        "url": "https://en.wikipedia.org/wiki/Valkyrie"
+      },
+      {
+        "label": "Wikimedia Commons — Hild, Thrud and Hløkk by Frølich (1895)",
+        "url": "https://commons.wikimedia.org/wiki/File:Hild,_Thrud_and_Hl%C3%B8kk_by_Fr%C3%B8lich.jpg"
+      }
+    ]
+  }
+}

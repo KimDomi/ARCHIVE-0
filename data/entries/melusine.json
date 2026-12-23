@@ -1,0 +1,82 @@
+{
+  "id": "melusine",
+  "no": 309,
+  "nameKo": "멜뤼진",
+  "nameEn": "Melusine",
+  "nameOrig": "Mélusine",
+  "aliases": [
+    "멜루지나",
+    "쌍꼬리 물요정"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "정령",
+    "변신"
+  ],
+  "summary": "매주 토요일마다 허리 아래가 거대한 뱀이나 쌍꼬리 인어로 변하는 비밀을 지닌 채 성채와 가문을 번영시켰던 중세 유럽의 물요정.",
+  "culture": [
+    "프랑스 민속",
+    "유럽 중세 기사문학"
+  ],
+  "origin": {
+    "firstRecorded": "장 다라스 《멜뤼진 이야기》(1393) 및 15세기 프랑스 채색 필사본(BNF)",
+    "culture": "중세 프랑스(뤼지냥 가문)·룩셈부르크·독일 물요정 전승",
+    "spread": "프랑스·룩셈부르크·독일·서유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/melusine.webp",
+    "epigraph": "토요일 밤 욕실 문만은 열지 말았어야 했다.",
+    "paragraphs": [
+      "“결코 토요일에는 나를 보지 말라는 아내의 맹세를 어기고 잠긴 욕실 문틈을 엿보았다. 욕조 안에는 여인의 상반신 아래로 초록빛 비늘 꼬리와 날개가 꿈틀대고 있었다.”",
+      "오래된 성채 가문의 비망록 끝장에는 시선이 마주친 순간 아내가 거대한 용으로 변해 창문을 부수고 날아올라 성탑 주위를 세 번 울부짖으며 돈 뒤 영영 사라졌다고 적혀 있다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/melusine.webp",
+    "caption": "15세기 프랑스 채색 필사본 《멜뤼진 이야기》 삽화 — 문틈으로 뱀 꼬리와 날개를 드러낸 멜뤼진의 목욕 장면을 엿보는 남편 레몽댕 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "멜뤼진(Mélusine)은 중세 유럽 민속과 로망스 문학에 등장하는 신성한 샘과 강의 여성 정령이자 성채와 가문의 수호자다.",
+          "허리 위는 아름다운 귀부인이지만 매주 토요일 목욕할 때마다 허리 아래가 거대한 뱀이나 두 갈래 물고기 꼬리(때로는 용의 날개 겸비)로 변하는 비밀을 지녔다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1393년 장 다라스(Jean d’Arras)가 프랑스 귀족 뤼지냥(Lusignan) 가문의 시조 전설을 집대성한 《멜뤼진 이야기》를 통해 유럽 전역에 널리 퍼졌으며, 룩셈부르크 시조 전설과도 연결된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "인간 기사 레몽댕과 결혼하면서 “매주 토요일에는 결코 나를 보지 말라”는 금기를 걸고 하룻밤 만에 거대한 성채들을 세워 가문을 번영시켰다. 그러나 남편이 금기를 깨고 목욕 장면을 엿보자 멜뤼진은 용의 모습으로 변해 성탑을 세 번 돌며 울부짖고 떠나 버렸다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "두 갈래 꼬리를 든 인어 도상은 오늘날 세계적 커피 브랜드 스타벅스 로고의 원형으로도 유명하며, 판타지 문학과 게임에 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Melusine",
+        "url": "https://en.wikipedia.org/wiki/Melusine"
+      },
+      {
+        "label": "Wikimedia Commons — Melusine discovered (15th c. manuscript)",
+        "url": "https://commons.wikimedia.org/wiki/File:Melusinediscovered.jpg"
+      }
+    ]
+  }
+}

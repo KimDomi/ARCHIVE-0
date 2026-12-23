@@ -1,0 +1,81 @@
+{
+  "id": "will-o-the-wisp",
+  "no": 67,
+  "nameKo": "윌 오 더 위습",
+  "nameEn": "Will-O'-the-Wisp",
+  "nameOrig": "Ignis Fatuus",
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "phenomenon",
+  "tags": [
+    "유럽",
+    "유령",
+    "괴담"
+  ],
+  "summary": "밤안개 낀 늪과 황무지 위를 떠돌며 등불인 척 행인을 유인해 수렁 속으로 끌어들이는 유럽 민속의 도깨비불 현상.",
+  "culture": [
+    "영국·독일·북서유럽 민간 전승"
+  ],
+  "origin": {
+    "firstRecorded": "중세 라틴어 자연지 문헌(이그니스 파투우스, 16세기 이후 기록) 및 17세기 영국 민속 문헌",
+    "culture": "유럽 늪지대 유령 등불(도깨비불) 민속 및 연소 가스 자연 현상",
+    "spread": "영국·독일(이르리히트)·스칸디나비아·북미 전역 민속",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/will-o-the-wisp.webp",
+    "epigraph": "등불을 쫓은 발끝에서 늪이 입을 벌렸다.",
+    "paragraphs": [
+      "늪지 생태 모니터링용 야간 트레일캠이 바람 한 점 없는 습지 수면 위를 떠도는 청백색 발광체 여럿을 잡아냈다. 주변 기온이 영하권으로 떨어지는데도 렌즈 속 불빛들은 마치 누군가 손에 쥔 랜턴처럼 탐방로를 벗어나 깊은 수렁 쪽으로 천천히 멀어졌고, 뒤따른 수색대의 장화만 진흙 턱에 꽂힌 채 회수됐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/will-o-the-wisp.webp",
+    "caption": "아르놀트 뵈클린 작(1862/1882) 〈도깨비불(Das Irrlicht)〉 — 어두운 숲과 습지 가장자리에서 여행자를 유인하는 희미한 빛, 게오르크 셰퍼 미술관 소장 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "윌 오 더 위습(Will-o'-the-wisp)은 밤에 늪이나 이탄지·공동묘지 위를 낮게 떠돌며 길손을 헷갈리게 만드는 푸르스름한 발광 현상과 그에 얽힌 유럽 민속이다.",
+          "‘어리석은 불(이그니스 파투우스)’로도 불리며, 쫓아가려 할수록 멀어지며 안전한 길을 벗어나 깊은 늪으로 유인하고 이름을 부르거나 욕하면 눈앞까지 덮친다는 금기가 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘위습(wisp)’은 옛날 길 안내용 횃불로 묶어 쓰던 마른 짚단이나 막대기를 뜻하며, ‘등불 든 윌(Will of the torch)’이라는 의인화 명칭이 17세기 영국에서 정착했다. 독일에서는 ‘미혹하는 빛’이라는 뜻의 ‘이르리히트(Irrlicht)’, 프랑스에서는 ‘푀 폴레(feu follet)’라 불렀으며, 자연과학적으로는 늪 밑바닥의 유기물 부패로 발생한 메탄·포스핀(PH₃) 가스가 공기 중에서 자연 발화하는 냉광(냉불) 현상으로 설명되곤 한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "민담에서는 생전 죄를 지어 천국에도 지옥에도 가지 못한 ‘대장장이 윌(또는 잭)’이 악마에게서 받은 석탄 불씨 하나를 순무 속에 담아 영원히 늪을 헤매는 이야기(할로윈 잭 오 랜턴 기원담의 일부)나, 세례받지 못한 영혼·장난기 많은 요정이 등불을 흔들어 길손을 조난시키는 전설로 변주됐다. 이 빛을 보고 이름을 부르거나 욕하면 불꽃이 코앞까지 덮친다는 금기도 함께 전해졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "한국어의 ‘도깨비불’과 번역어로 자주 대응되며, 판타지와 게임에서 빠지지 않는 유령 불꽃 원형이 됐다. 픽사 애니메이션 《메리다와 마법의 숲》에서 주인공을 운명의 장소로 안내하는 푸른 불빛, 《포켓몬스터》의 기술 ‘도깨비불’, 《엘더 스크롤》과 《던전 앤 드래곤》의 늪지 몬스터로 널리 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Arnold Böcklin, Das Irrlicht",
+        "url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg"
+      },
+      {
+        "label": "위키백과 — 도깨비불",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EA%B9%A8%EB%B9%84%EB%B6%88"
+      },
+      {
+        "label": "Wikipedia — Will-o'-the-wisp",
+        "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp"
+      }
+    ]
+  }
+}

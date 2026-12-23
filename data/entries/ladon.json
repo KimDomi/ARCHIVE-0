@@ -1,0 +1,81 @@
+{
+  "id": "ladon",
+  "no": 285,
+  "nameKo": "라돈",
+  "nameEn": "Ladon",
+  "nameOrig": "Λάδων",
+  "aliases": [
+    "황금사과 수호룡",
+    "헤스페리데스의 용"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "드래곤",
+    "괴수"
+  ],
+  "summary": "백 개의 머리로 각기 다른 소리를 내며 잠들지 않는 눈으로 헤스페리데스 정원의 황금 사과나무를 휘감고 지키는 그리스 신화의 수호룡.",
+  "culture": [
+    "그리스 신화"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 《신통기》(기원전 8세기) 및 뮌헨 고대유물박물관 로마 테라코타 부조",
+    "culture": "고대 그리스 헤라클레스 12과업(제11과업)·용자리 신화",
+    "spread": "고대 그리스·로마 지중해 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/ladon.webp",
+    "epigraph": "황금 사과나무를 휘감은 비늘은 결코 눈을 감지 않는다.",
+    "paragraphs": [
+      "절벽 과수원에서 실종된 채집가의 마지막 수첩 기록이다. “황금빛 열매가 열린 고목에 손을 뻗자, 줄기를 감은 청동빛 비늘 뱀의 숱한 머리가 솟아올라 백 가지 짐승의 울음을 토했다.”",
+      "옆엔 썩지 않은 열매 하나와 나선형 비늘 자국이 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ladon.webp",
+    "caption": "고대 로마 테라코타 원반 부조(뮌헨 고대유물박물관 소장) — 황금 사과나무를 휘감고 헤라클레스와 대치하는 수호룡 라돈 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "라돈(Ladon)은 그리스 신화에서 서쪽 끝 헤스페리데스의 정원에 자라는 불멸의 황금 사과나무를 지키는 거대한 수호룡이다.",
+          "백 개의 머리를 지녀 각기 다른 소리로 포효하고 결코 잠들지 않는 눈으로 사과나무를 휘감고 감시하는 용으로 묘사됐다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "헤시오도스의 《신통기》에서 포르키스와 케토의 자식(후대 전승에서는 티폰과 에키드나의 자식)으로 기록되었으며, 헤라 여신이 황금 사과를 지키기 위해 정원에 배치했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "아폴로도로스의 《비블리오테케》에서는 백 개의 머리를 지녀 각기 다른 소리를 내고 결코 잠들지 않는다고 묘사된다. 헤라클레스의 열한 번째 과업에서 활에 맞아 쓰러진 뒤, 헤라가 그 충성을 기려 밤하늘의 용자리(Draco)로 올렸다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "보물과 성스러운 나무를 지키는 잠들지 않는 용(보물 수호룡) 원형의 대표적 사례로 문학과 판타지 창작물에서 꾸준히 인용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Ladon (mythology)",
+        "url": "https://en.wikipedia.org/wiki/Ladon_(mythology)"
+      },
+      {
+        "label": "Staatliche Antikensammlungen / Commons — Herakles and Ladon (SL89)",
+        "url": "https://commons.wikimedia.org/wiki/File:Herakles_Ladon_Staatliche_Antikensammlungen_SL89.jpg"
+      }
+    ]
+  }
+}

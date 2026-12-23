@@ -1,0 +1,83 @@
+{
+  "id": "kinnara",
+  "no": 265,
+  "nameKo": "킨나라",
+  "nameEn": "Kinnara",
+  "nameOrig": "किन्नर",
+  "aliases": [
+    "긴나라",
+    "천상악신"
+  ],
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "괴조",
+    "정령"
+  ],
+  "summary": "상반신은 아름다운 인간, 하반신은 새의 날개와 다리를 지니고 히말라야 숲에서 천상의 음악을 연주하는 힌두·불교 신화의 반인반조.",
+  "culture": [
+    "인도 신화",
+    "불교 전승",
+    "동남아시아 민속"
+  ],
+  "origin": {
+    "firstRecorded": "《마하바라타》·《법화경》 팔부신중 및 보로부두르·왓 프라깨오 조형",
+    "culture": "인도 힌두교·대승불교 천상 악신(팔부중) 신앙",
+    "spread": "인도·동남아시아·중국·한국·일본",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/kinnara.webp",
+    "epigraph": "계곡에서 현악기 소리가 들리면 나뭇가지 위를 보라.",
+    "paragraphs": [
+      "해발 3,800미터 무인 고산 숲에 설치해 둔 음향 녹음기에 현악기 화음과 사람 목소리가 47초간 겹쳐 들어오자 연구팀이 연동 카메라부터 열어 보았다.",
+      "안개 낀 나뭇가지 위에는 황금 장신구를 두른 인간의 상반신 아래로 공작 깃털과 새 발톱을 뻗어 가지를 움켜쥔 존재가 걸터앉아 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/kinnara.webp",
+    "caption": "태국 방콕 왓 프라깨오(에메랄드 사원)의 황금 킨나라(킨논) 조각상 — 인간의 상반신과 새의 날개·하반신을 지닌 천상 악신 (CC BY-SA 3.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "킨나라(Kinnara, 여성형 킨나리)는 힌두교와 불교 신화에서 천상의 음악과 춤을 관장하며 부부애를 수호하는 반인반수 존재다.",
+          "초기 서사시의 말 머리 인간 묘사를 거쳐 동남아·불교 미술에서는 아름다운 인간의 상반신에 새의 날개와 발·꼬리를 지닌 우아한 반인반조 도상으로 정착해 히말라야 숲에서 음악을 연주한다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어로 ‘이것이 사람인가?(Kim-nara)’라는 뜻에서 유래했다. 고대 인도 서사시에서는 말 머리에 인간 몸을 한 형태로도 묘사되었으나, 동남아·동아시아 불교권에서는 우아한 반인반조 도상이 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "불교의 수호신 집단인 천룡팔부중(긴나라)의 일원으로 부처의 설법을 음악으로 찬탄하며, 히말라야의 신화적 숲 히마판(Himavanta)에 살며 깊은 부부애를 지키는 존재로 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "동남아 왕실 무용과 불교 미술, 현대 판타지 게임에서 음악으로 축복을 내리는 반인반조 종족으로 폭넓게 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Kinnara",
+        "url": "https://en.wikipedia.org/wiki/Kinnara"
+      },
+      {
+        "label": "Wikimedia Commons — Kinnon Wat Phra Kaew",
+        "url": "https://commons.wikimedia.org/wiki/File:Kinnon_Wat_Phra_Kaew_02.jpg"
+      }
+    ]
+  }
+}

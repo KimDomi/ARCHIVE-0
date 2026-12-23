@@ -1,0 +1,96 @@
+{
+  "id": "andvaranaut",
+  "no": 90,
+  "nameKo": "안드바라나우트",
+  "nameEn": "Andvaranaut",
+  "nameOrig": "Andvaranautr",
+  "region": "nordic",
+  "regionLabel": "NORDIC",
+  "caseType": "artifact",
+  "tags": [
+    "북유럽",
+    "유물"
+  ],
+  "summary": "난쟁이 안드바리가 강탈당한 끝에 저주를 내린 황금 반지로, 손에 넣은 자마다 탐욕에 미쳐 피붙이까지 살해하고 파멸에 이르게 했다는 북유럽의 마환.",
+  "culture": [
+    "북유럽·게르만 볼숭 사가 및 니벨룽겐 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《고 에다》 〈레긴의 노래(Reginsmál)〉, 《산문 에다》 〈시어법〉 및 《볼숭그 일족의 사가》(13세기)",
+    "culture": "황금의 증식력과 그에 얽힌 혈족 살육·복수 저주를 상징하는 게르만 반지 사가 전통",
+    "spread": "아이슬란드 에다·사가에서 중세 독일 《니벨룽겐의 노래》·바그너 《니벨룽의 반지》로 전개",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "fafnir",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "《볼숭그 일족의 사가》에서 로키에게 강탈당한 저주의 반지 안드바라나우트를 차지하려 파프니르가 부친을 살해하고 용으로 변이하는 직접 발단"
+    },
+    {
+      "targetId": "tyrfing",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "드워프에게 강탈당하자마자 소유자와 가문을 대대로 파멸로 모는 북유럽 사가의 드워프 저주 보물 계보"
+    }
+  ],
+  "relatedIds": [
+    "fafnir",
+    "tyrfing"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/andvaranaut.webp",
+    "epigraph": "마지막 금반지는 모든 주인의 목숨을 요구했다.",
+    "paragraphs": [
+      "강바닥 준설 작업 중 인양된 흙더미를 비추던 바지선 갑판 CCTV에 세공 흔적이 낡은 금반지 하나를 주워 든 작업자의 모습이 기록됐다. 장갑을 벗고 손가락에 반지를 꿰는 순간 작업함 속 동전들이 두 배로 불어나는 듯한 착시와 함께 카메라 앞 선원들의 눈빛이 사납게 일그러졌고, 오디오 트랙엔 철제 삽을 치켜들며 서로를 노리는 거친 고함과 쇠 부딪히는 소리만 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/andvaranaut.webp",
+    "caption": "11세기 초 스웨덴 우플란드 드레블레 룬스톤(U 1163)에 새겨진 반지 안드바라나우트를 든 인물과 파프니르 도상 (CC BY 2.5)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "안드바라나우트(Andvaranaut)는 북유럽 신화와 영웅 사가에 등장하는 저주받은 황금 반지다.",
+          "황금을 찾아내고 스스로 불어나게 하는 신비한 힘을 지녔지만, 강제로 반지를 빼앗긴 난쟁이 안드바리가 내린 끔찍한 저주 때문에 손에 넣은 주인마다 탐욕과 피붙이 살해·파멸로 치닫게 만든다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 노르드어로 ‘안드바리의 선물·보물(Andvari's Gem/Gift)’을 뜻한다. 물고기(창꼬치) 모습으로 폭포 아래 숨어 지내던 난쟁이 장인 안드바리(Andvari, ‘조심스러운 자’)의 보물고에서 비롯됐으며, 이후 게르만 신화권의 알베리히(Alberich)와 라인강 황금 반지 전설로 계승됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "오딘·회니르와 여행하던 로키가 수달로 변신해 있던 오트르를 실수로 죽이자, 아버지 흐레이드마르는 오트르의 가죽을 안팎으로 채울 만큼의 황금으로 목숨값을 물라고 요구했다. 로키는 바다 여신 란의 그물로 안드바리를 잡아 모든 황금을 긁어모은 뒤 그가 마지막까지 쥐고 있던 금반지 하나마저 억지로 빼앗았는데, 분노한 안드바리는 이 반지가 닿는 모든 주인을 죽음으로 이끌리라 저주했다. 그 저주는 흐레이드마르의 아들 파프니르가 반지를 독차지하려 부친을 살해해 용이 되는 것으로 시작해, 용을 죽인 시구르드·브륀힐드·군나르와 부르군트 왕가 몰락까지 피의 연쇄를 불렀다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "리하르트 바그너의 거대 오페라 4부작 《니벨룽의 반지》를 탄생시킨 원형 유물이며, J.R.R. 톨킨이 《호빗》과 《반지의 제왕》의 ‘절대반지(One Ring)’—소유자를 타락시키고 멸망으로 이끄는 마환 모티프—를 구상하는 데 가장 큰 영감을 준 신화 원형으로 널리 연구된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — The Story of the Volsungs",
+        "url": "https://en.wikisource.org/wiki/The_Story_of_the_Volsungs"
+      },
+      {
+        "label": "Wikipedia — Andvaranaut",
+        "url": "https://en.wikipedia.org/wiki/Andvaranaut"
+      },
+      {
+        "label": "Wikimedia Commons — 드레블레 룬스톤 안드바라나우트 부조(U 1163)",
+        "url": "https://commons.wikimedia.org/wiki/File:U1163_Dr%C3%A4vle_-_KMB_-_16000300012808.jpg"
+      }
+    ]
+  }
+}

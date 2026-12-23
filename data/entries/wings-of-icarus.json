@@ -1,0 +1,99 @@
+{
+  "id": "wings-of-icarus",
+  "no": 57,
+  "nameKo": "이카루스의 날개",
+  "nameEn": "Wings of Icarus",
+  "nameOrig": "Πτέρυγες Ἰκάρου",
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "remnant",
+  "tags": [
+    "그리스"
+  ],
+  "summary": "크레타 미궁을 탈출하려 새 깃털과 밀랍으로 빚었으나 태양 가까이 날아오른 오만 끝에 바다 위로 녹아 흩어졌다는 인공 날개 잔해.",
+  "culture": [
+    "고대 그리스·로마 신화(오비디우스 《변신 이야기》)"
+  ],
+  "origin": {
+    "firstRecorded": "아폴로도로스 《비블리오테케》 · 오비디우스 《변신 이야기》 제8권(기원전후 1세기)",
+    "culture": "고대 지중해 에게해 지명 기원 및 인간 한계 경계 신화",
+    "spread": "그리스·로마 및 르네상스 이후 서양 미술·문학 전반",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "pandoras-box",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "동일 고대 그리스 신화권에서 인간의 경계 침범과 금기 위반이 비극을 부르는 모티프"
+    },
+    {
+      "targetId": "labyrinth",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "다이달로스가 크레타 왕 미노스의 명으로 미궁을 짓고, 그 감금에서 탈출하려 밀랍 날개를 만든 동일 크레타 서사"
+    }
+  ],
+  "relatedIds": [
+    "pandoras-box",
+    "labyrinth"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/wings-of-icarus.webp",
+    "epigraph": "밀랍이 녹자 바다 위로 깃털만 흩어졌다.",
+    "paragraphs": [
+      "원격 해저 인양기가 암초 틈에서 엉긴 밀랍 덩어리와 깃털 다발을 건져 올리자, 차가운 밤공기 아래 갑판 위에서도 밀랍이 스스로 끓어오르듯 끈적하게 녹아내렸다. 작업등 아래 깃대마다 그을린 끈 매듭이 드러나는 사이, 인양을 기록하던 선원의 녹음기를 되감을 때마다 거친 물보라 너머로 고공 추락의 거센 바람 소리와 비명이 겹쳐 들렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/wings-of-icarus.webp",
+    "caption": "피터 브뢰겔 작(또는 16세기 모작) 〈이카루스의 추락이 있는 풍경〉 — 오른쪽 아래 바다에 빠져 허우적거리는 두 다리와 흩날리는 깃털이 보인다, 벨기에 왕립미술관 소장 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "이카루스의 날개(Wings of Icarus)는 그리스 신화 속 장인 다이달로스가 크레타 섬 유폐에서 탈출하기 위해 만든 인공 비행 도구다.",
+          "크기가 다른 새의 깃털을 순서대로 배열해 삼베실과 밀랍으로 이어 붙인 한 쌍의 날개로, 습기에 무거워지거나 태양 열기에 밀랍이 녹으면 해체되어 추락하는 정교하면서도 위태로운 구조를 지녔다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "기원후 1세기 로마 시인 오비디우스의 《변신 이야기》 제8권에 가장 생생한 제작 과정과 비행 묘사가 전한다. 다이달로스는 큰 깃털에서 작은 깃털 순으로 판파이프처럼 배열한 뒤 가운데를 실로 묶고 밑동을 밀랍으로 고정해 새 날개의 곡률을 재현했으며, 바다 습기에도 무거워지지 않고 태양 열기에도 녹지 않는 중간 항로를 당부했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "하늘을 나는 쾌감에 취한 이카루스는 아버지를 뒤로하고 점점 더 높이 솟구쳤다. 작열하는 태양열이 깃털을 붙잡던 향긋한 밀랍을 녹이자 날개는 순식간에 풀려 나갔고, 이카루스는 아버지의 이름을 부르며 푸른 바다로 추락했다. 다이달로스는 수면 위에 떠다니는 깃털들을 보고 아들의 죽음을 깨달은 뒤 가까운 섬에 시신을 묻어 주었으며, 이후 그 섬과 바다는 이카리아라 불렸다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "오른쪽 아래 물보라 속 두 다리만 겨우 그려 넣은 브뢰겔의 16세기 회화와 W. H. 오든의 시로 재조명되며 무관심과 인간 한계의 비유로 자리 잡았다. 항공·우주 공학의 경구부터 《키드 이카루스》·《갓 오브 워》 등 게임에서 도전과 추락의 모티프로 자주 쓰인다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Ovid, Metamorphoses (Daedalus and Icarus)",
+        "url": "https://en.wikisource.org/wiki/Translation:Metamorphoses/Daedalus_and_Icarus"
+      },
+      {
+        "label": "Wikimedia Commons — Landscape with the Fall of Icarus",
+        "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg"
+      },
+      {
+        "label": "위키백과 — 이카루스",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B9%B4%EB%A3%A8%EC%8A%A4"
+      },
+      {
+        "label": "Wikipedia — Icarus",
+        "url": "https://en.wikipedia.org/wiki/Icarus"
+      }
+    ]
+  }
+}

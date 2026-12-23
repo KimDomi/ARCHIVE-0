@@ -1,0 +1,101 @@
+{
+  "id": "perchta",
+  "no": 327,
+  "nameKo": "페르히타",
+  "nameEn": "Perchta",
+  "nameOrig": "Berchta",
+  "aliases": [
+    "베르히타",
+    "프라우 페르히타",
+    "Perchta",
+    "Berchta",
+    "Frau Perchta"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "정령",
+    "괴담"
+  ],
+  "summary": "기형적으로 큰 거위 발 한쪽과 긴 칼을 지니고 한겨울 십이야(十二夜)에 농가를 돌며, 물레질 금기를 어긴 자의 배를 갈라 짚과 돌을 채운다는 알프스의 겨울 정령.",
+  "culture": [
+    "알프스·게르만 민속"
+  ],
+  "origin": {
+    "firstRecorded": "11~13세기 중세 독일 교회 설교문 및 19세기 야코프 그림 《독일 신화》",
+    "culture": "오스트리아·바이에른·스위스 알프스 및 남부 독일 민속",
+    "spread": "알프스 산악권 및 중앙유럽",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "krampus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "동일한 알프스 겨울 축제(페르히텐라우프·크람푸스라우프)와 징벌적 겨울 존재 전통을 공유함"
+    },
+    {
+      "targetId": "wild-hunt",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "겨울 폭풍 밤하늘을 가로지르는 영혼 행렬을 이끄는 존재로 와일드 헌트 전승과 깊이 연결됨"
+    }
+  ],
+  "relatedIds": [
+    "krampus",
+    "wild-hunt"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/perchta.webp",
+    "epigraph": "빈 물레 옆에 자고 든 밤은 편치 않다.",
+    "paragraphs": [
+      "폭설이 잦아든 새벽 농가 헛간 입구 적외선 카메라에 모피를 걸친 노파가 긴 쇠칼을 쥐고 다가오는 모습이 잡혔다. 문턱을 밟은 오른쪽 발목 아래가 커다란 물갈퀴 발이었다.",
+      "이튿날 아침 잠겨 있던 헛간 문 안쪽 바닥에는 마른 짚단과 자갈 한 무더기만 가지런히 쌓여 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/perchta.webp",
+    "caption": "오토 폰 라인스베르크-뒤링스펠트 《Das festliche Jahr》(1863) 〈프라우 홀레(페르히타)와 야간 영혼 행렬〉 목판 삽화 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "페르히타(Perchta, 또는 베르히타 Berchta)는 오스트리아와 바이에른·스위스 등 알프스 산악 문화권에서 동지와 주현절 사이의 ‘십이야(Rauhnächte)’에 나타나는 겨울의 초자연적 여성 존재다.",
+          "눈처럼 빛나는 아름다운 여인(‘쇤페르히트’)과 쇠로 된 긴 코·험악한 주름·기형적으로 큰 거위(또는 백조) 발 한쪽을 지닌 누더기 노파(‘쉬히페르히트’)라는 두 얼굴을 지니며, 근면한 자에게는 은화를 주지만 금기를 어긴 자에게는 가혹한 벌을 내린다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 고지독일어로 ‘빛나는 자’를 뜻하는 ‘베라흐트(beraht)’에서 유래했으며, 중부 독일의 ‘프라우 홀레(Frau Holle)’와 같은 뿌리를 공유한다. 19세기 야코프 그림의 《독일 신화》와 마리 안드레-아이스의 알프스 민속 채록을 통해 기독교 이전 겨울 여신 신앙의 잔재로 정리되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "민속에 따르면 페르히타는 1월 5~6일 밤 집집마다 찾아와 한 해 동안 아마실 물레질을 게을리했거나 축제 밤에 금지된 음식(전통 죽과 생선 외의 음식)을 먹었는지 검사한다. 규칙을 어긴 자를 발견하면 긴 칼로 배를 갈라 내장을 꺼낸 뒤 그 빈자리에 짚과 자갈을 채우고 다시 꿰매 놓는다는 잔혹한 경고담이 전해진다. 알프스 지방에서는 지금도 뿔과 험악한 가면을 쓴 ‘페르히텐라우프(Perchtenlauf)’ 행진으로 겨울 악령을 쫓는다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "크람푸스와 함께 중앙유럽의 어두운 겨울 민속을 대표하는 아이콘으로 재조명되며, 공포 영화·소설과 《여신전생》·《던전 앤 드래곤》 계열 판타지에서 거위 발과 배를 가르는 칼을 지닌 겨울 마녀로 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Perchta",
+        "url": "https://en.wikipedia.org/wiki/Perchta"
+      },
+      {
+        "label": "Wikimedia Commons — Das festliche Jahr (1863) Perchta",
+        "url": "https://commons.wikimedia.org/wiki/File:Das_festliche_Jahr_img021_Frau_Holle_(Perchta).jpg"
+      }
+    ]
+  },
+  "hidden": false
+}

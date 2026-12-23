@@ -1,0 +1,83 @@
+{
+  "id": "yale",
+  "no": 311,
+  "nameKo": "예일",
+  "nameEn": "Yale",
+  "nameOrig": "Eale",
+  "aliases": [
+    "에알레",
+    "회전뿔 환수"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "괴수",
+    "키메라"
+  ],
+  "summary": "영양이나 염소의 몸에 멧돼지 엄니를 지니고, 머리에 달린 긴 두 뿔을 싸울 때 자유자재로 앞뒤로 회전시켜 공격과 방어에 쓰는 중세 문장학의 환수.",
+  "culture": [
+    "고대 로마 박물지",
+    "영국 중세 문장학"
+  ],
+  "origin": {
+    "firstRecorded": "플리니우스 《박물지》 8권(1세기, Eale) 및 케임브리지 세인트존스 칼리지 정문 튜더 문장 조각(1511)",
+    "culture": "고대 로마 박물학·중세 동물지·영국 튜더 왕실 문장학",
+    "spread": "영국·유럽 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/yale.webp",
+    "epigraph": "앞쪽 뿔이 꺾인다고 싸움이 끝나는 건 아니다.",
+    "paragraphs": [
+      "석조 성문 보수장 보안 영상에 말 크기의 점박이 짐승이 포착됐다. 담을 넘어온 개체가 돌벽을 들이받아 오른쪽 긴 뿔이 꺾이자, 등 뒤로 눕혀 두었던 왼쪽 뿔을 즉시 앞으로 돌려 세웠다.",
+      "경비견들이 짖기를 멈추고 물러선 사이 짐승은 어둠 속으로 사라졌고, 벽돌 턱엔 파편 없이 깊은 홈만 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/yale.webp",
+    "caption": "1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "예일(Yale, 라틴어 에알레·Eale, 센티코어·Centicore)은 고대 로마 박물지에서 출발해 유럽 문장학에 정착한 전설 짐승이다.",
+          "영양이나 염소의 몸에 멧돼지의 엄니와 코끼리 꼬리를 지니고, 머리에 달린 길고 유연한 두 뿔을 싸울 때 앞뒤로 자유자재로 회전시켜 공격과 방어에 번갈아 쓰는 독특한 특징을 지녔다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "1세기 로마 박물학자 플리니우스의 《박물지》에 아프리카 에티오피아의 말 크기 짐승 ‘에알레’로 처음 기록되었으며, 중세 영국 동물지를 거치며 황금 점박이 털의 문장학 환수로 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전투할 때 한쪽 뿔을 앞으로 내밀어 싸우고 다른 쪽 뿔은 등 뒤로 젖혀 보호했다가, 앞쪽 뿔이 부러지거나 닳으면 뒤쪽 뿔을 앞으로 돌려 교체해 싸운다고 전해진다. 영국 튜더 왕조(레이디 마거릿 보퍼트)의 상징 지지수로 널리 쓰였다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "영국 왕실의 ‘여왕의 열 짐승(Queen’s Beasts)’ 중 하나로 런던 큐 가든 등에 조각되어 있으며, 문장학·판타지 백과에서 독특한 기믹의 고전 환수로 소개된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Yale (mythical creature)",
+        "url": "https://en.wikipedia.org/wiki/Yale_(mythical_creature)"
+      },
+      {
+        "label": "Wikimedia Commons — St John's College Gate Yales (1511)",
+        "url": "https://commons.wikimedia.org/wiki/File:Cambridge_St_John's_College_Main_Gate_02.jpg"
+      }
+    ]
+  },
+  "hidden": false
+}

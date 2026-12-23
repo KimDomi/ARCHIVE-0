@@ -1,0 +1,93 @@
+{
+  "id": "excalibur",
+  "no": 54,
+  "nameKo": "엑스칼리버",
+  "nameEn": "Excalibur",
+  "nameOrig": "Caliburnus",
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "artifact",
+  "tags": [
+    "유럽",
+    "유물"
+  ],
+  "summary": "호수의 여인에게서 건네받아 왕권의 정통성을 증명했으나 최후에는 반드시 물속으로 돌려보내야 했던 아서왕 전설의 신검.",
+  "culture": [
+    "영국·켈트·아서왕 전설 문학 계보"
+  ],
+  "origin": {
+    "firstRecorded": "제프리 오브 먼머스 《브리타니아 열왕사》(칼리부르누스, 1136년경) 및 토머스 말로리 《아서왕의 죽음》(1485년)",
+    "culture": "중세 웨일스·브리튼 아서왕 기사 로망스 및 호수 제의 전통",
+    "spread": "브리튼 제도 및 서유럽 중세 문헌 전반",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "avalon",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《브리타니아 열왕사》에서 성검 엑스칼리버(칼리부르누스)가 아발론에서 벼려졌으며 아서왕 역시 최후에 이 섬으로 실려 간 직접 무대"
+    }
+  ],
+  "relatedIds": [
+    "avalon"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/excalibur.webp",
+    "epigraph": "호수에서 솟은 손이 검을 거두어 갔다.",
+    "paragraphs": [
+      "수심 측정 잠수정이 안개 낀 담수호 바닥 진흙 속에서 비정상적인 자기장 이상 지점을 찾아냈다. 탐사 집게가 뻘 속에 절반쯤 잠긴 녹슨 장검의 코등이를 붙잡아 끌어올리려 했으나, 수중 카메라 위로 하얀 소매 같은 부유물 그림자가 팔목처럼 감기며 유압 장치가 역방향으로 꺾여 검을 다시 바닥으로 떨어뜨렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/excalibur.webp",
+    "caption": "하워드 파일 《아서왕과 원탁의 기사 이야기》(1902) 수록 〈검 엑스칼리버〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "엑스칼리버(Excalibur)는 브리튼의 전설적인 군주 아서왕이 호수의 여인에게서 건네받아 왕권의 정통성을 증명했던 신화 속 성검이다.",
+          "어떤 강철도 가르는 눈부신 칼날과 차고 있는 동안 피를 흘리지 않게 해 주는 마법 칼집을 지녔으며, 주인이 쓰러진 뒤에는 반드시 호수로 던져 돌려보내야 하는 반환의 금기가 따른다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "초기 웨일스 전승에서는 ‘칼레드불흐(Caledfwlch, 단단한 틈·벼락)’로 불렸고, 12세기 제프리 오브 먼머스의 라틴어 연대기 《브리타니아 열왕사》에서 ‘칼리부르누스(Caliburnus)’로 적히며 아발론 섬에서 벼려졌다고 소개됐다. 이후 프랑스어 로망스와 토머스 말로리의 《아서왕의 죽음》을 거치며 ‘엑스칼리버’라는 이름이 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "말로리의 판본에 따르면 아서는 펠리노어 왕과의 결투에서 바위 검이 부러진 뒤 마법사 멀린의 안내로 호수의 여인에게서 눈부신 엑스칼리버와 칼집을 얻는다. 검 자체도 강철을 가르지만 칼집을 찬 동안에는 상처에서 피가 흐르지 않아 죽지 않는다고 전해졌다. 캄란 전투 뒤 치명상을 입은 아서는 베디비어 경에게 검을 호수에 던지라 명했고, 두 번 망설인 끝에 세 번째로 던지자 수면에서 뻗은 팔이 검을 받아 세 번 흔든 뒤 물밑으로 사라졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "하워드 파일과 아서 래컴 등 19~20세기 삽화가들의 작품을 통해 서구 판타지 성검의 원형이 되었다. 영화 《엑스칼리버》(1981), 《킹 아서》 시리즈뿐 아니라 애니메이션·게임 《페이트》 시리즈의 보구 ‘약속된 승리의 검’에 이르기까지 왕권과 성검을 다루는 거의 모든 창작물에 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Thomas Malory, Le Morte d'Arthur",
+        "url": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur"
+      },
+      {
+        "label": "Wikimedia Commons — Howard Pyle, Excalibur the Sword (1902)",
+        "url": "https://commons.wikimedia.org/wiki/File:Excalibur_the_Sword,_Howard_Pyle_1902.jpg"
+      },
+      {
+        "label": "위키백과 — 엑스칼리버",
+        "url": "https://ko.wikipedia.org/wiki/%EC%97%91%EC%8A%A4%EC%B9%BC%EB%A6%AC%EB%B2%84"
+      },
+      {
+        "label": "Wikipedia — Excalibur",
+        "url": "https://en.wikipedia.org/wiki/Excalibur"
+      }
+    ]
+  }
+}

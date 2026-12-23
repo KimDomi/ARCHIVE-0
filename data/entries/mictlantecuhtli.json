@@ -1,0 +1,90 @@
+{
+  "id": "mictlantecuhtli",
+  "no": 316,
+  "nameKo": "믹틀란테쿠틀리",
+  "nameEn": "Mictlantecuhtli",
+  "nameOrig": "Mictlāntēcutli",
+  "aliases": [
+    "믹틀란의 주인",
+    "아즈텍 해골신"
+  ],
+  "region": "americas",
+  "regionLabel": "AMERICAS",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "신격",
+    "언데드"
+  ],
+  "summary": "피 묻은 해골과 튀어나온 눈알, 뼈 장식을 두르고 지하 세계 최하층 믹틀란을 다스리며 올빼미·박쥐·거미를 거느리는 아즈텍 죽음의 왕.",
+  "culture": [
+    "아즈텍 신화"
+  ],
+  "origin": {
+    "firstRecorded": "15세기 《코덱스 보르기아》(56쪽) 및 템플로 마요르 독수리 전사의 집 대형 토우 조각",
+    "culture": "메소아메리카 아즈텍 저승(믹틀란) 및 조상 제의 신앙",
+    "spread": "중앙 멕시코 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "cihuateteo",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재"
+    }
+  ],
+  "relatedIds": [
+    "cihuateteo"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/mictlantecuhtli.webp",
+    "epigraph": "아홉 겹 지하의 왕좌엔 눈알을 목에 건 해골이 앉아 있다.",
+    "paragraphs": [
+      "“아홉 번째 수직 굴 바닥에 닿았을 때 헤드랜턴이 꺼졌습니다. 어둠 속에서 뼈 부딪치는 소리가 나기에 불을 켰더니, 살점 없는 갈비뼈 사이로 검은 간을 드러낸 해골 군주가 부엉이 깃털을 두른 채 앉아 있었습니다.”",
+      "구조대가 조난자를 끌어올린 뒤 확인한 심박 기록지에는, 그가 굴 바닥에 머문 4분 동안 맥박이 완전히 멎어 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/mictlantecuhtli.webp",
+    "caption": "15세기 채색 사본 《코덱스 보르기아》 56쪽 — 삶과 죽음의 순환을 상징하며 케찰코아틀과 등을 맞댄 해골 신 믹틀란테쿠틀리(좌측) (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "믹틀란테쿠틀리(Mictlāntēcutli, ‘믹틀란의 주인’)는 아즈텍 신화에서 죽은 자들의 영혼이 머무는 지하 세계 최하층 믹틀란을 다스리는 죽음의 왕이다.",
+          "살점이 벗겨져 피가 묻은 해골과 튀어나온 눈알, 뼈와 종이 깃발 장식을 두른 형상으로 묘사되며, 어둠 속에서 올빼미·박쥐·거미를 거느리는 존재로 그려졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《코덱스 보르기아》와 《코덱스 페예르바리-마이어》, 테노치티틀란의 대형 점토 조각상에서 살점이 벗겨진 해골, 피 묻은 뼈, 눈알이 박힌 머리장식과 종이 깃발을 두른 모습으로 묘사된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전사나 출산으로 죽지 않은 평범한 인간들은 사후 4년에 걸쳐 아홉 겹의 험난한 저승을 통과한 뒤 믹틀란테쿠틀리 앞에 이르러 영원한 안식에 들었다. 케찰코아틀이 인류를 다시 창조하기 위해 믹틀란에서 옛 인간의 뼈를 훔쳐 달아난 신화가 유명하다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "멕시코 ‘죽은 자의 날(Día de los Muertos)’ 해골 문화의 고대적 뿌리 중 하나로 꼽히며, 현대 판타지와 게임에서 해골 군주 신격으로 자주 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Mictlāntēcutli",
+        "url": "https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli"
+      },
+      {
+        "label": "Codex Borgia (p.56) / Commons — Mictlantecuhtli & Quetzalcoatl",
+        "url": "https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg"
+      }
+    ]
+  }
+}

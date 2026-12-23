@@ -1,0 +1,97 @@
+{
+  "id": "garuda",
+  "no": 44,
+  "nameKo": "가루다",
+  "nameEn": "Garuda",
+  "nameOrig": "गरुड",
+  "region": "south-asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "괴조"
+  ],
+  "summary": "눈부신 금빛 날개로 하늘을 가르며 불멸의 감로수를 빼앗고 뱀 종족의 천적으로 군림하는 인도 신화의 거대 신조.",
+  "culture": [
+    "인도 힌두·베다 신화",
+    "불교·동남아 전승"
+  ],
+  "origin": {
+    "firstRecorded": "《리그베다》(가루트만) 및 서사시 《마하바라타》 아디파르바",
+    "culture": "고대 인도 베다·힌두 신화",
+    "spread": "인도 아대륙과 티베트·동남아시아 전역",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "naga",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《마하바라타》에서 어머니 비나타의 속박과 암리타를 둘러싸고 대립하는 숙적 관계"
+    },
+    {
+      "targetId": "rahu",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《마하바라타》 아디파르바 동일 불멸 감로수(암리타) 쟁탈 서사에 함께 등장함"
+    }
+  ],
+  "relatedIds": [
+    "naga",
+    "rahu"
+  ],
+  "ready": true,
+  "red": {
+    "image": "media/red/garuda.webp",
+    "epigraph": "독사의 사슬을 끊은 날개 아래 비늘만 흩어졌다.",
+    "paragraphs": [
+      "폭풍우가 지나간 열대 늪지 수풀에서 수색대가 찾아낸 것은 추락한 측량 기체 대신 반쯤 찢긴 성인 팔뚝 굵기의 비단구렁이 허물뿐이었다.",
+      "기체가 끊기기 직전 전송한 저고도 영상에는 우림 계곡과 비구름 사이를 가르며 스치는 거대한 황갈색 날개 끝자락과 갈고리 발톱 일부가 찰나 잡혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/garuda.webp",
+    "caption": "남인도 세밀화 〈불멸의 감로수 항아리를 들고 돌아오는 가루다〉(약 1825), 빅토리아 앨버트 박물관 소장 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "가루다(Garuḍa)는 힌두교와 불교 신화에서 새들의 왕이자 비슈누 신의 탈것(바하나)으로 추앙받는 거대한 반인반조(半人半鳥)다. 뱀 종족인 나가(Nāga)를 사냥하는 영원한 숙적으로 전승된다.",
+          "눈부신 금빛 깃털과 날카로운 매의 부리·발톱, 거대한 날개에 근육질의 인간 몸통과 팔을 갖춘 모습으로 묘사되며, 날갯짓으로 폭풍을 일으킬 만큼 강대한 힘과 독사에 맞서는 영험한 능력을 지녔다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘가루다’는 “삼키는 자”라는 뜻과 연결되며, 초기 베다 문헌인 《리그베다》에서 날개 달린 태양의 신격 가루트만(Garutman)으로 원형이 등장한다. 이후 《마하바라타》에서는 현자 카샤파와 비나타 사이에서 알로 태어나 천지를 뒤흔드는 눈부신 빛을 발하며 탄생한 이야기가 정립되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "계모 카드루와 그 자식들인 나가에게 종속된 어머니 비나타를 풀어주기 위해 가루다는 천상의 신들과 맞서 불멸의 영약 암리타를 탈취해 왔다. 돌아오는 길에 만난 비슈누의 공명정대함에 감복해 그의 탈것이 되었고, 이후 나가와 뱀들을 가차 없이 잡아먹는 조류의 수호신이자 불교의 팔부신중(금시조)으로도 자리 잡았다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인도네시아와 태국의 국장(國章)이자 항공사의 상징으로 쓰일 만큼 남아시아·동남아시아의 대표 문화 아이콘이다. 게임 《파이널 판타지》 시리즈에서는 거센 바람을 다루는 소환수로, 특촬·괴수물과 《여신전생》·《메이플스토리》 등 현대 서브컬처에서도 고속 비행과 폭풍을 다루는 신수로 널리 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Victoria and Albert Museum — Garuda returning with the vase of Amrita",
+        "url": "https://collections.vam.ac.uk/item/O68216/painting-garuda-returning-with-the-vase/"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Garuda",
+        "url": "https://www.britannica.com/topic/Garuda"
+      },
+      {
+        "label": "Wikipedia — Garuda",
+        "url": "https://en.wikipedia.org/wiki/Garuda"
+      }
+    ]
+  }
+}

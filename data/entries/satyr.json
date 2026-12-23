@@ -1,0 +1,87 @@
+{
+  "id": "satyr",
+  "no": 196,
+  "nameKo": "사티로스",
+  "nameEn": "Satyr",
+  "nameOrig": "Σάτυρος",
+  "aliases": [
+    "파우누스",
+    "실레노스",
+    "Faun",
+    "Silenus"
+  ],
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "키메라",
+    "정령"
+  ],
+  "summary": "뾰족한 귀와 작은 뿔, 털북숭이 염소 다리와 발굽을 지니고 야밤의 숲속에서 피리를 불며 광란의 무리를 이룬다는 그리스의 야생 반인반수.",
+  "culture": [
+    "고대 그리스·로마 신화"
+  ],
+  "origin": {
+    "firstRecorded": "헤시오도스 단편(기원전 7세기) 및 기원전 6~1세기 그리스 도기화·보르게세 항아리 부조",
+    "culture": "고대 그리스 디오니소스 제의 및 산림 정령 신앙",
+    "spread": "그리스·로마(파우누스 습합) 및 중세 유럽 악마 도상 형성에 영향",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "red": {
+    "image": "media/red/satyr.webp",
+    "epigraph": "피리 소리가 끊긴 흙길엔 두 갈래 발굽 자국만 맴돌았다.",
+    "paragraphs": [
+      "올리브 숲 야영지에서 깨진 포도주병 여섯 개와 함께 주인 없는 필름 카메라가 발견됐다.",
+      "마지막 컷 플래시 빛 속에 마른 인간의 상반신과 작은 뿔, 역관절로 꺾인 털북숭이 염소 다리를 한 존재가 나무 기둥 뒤로 돌아서고 있었다. 주변 흙길에는 신발 자국 없이 두 갈래 발굽 흔적만 원을 그리며 밟혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/satyr.webp",
+    "caption": "보르게세 항아리(기원전 40~30년경, 루브르 박물관 Ma 86) 부조의 사티로스 — 디오니소스 행렬 속 반인반수 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "사티로스(Σάτυρος)는 그리스 신화에서 술과 광란의 신 디오니소스를 수행하는 남성형 숲의 정령이자 반인반수 종족이다.",
+          "초기 그리스 도기화에서는 말의 귀와 꼬리를 지닌 야성적 인간이었으나 후대 판·파우누스와 결합해 뾰족한 귀, 작은 뿔, 털북숭이 염소 다리와 발굽을 지닌 채 숲속에서 피리를 부는 모습으로 정착했다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "어원은 불확실하나 그리스 산악 목축 문화의 풍요·다산 정령에서 기원했으며, 고대 아테네 디오니소스 축제에서는 비극 3부작 뒤에 사티로스 합창단이 등장하는 해학극 ‘사티로스극’이 반드시 상연됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "사티로스들은 아울로스(쌍피리)를 불고 포도주를 마시며 숲속 님프들을 쫓아다니는 쾌락적이고 통제 불능의 존재로 묘사된다. 음악의 신 아폴론에게 피리 대결을 걸었다가 패배해 산 채로 가죽이 벗겨진 마르시아스가 가장 유명한 사티로스다. 훗날 초기 기독교 미술에서 사티로스와 판의 염소 뿔·발굽 도상은 중세 악마의 외형을 형성하는 데 결정적인 영향을 미쳤다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《나니아 연대기》의 툼누스, 《퍼시 잭슨》 시리즈의 그로버, 영화 《판의 미로》의 기괴한 파운 등 선량한 숲의 안내자부터 기괴한 이교도적 공포 존재까지 폭넓은 스펙트럼으로 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Borghese Vase, Louvre Ma 86 (Satyr)",
+        "url": "https://commons.wikimedia.org/wiki/File:Borghese_Vase_Louvre_Ma86_n2.jpg"
+      },
+      {
+        "label": "Encyclopaedia Britannica — Satyr",
+        "url": "https://www.britannica.com/topic/satyr"
+      },
+      {
+        "label": "Wikipedia — Satyr",
+        "url": "https://en.wikipedia.org/wiki/Satyr"
+      }
+    ]
+  }
+}
