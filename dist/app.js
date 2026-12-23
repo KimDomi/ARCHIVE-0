@@ -240,7 +240,7 @@ if (btnFabList) btnFabList.innerHTML = icon('back');
 if (btnScrollTop) btnScrollTop.innerHTML = icon('scroll-top');
 if (btnScrollBottom) btnScrollBottom.innerHTML = icon('scroll-bottom');
 
-// App State (sibling architecture: activeTab + activeEntryId + per-tab state)
+// App State (activeTab + activeEntryId + per-tab state)
 let settings = loadSettings();
 let userState = loadUserState();
 let wakeLockHandle = null;
@@ -649,7 +649,7 @@ function saveUserState() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(userState)); } catch {}
 }
 
-// WakeLock scoped strictly to detail / modal / random (sibling standard)
+// WakeLock scoped strictly to detail / modal / random
 async function syncWakeLock() {
   const shouldKeepAwake = settings.keepAwake && (Boolean(app.activeEntryId) || Boolean(modalEl?.open) || app.activeTab === 'random');
   if (!shouldKeepAwake) {
@@ -700,7 +700,7 @@ function triggerVhsTransition() {
   vhsTimer = setTimeout(() => ov.classList.remove('active'), 200);
 }
 
-// Smooth theme crossfade & segmented FLIP slide (sibling standard)
+// Smooth theme crossfade & segmented FLIP slide
 let themeSwitchTimer = 0;
 function beginThemeTransition() {
   if (!shouldAnimate()) return () => {};
@@ -802,7 +802,7 @@ function markEntryAsRead(id) {
   syncHeaderAndNav();
 }
 
-// Unified <dialog id="modal"> with smooth zoom open/close (sibling standard)
+// Unified <dialog id="modal"> with smooth zoom open/close
 let modalCloseTimer = null;
 let suppressBackgroundClickUntil = 0;
 
@@ -2304,7 +2304,7 @@ function renderSettingsView(main) {
   `;
 }
 
-// Pill Row Horizontal Scroll Fades & Drag/Wheel Scroll (sibling standard)
+// Pill Row Horizontal Scroll Fades & Drag/Wheel Scroll
 function syncPillScrollFades(el) {
   if (!el?.classList) return;
   const sw = el.scrollWidth || 0;

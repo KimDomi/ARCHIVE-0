@@ -14,7 +14,7 @@
 ## 1. 작업 원칙 및 보존 규칙
 
 - **기존 기능·스키마 임의 변경 금지**: 명시적 지시 없이 UI 구조, 데이터 스키마·필드명, 기존 수록 항목을 임의로 변경·삭제·통합하지 않습니다.
-- **형제 저장소 계약 유지**: `dictionnaire-infernal-app` · `toriyama-sekien-yokai-app`과 정렬된 셸 DOM, CSS 클래스, `settings.js`·`backup.js`·`native.js` 시그니처, `test*.mjs` 계약을 깨뜨리지 않습니다.
+- **독립 저장소 운영**: ARCHIVE 0는 외부 형제 저장소와의 제약 없이 독자적으로 진화하는 독립 저장소입니다. 다만 자체 코어 모듈(`settings.js`·`backup.js`·`native.js`)과 `test*.mjs` 무결성 테스트는 변경 시 함께 정합성을 맞춥니다.
 - **원전 본질 우선 판별 · 주류 도상 및 정합성**: `caseType`은 레드 연출의 물리적 매개물이 아니라 **원전 속 존재·현상·사건의 본질**을 기준으로 판별하며, 근거가 불확실한 기원·관계는 확정하지 않고 `certainty`·`confidence` 등급으로 명시합니다. 레드는 도감식 외형 나열 없이 함축적 서사를 우선하되, [HANDOFF.md](HANDOFF.md) 2절 기준에 따라 본문에 포함된 외형·전승·동작·관용구는 주류 도상 및 원전 인과·물리/생물학적 사실과 어긋나지 않게 작성합니다.
 - **정본(SSOT) 분리**: 현재 수록 편수, 태그·권역 목록, 출처·분량 집계는 문서에 수기로 적지 않고 **`data/entries/*.json`, `data/schema.mjs` 및 `npm run stats`**로 확인합니다. (`dist/entries.js`와 `dist/data/*`는 `npm run build-data`로 자동 생성되는 배포 산출물입니다.)
 

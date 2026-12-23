@@ -68,7 +68,7 @@ a:hover { text-decoration: underline; }
 .ui-icon { width: 18px; height: 18px; display: block; }
 .hidden { display: none !important; }
 
-/* Global theme crossfade (sibling standard) */
+/* Global theme crossfade */
 html.is-theme-switching,
 html.is-theme-switching *,
 html.is-theme-switching *::before,
@@ -102,7 +102,7 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
   }
 }
 
-/* App Shell (sibling .app 960px responsive container) */
+/* App Shell (.app 960px responsive container) */
 .app {
   width: 100%;
   max-width: 960px;
@@ -1130,7 +1130,7 @@ main#main {
   }
 }
 
-/* Horizontal pill rows with drag scroll & edge fades (sibling standard) */
+/* Horizontal pill rows with drag scroll & edge fades */
 .pill-row {
   display: flex;
   gap: 6px;
@@ -1593,7 +1593,7 @@ html[data-pill="blue"] .page-num-btn.active {
   user-select: none;
 }
 
-/* Common Panel, Library & Settings Classes (sibling standard: .panel, .setting-row, .segmented, .setting-switch, .setting-action-btn) */
+/* Common Panel, Library & Settings Classes (.panel, .setting-row, .segmented, .setting-switch, .setting-action-btn) */
 .panel {
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -1774,7 +1774,7 @@ html[data-pill="red"] .segmented-slide-pill {
   color: var(--ink);
 }
 
-/* Bottom Navigation (sibling nav[aria-label="주 메뉴"]) */
+/* Bottom Navigation (nav[aria-label="주 메뉴"]) */
 nav[aria-label="주 메뉴"] {
   position: fixed;
   bottom: 0;

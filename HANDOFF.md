@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 기획·스키마·콘텐츠 명세서
 
-ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·형제 저장소 계약, 데이터 스키마 및 분류 원칙을 관리하는 핵심 명세 문서입니다.
+ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·코어 아키텍처, 데이터 스키마 및 분류 원칙을 관리하는 핵심 명세 문서입니다.
 
 > - 현행 수록 편수, 태그·권역 목록과 수량, 출처·분량 집계는 **[`data/entries/*.json`](data/entries)** 및 **[`data/schema.mjs`](data/schema.mjs)**를 정본(SSOT)으로 삼으며 `npm run stats`로 실시간 확인합니다. (`dist/entries.js`와 `dist/data/*`는 `npm run build-data`로 생성되는 배포 산출물입니다.)
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
@@ -53,7 +53,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
   - 숨김 항목은 데이터·도판을 보존하되 일반 모드에는 노출하지 않으며, 개발자 모드(설정 → 아카이브 및 출처 표기 5회 탭)에서 `숨김` 필터로 검수한다.
   - 정식 공개 전환 시 최소 확인 사항: ① `blue.image` 검증 완료 또는 `blue.image: null` + `blue.missingReason` 기재, ② `blue.refs` 1·2차 자료 우선 확보(커뮤니티·`namu.wiki` 단독 의존 제거), ③ `red.epigraph`·`red.paragraphs` 편집 기준 및 드론·`artifact`·사망 개체 원칙 점검.
   - **비개체(`site`·`artifact`·`remnant`) 공개 방침**: 현재 `test.mjs`가 비개체의 `hidden: true` 상태를 검증하므로, 소유·이관·탐사 기록 톤과 도판이 완성된 파일럿부터 순차 공개하며 해당 시점에 `test.mjs`의 비개체 숨김 단언을 함께 조정한다. *(초창기 비공개 `artifact` 중 드론 관측 규칙에 걸리는 `kusanagi`, `mjolnir`는 공개 전환 전 매체·설정 재정비 대상.)*
-- **형제 저장소 정렬**: [지옥사전](https://dictionnaire-infernal-app.pages.dev/)·[요괴 도감](https://toriyama-sekien-yokai-app.pages.dev/)과 일괄 패치 가능하도록 코어 계약 정렬 완료
+- **독립 저장소 코어 구조**: 외부 형제 저장소와의 정렬 제약을 해제하고 ARCHIVE 0 자체적으로 확장·개편하는 독립 저장소로 운영한다. 현행 기본 셸·모듈 구조는 다음과 같다.
   - 셸 DOM: `.app`, `<header>`, `<main id="main">`, `<nav aria-label="주 메뉴">`, `<dialog id="modal">`, `#backupfile`, `#toast`, FOUC 방지 인라인 스크립트
   - CSS·모듈 시그니처: `.panel`, `.setting-row`, `.segmented`, `.setting-switch`, `.setting-action-btn`, `settings.js`, `backup.js`, `native.js`
   - 인터랙션·테스트: `[data-action]` 단일 이벤트 위임, IME 안전 부분 검색, `test.mjs` · `test-backup.mjs` · `test-native.mjs`

@@ -282,7 +282,7 @@ assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'typhon'
 assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'hydra' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('rusalka').relations.some((r) => r.targetId === 'leshy' && r.type === 'influenced_by'));
 
-// Verify sibling-aligned settings contract (fontSize normal/large & string return)
+// Verify settings contract (fontSize normal/large & effective theme string return)
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
 assert.deepEqual(normalizeSettings({ fontSize: 'lg' }).fontSize, 'large');
 const fakeDoc = {
