@@ -1,7 +1,7 @@
 import {
   ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries
-} from './entries.js?v=4577733f9245';
+} from './entries.js?v=42eda349a94f';
 import { PLATE_DIMS } from './plate-dims.js?v=3f4dbbf05d4a';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
@@ -1293,6 +1293,19 @@ function syncHeaderAndNav() {
 function getCaseName(entry) {
   return String(entry?.nameEn || entry?.id || '').toUpperCase();
 }
+function getDisplayOrig(entry) {
+  const en = String(entry?.nameEn || '').trim();
+  const orig = String(entry?.nameOrig || '').trim();
+  if (!orig || orig.toLowerCase() === en.toLowerCase()) return en;
+  if (!en) return orig;
+  return `${en} / ${orig}`;
+}
+function getRedPlateSubLabel(entry) {
+  const en = String(entry?.nameEn || '').trim();
+  const orig = String(entry?.nameOrig || '').trim();
+  if (!orig || orig.toLowerCase() === en.toLowerCase()) return '';
+  return orig;
+}
 const REGION_ISO_MAP = {
   // Specific regionLabel keys (checked first)
   KOREA: 'KR',
@@ -1592,7 +1605,7 @@ function renderDetailView(main) {
       <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
         <article class="blue-wrap">
           <div class="blue-header">
-            <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(entry.nameOrig)}]</span></h1>
+            <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(getDisplayOrig(entry))}]</span></h1>
             <div class="blue-tags" role="group" aria-label="항목 태그 필터">${(entry.tags || []).map((t) => `<button type="button" class="blue-tag-chip" data-action="filter-by-tag" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join('')}</div>
           </div>
           ${blueImg ? `
@@ -1840,11 +1853,14 @@ function renderDictionaryResultsHtml(list) {
     const { page, totalPages, start, end } = getGalleryPageRange(accessible.length);
     app.galleryPage = page;
     const pageItems = accessible.slice(start, end);
-    const cards = pageItems.map((e) => (
-      mode === 'red'
-        ? { id: e.id, mode: 'red', name: getCaseName(e), tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.red?.image ? getThumbSrc(e, 'red') : null }
-        : { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${e.nameOrig ? `${e.nameOrig} · ` : ''}숨김` : (e.nameOrig || ''), src: e.blue?.image ? getThumbSrc(e, 'blue') : null }
-    ));
+    const cards = pageItems.map((e) => {
+      if (mode === 'red') {
+        const sub = getRedPlateSubLabel(e);
+        return { id: e.id, mode: 'red', name: getCaseName(e), tag: e.hidden ? `${sub ? `${sub} · ` : ''}숨김` : sub, src: e.red?.image ? getThumbSrc(e, 'red') : null };
+      }
+      const sub = getDisplayOrig(e);
+      return { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${sub ? `${sub} · ` : ''}숨김` : sub, src: e.blue?.image ? getThumbSrc(e, 'blue') : null };
+    });
     return `
       ${buildSummaryBarHtml(renderTopPaginationHtml(page, totalPages))}
       <div class="gallery-grid is-chamfer-grid${dictionaryGridDensity === 'compact' ? ' is-dense-grid' : ''}">
@@ -1903,7 +1919,7 @@ function renderDictionaryResultsHtml(list) {
               <div>
                 <div>
                   <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
-                  <span class="entry-row-orig">${escapeHtml(e.nameOrig)}</span>
+                  <span class="entry-row-orig">${escapeHtml(getDisplayOrig(e))}</span>
                   ${e.hidden ? '<span class="entry-row-arrow">숨김</span>' : (e.ready ? '' : '<span class="entry-row-arrow">예정</span>')}
                 </div>
                 ${rowSummary ? `<p class="entry-row-summary">${escapeHtml(rowSummary)}</p>` : ''}
