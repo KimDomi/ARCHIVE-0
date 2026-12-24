@@ -5,7 +5,10 @@ import path from 'node:path';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const p = (rel) => path.join(root, rel);
-const digest = (name) => createHash('sha256').update(readFileSync(p('dist/' + name))).digest('hex').slice(0, 12);
+const digest = (name) => {
+  const normalized = readFileSync(p('dist/' + name), 'utf8').replace(/\r\n/g, '\n');
+  return createHash('sha256').update(normalized, 'utf8').digest('hex').slice(0, 12);
+};
 
 const iconsVersion = digest('icons.js');
 const nativeVersion = digest('native.js');

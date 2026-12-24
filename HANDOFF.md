@@ -67,8 +67,8 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
   - 블루 모드 고전 삽화(또는 `blue.image: null` 시 원전 문헌)를 바탕으로 현장 스냅샷을 구성하되, 비개체(`phenomenon`·`remnant`·`artifact`) 항목은 인격체·괴물 형상 없이 기상·지질·유물·의료 이상 흔적으로 구성한다.
 - **레이어·라벨·성능**:
   - 딥 블랙(`#050607`), 상세 히어로(`.red-hero-wrap`) 적층: **이미지(`.red-hero-btn`, `z:1`) → 폰트(`.red-hero-meta`, `z:2`) → 스캔라인(`.vhs-scanlines`, `z:3`) → 하단 비네트(`.red-hero-fade`, `z:4`)** (최하단만 `0.26~0.56`으로 옅게 눌러줌)
-  - 코드 라벨: 넘버링 없이 단일 슬래시 **`CASE / 영문 표제어 / REGION`** 형식(단일 국가 `KOREA`·`JAPAN`·`INDIA`·`EGYPT`, 다지역 `EAST ASIA`·`SOUTHEAST ASIA`·`NORTH AMERICA`·`MIDDLE EAST`·`NORDIC` 등; 갤러리·페이저는 `CASE / 영문 표제어`)
-  - 사진 라벨(`.tape-code`): 오프라인 내장 폰트 **`Saira Condensed`**(`--font-camera`, `weight: 400`, `dist/fonts/`), 색상 **`#b8c0b9`**(`text-shadow` 포함)
+  - 코드 라벨: 넘버링 없이 단일 슬래시 **`LOG / 영문 표제어 / ISO코드`** 형식(`KR`·`JP`·`CN`·`EG`·`GR` 등 `REGION_ISO_MAP` 매핑; 갤러리·페이저는 `LOG / 영문 표제어`)
+  - 서체 로딩: 본문·라벨은 Google Fonts(`IBM Plex Sans KR`, `Nanum Gothic Coding`)를 사용하고, 산스크리트(데바나가리)·아랍 원어 표제어는 `dist/fonts/` 내장 WOFF2(`Noto Sans Devanagari`, `Noto Sans Arabic`, `font-display: swap`)로 오프라인 폴백 지원
   - 전환 노이즈·그레인: `#vhs-overlay`는 GPU 합성(`transform: translate3d`, `opacity`) 기반 **`280ms`** 정적 스노우·트래킹 바로 구현(레드 모드 전환/열기/닫기/탭/히스토리 이동 `render()` 직후 발동). `.grain-overlay`는 아주 옅은 도트 그레인(`opacity: 0.45`)만 유지.
   - 삽화 도감 성능·구성: 도감 타일(`.plate-tile-foot`)은 열람·북마크 아이콘을 두지 않으며, `content-visibility: auto`·정적 미로드 배경·lazy 오탐 방지를 적용한다. `1:1` 폴라로이드 인화지(`.is-polaroid`)는 교차 미세 회전과 단일 경량 그라데이션·단순 그림자만 유지하고, `<img>` 실시간 CSS `filter`·`::after` 오버레이는 배제하며 `data-animations="off"` 시 회전도 해제한다.
 - **서사 편집 원칙 (`red.epigraph` + `red.paragraphs`, 정본)**:
@@ -92,7 +92,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ### 블루 모드 (`data-pill="blue"`, 객관 아카이브 도감)
 - **도판 수집 규칙**: 위키미디어 공용(PD·CC)의 검증된 **고전·역사 판화·유물 도판**을 레드 이미지보다 먼저 수집해 원본 비율 그대로 수록(`dist/entries.js` 내 출처 URL 주석 표기). 당사자 고전 삽화가 없으면 임의 대체하지 않고 **`blue.image: null` + `blue.missingReason` 명시**(`.blue-no-plate` 카드 및 도감 `.is-empty` 프레임 처리).
-- **테마 및 화면 구성**: 설정에서 **페이퍼 라이트 / 미드나잇 다크(`#0d1321`) / 시스템** 전환 지원. 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → **기원 및 전승 맥락(`culture`·`origin`)** → **연관 항목(`relations`: 유형·신뢰도·근거 1줄)** → 검증된 외부 참고 문헌(`refs`) 링크.
+- **테마 및 화면 구성**: **다크 단일 테마(`#1b212b`, 상단 `theme-color` 동기화)** 고정. 한글/원어 표제어 + 통합 태그 → 도판 → **개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주** 4섹션 → **기원 및 전승 맥락(`culture`·`origin`)** → **연관 항목(`relations`: 유형·신뢰도·근거 1줄)** → 검증된 외부 참고 문헌(`refs`) 링크.
 - **`개요` 섹션 2문단 원칙**: 스키마 4섹션(`개요 / 어원과 유래 / 전승 / 현대 미디어에서의 변주`)은 유지하되, `개요`(`sections[0].paragraphs`)는 역할이 분명한 **2문단**으로 구성한다. **1문단**은 사전 목록(`rowSummary`) 미리보기 겸용으로 **정체·문화권·핵심 위상**을 간결한 1~2문장으로 요약하고, **2문단**은 `entity`는 **외형·도상·고유 특징/능력**을, `phenomenon`·`site`·`artifact`·`remnant`는 **관측 양상·구조·작용 특징**을 정리하되 `[전승]` 섹션의 서사 일화를 그대로 반복하지 않는다.
 - **참고 문헌 및 출처 품질 기준 (`blue.refs`)**:
   - **1차 자료**: 고전 문헌, 원전, 사서·고고학·민속 채록 원기록
@@ -104,8 +104,8 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ## 3. 확정된 UI/UX 및 코어 규칙
 
-- **상단 바 (`50px`)**: `ARCHIVE 0` 워드마크(상세에서만 `<` 뒤로 가기 화살표 표시), 레드/블루 원형 도트 스위치, 상세 전용 자동 열람 체크 & 책갈피 아이콘, **무작위 열람 전용 필터 아이콘(`#btn-random-filter`)**
-- **3개 하단 탭**: `사전 탐색`(보기 방식 팝오버로 상세 목록 · 도감 기본[모바일 2열/PC 3열] · 도감 모아보기[모바일 3열/PC 4열] 전환 · 즐겨찾기 퀵 전환 · 검색창 옆 `#btn-index-filter` 필터 모달 · 수록 번호/가나다 정렬, 레거시 `#gallery`·`#library` 호환), `무작위 열람`(첫 진입 기본 화면 · 필터 모달 · 하단/스와이프 히스토리 이동), `설정` *(기존 `나의 서재` 탭은 `사전 탐색` 즐겨찾기 필터로 통합)*
+- **상단 바 (`50px`)**: `ARCHIVE 0` 워드마크(상세·설정에서만 `<` 뒤로 가기 화살표 표시), 중앙 레드/블루 2-세그먼트 시점 스위치(`#btn-header-mode`), 우측 상세 전용 자동 열람 체크 & 책갈피 아이콘 · **무작위 열람 전용 필터 아이콘(`#btn-random-filter`)** · 사전 탐색 목록 전용 설정 아이콘(`#btn-settings-icon`)
+- **하단 네비게이션 (`54px`)**: `사전 탐색`(보기 방식 팝오버로 상세 목록 · 도감 기본[모바일 2열/PC 3열] · 도감 모아보기[모바일 3열/PC 4열] 전환 · 즐겨찾기 퀵 전환 · 검색창 옆 `#btn-index-filter` 필터 모달 · 수록 번호/가나다 정렬, 레거시 `#gallery`·`#library` 호환), `무작위 열람`(첫 진입 기본 화면 · 필터 모달 · 하단/스와이프 히스토리 이동), 우측 **레드/블루 명시적 시점 스위치(`.nav-mode-switch`, `data-action="set-pill"`)** *(기존 `나의 서재` 탭은 `사전 탐색` 즐겨찾기 필터로 통합)*
 - **필터 모달 레이아웃 (`.modal-inner.filter-modal`)**: 대제목(`<h2>`) 없이 우측 상단 닫기 버튼(`×`)만 배치하고, **유형·성질 태그는 중복 선택(AND 교집합; 조합 시 0건이 되는 미선택 태그는 비활성 처리)**을 지원하며, 하단에 `초기화` + `열람 (N편)` / `보기 (N편)` 컴팩트 2버튼을 가로 배치한다.
 - **상세 라우팅·조작**: `activeTab` + `activeEntryId` 분리(탭·스크롤 복원), 일반 이동 시 URL 해시 없이 `history.state`만 기록(새로고침 시 기본 화면 복귀; 초기 `#entry/<id>`/`#<tab>`/`#entry=<id>` 진입만 허용 후 주소 정리), 키보드 `←`/`→`·`Esc`, 모바일 스와이프, PC 드래그, 우측 하단 3버튼 스택(`목록으로` 상시 표시 + `wheel` 반응)
 - **공통 모듈 규칙**: `applySettingsToDocument()`는 유효 테마 문자열 반환, `normalizeSettings`는 `normal | large`, `backup.js`는 `legacyMap`·빈 백업 검증 지원, `native.js`는 `Archive0Native`·`archive0-back`·`archive0-app-resume` 사용, `syncWakeLock()`은 상세·모달·무작위 화면에서만 활성

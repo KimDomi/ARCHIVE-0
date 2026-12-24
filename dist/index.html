@@ -30,10 +30,11 @@
     })();
   </script>
   <title>ARCHIVE 0</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23050607'/%3E%3Ccircle cx='12' cy='12' r='7.5' fill='none' stroke='%23e8ecea' stroke-width='1.8'/%3E%3Cpath d='M12 4.5 A7.5 7.5 0 0 0 12 19.5 Z' fill='%23e8ecea'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Nanum+Gothic+Coding:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=732aaa6c34ec">
+  <link rel="stylesheet" href="style.css?v=f8af89681727">
 </head>
 <body>
   <div id="vhs-overlay" aria-hidden="true"></div>
@@ -82,12 +83,12 @@
       <button id="tab-dictionary" type="button" class="nav-tab" data-tab="index"></button>
       <button id="tab-daily" type="button" class="nav-tab" data-tab="random"></button>
       <div class="nav-mode-slot">
-        <div class="mode-switch nav-mode-switch" role="group" aria-label="시점 전환" data-action="toggle-pill">
+        <div class="mode-switch nav-mode-switch" role="group" aria-label="시점 전환">
           <span class="mode-switch-thumb" aria-hidden="true"></span>
-          <button id="btn-nav-pill-red" type="button" class="mode-switch-btn" data-pill-btn="red" aria-label="레드 모드 (몰입)" title="레드 모드">
+          <button id="btn-nav-pill-red" type="button" class="mode-switch-btn" data-action="set-pill" data-pill-btn="red" aria-label="레드 모드 (몰입)" title="레드 모드">
             <span class="mode-dot mode-dot-red" aria-hidden="true"></span>
           </button>
-          <button id="btn-nav-pill-blue" type="button" class="mode-switch-btn" data-pill-btn="blue" aria-label="블루 모드 (도감)" title="블루 모드">
+          <button id="btn-nav-pill-blue" type="button" class="mode-switch-btn" data-action="set-pill" data-pill-btn="blue" aria-label="블루 모드 (도감)" title="블루 모드">
             <span class="mode-dot mode-dot-blue" aria-hidden="true"></span>
           </button>
         </div>
@@ -100,6 +101,6 @@
   <div id="toast" role="status" aria-live="polite"></div>
   <div id="ghost-stamp" class="entry-ghost-stamp" aria-hidden="true"></div>
 
-  <script type="module" src="app.js?v=ca05ff830252"></script>
+  <script type="module" src="app.js?v=68357c641f2b"></script>
 </body>
 </html>

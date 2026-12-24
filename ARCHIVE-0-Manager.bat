@@ -95,8 +95,8 @@ function Run-MenuLoop {
     Write-Host '------------------------------------------------------------'
     Write-Host '  [1] 저장소 다운로드 (Clone)  - 현재 폴더 아래 ARCHIVE-0 생성'
     Write-Host '  [2] 최신 버전 받기 (Pull)   - GitHub 최신 변경사항 반영'
-    Write-Host '  [3] 이미지 반영 + 전체 검증  - media > version-assets > check'
-    Write-Host '  [4] 일반 검증만 실행         - version-assets > check'
+    Write-Host '  [3] 이미지 반영 + 전체 검증  - media > build-data > version-assets > check'
+    Write-Host '  [4] 데이터 빌드 + 일반 검증  - build-data > version-assets > check'
     Write-Host '  [5] 로컬 미리보기 서버       - http://localhost:8080 열기'
     Write-Host '  [6] 현재 변경 상태 확인      - git status + 최근 커밋 5개'
     Write-Host '  [7] 커밋 및 푸시             - add > commit > push (main)'
@@ -168,11 +168,56 @@ function Run-MenuLoop {
           Write-Host '[안내] resources\raw\red 또는 blue 원본 이미지를 변환하고 전체 테스트를 실행합니다.'
           Write-Host '       (Python 3 + Pillow가 필요합니다.)'
           Write-Host ''
-          Write-Host '[1/3] npm run media 실행 중...'
+          Write-Host '[1/4] npm run media 실행 중...'
           & $npm run media
           if ($LASTEXITCODE -ne 0) {
             Write-Host ''
             Write-Host '[실패] 이미지 변환(npm run media)에 실패했습니다. Python 3 및 Pillow 설치 여부를 확인하세요.' -ForegroundColor Red
+            Pause-Menu; break
+          }
+          Write-Host ''
+          Write-Host '[2/4] npm run build-data 실행 중...'
+          & $npm run build-data
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host ''
+            Write-Host '[실패] 데이터 분할 빌드(npm run build-data)에 실패했습니다.' -ForegroundColor Red
+            Pause-Menu; break
+          }
+          Write-Host ''
+          Write-Host '[3/4] npm run version-assets 실행 중...'
+          & $npm run version-assets
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host ''
+            Write-Host '[실패] 에셋 버전 갱신에 실패했습니다.' -ForegroundColor Red
+            Pause-Menu; break
+          }
+          Write-Host ''
+          Write-Host '[4/4] npm run check 실행 중...'
+          & $npm run check
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host ''
+            Write-Host '[실패] 구문 검사 또는 단위 테스트에서 오류가 발견되었습니다.' -ForegroundColor Red
+          } else {
+            Write-Host ''
+            Write-Host '[완료] 이미지 변환, 데이터 빌드, 에셋 해시 갱신, 전체 테스트를 모두 통과했습니다!' -ForegroundColor Green
+          }
+        } finally {
+          Pop-Location
+        }
+        Pause-Menu
+        break
+      }
+      '4' {
+        Write-Host ''
+        if (-not (Require-Node) -or -not (Require-Repo $repoDir)) { Pause-Menu; break }
+        $npm = Get-NpmCommand
+        Push-Location -LiteralPath $repoDir
+        try {
+          Write-Host '[1/3] npm run build-data 실행 중...'
+          & $npm run build-data
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host ''
+            Write-Host '[실패] 데이터 분할 빌드(npm run build-data)에 실패했습니다.' -ForegroundColor Red
             Pause-Menu; break
           }
           Write-Host ''
@@ -191,36 +236,7 @@ function Run-MenuLoop {
             Write-Host '[실패] 구문 검사 또는 단위 테스트에서 오류가 발견되었습니다.' -ForegroundColor Red
           } else {
             Write-Host ''
-            Write-Host '[완료] 이미지 변환, 에셋 해시 갱신, 전체 테스트를 모두 통과했습니다!' -ForegroundColor Green
-          }
-        } finally {
-          Pop-Location
-        }
-        Pause-Menu
-        break
-      }
-      '4' {
-        Write-Host ''
-        if (-not (Require-Node) -or -not (Require-Repo $repoDir)) { Pause-Menu; break }
-        $npm = Get-NpmCommand
-        Push-Location -LiteralPath $repoDir
-        try {
-          Write-Host '[1/2] npm run version-assets 실행 중...'
-          & $npm run version-assets
-          if ($LASTEXITCODE -ne 0) {
-            Write-Host ''
-            Write-Host '[실패] 에셋 버전 갱신에 실패했습니다.' -ForegroundColor Red
-            Pause-Menu; break
-          }
-          Write-Host ''
-          Write-Host '[2/2] npm run check 실행 중...'
-          & $npm run check
-          if ($LASTEXITCODE -ne 0) {
-            Write-Host ''
-            Write-Host '[실패] 구문 검사 또는 단위 테스트에서 오류가 발견되었습니다.' -ForegroundColor Red
-          } else {
-            Write-Host ''
-            Write-Host '[완료] 에셋 해시 갱신 및 전체 테스트를 모두 통과했습니다!' -ForegroundColor Green
+            Write-Host '[완료] 데이터 빌드, 에셋 해시 갱신 및 전체 테스트를 모두 통과했습니다!' -ForegroundColor Green
           }
         } finally {
           Pop-Location

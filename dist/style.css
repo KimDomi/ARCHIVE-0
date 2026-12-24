@@ -1,6 +1,23 @@
+@font-face {
+  font-family: "Noto Sans Devanagari";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/noto-sans-devanagari-400.woff2") format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+A830-A839, U+A8E0-A8FF;
+}
+@font-face {
+  font-family: "Noto Sans Arabic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/noto-sans-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 :root {
-  --font-sans: "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "IBM Plex Sans KR", "Noto Sans Devanagari", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "IBM Plex Sans KR", "Noto Sans Devanagari", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: "Nanum Gothic Coding", monospace;
   --font-camera: "Nanum Gothic Coding", monospace;
 
@@ -21,20 +38,6 @@
 
 html[data-fontsize="normal"] { --body-size: 14.5px; --body-lh: 1.92; }
 html[data-fontsize="large"] { --body-size: 16.5px; --body-lh: 1.96; }
-
-html[data-pill="blue"][data-theme="light"] {
-  --bg: #f6f2e9;
-  --bar-bg: rgba(246, 242, 233, 0.93);
-  --nav-bg: rgba(246, 242, 233, 0.96);
-  --surface: rgba(255, 255, 255, 0.58);
-  --border: #ddd5c5;
-  --ink: #1c1917;
-  --body: #3a342c;
-  --muted: #726a5d;
-  --accent: #1d4ed8;
-  --plate-bg: #fbf8f1;
-  --plate-border: #cfc5b2;
-}
 
 html[data-pill="blue"][data-theme="dark"] {
   --bg: #1b212b;
@@ -253,11 +256,7 @@ header {
 html[data-pill="blue"] .mode-switch {
   background: rgba(28, 58, 108, 0.46);
 }
-html[data-pill="blue"][data-theme="light"] .mode-switch {
-  background: rgba(28, 58, 108, 0.24);
-  border-color: rgba(28, 25, 23, 0.24);
-  box-shadow: none;
-}
+
 html[data-pill="blue"][data-theme="dark"] .mode-switch {
   border-color: rgba(241, 245, 249, 0.34);
 }
@@ -265,9 +264,7 @@ html[data-pill="blue"][data-theme="dark"] .mode-switch {
   .mode-switch:hover {
     border-color: rgba(241, 245, 249, 0.56);
   }
-  html[data-pill="blue"][data-theme="light"] .mode-switch:hover {
-    border-color: rgba(28, 25, 23, 0.42);
-  }
+  
 }
 .mode-switch-thumb {
   position: absolute;
@@ -290,10 +287,7 @@ html[data-pill="blue"][data-theme="dark"] .mode-switch {
 html[data-pill="blue"] .mode-switch-thumb {
   transform: translateX(100%);
 }
-html[data-pill="blue"][data-theme="light"] .mode-switch-thumb {
-  background: #ffffff;
-  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.16);
-}
+
 .mode-switch-btn {
   position: relative;
   z-index: 1;
@@ -584,8 +578,8 @@ main#main {
 }
 .blue-tag-chip:hover,
 .blue-tag-chip:focus-visible {
-  color: var(--fg);
-  border-color: var(--fg);
+  color: var(--ink);
+  border-color: var(--ink);
   background: rgba(128, 128, 128, 0.08);
 }
 .blue-figure {
@@ -646,14 +640,7 @@ main#main {
   color: var(--muted);
 }
 .related-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.related-chip {
-  padding: 5px 11px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  font-size: 12px;
-  color: var(--ink);
-  background: var(--surface);
-}
+
 .blue-origin-card {
   margin-top: 8px;
   padding: 12px 14px;
@@ -1252,28 +1239,7 @@ main#main {
 .empty-reset-btn:hover { border-color: var(--ink); }
 
 /* Gallery Grid */
-.gallery-toolbar {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 14px;
-}
-.g-pill {
-  flex-shrink: 0;
-  padding: 5px 11px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--muted);
-  font-size: 11.5px;
-  white-space: nowrap;
-}
-.g-pill.active {
-  background: var(--surface);
-  color: var(--ink);
-  border-color: var(--ink);
-  font-weight: 600;
-}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1330,8 +1296,7 @@ main#main {
   background-size: 220% 100%;
   animation: imgLoadingShimmer 1.25s ease-in-out infinite;
 }
-.plate-tile-img-btn[data-img-loading="1"],
-.plate-tile.is-polaroid .plate-tile-img-btn[data-img-loading="1"] {
+.plate-tile-img-btn[data-img-loading="1"] {
   background: var(--plate-bg);
   background-size: auto;
   animation: none;
@@ -1363,15 +1328,7 @@ main#main {
   0% { background-position: 100% 0; }
   100% { background-position: -100% 0; }
 }
-.plate-tile-foot {
-  width: 100%;
-  padding: 8px 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
-  text-align: left;
-}
+
 .plate-tile-label-btn {
   flex: 1;
   min-width: 0;
@@ -1387,80 +1344,8 @@ main#main {
   color: var(--ink);
   margin: 0;
 }
-.plate-tile-tag {
-  font-family: var(--font-sans);
-  font-size: 10px;
-  color: var(--muted);
-  margin: 2px 0 0;
-}
 
 /* Red Mode Evidence Polaroid Gallery (Balanced SX-70 / 600 Darkroom Prints) */
-.gallery-grid.is-polaroid-grid {
-  gap: 24px 16px;
-  padding: 10px 4px 24px;
-}
-.plate-tile.is-polaroid {
-  position: relative;
-  background: linear-gradient(172deg, #e1dcd1 0%, #d2ccc0 100%);
-  border: 1px solid rgba(255, 250, 240, 0.24);
-  border-radius: 2px;
-  padding: 10px 10px 0;
-  overflow: visible;
-  box-shadow:
-    0 4px 10px rgba(0, 0, 0, 0.48),
-    inset 0 1px 0 rgba(255, 255, 255, 0.42);
-  contain-intrinsic-size: auto 280px;
-}
-.plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-1.35deg); }
-.plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(1.05deg); }
-.plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.75deg); }
-html[data-animations="off"] .plate-tile.is-polaroid:nth-child(n) {
-  transform: none;
-}
-@media (hover: hover) and (pointer: fine) {
-  .plate-tile.is-polaroid {
-    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
-  }
-  .plate-tile.is-polaroid:hover,
-  .plate-tile.is-polaroid:focus-visible {
-    transform: rotate(0deg) translateY(-3px) scale(1.01);
-    z-index: 3;
-    box-shadow:
-      0 10px 20px rgba(0, 0, 0, 0.58),
-      inset 0 1px 0 rgba(255, 255, 255, 0.52);
-  }
-}
-.plate-tile.is-polaroid .plate-tile-img-btn {
-  position: relative;
-  aspect-ratio: 1 / 1;
-  background: #060708;
-  border-radius: 1px;
-  border: 1px solid rgba(18, 16, 13, 0.55);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.38);
-}
-.plate-tile.is-polaroid .plate-tile-foot {
-  min-height: 58px;
-  padding: 14px 4px 18px;
-  align-items: flex-start;
-  justify-content: space-between;
-}
-.plate-tile.is-polaroid .plate-tile-name {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  color: rgba(30, 27, 23, 0.88);
-  text-transform: uppercase;
-}
-.plate-tile.is-polaroid .plate-tile-tag {
-  font-family: var(--font-mono);
-  font-size: 9px;
-  letter-spacing: 0.16em;
-  color: rgba(74, 67, 57, 0.8);
-  margin-top: 3px;
-  text-transform: uppercase;
-}
-.plate-tile.is-polaroid .entry-row-arrow { display: none; }
 
 /* Compact Gallery Grid Density (Mobile 3-col / PC 4-col) */
 .gallery-grid.is-dense-grid {
@@ -1470,48 +1355,15 @@ html[data-animations="off"] .plate-tile.is-polaroid:nth-child(n) {
 .gallery-grid.is-dense-grid .plate-tile {
   contain-intrinsic-size: auto 195px;
 }
-.gallery-grid.is-dense-grid .plate-tile-foot {
-  padding: 6px 8px;
-}
+
 .gallery-grid.is-dense-grid .plate-tile-name {
   font-size: 0.72rem;
   line-height: 1.3;
 }
-.gallery-grid.is-dense-grid .plate-tile-tag {
-  font-size: 9px;
-}
+
 .gallery-grid.is-dense-grid .plate-tile-img-btn.is-empty {
   font-size: 9px;
   letter-spacing: 0.06em;
-}
-.gallery-grid.is-dense-grid.is-polaroid-grid {
-  gap: 14px 10px;
-  padding: 6px 2px 18px;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid {
-  padding: 6px 6px 0;
-  contain-intrinsic-size: auto 210px;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+1) { transform: rotate(-0.8deg); }
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+2) { transform: rotate(0.65deg); }
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n) { transform: rotate(-0.5deg); }
-html[data-animations="off"] .gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(n) {
-  transform: none;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-foot {
-  min-height: 44px;
-  padding: 8px 3px 10px;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-name {
-  font-size: 0.62rem;
-  letter-spacing: 0.04em;
-  line-height: 1.25;
-  word-break: keep-all;
-  overflow-wrap: anywhere;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-tag {
-  font-size: 8px;
-  letter-spacing: 0.08em;
 }
 
 /* Gallery Pagination */
@@ -1607,24 +1459,6 @@ html[data-pill="blue"] .page-num-btn.active {
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--ink);
-}
-.library-status-title {
-  margin: 0 0 6px;
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-.library-status-stats {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--body);
-}
-.library-status-note {
-  margin: 8px 0 0;
-  font-size: 11.5px;
-  line-height: 1.6;
-  color: var(--muted);
 }
 
 .setting-row {
@@ -1893,11 +1727,7 @@ nav[aria-label="주 메뉴"] {
   --page-hint-border: rgba(232, 236, 230, 0.34);
   --page-hint-glow: rgba(232, 236, 230, 0.28);
 }
-html[data-pill="blue"][data-theme="light"] .entry-detail-page {
-  --page-hint-accent: #2563eb;
-  --page-hint-border: rgba(37, 99, 235, 0.38);
-  --page-hint-glow: rgba(37, 99, 235, 0.24);
-}
+
 html[data-pill="blue"][data-theme="dark"] .entry-detail-page {
   --page-hint-accent: #60a5fa;
   --page-hint-border: rgba(96, 165, 250, 0.44);
@@ -1942,10 +1772,7 @@ html[data-pill="blue"][data-theme="dark"] .entry-detail-page {
   opacity: 0;
   animation: pggSwipeFinger 4.2s cubic-bezier(0.28, 0.72, 0, 1) 1.8s infinite;
 }
-html[data-pill="blue"][data-theme="light"] .pgg-swipe-finger {
-  background: rgba(37, 99, 235, 0.16);
-  box-shadow: 0 0 10px var(--page-hint-glow), 0 2px 6px rgba(15, 23, 42, 0.18);
-}
+
 .pgg-swipe-chev {
   position: absolute;
   left: 2px;
@@ -1955,9 +1782,7 @@ html[data-pill="blue"][data-theme="light"] .pgg-swipe-finger {
   opacity: 0;
   animation: pggSwipeChev 4.2s ease-out 1.8s infinite;
 }
-html[data-pill="blue"][data-theme="light"] .pgg-swipe-chev {
-  filter: drop-shadow(0 1px 3px rgba(246, 242, 233, 0.9));
-}
+
 .pgg-swipe-chev .ui-icon {
   width: 22px;
   height: 22px;
@@ -2468,31 +2293,14 @@ dialog#modal.is-lightbox::backdrop {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
   }
-  .gallery-grid.is-polaroid-grid {
-    gap: 30px 24px;
-    padding: 14px 8px 30px;
-  }
-  .gallery-grid.is-dense-grid.is-polaroid-grid {
-    gap: 22px 16px;
-    padding: 10px 4px 24px;
-  }
-  .plate-tile.is-polaroid { padding: 12px 12px 0; }
-  .gallery-grid.is-dense-grid .plate-tile.is-polaroid { padding: 9px 9px 0; }
-  .plate-tile.is-polaroid .plate-tile-foot {
-    min-height: 70px;
-    padding: 16px 4px 22px;
-  }
-  .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-foot {
-    min-height: 54px;
-    padding: 11px 3px 14px;
-  }
-  .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-name {
-    font-size: 0.68rem;
-    letter-spacing: 0.06em;
-  }
-  .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-tag {
-    font-size: 8.5px;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
 }
 
 @media (min-width: 640px) {
@@ -2535,7 +2343,7 @@ dialog#modal.is-lightbox::backdrop {
 
 @media (hover: none), (pointer: coarse) {
   header,
-  .bottom-nav,
+  nav[aria-label="주 메뉴"],
   .pgg-key {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
@@ -2563,7 +2371,6 @@ dialog#modal.is-lightbox::backdrop {
 .icon-btn,
 .blue-tag-chip,
 .blue-no-plate,
-.related-chip,
 .blue-origin-card,
 .blue-certainty-badge,
 .blue-tradition-card,
@@ -2582,8 +2389,6 @@ dialog#modal.is-lightbox::backdrop {
 .summary-reset-btn,
 .card-icon-btn,
 .empty-reset-btn,
-.g-pill,
-.plate-tile:not(.is-polaroid),
 .page-nav-btn,
 .page-num-btn,
 .panel,
@@ -2600,7 +2405,7 @@ dialog#modal.is-lightbox::backdrop {
 .plate-lightbox-close,
 .plate-lightbox-paper,
 .plate-lightbox-nav,
-#toast {
+#toast  {
   border-radius: 0;
 }
 
@@ -2623,10 +2428,7 @@ dialog#modal.is-lightbox::backdrop {
     border-color: rgba(255, 255, 255, 0.36);
     background: rgba(255, 255, 255, 0.045);
   }
-  html[data-pill="blue"][data-theme="light"] .prev-next-btn:hover {
-    border-color: rgba(28, 25, 23, 0.45);
-    background: rgba(28, 25, 23, 0.04);
-  }
+  
 }
 
 /* Clean active bottom tab: color contrast only, no top indicator bar */
@@ -2649,17 +2451,12 @@ dialog#modal.is-lightbox::backdrop {
   border: 1px solid var(--border);
   box-shadow: none;
 }
-html[data-pill="blue"][data-theme="light"] .setting-switch-track {
-  background: rgba(28, 25, 23, 0.06);
-}
+
 .setting-switch.is-on .setting-switch-track {
   background: rgba(255, 255, 255, 0.16);
   border-color: rgba(255, 255, 255, 0.68);
 }
-html[data-pill="blue"][data-theme="light"] .setting-switch.is-on .setting-switch-track {
-  background: rgba(28, 25, 23, 0.14);
-  border-color: rgba(28, 25, 23, 0.72);
-}
+
 .setting-switch-thumb {
   top: 2px;
   left: 2px;
@@ -2669,9 +2466,7 @@ html[data-pill="blue"][data-theme="light"] .setting-switch.is-on .setting-switch
   background: #d8dce2;
   box-shadow: none;
 }
-html[data-pill="blue"][data-theme="light"] .setting-switch-thumb {
-  background: var(--ink);
-}
+
 .setting-switch.is-on .setting-switch-thumb { transform: translateX(22px); }
 .setting-switch:active .setting-switch-thumb { width: 21px; }
 .setting-switch.is-on:active .setting-switch-thumb { transform: translateX(19px); }
@@ -2979,10 +2774,6 @@ body {
 }
 
 /* Polaroid card sub-tag tuned for original-script bilingual display */
-.plate-tile.is-polaroid .plate-tile-tag {
-  font-size: 9.5px;
-  letter-spacing: 0.04em;
-}
 
 /* Sharp 0px sliding indicator pill for segmented controls */
 .segmented-slide-pill {
@@ -3075,9 +2866,7 @@ body {
   user-select: none;
   opacity: 0;
 }
-html[data-pill="blue"][data-theme="light"] .entry-ghost-stamp {
-  color: rgba(28, 25, 23, 0.07);
-}
+
 .entry-ghost-stamp.is-flashing {
   animation: ghostStampFade 520ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
@@ -3099,9 +2888,7 @@ html[data-animations="off"] .entry-ghost-stamp {
   .entry-row:hover {
     background: rgba(255, 255, 255, 0.025);
   }
-  html[data-pill="blue"][data-theme="light"] .entry-row:hover {
-    background: rgba(28, 25, 23, 0.025);
-  }
+  
 }
 .entry-row-thumb {
   display: none;
@@ -3201,9 +2988,7 @@ html {
   scrollbar-width: thin;
   scrollbar-color: rgba(232, 236, 234, 0.24) transparent;
 }
-html[data-pill="blue"][data-theme="light"] {
-  scrollbar-color: rgba(28, 25, 23, 0.22) transparent;
-}
+
 ::-webkit-scrollbar {
   width: 2px;
   height: 2px;
@@ -3217,12 +3002,6 @@ html[data-pill="blue"][data-theme="light"] {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(232, 236, 234, 0.56);
-}
-html[data-pill="blue"][data-theme="light"] ::-webkit-scrollbar-thumb {
-  background: rgba(28, 25, 23, 0.24);
-}
-html[data-pill="blue"][data-theme="light"] ::-webkit-scrollbar-thumb:hover {
-  background: rgba(28, 25, 23, 0.48);
 }
 
 /* 3. Quiet 4px active filter indicator dot */
@@ -3360,8 +3139,8 @@ html[data-pill="red"] #btn-random-filter.is-filtered::after {
 /* === A24 DARKROOM LIGHTBOX & KENYA HARA EMPTINESS === */
 
 /* 2. A24 Darkroom Lightbox: near-total blackout + 280ms subtle lens focus-in */
-dialog#modal.lightbox-modal,
-dialog#modal.lightbox-modal::backdrop {
+dialog#modal.is-lightbox,
+dialog#modal.is-lightbox::backdrop {
   background: rgba(3, 4, 5, 0.96);
 }
 .plate-lightbox-paper {
@@ -3546,160 +3325,6 @@ html[data-pill="red"] .header-mode-bars.is-mode-hint .header-mode-bar.is-blue {
 }
 
 /* === RED MODE CRT MONITOR FEED GALLERY (Concept 2: Surveillance Feed Tile) === */
-.gallery-grid.is-polaroid-grid {
-  gap: 14px 12px;
-  padding: 6px 0 24px;
-}
-.gallery-grid.is-dense-grid.is-polaroid-grid {
-  gap: 8px;
-  padding: 4px 0 18px;
-}
-.plate-tile.is-polaroid,
-.plate-tile.is-polaroid:nth-child(3n+1),
-.plate-tile.is-polaroid:nth-child(3n+2),
-.plate-tile.is-polaroid:nth-child(3n),
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+1),
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n+2),
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid:nth-child(3n) {
-  transform: none;
-}
-.plate-tile.is-polaroid {
-  display: flex;
-  flex-direction: column-reverse;
-  padding: 0;
-  background: #08090b;
-  border: 1px solid rgba(241, 245, 249, 0.18);
-  border-radius: 0;
-  overflow: hidden;
-  box-shadow: none;
-  transition: border-color 0.2s ease;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid {
-  padding: 0;
-}
-@media (hover: hover) and (pointer: fine) {
-  .plate-tile.is-polaroid:hover,
-  .plate-tile.is-polaroid:focus-visible {
-    transform: none;
-    border-color: rgba(184, 59, 63, 0.72);
-    box-shadow: none;
-  }
-}
-.plate-tile.is-polaroid .plate-tile-foot {
-  min-height: 26px;
-  padding: 0 8px;
-  margin: 0;
-  background: #0c0e12;
-  border-bottom: 1px solid rgba(241, 245, 249, 0.12);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-foot {
-  min-height: 22px;
-  padding: 0 6px;
-}
-.plate-tile.is-polaroid .plate-tile-label-btn {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  padding: 0;
-  text-align: left;
-  min-width: 0;
-}
-.plate-tile.is-polaroid .plate-tile-name {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.11em;
-  color: rgba(241, 245, 249, 0.88);
-  text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  min-width: 0;
-  flex: 1 1 auto;
-}
-.plate-tile.is-polaroid .plate-tile-name::before {
-  content: "";
-  width: 4px;
-  height: 4px;
-  background: #b83b3f;
-  flex-shrink: 0;
-}
-.plate-tile.is-polaroid .plate-tile-tag {
-  display: block !important;
-  font-family: var(--font-sans);
-  font-size: 9.5px;
-  letter-spacing: 0.02em;
-  color: rgba(148, 163, 184, 0.65);
-  margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  flex: 0 1 auto;
-  max-width: 42%;
-  text-transform: none;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-name {
-  font-size: 9px;
-  letter-spacing: 0.06em;
-  gap: 5px;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-name::before {
-  width: 3px;
-  height: 3px;
-}
-.gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-tag {
-  font-size: 8.5px;
-}
-@media (max-width: 599px) {
-  .gallery-grid.is-dense-grid .plate-tile.is-polaroid .plate-tile-tag {
-    display: none !important;
-  }
-}
-.plate-tile.is-polaroid .plate-tile-img-btn {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  background: #060708;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  overflow: hidden;
-}
-.plate-tile.is-polaroid .plate-tile-img-btn::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0) 0px,
-    rgba(0, 0, 0, 0) 2px,
-    rgba(0, 0, 0, 0.18) 3px
-  );
-  pointer-events: none;
-  z-index: 1;
-}
-@media (min-width: 600px) {
-  .gallery-grid.is-polaroid-grid {
-    gap: 16px;
-    padding: 8px 0 28px;
-  }
-  .gallery-grid.is-dense-grid.is-polaroid-grid {
-    gap: 12px;
-    padding: 6px 0 22px;
-  }
-  .plate-tile.is-polaroid .plate-tile-foot {
-    min-height: 28px;
-    padding: 0 10px;
-  }
-}
 
 /* === RED MODE CHAMFERED ARCHIVE SLIDE GALLERY (Concept 9) === */
 .gallery-grid.is-chamfer-grid {
@@ -3879,7 +3504,6 @@ html[data-pill="blue"] .gallery-grid.is-dense-grid .chamfer-orig,
 .gallery-grid.is-dense-grid .plate-tile.is-chamfer.is-blue-chamfer .chamfer-orig {
   font-size: 9px;
 }
-
 
 /* === FINALIZED 3-FONT TYPOGRAPHY SYSTEM === */
 /* Red Mode: Nanum Gothic Coding unified terminal face */

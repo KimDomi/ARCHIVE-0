@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadSourceEntries } from './data/load-entries.mjs';
+import { loadSourceEntries, computeSourceDataVersion } from './data/load-entries.mjs';
 import {
-  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
@@ -16,9 +17,15 @@ const SOURCE_MAP = new Map(SOURCE_ENTRIES.map((e) => [e.id, e]));
 const SOURCE_READY = SOURCE_ENTRIES.filter((e) => e.ready && !e.hidden);
 
 assert.ok(DATA_VERSION && typeof DATA_VERSION === 'string', 'Expected non-empty DATA_VERSION');
+assert.equal(
+  DATA_VERSION,
+  computeSourceDataVersion(SOURCE_ENTRIES),
+  'Stale dist/entries.js or dist/data/* detected — run `npm run build-data`'
+);
 assert.ok(ENTRIES.length >= 8, 'Expected at least 8 entries');
 assert.equal(ENTRIES.length, SOURCE_ENTRIES.length, 'Built dist/entries.js count must match data/entries/*.json (run npm run build-data)');
 assert.equal(ENTRY_MAP.size, ENTRIES.length, 'Duplicate entry IDs detected');
+assert.equal(ALL_ENTRY_IDS.size, ENTRIES.length, 'ALL_ENTRY_IDS must cover all entries including hidden');
 assert.equal(VALID_ENTRY_IDS.size, READY_ENTRIES.length, 'Duplicate ready entry IDs detected');
 assert.equal(CASE_TYPES.length, 5, 'Expected 5 canonical observation case types');
 assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAGS');
@@ -282,16 +289,38 @@ assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'typhon'
 assert.ok(ENTRY_MAP.get('chimera').relations.some((r) => r.targetId === 'hydra' && r.type === 'influenced_by'));
 assert.ok(ENTRY_MAP.get('rusalka').relations.some((r) => r.targetId === 'leshy' && r.type === 'influenced_by'));
 
-// Verify settings contract (fontSize normal/large & effective theme string return)
+// Multi-keyword (space-separated AND) search verification
+assert.ok(filterEntries({ query: '한국 여우', hiddenMode: 'all' }).some((e) => e.id === 'gumiho'), 'Multi-keyword search "한국 여우" must match gumiho');
+assert.ok(filterEntries({ query: '그리스 메두사', hiddenMode: 'all' }).some((e) => e.id === 'medusa'), 'Multi-keyword search "그리스 메두사" must match medusa');
+assert.ok(filterEntries({ query: '북유럽 늑대', hiddenMode: 'all' }).some((e) => e.id === 'fenrir'), 'Multi-keyword search "북유럽 늑대" must match fenrir');
+
+// Verify settings contract (dark theme lock, fontSize normal/large & blue theme-color #1b212b)
+assert.equal(normalizeSettings({ theme: 'light' }).theme, 'dark');
+assert.equal(normalizeSettings({ theme: 'system' }).theme, 'dark');
 assert.deepEqual(normalizeSettings({ fontSize: 'md' }).fontSize, 'normal');
 assert.deepEqual(normalizeSettings({ fontSize: 'lg' }).fontSize, 'large');
+let lastThemeColor = '';
 const fakeDoc = {
   documentElement: { dataset: {} },
-  querySelector: () => ({ setAttribute: () => {} })
+  querySelector: () => ({ setAttribute: (_k, v) => { lastThemeColor = v; } })
 };
-const eff = applySettingsToDocument({ pillMode: 'blue', theme: 'dark', fontSize: 'large', animations: false }, fakeDoc);
+const eff = applySettingsToDocument({ pillMode: 'blue', theme: 'light', fontSize: 'large', animations: false }, fakeDoc);
 assert.equal(eff, 'dark');
+assert.equal(lastThemeColor, '#1b212b');
 assert.equal(fakeDoc.documentElement.dataset.fontsize, 'large');
 assert.equal(fakeDoc.documentElement.dataset.animations, 'off');
+
+// Verify LF-normalized ?v= asset version hashes are fresh
+const lfDigest = (rel) => {
+  const norm = fs.readFileSync(path.join('dist', rel), 'utf8').replace(/\r\n/g, '\n');
+  return createHash('sha256').update(norm, 'utf8').digest('hex').slice(0, 12);
+};
+const indexHtml = fs.readFileSync(path.join('dist', 'index.html'), 'utf8');
+assert.ok(indexHtml.includes(`src="app.js?v=${lfDigest('app.js')}"`), 'Stale app.js ?v= hash in dist/index.html — run `npm run version-assets`');
+assert.ok(indexHtml.includes(`href="style.css?v=${lfDigest('style.css')}"`), 'Stale style.css ?v= hash in dist/index.html — run `npm run version-assets`');
+const appJs = fs.readFileSync(path.join('dist', 'app.js'), 'utf8');
+for (const dep of ['entries.js', 'plate-dims.js', 'icons.js', 'native.js', 'settings.js', 'backup.js']) {
+  assert.ok(appJs.includes(`from './${dep}?v=${lfDigest(dep)}'`), `Stale ${dep} ?v= hash in dist/app.js — run \`npm run version-assets\``);
+}
 
 console.log(`PASS: ${READY_ENTRIES.length} entries, ${UNIFIED_TAGS.length} unified tags, media dims, filters, and settings contract`);

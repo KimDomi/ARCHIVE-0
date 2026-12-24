@@ -97,17 +97,35 @@ def resolve_existing_dims(dst_path, entry, mtime_key, dims_key):
         return None, True
 
 
-def convert_to_webp(src_path, dst_path, max_w, max_h, quality):
+def convert_images(src_path, main_dst, main_spec, need_main, thumb_dst, thumb_spec, need_thumb):
+    main_dims = None
+    thumb_dims = None
     with Image.open(src_path) as im:
         im = ImageOps.exif_transpose(im)
         if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
             im = im.convert("RGBA")
         else:
             im = im.convert("RGB")
-        im.thumbnail((max_w, max_h), Image.Resampling.LANCZOS)
-        w, h = im.size
-        im.save(dst_path, format="WEBP", quality=quality, method=6)
-        return [w, h]
+        if need_main:
+            im.thumbnail((main_spec["max_w"], main_spec["max_h"]), Image.Resampling.LANCZOS)
+            main_dims = [im.size[0], im.size[1]]
+            im.save(main_dst, format="WEBP", quality=main_spec["quality"], method=6)
+        if need_thumb:
+            im.thumbnail((thumb_spec["max_w"], thumb_spec["max_h"]), Image.Resampling.LANCZOS)
+            thumb_dims = [im.size[0], im.size[1]]
+            im.save(thumb_dst, format="WEBP", quality=thumb_spec["quality"], method=6)
+    return main_dims, thumb_dims
+
+
+def load_entry_ids():
+    entries_dir = os.path.join(root, "data", "entries")
+    if not os.path.isdir(entries_dir):
+        return None
+    return {
+        f[:-5]
+        for f in os.listdir(entries_dir)
+        if f.endswith(".json") and os.path.isfile(os.path.join(entries_dir, f))
+    }
 
 
 def load_cache():
@@ -155,6 +173,7 @@ def get_dirty_raw_files():
 
 prev_files = load_cache()
 git_ok, dirty_raw_files = get_dirty_raw_files()
+entry_ids = load_entry_ids()
 
 tasks = []
 for mode in ("red", "blue"):
@@ -170,7 +189,14 @@ for mode in ("red", "blue"):
         if os.path.isfile(os.path.join(raw_dir, f))
         and os.path.splitext(f)[1].lower() in VALID_EXTS
     )
+    seen_slugs = {}
     for fname in files:
+        slug = to_slug(fname)
+        if slug in seen_slugs:
+            raise RuntimeError(
+                f"Duplicate raw slug '{slug}' in resources/raw/{mode}: {seen_slugs[slug]} vs {fname}"
+            )
+        seen_slugs[slug] = fname
         tasks.append((mode, fname))
 
 
@@ -180,8 +206,9 @@ def process_one(item):
     src = os.path.join(RAW_ROOT, mode, fname)
     main_name = f"{slug}.webp"
     main_dst = os.path.join(MEDIA_ROOT, mode, main_name)
-    thumb_name = f"{slug}-{mode}.webp"
-    thumb_dst = os.path.join(MEDIA_ROOT, "thumbs", thumb_name)
+    wants_thumb = (entry_ids is None) or (slug in entry_ids)
+    thumb_name = f"{slug}-{mode}.webp" if wants_thumb else None
+    thumb_dst = os.path.join(MEDIA_ROOT, "thumbs", thumb_name) if wants_thumb else None
 
     main_spec = SPECS[mode]
     thumb_spec = THUMB_SPEC
@@ -191,15 +218,15 @@ def process_one(item):
     src_mtime_ns = src_stat.st_mtime_ns
 
     main_exists = os.path.isfile(main_dst)
-    thumb_exists = os.path.isfile(thumb_dst)
+    thumb_exists = bool(thumb_dst and os.path.isfile(thumb_dst))
     need_main = force_mode or (not main_exists)
-    need_thumb = force_mode or (not thumb_exists)
+    need_thumb = wants_thumb and (force_mode or (not thumb_exists))
 
     cache_key = f"{mode}/{fname}"
     entry = prev_files.get(cache_key)
     src_sha = None
 
-    if not force_mode and (not need_main or not need_thumb):
+    if not force_mode and (not need_main or (wants_thumb and not need_thumb)):
         if isinstance(entry, dict):
             if entry.get("size") == src_size and entry.get("mtime_ns") == src_mtime_ns:
                 source_changed = False
@@ -210,38 +237,42 @@ def process_one(item):
 
             if source_changed:
                 need_main = True
-                need_thumb = True
+                need_thumb = wants_thumb
             else:
                 if entry.get("main_spec") != main_spec:
                     need_main = True
-                if entry.get("thumb_spec") != thumb_spec:
+                if wants_thumb and entry.get("thumb_spec") != thumb_spec:
                     need_thumb = True
         else:
             rel_src = f"resources/raw/{mode}/{fname}"
-            min_dst_mtime = min(
-                os.path.getmtime(main_dst) if main_exists else 0.0,
-                os.path.getmtime(thumb_dst) if thumb_exists else 0.0,
-            )
+            dst_mtimes = [os.path.getmtime(main_dst) if main_exists else 0.0]
+            if wants_thumb:
+                dst_mtimes.append(os.path.getmtime(thumb_dst) if thumb_exists else 0.0)
+            min_dst_mtime = min(dst_mtimes)
             if git_ok:
                 source_changed = (rel_src in dirty_raw_files) or (src_stat.st_mtime > min_dst_mtime + 10.0)
             else:
                 source_changed = (src_stat.st_mtime > min_dst_mtime)
             if source_changed:
                 need_main = True
-                need_thumb = True
+                need_thumb = wants_thumb
 
     main_dims = None
     thumb_dims = None
 
     if not need_main:
         main_dims, need_main = resolve_existing_dims(main_dst, entry, "main_mtime_ns", "main_dims")
-    if not need_thumb:
+    if wants_thumb and not need_thumb:
         thumb_dims, need_thumb = resolve_existing_dims(thumb_dst, entry, "thumb_mtime_ns", "thumb_dims")
 
-    if need_main:
-        main_dims = convert_to_webp(src, main_dst, main_spec["max_w"], main_spec["max_h"], main_spec["quality"])
-    if need_thumb:
-        thumb_dims = convert_to_webp(src, thumb_dst, thumb_spec["max_w"], thumb_spec["max_h"], thumb_spec["quality"])
+    if need_main or need_thumb:
+        conv_main, conv_thumb = convert_images(
+            src, main_dst, main_spec, need_main, thumb_dst, thumb_spec, need_thumb
+        )
+        if conv_main is not None:
+            main_dims = conv_main
+        if conv_thumb is not None:
+            thumb_dims = conv_thumb
 
     if src_sha is None:
         src_sha = sha256_file(src)
@@ -251,11 +282,11 @@ def process_one(item):
         "mtime_ns": src_mtime_ns,
         "sha256": src_sha,
         "main_spec": main_spec,
-        "thumb_spec": thumb_spec,
+        "thumb_spec": thumb_spec if wants_thumb else None,
         "main_dims": main_dims,
         "thumb_dims": thumb_dims,
         "main_mtime_ns": os.stat(main_dst).st_mtime_ns,
-        "thumb_mtime_ns": os.stat(thumb_dst).st_mtime_ns,
+        "thumb_mtime_ns": os.stat(thumb_dst).st_mtime_ns if wants_thumb else None,
     }
 
     return {
@@ -278,7 +309,7 @@ else:
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
         results = list(pool.map(process_one, tasks))
 
-dims = {}
+grouped_dims = {"r": {}, "b": {}, "t": {}}
 expected_files = {"red": set(), "blue": set(), "thumbs": set()}
 new_cache_files = {}
 converted_count = 0
@@ -289,17 +320,20 @@ for res in results:
     main_name = res["main_name"]
     thumb_name = res["thumb_name"]
     w, h = res["main_dims"]
-    tw, th = res["thumb_dims"]
+    slug_key = main_name[:-5]
 
-    dims[f"media/{mode}/{main_name}"] = [w, h]
+    grouped_dims["r" if mode == "red" else "b"][slug_key] = [w, h]
     expected_files[mode].add(main_name)
-    dims[f"media/thumbs/{thumb_name}"] = [tw, th]
-    expected_files["thumbs"].add(thumb_name)
+    if thumb_name and res["thumb_dims"]:
+        tw, th = res["thumb_dims"]
+        grouped_dims["t"][thumb_name[:-5]] = [tw, th]
+        expected_files["thumbs"].add(thumb_name)
     new_cache_files[res["cache_key"]] = res["entry"]
 
     if res["converted"]:
         converted_count += 1
-        print(f"  [{mode:4s}] {res['fname']} -> media/{mode}/{main_name} ({w}x{h}), thumb ({tw}x{th})")
+        thumb_msg = f", thumb ({res['thumb_dims'][0]}x{res['thumb_dims'][1]})" if res["thumb_dims"] else ""
+        print(f"  [{mode:4s}] {res['fname']} -> media/{mode}/{main_name} ({w}x{h}){thumb_msg}")
     else:
         skipped_count += 1
 
@@ -313,9 +347,18 @@ if clean_mode:
                 removed_count += 1
                 print(f"  [clean] removed stale media/{sub}/{existing}")
 
-sorted_dims = dict(sorted(dims.items()))
+sorted_grouped = {k: dict(sorted(v.items())) for k, v in grouped_dims.items()}
+total_dims = sum(len(v) for v in sorted_grouped.values())
 header = "// Auto-generated by scripts-media.mjs — do not edit manually\\n"
-content = header + "export const PLATE_DIMS = " + json.dumps(sorted_dims, ensure_ascii=False, indent=2) + ";\\n"
+compact_json = json.dumps(sorted_grouped, ensure_ascii=False, separators=(",", ":"))
+content = (
+    header
+    + f"const D={compact_json};\\n"
+    + "export const PLATE_DIMS={};\\n"
+    + "for(const [k,v] of Object.entries(D.r))PLATE_DIMS['media/red/'+k+'.webp']=v;\\n"
+    + "for(const [k,v] of Object.entries(D.b))PLATE_DIMS['media/blue/'+k+'.webp']=v;\\n"
+    + "for(const [k,v] of Object.entries(D.t))PLATE_DIMS['media/thumbs/'+k+'.webp']=v;\\n"
+)
 existing_dims_content = None
 if os.path.isfile(DIMS_OUT):
     with open(DIMS_OUT, "r", encoding="utf-8") as f:
@@ -329,7 +372,7 @@ with open(CACHE_PATH, "w", encoding="utf-8") as f:
 
 print(
     f"\\nDone: converted {converted_count}, skipped {skipped_count} unchanged raw image(s), "
-    f"wrote {len(sorted_dims)} entries to dist/plate-dims.js"
+    f"wrote {total_dims} entries to dist/plate-dims.js"
     + (f" (cleaned {removed_count} stale)" if clean_mode else "")
 )
 `;

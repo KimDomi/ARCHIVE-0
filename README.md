@@ -10,7 +10,7 @@
 ## 기술 스택
 
 - **프런트엔드**: 무번들러 Vanilla ESM (`HTML` / `CSS` / `JavaScript`)
-- **웹 배포**: Cloudflare Pages (`wrangler.jsonc`)
+- **웹 배포**: Cloudflare Workers Static Assets (`wrangler.jsonc`, `dist/_headers`)
 - **모바일 래퍼**: Capacitor Android (`capacitor.config.json`)
 - **미디어 파이프라인**: Node.js + Python 3 (`Pillow`) 기반 WebP 및 썸네일·메타 생성
 
@@ -35,11 +35,11 @@ npm run android:sync
   - `load-entries.mjs` — 항목 JSON 로더
   - `entries/<id>.json` — 항목별 개별 원본 JSON (레드/블루 본문, 메타, 참고 문헌)
 - `dist/` — 웹앱 실행 및 배포 번들
-  - `index.html`, `style.css`, `app.js` — 셸 DOM, 테마·레이아웃 스타일, 화면·탐색·지연 로딩 로직
+  - `index.html`, `style.css`, `app.js`, `_headers` — 셸 DOM, 테마·레이아웃 스타일, 화면·탐색·지연 로딩 로직, 캐시·보안 헤더
   - `entries.js` — `npm run build-data`로 자동 생성되는 경량 인덱스 및 검색·필터 런타임 모듈
   - `data/entries/<id>.json`, `data/search-body.json` — 항목별 지연 로딩 상세 JSON 및 본문 검색 색인
   - `settings.js`, `backup.js`, `native.js` — 설정·백업·Capacitor 브리지 모듈
-  - `icons.js`, `plate-dims.js`, `fonts/`, `media/` — 내장 아이콘, 도판 치수 메타, 오프라인 폰트, WebP 이미지·썸네일
+  - `icons.js`, `plate-dims.js`, `fonts/`, `media/` — 내장 아이콘, 도판 치수 메타, 원어 보조 폰트(Devanagari·Arabic WOFF2), WebP 이미지·썸네일
 - `resources/raw/` — `red/`, `blue/` 원본 이미지 저장소
 - `scripts-build-data.mjs` · `scripts-media.mjs` · `scripts-versions.mjs` · `serve.mjs` — 데이터 분할 빌드, WebP 변환, 에셋 해시 갱신, 로컬 서버
 - `test.mjs` · `test-backup.mjs` · `test-native.mjs` — 엔트리·백업·네이티브 브리지 검증 테스트

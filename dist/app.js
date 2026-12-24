@@ -1,12 +1,12 @@
 import {
-  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=b2641abf9825';
-import { PLATE_DIMS } from './plate-dims.js?v=3f4dbbf05d4a';
+} from './entries.js?v=9486e17e2dbd';
+import { PLATE_DIMS } from './plate-dims.js?v=9d16017bd7d2';
 import { icon } from './icons.js?v=297f950fa0d3';
-import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=30e6c01f6e7b';
-import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=5898d52b961a';
+import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
+import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
 import {
   exportNativeBackup, installNativeNavigation, requestScreenLock,
   screenLockAvailable, storageNotice
@@ -177,8 +177,53 @@ function preloadImageAsync(src) {
   });
 }
 
+let idlePrefetchHandle = 0;
+let idlePrefetchUsesRic = false;
+
+function cancelIdlePrefetch() {
+  if (!idlePrefetchHandle) return;
+  if (idlePrefetchUsesRic && typeof cancelIdleCallback === 'function') {
+    cancelIdleCallback(idlePrefetchHandle);
+  } else {
+    clearTimeout(idlePrefetchHandle);
+  }
+  idlePrefetchHandle = 0;
+  idlePrefetchUsesRic = false;
+}
+
+function scheduleIdlePrefetch(fn) {
+  cancelIdlePrefetch();
+  if (typeof requestIdleCallback === 'function') {
+    idlePrefetchUsesRic = true;
+    idlePrefetchHandle = requestIdleCallback(() => {
+      idlePrefetchHandle = 0;
+      idlePrefetchUsesRic = false;
+      fn();
+    }, { timeout: 600 });
+  } else {
+    idlePrefetchUsesRic = false;
+    idlePrefetchHandle = setTimeout(() => {
+      idlePrefetchHandle = 0;
+      fn();
+    }, 250);
+  }
+}
+
+function isSaveDataEnabled() {
+  return Boolean(globalThis.navigator?.connection?.saveData);
+}
+
+function preloadEntryPrimaryPlate(entry, primaryMode = settings.pillMode) {
+  if (!entry || isSaveDataEnabled()) return;
+  if (primaryMode === 'red') {
+    preloadImage(entry.red?.image);
+  } else {
+    preloadImage(entry.blue?.image);
+  }
+}
+
 function preloadAllEntryPlates(entry, primaryMode = settings.pillMode) {
-  if (!entry) return;
+  if (!entry || isSaveDataEnabled()) return;
   if (primaryMode === 'red') {
     preloadImage(entry.red?.image);
     preloadImage(entry.blue?.image);
@@ -191,31 +236,39 @@ function preloadAllEntryPlates(entry, primaryMode = settings.pillMode) {
   }
 }
 
-function prefetchEntryImages(entry) {
+function prefetchEntryImages(entry, orderedList = null) {
   if (!entry) return;
-  preloadAllEntryPlates(entry);
-  if (app.activeTab === 'random') {
-    if (randomHistoryIndex > 0) {
-      const prevRand = ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]);
-      if (isEntryAccessible(prevRand)) {
-        preloadAllEntryPlates(prevRand);
-        prefetchEntryDetail(prevRand.id);
+  const targetId = entry.id;
+  const mode = settings.pillMode;
+  scheduleIdlePrefetch(() => {
+    if (app.activeEntryId !== targetId) return;
+    if (!isSaveDataEnabled()) {
+      // Preload alternate pill plate for the current entry after hero has started
+      preloadImage(mode === 'red' ? entry.blue?.image : entry.red?.image);
+    }
+    if (app.activeTab === 'random') {
+      if (randomHistoryIndex > 0) {
+        const prevRand = ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]);
+        if (isEntryAccessible(prevRand)) {
+          preloadEntryPrimaryPlate(prevRand, mode);
+          prefetchEntryDetail(prevRand.id);
+        }
+      }
+      ensureQueuedRandomNext(targetId);
+      return;
+    }
+    const ordered = Array.isArray(orderedList) ? orderedList : getOrderedReadyEntries(targetId);
+    const idx = ordered.findIndex((e) => e.id === targetId);
+    if (idx >= 0) {
+      for (const offset of [1, -1]) {
+        const adj = ordered[idx + offset];
+        if (adj) {
+          preloadEntryPrimaryPlate(adj, mode);
+          prefetchEntryDetail(adj.id);
+        }
       }
     }
-    ensureQueuedRandomNext(entry.id);
-    return;
-  }
-  const ordered = getOrderedReadyEntries(entry.id);
-  const idx = ordered.findIndex((e) => e.id === entry.id);
-  if (idx >= 0) {
-    for (const offset of [1, -1, 2, -2]) {
-      const adj = ordered[idx + offset];
-      if (adj) {
-        preloadAllEntryPlates(adj);
-        if (Math.abs(offset) === 1) prefetchEntryDetail(adj.id);
-      }
-    }
-  }
+  });
 }
 
 function escapeHtml(str = '') {
@@ -223,7 +276,13 @@ function escapeHtml(str = '') {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function safeExternalUrl(url = '') {
+  const trimmed = String(url || '').trim();
+  return /^https?:\/\//i.test(trimmed) ? trimmed : '';
 }
 
 // Core DOM references
@@ -312,17 +371,17 @@ function markPageHintSeen() {
   pageHintSeen = true;
   try { localStorage.setItem(PAGE_HINT_SEEN_KEY, '1'); } catch {}
 }
-function hasNextDetailPage(entryId) {
+function hasNextDetailPage(entryId, orderedList = null) {
   if (app.activeTab === 'random') {
     const pool = getRandomFilteredPool();
     return pool.length > 1 || (pool.length === 0 && READY_ENTRIES.length > 1);
   }
-  const ordered = getOrderedReadyEntries(entryId);
+  const ordered = Array.isArray(orderedList) ? orderedList : getOrderedReadyEntries(entryId);
   const idx = ordered.findIndex((e) => e.id === entryId);
   return idx >= 0 && idx < ordered.length - 1;
 }
-function shouldShowPageHint(entryId) {
-  return !pageHintSeen && hasNextDetailPage(entryId);
+function shouldShowPageHint(entryId, orderedList = null) {
+  return !pageHintSeen && hasNextDetailPage(entryId, orderedList);
 }
 function resetTutorialHints() {
   modeHintSeen = false;
@@ -630,7 +689,7 @@ function ensureQueuedRandomNext(excludeId = app.currentId) {
   const picked = peekNextFromRandomDeck(pool, excludeId);
   queuedRandomNextId = picked ? picked.id : null;
   if (picked) {
-    preloadAllEntryPlates(picked);
+    preloadEntryPrimaryPlate(picked);
     prefetchEntryDetail(picked.id);
   }
   return picked;
@@ -639,7 +698,7 @@ function ensureQueuedRandomNext(excludeId = app.currentId) {
 function loadUserState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return normalizeState(raw ? JSON.parse(raw) : null, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
+    return normalizeState(raw ? JSON.parse(raw) : null, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
   } catch {
     return { bookmarks: [], readIds: [] };
   }
@@ -651,7 +710,8 @@ function saveUserState() {
 
 // WakeLock scoped strictly to detail / modal / random
 async function syncWakeLock() {
-  const shouldKeepAwake = settings.keepAwake && (Boolean(app.activeEntryId) || Boolean(modalEl?.open) || app.activeTab === 'random');
+  const isVisible = typeof document === 'undefined' || document.visibilityState !== 'hidden';
+  const shouldKeepAwake = isVisible && settings.keepAwake && (Boolean(app.activeEntryId) || Boolean(modalEl?.open) || app.activeTab === 'random');
   if (!shouldKeepAwake) {
     if (wakeLockHandle) {
       try { await wakeLockHandle.release?.(); } catch {}
@@ -659,13 +719,29 @@ async function syncWakeLock() {
     }
     return;
   }
+  if (wakeLockHandle?.released) {
+    wakeLockHandle = null;
+  }
   if (!wakeLockHandle && screenLockAvailable()) {
     try {
-      wakeLockHandle = await requestScreenLock();
+      const handle = await requestScreenLock();
+      wakeLockHandle = handle;
+      handle?.addEventListener?.('release', () => {
+        if (wakeLockHandle === handle) wakeLockHandle = null;
+      });
     } catch {
       wakeLockHandle = null;
     }
   }
+}
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      syncWakeLock();
+    }
+    syncSurveillanceInterval();
+  });
 }
 
 // Toast
@@ -796,7 +872,7 @@ function attachReadSentinel() {
 }
 
 function markEntryAsRead(id) {
-  if (!VALID_ENTRY_IDS.has(id) || userState.readIds.includes(id)) return;
+  if (!ALL_ENTRY_IDS.has(id) || userState.readIds.includes(id)) return;
   userState.readIds.push(id);
   saveUserState();
   syncHeaderAndNav();
@@ -1512,7 +1588,29 @@ function updateSurveillanceStrip() {
     ? (compact ? '2 CONNECTED' : 'VIEWER · 2 CONNECTED')
     : (compact ? `T+${mm}:${ss}` : `T+${mm}:${ss} · ${window.innerWidth}x${window.innerHeight}`);
 }
-function resetSurveillanceIdle() {
+let survIntervalId = 0;
+let lastSurvResetAt = 0;
+
+function syncSurveillanceInterval() {
+  const shouldRun = settings.pillMode === 'red'
+    && Boolean(app.activeEntryId)
+    && (typeof document === 'undefined' || document.visibilityState !== 'hidden');
+  if (shouldRun && !survIntervalId) {
+    updateSurveillanceStrip();
+    survIntervalId = setInterval(updateSurveillanceStrip, 1000);
+  } else if (!shouldRun && survIntervalId) {
+    clearInterval(survIntervalId);
+    survIntervalId = 0;
+  }
+}
+
+function resetSurveillanceIdle(event) {
+  if (settings.pillMode !== 'red' || !app.activeEntryId || document.hidden) return;
+  const now = Date.now();
+  if (event && (event.type === 'mousemove' || event.type === 'scroll') && !survIsIdle && now - lastSurvResetAt < 250) {
+    return;
+  }
+  lastSurvResetAt = now;
   if (survIsIdle) {
     survIsIdle = false;
     document.documentElement.classList.remove('is-viewer-idle');
@@ -1520,7 +1618,7 @@ function resetSurveillanceIdle() {
   }
   clearTimeout(survIdleTimer);
   survIdleTimer = setTimeout(() => {
-    if (settings.pillMode === 'red' && app.activeEntryId) {
+    if (settings.pillMode === 'red' && app.activeEntryId && !document.hidden) {
       survIsIdle = true;
       document.documentElement.classList.add('is-viewer-idle');
       updateSurveillanceStrip();
@@ -1530,7 +1628,6 @@ function resetSurveillanceIdle() {
 ['mousemove', 'scroll', 'keydown', 'touchstart', 'click'].forEach((evt) => {
   window.addEventListener(evt, resetSurveillanceIdle, { passive: true });
 });
-setInterval(updateSurveillanceStrip, 1000);
 
 function flashGhostStamp(entry) {
   if (!settings.animations || !entry) return;
@@ -1552,7 +1649,7 @@ function getOrderedReadyEntries(entryId) {
   return filterEntries({ sort: app.sort, hiddenMode }).filter(isEntryAccessible);
 }
 
-function renderDetailPagerHtml(entryId) {
+function renderDetailPagerHtml(entryId, orderedList = null) {
   const isRed = settings.pillMode === 'red';
   const renderBlueEn = (entry) => (!isRed && entry?.nameEn
     ? `<span class="pn-en">${escapeHtml(entry.nameEn)}</span>`
@@ -1580,7 +1677,7 @@ function renderDetailPagerHtml(entryId) {
     `;
   }
 
-  const ordered = getOrderedReadyEntries(entryId);
+  const ordered = Array.isArray(orderedList) ? orderedList : getOrderedReadyEntries(entryId);
   const idx = ordered.findIndex((e) => e.id === entryId);
   if (idx < 0 || ordered.length < 2) return '';
   const prev = idx > 0 ? ordered[idx - 1] : null;
@@ -1605,13 +1702,219 @@ function renderDetailPagerHtml(entryId) {
   `;
 }
 
+function renderDetailPlaceholderHtml(entryId, failed) {
+  return failed
+    ? `<div class="detail-loading is-error">
+        <p>기록 본문을 불러오지 못했습니다.</p>
+        <button type="button" class="empty-reset-btn" data-action="retry-entry-detail" data-entry-id="${escapeHtml(entryId)}">다시 불러오기</button>
+      </div>`
+    : '<p class="detail-loading">기록을 불러오는 중…</p>';
+}
+
+function renderBlueNoPlateHtml(entry) {
+  return `
+    <aside class="blue-no-plate" aria-label="고전 도판 미수록 안내">
+      <span class="blue-no-plate-kicker">도판 미수록</span>
+      <p class="blue-no-plate-reason">${escapeHtml(entry.blue.missingReason || '이 항목은 당사자를 직접 다룬 검증된 고전·역사 도판이 확인되지 않아 도판 영역을 비워 두었습니다.')}</p>
+    </aside>
+  `;
+}
+
+function renderBlueProseInnerHtml(entry) {
+  const relations = (
+    entry.relations?.length
+      ? entry.relations
+      : (entry.relatedIds || []).map((id) => ({ targetId: id, type: 'similar_to', confidence: 'uncertain', note: '' }))
+  ).map((r) => ({ ...r, target: ENTRY_MAP.get(r.targetId) })).filter((r) => isEntryAccessible(r.target));
+  const origin = entry.origin;
+  return `
+    ${(entry.blue.sections || []).map((sec) => `
+      <section class="blue-section">
+        <h2>${escapeHtml(sec.title)}</h2>
+        ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+      </section>
+    `).join('')}
+    ${entry.traditions?.length ? `
+      <section class="blue-section">
+        <h2>문화권별 전승</h2>
+        <div class="blue-traditions-list">
+          ${entry.traditions.map((tr) => {
+            const trImg = tr.image || '';
+            const trCaption = `${tr.culture} 전승 — ${tr.caption || (tr.names || []).join(' · ')}`;
+            const safeRefs = (tr.refs || []).map((r) => ({ label: r.label, url: safeExternalUrl(r.url) })).filter((r) => r.url);
+            return `
+              <article class="blue-tradition-card">
+                <div class="blue-tradition-head">
+                  <span class="blue-tradition-culture">${escapeHtml(tr.culture)}</span>
+                  ${tr.names?.length ? `<span class="blue-tradition-names">${escapeHtml(tr.names.join(' · '))}</span>` : ''}
+                </div>
+                ${trImg ? `
+                  <figure class="blue-tradition-figure">
+                    <button type="button" class="blue-tradition-plate" data-action="zoom-plate" data-src="${escapeHtml(trImg)}" data-caption="${escapeHtml(trCaption)}">
+                      <img src="${escapeHtml(trImg)}"${getImgDimAttrs(trImg)} alt="${escapeHtml(tr.caption || tr.culture)}" loading="lazy" decoding="async" />
+                    </button>
+                    ${tr.caption ? `<figcaption class="blue-tradition-caption">${escapeHtml(tr.caption)}</figcaption>` : ''}
+                  </figure>
+                ` : ''}
+                <div class="blue-tradition-rows">
+                  ${tr.appearance ? `
+                    <div class="blue-origin-row">
+                      <span class="blue-origin-label">외형</span>
+                      <span class="blue-origin-val">${escapeHtml(tr.appearance)}</span>
+                    </div>
+                  ` : ''}
+                  ${tr.characteristics ? `
+                    <div class="blue-origin-row">
+                      <span class="blue-origin-label">특징·역할</span>
+                      <span class="blue-origin-val">${escapeHtml(tr.characteristics)}</span>
+                    </div>
+                  ` : ''}
+                  ${tr.folklore ? `
+                    <div class="blue-origin-row">
+                      <span class="blue-origin-label">전승 기록</span>
+                      <span class="blue-origin-val">${escapeHtml(tr.folklore)}</span>
+                    </div>
+                  ` : ''}
+                </div>
+                ${safeRefs.length ? `
+                  <div class="blue-tradition-refs">
+                    ${safeRefs.map((r) => `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)}</a>`).join('')}
+                  </div>
+                ` : ''}
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </section>
+    ` : ''}
+    ${origin ? `
+      <section class="blue-section">
+        <h2>기원 및 전승 맥락</h2>
+        <div class="blue-origin-card">
+          ${entry.aliases?.length ? `
+            <div class="blue-origin-row">
+              <span class="blue-origin-label">별칭</span>
+              <span class="blue-origin-val">${escapeHtml(entry.aliases.join(' · '))}</span>
+            </div>
+          ` : ''}
+          ${entry.culture?.length ? `
+            <div class="blue-origin-row">
+              <span class="blue-origin-label">문화권</span>
+              <span class="blue-origin-val">${escapeHtml(entry.culture.join(' · '))}</span>
+            </div>
+          ` : ''}
+          <div class="blue-origin-row">
+            <span class="blue-origin-label">기원 추정</span>
+            <span class="blue-origin-val">
+              ${escapeHtml(origin.culture)}
+              ${CERTAINTY_LEVELS[origin.certainty] ? `<span class="blue-certainty-badge">${escapeHtml(CERTAINTY_LEVELS[origin.certainty])}</span>` : ''}
+            </span>
+          </div>
+          <div class="blue-origin-row">
+            <span class="blue-origin-label">최초 기록</span>
+            <span class="blue-origin-val">${escapeHtml(origin.firstRecorded)}</span>
+          </div>
+          <div class="blue-origin-row">
+            <span class="blue-origin-label">확산·전승</span>
+            <span class="blue-origin-val">${escapeHtml(origin.spread)}</span>
+          </div>
+        </div>
+      </section>
+    ` : ''}
+    ${relations.length ? `
+      <section class="blue-section">
+        <h2>연관 항목</h2>
+        <div class="relation-list">
+          ${relations.map((r) => {
+            const typeLabel = RELATION_TYPES[r.type] || '유사 모티프';
+            const confLabel = CERTAINTY_LEVELS[r.confidence] || '';
+            const lineageCls = r.type !== 'similar_to' ? ' is-lineage' : '';
+            return `
+              <button type="button" class="relation-card" data-action="open-entry" data-entry-id="${escapeHtml(r.target.id)}">
+                <span class="relation-card-top">
+                  <span class="relation-target">${escapeHtml(r.target.nameKo)}</span>
+                  <span class="relation-badge${lineageCls}">${escapeHtml(typeLabel)}</span>
+                  ${confLabel ? `<span class="relation-confidence">${escapeHtml(confLabel)}</span>` : ''}
+                </span>
+                ${r.note ? `<span class="relation-note">${escapeHtml(r.note)}</span>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </section>
+    ` : ''}
+    ${entry.blue.refs?.length ? (() => {
+      const safeRefs = entry.blue.refs.map((r) => ({ label: r.label, url: safeExternalUrl(r.url) })).filter((r) => r.url);
+      return safeRefs.length ? `
+        <section class="blue-section">
+          <h2>참고 문헌</h2>
+          <ul class="ref-list">
+            ${safeRefs.map((r) => `<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)} ↗</a></li>`).join('')}
+          </ul>
+        </section>
+      ` : '';
+    })() : ''}
+  `;
+}
+
+function patchDetailViewBody(entry, orderedList) {
+  if (!entry || app.activeEntryId !== entry.id) return;
+  const proseEl = document.getElementById('detail-prose-stack');
+  if (!proseEl) {
+    render(window.scrollY || 0, { skipScroll: true });
+    return;
+  }
+  const detailReady = Boolean(entry.detailLoaded);
+  const detailFailed = !detailReady && detailLoadFailed.has(entry.id);
+  if (settings.pillMode === 'red') {
+    proseEl.innerHTML = detailReady
+      ? (entry.red.paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('')
+      : renderDetailPlaceholderHtml(entry.id, detailFailed);
+  } else {
+    if (detailReady) {
+      if (entry.blue.image) {
+        const fig = document.querySelector('.blue-figure');
+        const zoomBtn = fig?.querySelector('.archival-plate');
+        const img = zoomBtn?.querySelector('img');
+        const fullCap = `${entry.nameKo} — ${entry.blue.caption || ''}`;
+        if (zoomBtn) zoomBtn.dataset.caption = fullCap;
+        if (img && entry.blue.caption) img.alt = entry.blue.caption;
+        if (fig && entry.blue.caption) {
+          let capEl = fig.querySelector('.blue-caption');
+          if (!capEl) {
+            capEl = document.createElement('figcaption');
+            capEl.className = 'blue-caption';
+            fig.appendChild(capEl);
+          }
+          capEl.textContent = entry.blue.caption;
+        }
+      } else {
+        const slot = document.getElementById('blue-plate-slot');
+        if (slot) slot.innerHTML = renderBlueNoPlateHtml(entry);
+      }
+    }
+    proseEl.innerHTML = detailReady
+      ? renderBlueProseInnerHtml(entry)
+      : renderDetailPlaceholderHtml(entry.id, detailFailed);
+  }
+  if (detailReady) {
+    const sentinelSlot = document.getElementById('detail-read-sentinel-slot');
+    if (sentinelSlot && !sentinelSlot.querySelector('.read-sentinel')) {
+      sentinelSlot.innerHTML = '<div class="read-sentinel" aria-hidden="true"></div>';
+    }
+    attachReadSentinel();
+    prefetchEntryImages(entry, orderedList);
+  }
+}
+
 function renderDetailView(main) {
   const candidate = ENTRY_MAP.get(app.currentId);
   const entry = isEntryAccessible(candidate) ? candidate : READY_ENTRIES[0];
   const caseCode = getCaseCode(entry);
+  const orderedList = app.activeTab === 'random' ? null : getOrderedReadyEntries(entry.id);
   trackSurveillanceVisit(entry);
   requestAnimationFrame(() => { updateSurveillanceStrip(); resetSurveillanceIdle(); });
-  const showPageHint = shouldShowPageHint(entry.id);
+  const showPageHint = shouldShowPageHint(entry.id, orderedList);
   const pageHintBtnHtml = showPageHint
     ? `<div class="page-gesture-guide" aria-hidden="true">
         <span class="pgg-swipe">
@@ -1626,23 +1929,17 @@ function renderDetailView(main) {
       </div>`
     : '';
   document.title = settings.pillMode === 'red' ? `ARCHIVE 0 — ${caseCode}` : `ARCHIVE 0 — ${entry.nameKo}`;
-  prefetchEntryImages(entry);
 
   const detailReady = Boolean(entry.detailLoaded);
   const detailFailed = !detailReady && detailLoadFailed.has(entry.id);
   if (!detailReady && !detailFailed) {
     ensureEntryDetail(entry.id).then(() => {
-      if (app.activeEntryId === entry.id) {
-        render(window.scrollY || 0, { skipScroll: true });
-      }
+      patchDetailViewBody(entry, orderedList);
     });
+  } else {
+    prefetchEntryImages(entry, orderedList);
   }
-  const detailPlaceholderHtml = detailFailed
-    ? `<div class="detail-loading is-error">
-        <p>기록 본문을 불러오지 못했습니다.</p>
-        <button type="button" class="empty-reset-btn" data-action="retry-entry-detail" data-entry-id="${escapeHtml(entry.id)}">다시 불러오기</button>
-      </div>`
-    : '<p class="detail-loading">기록을 불러오는 중…</p>';
+  const detailPlaceholderHtml = renderDetailPlaceholderHtml(entry.id, detailFailed);
 
   if (settings.pillMode === 'red') {
     const redImg = entry.red.image;
@@ -1653,7 +1950,7 @@ function renderDetailView(main) {
           <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
             ${redImg ? `
               <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" />
+                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" fetchpriority="high" />
               </button>
             ` : ''}
             <div class="red-hero-meta">
@@ -1665,7 +1962,7 @@ function renderDetailView(main) {
           </div>
           <div class="red-body-wrap">
             <blockquote class="red-epigraph">${escapeHtml(entry.red.epigraph)}</blockquote>
-            <div class="prose-stack">
+            <div id="detail-prose-stack" class="prose-stack">
               ${detailReady
                 ? (entry.red.paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('')
                 : detailPlaceholderHtml}
@@ -1674,22 +1971,14 @@ function renderDetailView(main) {
               <span id="surv-access">MIRROR // --:--:--</span>
               <span class="surveillance-status"><span class="surveillance-dot"></span><span id="surv-state">T+00:00</span></span>
             </div>
-            ${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}
-            ${renderDetailPagerHtml(entry.id)}
+            <div id="detail-read-sentinel-slot">${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}</div>
+            ${renderDetailPagerHtml(entry.id, orderedList)}
           </div>
         </article>
         ${pageHintBtnHtml}
       </section>
     `;
   } else {
-    const relations = detailReady
-      ? (
-        entry.relations?.length
-          ? entry.relations
-          : (entry.relatedIds || []).map((id) => ({ targetId: id, type: 'similar_to', confidence: 'uncertain', note: '' }))
-      ).map((r) => ({ ...r, target: ENTRY_MAP.get(r.targetId) })).filter((r) => isEntryAccessible(r.target))
-      : [];
-    const origin = detailReady ? entry.origin : null;
     const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
     const blueImg = entry.blue.image;
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
@@ -1703,144 +1992,16 @@ function renderDetailView(main) {
           ${blueImg ? `
             <figure class="blue-figure">
               <button type="button" class="archival-plate"${blueLoading}${getPlateArStyle(blueImg)} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
-                <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" />
+                <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" fetchpriority="high" />
               </button>
               ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
             </figure>
-          ` : (detailReady ? `
-            <aside class="blue-no-plate" aria-label="고전 도판 미수록 안내">
-              <span class="blue-no-plate-kicker">도판 미수록</span>
-              <p class="blue-no-plate-reason">${escapeHtml(entry.blue.missingReason || '이 항목은 당사자를 직접 다룬 검증된 고전·역사 도판이 확인되지 않아 도판 영역을 비워 두었습니다.')}</p>
-            </aside>
-          ` : '')}
-          <div class="prose-stack">
-            ${detailReady
-              ? (entry.blue.sections || []).map((sec) => `
-              <section class="blue-section">
-                <h2>${escapeHtml(sec.title)}</h2>
-                ${sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-              </section>
-            `).join('')
-              : detailPlaceholderHtml}
-            ${entry.traditions?.length ? `
-              <section class="blue-section">
-                <h2>문화권별 전승</h2>
-                <div class="blue-traditions-list">
-                  ${entry.traditions.map((tr) => {
-                    const trImg = tr.image || '';
-                    const trCaption = `${tr.culture} 전승 — ${tr.caption || (tr.names || []).join(' · ')}`;
-                    return `
-                      <article class="blue-tradition-card">
-                        <div class="blue-tradition-head">
-                          <span class="blue-tradition-culture">${escapeHtml(tr.culture)}</span>
-                          ${tr.names?.length ? `<span class="blue-tradition-names">${escapeHtml(tr.names.join(' · '))}</span>` : ''}
-                        </div>
-                        ${trImg ? `
-                          <figure class="blue-tradition-figure">
-                            <button type="button" class="blue-tradition-plate" data-action="zoom-plate" data-src="${escapeHtml(trImg)}" data-caption="${escapeHtml(trCaption)}">
-                              <img src="${escapeHtml(trImg)}"${getImgDimAttrs(trImg)} alt="${escapeHtml(tr.caption || tr.culture)}" loading="lazy" decoding="async" />
-                            </button>
-                            ${tr.caption ? `<figcaption class="blue-tradition-caption">${escapeHtml(tr.caption)}</figcaption>` : ''}
-                          </figure>
-                        ` : ''}
-                        <div class="blue-tradition-rows">
-                          ${tr.appearance ? `
-                            <div class="blue-origin-row">
-                              <span class="blue-origin-label">외형</span>
-                              <span class="blue-origin-val">${escapeHtml(tr.appearance)}</span>
-                            </div>
-                          ` : ''}
-                          ${tr.characteristics ? `
-                            <div class="blue-origin-row">
-                              <span class="blue-origin-label">특징·역할</span>
-                              <span class="blue-origin-val">${escapeHtml(tr.characteristics)}</span>
-                            </div>
-                          ` : ''}
-                          ${tr.folklore ? `
-                            <div class="blue-origin-row">
-                              <span class="blue-origin-label">전승 기록</span>
-                              <span class="blue-origin-val">${escapeHtml(tr.folklore)}</span>
-                            </div>
-                          ` : ''}
-                        </div>
-                        ${tr.refs?.length ? `
-                          <div class="blue-tradition-refs">
-                            ${tr.refs.map((r) => `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)}</a>`).join('')}
-                          </div>
-                        ` : ''}
-                      </article>
-                    `;
-                  }).join('')}
-                </div>
-              </section>
-            ` : ''}
-            ${origin ? `
-              <section class="blue-section">
-                <h2>기원 및 전승 맥락</h2>
-                <div class="blue-origin-card">
-                  ${entry.aliases?.length ? `
-                    <div class="blue-origin-row">
-                      <span class="blue-origin-label">별칭</span>
-                      <span class="blue-origin-val">${escapeHtml(entry.aliases.join(' · '))}</span>
-                    </div>
-                  ` : ''}
-                  ${entry.culture?.length ? `
-                    <div class="blue-origin-row">
-                      <span class="blue-origin-label">문화권</span>
-                      <span class="blue-origin-val">${escapeHtml(entry.culture.join(' · '))}</span>
-                    </div>
-                  ` : ''}
-                  <div class="blue-origin-row">
-                    <span class="blue-origin-label">기원 추정</span>
-                    <span class="blue-origin-val">
-                      ${escapeHtml(origin.culture)}
-                      ${CERTAINTY_LEVELS[origin.certainty] ? `<span class="blue-certainty-badge">${escapeHtml(CERTAINTY_LEVELS[origin.certainty])}</span>` : ''}
-                    </span>
-                  </div>
-                  <div class="blue-origin-row">
-                    <span class="blue-origin-label">최초 기록</span>
-                    <span class="blue-origin-val">${escapeHtml(origin.firstRecorded)}</span>
-                  </div>
-                  <div class="blue-origin-row">
-                    <span class="blue-origin-label">확산·전승</span>
-                    <span class="blue-origin-val">${escapeHtml(origin.spread)}</span>
-                  </div>
-                </div>
-              </section>
-            ` : ''}
-            ${relations.length ? `
-              <section class="blue-section">
-                <h2>연관 항목</h2>
-                <div class="relation-list">
-                  ${relations.map((r) => {
-                    const typeLabel = RELATION_TYPES[r.type] || '유사 모티프';
-                    const confLabel = CERTAINTY_LEVELS[r.confidence] || '';
-                    const lineageCls = r.type !== 'similar_to' ? ' is-lineage' : '';
-                    return `
-                      <button type="button" class="relation-card" data-action="open-entry" data-entry-id="${escapeHtml(r.target.id)}">
-                        <span class="relation-card-top">
-                          <span class="relation-target">${escapeHtml(r.target.nameKo)}</span>
-                          <span class="relation-badge${lineageCls}">${escapeHtml(typeLabel)}</span>
-                          ${confLabel ? `<span class="relation-confidence">${escapeHtml(confLabel)}</span>` : ''}
-                        </span>
-                        ${r.note ? `<span class="relation-note">${escapeHtml(r.note)}</span>` : ''}
-                      </button>
-                    `;
-                  }).join('')}
-                </div>
-              </section>
-            ` : ''}
-            ${entry.blue.refs?.length ? `
-              <section class="blue-section">
-                <h2>참고 문헌</h2>
-                <ul class="ref-list">
-                  ${entry.blue.refs.map((r) => `<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)} ↗</a></li>`).join('')}
-                </ul>
-              </section>
-            ` : ''}
+          ` : `<div id="blue-plate-slot">${detailReady ? renderBlueNoPlateHtml(entry) : ''}</div>`}
+          <div id="detail-prose-stack" class="prose-stack">
+            ${detailReady ? renderBlueProseInnerHtml(entry) : detailPlaceholderHtml}
           </div>
-          ${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}
-          ${renderDetailPagerHtml(entry.id)}
+          <div id="detail-read-sentinel-slot">${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}</div>
+          ${renderDetailPagerHtml(entry.id, orderedList)}
         </article>
         ${pageHintBtnHtml}
       </section>
@@ -1856,7 +2017,7 @@ function renderCardQuickActionsHtml(entryId) {
   return `
     <div class="card-quick-actions">
       <button type="button" class="card-icon-btn card-read-btn${isRead ? ' active' : ''}" data-action="toggle-card-read" data-entry-id="${safeId}" aria-label="${isRead ? '열람 완료 해제' : '열람 완료 표시'}" aria-pressed="${isRead ? 'true' : 'false'}" title="${isRead ? '열람 완료됨 (클릭 시 해제)' : '열람 완료 표시'}">${icon('check-circle')}</button>
-      <button type="button" class="card-icon-btn card-bookmark-btn${isBm ? ' active' : ''}" data-action="toggle-card-bookmark" data-entry-id="${safeId}" aria-label="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}" aria-pressed="${isBm ? 'true' : 'false'}" title="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}">${icon('bookmark')}</button>
+      <button type="button" class="card-icon-btn card-bookmark-btn${isBm ? ' active' : ''}" data-action="toggle-card-bookmark" data-entry-id="${safeId}" aria-label="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}" aria-pressed="${isBm ? 'true' : 'false'}" title="${isBm ? '즐겨찾기 해제' : '즐겨찾기 추가'}">${icon(isBm ? 'bookmark-check' : 'bookmark')}</button>
     </div>
   `;
 }
@@ -2285,7 +2446,7 @@ function renderSettingsView(main) {
         <p class="colophon" data-action="tap-dev-trigger">
           • 수록 현황: 정식 ${READY_ENTRIES.length}편<br />
           • 블루 모드 도판·문헌: 위키미디어 공용(Public Domain · CC0 · CC BY · CC BY-SA)의 고전 판화·유물·회화 자료 및 공개 민속·학술 문헌을 참조하며, 개별 도판의 원작자·소장처·라이선스는 각 항목 하단에 별도 표기합니다.<br />
-          • 서체: IBM Plex Sans KR, IBM Plex Mono, Noto Sans, Noto Sans KR, Noto Sans Devanagari, Noto Sans Arabic, Saira Condensed (SIL Open Font License 1.1).<br />
+          • 서체: IBM Plex Sans KR, Nanum Gothic Coding, Noto Sans Devanagari, Noto Sans Arabic (SIL Open Font License 1.1).<br />
           • 저장 안내: 열람 기록·즐겨찾기·설정은 이 기기 브라우저에만 로컬 저장됩니다.
         </p>
         <p class="colophon colophon-notice" data-action="tap-dev-trigger">
@@ -2719,6 +2880,7 @@ function render(scrollTopTarget = 0, { skipScroll = false } = {}) {
   syncLoadedImages();
   syncHeaderAndNav();
   syncWakeLock();
+  syncSurveillanceInterval();
   suppressDetailFabReveal(180);
   if (!skipScroll) {
     if (scrollTopTarget > 0) {
@@ -2893,12 +3055,16 @@ function toggleEntryRead(entryId) {
   const nowRead = idx < 0;
   saveUserState();
   syncHeaderAndNav();
-  document.querySelectorAll(`[data-action="toggle-card-read"][data-entry-id="${CSS?.escape ? CSS.escape(entryId) : entryId}"]`).forEach((btn) => {
-    btn.classList.toggle('active', nowRead);
-    btn.setAttribute('aria-pressed', nowRead ? 'true' : 'false');
-    btn.setAttribute('aria-label', nowRead ? '열람 완료 해제' : '열람 완료 표시');
-    btn.title = nowRead ? '열람 완료됨 (클릭 시 해제)' : '열람 완료 표시';
-  });
+  if (!app.activeEntryId && app.activeTab === 'index' && (app.readStatus === 'read' || app.readStatus === 'unread')) {
+    updateDictionaryResults({ resetPage: false });
+  } else {
+    document.querySelectorAll(`[data-action="toggle-card-read"][data-entry-id="${CSS?.escape ? CSS.escape(entryId) : entryId}"]`).forEach((btn) => {
+      btn.classList.toggle('active', nowRead);
+      btn.setAttribute('aria-pressed', nowRead ? 'true' : 'false');
+      btn.setAttribute('aria-label', nowRead ? '열람 완료 해제' : '열람 완료 표시');
+      btn.title = nowRead ? '열람 완료됨 (클릭 시 해제)' : '열람 완료 표시';
+    });
+  }
   showToast(nowRead ? '열람 완료' : '열람 해제');
 }
 
@@ -2910,16 +3076,20 @@ function toggleEntryBookmark(entryId) {
   const nowBm = idx < 0;
   saveUserState();
   syncHeaderAndNav();
-  document.querySelectorAll(`[data-action="toggle-card-bookmark"][data-entry-id="${CSS?.escape ? CSS.escape(entryId) : entryId}"]`).forEach((btn) => {
-    btn.classList.toggle('active', nowBm);
-    btn.setAttribute('aria-pressed', nowBm ? 'true' : 'false');
-    btn.setAttribute('aria-label', nowBm ? '즐겨찾기 해제' : '즐겨찾기 추가');
-    btn.title = nowBm ? '즐겨찾기 해제' : '즐겨찾기 추가';
-    btn.innerHTML = icon(nowBm ? 'bookmark-check' : 'bookmark');
-  });
-  const bmChip = document.querySelector('#index-filter-bar [data-action="set-index-status"][data-status="bookmarked"]');
-  if (bmChip) {
-    bmChip.textContent = `즐겨찾기 (${userState.bookmarks.length})`;
+  if (!app.activeEntryId && app.activeTab === 'index' && app.readStatus === 'bookmarked') {
+    updateDictionaryResults({ resetPage: false });
+  } else {
+    document.querySelectorAll(`[data-action="toggle-card-bookmark"][data-entry-id="${CSS?.escape ? CSS.escape(entryId) : entryId}"]`).forEach((btn) => {
+      btn.classList.toggle('active', nowBm);
+      btn.setAttribute('aria-pressed', nowBm ? 'true' : 'false');
+      btn.setAttribute('aria-label', nowBm ? '즐겨찾기 해제' : '즐겨찾기 추가');
+      btn.title = nowBm ? '즐겨찾기 해제' : '즐겨찾기 추가';
+      btn.innerHTML = icon(nowBm ? 'bookmark-check' : 'bookmark');
+    });
+    const bmChip = document.querySelector('#index-filter-bar [data-action="set-index-status"][data-status="bookmarked"]');
+    if (bmChip) {
+      bmChip.textContent = `즐겨찾기 (${userState.bookmarks.length})`;
+    }
   }
   showToast(nowBm ? '즐겨찾기에 저장' : '즐겨찾기 해제');
 }
@@ -2958,8 +3128,14 @@ document.addEventListener('click', (event) => {
   }
 
   if (action === 'open-settings') {
+    if (!app.activeEntryId && app.activeTab in tabScrollY) {
+      tabScrollY[app.activeTab] = window.scrollY || 0;
+    }
     app.activeTab = 'settings';
     app.activeEntryId = null;
+    if (window.history?.pushState) {
+      try { history.pushState({ tab: 'settings' }, '', window.location.pathname + window.location.search); } catch {}
+    }
     render(tabScrollY.settings || 0);
   } else if (action === 'header-title') {
     if (app.activeTab === 'settings') {
@@ -2973,6 +3149,9 @@ document.addEventListener('click', (event) => {
     else window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
   } else if (action === 'toggle-pill') {
     switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
+  } else if (action === 'set-pill') {
+    const nextPill = actionEl.dataset.pillBtn;
+    if (nextPill === 'red' || nextPill === 'blue') switchPill(nextPill);
   } else if (action === 'toggle-read') {
     toggleEntryRead(app.currentId);
   } else if (action === 'toggle-bookmark') {
@@ -3254,16 +3433,6 @@ document.addEventListener('click', (event) => {
     setDevMode(false);
     render(tabScrollY.settings || 0);
     showToast('개발자 모드 해제');
-  } else if (action === 'set-theme') {
-    const nextTheme = actionEl.dataset.themeOpt;
-    if (settings.theme === nextTheme) return;
-    const snap = captureSegmentedSnapshot(mainEl, 'theme');
-    const finishTheme = beginThemeTransition();
-    settings = saveSettings({ ...settings, theme: nextTheme });
-    applySettingsToDocument(settings);
-    syncSegmentedActiveButton(mainEl, 'theme', 'themeOpt', nextTheme);
-    runSegmentedSlideAnimation(mainEl, snap);
-    finishTheme();
   } else if (action === 'set-fontsize') {
     const nextFs = actionEl.dataset.fsOpt;
     if (settings.fontSize === nextFs) return;
@@ -3312,6 +3481,13 @@ document.addEventListener('click', (event) => {
   }
 });
 
+// Preload body search index proactively on search input focus
+document.addEventListener('focusin', (event) => {
+  if (event.target?.id === 'index-search' && app.searchScope !== 'title' && !hasBodySearchIndex()) {
+    ensureBodySearchIndex();
+  }
+});
+
 // IME-safe partial search update (never re-renders #index-search input)
 document.addEventListener('input', (event) => {
   if (event.target?.id === 'index-search') {
@@ -3333,7 +3509,7 @@ backupFileEl?.addEventListener('change', async (e) => {
   if (!file) return;
   try {
     const text = await file.text();
-    const { state: nextState, settings: nextSettings } = parseBackupPayload(text, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
+    const { state: nextState, settings: nextSettings } = parseBackupPayload(text, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP);
     userState = nextState;
     saveUserState();
     if (nextSettings) {
@@ -3360,8 +3536,7 @@ installNativeNavigation(
 
 // Page Navigation (Keyboard Arrows, Touch Swipe, Mouse Drag)
 function isInteractiveInput(target) {
-  const tag = String(target?.tagName || '').toUpperCase();
-  return tag === 'TEXTAREA' || tag === 'INPUT' || tag === 'SELECT' || tag === 'BUTTON' || tag === 'A';
+  return Boolean(target?.closest?.('textarea, input, select, button, a, [role="button"], [tabindex], [contenteditable="true"]'));
 }
 
 function navigateEntryRelative(delta) {
