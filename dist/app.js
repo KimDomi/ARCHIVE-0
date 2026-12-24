@@ -3149,9 +3149,6 @@ document.addEventListener('click', (event) => {
     else window.scrollTo({ top: 0, behavior: settings.animations ? 'smooth' : 'auto' });
   } else if (action === 'toggle-pill') {
     switchPill(settings.pillMode === 'red' ? 'blue' : 'red');
-  } else if (action === 'set-pill') {
-    const nextPill = actionEl.dataset.pillBtn;
-    if (nextPill === 'red' || nextPill === 'blue') switchPill(nextPill);
   } else if (action === 'toggle-read') {
     toggleEntryRead(app.currentId);
   } else if (action === 'toggle-bookmark') {
