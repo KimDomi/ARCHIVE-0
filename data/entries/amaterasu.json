@@ -54,12 +54,13 @@
     "samjogo"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/amaterasu.webp",
-    "epigraph": "동굴 문이 닫히자 세상이 밤으로 굳었다.",
+    "epigraph": "등 돌린 순간에만 얼굴이 보이는 빛이 있다.",
     "paragraphs": [
-      "일식 없이 오후 두 시에 계곡이 밤처럼 암전됐다는 제보를 받고 산속 안내인이 남긴 필름을 현상했다. 금줄 감긴 바위 틈새에선 노출계를 뚫고 나온 백색 광선이 모든 그림자를 지워 버릴 듯 뿜어져 나오고 있었는데, 정작 거울 대신 맨눈으로 그 틈을 마주한 안내인은 대낮에도 바위 안쪽의 영원한 어둠 속에 갇혀 있다고 중얼거릴 뿐이었다."
+      "정오가 지난 산골 제실 바위 틈이 문득 밤처럼 식어 들었다. 삼나무 너머를 비춘 건 햇살이 아니라, 긴 검은 머리에 흰 예복을 걸친 여인 등 뒤에서 부채처럼 갈라져 나온 빛살이었다.",
+      "함께 있던 이들은 곧장 엎드렸으나 셔터를 누른 한 사람만 남았다. 인화된 사진엔 얼굴 자리만 하얗게 비어 있었고, 다음 날 찾은 바위 틈은 처음부터 열린 적이 없던 듯 붙어 있었다."
     ]
   },
   "blue": {
@@ -94,16 +95,16 @@
     ],
     "refs": [
       {
+        "label": "Wikisource — Kojiki",
+        "url": "https://en.wikisource.org/wiki/Kojiki"
+      },
+      {
+        "label": "Wikisource — Nihongi (Book I)",
+        "url": "https://en.wikisource.org/wiki/Nihongi/Book_I"
+      },
+      {
         "label": "위키백과 — 아마테라스 오미카미",
         "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4_%EC%98%A4%EB%AF%B8%EC%B9%B4%EB%AF%B8"
-      },
-      {
-        "label": "다카치호초 관광 협회 — 아마노이와토 신사",
-        "url": "https://ko-62123.site-translation.com/sightseeing/6/"
-      },
-      {
-        "label": "나무위키 — 아마테라스(나루토)",
-        "url": "https://namu.wiki/w/%EC%95%84%EB%A7%88%ED%85%8C%EB%9D%BC%EC%8A%A4(%EB%82%98%EB%A3%A8%ED%86%A0)"
       }
     ]
   }
