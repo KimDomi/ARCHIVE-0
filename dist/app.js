@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
 } from './entries.js?v=9486e17e2dbd';
-import { PLATE_DIMS } from './plate-dims.js?v=9d16017bd7d2';
+import { PLATE_DIMS } from './plate-dims.js?v=8ef8b7449288';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
