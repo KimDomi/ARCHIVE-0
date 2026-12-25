@@ -32,10 +32,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "헤시오도스 《신통기》에서 바다 태초신 포르키스와 케토의 후손 계보로 함께 기록된 그리스 괴수 혈통"
+    },
+    {
+      "targetId": "chimera",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "키메라를 포함한 주요 괴물들을 낳은 괴물들의 어머니"
     }
   ],
   "relatedIds": [
-    "graeae"
+    "graeae",
+    "chimera"
   ],
   "ready": true,
   "red": {

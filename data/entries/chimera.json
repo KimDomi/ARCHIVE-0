@@ -45,12 +45,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고대 근동과 지중해권에서 사자 몸체를 기반으로 서로 다른 맹수의 해부학을 결합한 대표 합성 괴수 도상 계보를 공유함"
+    },
+    {
+      "targetId": "echidna",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "키메라를 포함한 주요 괴물들을 낳은 괴물들의 어머니"
     }
   ],
   "relatedIds": [
     "typhon",
     "hydra",
-    "griffin"
+    "griffin",
+    "echidna"
   ],
   "ready": true,
   "red": {
@@ -105,5 +112,6 @@
         "url": "https://commons.wikimedia.org/wiki/File:Chimera_d%27arezzo,_fi,_04.JPG"
       }
     ]
-  }
+  },
+  "hidden": false
 }
