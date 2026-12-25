@@ -7,7 +7,7 @@ const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
   DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
-  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
+  CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS, REGION_CULTURES,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
 } from '../dist/entries.js';
@@ -34,11 +34,18 @@ assert.ok(CULTURE_TAGS.includes('이집트'), 'Expected 이집트 in CULTURE_TAG
 assert.ok(CULTURE_TAGS.includes('동남아'), 'Expected 동남아 in CULTURE_TAGS');
 assert.ok(CULTURE_TAGS.includes('아프리카'), 'Expected 아프리카 in CULTURE_TAGS');
 assert.ok(CULTURE_TAGS.includes('오세아니아'), 'Expected 오세아니아 in CULTURE_TAGS');
-assert.ok(REGIONS.some((r) => r.id === 'egypt'), 'Expected egypt in REGIONS');
-assert.ok(REGIONS.some((r) => r.id === 'southeast-asia'), 'Expected southeast-asia in REGIONS');
-assert.ok(REGIONS.some((r) => r.id === 'americas'), 'Expected americas in REGIONS');
+assert.equal(REGIONS.length, 7, 'Expected 6 canonical regions + all');
+assert.ok(REGIONS.some((r) => r.id === 'asia'), 'Expected asia in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'europe'), 'Expected europe in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'middle-east'), 'Expected middle-east in REGIONS');
 assert.ok(REGIONS.some((r) => r.id === 'africa'), 'Expected africa in REGIONS');
+assert.ok(REGIONS.some((r) => r.id === 'americas'), 'Expected americas in REGIONS');
 assert.ok(REGIONS.some((r) => r.id === 'oceania'), 'Expected oceania in REGIONS');
+assert.equal(
+  CULTURE_TAGS.every((c) => Object.values(REGION_CULTURES).some((list) => list.includes(c))),
+  true,
+  'Every CULTURE_TAG must be mapped in REGION_CULTURES'
+);
 assert.equal(Object.keys(RELATION_TYPES).length, 6, 'Expected 6 relation types');
 assert.equal(Object.keys(CERTAINTY_LEVELS).length, 4, 'Expected 4 certainty levels');
 assert.equal(TYPE_TAGS.includes('인물'), false, 'Deprecated tag 인물 should not exist');
@@ -198,22 +205,24 @@ assert.ok(filterEntries({ tags: ['괴수', '수생'] }).every((e) => e.tags.incl
 assert.ok(filterEntries({ tags: ['괴수', '수생'], hiddenMode: modeOf('kraken') }).some((e) => e.id === 'kraken'));
 assert.equal(filterEntries({ tags: ['유물', '수생'] }).length, 0, 'Non-overlapping multi-tag AND query should return 0 visible entries');
 assert.ok(filterEntries({ region: 'middle-east', hiddenMode: modeOf('pazuzu') }).some((e) => e.id === 'pazuzu'));
-assert.ok(filterEntries({ region: 'egypt', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
+assert.ok(filterEntries({ region: 'africa', culture: '이집트', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
 assert.ok(filterEntries({ tag: '이집트', hiddenMode: modeOf('sekhmet') }).some((e) => e.id === 'sekhmet'));
+assert.ok(filterEntries({ region: 'middle-east', hiddenMode: modeOf('griffin') }).some((e) => e.id === 'griffin'), 'Cross-culture entry griffin must match middle-east');
+assert.ok(filterEntries({ region: 'europe', hiddenMode: modeOf('griffin') }).some((e) => e.id === 'griffin'), 'Cross-culture entry griffin must match europe');
+assert.ok(filterEntries({ region: 'europe', culture: '북유럽', hiddenMode: modeOf('selkie') }).some((e) => e.id === 'selkie'), 'Cross-culture entry selkie must match europe/북유럽');
 assert.equal(ENTRY_MAP.get('zeus')?.relatedIds?.includes('gumiho'), false);
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('flying-dutchman') }).some((e) => e.id === 'flying-dutchman'));
 assert.ok(filterEntries({ caseType: 'phenomenon', hiddenMode: modeOf('doppelganger') }).some((e) => e.id === 'doppelganger'));
 assert.ok(filterEntries({ caseType: 'entity', hiddenMode: modeOf('zeus') }).some((e) => e.id === 'zeus'));
-assert.ok(filterEntries({ region: 'southeast-asia', hiddenMode: modeOf('krasue') }).some((e) => e.id === 'krasue'));
+assert.ok(filterEntries({ region: 'asia', culture: '동남아', hiddenMode: modeOf('krasue') }).some((e) => e.id === 'krasue'));
+assert.ok(filterEntries({ region: 'asia', culture: '한국', hiddenMode: modeOf('haetae') }).some((e) => e.id === 'haetae'));
+assert.ok(filterEntries({ region: 'asia', culture: '중국', hiddenMode: modeOf('haetae') }).some((e) => e.id === 'haetae'));
 assert.ok(filterEntries({ tag: '동남아', hiddenMode: modeOf('rangda') }).some((e) => e.id === 'rangda'));
 assert.ok(filterEntries({ tag: '정령', hiddenMode: modeOf('leshy') }).some((e) => e.id === 'leshy'));
 assert.ok(filterEntries({ tag: '식생', hiddenMode: modeOf('mandrake') }).some((e) => e.id === 'mandrake'));
-assert.equal(filterEntries({ caseType: 'site' }).length, 0, 'All site entries are hidden in visible mode');
-assert.equal(filterEntries({ caseType: 'remnant' }).length, 0, 'All remnant entries are hidden in visible mode');
-assert.equal(filterEntries({ caseType: 'artifact' }).length, 0, 'All artifact entries are hidden in visible mode');
-assert.ok(filterEntries({ caseType: 'site', hiddenMode: 'only' }).some((e) => e.id === 'avalon' && e.caseType === 'site'));
-assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: 'only' }).some((e) => e.id === 'ymir' && e.caseType === 'remnant'));
-assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: 'only' }).some((e) => e.id === 'pandoras-box'));
+assert.ok(filterEntries({ caseType: 'site', hiddenMode: modeOf('avalon') }).some((e) => e.id === 'avalon' && e.caseType === 'site'));
+assert.ok(filterEntries({ caseType: 'remnant', hiddenMode: modeOf('ymir') }).some((e) => e.id === 'ymir' && e.caseType === 'remnant'));
+assert.ok(filterEntries({ caseType: 'artifact', hiddenMode: modeOf('pandoras-box') }).some((e) => e.id === 'pandoras-box'));
 
 const koCollator = new Intl.Collator('ko');
 const enCollator = new Intl.Collator('en', { sensitivity: 'base' });
@@ -265,9 +274,6 @@ assert.equal(
 );
 for (const e of ENTRIES) {
   const isHidden = Boolean(e.hidden);
-  if (e.caseType === 'site' || e.caseType === 'artifact' || e.caseType === 'remnant') {
-    assert.equal(isHidden, true, `Expected hidden=true for ${e.id} (${e.caseType})`);
-  }
   assert.equal(VALID_ENTRY_IDS.has(e.id), !isHidden, `VALID_ENTRY_IDS mismatch on ${e.id}`);
   assert.equal(filterEntries({}).some((x) => x.id === e.id), !isHidden, `Visible filterEntries mismatch on ${e.id}`);
   assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), isHidden, `Hidden filterEntries mismatch on ${e.id}`);

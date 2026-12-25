@@ -4,7 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
-  REGIONS, RELATION_TYPES, CERTAINTY_LEVELS, CASE_TYPES,
+  REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
+  RELATION_TYPES, CERTAINTY_LEVELS, CASE_TYPES,
   LEGACY_ENTRY_ID_MAP
 } from '../data/schema.mjs';
 
@@ -133,6 +134,12 @@ export const TRAIT_TAGS = ${JSON.stringify(TRAIT_TAGS)};
 export const UNIFIED_TAGS = [...CULTURE_TAGS, ...TYPE_TAGS, ...TRAIT_TAGS];
 
 export const REGIONS = ${JSON.stringify(REGIONS, null, 2)};
+
+export const REGION_CULTURES = Object.freeze(${JSON.stringify(REGION_CULTURES, null, 2)});
+
+export const CULTURE_DISPLAY_LABELS = Object.freeze(${JSON.stringify(CULTURE_DISPLAY_LABELS, null, 2)});
+
+export const LEGACY_REGION_MAP = Object.freeze(${JSON.stringify(LEGACY_REGION_MAP, null, 2)});
 
 export const RELATION_TYPES = Object.freeze(${JSON.stringify(RELATION_TYPES, null, 2)});
 
@@ -414,7 +421,7 @@ function matchesEntryBody(e, token, indexedBody) {
     ));
 }
 
-export function filterEntries({ region = 'all', tag = 'all', tags = null, caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
+export function filterEntries({ region = 'all', culture = 'all', tag = 'all', tags = null, caseType = 'all', query = '', scope = 'all', sort = 'seq', hiddenMode = 'visible' } = {}) {
   const q = query.trim().toLowerCase();
   const qTok = q ? buildNameToken(q) : null;
   const qParts = q ? q.split(/\\s+/).filter(Boolean) : [];
@@ -423,15 +430,19 @@ export function filterEntries({ region = 'all', tag = 'all', tags = null, caseTy
   const selectedTags = Array.isArray(tags)
     ? tags.filter((t) => typeof t === 'string' && t && t !== 'all')
     : (Array.isArray(tag) ? tag.filter((t) => typeof t === 'string' && t && t !== 'all') : (tag && tag !== 'all' ? [tag] : []));
+  const regionCultures = region !== 'all' ? (REGION_CULTURES[region] || null) : null;
   const scored = [];
   for (const e of ENTRIES) {
     if (hiddenMode === 'visible' && e.hidden) continue;
     if (hiddenMode === 'only' && !e.hidden) continue;
-    const regionOk = region === 'all' || e.region === region;
     const entryTags = e.tags || [];
+    const regionOk = region === 'all'
+      || e.region === region
+      || (Array.isArray(regionCultures) && regionCultures.some((c) => entryTags.includes(c)));
+    const cultureOk = !culture || culture === 'all' || entryTags.includes(culture);
     const tagOk = selectedTags.length === 0 || selectedTags.every((t) => entryTags.includes(t));
     const caseTypeOk = caseType === 'all' || e.caseType === caseType;
-    if (!regionOk || !tagOk || !caseTypeOk) continue;
+    if (!regionOk || !cultureOk || !tagOk || !caseTypeOk) continue;
 
     let score = 0;
     if (q) {

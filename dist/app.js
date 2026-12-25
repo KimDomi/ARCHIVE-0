@@ -1,9 +1,10 @@
 import {
   DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
-  REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
+  REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
+  TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=3dda4777f6a3';
-import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=31d260862252';
+} from './entries.js?v=51d10ff0f832';
+import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=1abbc8f9f139';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
@@ -459,6 +460,7 @@ const app = {
   activeEntryId: null,
   currentId: INITIAL_ENTRY_ID,
   region: 'all',
+  culture: 'all',
   caseType: 'all',
   readStatus: 'all',          // 'all' | 'bookmarked' | 'unread' | 'read'
   tags: [],
@@ -518,14 +520,57 @@ function toggleFilterTag(currentTags, nextTag) {
   return [...list, nextTag];
 }
 
+const CULTURE_TO_REGION = new Map();
+for (const [regionId, cultures] of Object.entries(REGION_CULTURES)) {
+  for (const culture of cultures) {
+    if (!CULTURE_TO_REGION.has(culture)) CULTURE_TO_REGION.set(culture, regionId);
+  }
+}
+
+function getCultureDisplayLabel(culture) {
+  return CULTURE_DISPLAY_LABELS[culture] || culture;
+}
+
+function getRegionSubCultures(regionId, source = null) {
+  const list = REGION_CULTURES[regionId];
+  if (!Array.isArray(list) || list.length <= 1) return [];
+  if (!Array.isArray(source)) return list;
+  return list.filter((c) => source.some((e) => (e.tags || []).includes(c)));
+}
+
+function matchesRegionAndCulture(entry, regionId, culture) {
+  const tags = entry?.tags || [];
+  if (regionId && regionId !== 'all') {
+    const regionCultures = REGION_CULTURES[regionId];
+    const inRegion = entry?.region === regionId
+      || (Array.isArray(regionCultures) && regionCultures.some((c) => tags.includes(c)));
+    if (!inRegion) return false;
+  }
+  if (culture && culture !== 'all' && !tags.includes(culture)) return false;
+  return true;
+}
+
 function normalizeRandomFilter(raw) {
   const status = VALID_RANDOM_STATUSES.has(raw?.readStatus) ? raw.readStatus : 'all';
   const readStatus = status === 'hidden' && !devMode ? 'all' : status;
-  const rawRegion = raw?.region === 'americas-other' ? 'americas' : raw?.region;
-  const region = rawRegion && REGIONS.some((r) => r.id === rawRegion) ? rawRegion : 'all';
+  const oldRegion = typeof raw?.region === 'string' ? raw.region : '';
+  const mappedRegion = LEGACY_REGION_MAP[oldRegion] || oldRegion;
+  const region = mappedRegion && REGIONS.some((r) => r.id === mappedRegion) ? mappedRegion : 'all';
+  const legacyCultureMap = {
+    'south-asia': '인도',
+    'southeast-asia': '동남아',
+    'greco-roman': '그리스',
+    nordic: '북유럽',
+    egypt: '이집트'
+  };
+  const candidateCulture = typeof raw?.culture === 'string' && raw.culture !== 'all'
+    ? raw.culture
+    : (legacyCultureMap[oldRegion] || 'all');
+  const allowedCultures = REGION_CULTURES[region] || [];
+  const culture = allowedCultures.length > 1 && allowedCultures.includes(candidateCulture) ? candidateCulture : 'all';
   const caseType = raw?.caseType && CASE_TYPES.some((c) => c.id === raw.caseType) ? raw.caseType : 'all';
   const tags = normalizeFilterTags(raw?.tags, raw?.tag);
-  return { readStatus, region, caseType, tags };
+  return { readStatus, region, culture, caseType, tags };
 }
 
 function loadRandomFilter() {
@@ -533,7 +578,7 @@ function loadRandomFilter() {
     const raw = localStorage.getItem(RANDOM_FILTER_KEY);
     return normalizeRandomFilter(raw ? JSON.parse(raw) : null);
   } catch {
-    return { readStatus: 'all', region: 'all', caseType: 'all', tags: [] };
+    return { readStatus: 'all', region: 'all', culture: 'all', caseType: 'all', tags: [] };
   }
 }
 
@@ -542,6 +587,7 @@ function saveRandomFilter() {
     localStorage.setItem(RANDOM_FILTER_KEY, JSON.stringify({
       readStatus: randomFilter.readStatus,
       region: randomFilter.region,
+      culture: randomFilter.culture,
       caseType: randomFilter.caseType,
       tags: randomFilter.tags
     }));
@@ -558,7 +604,7 @@ const RANDOM_RECENT_MAX = 80;
 
 function getRandomFilterKey() {
   const tagKey = [...(randomFilter.tags || [])].sort().join(',');
-  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.caseType}|${tagKey}|${devMode ? 1 : 0}`;
+  return `${randomFilter.readStatus}|${randomFilter.region}|${randomFilter.culture}|${randomFilter.caseType}|${tagKey}|${devMode ? 1 : 0}`;
 }
 
 function sanitizeRandomIdList(list, maxLen = Infinity) {
@@ -1202,7 +1248,7 @@ function matchesReadStatusFilter(entry, readStatus) {
 function getRandomFilteredLists() {
   const source = devMode && randomFilter.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
   const baseList = source.filter((e) => {
-    if (randomFilter.region !== 'all' && e.region !== randomFilter.region) return false;
+    if (!matchesRegionAndCulture(e, randomFilter.region, randomFilter.culture)) return false;
     if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
     return matchesReadStatusFilter(e, randomFilter.readStatus);
   });
@@ -1218,7 +1264,7 @@ function getRandomFilteredPool() {
 }
 
 function hasActiveRandomFilter() {
-  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.caseType !== 'all' || (randomFilter.tags || []).length > 0;
+  return randomFilter.readStatus !== 'all' || randomFilter.region !== 'all' || randomFilter.culture !== 'all' || randomFilter.caseType !== 'all' || (randomFilter.tags || []).length > 0;
 }
 
 function getDictionaryFilteredLists() {
@@ -1232,6 +1278,7 @@ function getDictionaryFilteredLists() {
   const hiddenMode = devMode && app.readStatus === 'hidden' ? 'only' : 'visible';
   const baseList = filterEntries({
     region: app.region,
+    culture: app.culture,
     caseType: app.caseType,
     tag: 'all',
     query: app.query,
@@ -1247,7 +1294,7 @@ function getDictionaryFilteredLists() {
 }
 
 function hasActiveIndexFilter() {
-  return app.region !== 'all' || app.caseType !== 'all' || app.readStatus !== 'all' || (app.tags || []).length > 0;
+  return app.region !== 'all' || app.culture !== 'all' || app.caseType !== 'all' || app.readStatus !== 'all' || (app.tags || []).length > 0;
 }
 
 function hasAnyIndexResettable() {
@@ -1255,15 +1302,15 @@ function hasAnyIndexResettable() {
 }
 
 // Shared filter modal renderer: single source of truth for Index & Random filter UI (each keeps its own selected values)
-function renderSharedFilterModalContent(mode) {
+function buildFilterModalSlots(mode) {
   const isRandom = mode === 'random';
   const state = isRandom ? randomFilter : app;
   const { list } = isRandom ? getRandomFilteredLists() : getDictionaryFilteredLists();
   const source = devMode && state.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
-  const activeRegions = REGIONS.filter((r) => r.id === 'all' || source.some((e) => e.region === r.id));
-  const caseTypes = [{ id: 'all', label: '전체' }, ...CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id))];
+  const activeRegions = REGIONS.filter((r) => r.id !== 'all' && source.some((e) => matchesRegionAndCulture(e, r.id, 'all')));
+  const subCultures = state.region !== 'all' ? getRegionSubCultures(state.region, source) : [];
+  const caseTypes = CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id));
   const statuses = [
-    { id: 'all', label: '전체' },
     { id: 'bookmarked', label: `즐겨찾기 (${userState.bookmarks.length})` },
     { id: 'unread', label: '미열람' },
     { id: 'read', label: '열람 완료' }
@@ -1277,50 +1324,133 @@ function renderSharedFilterModalContent(mode) {
   const canReset = isRandom ? hasActiveRandomFilter() : hasAnyIndexResettable();
   const resetAction = isRandom ? 'reset-random-filter' : 'clear-filters';
   const applyAction = isRandom ? 'apply-random-filter' : 'close';
-  const applyDisabled = isRandom && !list.length ? ' disabled' : '';
+  const applyDisabled = isRandom && !list.length;
   const applyLabel = list.length ? `${isRandom ? '열람' : '보기'} (${list.length}편)` : '일치하는 항목 없음';
 
+  return {
+    isRandom,
+    hasSubCultures: subCultures.length > 0,
+    status: `
+      <div class="modal-filter-head">
+        <p class="modal-filter-label">열람 · 즐겨찾기 상태</p>
+        ${state.readStatus !== 'all' ? `<button type="button" class="filter-group-clear" data-action="${prefix}-status" data-status="all">해제</button>` : ''}
+      </div>
+      <div class="modal-filter-grid is-status">
+        ${statuses.map((s) => `<button type="button" class="chip-btn ${state.readStatus === s.id ? 'active' : ''}" data-action="${prefix}-status" data-status="${s.id}" aria-pressed="${state.readStatus === s.id ? 'true' : 'false'}">${s.label}</button>`).join('')}
+      </div>
+    `,
+    region: `
+      <div class="modal-filter-head">
+        <p class="modal-filter-label">권역</p>
+        ${state.region !== 'all' ? `<button type="button" class="filter-group-clear" data-action="${prefix}-region" data-region="all">해제</button>` : ''}
+      </div>
+      <div class="modal-filter-grid is-region">
+        ${activeRegions.map((r) => `<button type="button" class="chip-btn ${state.region === r.id ? 'active' : ''}" data-action="${prefix}-region" data-region="${r.id}" aria-pressed="${state.region === r.id ? 'true' : 'false'}">${r.label}</button>`).join('')}
+      </div>
+    `,
+    subcultureInner: subCultures.length ? `
+      <div class="modal-subfilter">
+        <div class="modal-filter-head">
+          <p class="modal-filter-label is-sub">문화권</p>
+          ${state.culture !== 'all' ? `<button type="button" class="filter-group-clear" data-action="${prefix}-culture" data-culture="all">해제</button>` : ''}
+        </div>
+        <div class="modal-filter-grid is-subculture">
+          ${subCultures.map((c) => `<button type="button" class="chip-btn is-sub-chip${state.culture === c ? ' active' : ''}" data-action="${prefix}-culture" data-culture="${escapeHtml(c)}" aria-pressed="${state.culture === c ? 'true' : 'false'}">${escapeHtml(getCultureDisplayLabel(c))}</button>`).join('')}
+        </div>
+      </div>
+    ` : '',
+    caseType: `
+      <div class="modal-filter-head">
+        <p class="modal-filter-label">관측 유형</p>
+        ${state.caseType !== 'all' ? `<button type="button" class="filter-group-clear" data-action="${prefix}-case-type" data-case-type="all">해제</button>` : ''}
+      </div>
+      <div class="modal-filter-grid is-casetype">
+        ${caseTypes.map((c) => `<button type="button" class="chip-btn ${state.caseType === c.id ? 'active' : ''}" data-action="${prefix}-case-type" data-case-type="${c.id}" aria-pressed="${state.caseType === c.id ? 'true' : 'false'}">${c.label}</button>`).join('')}
+      </div>
+    `,
+    tags: `
+      <div class="modal-filter-head">
+        <p class="modal-filter-label">유형 · 성질 태그 <span class="modal-filter-hint">중복 선택</span></p>
+        ${selectedTags.length > 0 ? `<button type="button" class="filter-group-clear" data-action="${prefix}-tag" data-tag="all">해제</button>` : ''}
+      </div>
+      <div class="modal-filter-grid is-tags">
+        ${usedTags.map((t) => {
+          const isActive = selectedTags.includes(t);
+          const count = list.filter((e) => (e.tags || []).includes(t)).length;
+          const isDim = count === 0 && !isActive;
+          return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="${prefix}-tag" data-tag="${escapeHtml(t)}" aria-pressed="${isActive ? 'true' : 'false'}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
+        }).join('')}
+      </div>
+    `,
+    canReset,
+    resetAction,
+    applyAction,
+    applyDisabled,
+    applyLabel
+  };
+}
+
+function renderSharedFilterModalContent(mode) {
+  const s = buildFilterModalSlots(mode);
   return `
-    <div class="modal-inner filter-modal" role="dialog" aria-label="${isRandom ? '무작위 열람 필터' : '사전 탐색 필터'}">
-      <div class="modal-top">
+    <div class="modal-inner filter-modal" data-filter-mode="${mode}" role="dialog" aria-label="${s.isRandom ? '무작위 열람 필터' : '사전 탐색 필터'}">
+      <div class="modal-top filter-modal-top">
+        <h2 class="filter-modal-title">필터</h2>
         <button type="button" data-action="close" aria-label="닫기">${icon('x')}</button>
       </div>
+      <div class="modal-filter-group" data-filter-slot="status">${s.status}</div>
       <div class="modal-filter-group">
-        <p class="modal-filter-label">열람 · 즐겨찾기 상태</p>
-        <div class="modal-pill-wrap">
-          ${statuses.map((s) => `<button type="button" class="chip-btn ${state.readStatus === s.id ? 'active' : ''}" data-action="${prefix}-status" data-status="${s.id}">${s.label}</button>`).join('')}
+        <div data-filter-slot="region">${s.region}</div>
+        <div class="modal-subfilter-acc${s.hasSubCultures ? ' is-open' : ''}" data-filter-slot="subculture" aria-hidden="${s.hasSubCultures ? 'false' : 'true'}">
+          <div class="modal-subfilter-clip" data-filter-slot="subculture-inner">${s.subcultureInner}</div>
         </div>
       </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">지역</p>
-        <div class="modal-pill-wrap">
-          ${activeRegions.map((r) => `<button type="button" class="chip-btn ${state.region === r.id ? 'active' : ''}" data-action="${prefix}-region" data-region="${r.id}">${r.label}</button>`).join('')}
-        </div>
-      </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">관측 유형</p>
-        <div class="modal-pill-wrap">
-          ${caseTypes.map((c) => `<button type="button" class="chip-btn ${state.caseType === c.id ? 'active' : ''}" data-action="${prefix}-case-type" data-case-type="${c.id}">${c.label}</button>`).join('')}
-        </div>
-      </div>
-      <div class="modal-filter-group">
-        <p class="modal-filter-label">유형 · 성질 태그 (중복 선택)</p>
-        <div class="modal-pill-wrap">
-          <button type="button" class="chip-btn ${selectedTags.length === 0 ? 'active' : ''}" data-action="${prefix}-tag" data-tag="all" aria-pressed="${selectedTags.length === 0 ? 'true' : 'false'}">전체</button>
-          ${usedTags.map((t) => {
-            const isActive = selectedTags.includes(t);
-            const count = list.filter((e) => (e.tags || []).includes(t)).length;
-            const isDim = count === 0 && !isActive;
-            return `<button type="button" class="chip-btn${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="${prefix}-tag" data-tag="${escapeHtml(t)}" aria-pressed="${isActive ? 'true' : 'false'}"${isDim ? ' disabled' : ''}>${escapeHtml(t)}</button>`;
-          }).join('')}
-        </div>
-      </div>
-      <div class="modal-actions">
-        <button type="button" class="filter-reset-btn" data-action="${resetAction}"${canReset ? '' : ' disabled'}>초기화</button>
-        <button type="button" class="filter-apply-btn" data-action="${applyAction}"${applyDisabled}>${applyLabel}</button>
+      <div class="modal-filter-group" data-filter-slot="casetype">${s.caseType}</div>
+      <div class="modal-filter-group" data-filter-slot="tags">${s.tags}</div>
+      <div class="modal-actions filter-modal-actions">
+        <button type="button" class="filter-reset-btn" data-action="${s.resetAction}"${s.canReset ? '' : ' disabled'}>초기화</button>
+        <button type="button" class="filter-apply-btn" data-action="${s.applyAction}"${s.applyDisabled ? ' disabled' : ''}>${s.applyLabel}</button>
       </div>
     </div>
   `;
+}
+
+function updateFilterModalInPlace(mode) {
+  if (!modalEl || !isOverlayOpen()) return;
+  const root = modalEl.querySelector(`.filter-modal[data-filter-mode="${mode}"]`);
+  if (!root) {
+    modalEl.innerHTML = renderSharedFilterModalContent(mode);
+    return;
+  }
+  const s = buildFilterModalSlots(mode);
+  const statusEl = root.querySelector('[data-filter-slot="status"]');
+  const regionEl = root.querySelector('[data-filter-slot="region"]');
+  const subAccEl = root.querySelector('[data-filter-slot="subculture"]');
+  const subInnerEl = root.querySelector('[data-filter-slot="subculture-inner"]');
+  const caseEl = root.querySelector('[data-filter-slot="casetype"]');
+  const tagsEl = root.querySelector('[data-filter-slot="tags"]');
+  const resetBtn = root.querySelector('.filter-reset-btn');
+  const applyBtn = root.querySelector('.filter-apply-btn');
+
+  if (statusEl) statusEl.innerHTML = s.status;
+  if (regionEl) regionEl.innerHTML = s.region;
+  if (subAccEl && subInnerEl) {
+    if (s.hasSubCultures) {
+      subInnerEl.innerHTML = s.subcultureInner;
+      subAccEl.setAttribute('aria-hidden', 'false');
+      subAccEl.classList.add('is-open');
+    } else {
+      subAccEl.setAttribute('aria-hidden', 'true');
+      subAccEl.classList.remove('is-open');
+    }
+  }
+  if (caseEl) caseEl.innerHTML = s.caseType;
+  if (tagsEl) tagsEl.innerHTML = s.tags;
+  if (resetBtn) resetBtn.disabled = !s.canReset;
+  if (applyBtn) {
+    applyBtn.disabled = s.applyDisabled;
+    applyBtn.textContent = s.applyLabel;
+  }
 }
 
 function renderRandomFilterModalContent() {
@@ -1505,7 +1635,7 @@ const REGION_ISO_MAP = {
   OCEANIA: 'OC',
   // Canonical region ID fallbacks & Korean labels
   'east-asia': 'EA', 'south-asia': 'IN', 'southeast-asia': 'SEA', egypt: 'EG', 'greco-roman': 'GR',
-  nordic: 'NO', europe: 'EU', 'middle-east': 'ME', americas: 'AM', 'americas-other': 'AM', africa: 'AF', oceania: 'OC',
+  nordic: 'NO', europe: 'EU', asia: 'AS', 'middle-east': 'ME', americas: 'AM', 'americas-other': 'AM', africa: 'AF', oceania: 'OC',
   '일본': 'JP', '한국': 'KR', '중국': 'CN', '그리스': 'GR', '북유럽': 'NO',
   '켈트': 'IE', '유럽': 'EU', '슬라브': 'RU', '북미': 'NA', '남미': 'SA',
   '중동': 'ME', '이집트': 'EG', '아프리카': 'AF', '인도': 'IN', '동남아': 'SEA', '오세아니아': 'OC'
@@ -2256,7 +2386,8 @@ function renderIndexFilterBarInnerHtml() {
   }
   if (app.region !== 'all') {
     const rLabel = REGIONS.find((r) => r.id === app.region)?.label || app.region;
-    chips.push(`<button type="button" class="chip-btn active" data-action="set-index-region" data-region="all">${escapeHtml(rLabel)} ✕</button>`);
+    const chipLabel = app.culture !== 'all' ? `${rLabel} · ${getCultureDisplayLabel(app.culture)}` : rLabel;
+    chips.push(`<button type="button" class="chip-btn active" data-action="set-index-region" data-region="all">${escapeHtml(chipLabel)} ✕</button>`);
   }
   if (app.caseType !== 'all') {
     const cLabel = CASE_TYPES.find((c) => c.id === app.caseType)?.label || app.caseType;
@@ -2339,6 +2470,86 @@ function syncSortAndViewControls() {
   }
 }
 
+function renderIndexFilterRailInnerHtml(precomputedList = null) {
+  const { list } = precomputedList ? { list: precomputedList } : getDictionaryFilteredLists();
+  const source = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+  const activeRegions = REGIONS.filter((r) => r.id !== 'all' && source.some((e) => matchesRegionAndCulture(e, r.id, 'all')));
+  const subCultures = app.region !== 'all' ? getRegionSubCultures(app.region, source) : [];
+  const caseTypes = CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id));
+  const statuses = [
+    { id: 'bookmarked', label: `즐겨찾기 (${userState.bookmarks.length})` },
+    { id: 'unread', label: '미열람' },
+    { id: 'read', label: '열람 완료' }
+  ];
+  if (devMode) {
+    statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
+  }
+  const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => source.some((e) => (e.tags || []).includes(t)));
+  const selectedTags = app.tags || [];
+  const canReset = hasAnyIndexResettable();
+
+  return `
+    <div class="ifr-head">
+      <span class="ifr-title">필터</span>
+      <button type="button" class="ifr-reset-btn" data-action="clear-filters"${canReset ? '' : ' disabled'}>초기화</button>
+    </div>
+    <div class="ifr-group">
+      <div class="ifr-label">
+        <span>열람 · 즐겨찾기</span>
+        ${app.readStatus !== 'all' ? '<button type="button" class="filter-group-clear" data-action="set-index-status" data-status="all">해제</button>' : ''}
+      </div>
+      <div class="ifr-chip-grid" role="group" aria-label="열람 및 즐겨찾기 상태">
+        ${statuses.map((s) => `<button type="button" class="ifr-chip${app.readStatus === s.id ? ' active' : ''}" data-action="set-index-status" data-status="${s.id}" aria-pressed="${app.readStatus === s.id ? 'true' : 'false'}">${escapeHtml(s.label)}</button>`).join('')}
+      </div>
+    </div>
+    <div class="ifr-group">
+      <div class="ifr-label">
+        <span>권역</span>
+        ${app.region !== 'all' ? '<button type="button" class="filter-group-clear" data-action="set-index-region" data-region="all">해제</button>' : ''}
+      </div>
+      <div class="ifr-chip-grid" role="group" aria-label="권역 필터">
+        ${activeRegions.map((r) => `<button type="button" class="ifr-chip${app.region === r.id ? ' active' : ''}" data-action="set-index-region" data-region="${r.id}" aria-pressed="${app.region === r.id ? 'true' : 'false'}">${escapeHtml(r.label)}</button>`).join('')}
+      </div>
+      ${subCultures.length ? `
+        <div class="ifr-subfilter">
+          <div class="ifr-label is-sub">
+            <span>문화권</span>
+            ${app.culture !== 'all' ? '<button type="button" class="filter-group-clear" data-action="set-index-culture" data-culture="all">해제</button>' : ''}
+          </div>
+          <div class="ifr-chip-grid" role="group" aria-label="문화권 필터">
+            ${subCultures.map((c) => `<button type="button" class="ifr-chip is-sub-chip${app.culture === c ? ' active' : ''}" data-action="set-index-culture" data-culture="${escapeHtml(c)}" aria-pressed="${app.culture === c ? 'true' : 'false'}">${escapeHtml(getCultureDisplayLabel(c))}</button>`).join('')}
+          </div>
+        </div>
+      ` : ''}
+    </div>
+    <div class="ifr-group">
+      <div class="ifr-label">
+        <span>관측 유형</span>
+        ${app.caseType !== 'all' ? '<button type="button" class="filter-group-clear" data-action="set-index-case-type" data-case-type="all">해제</button>' : ''}
+      </div>
+      <div class="ifr-chip-grid" role="group" aria-label="관측 유형 필터">
+        ${caseTypes.map((c) => `<button type="button" class="ifr-chip${app.caseType === c.id ? ' active' : ''}" data-action="set-index-case-type" data-case-type="${c.id}" aria-pressed="${app.caseType === c.id ? 'true' : 'false'}">${escapeHtml(c.label)}</button>`).join('')}
+      </div>
+    </div>
+    <div class="ifr-group">
+      <div class="ifr-label">
+        <span>유형 · 성질 태그</span>
+        ${selectedTags.length > 0
+          ? '<button type="button" class="filter-group-clear" data-action="set-index-tag" data-tag="all">해제</button>'
+          : '<span class="ifr-label-sub">중복</span>'}
+      </div>
+      <ul class="ifr-tag-list" role="group" aria-label="유형 및 성질 태그">
+        ${usedTags.map((t) => {
+          const isActive = selectedTags.includes(t);
+          const count = list.filter((e) => (e.tags || []).includes(t)).length;
+          const isDim = count === 0 && !isActive;
+          return `<li><button type="button" class="ifr-tag-item${isActive ? ' active' : ''}${isDim ? ' is-dim' : ''}" data-action="set-index-tag" data-tag="${escapeHtml(t)}" aria-pressed="${isActive ? 'true' : 'false'}"${isDim ? ' disabled' : ''}><span class="ifr-tag-name">${escapeHtml(t)}</span><span class="ifr-tag-count">${count}</span></button></li>`;
+        }).join('')}
+      </ul>
+    </div>
+  `;
+}
+
 function updateDictionaryResults({ resetPage = true } = {}) {
   capturePillScrolls();
   tabOpenedEntryIds.index = null;
@@ -2347,10 +2558,16 @@ function updateDictionaryResults({ resetPage = true } = {}) {
   const { list } = getDictionaryFilteredLists();
   const resultsEl = document.getElementById('dict-results');
   const filterBarEl = document.getElementById('index-filter-bar');
+  const filterRailEl = document.getElementById('index-filter-rail');
   const clearBtn = document.querySelector('.search-clear-btn');
   if (resultsEl) {
     resultsEl.innerHTML = renderDictionaryResultsHtml(list);
     if (filterBarEl) filterBarEl.innerHTML = renderIndexFilterBarInnerHtml();
+    if (filterRailEl) {
+      const prevRailScroll = filterRailEl.scrollTop;
+      filterRailEl.innerHTML = renderIndexFilterRailInnerHtml(list);
+      filterRailEl.scrollTop = prevRailScroll;
+    }
     if (clearBtn) clearBtn.classList.toggle('hidden', !app.query);
     syncSortAndViewControls();
     syncLoadedImages();
@@ -2440,6 +2657,9 @@ function renderIndexView(main) {
       <div id="dict-results">
         ${renderDictionaryResultsHtml(list)}
       </div>
+      <aside id="index-filter-rail" class="index-filter-rail" aria-label="탐색 필터">
+        ${renderIndexFilterRailInnerHtml(list)}
+      </aside>
     </section>
   `;
   syncLoadedImages();
@@ -3088,9 +3308,80 @@ function revealDetailFabsOnScroll() {
   }, 1200);
 }
 
+let railLastScrollY = typeof window !== 'undefined' ? (window.scrollY || 0) : 0;
+let railOffset = 0;
+let railVelocity = 0;
+let railRafId = 0;
+let railLastFrameTs = 0;
+
+function resetRailTension() {
+  if (railRafId) {
+    cancelAnimationFrame(railRafId);
+    railRafId = 0;
+  }
+  railOffset = 0;
+  railVelocity = 0;
+  railLastFrameTs = 0;
+  railLastScrollY = typeof window !== 'undefined' ? (window.scrollY || 0) : 0;
+  const rail = typeof document !== 'undefined' ? document.getElementById('index-filter-rail') : null;
+  if (rail) rail.style.transform = '';
+}
+
+function stepRailTension(ts) {
+  const rail = document.getElementById('index-filter-rail');
+  if (!rail || app.activeEntryId || app.activeTab !== 'index' || !shouldAnimate() || window.innerWidth < 1760) {
+    resetRailTension();
+    return;
+  }
+  const dt = Math.min(0.05, Math.max(0.001, railLastFrameTs ? (ts - railLastFrameTs) / 1000 : 0.016));
+  railLastFrameTs = ts;
+  // Critically damped spring (zeta ≈ 0.93) for weighted archival return without bouncy overshoot
+  const accel = -140 * railOffset - 22 * railVelocity;
+  railVelocity += accel * dt;
+  railOffset += railVelocity * dt;
+  if (railOffset > 10) {
+    railOffset = 10;
+    if (railVelocity > 0) railVelocity *= -0.1;
+  } else if (railOffset < -10) {
+    railOffset = -10;
+    if (railVelocity < 0) railVelocity *= -0.1;
+  }
+  if (Math.abs(railOffset) < 0.04 && Math.abs(railVelocity) < 0.1) {
+    rail.style.transform = '';
+    railOffset = 0;
+    railVelocity = 0;
+    railLastFrameTs = 0;
+    railRafId = 0;
+    return;
+  }
+  rail.style.transform = `translate3d(0, ${railOffset.toFixed(2)}px, 0)`;
+  railRafId = requestAnimationFrame(stepRailTension);
+}
+
+function updateRailTensionOnScroll() {
+  const curY = window.scrollY || 0;
+  const dy = curY - railLastScrollY;
+  railLastScrollY = curY;
+  if (app.activeEntryId || app.activeTab !== 'index' || !shouldAnimate() || window.innerWidth < 1760) {
+    if (railOffset || railRafId) resetRailTension();
+    return;
+  }
+  const rail = document.getElementById('index-filter-rail');
+  if (!rail || Math.abs(dy) < 0.5) return;
+  const impulse = Math.max(-180, Math.min(180, dy));
+  railVelocity += -impulse * 1.15;
+  railVelocity = Math.max(-220, Math.min(220, railVelocity));
+  railOffset = Math.max(-10, Math.min(10, railOffset + -impulse * 0.04));
+  if (!railRafId) {
+    railLastFrameTs = 0;
+    railRafId = requestAnimationFrame(stepRailTension);
+  }
+}
+
 window.addEventListener('scroll', () => {
   syncDetailScrollButtons();
   revealDetailFabsOnScroll();
+  updateRailTensionOnScroll();
 }, { passive: true });
 
 window.addEventListener('wheel', (event) => {
@@ -3142,6 +3433,10 @@ function toggleEntryBookmark(entryId) {
     const bmChip = document.querySelector('#index-filter-bar [data-action="set-index-status"][data-status="bookmarked"]');
     if (bmChip) {
       bmChip.textContent = `즐겨찾기 (${userState.bookmarks.length})`;
+    }
+    const bmRailBtn = document.querySelector('#index-filter-rail [data-action="set-index-status"][data-status="bookmarked"]');
+    if (bmRailBtn) {
+      bmRailBtn.textContent = `즐겨찾기 (${userState.bookmarks.length})`;
     }
   }
   showToast(nowBm ? '즐겨찾기에 저장' : '즐겨찾기 해제');
@@ -3235,12 +3530,20 @@ document.addEventListener('click', (event) => {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     const tag = actionEl.dataset.tag || 'all';
     const fromHidden = devMode && ENTRY_MAP.get(app.currentId)?.hidden;
+    const mappedRegion = tag && tag !== 'all' ? CULTURE_TO_REGION.get(tag) : null;
     app.query = '';
     app.searchScope = 'all';
-    app.region = 'all';
+    if (mappedRegion) {
+      app.region = mappedRegion;
+      app.culture = getRegionSubCultures(mappedRegion).includes(tag) ? tag : 'all';
+      app.tags = [];
+    } else {
+      app.region = 'all';
+      app.culture = 'all';
+      app.tags = tag && tag !== 'all' ? [tag] : [];
+    }
     app.caseType = 'all';
     app.readStatus = fromHidden ? 'hidden' : 'all';
-    app.tags = tag && tag !== 'all' ? [tag] : [];
     app.galleryPage = 1;
     clearTimeout(searchDebounceTimer);
     searchDebounceTimer = 0;
@@ -3302,6 +3605,7 @@ document.addEventListener('click', (event) => {
     app.query = '';
     app.searchScope = 'all';
     app.region = 'all';
+    app.culture = 'all';
     app.caseType = 'all';
     app.readStatus = 'all';
     app.tags = [];
@@ -3310,7 +3614,7 @@ document.addEventListener('click', (event) => {
     tabOpenedEntryIds.index = null;
     tabOpenedEntryContext.index = null;
     searchScopeMenuOpen = false;
-    if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
     renderIndexView(mainEl);
   } else if (action === 'toggle-scope-menu') {
     displayMenuOpen = false;
@@ -3326,32 +3630,47 @@ document.addEventListener('click', (event) => {
   } else if (action === 'open-index-filter') {
     openIndexFilterModal();
   } else if (action === 'set-index-status') {
-    const nextStatus = actionEl.dataset.status || 'all';
-    if (nextStatus === 'hidden' && !devMode) return;
+    const rawStatus = actionEl.dataset.status || 'all';
+    if (rawStatus === 'hidden' && !devMode) return;
+    const nextStatus = rawStatus !== 'all' && app.readStatus === rawStatus ? 'all' : rawStatus;
     const prevWasHidden = app.readStatus === 'hidden';
     const nextIsHidden = nextStatus === 'hidden';
     app.readStatus = nextStatus;
     if (prevWasHidden !== nextIsHidden) {
       const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
-      if (app.region !== 'all' && !pool.some((e) => e.region === app.region)) app.region = 'all';
+      if (app.region !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, app.region, 'all'))) {
+        app.region = 'all';
+        app.culture = 'all';
+      } else if (app.culture !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, app.region, app.culture))) {
+        app.culture = 'all';
+      }
       if (app.caseType !== 'all' && !pool.some((e) => e.caseType === app.caseType)) app.caseType = 'all';
       app.tags = (app.tags || []).filter((t) => pool.some((e) => (e.tags || []).includes(t)));
     }
-    if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
     updateDictionaryResults();
   } else if (action === 'set-index-region' || action === 'set-region') {
-    app.region = actionEl.dataset.region || 'all';
-    if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
+    const rawRegion = actionEl.dataset.region || 'all';
+    const nextRegion = rawRegion !== 'all' && app.region === rawRegion ? 'all' : rawRegion;
+    if (nextRegion !== app.region) app.culture = 'all';
+    app.region = nextRegion;
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
+    updateDictionaryResults();
+  } else if (action === 'set-index-culture') {
+    const rawCulture = actionEl.dataset.culture || 'all';
+    app.culture = rawCulture !== 'all' && app.culture === rawCulture ? 'all' : rawCulture;
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
     updateDictionaryResults();
   } else if (action === 'set-index-case-type' || action === 'set-case-type') {
-    app.caseType = actionEl.dataset.caseType || 'all';
-    if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
+    const rawCaseType = actionEl.dataset.caseType || 'all';
+    app.caseType = rawCaseType !== 'all' && app.caseType === rawCaseType ? 'all' : rawCaseType;
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
     updateDictionaryResults();
   } else if (action === 'set-index-tag' || action === 'toggle-tag') {
     if (actionEl.disabled) return;
     const nextTag = actionEl.dataset.tag || 'all';
     app.tags = toggleFilterTag(app.tags, nextTag);
-    if (isOverlayOpen()) modalEl.innerHTML = renderIndexFilterModalContent();
+    if (isOverlayOpen()) updateFilterModalInPlace('index');
     updateDictionaryResults();
   } else if (action === 'toggle-display-menu') {
     searchScopeMenuOpen = false;
@@ -3409,32 +3728,49 @@ document.addEventListener('click', (event) => {
   } else if (action === 'open-random-filter') {
     openRandomFilterModal();
   } else if (action === 'set-random-status') {
-    const nextStatus = actionEl.dataset.status || 'all';
-    if (nextStatus === 'hidden' && !devMode) return;
+    const rawStatus = actionEl.dataset.status || 'all';
+    if (rawStatus === 'hidden' && !devMode) return;
+    const nextStatus = rawStatus !== 'all' && randomFilter.readStatus === rawStatus ? 'all' : rawStatus;
     const prevWasHidden = randomFilter.readStatus === 'hidden';
     const nextIsHidden = nextStatus === 'hidden';
     randomFilter.readStatus = nextStatus;
     if (prevWasHidden !== nextIsHidden) {
       const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
-      if (randomFilter.region !== 'all' && !pool.some((e) => e.region === randomFilter.region)) randomFilter.region = 'all';
+      if (randomFilter.region !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, randomFilter.region, 'all'))) {
+        randomFilter.region = 'all';
+        randomFilter.culture = 'all';
+      } else if (randomFilter.culture !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, randomFilter.region, randomFilter.culture))) {
+        randomFilter.culture = 'all';
+      }
       if (randomFilter.caseType !== 'all' && !pool.some((e) => e.caseType === randomFilter.caseType)) randomFilter.caseType = 'all';
       randomFilter.tags = (randomFilter.tags || []).filter((t) => pool.some((e) => (e.tags || []).includes(t)));
     }
     queuedRandomNextId = null;
     saveRandomFilter();
-    modalEl.innerHTML = renderRandomFilterModalContent();
+    updateFilterModalInPlace('random');
     syncHeaderAndNav();
   } else if (action === 'set-random-region') {
-    randomFilter.region = actionEl.dataset.region;
+    const rawRegion = actionEl.dataset.region || 'all';
+    const nextRegion = rawRegion !== 'all' && randomFilter.region === rawRegion ? 'all' : rawRegion;
+    if (nextRegion !== randomFilter.region) randomFilter.culture = 'all';
+    randomFilter.region = nextRegion;
     queuedRandomNextId = null;
     saveRandomFilter();
-    modalEl.innerHTML = renderRandomFilterModalContent();
+    updateFilterModalInPlace('random');
+    syncHeaderAndNav();
+  } else if (action === 'set-random-culture') {
+    const rawCulture = actionEl.dataset.culture || 'all';
+    randomFilter.culture = rawCulture !== 'all' && randomFilter.culture === rawCulture ? 'all' : rawCulture;
+    queuedRandomNextId = null;
+    saveRandomFilter();
+    updateFilterModalInPlace('random');
     syncHeaderAndNav();
   } else if (action === 'set-random-case-type') {
-    randomFilter.caseType = actionEl.dataset.caseType || 'all';
+    const rawCaseType = actionEl.dataset.caseType || 'all';
+    randomFilter.caseType = rawCaseType !== 'all' && randomFilter.caseType === rawCaseType ? 'all' : rawCaseType;
     queuedRandomNextId = null;
     saveRandomFilter();
-    modalEl.innerHTML = renderRandomFilterModalContent();
+    updateFilterModalInPlace('random');
     syncHeaderAndNav();
   } else if (action === 'set-random-tag') {
     if (actionEl.disabled) return;
@@ -3442,16 +3778,17 @@ document.addEventListener('click', (event) => {
     randomFilter.tags = toggleFilterTag(randomFilter.tags, nextTag);
     queuedRandomNextId = null;
     saveRandomFilter();
-    modalEl.innerHTML = renderRandomFilterModalContent();
+    updateFilterModalInPlace('random');
     syncHeaderAndNav();
   } else if (action === 'reset-random-filter') {
     randomFilter.readStatus = 'all';
     randomFilter.region = 'all';
+    randomFilter.culture = 'all';
     randomFilter.caseType = 'all';
     randomFilter.tags = [];
     queuedRandomNextId = null;
     saveRandomFilter();
-    modalEl.innerHTML = renderRandomFilterModalContent();
+    updateFilterModalInPlace('random');
     syncHeaderAndNav();
   } else if (action === 'apply-random-filter') {
     const pool = getRandomFilteredPool();

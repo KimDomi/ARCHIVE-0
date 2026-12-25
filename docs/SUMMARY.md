@@ -452,3 +452,297 @@
 
 
 
+
+---
+
+# SUMMARY (추가) — PC 와이드 상세 페이지 왼쪽 태그 레일(`.detail-tag-rail`) 추가
+
+## 1. 목표
+- PC 와이드 화면(`min-width: 1280px`) 상세 페이지 좌측 빈 공간에 태그 목록 레일을 추가해 레드·블루 양쪽에서 즉시 태그별 `사전 탐색` 필터 이동이 가능하도록 개선
+
+## 2. 변경 파일
+- `dist/app.js`: `renderDetailTagRailHtml(entry)` 추가 (`유형` 13개 + `성질` 2개, 편수 표시, 0건 `disabled`, 클릭 시 기존 `filter-by-tag` 재사용; **블루 모드에서만** `.is-current` / `aria-current="true"` 강조, **레드 모드는 스포일러 방지 강조 OFF**, `devMode && entry.hidden` 시 숨김 목록 집계 연동)
+- `dist/style.css`: `.detail-tag-rail` 기본 `display: none`, `@media (min-width: 1280px)`에서 좌측 고정(`width: 164px`, `left: max(16px, calc(50% - 636px))`, 세로 중앙, `max-height: calc(100dvh - 148px)` 내부 스크롤) 및 `.detail-side-nav` `42×42` 대칭 재배치(`calc(50% - 440px)`), `.page-gesture-guide` 우측 위치 조정(`calc(50% - 466px)`)
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets`로 갱신
+- `docs/HANDOFF.md`: 3절 PC 와이드 왼쪽 태그 레일 규칙 반영
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 테스트 전부 통과)
+- 브라우저 실측 (`http://localhost:8089/#entry/zeus`, 콘솔 에러 `0`):
+  - `1440×900` 레드 모드: `.detail-tag-rail` 노출(`164×505`), 2개 그룹·15개 항목(공개 270편 기준 `유물 0` 비활성), `.is-current` `0`개, 간격 `레일→이전 32px` / `이전→본문 58px` / `본문→다음 58px`
+  - `1440×900` 블루 모드: `신격 56`·`변신 30`만 `.is-current` 강조(`.blue-tag-chip` 일치), 간격 `레일→이전 32px` / `이전→본문 18px` / `본문→다음 18px`, 내부 세로 스크롤 불필요(`overflow` 없음)
+  - `1280×800` 블루 모드: 겹침 없음(`레일→이전 14.8px` / `이전→본문 18px` / `본문→다음 18px`)
+  - `1080×800`: `.detail-tag-rail` 숨김(`display: none`) 확인
+  - 클릭 검증: `드래곤 28` 클릭 시 `사전 탐색` 이동 및 `일치 28 / 270편` 필터 적용 확인
+
+## 4. 후속 조정 후보
+- 공개 항목 기준 `유물 0`(비활성) 숨김 여부, `문화권` 13개 태그 추가(총 28개) 여부, 클릭 시 다중 선택(AND) 확장 여부 등 사용자 확인 후 미세 조정
+
+---
+
+# SUMMARY (수정) — 상세 페이지 레일 원복 및 `사전 탐색` 외곽 필터 레일(`#index-filter-rail`) 적용
+
+## 1. 목표
+- 사용자 정정에 따라 앞서 상세 페이지에 추가했던 `.detail-tag-rail` 및 `.detail-side-nav` 재배치를 원복
+- `사전 탐색` 페이지의 **`.app`(`1320px`) 왼쪽 바깥 여백**(`min-width: 1760px`)에 필터 4그룹 상시 레일(`#index-filter-rail`)을 추가해 모달을 열지 않고도 즉시 필터링 가능하게 개선(기존 `#btn-index-filter`·`#index-filter-bar` 유지)
+
+## 2. 변경 파일
+- `dist/app.js`:
+  - `renderDetailTagRailHtml` 및 상세 뷰 호출 2곳 제거(원복)
+  - `renderIndexFilterRailInnerHtml(precomputedList)` 추가 (`필터` 헤더 + `초기화`, 열람·즐겨찾기 2열, 지역 2열, 관측 유형 2열, 유형·성질 태그 다중 선택 AND 리스트 + 실시간 교집합 건수)
+  - `renderIndexView`에 `<aside id="index-filter-rail">` 삽입
+  - `updateDictionaryResults`에서 `#index-filter-rail` 실시간 재렌더링 및 내부 `scrollTop` 보존
+  - `toggleCardBookmark`에서 `#index-filter-rail`의 `즐겨찾기 (N)` 카운트 동기화 추가
+- `dist/style.css`:
+  - `.detail-tag-rail` 및 `@media (min-width: 1280px)` 화살표/가이드 재배치 블록 제거(원복)
+  - `.index-filter-rail` 기본 `display: none`, `@media (min-width: 1760px)`에서 `.app` 왼쪽 border `20px` 바깥 고정(`right: calc(50% + 680px)`, `width: clamp(180px, calc(50vw - 696px), 224px)`, `top: 74px`, `max-height: calc(100dvh - 98px)`)
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 PC 와이드 `사전 탐색` 외곽 필터 레일 규칙으로 정정
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, 콘솔 에러 `0`):
+  - `1920×1080` 레드·블루 `사전 탐색`: `#index-filter-rail`(`224px`)이 `.app`(`1320px`) 왼쪽 바깥 `20.0px` 간격에 표시, `1080p` 한 화면에 4그룹 전체 노출, `#btn-index-filter` 유지 확인
+  - 다중 필터 검증: `동아시아`(`58/270`) → `괴수`(`25/270`) → `신격`(`2/270`) 시 0건 태그 12개 자동 `is-dim`/`disabled`, `초기화` 클릭 시 `270/270` 복구 확인
+  - `1760×900`: 레일 폭 `184px`, `left: 10.8px`(클리핑 없음), `.app`과 `20.0px` 간격 확인
+  - `1440×900`: `#index-filter-rail` 숨김(`display: none`) 확인
+  - 상세 페이지 원복(`#entry/zeus`, `1440×900`): `.detail-tag-rail` `0개`, `.detail-side-nav` `48×48` 원래 위치 복귀 확인
+
+---
+
+# SUMMARY (추가) — 필터 3곳 `전체` 버튼 제거 + 재클릭 토글 해제 + 그룹별 `해제` 통일 (옵션 1)
+
+## 1. 목표
+- `#index-filter-rail`, `사전 탐색` 필터 모달, `무작위 열람` 필터 모달 3곳의 4그룹마다 중복 노출되던 `전체` 버튼을 제거하고, 재클릭 토글 해제 + 활성 그룹 우측 `해제` 링크로 UX 통일
+
+## 2. 변경 파일
+- `dist/app.js`:
+  - `renderSharedFilterModalContent`, `renderIndexFilterRailInnerHtml`: 4그룹 `전체` 버튼 제거, 활성 시 `.filter-group-clear`(`해제`) 버튼 표시, `aria-pressed` 일관 적용
+  - `set-index-status`/`region`/`case-type` 및 `set-random-status`/`region`/`case-type`: 동일 값 재클릭 시 `'all'` 토글 해제 (`data-*="all"`은 무조건 해제)
+- `dist/style.css`:
+  - `.modal-filter-head` 및 `.filter-group-clear` 스타일 추가
+  - **버그 수정**: 기존 `.modal-filter-group:first-of-type` 선택자가 `.modal-top` `div` 때문에 첫 필터 그룹에 매칭되지 않아 `해제` 버튼이 닫기(`X`) 버튼과 겹치던 문제 발견 → `.modal-top + .modal-filter-group` 인접 형제 선택자(`padding-right: 40px`)로 수정
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 필터 모달 및 외곽 레일 규칙 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`):
+  - `#index-filter-rail`, `사전 탐색` 모달, `무작위 열람` 모달 3곳 모두 `"전체"` 버튼 `0개` 확인
+  - 레일: `동아시아` 1차 클릭(`58/270` + `해제` 표시) → 2차 클릭(`270/270` + `해제` 소멸), `미열람`+`이집트`+`신격`(`19/270`, `해제` 3개) → 태그 그룹 `해제` 시 태그만 해제 확인
+  - 두 모달 버그 수정 후 재검증: 첫 그룹(`열람 · 즐겨찾기 상태`) `해제`와 닫기(`X`) 간격 **`12.00px`**, 겹침 `false`, 클릭 해제 정상 작동 확인
+
+---
+
+# SUMMARY (추가) — 필터 모달 스크롤바 점프(`+5.2px`) 및 4그룹 `해제` 열 정렬 수정
+
+## 1. 원인
+- `사전 탐색` 필터에서 소수/0건(`즐겨찾기 (0)` 등) 선택 시 문서 높이가 `6218.80px → 1080.00px`로 줄어 세로 스크롤바(`10.40px`)가 사라지면서 `html`/`body` 폭이 `1909.60px → 1920.00px`로 바뀌고, 중앙 정렬된 모달·`.app`·`#index-filter-rail` 전체가 오른쪽으로 `+5.20px` 이동함
+- 첫 필터 그룹(`.modal-top + .modal-filter-group`)에만 `padding-right: 40px`가 걸려 있어 나머지 3그룹 `해제` 버튼과 오른쪽 열 위치가 `40.00px` 어긋남
+
+## 2. 변경 파일
+- `dist/style.css`:
+  - `html { scrollbar-gutter: stable; }` 추가 (세로 스크롤바 폭 상시 예약)
+  - `.modal-inner.filter-modal .modal-filter-head` 전체에 `padding-right: 40px` 통일 (4그룹 `해제` 버튼 세로 열을 맨 위 그룹·닫기 `×` 기준으로 정렬)
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`):
+  - `'즐겨찾기 (0)'` 클릭 전후: `dialog#modal`, `#index-filter-rail`, `.app`, `html` 모두 **`dx: 0.00px`**, **`dw: 0.00px`**
+  - 4그룹 동시 활성 시 `해제` 좌표: 4개 모두 **`x: 1082.85, right: 1106.00`** 완전 일치 (닫기 `×` 버튼 `left: 1118.00`과 `12.00px` 간격)
+
+---
+
+# SUMMARY (추가) — `REGIONS` 6개 지리 권역 개편 + 373편 정본 마이그레이션 + `권역 → 문화권` 2단계 필터
+
+## 1. 목표
+- `REGIONS`(기존 11개: `동아시아`만 묶이고 나머지 10개는 `CULTURE_TAGS`와 1:1 중복)를 지리 대륙·권역 기준 **6개 권역(`asia`, `europe`, `middle-east`, `africa`, `americas`, `oceania`)**으로 정본 통일
+- `권역` 선택 시 하위 `CULTURE_TAGS`가 2개 이상인 권역만 `문화권` 하위 단일 선택 칩이 펼쳐지도록 2단계 UI 적용 (UI 라벨 `지역` → `권역`, 표시 중복 해소를 위해 `유럽` → `기타 유럽`, `아프리카` → `사하라 이남`)
+
+## 2. 변경 파일
+- `data/schema.mjs`: `REGIONS` 6개 권역(+`all`)으로 재편, `REGION_CULTURES`, `CULTURE_DISPLAY_LABELS`, `LEGACY_REGION_MAP` 추가
+- `data/entries/*.json` (373편 중 `239편` 치환): `region` 필드만 정본 6개 ID로 안전 마이그레이션 (`europe: 135`, `asia: 118`, `africa: 44`, `middle-east: 36`, `americas: 32`, `oceania: 8`)
+- `scripts/scripts-build-data.mjs`: `REGION_CULTURES`, `CULTURE_DISPLAY_LABELS`, `LEGACY_REGION_MAP` export 및 `filterEntries({ region, culture, ... })` 확장 (`REGION_CULTURES` 태그 매칭 포함으로 교차 전승 누락 방지)
+- `dist/app.js`:
+  - `app.culture` / `randomFilter.culture` 추가 및 `LEGACY_REGION_MAP` 구 `localStorage` 값 자동 호환
+  - 3곳(`#index-filter-rail`, `사전 탐색` 모달, `무작위 열람` 모달) `지역` → `권역` + `문화권` 2단계 펼침(단일 선택 + 재클릭 해제 + 개별 `해제`) 통일
+  - `filter-by-tag`에서 문화권 태그 클릭 시 `app.region` + `app.culture`로 연동, `#index-filter-bar`에 `아시아 · 한국 ✕` 표시, `REGION_ISO_MAP`에 `asia: 'AS'` 폴백 추가
+- `dist/style.css`: `.modal-subfilter`, `.ifr-subfilter`, `.is-sub-chip` 스타일 추가
+- `tests/test.mjs`: 6개 `REGIONS`·`REGION_CULTURES` 완결성·교차 전승(`griffin`·`selkie`·`haetae`) 단언으로 갱신
+- 빌드 산출물: `dist/entries.js` (`v=accaa4e9b1fa`), `dist/index.html` 등 에셋 해시 갱신
+- `docs/HANDOFF.md`: 3절·4절 권역/문화권 정본 규칙 갱신
+
+## 3. 검증 결과
+- `npm run build-data` (`373 entries`, `v=accaa4e9b1fa`), `npm run version-assets`, `npm run check`: 전부 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- `npm run stats`: `asia(pub 91/hid 27)`, `europe(88/47)`, `middle-east(28/8)`, `africa(33/11)`, `americas(23/9)`, `oceania(7/1)` 확인
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`):
+  - `#index-filter-rail`: `아시아`(`91/270`)→`한국`(`13/270`, `아시아 · 한국 ✕`)→재클릭(`91/270`), `유럽`(`89/270`, `그리스`·`북유럽`·`기타 유럽`), `아프리카`(`33/270`, `이집트`·`사하라 이남`), `중동`(`29/270`, 하위 펼침 없음, `GRIFFIN` 노출 확인), `아메리카`(`23/270`), `오세아니아`(`7/270`), `초기화`(`270/270`) 확인
+  - 필터 모달(`사전 탐색`·`무작위 열람`): `아시아 → 일본`(`31편`) 및 모든 `해제` 링크 세로 열 일치(`x: 1082.85, right: 1106.00`) 확인
+  - 블루 상세 `#entry/haetae` → `한국` 칩 클릭 시 `사전 탐색` 이동 + `권역=아시아`·`문화권=한국` + `아시아 · 한국 ✕` 연동 확인
+
+---
+
+# SUMMARY (추가) — 필터 모달 아카이브 패널 리뉴얼 + `문화권` 아코디언 애니메이션
+
+## 1. 목표
+- 필터 모달(`사전 탐색`·`무작위 열람` 공용)의 시각적 완성도 개선(헤더 바 분리, 1px 헤어라인, 균일 그리드, 배경 대비 강화)
+- `권역` 선택 시 `문화권` 하위 행이 갑자기 커지는 점프감을 `grid-template-rows` 부드러운 아코디언(`200ms`) + 제자리 DOM 패치(`updateFilterModalInPlace`)로 해소
+
+## 2. 변경 파일
+- `dist/app.js`:
+  - `buildFilterModalSlots(mode)` + `updateFilterModalInPlace(mode)` 추가 (열려 있는 모달을 통째 교체하지 않고 슬롯별 제자리 업데이트 → 아코디언 transition 보장, 닫힐 때 내부 마크업을 유지한 채 `.is-open` 해제)
+  - `renderSharedFilterModalContent(mode)`: `필터` 헤더 바 + `×` 분리, `문화권` 상시 아코디언 래퍼(`.modal-subfilter-acc`) 적용, 균일 그리드 클래스(`.modal-filter-grid`) 적용
+  - `set-index-*` / `set-random-*` / `clear-filters` / `reset-random-filter` 12곳을 `updateFilterModalInPlace()`로 연결
+- `dist/style.css`:
+  - `dialog#modal:has(.filter-modal)` `max-width: min(92vw, 468px)`
+  - 레드 `#0b0d10` / 블루 `#202733` 표면·보더 대비 강화, 헤더 바·그룹별 1px 구분선, `padding-right: 40px` 제거로 `해제` 링크 오른쪽 끝 정렬
+  - 균일 그리드: 상태/관측유형/문화권 `auto-fit`, 권역 `6열`(모바일 `3열`), 태그 `5열`(모바일 `4열`)
+  - `.modal-subfilter-acc` (`grid-template-rows: 0fr → 1fr`, `200ms cubic-bezier(0.22, 1, 0.36, 1)`, `opacity`, `visibility` 지연) 및 하단 `1fr : 1.6fr` 액션 바
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 필터 모달 규격 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, 콘솔 에러 `0`):
+  - `1920×1080` 레드: 폭 `468px`, `필터`+`×` 헤더 바 정상, 초기 `문화권` 닫힘(`aria-hidden="true"`), `아시아` 클릭 시 `.is-open` 확장(`78.15px` 균등 5칩), 5개 `해제` 링크 모두 오른쪽 끝 **`1168.00px`** 칼일직선, `중동` 클릭 시 부드럽게 닫힘, `즐겨찾기 (0)` 클릭 `dx: 0.00px`
+  - `1920×1080` 블루: `#202733` 표면 대비 및 `유럽` → `그리스`·`북유럽`·`기타 유럽` 균등 3칩(`보기 (89편)`) 확인
+  - `390×844` 모바일: 가로 넘침 없음(`html 380px`, 모달 `359.16px`), `아시아` 5칩 1줄 내 클리핑 `0건` 확인
+
+---
+
+# SUMMARY (추가) — 필터 모달 B안(`flex-wrap` + `32px` 통일) + 하단 버튼 컴팩트·저자극 톤 적용
+
+## 1. 목표
+- 그룹별로 박스 너비·높이·들여쓰기가 제각각이던 그리드 설정을 B안(모든 칩 높이 `32px`·좌우 패딩 `12px` 통일 `flex-wrap`, `문화권` 들여쓰기 제거·점선 구분)으로 정리
+- 하단 `초기화` / `보기 (N편)` 버튼 크기 축소 및 눈부신 순백 배경(`var(--ink)`)을 저자극 반투명 틴트 톤으로 교체
+
+## 2. 변경 파일
+- `dist/style.css`:
+  - `.modal-filter-grid`: `grid` → `display: flex; flex-wrap: wrap; gap: 6px;`
+  - `.modal-inner.filter-modal .chip-btn` / `.is-sub-chip`: `height: 32px; padding: 0 12px; font-size: 11.5px; line-height: 1;` 전면 통일
+  - `.modal-subfilter`: 왼쪽 `border-left`·들여쓰기 제거 → 상단 `border-top: 1px dashed var(--border)`로 전환 (`권역` 첫 칩과 좌측 x좌표 일치)
+  - `.filter-modal-actions`: `1fr 1.6fr` 풀폭 → 중앙 정렬 `96×34`(`초기화` 아웃라인) + `118×34`(`보기/열람` 반투명 틴트: 레드 `rgba(232,236,230,0.13)`, 블루 `rgba(143,179,217,0.18)`)
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 필터 모달 규칙 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, 콘솔 에러 `0`):
+  - `1920×1080` 레드: `.chip-btn` 30개 전부 높이 **`32px`**(편차 `0`), `권역`·`문화권` 첫 칩 `x: 741.60px`(**`dx: 0.00px`**), 하단 버튼 **`96×34` / `118×34`** 중앙 정렬, `중동` 클릭 시 아코디언 닫힘 확인
+  - `1920×1080` 블루: 저자극 청회색 틴트 `보기 (89편)` 및 `유럽` 3칩(`32px`, `x: 741.60px`) 확인
+  - `390×844` 모바일: 가로 넘침 없음, `아시아` 5칩 1줄 내 클리핑 `0건` 확인
+
+---
+
+# SUMMARY (추가) — 외곽 필터 레일(`#index-filter-rail`) 좌측 여백 중앙 대칭 정렬
+
+## 1. 목표
+- `.app` 왼쪽 선에 `20px`로 고정 붙어 있던 `#index-filter-rail`을 좌측 여백 정중앙 기준으로 재배치(초광폭 화면 `.app` 간격 최대 `64px` 상한)
+
+## 2. 변경 파일
+- `dist/style.css`:
+  - `--ifr-w: clamp(180px, calc(50% - 700px), 224px);`
+  - `right: calc(50% + 660px + clamp(20px, calc((50% - 660px - var(--ifr-w)) / 2), 64px));` (`50%` 기준으로 `scrollbar-gutter: stable`과 오차 없이 일치)
+  - `padding: 4px 4px 12px 2px;` 좌우 균형 미세 조정
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 외곽 레일 배치 식 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, 콘솔 에러 `0`):
+  - `1760×900`: 폭 `180px`, 왼쪽 `14.80px` / `.app` 간격 `20.00px` (클리핑 없음)
+  - `1920×1080`: 폭 `224px`, 왼쪽 **`35.40px`** / `.app` 간격 **`35.40px`** (완벽 대칭)
+  - `2560×1080`: 폭 `224px`, `.app` 간격 **`64.00px`** (상한 고정, 왼쪽 `326.80px`)
+
+---
+
+# SUMMARY (추가) — 도감 보기 `.plate-tile.is-chamfer` 모서리 라운드 클리핑 버그 수정
+
+## 1. 원인
+- `HEAD`의 기존 `.plate-tile`([`dist/style.css`](../dist/style.css))에 `border-radius: 10px;`와 `content-visibility: auto;`가 함께 선언돼 있었음
+- CSS Containment 명세상 `content-visibility: auto`가 paint containment를 강제해 `.plate-tile.is-chamfer`의 `overflow: visible;`에도 불구하고 자식 `.chamfer-border`의 3개 모서리(좌상·좌하·우하)가 `10px` 라운드로 잘리고 있었음 (레드·블루 공통)
+
+## 2. 변경 파일
+- `dist/style.css`: `.plate-tile.is-chamfer`에 `border-radius: 0;` 1줄 추가
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1440×900`, 콘솔 에러 `0`): 레드(`step_171_shot_1_chamfer_fixed_red.png`)·블루(`final_step_171.png`) 모두 좌상·좌하·우하 모서리가 **선명한 90° 직각**으로 복구되고 우상단 대각 챔퍼만 유지됨 확인
+
+---
+
+# SUMMARY (추가) — 외곽 필터 레일(`#index-filter-rail`) 스크롤 스프링 관성 추가
+
+## 1. 목표
+- `min-width: 1760px`에서 `position: fixed`로 고정돼 딱딱하게 느껴지던 `#index-filter-rail`에 스크롤 시 묵직한 아카이브 관성 텐션(최대 `±10px`)을 추가
+
+## 2. 변경 파일
+- `dist/app.js`: `resetRailTension()`, `stepRailTension(ts)`, `updateRailTensionOnScroll()` 추가 및 `window` scroll 리스너 연결
+  - `transform: translate3d(0, Ypx, 0)` GPU 합성만 사용 (`top` 리플로우 없음)
+  - 임계 감쇠 스프링(`stiffness: 140`, `damping: 22`, `ζ ≈ 0.93`), `±10px` 클램프
+  - `shouldAnimate()` / `1760px+` / `사전 탐색` 조건 밖이거나 정지 임계(`|y| < 0.04 && |v| < 0.1`) 도달 시 `style.transform` 제거 및 `rAF` 자동 정지
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 외곽 레일 규칙 반영
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`):
+  - 초기 `top: 74.00px` (`transform` 없음)
+  - 아래로 스크롤(`wheel 420px`) 직후: **`-9.09px ~ -9.54px`** (`top: 64.46px`, 상단 `50px` 헤더와 비충돌) → `~600ms` 후 `-0.07px`(99% 복귀), `~1030ms` 후 `74.00px` + `style=""` 완전 해제
+  - 위로 스크롤(`wheel -420px`) 직후: **`+6.11px`** (`top: 80.11px`) → `~600ms` 후 `+0.08px` → 완전 복귀
+
+---
+
+# SUMMARY (추가) — 레드 모드 슬레이트·쿨블랙 잡색 제거 및 녹회색 토큰 통일
+
+## 1. 목표
+- 레드 모드에 혼입된 Tailwind 슬레이트/쿨블랙 색상들을 녹회색 아카이브 CSS 토큰으로 묶어 일관된 톤으로 통일 (사용자 결정: 기능성 블루 전환 힌트·VHS 색수차 **유지**, `#34d399` 열람 완료 체크 **유지**, 블루 모드 전용 색상 **불변**)
+
+## 2. 변경 파일
+- `dist/style.css`:
+  - `:root` 레드 모드 통합 토큰 추가/정리: `--nav-bg: rgba(9, 10, 9, 0.94)`, `--plate-bg: #131513`, `--r-elev-1: #090a09`, `--r-elev-2: #0e100e`, `--r-sub: #a6aea7`, `--r-border-mid: rgba(216, 224, 218, 0.22)`, `--r-border-hi: rgba(216, 224, 218, 0.48)`, `--r-red: #b83b3f`, `--r-red-hi: #cf4a4e`
+  - `.chamfer-orig` (`rgba(148,163,184,0.6)` → `color-mix(in srgb, var(--r-sub) 74%, transparent)`), `.chamfer-name`, `.chamfer-border`, `.chamfer-card` (`#0e1014` → `var(--r-elev-2)`), `.modal-inner.filter-modal` (`#0b0d10` → `var(--r-elev-2)`), `.red-hero-wrap`/`.red-hero-meta`, `.tape-code`, `.detail-list-fab`, `#toast`, `.plate-lightbox-caption`, `.redacted` (`#161816`), `.mode-switch`/`.setting-switch-thumb`, `.header-mode-bar`, `.surveillance-dot`, 필터 활성 점 등 일괄 통합
+  - 유지 항목: `#vhs-overlay::after` `rgba(96,165,250,0.18)`, `modeHint*`/`headerModeHintBar` 블루 유도색, `.icon-btn.is-read` `#34d399`, 모든 `html[data-pill="blue"]` 규칙
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+
+## 3. 검증 결과
+- 색상 스캐너 재측정 (`scan-red-colors.mjs`):
+  - 고유 리터럴 색상: `119 → 105`
+  - 쿨/블루 편향(`B - R ≥ 3`): **`37 → 16`** (`-21`, 잔존분은 의도적 유지 항목과 저투명도 녹회색 오버레이뿐)
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`): 레드(`사전 탐색`·필터 모달·`#entry/zeus` 상세, `#34d399` 체크 유지) 녹회색 통일 확인 및 블루 모드 팔레트(`#1b212b`·`#dce3ec`·`#4b5c72`·`#8fb3d9`) 보존 확인
+
+---
+
+# SUMMARY (추가) — `#index-filter-rail` 레드/블루 폰트 통일 (`0.00px` 시프트 제거)
+
+## 1. 원인
+- `dist/style.css`의 `UNIFIED UI & INDEX LIST FONT (Zero Shift Across Red/Blue Modes)` 블록에 `.index-filter-rail`이 누락돼 레드(`Nanum Gothic Coding`)↔블루(`IBM Plex Sans KR`) 전환 시 폰트와 `.ifr-tag-count`(`var(--font-mono)`)가 변경되며 레일 높이와 너비가 출렁임
+
+## 2. 변경 파일
+- `dist/style.css`:
+  - `html[data-pill="red"] .index-filter-rail`, `html[data-pill="red"] .index-filter-rail button`, `html[data-pill="blue"] .index-filter-rail`, `html[data-pill="blue"] .index-filter-rail button`을 `font-family: var(--font-sans)` 통일 블록에 추가
+  - `.ifr-tag-count`: `font-family: var(--font-mono)` → `font-family: var(--font-sans)` (`tabular-nums` 유지)
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`): 레드↔블루 전환 전후 `#index-filter-rail`, `.ifr-head`, 첫 `.ifr-chip`, 첫 `.ifr-tag-item`, `.ifr-tag-count` **5개 전부 `dx/dy/dw/dh = 0.00px`** 확인
+
+---
+
+# SUMMARY (추가) — 필터 모달 색상 통일 (`.modal-inner` 기준)
+
+## 1. 목표
+- `.modal-inner.filter-modal`의 배경·테두리·그림자를 설정 내 팝업 모달(`.modal-inner`)과 동일한 `var(--bg)` / `var(--border)` / `0 20px 50px rgba(0, 0, 0, 0.45)`로 통일 (하단 저자극 반투명 틴트 버튼은 유지)
+
+## 2. 변경 파일
+- `dist/style.css`: `.modal-inner.filter-modal` 배경·테두리·그림자를 `.modal-inner` 기준으로 통일하고 불필요해진 `html[data-pill="blue"][data-theme="dark"] .modal-inner.filter-modal` 오버라이드(`#202733`) 제거
+- `dist/index.html` 및 배포 에셋 해시: `npm run version-assets` 갱신
+- `docs/HANDOFF.md`: 3절 필터 모달 표면 규칙 갱신
+
+## 3. 검증 결과
+- `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
+- 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`): 레드(`var(--bg)` `#050607`)·블루(`var(--bg)` `#1b212b`) 모두 `468×498.8px`, `.modal-inner` 동일 표면·테두리·그림자 정상 반영 확인
