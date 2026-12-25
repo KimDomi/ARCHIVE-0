@@ -9,7 +9,7 @@ import {
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
 } from './dist/entries.js';
-import { PLATE_DIMS } from './dist/plate-dims.js';
+import { PLATE_DIMS, PLATE_VERSIONS } from './dist/plate-dims.js';
 import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
 
 const SOURCE_ENTRIES = loadSourceEntries();
@@ -149,8 +149,12 @@ for (const e of SOURCE_ENTRIES) {
     if (tr.image) requiredMedia.push(tr.image);
   }
   for (const rel of requiredMedia) {
-    assert.ok(fs.existsSync(path.join('dist', rel)), `Missing file dist/${rel}`);
+    const filePath = path.join('dist', rel);
+    assert.ok(fs.existsSync(filePath), `Missing file dist/${rel}`);
     assert.ok(Array.isArray(PLATE_DIMS[rel]), `Missing PLATE_DIMS entry for ${rel}`);
+    assert.match(String(PLATE_VERSIONS[rel] || ''), /^[0-9a-f]{8}$/, `Missing or invalid PLATE_VERSIONS entry for ${rel}`);
+    const actualHash = createHash('sha256').update(fs.readFileSync(filePath)).digest('hex').slice(0, 8);
+    assert.equal(PLATE_VERSIONS[rel], actualHash, `Stale PLATE_VERSIONS hash for ${rel} — run \`npm run media\``);
   }
 }
 

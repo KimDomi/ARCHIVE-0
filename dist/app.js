@@ -3,7 +3,7 @@ import {
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
 } from './entries.js?v=75d24fd2a7cf';
-import { PLATE_DIMS } from './plate-dims.js?v=089c9d3a71a6';
+import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=8f99bf4f467a';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
@@ -71,6 +71,12 @@ function ensureBodySearchIndex() {
 const preloadedImages = new Set();
 const loadedImageSrcs = new Set();
 
+function getMediaUrl(src) {
+  if (!src) return '';
+  const ver = PLATE_VERSIONS[src];
+  return ver ? `${src}?v=${encodeURIComponent(ver)}` : src;
+}
+
 function getThumbSrc(entry, mode) {
   const thumb = `media/thumbs/${entry.id}-${mode}.webp`;
   return PLATE_DIMS[thumb] ? thumb : (mode === 'red' ? entry.red?.image : entry.blue?.image);
@@ -104,8 +110,9 @@ function handleImageError(img) {
   const origSrc = img.dataset?.trackSrc || img.getAttribute?.('src');
   if (origSrc && !img.dataset.imgRetried && !origSrc.startsWith('data:')) {
     img.dataset.imgRetried = '1';
-    const sep = origSrc.includes('?') ? '&' : '?';
-    img.src = `${origSrc}${sep}retry=1`;
+    const url = getMediaUrl(origSrc);
+    const sep = url.includes('?') ? '&' : '?';
+    img.src = `${url}${sep}retry=1`;
     return;
   }
   const holder = img.closest?.('.red-hero-wrap, .archival-plate, .plate-tile-img-btn, [data-img-loading]');
@@ -151,7 +158,7 @@ function preloadImage(src) {
     loadedImageSrcs.add(src);
     syncLoadedImages();
   };
-  img.src = src;
+  img.src = getMediaUrl(src);
   if (img.complete && img.naturalWidth > 0) {
     loadedImageSrcs.add(src);
   }
@@ -168,7 +175,7 @@ function preloadImageAsync(src) {
       resolve(img);
     };
     img.onerror = () => resolve(null);
-    img.src = src;
+    img.src = getMediaUrl(src);
     if (img.complete && img.naturalWidth > 0) {
       loadedImageSrcs.add(src);
       preloadedImages.add(src);
@@ -1040,7 +1047,7 @@ function renderPlateLightboxContent(src, caption = '', triggerEl = null, entryId
       <button type="button" class="plate-lightbox-close" data-action="close" aria-label="도판 확대 닫기" title="닫기">${icon('x')}</button>
       <div class="plate-lightbox-stage" data-action="close">
         <div class="plate-lightbox-paper"${arAttr}>
-          <img src="${escapeHtml(src)}" alt="${escapeHtml(caption || '도판 확대 이미지')}" decoding="sync" draggable="false" />
+          <img src="${escapeHtml(getMediaUrl(src))}" alt="${escapeHtml(caption || '도판 확대 이미지')}" decoding="sync" draggable="false" />
         </div>
       </div>
       <div class="plate-lightbox-bar">
@@ -1751,7 +1758,7 @@ function renderBlueProseInnerHtml(entry) {
                 ${trImg ? `
                   <figure class="blue-tradition-figure">
                     <button type="button" class="blue-tradition-plate" data-action="zoom-plate" data-src="${escapeHtml(trImg)}" data-caption="${escapeHtml(trCaption)}">
-                      <img src="${escapeHtml(trImg)}"${getImgDimAttrs(trImg)} alt="${escapeHtml(tr.caption || tr.culture)}" loading="lazy" decoding="async" />
+                      <img src="${escapeHtml(getMediaUrl(trImg))}"${getImgDimAttrs(trImg)} alt="${escapeHtml(tr.caption || tr.culture)}" loading="lazy" decoding="async" />
                     </button>
                     ${tr.caption ? `<figcaption class="blue-tradition-caption">${escapeHtml(tr.caption)}</figcaption>` : ''}
                   </figure>
@@ -1950,7 +1957,7 @@ function renderDetailView(main) {
           <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
             ${redImg ? `
               <button type="button" class="red-hero-btn" data-action="zoom-plate" data-src="${escapeHtml(redImg)}" data-caption="${escapeHtml(caseCode)}">
-                <img src="${escapeHtml(redImg)}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" fetchpriority="high" />
+                <img src="${escapeHtml(getMediaUrl(redImg))}"${getImgDimAttrs(redImg)} data-track-src="${escapeHtml(redImg)}" alt="${escapeHtml(caseCode)}" class="red-hero-img" fetchpriority="high" />
               </button>
             ` : ''}
             <div class="red-hero-meta">
@@ -1992,7 +1999,7 @@ function renderDetailView(main) {
           ${blueImg ? `
             <figure class="blue-figure">
               <button type="button" class="archival-plate"${blueLoading}${getPlateArStyle(blueImg)} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
-                <img src="${escapeHtml(blueImg)}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" fetchpriority="high" />
+                <img src="${escapeHtml(getMediaUrl(blueImg))}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" fetchpriority="high" />
               </button>
               ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
             </figure>
@@ -2128,7 +2135,7 @@ function renderDictionaryResultsHtml(list) {
               <div class="chamfer-border">
                 <div class="chamfer-card">
                   <button type="button" class="plate-tile-img-btn${c.src ? '' : ' is-empty'}"${isLoading} data-action="open-entry" data-entry-id="${safeId}" aria-label="${escapeHtml(c.name)} 열람">
-                    ${c.src ? `<img src="${escapeHtml(c.src)}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}"${isRed ? ' class="is-red"' : ''} loading="lazy" decoding="async" />` : '<span>도판 미수록</span>'}
+                    ${c.src ? `<img src="${escapeHtml(getMediaUrl(c.src))}"${getImgDimAttrs(c.src)} data-track-src="${escapeHtml(c.src)}" alt="${escapeHtml(c.name)}"${isRed ? ' class="is-red"' : ''} loading="lazy" decoding="async" />` : '<span>도판 미수록</span>'}
                   </button>
                   <div class="chamfer-foot">
                     <button type="button" class="plate-tile-label-btn" data-action="open-entry" data-entry-id="${safeId}">
@@ -2181,7 +2188,7 @@ function renderDictionaryResultsHtml(list) {
                 ${rowSummary ? `<p class="entry-row-summary">${escapeHtml(rowSummary)}</p>` : ''}
               </div>
             </button>
-            ${rowThumb ? `<img src="${escapeHtml(rowThumb)}" alt="" class="entry-row-thumb" loading="lazy" decoding="async" aria-hidden="true" />` : ''}
+            ${rowThumb ? `<img src="${escapeHtml(getMediaUrl(rowThumb))}" alt="" class="entry-row-thumb" loading="lazy" decoding="async" aria-hidden="true" />` : ''}
             ${renderCardQuickActionsHtml(e.id)}
           </div>
         `;

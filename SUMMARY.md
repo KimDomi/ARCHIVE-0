@@ -235,3 +235,38 @@
 - `baihu`: `image-generator` 쿼터 소진(`HTTP 429 RESOURCE_EXHAUSTED`, 약 `4h25m` 후 리셋) — 교정 프롬프트(호랑이 해부학 긍정 잠금 + 개/그레이하운드 차단) 확정 완료, 쿼터 회복 후 또는 외부 채팅방 생성 예정
 - 남은 1순위 공개 불일치 8편: `zeus`, `osiris`, `set`, `hecate`, `kali`, `rahu`, `tezcatlipoca`, `rainbow-serpent`
 - 참고: `npm run media && npm run build-data && npm run version-assets && npm run check`는 사용자 직접 실행 예정
+
+---
+
+# SUMMARY (추가) — 이미지·썸네일 파일별 해시 캐시 버스팅(`PLATE_VERSIONS`) 적용
+
+## 1. 목적 및 원인
+- `dist/_headers`의 `/media/*`가 `Cache-Control: public, max-age=604800, stale-while-revalidate=86400`(7일)로 설정되어 있으나, 이미지 URL(`media/thumbs/*`, `media/red/*`, `media/blue/*`)에 `?v=` 쿼리가 없어 교체된 도판·썸네일이 기존 브라우저 캐시에 가려 갱신되지 않던 문제 해결
+
+## 2. 변경 파일
+- `scripts-media.mjs`:
+  - `resolve_existing_hash()` 추가: 기존 `.media-cache.json`(`version: 1`)의 `mtime_ns`가 일치하고 8자 해시가 있으면 재사용, 없거나 파일이 바뀌면 실제 `.webp`의 `sha256[:8]` 계산 (기존 656장 재변환 없이 해시만 추출)
+  - `new_entry`에 `main_hash`, `thumb_hash` 기록
+  - `dist/plate-dims.js`에 `PLATE_DIMS`와 동일 키로 `PLATE_VERSIONS` export 추가
+- `dist/plate-dims.js`: `node scripts-media.mjs`로 재생성 (`converted 0, skipped 656`, 1,310 entries, `63,006 B`)
+- `dist/app.js`:
+  - `PLATE_VERSIONS` import 및 `getMediaUrl(src)` 헬퍼 추가
+  - 실제 로드 경로(`<img src>` 6곳, `preloadImage`, `preloadImageAsync`, `handleImageError` 재시도)에만 `?v=<hash>` 적용
+  - `PLATE_DIMS`, `loadedImageSrcs`, `preloadedImages`, `data-track-src`, `data-src`, `lightboxState.src`는 기존 무쿼리 상대 경로 키 유지
+- `dist/index.html`: `node scripts-versions.mjs`로 `app.js?v=...` 해시 갱신
+- `test.mjs`: 필수 미디어 파일의 `PLATE_VERSIONS` 존재·형식(8자 hex) 및 디스크 실제 SHA-256 앞 8자리 일치 검증 추가
+- `dist/_headers`: 7일 캐시 유지(파일별 `?v=`로 변경된 이미지만 즉시 무효화)
+
+## 3. 검증 결과
+- `node scripts-media.mjs`: `converted 0, skipped 656 unchanged raw image(s), wrote 1310 entries to dist/plate-dims.js`
+- `node scripts-versions.mjs`: 완료
+- `node --check` 대상 9개 JS/MJS 파일 통과
+- `node test.mjs`: `PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`
+- `node test-backup.mjs`: `PASS`
+- `node test-native.mjs`: `PASS`
+- 샘플 확인: `PLATE_VERSIONS` 키 수 `1310` (`PLATE_DIMS`와 일치), 교체 7편 해시 정상 생성 확인
+
+## 4. 후속 작업
+- 변경 사항 커밋/푸시 및 Cloudflare 배포(`npm run deploy` 또는 Git 자동 배포) 후 실사이트 반영 확인
+- `dist/plate-dims.js` 갱신 흐름: 향후 `npm run media` 실행 시 `PLATE_VERSIONS` 자동 갱신 → `npm run version-assets`로 `app.js`/`index.html` 해시 전파
+
