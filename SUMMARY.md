@@ -91,3 +91,115 @@
 
 ## 4. 후속 확인
 - 외부 작업에서 `baihu` 레드 도판을 강서대묘식 긴 목·날개형 갈기·긴 굽은 꼬리 신수 형상으로 교체 후 `npm run media && npm run build-data && npm run version-assets && npm run check` 실행
+
+---
+
+# SUMMARY (추가) — 비공개 항목 1배치 22편 규칙 위반 일괄 정비 (`hidden: true` 유지)
+
+## 1. 목표
+- 비공개(`hidden: true`) 항목 중 `scripts-stats.mjs` 및 감사 스크립트에 포착된 명확한 규칙 위반 **22편**을 `hidden: true` 유지 상태로 일괄 정비해 자동 집계 경고 **전 항목 0건** 달성
+
+## 2. 변경 파일 (`data/entries/*.json` 22편, 전원 `hidden: true` 유지)
+- **커뮤니티 출처(`namu.wiki`) 제거 + 1차 원전 추가 (2편)**
+  - `fafnir`: `Wikisource — The Story of the Volsungs`, `Poetic Edda` 추가
+  - `ymir`: `Wikisource — The Prose Edda (Gylfaginning)`, `Poetic Edda` 추가 + `epigraph` `45→22자`
+- **`artifact` 드론 언급 제거 · 보존/이관 문서 톤 전환 (2편)**
+  - `kusanagi`: 수장고 봉인 상자 인수 인계·중량/환풍기 이상 메모
+  - `mjolnir`: 보존실 납 상자 감정 중단·분실/복귀 중량 불일치 보고
+- **`red.epigraph > 32자` 압축 (9편)**: `eoduksini`(대사 자연화 포함), `rusalka`, `nacken`, `mulgwisin`, `babi`, `myling`, `ratatoskr`, `jingwei`, `tower-of-babel`
+- **`red.paragraphs > 210자` 압축 (9편)**: `dokkaebi`, `bennu`, `cheonma`, `nemean-lion`, `huginn-muninn`, `audhumla`, `tanngrisnir-tanngnjostr`, `changeling`(원전 유명 대사 유지), `manaia`(반인반조 본체 현현 명확화)
+- 빌드 산출물 갱신: `dist/entries.js`, `dist/data/entries/*.json`(22편), `dist/data/search-body.json`, `dist/app.js`, `dist/index.html` (`v=3f6465e72355`)
+
+## 3. 검증 결과
+- `node scripts-build-data.mjs --clean` (`details written: 22`, `v=3f6465e72355`) · `node scripts-versions.mjs` · 전체 `node --check`: 통과
+- `node test.mjs`: `PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`
+- `node test-backup.mjs` · `node test-native.mjs`: 통과
+- `node scripts-stats.mjs`:
+  - `Total: 343 | Visible: 270 | Hidden: 73`
+  - `Community / Auxiliary Refs`: **`0`**
+  - `RED Epigraph > 32 chars`: **`pub 0 / hid 0`**
+  - `RED Paragraphs outside 120-210 chars`: **`pub 0 / hid 0`**
+  - `Artifacts mentioning 드론`: **`0`**
+
+## 4. 후속 작업
+- 2배치: 비공개 `entity` 도판 정합성·`WIKI_ONLY` 출처 보강 점검
+- 3배치: `phenomenon`(7) · `remnant`(5) · `site`(10, `avalon`/`mictlan` 드론 검토) · `artifact`(22, 보존/이관 톤 일괄 점검) 정비 및 공개 시 `test.mjs` 비개체 숨김 단언 조정
+
+---
+
+# SUMMARY (추가) — 비공개 항목 2배치 `entity` 8편 정비 (`hidden: true` 유지)
+
+## 1. 목표
+- 비공개 `entity` 29편 전수 감사 결과 포착된 현상·흔적형 개체 4편을 **본체·화신 기준**으로 재작성하고, `WIKI_ONLY` 4편에 실존 검증된 1·2차 출처 보강 (`hidden: true` 전원 유지)
+
+## 2. 변경 파일 (`data/entries/*.json` 8편, 전원 `hidden: true` 유지)
+- **본체·화신 재작성 (4편)**
+  - `tzitzimime` (`epi 25 / p 168`): 두개골 머리·붉은 혀·독수리 발톱·잘린 손목/심장 목걸이 해골 악령 본체 (개기일식 천문대 돔)
+  - `zhulong` (`epi 27 / p 184`): 중복 에피그래프 교체 + 창백한 사람 얼굴·거대 붉은 뱀 몸통·눈 개폐 명암 전환
+  - `surtr` (`epi 24 / p 167`): 검게 그을린 거구·타오르는 긴 검·현무암 용융
+  - `audhumla` (`epi 23 / p 175`): 소금 빙벽을 핥는 뿔 없는 거대 암소 본체·네 갈래 우윳빛 액체·얼음 속 인간 두상
+- **`WIKI_ONLY` 1·2차 자료 보강 (4편, `search_web` 실존 확인)**
+  - `la-llorona`: `Library of Congress (Folklife Today)` 추가
+  - `curupira`: `Instituto Butantan (gov.br)` 및 `Wikiquote (PT) — 안시에타 1560 서한` 추가
+  - `myling`: `Store norske leksikon — utburd` 추가
+  - `cadejo`: `Internet Archive — Miguel Ángel Asturias, Leyendas de Guatemala (1930)` 추가
+- 빌드 산출물 갱신: `dist/entries.js`, `dist/data/entries/*.json`(8편), `dist/data/search-body.json`, `dist/app.js`, `dist/index.html` (`v=807feed5d574`)
+
+## 3. 검증 결과
+- `node scripts-build-data.mjs --clean` (`details written: 8`, `v=807feed5d574`) · `node scripts-versions.mjs` · 전체 `node --check`: 통과
+- `node test.mjs`: `PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`
+- `node test-backup.mjs` · `node test-native.mjs`: 통과
+- `node scripts-stats.mjs`: `Community / Auxiliary Refs: 0`, `RED Epigraph > 32: 0/0`, `RED Paragraphs outside 120-210: 0/0`, `Artifacts mentioning 드론: 0`
+
+## 4. 후속 작업
+- 외부 작업에서 `tzitzimime`, `zhulong`, `surtr`, `audhumla` 레드 도판 교체
+- 3배치: `phenomenon`(7) · `remnant`(5) · `site`(10, `avalon`/`mictlan` 드론 검토) · `artifact`(22, 보존/이관 톤 일괄 점검) 정비
+
+---
+
+# SUMMARY (추가) — 비공개 항목 3배치 비개체 10편 정비 (`hidden: true` 유지)
+
+## 1. 목표
+- 비공개 비개체 44편 감사 결과 포착된 `site` 드론 2편, `artifact` 규칙 위반 7편, `WIKI_ONLY` 출처 4편(직통 URL 실존 확인분)을 `hidden: true` 유지 상태로 정비 (`nishir-dak`는 직통 1·2차 URL 미확정으로 추측 삽입 없이 보류)
+
+## 2. 변경 파일 (`data/entries/*.json` 10편, 전원 `hidden: true` 유지)
+- **`site` 드론 제거 (2편)**: `avalon`(보트 측량+필름, `p 154`), `mictlan`(하강 탐사대 캠코더 정지 컷, `p 173`)
+- **`artifact` 소유·이관·보존 문서 톤 전환 (7편, 자발 움직임·점프스케어·추상 감정 제거)**
+  - `book-of-thoth` (`p 178`): 열람 중단 메모 + 선반 저온 이상
+  - `solomons-ring` (`p 205`): 경매 위탁 취소서 + 보관 이력·재고 누락
+  - `hand-of-glory` (`p 194`): 압수품 보관고 점검 일지 + 그을음·인계 거부
+  - `tyrfing` (`p 177`): 기증 철회 문서 + 소유자 사고·실종 이력
+  - `gu-poison` (`p 189`): 폐기 보류 기록서 + 감식반 중독·빈 번데기 (`Wikisource — 《搜神記》`, `《隋書》` 추가)
+  - `pandoras-box` (`p 187`): 감정 중단 메모 + 휴직·밀봉 (`Wikisource — Works and Days` 추가)
+  - `philosophers-stone` (`p 188`): 유품 실험 노트·성분/질량 불일치 (`Britannica` 추가)
+- **`WIKI_ONLY` 출처 보강 (1편)**: `niflheim` (`Wikisource — Prose Edda (Gylfaginning)`, `Poetic Edda` 추가)
+- 빌드 산출물 갱신: `dist/entries.js`, `dist/data/entries/*.json`(10편), `dist/data/search-body.json`, `dist/app.js`, `dist/index.html` (`v=40c656500f64`)
+
+## 3. 검증 결과
+- `node scripts-build-data.mjs --clean` (`details written: 10`, `v=40c656500f64`) · `node scripts-versions.mjs` · 전체 `node --check`: 통과
+- `node test.mjs`: `PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`
+- `node test-backup.mjs` · `node test-native.mjs`: 통과
+- `node scripts-stats.mjs`: `Community / Auxiliary Refs: 0`, `RED Epigraph > 32: 0/0`, `RED Paragraphs outside 120-210: 0/0`, `Artifacts mentioning 드론: 0`
+
+## 4. 후속 확인
+- `nishir-dak`: 직통 1·2차 자료 URL 확보 시 추후 보강
+- 외부 레드 도판 교체 완료 항목(`amaterasu`, `ra`, `anubis`, `zeus`, `osiris`, `set`, `hecate`, `kali`, `rahu`, `tezcatlipoca`, `rainbow-serpent`, `baihu`, `tzitzimime`, `zhulong`, `surtr`, `audhumla`, `kusanagi`, `mjolnir` 및 3배치 `artifact` 7편 등) 이미지 교체 후 `npm run media && npm run build-data && npm run version-assets && npm run check` 실행
+
+---
+
+# SUMMARY (추가) — `PROMPTS.md` / `PROMPTS_REF.md` 단일 정본 통합 및 미디어 규격 분리 (`v57.0`)
+
+## 1. 목표
+- `D:\Archive-0\file\`의 현지 프롬프트 2파일(`prompts_core_v56_25.md`, `prompts_ref_v55_10.md`)과 저장소 `PROMPTS.md`의 철학 충돌·구 코드북 혼용·중복 서술·버전 꼬임(`v56.3`/`v55.9`)을 해소
+- 순수 프롬프트 생성 전용 2파일(`PROMPTS.md` 상시 코어 + `PROMPTS_REF.md` 온디맨드 레퍼런스)로 단일 정본화하고, WebP/썸네일/도판 규격은 `HANDOFF.md` 2절로 분리
+
+## 2. 변경 파일
+- `PROMPTS.md` (`v57.0`, 상시 로드 코어): **`44,684 B → 22,274 B` (`-50.2%`, 기존 `PROMPTS.md` `60,167 B` 대비 `-63.0%`)** — 5대 헌법, 2턴 프로토콜, 역할 분리 5원칙, 압축 Pre-flight, 신 직교 코드북(`M/A/L/W | C/D/O/P/E/S`), Step 4
+- `PROMPTS_REF.md` (`v57.0`, 온디맨드 레퍼런스): **`32,989 B → 29,803 B` (`-9.7%`)** — 5대 실패 함정, `PROMPTS.md`에서 분리한 개체 전용 규칙, 특수 해부학 사전(영문 잠금 무손실), 비개체 3종 1단계 추출 템플릿, 배치 분산 기준, 정본 예시 5종 (전부 신 직교 코드북으로 통일)
+- `HANDOFF.md`: 2절에 원본 `4:3` · WebP · 썸네일 해상도 규격(`scripts-media.mjs`) 이관 및 `PROMPTS_REF.md` 링크 연결
+- `AGENTS.md` · `README.md`: `PROMPTS.md` + `PROMPTS_REF.md` 안내 링크 갱신
+- 원본 보존: `D:\Archive-0\file\prompts_core_v56_25.md`, `prompts_ref_v55_10.md` 무수정 보존
+
+## 3. 검증 결과
+- 구 코드북·구 버전·LaTeX 찌꺼기 스캔(`v56.3`, `v55.9`, `v55.4`, `prompts_core_`, `prompts_ref_`, `M1a~d`, `M4a~b`, `M6b`, `C4-mega`, `C6`, `O7`, `$$`): `PROMPTS.md` **0건**, `PROMPTS_REF.md` **0건**
+- Markdown 문서 변경 전용으로 코드·이미지 빌드(`npm run media`) 생략

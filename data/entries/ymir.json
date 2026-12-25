@@ -57,7 +57,7 @@
   "hidden": true,
   "red": {
     "image": "media/red/ymir.webp",
-    "epigraph": "태초의 서리 거인이 쓰러지자 살은 대지가, 피는 바다가, 두개골은 하늘이 되었다.",
+    "epigraph": "태초 거인의 뼈와 피가 대지와 바다가 됐다.",
     "paragraphs": [
       "수중 음향기가 사 분 넘게 느린 심장 박동 같은 저주파를 잡아내지 않았다면, 수백 미터 얼음 절벽을 단순한 빙산으로 보고했을 것이다. 빙하 틈에서 새어 나온 검붉은 염수가 바다로 번지는 가운데, 서리 안개가 걷힌 빙벽 측면엔 잠든 거대한 두개골과 갈비뼈 같은 융기가 파도 위로 서서히 모습을 드러냈다."
     ]
@@ -94,16 +94,16 @@
     ],
     "refs": [
       {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "Wikisource — Poetic Edda",
+        "url": "https://en.wikisource.org/wiki/Poetic_Edda"
+      },
+      {
         "label": "위키백과 — 위미르",
         "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EB%AF%B8%EB%A5%B4"
-      },
-      {
-        "label": "나무위키 — 위미르",
-        "url": "https://namu.wiki/w/%EC%9C%84%EB%AF%B8%EB%A5%B4"
-      },
-      {
-        "label": "나무위키 — 유미르(진격의 거인)",
-        "url": "https://namu.wiki/w/%EC%9C%A0%EB%AF%B8%EB%A5%B4(%EC%A7%84%EA%B2%A9%EC%9D%98%20%EA%B1%B0%EC%9D%B8)"
       }
     ]
   }

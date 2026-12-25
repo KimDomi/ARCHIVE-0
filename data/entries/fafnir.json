@@ -95,8 +95,12 @@
     ],
     "refs": [
       {
-        "label": "나무위키 — 파프니르",
-        "url": "https://namu.wiki/w/%ED%8C%8C%ED%94%84%EB%8B%88%EB%A5%B4"
+        "label": "Wikisource — The Story of the Volsungs",
+        "url": "https://en.wikisource.org/wiki/The_Story_of_the_Volsungs"
+      },
+      {
+        "label": "Wikisource — Poetic Edda",
+        "url": "https://en.wikisource.org/wiki/Poetic_Edda"
       },
       {
         "label": "위키백과 — 볼숭 일족의 사가",

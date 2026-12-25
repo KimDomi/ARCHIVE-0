@@ -88,6 +88,14 @@
     ],
     "refs": [
       {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
+        "label": "Wikisource — Poetic Edda",
+        "url": "https://en.wikisource.org/wiki/Poetic_Edda"
+      },
+      {
         "label": "Wikipedia — Niflheim",
         "url": "https://en.wikipedia.org/wiki/Niflheim"
       },

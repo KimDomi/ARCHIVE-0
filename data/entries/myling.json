@@ -34,7 +34,7 @@
   "hidden": true,
   "red": {
     "image": "media/red/myling.webp",
-    "epigraph": "“나를 묘지까지 업어 줘.” 그 말을 듣는 순간 어깨가 돌처럼 무거워졌다.",
+    "epigraph": "묘지까지 업어 달란 말에 어깨가 돌처럼 굳었다.",
     "paragraphs": [
       "침엽수림 야간 트레킹 중 탈진해 구조된 등산객은 양쪽 어깨 쇄골에 멍이 시퍼렇게 들어 있었다.",
       "바디캠에는 낙엽 위에서 울부짖던 왜소한 어린아이 형상이 촬영자의 등 뒤로 뛰어오르는 찰나가 담겼다. 구조대가 현장을 수색했을 때 비탈길에는 성인 발자국 하나만 20센티미터 깊이로 진흙에 파여 있었다."
@@ -71,6 +71,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Store norske leksikon — utburd",
+        "url": "https://snl.no/utburd"
+      },
       {
         "label": "Wikipedia — Myling",
         "url": "https://en.wikipedia.org/wiki/Myling"

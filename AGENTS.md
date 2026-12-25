@@ -6,7 +6,7 @@
 |---|---|
 | UI · 탐색 · 설정 · 백업 · 네이티브 수정 | [HANDOFF.md](HANDOFF.md) 3절(UI/UX·코어 계약) |
 | 신규 항목 기획 · 텍스트 · 메타 작성 | [HANDOFF.md](HANDOFF.md) 1절(분류·선별), 2절(레드/블루 편집 원칙), 4절(스키마·태그·관계) + 최근 작성 5~10편 비교 |
-| 레드/블루 이미지 수집 · 생성 · 변환 | [PROMPTS.md](PROMPTS.md) (시각 방향 · 규격 · 2단계 레시피) |
+| 레드/블루 이미지 수집 · 생성 · 변환 | [PROMPTS.md](PROMPTS.md) (상시 코어·코드북) + [PROMPTS_REF.md](PROMPTS_REF.md) (특수 함정·해부학 사전·비개체 추출·예시) + [HANDOFF.md](HANDOFF.md) 2절(WebP·도판 규격) |
 | 프로젝트 개요 · 실행 스크립트 확인 | [README.md](README.md) |
 
 ---
@@ -25,7 +25,7 @@
 1. **존재 중심 판별 & 관측 유형 결정**: [HANDOFF.md](HANDOFF.md) 1절의 **존재 중심 계통 분류 기준(A. 동일 개체 · B. 문화적 변종 · C. 분화된 개체)**과 신규 항목 선별 질문 통과 여부를 먼저 확인합니다. 동일 존재·문화적 변종이면 별도 항목을 늘리지 않고 기존 대표 항목의 `aliases`·`traditions`로 통합하며(기존 ID를 통합·제거할 때는 `data/schema.mjs`의 `LEGACY_ENTRY_ID_MAP` 매핑 필수), 독자적 분화가 명확할 때만 신규 ID와 `caseType`(`entity` · `phenomenon` · `site` · `artifact` · `remnant`)을 부여합니다.
 2. **블루 도판 선행 수집 & 출처 검토**: 위키미디어 공용(PD·CC)의 대표 고전·역사 삽화를 먼저 확정해 `resources/raw/blue/<id>.(png|jpg)`에 저장합니다(당사자 고전 삽화가 없으면 비워 두고 `blue.image: null` + `blue.missingReason` 기재). 참고 문헌은 [HANDOFF.md](HANDOFF.md) 2절의 출처 품질 기준을 따릅니다.
 3. **블루·레드 서사 및 메타 작성**: [HANDOFF.md](HANDOFF.md) 2절(레드 함축 서사·원전 고증·주류 도상·정합성 원칙, 블루 4섹션)과 4절(분류 축·`aliases`·`traditions`·`culture`·`origin`·`relations` 원칙) 및 **`data/schema.mjs`에 정의된 태그·권역 상수**에 맞춰 블루·레드 텍스트와 메타를 **레드 이미지보다 먼저** 작성합니다. 도감식 부위 나열은 피하되 본문에 들어간 외형·전승 인과가 `summary`·`blue`·`red` 사이에서 어긋나지 않는지 확인하고, 레드 본문과 에피그래프에는 `nameKo`와 한글 `aliases`를 직접 노출하지 않습니다.
-4. **레드 이미지 생성**: 완성된 레드 스토리와 블루 도판·원전 설정을 토대로 [PROMPTS.md](PROMPTS.md)의 규격과 2단계 레시피를 따라 `resources/raw/red/<id>.png`를 생성합니다(이미지에 맞춰 서사를 사후 역산·변명하지 않음).
+4. **레드 이미지 생성**: 완성된 레드 스토리와 블루 도판·원전 설정을 토대로 [PROMPTS.md](PROMPTS.md)(상시 코어·코드북)와 필요 시 [PROMPTS_REF.md](PROMPTS_REF.md)(특수 함정·해부학 사전·비개체 추출)를 따라 `resources/raw/red/<id>.png`를 생성합니다(이미지에 맞춰 서사를 사후 역산·변명하지 않음).
 5. **RED PAGE 비교 검수**: [HANDOFF.md](HANDOFF.md) 2절의 비교 검수·최종 완성도 기준에 따라 최근 작성된 5~10편 및 해당 항목의 `BLUE` 원전·대표 도판과 대조합니다.
 6. **데이터 등록 및 검증**: `data/entries/<id>.json`(및 필요 시 `data/schema.mjs`의 `LEGACY_ENTRY_ID_MAP`)을 추가·수정한 뒤 `npm run build-data`로 인덱스·상세 JSON·본문 검색 색인을 생성하고 아래 테스트·집계 명령으로 정합성을 확인합니다.
 

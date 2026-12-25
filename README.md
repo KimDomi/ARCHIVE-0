@@ -48,4 +48,4 @@ npm run android:sync
 
 - **[HANDOFF.md](HANDOFF.md)**: 확정된 기획, RED/BLUE 모드 규칙, UI·코어 아키텍처, 데이터 스키마, 용어 정의, 수록 항목 현황
 - **[AGENTS.md](AGENTS.md)**: AI 에이전트·작업자 필수 준수 원칙, 신규 항목 추가 절차, 작업 유형별 테스트·검증 명령
-- **[PROMPTS.md](PROMPTS.md)**: RED/BLUE 시각 방향, 이미지 규격·변환 스펙, 2단계 프롬프트 레시피
+- **[PROMPTS.md](PROMPTS.md)** · **[PROMPTS_REF.md](PROMPTS_REF.md)**: 순수 이미지 생성 프롬프트 코어(상시·직교 코드북) 및 온디맨드 레퍼런스(특수 함정·해부학 사전·비개체 추출·정본 예시)

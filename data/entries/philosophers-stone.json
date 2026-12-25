@@ -39,7 +39,8 @@
     "image": "media/red/philosophers-stone.webp",
     "epigraph": "붉은 재가 엉기자 쇳덩이가 맥동했다.",
     "paragraphs": [
-      "밀폐 실험실 후드를 비추던 닷새 치 타임랩스 감시 영상에는 도가니 바닥의 짙은 붉은 가루를 핀셋으로 건드린 뒤 옆에 놓인 납 조각 모서리가 거울처럼 노랗게 변색되는 과정이 고스란히 담겼다. 유리 플라스크 안쪽에선 가루 한 톨을 삼킨 수은 방울이 검었다가 희게, 다시 붉게 굳어지며 심장처럼 부풀었다."
+      "폐업한 사설 연구실 경매품에서 발견된 붉은 가루 유리병과 낡은 실험 노트다. 마지막 기록엔 납 조각을 병 곁에 둔 지 닷새 만에 모서리가 노랗게 변색됐다고 적혀 있었으나, 현미경 분석에선 금 성분이 전혀 검출되지 않았다.",
+      "질량 측정기에 올린 병의 무게가 측정 때마다 소수점 둘째 자리에서 계속 달라지자, 의뢰 기관은 시료 반송을 보류했다."
     ]
   },
   "blue": {
@@ -73,6 +74,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Encyclopaedia Britannica — Philosopher's stone",
+        "url": "https://www.britannica.com/topic/philosophers-stone"
+      },
       {
         "label": "위키백과 — 현자의 돌",
         "url": "https://ko.wikipedia.org/wiki/%ED%98%84%EC%9E%90%EC%9D%98_%EB%8F%8C"

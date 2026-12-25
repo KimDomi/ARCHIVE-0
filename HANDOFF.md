@@ -4,7 +4,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 > - 현행 수록 편수, 태그·권역 목록과 수량, 출처·분량 집계는 **[`data/entries/*.json`](data/entries)** 및 **[`data/schema.mjs`](data/schema.mjs)**를 정본(SSOT)으로 삼으며 `npm run stats`로 실시간 확인합니다. (`dist/entries.js`와 `dist/data/*`는 `npm run build-data`로 생성되는 배포 산출물입니다.)
 > - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
-> - 이미지 시각 방향, 해상도·변환 스펙, 2단계 프롬프트 레시피는 **[PROMPTS.md](PROMPTS.md)**를 따릅니다.
+> - 이미지 생성 프롬프트·직교 코드북은 **[PROMPTS.md](PROMPTS.md)**(상시 코어)와 **[PROMPTS_REF.md](PROMPTS_REF.md)**(특수 함정·해부학 사전·비개체 추출·정본 예시)를 따릅니다.
 
 ---
 
@@ -63,8 +63,11 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 ## 2. 확정된 듀얼 시점 기획 (Red / Blue)
 
 ### 레드 모드 (`data-pill="red"`, 몰입 / CASE 아카이브)
-- **비주얼·도판 정합성**: 세부 프롬프트 레시피 및 해상도 규격(`4:3` · `1200×896` 기준 → WebP `960×717` / 썸네일 `480×358`)은 **[PROMPTS.md](PROMPTS.md)**를 따른다.
-  - 블루 모드 고전 삽화(또는 `blue.image: null` 시 원전 문헌)를 바탕으로 현장 스냅샷을 구성하되, 비개체(`phenomenon`·`remnant`·`artifact`) 항목은 인격체·괴물 형상 없이 기상·지질·유물·의료 이상 흔적으로 구성한다.
+- **비주얼·도판 규격 (`scripts-media.mjs`)**: 프롬프트 생성 규칙은 **[PROMPTS.md](PROMPTS.md)** / **[PROMPTS_REF.md](PROMPTS_REF.md)**를 따른다.
+  - 레드 원본: `resources/raw/red/<id>.png` (`4:3` · `1200×900` 또는 `1200×896` PNG, 클린 선명 원본·후처리 별도)
+  - 블루 원본: `resources/raw/blue/<id>.(png|jpg|jpeg|webp)` (인위 크롭 없는 원본 비율 유지)
+  - WebP 자동 변환(`scripts-media.mjs`, 원본 비율 유지 + `dist/plate-dims.js` 갱신): 레드 최대 `960×1440` (`1200×900` → `960×720`, `1200×896` → `960×717`), 블루 최대 `1200×1200`, 썸네일(`dist/media/thumbs/`) 최대 `480×640` (`1200×900` → `480×360`, `1200×896` → `480×358`).
+  - 비개체(`phenomenon`·`remnant`·`artifact`·`site`) 항목은 인격체·괴물 형상 없이 기상·지질·유물·의료 이상 흔적으로 구성한다.
 - **레이어·라벨·성능**:
   - 딥 블랙(`#050607`), 상세 히어로(`.red-hero-wrap`) 적층: **이미지(`.red-hero-btn`, `z:1`) → 폰트(`.red-hero-meta`, `z:2`) → 스캔라인(`.vhs-scanlines`, `z:3`) → 하단 비네트(`.red-hero-fade`, `z:4`)** (최하단만 `0.26~0.56`으로 옅게 눌러줌)
   - 코드 라벨: 넘버링 없이 단일 슬래시 **`LOG / 영문 표제어 / ISO코드`** 형식(`KR`·`JP`·`CN`·`EG`·`GR` 등 `REGION_ISO_MAP` 매핑; 갤러리·페이저는 `LOG / 영문 표제어`)
