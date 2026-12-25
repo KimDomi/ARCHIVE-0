@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
   DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
@@ -52,7 +54,7 @@ assert.equal(tagSet.size, CULTURE_TAGS.length + TYPE_TAGS.length + TRAIT_TAGS.le
 assert.equal(tagSet.size, 28, 'Expected 28 unified tags (13 culture + 13 type + 2 trait)');
 
 // Verify split search-body.json artifact and load it into runtime search index
-const searchBodyPath = path.join('dist', 'data', 'search-body.json');
+const searchBodyPath = path.join(ROOT_DIR, 'dist', 'data', 'search-body.json');
 assert.ok(fs.existsSync(searchBodyPath), 'Missing built dist/data/search-body.json (run npm run build-data)');
 const searchBodyMap = JSON.parse(fs.readFileSync(searchBodyPath, 'utf8'));
 assert.equal(Object.keys(searchBodyMap).length, SOURCE_ENTRIES.length, 'search-body.json entry count mismatch');
@@ -63,7 +65,7 @@ assert.equal(hasBodySearchIndex(), true, 'Body search index should be marked loa
 for (const e of SOURCE_ENTRIES) {
   assert.ok(e.id && e.nameKo && e.nameEn && e.region && e.regionLabel, `Missing core fields on ${e.id}`);
   assert.ok(ENTRY_MAP.has(e.id), `Missing index entry for ${e.id} in dist/entries.js`);
-  const detailPath = path.join('dist', 'data', 'entries', `${e.id}.json`);
+  const detailPath = path.join(ROOT_DIR, 'dist', 'data', 'entries', `${e.id}.json`);
   assert.ok(fs.existsSync(detailPath), `Missing built detail file ${detailPath}`);
   const detailObj = JSON.parse(fs.readFileSync(detailPath, 'utf8'));
   assert.equal(detailObj.id, e.id, `Detail JSON id mismatch on ${e.id}`);
@@ -149,7 +151,7 @@ for (const e of SOURCE_ENTRIES) {
     if (tr.image) requiredMedia.push(tr.image);
   }
   for (const rel of requiredMedia) {
-    const filePath = path.join('dist', rel);
+    const filePath = path.join(ROOT_DIR, 'dist', rel);
     assert.ok(fs.existsSync(filePath), `Missing file dist/${rel}`);
     assert.ok(Array.isArray(PLATE_DIMS[rel]), `Missing PLATE_DIMS entry for ${rel}`);
     assert.match(String(PLATE_VERSIONS[rel] || ''), /^[0-9a-f]{8}$/, `Missing or invalid PLATE_VERSIONS entry for ${rel}`);
@@ -316,13 +318,13 @@ assert.equal(fakeDoc.documentElement.dataset.animations, 'off');
 
 // Verify LF-normalized ?v= asset version hashes are fresh
 const lfDigest = (rel) => {
-  const norm = fs.readFileSync(path.join('dist', rel), 'utf8').replace(/\r\n/g, '\n');
+  const norm = fs.readFileSync(path.join(ROOT_DIR, 'dist', rel), 'utf8').replace(/\r\n/g, '\n');
   return createHash('sha256').update(norm, 'utf8').digest('hex').slice(0, 12);
 };
-const indexHtml = fs.readFileSync(path.join('dist', 'index.html'), 'utf8');
+const indexHtml = fs.readFileSync(path.join(ROOT_DIR, 'dist', 'index.html'), 'utf8');
 assert.ok(indexHtml.includes(`src="app.js?v=${lfDigest('app.js')}"`), 'Stale app.js ?v= hash in dist/index.html — run `npm run version-assets`');
 assert.ok(indexHtml.includes(`href="style.css?v=${lfDigest('style.css')}"`), 'Stale style.css ?v= hash in dist/index.html — run `npm run version-assets`');
-const appJs = fs.readFileSync(path.join('dist', 'app.js'), 'utf8');
+const appJs = fs.readFileSync(path.join(ROOT_DIR, 'dist', 'app.js'), 'utf8');
 for (const dep of ['entries.js', 'plate-dims.js', 'icons.js', 'native.js', 'settings.js', 'backup.js']) {
   assert.ok(appJs.includes(`from './${dep}?v=${lfDigest(dep)}'`), `Stale ${dep} ?v= hash in dist/app.js — run \`npm run version-assets\``);
 }

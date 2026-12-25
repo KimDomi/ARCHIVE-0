@@ -18,9 +18,9 @@ import path from 'node:path';
  *   dist/plate-dims.js                (export const PLATE_DIMS = { ... }; export const PLATE_VERSIONS = { ... };)
  *
  * Usage:
- *   node scripts-media.mjs
- *   node scripts-media.mjs --clean    # also remove orphaned webp files not in resources/raw
- *   node scripts-media.mjs --force    # re-convert all images even if unchanged
+ *   node scripts/scripts-media.mjs
+ *   node scripts/scripts-media.mjs --clean    # also remove orphaned webp files not in resources/raw
+ *   node scripts/scripts-media.mjs --force    # re-convert all images even if unchanged
  */
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');

@@ -2,8 +2,8 @@
 
 ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·코어 아키텍처, 데이터 스키마 및 분류 원칙을 관리하는 핵심 명세 문서입니다.
 
-> - 현행 수록 편수, 태그·권역 목록과 수량, 출처·분량 집계는 **[`data/entries/*.json`](data/entries)** 및 **[`data/schema.mjs`](data/schema.mjs)**를 정본(SSOT)으로 삼으며 `npm run stats`로 실시간 확인합니다. (`dist/entries.js`와 `dist/data/*`는 `npm run build-data`로 생성되는 배포 산출물입니다.)
-> - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](AGENTS.md)**를 따릅니다.
+> - 현행 수록 편수, 태그·권역 목록과 수량, 출처·분량 집계는 **[`data/entries/*.json`](../data/entries)** 및 **[`data/schema.mjs`](../data/schema.mjs)**를 정본(SSOT)으로 삼으며 `npm run stats`로 실시간 확인합니다. (`dist/entries.js`와 `dist/data/*`는 `npm run build-data`로 생성되는 배포 산출물입니다.)
+> - 개발 원칙, 신규 항목 추가 절차, 테스트 실행 조건은 **[AGENTS.md](../AGENTS.md)**를 따릅니다.
 > - 이미지 생성 프롬프트·직교 코드북은 **[PROMPTS.md](PROMPTS.md)**(상시 코어)와 **[PROMPTS_REF.md](PROMPTS_REF.md)**(특수 함정·해부학 사전·비개체 추출·정본 예시)를 따릅니다.
 
 ---
@@ -116,9 +116,9 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 
 ---
 
-## 4. 스키마·분류 축·관계 원칙 ([`data/schema.mjs`](data/schema.mjs))
+## 4. 스키마·분류 축·관계 원칙 ([`data/schema.mjs`](../data/schema.mjs))
 
-현행 상수 목록과 정확한 개수는 [`data/schema.mjs`](data/schema.mjs)의 export(`CULTURE_TAGS`, `TYPE_TAGS`, `TRAIT_TAGS`, `UNIFIED_TAGS`, `REGIONS`, `CASE_TYPES`, `RELATION_TYPES`, `CERTAINTY_LEVELS`)를 정본으로 삼습니다.
+현행 상수 목록과 정확한 개수는 [`data/schema.mjs`](../data/schema.mjs)의 export(`CULTURE_TAGS`, `TYPE_TAGS`, `TRAIT_TAGS`, `UNIFIED_TAGS`, `REGIONS`, `CASE_TYPES`, `RELATION_TYPES`, `CERTAINTY_LEVELS`)를 정본으로 삼습니다.
 
 - **3축 단일 단어 통합 태그 (`UNIFIED_TAGS = CULTURE_TAGS + TYPE_TAGS + TRAIT_TAGS`)**:
   - **문화권 (`CULTURE_TAGS`)**: 주요 국가·지역 단위. `인도`와 `동남아`, `아메리카`·`아프리카`·`오세아니아`처럼 독자 민속권은 분리 유지한다.
