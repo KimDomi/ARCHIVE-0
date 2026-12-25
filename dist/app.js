@@ -1860,28 +1860,40 @@ function renderBlueProseInnerHtml(entry) {
         </div>
       </section>
     ` : ''}
-    ${relations.length ? `
-      <section class="blue-section">
-        <h2>연관 항목</h2>
-        <div class="relation-list">
-          ${relations.map((r) => {
-            const typeLabel = RELATION_TYPES[r.type] || '유사 모티프';
-            const confLabel = CERTAINTY_LEVELS[r.confidence] || '';
-            const lineageCls = r.type !== 'similar_to' ? ' is-lineage' : '';
-            return `
-              <button type="button" class="relation-card" data-action="open-entry" data-entry-id="${escapeHtml(r.target.id)}">
-                <span class="relation-card-top">
-                  <span class="relation-target">${escapeHtml(r.target.nameKo)}</span>
-                  <span class="relation-badge${lineageCls}">${escapeHtml(typeLabel)}</span>
-                  ${confLabel ? `<span class="relation-confidence">${escapeHtml(confLabel)}</span>` : ''}
-                </span>
-                ${r.note ? `<span class="relation-note">${escapeHtml(r.note)}</span>` : ''}
-              </button>
-            `;
-          }).join('')}
-        </div>
-      </section>
-    ` : ''}
+    ${(() => {
+      const isSimilarType = (t) => t === 'similar_to' || t === 'variant_of';
+      const lineageRels = relations.filter((r) => !isSimilarType(r.type));
+      const similarRels = relations.filter((r) => isSimilarType(r.type));
+      const renderRelCards = (list) => list.map((r) => {
+        const typeLabel = RELATION_TYPES[r.type] || '유사 모티프';
+        const confLabel = CERTAINTY_LEVELS[r.confidence] || '';
+        const lineageCls = !isSimilarType(r.type) ? ' is-lineage' : '';
+        return `
+          <button type="button" class="relation-card" data-action="open-entry" data-entry-id="${escapeHtml(r.target.id)}">
+            <span class="relation-card-top">
+              <span class="relation-target">${escapeHtml(r.target.nameKo)}</span>
+              <span class="relation-badge${lineageCls}">${escapeHtml(typeLabel)}</span>
+              ${confLabel ? `<span class="relation-confidence">${escapeHtml(confLabel)}</span>` : ''}
+            </span>
+            ${r.note ? `<span class="relation-note">${escapeHtml(r.note)}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+      return `
+        ${lineageRels.length ? `
+          <section class="blue-section">
+            <h2>연관 항목</h2>
+            <div class="relation-list">${renderRelCards(lineageRels)}</div>
+          </section>
+        ` : ''}
+        ${similarRels.length ? `
+          <section class="blue-section">
+            <h2>유사 항목</h2>
+            <div class="relation-list">${renderRelCards(similarRels)}</div>
+          </section>
+        ` : ''}
+      `;
+    })()}
     ${entry.blue.refs?.length ? (() => {
       const safeRefs = entry.blue.refs.map((r) => ({ label: r.label, url: safeExternalUrl(r.url) })).filter((r) => r.url);
       return safeRefs.length ? `

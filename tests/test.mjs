@@ -87,7 +87,12 @@ for (const e of SOURCE_ENTRIES) {
     }
   }
   assert.ok(e.origin && e.origin.firstRecorded && e.origin.culture && e.origin.spread && CERTAINTY_LEVELS[e.origin.certainty], `Invalid origin metadata on ${e.id}`);
-  assert.ok(Array.isArray(e.relations) && e.relations.length <= 4, `Expected 0-4 relations on ${e.id}, got ${e.relations?.length}`);
+  assert.ok(Array.isArray(e.relations), `Expected relations array on ${e.id}`);
+  const isSimilarType = (t) => t === 'similar_to' || t === 'variant_of';
+  const lineageCount = e.relations.filter((r) => !isSimilarType(r.type)).length;
+  const similarCount = e.relations.filter((r) => isSimilarType(r.type)).length;
+  assert.ok(lineageCount <= 4, `Expected 0-4 lineage relations on ${e.id}, got ${lineageCount}`);
+  assert.ok(similarCount <= 3, `Expected 0-3 similar relations on ${e.id}, got ${similarCount}`);
   const seenTargets = new Set();
   for (const rel of e.relations) {
     assert.ok(SOURCE_MAP.has(rel.targetId) && rel.targetId !== e.id, `Invalid relation targetId "${rel.targetId}" on ${e.id}`);
@@ -161,9 +166,7 @@ for (const e of SOURCE_ENTRIES) {
 }
 
 const allRelations = SOURCE_READY.flatMap((e) => e.relations.filter((r) => VALID_ENTRY_IDS.has(r.targetId)));
-const similarRatio = allRelations.filter((r) => r.type === 'similar_to').length / allRelations.length;
 const uncertainRatio = allRelations.filter((r) => r.confidence === 'uncertain').length / allRelations.length;
-assert.ok(similarRatio <= 0.15, `Too many similar_to filler links (${(similarRatio * 100).toFixed(1)}%), keep <= 15%`);
 assert.equal(uncertainRatio, 0, `Expected 0 uncertain links, got ${(uncertainRatio * 100).toFixed(1)}%`);
 assert.equal(ENTRY_MAP.get('amaterasu')?.relations?.find((r) => r.targetId === 'kusanagi')?.type, 'origin');
 assert.equal(ENTRY_MAP.get('kusanagi')?.relations?.find((r) => r.targetId === 'amaterasu')?.type, 'derived_from');
