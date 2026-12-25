@@ -35,11 +35,18 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "남아시아 민속에서 출산사·화장터·여성 영혼과 주술을 매개로 겹치는 초자연 여성 존재권"
+    },
+    {
+      "targetId": "pontianak",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "말레이권 폰티아낙과 남아시아 추렐 모두 출산 비극으로 숨진 여인의 원령이 밤에 남성을 유혹·습격한다는 전승 구조를 공유함"
     }
   ],
   "relatedIds": [
     "nishir-dak",
-    "dakini"
+    "dakini",
+    "pontianak"
   ],
   "ready": true,
   "red": {
@@ -81,6 +88,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Internet Archive — William Crooke, Popular Religion and Folklore of Northern India (1894)",
+        "url": "https://archive.org/details/introductiontopo00croorich"
+      },
       {
         "label": "Wikipedia — Churel",
         "url": "https://en.wikipedia.org/wiki/Churel"

@@ -45,13 +45,20 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《사자의 서》 제151장 및 미라 방부 처리 의례에서 자칼 신 아누비스의 감독 아래 호루스의 네 아들이 장기를 봉인·수호하는 핵심 쌍"
+    },
+    {
+      "targetId": "xolotl",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "이집트 자칼 신 아누비스와 아즈텍 개 머리 신 숄로틀 모두 개과 동물의 머리를 하고 망자를 저승으로 인도하는 신격 도상을 공유함"
     }
   ],
   "relatedIds": [
     "ra",
     "ammit",
     "eye-of-horus",
-    "canopic-jars"
+    "canopic-jars",
+    "xolotl"
   ],
   "ready": true,
   "hidden": false,

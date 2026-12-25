@@ -34,10 +34,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "고대 중국 《장자》의 대붕이 불교 한역 경전에서 거대 신조 가루다(금시조)와 습합·혼용된 계보"
+    },
+    {
+      "targetId": "roc",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "중국 도가 신화의 대붕과 아랍 설화의 로크 모두 하늘을 가릴 만큼 거대한 날개로 거대 짐승을 낚아채는 초대형 괴조 모티프를 공유함"
     }
   ],
   "relatedIds": [
-    "garuda"
+    "garuda",
+    "roc"
   ],
   "ready": true,
   "red": {

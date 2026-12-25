@@ -33,10 +33,17 @@
       "type": "origin",
       "confidence": "confirmed",
       "note": "일본 대표 악귀 종족 오니 전승에서 가장 이름 높은 고유명사 두목 격 존재(슈텐도지)가 파생·특화됨"
+    },
+    {
+      "targetId": "dokkaebi",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "한국 도깨비와 일본 오니는 기원과 성격이 다르지만 근대 이후 뿔·방망이 도상이 겹치며 한·일에서 가장 자주 혼동·오역되는 대표 괴이"
     }
   ],
   "relatedIds": [
-    "shuten-doji"
+    "shuten-doji",
+    "dokkaebi"
   ],
   "ready": true,
   "red": {

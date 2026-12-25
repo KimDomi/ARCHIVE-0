@@ -52,8 +52,17 @@
     "spread": "태국·라오스·캄보디아·말레이시아·인도네시아·필리핀 등 동남아시아 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "aswang",
+      "type": "variant_of",
+      "confidence": "probable",
+      "note": "동남아 민속에서 낮에는 평범한 이웃으로 지내다 밤에 임산부와 피·내장을 노리는 야행성 흡혈 괴이권의 지역 분화"
+    }
+  ],
+  "relatedIds": [
+    "aswang"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/krasue.webp",

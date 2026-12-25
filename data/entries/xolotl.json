@@ -26,8 +26,17 @@
     "spread": "중앙 멕시코 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "anubis",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "이집트 자칼 신 아누비스와 아즈텍 개 머리 신 숄로틀 모두 개과 동물의 머리를 하고 망자를 저승으로 인도하는 신격 도상을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "anubis"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/xolotl.webp",

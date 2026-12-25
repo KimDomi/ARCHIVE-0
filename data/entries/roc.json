@@ -29,10 +29,17 @@
       "type": "similar_to",
       "confidence": "probable",
       "note": "하늘을 뒤덮을 만큼 거대한 맹금류 괴조라는 핵심 외형·전승 도상이 겹쳐 서로 혼동·병치되기 쉬움"
+    },
+    {
+      "targetId": "peng",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "중국 도가 신화의 대붕과 아랍 설화의 로크 모두 하늘을 가릴 만큼 거대한 날개로 거대 짐승을 낚아채는 초대형 괴조 모티프를 공유함"
     }
   ],
   "relatedIds": [
-    "thunderbird"
+    "thunderbird",
+    "peng"
   ],
   "ready": true,
   "red": {
@@ -74,6 +81,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Encyclopædia Britannica — Roc",
+        "url": "https://www.britannica.com/topic/roc"
+      },
       {
         "label": "위키백과 — 로크 (신화)",
         "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%ED%81%AC_(%EC%8B%A0%ED%99%94)"

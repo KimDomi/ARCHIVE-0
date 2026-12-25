@@ -26,8 +26,17 @@
     "spread": "일본 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "cihuateteo",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "일본의 우부메와 아즈텍의 시우아테테오 모두 출산 중 목숨을 잃은 여인이 밤길에 출몰하는 원령으로 화한다는 기원 서사가 일치함"
+    }
+  ],
+  "relatedIds": [
+    "cihuateteo"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/ubume.webp",

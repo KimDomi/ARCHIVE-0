@@ -31,8 +31,17 @@
     "spread": "노르웨이·스웨덴·덴마크·아이슬란드 및 독일(닉스)",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "kelpie",
+      "type": "variant_of",
+      "confidence": "probable",
+      "note": "스코틀랜드·북유럽 수계에서 백마나 미남으로 변신해 사람을 물속으로 끌어들이는 북해권 물정령의 지역 분화"
+    }
+  ],
+  "relatedIds": [
+    "kelpie"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

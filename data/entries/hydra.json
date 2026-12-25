@@ -41,12 +41,19 @@
       "type": "derived_from",
       "confidence": "confirmed",
       "note": "헤시오도스 《신통기》에서 에키드나와 티폰 사이에서 태어난 다두 수중 괴수"
+    },
+    {
+      "targetId": "yamata-no-orochi",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "그리스 늪지의 히드라와 일본 강가의 야마타노오로치 모두 물가에 서식하며 여러 개의 머리로 재앙을 부르는 거대 다두 뱀 괴수 모티프를 공유함"
     }
   ],
   "relatedIds": [
     "typhon",
     "chimera",
-    "echidna"
+    "echidna",
+    "yamata-no-orochi"
   ],
   "ready": true,
   "red": {

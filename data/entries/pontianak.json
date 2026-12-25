@@ -29,8 +29,17 @@
     "spread": "말레이시아·인도네시아·싱가포르·브루나이 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "churel",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "말레이권 폰티아낙과 남아시아 추렐 모두 출산 비극으로 숨진 여인의 원령이 밤에 남성을 유혹·습격한다는 전승 구조를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "churel"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/pontianak.webp",

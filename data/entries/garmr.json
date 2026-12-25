@@ -27,8 +27,17 @@
     "spread": "북유럽 전역 및 현대 판타지·게임 문헌",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "cerberus",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "그리스 명계의 케르베로스와 북유럽 헬헤임의 가르므 모두 저승 입구를 지키며 망자와 침입자를 감시하는 지옥견 역할을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "cerberus"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/garmr.webp",

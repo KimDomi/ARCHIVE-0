@@ -28,8 +28,17 @@
     "spread": "중국·한국·일본·베트남 동아시아 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "phoenix",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "기원은 다르지만 동서양에서 불사·재생·길조의 영조로 자주 대응 번역되며 대중적으로 가장 흔히 혼동되는 대표 신조 쌍"
+    }
+  ],
+  "relatedIds": [
+    "phoenix"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/fenghuang.webp",

@@ -26,8 +26,17 @@
     "spread": "스웨덴·노르웨이·덴마크·핀란드 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "domovoy",
+      "type": "variant_of",
+      "confidence": "probable",
+      "note": "슬라브(도모보이)와 북유럽(톰테) 농가에서 집안과 가축을 돌보며 대우에 따라 복이나 화를 내리는 가택 수호 소인 요정 분화"
+    }
+  ],
+  "relatedIds": [
+    "domovoy"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/tomte.webp",

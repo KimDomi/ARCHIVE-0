@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "스사노오가 퇴치한 오로치에서 나온 신검을 누이 아마테라스에게 헌상한 동일 기키(記紀) 신화 계보"
+    },
+    {
+      "targetId": "hydra",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "그리스 늪지의 히드라와 일본 강가의 야마타노오로치 모두 물가에 서식하며 여러 개의 머리로 재앙을 부르는 거대 다두 뱀 괴수 모티프를 공유함"
     }
   ],
   "relatedIds": [
     "kusanagi",
-    "amaterasu"
+    "amaterasu",
+    "hydra"
   ],
   "ready": true,
   "red": {

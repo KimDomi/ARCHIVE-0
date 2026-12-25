@@ -35,10 +35,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "슬라브 자연·가택 정령 체계에서 물과 집안을 각각 관장하는 대응 정령"
+    },
+    {
+      "targetId": "tomte",
+      "type": "variant_of",
+      "confidence": "probable",
+      "note": "슬라브(도모보이)와 북유럽(톰테) 농가에서 집안과 가축을 돌보며 대우에 따라 복이나 화를 내리는 가택 수호 소인 요정 분화"
     }
   ],
   "relatedIds": [
-    "vodyanoy"
+    "vodyanoy",
+    "tomte"
   ],
   "ready": true,
   "red": {

@@ -35,11 +35,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "스코틀랜드 본토와 오크니 제도 해안·수변 민속에서 밤바다나 강에서 올라와 인간을 위협하는 치명적인 말 형상 수생 악령 계보를 공유함"
+    },
+    {
+      "targetId": "nacken",
+      "type": "variant_of",
+      "confidence": "probable",
+      "note": "스코틀랜드·북유럽 수계에서 백마나 미남으로 변신해 사람을 물속으로 끌어들이는 북해권 물정령의 지역 분화"
     }
   ],
   "relatedIds": [
     "banshee",
-    "nuckelavee"
+    "nuckelavee",
+    "nacken"
   ],
   "ready": true,
   "red": {
@@ -81,6 +88,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Encyclopædia Britannica — Kelpie",
+        "url": "https://www.britannica.com/topic/kelpie"
+      },
       {
         "label": "위키백과 — 켈피",
         "url": "https://ko.wikipedia.org/wiki/%EC%BC%88%ED%94%BC"
