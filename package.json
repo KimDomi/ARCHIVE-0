@@ -4,15 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node serve.mjs",
-    "build-data": "node scripts-build-data.mjs --clean",
-    "media": "node scripts-media.mjs --clean",
-    "version-assets": "node scripts-versions.mjs",
-    "check": "node --check data/schema.mjs && node --check data/load-entries.mjs && node --check scripts-build-data.mjs && node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts-media.mjs && npm test",
-    "deploy": "node scripts-build-data.mjs --clean && node scripts-versions.mjs && wrangler deploy",
-    "android:sync": "node scripts-build-data.mjs --clean && node scripts-versions.mjs && cap sync android",
-    "stats": "node scripts-stats.mjs",
-    "test": "node test.mjs && node test-backup.mjs && node test-native.mjs"
+    "dev": "node scripts/serve.mjs",
+    "build-data": "node scripts/scripts-build-data.mjs --clean",
+    "media": "node scripts/scripts-media.mjs --clean",
+    "version-assets": "node scripts/scripts-versions.mjs",
+    "check": "node --check data/schema.mjs && node --check data/load-entries.mjs && node --check scripts/scripts-build-data.mjs && node --check dist/app.js && node --check dist/entries.js && node --check dist/settings.js && node --check dist/backup.js && node --check dist/native.js && node --check scripts/scripts-media.mjs && npm test",
+    "deploy": "node scripts/scripts-build-data.mjs --clean && node scripts/scripts-versions.mjs && wrangler deploy",
+    "android:sync": "node scripts/scripts-build-data.mjs --clean && node scripts/scripts-versions.mjs && cap sync android",
+    "stats": "node scripts/scripts-stats.mjs",
+    "test": "node tests/test.mjs && node tests/test-backup.mjs && node tests/test-native.mjs"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.0",

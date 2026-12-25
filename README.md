@@ -41,11 +41,12 @@ npm run android:sync
   - `settings.js`, `backup.js`, `native.js` — 설정·백업·Capacitor 브리지 모듈
   - `icons.js`, `plate-dims.js`, `fonts/`, `media/` — 내장 아이콘, 도판 치수 메타, 원어 보조 폰트(Devanagari·Arabic WOFF2), WebP 이미지·썸네일
 - `resources/raw/` — `red/`, `blue/` 원본 이미지 저장소
-- `scripts-build-data.mjs` · `scripts-media.mjs` · `scripts-versions.mjs` · `serve.mjs` — 데이터 분할 빌드, WebP 변환, 에셋 해시 갱신, 로컬 서버
-- `test.mjs` · `test-backup.mjs` · `test-native.mjs` — 엔트리·백업·네이티브 브리지 검증 테스트
+- `scripts/` — `scripts-build-data.mjs`, `scripts-media.mjs`, `scripts-stats.mjs`, `scripts-versions.mjs`, `serve.mjs` (데이터 분할 빌드, WebP 변환, 통계, 에셋 해시 갱신, 로컬 서버)
+- `tests/` — `test.mjs`, `test-backup.mjs`, `test-native.mjs` (엔트리·백업·네이티브 브리지 검증 테스트)
+- `docs/` — `HANDOFF.md`, `PROMPTS.md`, `PROMPTS_REF.md`, `SUMMARY.md` (기획·편집 정본 및 이미지 프롬프트 문서)
 
 ## 문서 안내
 
-- **[HANDOFF.md](HANDOFF.md)**: 확정된 기획, RED/BLUE 모드 규칙, UI·코어 아키텍처, 데이터 스키마, 용어 정의, 수록 항목 현황
+- **[docs/HANDOFF.md](docs/HANDOFF.md)**: 확정된 기획, RED/BLUE 모드 규칙, UI·코어 아키텍처, 데이터 스키마, 용어 정의, 수록 항목 현황
 - **[AGENTS.md](AGENTS.md)**: AI 에이전트·작업자 필수 준수 원칙, 신규 항목 추가 절차, 작업 유형별 테스트·검증 명령
-- **[PROMPTS.md](PROMPTS.md)** · **[PROMPTS_REF.md](PROMPTS_REF.md)**: 순수 이미지 생성 프롬프트 코어(상시·직교 코드북) 및 온디맨드 레퍼런스(특수 함정·해부학 사전·비개체 추출·정본 예시)
+- **[docs/PROMPTS.md](docs/PROMPTS.md)** · **[docs/PROMPTS_REF.md](docs/PROMPTS_REF.md)**: 순수 이미지 생성 프롬프트 코어(상시·직교 코드북) 및 온디맨드 레퍼런스(특수 함정·해부학 사전·비개체 추출·정본 예시)

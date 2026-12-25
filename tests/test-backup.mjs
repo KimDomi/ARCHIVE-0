@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import { ENTRIES, HIDDEN_ENTRIES, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from './dist/entries.js';
-import { createBackupPayload, normalizeState, parseBackupPayload } from './dist/backup.js';
+import { ENTRIES, HIDDEN_ENTRIES, VALID_ENTRY_IDS, LEGACY_ENTRY_ID_MAP } from '../dist/entries.js';
+import { createBackupPayload, normalizeState, parseBackupPayload } from '../dist/backup.js';
 
 const visibleSample = [...VALID_ENTRY_IDS];
 assert.ok(visibleSample.length >= 4, 'Expected at least 4 visible entries for backup tests');

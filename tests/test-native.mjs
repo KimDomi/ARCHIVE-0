@@ -6,7 +6,7 @@ const originalCapacitor = globalThis.Capacitor;
 
 try {
   Object.defineProperty(globalThis, 'navigator', { value: {}, configurable: true });
-  const web = await import('./dist/native.js?test=web');
+  const web = await import('../dist/native.js?test=web');
   assert.equal(web.isNativeApp(), false);
   assert.equal(web.screenLockAvailable(), false);
   assert.equal(await web.exportNativeBackup('backup.json', '{}'), null);
@@ -32,7 +32,7 @@ try {
   globalThis.Capacitor = { isNativePlatform: () => true, Plugins: plugins };
   globalThis.window = events;
 
-  const native = await import('./dist/native.js?test=android');
+  const native = await import('../dist/native.js?test=android');
   assert.equal(native.isNativeApp(), true);
   assert.equal(native.screenLockAvailable(), true);
   assert.equal(native.storageNotice().includes('연구 노트'), false);

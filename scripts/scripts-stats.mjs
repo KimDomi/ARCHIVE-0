@@ -1,8 +1,8 @@
-import { loadSourceEntries } from './data/load-entries.mjs';
+import { loadSourceEntries } from '../data/load-entries.mjs';
 import {
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
   REGIONS, CASE_TYPES
-} from './data/schema.mjs';
+} from '../data/schema.mjs';
 
 const ENTRIES = loadSourceEntries();
 const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);

@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadSourceEntries, computeSourceDataVersion } from './data/load-entries.mjs';
+import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS,
   REGIONS, RELATION_TYPES, CERTAINTY_LEVELS, CASE_TYPES,
   LEGACY_ENTRY_ID_MAP
-} from './data/schema.mjs';
+} from '../data/schema.mjs';
 
-const root = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cleanMode = process.argv.includes('--clean');
 const distDataDir = path.join(root, 'dist', 'data');
 const distEntriesDir = path.join(distDataDir, 'entries');

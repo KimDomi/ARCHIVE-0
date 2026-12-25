@@ -3,7 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-const root = fileURLToPath(new URL('./dist/', import.meta.url));
+const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const port = Number(process.argv[2] || 8080);
 if (!Number.isInteger(port) || port < 1 || port > 65535) throw Error('Invalid port');
 

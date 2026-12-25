@@ -2,15 +2,15 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadSourceEntries, computeSourceDataVersion } from './data/load-entries.mjs';
+import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
   DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './dist/entries.js';
-import { PLATE_DIMS, PLATE_VERSIONS } from './dist/plate-dims.js';
-import { applySettingsToDocument, normalizeSettings } from './dist/settings.js';
+} from '../dist/entries.js';
+import { PLATE_DIMS, PLATE_VERSIONS } from '../dist/plate-dims.js';
+import { applySettingsToDocument, normalizeSettings } from '../dist/settings.js';
 
 const SOURCE_ENTRIES = loadSourceEntries();
 const SOURCE_MAP = new Map(SOURCE_ENTRIES.map((e) => [e.id, e]));

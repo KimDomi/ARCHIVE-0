@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-const root = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const p = (rel) => path.join(root, rel);
 const digest = (name) => {
   const normalized = readFileSync(p('dist/' + name), 'utf8').replace(/\r\n/g, '\n');

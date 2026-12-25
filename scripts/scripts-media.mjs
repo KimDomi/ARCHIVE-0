@@ -23,7 +23,7 @@ import path from 'node:path';
  *   node scripts-media.mjs --force    # re-convert all images even if unchanged
  */
 
-const root = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cleanMode = process.argv.includes('--clean');
 const forceMode = process.argv.includes('--force');
 
