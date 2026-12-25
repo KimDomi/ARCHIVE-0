@@ -40,12 +40,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "밤하늘과 일식·종말의 어둠을 지배하는 테스카틀리포카와 태양 붕괴 시 하강하는 별 마물 치치미메의 아즈텍 어둠 신학 공유"
+    },
+    {
+      "targetId": "cipactli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "자신의 한쪽 발을 미끼로 거대 악어 괴수 시파크틀리를 끌어올려 대지를 만든 창조 서사의 주역"
     }
   ],
   "relatedIds": [
     "smoking-mirror",
     "quetzalcoatl",
-    "tzitzimime"
+    "tzitzimime",
+    "cipactli"
   ],
   "ready": true,
   "hidden": false,

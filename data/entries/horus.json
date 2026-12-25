@@ -40,12 +40,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "신명 자체가 ‘호루스의 집’을 뜻하며, 에드푸 신화 등에서 호루스의 하늘과 왕권을 품는 배우자·모성으로 결합됨"
+    },
+    {
+      "targetId": "canopic-jars",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "자신의 네 아들이 망자의 내장을 담은 카노푸스 단지의 뚜껑과 수호를 분담하는 장례 체계의 기원"
     }
   ],
   "relatedIds": [
     "set",
     "thoth",
-    "hathor"
+    "hathor",
+    "canopic-jars"
   ],
   "ready": true,
   "hidden": true,

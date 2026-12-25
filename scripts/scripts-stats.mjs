@@ -69,3 +69,58 @@ console.log(`[RED Paragraphs outside 120-210 chars] pub ${pubParaOut.length} / h
 
 const artifactDrone = ENTRIES.filter((e) => e.caseType === 'artifact' && /드론|drone/i.test(`${e.red?.epigraph || ''} ${(e.red?.paragraphs || []).join(' ')}`));
 console.log(`[Artifacts mentioning 드론] ${artifactDrone.length}: ${artifactDrone.map((e) => `${e.id}${e.hidden ? '(hidden)' : ''}`).join(', ') || 'none'}`);
+
+// Advisory-only relation & similarity diagnostics (non-blocking)
+const entryMap = new Map(ENTRIES.map((e) => [e.id, e]));
+const orphanPub = READY_ENTRIES.filter((e) => (e.relations || []).length === 0).length;
+const orphanHid = HIDDEN_ENTRIES.filter((e) => (e.relations || []).length === 0).length;
+const relTypes = {};
+let totalDirected = 0;
+let pubDirected = 0;
+let pubSimilar = 0;
+for (const e of ENTRIES) {
+  for (const r of (e.relations || [])) {
+    totalDirected += 1;
+    relTypes[r.type] = (relTypes[r.type] || 0) + 1;
+    if (!e.hidden && !entryMap.get(r.targetId)?.hidden) {
+      pubDirected += 1;
+      if (r.type === 'similar_to') pubSimilar += 1;
+    }
+  }
+}
+const simPct = ((pubSimilar / Math.max(1, pubDirected)) * 100).toFixed(1);
+console.log(`\n[Relations & Similarity Audit (advisory)]`);
+console.log(`  Pairs: ${totalDirected / 2} (directed ${totalDirected}) | Orphans(0 rels): pub ${orphanPub} / hid ${orphanHid}`);
+console.log(`  Types: ${Object.entries(relTypes).map(([k, v]) => `${k}:${v}`).join('  ')}`);
+console.log(`  Public similar_to: ${pubSimilar}/${pubDirected} (${simPct}%, cap 15%)`);
+
+const aliasBuckets = new Map();
+for (const e of ENTRIES) {
+  const names = [e.nameKo, e.nameEn, ...(e.aliases || [])]
+    .filter(Boolean)
+    .map((s) => s.trim().toLowerCase());
+  for (const n of new Set(names)) {
+    if (n.length < 2) continue;
+    if (!aliasBuckets.has(n)) aliasBuckets.set(n, []);
+    aliasBuckets.get(n).push(e.id);
+  }
+}
+const aliasCollisions = [...aliasBuckets.entries()].filter(([, ids]) => ids.length > 1);
+console.log(`  Name/Alias collisions (${aliasCollisions.length}): ${aliasCollisions.map(([k, ids]) => `"${k}"=[${ids.join(',')}]`).join(' | ') || 'none'}`);
+
+const mentionCands = ENTRIES.filter((e) => e.nameKo && e.nameKo.length >= 3 && !e.nameKo.includes('·'));
+const mentionHits = new Map();
+for (const e of ENTRIES) {
+  if ((e.relations || []).length >= 4) continue;
+  const text = (e.blue?.sections || []).map((s) => (s.paragraphs || []).join(' ')).join(' ');
+  const linked = new Set((e.relations || []).map((r) => r.targetId));
+  for (const t of mentionCands) {
+    if (t.id === e.id || linked.has(t.id) || (t.relations || []).length >= 4) continue;
+    if (text.includes(t.nameKo)) {
+      const key = [e.id, t.id].sort().join(' <-> ');
+      mentionHits.set(key, (mentionHits.get(key) || 0) + 1);
+    }
+  }
+}
+const mutualUnlinked = [...mentionHits.entries()].filter(([, c]) => c >= 2).map(([k]) => k).sort();
+console.log(`  Unlinked mutual blue mentions (${mutualUnlinked.length}, both <4 rels): ${mutualUnlinked.join(', ') || 'none'}`);

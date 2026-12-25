@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고대 메소포타미아에서 밤에 찾아와 산모와 갓난아이를 위협하던 여악마 라마슈투와 릴리투·아르닷 릴리 계보를 역사적으로 공유함"
+    },
+    {
+      "targetId": "al",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "산모와 갓난아기를 위협하는 고대 근동 여귀 계보로 중앙아시아·이란권의 알(Al) 전승과 맞닿음"
     }
   ],
   "relatedIds": [
     "pazuzu",
-    "lilith"
+    "lilith",
+    "al"
   ],
   "ready": true,
   "red": {

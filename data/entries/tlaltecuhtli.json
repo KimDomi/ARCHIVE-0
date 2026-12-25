@@ -26,8 +26,17 @@
     "spread": "중앙 멕시코(테노치티틀란)",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "cipactli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "입과 관절이 가득한 대지 괴수·여신으로 원초 악어 시파크틀리와 창조 서사상 같은 대지 본질을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "cipactli"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/tlaltecuhtli.webp",

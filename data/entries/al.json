@@ -28,8 +28,24 @@
     "spread": "이란·아르메니아·아프가니스탄·중앙아시아(알바스티) 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "lamashtu",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "고대 메소포타미아에서 임산부와 신생아를 노리던 여귀 라마슈투와 동일 유형의 중앙아시아 산욕기 악령 전승"
+    },
+    {
+      "targetId": "lilith",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "출산 직후 산모와 영아를 노린다는 공통 금기를 공유하는 유대·근동 밤의 여귀 릴리트 전승권"
+    }
+  ],
+  "relatedIds": [
+    "lamashtu",
+    "lilith"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/al.webp",

@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고대 아라비아 민속과 이슬람 악령학에서 구울은 사막에 출몰하여 변신하고 사람을 해치는 진(Djinn)의 사악한 갈래로 분류됨"
+    },
+    {
+      "targetId": "ifrit",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "이슬람 전승과 《천일야화》에서 연기 없는 불로 빚어진 진(Djinn) 중 가장 강력하고 사나운 하위 계급 이프리트"
     }
   ],
   "relatedIds": [
     "solomons-ring",
-    "ghoul"
+    "ghoul",
+    "ifrit"
   ],
   "ready": true,
   "red": {

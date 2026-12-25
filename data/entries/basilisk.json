@@ -30,10 +30,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "대 플리니우스 《박물지》와 중세 동물우화집 동일 문헌 계보를 함께 거침"
+    },
+    {
+      "targetId": "cockatrice",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "수탉 알에서 태어나 시선과 독으로 죽인다는 중세 동물지 도상과 전승에서 바실리스크와 긴밀히 겹치는 변종 쌍"
     }
   ],
   "relatedIds": [
-    "manticore"
+    "manticore",
+    "cockatrice"
   ],
   "ready": true,
   "red": {

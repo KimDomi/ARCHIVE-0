@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고대 그리스 밤과 저승·주술·문턱 공포 도상에서 뱀·횃불·검은 개를 동반하는 기괴한 여신 및 괴수 제의 계보를 공유함"
+    },
+    {
+      "targetId": "empusa",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "달빛 없는 삼거리에서 인간의 피를 노리는 밤의 몽마 엠푸사를 거느리고 보내는 여신"
     }
   ],
   "relatedIds": [
-    "medusa"
+    "medusa",
+    "empusa"
   ],
   "ready": true,
   "hidden": false,

@@ -39,12 +39,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "형 오시리스의 복수와 왕권을 두고 조카 호루스와 오랜 투쟁을 벌이며 그의 왼쪽 눈을 훼손한 이집트 중앙 신화의 핵심 대립축"
+    },
+    {
+      "targetId": "set-animal",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "고대 이집트 벽화와 조각에서 신 세트 그 자체의 상징적 머리·신체로 쓰인 미확인 동물 도상의 주체"
     }
   ],
   "relatedIds": [
     "osiris",
     "apep",
-    "horus"
+    "horus",
+    "set-animal"
   ],
   "ready": true,
   "hidden": false,

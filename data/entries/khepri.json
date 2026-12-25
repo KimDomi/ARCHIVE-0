@@ -28,8 +28,17 @@
     "spread": "이집트 전역 및 지중해권 스카라베 부적 문화",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "heart-scarab",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "부활과 일출을 상징하는 쇠똥구리 형상이 심장 스카라베 장례 부적의 직접적 도상 기반이 됨"
+    }
+  ],
+  "relatedIds": [
+    "heart-scarab"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/khepri.webp",

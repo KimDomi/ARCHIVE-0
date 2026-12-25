@@ -28,8 +28,17 @@
     "spread": "그리스·로마 고전 문학 및 현대 판타지·호러",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "hecate",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "갈림길과 지하의 여신 헤카테의 수하로서 밤길의 행인을 유혹·포식하는 그리스 전승의 몽마"
+    }
+  ],
+  "relatedIds": [
+    "hecate"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/empusa.webp",

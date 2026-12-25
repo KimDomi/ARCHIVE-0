@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《코덱스 보르기아》·《마글리아베키아노》 등 아즈텍 그림 필사본 내 해골·죽음 도상과 멸망·사후 영계 문헌권을 공유함"
+    },
+    {
+      "targetId": "mictlantecuhtli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아즈텍 사후 세계 아홉 층의 가장 깊은 곳에서 뼈와 해골로 된 지배자 믹틀란테쿠틀리가 다스리는 공간"
     }
   ],
   "relatedIds": [
-    "tzitzimime"
+    "tzitzimime",
+    "mictlantecuhtli"
   ],
   "ready": true,
   "hidden": true,

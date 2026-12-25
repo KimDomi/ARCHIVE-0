@@ -28,8 +28,17 @@
     "spread": "페르시아·아라비아·무굴 인도 및 유럽 유니콘 전설 형성에 영향",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "unicorn",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "페르시아·아랍의 외뿔 짐승 기록이 중세 여행기와 동물지를 거쳐 유럽 유니콘 도상 형성에 상호 영향을 줌"
+    }
+  ],
+  "relatedIds": [
+    "unicorn"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/karkadann.webp",

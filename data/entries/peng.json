@@ -28,8 +28,17 @@
     "spread": "중국·한국·일본 동아시아 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "garuda",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "고대 중국 《장자》의 대붕이 불교 한역 경전에서 거대 신조 가루다(금시조)와 습합·혼용된 계보"
+    }
+  ],
+  "relatedIds": [
+    "garuda"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/peng.webp",

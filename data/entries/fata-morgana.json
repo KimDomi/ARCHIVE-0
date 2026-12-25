@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "중세 아서왕 전설 속 아발론의 요정 여왕 ‘모건 르 페이(이탈리아어 Fata Morgana)’ 이름이 메시나 해협 해면 신기루 호칭으로 차용됨"
+    },
+    {
+      "targetId": "flying-dutchman",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "해상에서 배가 허공에 떠 보이게 하는 상현 신기루로서 유령선 목격담의 자연 현상 기원으로 자주 연결됨"
     }
   ],
   "relatedIds": [
-    "avalon"
+    "avalon",
+    "flying-dutchman"
   ],
   "ready": true,
   "hidden": true,

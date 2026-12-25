@@ -21,8 +21,17 @@
     "spread": "한반도 전역 구비 전승 및 현대 한국 판타지 매체",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "skoll-hati",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "거대한 개·늑대 형상이 해와 달을 삼키려 추격해 일식·월식을 일으킨다는 천문 신화 모티프를 북유럽과 공유함"
+    }
+  ],
+  "relatedIds": [
+    "skoll-hati"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

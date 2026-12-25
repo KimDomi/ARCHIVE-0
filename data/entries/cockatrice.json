@@ -27,8 +27,17 @@
     "spread": "영국·프랑스·유럽 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "basilisk",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고대 바실리스크 전승에 수탉의 머리와 날개가 결합해 중세 유럽 동물지에서 분화·병칭된 독사 괴수 쌍"
+    }
+  ],
+  "relatedIds": [
+    "basilisk"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/cockatrice.webp",

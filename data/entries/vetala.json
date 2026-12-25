@@ -35,11 +35,18 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "고대·중세 인도 문헌 및 화장터·야간 악귀 민속권을 공유함"
+    },
+    {
+      "targetId": "pishacha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "화장터를 배회하며 시체에 깃드는 인도 민속의 악귀로서 피샤차와 같은 사후·불결 전승권을 이룸"
     }
   ],
   "relatedIds": [
     "naga",
-    "rakshasa"
+    "rakshasa",
+    "pishacha"
   ],
   "ready": true,
   "red": {

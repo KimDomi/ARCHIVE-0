@@ -27,8 +27,24 @@
     "spread": "그리스·로마 고전 문학 및 서구 판타지 도감",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "echidna",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에서 에키드나와 티폰 사이에서 태어난 쌍두 수호견"
+    },
+    {
+      "targetId": "geryon",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "헤라클레스 10번째 과업에서 에뤼테이아 섬의 세 몸통 거인 게리온이 기르던 붉은 소 떼의 수호견"
+    }
+  ],
+  "relatedIds": [
+    "echidna",
+    "geryon"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/orthrus.webp",

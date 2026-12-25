@@ -35,10 +35,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "동일 동슬라브 민간 신앙권에서 숲과 물가를 각각 지배하며 인간의 길을 현혹하는 자연 정령 계보를 공유함"
+    },
+    {
+      "targetId": "vodyanoy",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "슬라브 수계 민속에서 강과 호수의 주인인 보댜노이와 나란히 익사·유혹 전승을 공유하는 물가 정령"
     }
   ],
   "relatedIds": [
-    "leshy"
+    "leshy",
+    "vodyanoy"
   ],
   "ready": true,
   "hidden": true,

@@ -40,12 +40,19 @@
       "type": "origin",
       "confidence": "confirmed",
       "note": "헤시오도스 《신통기》에 따르면 티폰과 에키드나 사이에서 태어나 아미소다로스가 기른 불 뿜는 괴수"
+    },
+    {
+      "targetId": "zeus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "올림포스 패권을 두고 제우스와 격돌해 벼락에 꺾여 에트나산 아래 봉인된 최후의 대립축"
     }
   ],
   "relatedIds": [
     "cerberus",
     "hydra",
-    "chimera"
+    "chimera",
+    "zeus"
   ],
   "ready": true,
   "red": {

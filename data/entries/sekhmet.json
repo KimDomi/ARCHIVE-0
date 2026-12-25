@@ -40,12 +40,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "〈인류 파멸의 서〉에서 태양신 라의 분노한 화신(‘라의 눈’)으로서 하토르와 전환·결합해 인류 심판 서사를 이룸"
+    },
+    {
+      "targetId": "maahes",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "고대 이집트 후기 신앙에서 사자 여신 세크메트(또는 바스테트)의 아들로 여겨진 사자 머리 전쟁신 마헤스"
     }
   ],
   "relatedIds": [
     "eye-of-horus",
     "bastet",
-    "hathor"
+    "hathor",
+    "maahes"
   ],
   "ready": true,
   "red": {

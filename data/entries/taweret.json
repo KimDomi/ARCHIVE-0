@@ -48,12 +48,19 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함"
+    },
+    {
+      "targetId": "bes",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "난쟁이 수호신 베스와 함께 출산과 가택 평안을 지키는 고대 이집트 민중 신앙의 대표 짝"
     }
   ],
   "relatedIds": [
     "ammit",
     "serpopard",
-    "serket"
+    "serket",
+    "bes"
   ],
   "ready": true,
   "red": {

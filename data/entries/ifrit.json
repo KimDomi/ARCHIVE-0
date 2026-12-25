@@ -27,8 +27,17 @@
     "spread": "아라비아반도·중동·북아프리카 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "djinn",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "아랍·이슬람 전승 속 진(Djinn)의 일종으로 지하와 폐허에 거처하며 강력한 화염과 괴력을 다루는 존재"
+    }
+  ],
+  "relatedIds": [
+    "djinn"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/ifrit.webp",

@@ -28,8 +28,17 @@
     "spread": "인도 전역 및 동남아시아·동아시아 불교(비사차/비사자) 전파",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "vetala",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "인도 고대 서사시와 중세 설화에서 화장터·시신 빙의·인육 포식을 공유하는 대표 야간 악귀 쌍"
+    }
+  ],
+  "relatedIds": [
+    "vetala"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/pishacha.webp",

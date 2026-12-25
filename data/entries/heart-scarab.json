@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《사자의 서》 두아트 심판에서 심장이 마아트 깃털보다 무겁다고 증언해 괴수 아미트에게 영혼을 삼키게 만드는 치명적 배반을 막고자 제작한 침묵 호부"
+    },
+    {
+      "targetId": "khepri",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "태양을 굴리는 쇠똥구리 신 케프리의 재생·부활 상징을 담아 미라 심장 위에 올리던 장례 부적"
     }
   ],
   "relatedIds": [
-    "ammit"
+    "ammit",
+    "khepri"
   ],
   "ready": true,
   "hidden": true,

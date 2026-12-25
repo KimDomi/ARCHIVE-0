@@ -39,12 +39,19 @@
       "type": "derived_from",
       "confidence": "confirmed",
       "note": "오시리스의 죽음과 부활 신화가 저승 두아트(Duat)의 통치 구조와 ‘오시리스화(모든 망자의 부활)’ 장례 체계의 근본 원형을 형성함"
+    },
+    {
+      "targetId": "nehebkau",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《사자의 서》에서 지하 세계 두아트 심판정과 왕의 영혼(카) 결속을 지키는 뱀 수호신 네헤브카우가 활동함"
     }
   ],
   "relatedIds": [
     "apep",
     "medjed",
-    "osiris"
+    "osiris",
+    "nehebkau"
   ],
   "ready": true,
   "hidden": true,

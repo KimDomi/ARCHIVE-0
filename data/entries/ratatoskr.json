@@ -26,8 +26,17 @@
     "spread": "북유럽 전역 및 현대 신화·게임 문화",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "nidhogg",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《고 에다》 〈그림니르의 말〉에서 세계수 아래 용 니드호그와 꼭대기 독수리 사이를 왕래하는 전령 다람쥐"
+    }
+  ],
+  "relatedIds": [
+    "nidhogg"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

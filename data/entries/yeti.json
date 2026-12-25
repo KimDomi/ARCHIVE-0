@@ -27,8 +27,17 @@
     "spread": "20세기 유럽 산악 탐험 보도와 전 세계 대중문화",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "bigfoot",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "고산·삼림의 거대 발자국과 직립 유인원형 목격담이라는 동일 크립티드 원형을 북미 빅풋과 공유함"
+    }
+  ],
+  "relatedIds": [
+    "bigfoot"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

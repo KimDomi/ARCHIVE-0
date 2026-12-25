@@ -32,11 +32,25 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "라그나로크 종말 서사에서 3년간 계속되는 대혹한 핌불베트르가 끝나는 시점에 세상을 통째로 불태우는 정반대 종말 열기 재앙"
+    },
+    {
+      "targetId": "naglfar",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《신 에다》 라그나로크 서사에서 끝없는 겨울과 맞물려 사자의 손톱 배 나글파르가 출항하며 종말을 연다"
+    },
+    {
+      "targetId": "skoll-hati",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "라그나로크 도래와 함께 두 늑대가 해와 달을 삼키며 이어지는 3년 연속의 끝없는 겨울 전승"
     }
   ],
   "relatedIds": [
     "niflheim",
-    "surtr"
+    "surtr",
+    "naglfar",
+    "skoll-hati"
   ],
   "ready": true,
   "hidden": true,

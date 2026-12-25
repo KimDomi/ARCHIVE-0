@@ -22,8 +22,17 @@
     "spread": "유럽 해상 전승 전반",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "fata-morgana",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "바다 위 상현 신기루 파타 모르가나가 수평선 너머 유령선 목격 전설의 대표 설명으로 인용됨"
+    }
+  ],
+  "relatedIds": [
+    "fata-morgana"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/flying-dutchman.webp",

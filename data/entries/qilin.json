@@ -30,8 +30,17 @@
     "spread": "중국·한국·일본·베트남 등 동아시아 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "unicorn",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "고결한 성품과 이마의 외뿔을 지녀 성인이나 순결한 자 앞에만 나타난다는 동서양 외뿔 신수 도상의 대표 대응 쌍"
+    }
+  ],
+  "relatedIds": [
+    "unicorn"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/qilin.webp",

@@ -29,10 +29,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "남아시아(인도 아대륙) 야간 민속 속에서 친숙한 인영이나 목소리로 밤길 행인을 홀려 숲이나 폐가로 끌어들이는 원혼 괴담 계보를 공유함"
+    },
+    {
+      "targetId": "dakini",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "남아시아 민속에서 출산사·화장터·여성 영혼과 주술을 매개로 겹치는 초자연 여성 존재권"
     }
   ],
   "relatedIds": [
-    "nishir-dak"
+    "nishir-dak",
+    "dakini"
   ],
   "ready": true,
   "red": {

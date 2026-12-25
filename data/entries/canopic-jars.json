@@ -28,10 +28,24 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《사자의 서》 제151장 및 미라 방부 처리 의례에서 자칼 신 아누비스의 감독 아래 호루스의 네 아들이 장기를 봉인·수호하는 핵심 쌍"
+    },
+    {
+      "targetId": "serket",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "미라의 내장을 담은 네 단지 가운데 창자 수호신 케베세누에프를 보호하는 전갈 여신 세르케트와 짝을 이룸"
+    },
+    {
+      "targetId": "horus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "미라 장기를 나누어 지키던 네 신(임세티·하피·두아무테프·케베세누에프)이 모두 호루스의 네 아들로 규정됨"
     }
   ],
   "relatedIds": [
-    "anubis"
+    "anubis",
+    "serket",
+    "horus"
   ],
   "ready": true,
   "hidden": true,

@@ -26,8 +26,17 @@
     "spread": "고대 이집트 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "bastet",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "초기 왕조 맹수·고양잇과 수호 여신으로서 후대 암사자·고양이 여신 바스테트·세크메트와 계통을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "bastet"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/mafdet.webp",

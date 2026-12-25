@@ -29,8 +29,17 @@
     "spread": "한반도 전역의 늪·저수지·바위 지명 전설",
     "certainty": "probable"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "qinglong",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "천 년 수련과 여의주를 통해 하늘로 승천하는 동아시아 용화(龍化) 신앙에서 청룡을 이상적 완성형으로 삼음"
+    }
+  ],
+  "relatedIds": [
+    "qinglong"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/imugi.webp",

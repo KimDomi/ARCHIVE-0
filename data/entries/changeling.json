@@ -27,8 +27,17 @@
     "spread": "서유럽·북유럽·아일랜드 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "troll",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "북유럽 전승에서 트롤·엘프가 인간의 갓난아기와 맞바꿔 두고 갔다고 전해지는 이계 아이 전설"
+    }
+  ],
+  "relatedIds": [
+    "troll"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

@@ -29,8 +29,17 @@
     "spread": "이집트 전역의 신전 부조·무덤 벽화·호신부",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "set",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "고대 이집트 신 세트를 표현하기 위해 정형화된 아래로 휜 주둥이와 각진 귀의 정체불명 동물 도상"
+    }
+  ],
+  "relatedIds": [
+    "set"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/set-animal.webp",

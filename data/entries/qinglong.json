@@ -36,10 +36,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "동아시아 사신(四神) 체계에서 동쪽과 서쪽 방위를 짝지어 수호하는 핵심 방위신수"
+    },
+    {
+      "targetId": "imugi",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "동아시아 사신·천상의 용으로서 한국 민속 이무기가 승천해 도달하려는 용의 대표 원형과 이어짐"
     }
   ],
   "relatedIds": [
-    "baihu"
+    "baihu",
+    "imugi"
   ],
   "ready": true,
   "red": {

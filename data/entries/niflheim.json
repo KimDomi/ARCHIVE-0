@@ -39,12 +39,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "오딘이 로키의 딸 헬을 아홉 세계 지하의 극한 암흑지 니플헤임으로 던져 늙음·병사한 망자들을 다스리게 한 에다 서사"
+    },
+    {
+      "targetId": "nidhogg",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "가장 깊은 샘 흐베르겔미르 아래에서 세계수 이그드라실의 뿌리를 갉아먹는 용 니드호그의 거처"
     }
   ],
   "relatedIds": [
     "fimbulwinter",
     "mimirs-head",
-    "hel"
+    "hel",
+    "nidhogg"
   ],
   "ready": true,
   "hidden": true,

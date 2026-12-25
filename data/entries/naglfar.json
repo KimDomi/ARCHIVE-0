@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《고 에다》와 《산문 에다》에서 라그나로크가 도래할 때 나글파르가 닻을 풀고 무스펠의 자식들이 비프로스트를 무너뜨리며 동시 진격하는 종말 쌍"
+    },
+    {
+      "targetId": "fimbulwinter",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "라그나로크의 전조인 3년 겨울 핌불베트르와 함께 얼음이 녹아내리며 풀려나는 종말의 함선"
     }
   ],
   "relatedIds": [
-    "bifrost"
+    "bifrost",
+    "fimbulwinter"
   ],
   "ready": true,
   "hidden": true,

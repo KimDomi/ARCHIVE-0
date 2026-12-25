@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《마하바라타》 아디파르바 동일 불멸 감로수(암리타) 쟁탈 서사에 함께 등장함"
+    },
+    {
+      "targetId": "peng",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "인도 신화의 가루다가 동아시아 불교에 유입되며 중국 고유 거조 대붕(鵬)과 금시조 이미지로 결합됨"
     }
   ],
   "relatedIds": [
     "naga",
-    "rahu"
+    "rahu",
+    "peng"
   ],
   "ready": true,
   "red": {

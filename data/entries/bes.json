@@ -29,8 +29,17 @@
     "spread": "이집트 전역 및 페니키아·지중해(이비사섬 등) 일대",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "taweret",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고대 이집트 가정에서 임산부와 갓난아기를 악령으로부터 지키기 위해 나란히 벽면·부적에 새긴 수호신 쌍"
+    }
+  ],
+  "relatedIds": [
+    "taweret"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/bes.webp",

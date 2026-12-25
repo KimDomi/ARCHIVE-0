@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "메소포타미아 바람·역병 악령학에서 파주주와 더불어 밤바람과 어둠의 재앙을 상징하며 부적과 주술의 대척·대상에 오름"
+    },
+    {
+      "targetId": "al",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "밤에 신생아와 산모를 해친다는 공통 금기와 부적 퇴치 문화를 중앙아시아·중동의 알 전승과 공유함"
     }
   ],
   "relatedIds": [
     "lamashtu",
-    "pazuzu"
+    "pazuzu",
+    "al"
   ],
   "ready": true,
   "red": {

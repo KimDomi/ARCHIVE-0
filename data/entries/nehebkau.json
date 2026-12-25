@@ -27,8 +27,17 @@
     "spread": "이집트 전역의 장례 파피루스 및 파이앙스 부적",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "duat",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "이집트 내세 두아트에서 사자의 영혼과 육체를 결속시키고 심판의 길을 지키는 뱀 신"
+    }
+  ],
+  "relatedIds": [
+    "duat"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/nehebkau.webp",

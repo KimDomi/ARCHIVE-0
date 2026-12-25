@@ -32,10 +32,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "해골 얼굴과 발톱 도상을 공유하는 아즈텍 죽음·영혼 신앙권 존재"
+    },
+    {
+      "targetId": "mictlan",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "망자가 4년간 아홉 층의 시련을 거쳐 도달하는 지하 저승 믹틀란을 통치하는 해골 신"
     }
   ],
   "relatedIds": [
-    "cihuateteo"
+    "cihuateteo",
+    "mictlan"
   ],
   "ready": true,
   "red": {

@@ -34,10 +34,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽"
+    },
+    {
+      "targetId": "narasimha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "샤라바에게 제압당할 위기에 처한 나라심하가 맞대응해 변한 거대한 쌍두 맹금 화신"
     }
   ],
   "relatedIds": [
-    "sharabha"
+    "sharabha",
+    "narasimha"
   ],
   "ready": true,
   "red": {

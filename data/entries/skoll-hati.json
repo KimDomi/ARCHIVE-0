@@ -26,8 +26,24 @@
     "spread": "스칸디나비아·아이슬란드",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "fimbulwinter",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "해와 달을 추격해 삼킴으로써 라그나로크와 끝없는 겨울 핌불베트르의 서막을 여는 거대 늑대 쌍"
+    },
+    {
+      "targetId": "bul-gae",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "개·늑대가 태양과 달을 물어 삼키며 일월식·종말을 부른다는 동아시아·한국 불개 설화와 유사 모티프를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "fimbulwinter",
+    "bul-gae"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/skoll-hati.webp",

@@ -26,8 +26,17 @@
     "spread": "고대 그리스·이베리아·지중해 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "orthrus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "에뤼테이아 섬에서 자신의 소 떼를 지키던 쌍두견 오르트로스와 한 일화로 묶인 거인"
+    }
+  ],
+  "relatedIds": [
+    "orthrus"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/geryon.webp",

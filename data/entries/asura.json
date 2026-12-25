@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《마하바라타》 유해(乳海) 교반과 힌두 푸라나 신화에서 아수라 일족의 일원인 라후가 데바들의 감로수를 몰래 훔쳐 마시며 영원한 대립을 이어 감"
+    },
+    {
+      "targetId": "naga",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "불교 팔부중과 《마하바라타》 우주론에서 나가(용왕)와 나란히 하늘과 땅의 경계 세력을 형성함"
     }
   ],
   "relatedIds": [
-    "rahu"
+    "rahu",
+    "naga"
   ],
   "ready": true,
   "red": {

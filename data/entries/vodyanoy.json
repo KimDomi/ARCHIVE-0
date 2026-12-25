@@ -35,10 +35,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "슬라브 자연·가택 정령 체계에서 물과 집안을 각각 관장하는 대응 정령"
+    },
+    {
+      "targetId": "rusalka",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "슬라브 민간 신앙에서 깊은 강과 늪을 다스리며 물가 망령 루살카와 같은 수계 위험 전승권을 이룸"
     }
   ],
   "relatedIds": [
-    "domovoy"
+    "domovoy",
+    "rusalka"
   ],
   "ready": true,
   "red": {

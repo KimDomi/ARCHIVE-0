@@ -34,10 +34,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "위험한 맹수·독충의 힘을 역이용해 산모와 망자를 보호하는 고대 이집트 벽사 수호 여신 전통을 공유함"
+    },
+    {
+      "targetId": "canopic-jars",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "호루스의 네 아들 중 케베세누에프가 지키는 카노푸스 단지를 외부에서 함께 수호하는 여신"
     }
   ],
   "relatedIds": [
-    "taweret"
+    "taweret",
+    "canopic-jars"
   ],
   "ready": true,
   "red": {

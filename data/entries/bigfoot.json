@@ -27,8 +27,17 @@
     "spread": "미국·캐나다 전역 및 전 세계 대중문화",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "yeti",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "거대한 직립 털북숭이 체구와 미확인 맨발 자국 보고라는 핵심 모티프를 공유하는 북미·히말라야 양대 미확인 영장류"
+    }
+  ],
+  "relatedIds": [
+    "yeti"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

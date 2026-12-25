@@ -40,12 +40,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《마하바라타》 유해(乳海) 교반과 암리타 서사 계보를 공유함"
+    },
+    {
+      "targetId": "asura",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고대 인도 서사시와 불교 팔부중(천룡팔부)에서 신들에 맞서는 지하·수중의 강대한 반신 세력으로 함께 묶임"
     }
   ],
   "relatedIds": [
     "garuda",
     "vetala",
-    "rahu"
+    "rahu",
+    "asura"
   ],
   "ready": true,
   "red": {

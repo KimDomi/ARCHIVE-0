@@ -22,8 +22,24 @@
     "spread": "인도 전역 및 동남아시아 사원 조각",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "sharabha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "폭주하는 분노를 잠재우기 위해 시바가 샤라바로 화현해 맞붙은 푸라나 대결 서사의 상대"
+    },
+    {
+      "targetId": "gandaberunda",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "샤라바와의 대결이 격화되자 비슈누·나라심하가 더 거대한 쌍두 괴조 간다베룬다로 화현한 서사"
+    }
+  ],
+  "relatedIds": [
+    "sharabha",
+    "gandaberunda"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

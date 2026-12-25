@@ -27,8 +27,24 @@
     "spread": "유럽 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "qilin",
+      "type": "similar_to",
+      "confidence": "probable",
+      "note": "외뿔과 상서로움의 상징성 덕분에 근대 번역 과정에서 동아시아의 기린과 빈번히 대응·비교된 환수"
+    },
+    {
+      "targetId": "karkadann",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "인도·페르시아의 외뿔 괴수 카르카단 전승과 처녀 앞 온순함 등 핵심 서사를 교차 공유함"
+    }
+  ],
+  "relatedIds": [
+    "qilin",
+    "karkadann"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/unicorn.webp",

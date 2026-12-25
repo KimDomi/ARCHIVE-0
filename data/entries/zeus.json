@@ -40,12 +40,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "테베 왕가 카드모스와 하르모니아의 신성 혼례 선물로 저주가 얽히며 제우스·올림포스 신계의 파국 서사로 이어짐"
+    },
+    {
+      "targetId": "typhon",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "태초의 거대 괴수 티폰과 벌인 최후의 신화적 결전에서 벼락으로 승리를 거둔 올림포스 주신"
     }
   ],
   "relatedIds": [
     "pandoras-box",
     "medusa",
-    "necklace-of-harmonia"
+    "necklace-of-harmonia",
+    "typhon"
   ],
   "ready": true,
   "hidden": false,

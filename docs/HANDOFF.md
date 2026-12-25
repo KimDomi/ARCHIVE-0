@@ -152,6 +152,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
       - `similar_to`: 추상 테마 비교 금지, 외형·도상·현상 자체가 혼동될 정도로 직접 겹치는 경우만 허용(대칭)
       - `syncretized_with`: 서로 다른 전승이 역사적으로 결합·융합됨(대칭)
     - `confidence`: 두 항목 간 연결 관계 자체의 근거 신뢰도(`origin.certainty`와 구분되며 `CERTAINTY_LEVELS` 공용).
+    - **신규 추가 시 스캔 원칙 (필수)**: 새 항목 등록 시 기존 `id`·`nameKo`·`nameEn`·`aliases`·`blue` 본문 교차 언급을 먼저 확인하고, 기존 `aliases`에 신규 고유 개체가 포함돼 있으면 분리 후 계통 연결(`origin`/`derived_from` 등)로 정리한다. 단, **스캔은 필수이나 억지 연결은 금지**하며, 원전 근거가 있는 쌍만 양쪽 슬롯(`<4`) 내에서 대칭 연결한다.
 
 ---
 
@@ -160,7 +161,7 @@ ARCHIVE 0의 확정된 핵심 콘셉트, RED / BLUE 듀얼 시점 규칙, UI·�
 전체 수록 목록표는 수기 동기화 누락을 막기 위해 문서에 중복 유지하지 않습니다. 실시간 집계·점검은 아래 명령으로 확인합니다.
 
 ```bash
-npm run stats   # 총/공개/숨김 편수, caseType·권역·태그 분포, 5개 이상 태그, 커뮤니티 출처 잔존, RED 에피그래프/본문 분량, artifact 내 드론 언급 점검
+npm run stats   # 총/공개/숨김 편수, caseType·권역·태그 분포, 5개 이상 태그, 커뮤니티 출처 잔존, RED 에피그래프/본문 분량, artifact 내 드론 언급, 연관·유사 진단(고아 수·similar_to 비율·별칭 충돌·상호 언급 미연결 쌍) 점검
 npm run check   # 구문 검사 + test.mjs / test-backup.mjs / test-native.mjs 구조·무결성 검증
 ```
 

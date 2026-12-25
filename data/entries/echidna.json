@@ -38,11 +38,25 @@
       "type": "derived_from",
       "confidence": "confirmed",
       "note": "키메라를 포함한 주요 괴물들을 낳은 괴물들의 어머니"
+    },
+    {
+      "targetId": "hydra",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에서 티폰과 결합해 레르나의 히드라를 낳은 그리스 괴수들의 어머니"
+    },
+    {
+      "targetId": "orthrus",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에서 티폰과 결합해 게리온의 쌍두견 오르트로스를 낳은 어머니"
     }
   ],
   "relatedIds": [
     "graeae",
-    "chimera"
+    "chimera",
+    "hydra",
+    "orthrus"
   ],
   "ready": true,
   "red": {

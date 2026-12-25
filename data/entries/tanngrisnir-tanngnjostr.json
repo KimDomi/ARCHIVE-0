@@ -25,8 +25,17 @@
     "spread": "스칸디나비아·아이슬란드",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "mjolnir",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "토르가 밤마다 잡아먹은 뒤 망치 묠니르로 축복해 이튿날 되살려 전차에 메던 불멸의 염소 한 쌍"
+    }
+  ],
+  "relatedIds": [
+    "mjolnir"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

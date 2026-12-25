@@ -746,3 +746,48 @@
 ## 3. 검증 결과
 - `npm run version-assets` 및 `npm run check`: 통과 (`PASS: 270 entries, 28 unified tags, media dims, filters, and settings contract`, backup/native 통과)
 - 브라우저 실측 (`http://localhost:8089/`, `1920×1080`, 콘솔 에러 `0`): 레드(`var(--bg)` `#050607`)·블루(`var(--bg)` `#1b212b`) 모두 `468×498.8px`, `.modal-inner` 동일 표면·테두리·그림자 정상 반영 확인
+
+---
+
+# SUMMARY (추가) — 전체 373편 연관·유사 심층 점검 및 고신호 39쌍 양방향 연결 (옵션 C)
+
+## 1. 목표
+- 전체 `373편`의 `relations`·`aliases`·`blue` 본문 교차 언급을 전수 감사해, 원전 근거가 확실하고 본문에서 상호/직접 언급되던 미연결 핵심 계통 **39쌍**을 양방향 대칭으로 연결 (`similar_to ≤ 15%`, `uncertain = 0%`, 항목당 최대 `4개`, `note >= 15자` 준수)
+
+## 2. 변경 내용 (수정 `data/entries/*.json` 68개 + 빌드 산출물)
+- **유럽·그리스·북유럽 (13쌍)**:
+  - `basilisk ↔ cockatrice`, `echidna ↔ hydra`/`orthrus` (`origin`/`derived_from`), `orthrus ↔ geryon`, `typhon ↔ zeus`, `empusa ↔ hecate`, `niflheim ↔ nidhogg`, `nidhogg ↔ ratatoskr`, `mjolnir ↔ tanngrisnir-tanngnjostr`, `vodyanoy ↔ rusalka`, `fimbulwinter ↔ naglfar`/`skoll-hati`, `fata-morgana ↔ flying-dutchman` (`probable`)
+- **이집트·중동·아메리카 (14쌍)**:
+  - `heart-scarab ↔ khepri`, `canopic-jars ↔ serket`/`horus`, `bes ↔ taweret`, `duat ↔ nehebkau`, `set ↔ set-animal` (`origin`/`derived_from`), `bastet ↔ mafdet`, `sekhmet ↔ maahes` (`origin`/`derived_from`), `djinn ↔ ifrit` (`origin`/`derived_from`), `al ↔ lamashtu`/`lilith` (`probable`), `mictlan ↔ mictlantecuhtli`, `cipactli ↔ tezcatlipoca`/`tlaltecuhtli`
+- **인도·동아시아·교차 모티프 (12쌍)**:
+  - `sharabha ↔ narasimha`, `gandaberunda ↔ narasimha`, `pishacha ↔ vetala`, `churel ↔ dakini` (`probable`), `naga ↔ asura`, `imugi ↔ qinglong` (`probable`), `troll ↔ changeling`, `karkadann ↔ unicorn`, `peng ↔ garuda` (`probable`), `bigfoot ↔ yeti` (`similar_to`), `bul-gae ↔ skoll-hati` (`similar_to`), `qilin ↔ unicorn` (`similar_to`, `probable`)
+- **유지/보류**: `qiongqi`·`taowu`의 `"사흉"` 별칭은 4흉 그룹 검색에 유용해 유지; `gashadokuro ↔ nurarihyon` 등 직접 근거가 약한 조합과 단순 비교 언급은 제외
+
+## 3. 전후 지표 및 검증 결과
+- 총 연결 쌍: **`153쌍 → 192쌍`** (`+39쌍`, 방향성 `306 → 384`)
+- 고아(`0개`) 항목: **`204편 → 175편`** (`-29편`, 공개 `156 → 134` / 숨김 `48 → 41`)
+- 공개 `similar_to` 비율: **`6.1%(10/164) → 5.8%(12/206)`** (상한 `15%` 대비 여유 확대)
+- 신뢰도: `confirmed 320` / `probable 64` / `uncertain 0`
+- `node scripts/scripts-build-data.mjs --clean` (`details written: 68`, `v=4a76090f0d8a`), `node scripts/scripts-versions.mjs` 통과
+- `node tests/test.mjs` / `tests/test-backup.mjs` / `tests/test-native.mjs`: 전부 `PASS`
+- `node scripts/scripts-stats.mjs`: 커뮤니티 출처 `0` / RED 에피그래프 초과 `0` / RED 본문 이탈 `0` / 드론 언급 `0`
+
+## 4. 후속 작업
+- 변경분 검토 후 커밋·푸시 및 배포
+- 추가 연결 여지가 있는 미연결 고아 항목(`sobek`, `wadjet`, `ba-bird`, `eoduksini`, `dokkaebi`, `pontianak`, `myling`, `la-llorona` 등)은 필요 시 다음 배치에서 원전 근거 확인 후 보강
+
+---
+
+# SUMMARY (추가) — 신규 항목 추가 시 연관·유사 스캔 규칙 및 `stats` 비차단 리포트 보강 (옵션 B)
+
+## 1. 변경 파일
+- `AGENTS.md` §2: 6단계 **연관·유사 전수 스캔 및 대칭 연결** 신설(기존 `id`/`nameKo`/`nameEn`/`aliases`/`blue` 본문 역검색, 하위 고유 개체 별칭 분리, 슬롯 `<4` 대칭 연결, 억지 연결 금지) 및 기존 6단계를 7단계(검증+`npm run stats`)로 조정
+- `docs/HANDOFF.md` §4·§5: 신규 추가 시 스캔 원칙 1항 추가 및 `npm run stats` 설명 갱신
+- `scripts/scripts-stats.mjs`: 비차단 `[Relations & Similarity Audit (advisory)]` 섹션 추가(총 쌍/고아 수, 유형 비중, 공개 `similar_to` 비율, 이름·별칭 충돌, 양쪽 `<4` 슬롯이면서 `blue` 본문 상호 언급되는 미연결 쌍 출력)
+
+## 2. 검증 결과
+- `node --check scripts/scripts-stats.mjs` 통과
+- `node scripts/scripts-stats.mjs`: 신규 리포트 정상 출력 확인 (연결 `192쌍`, 고아 `pub 134 / hid 41`, 공개 `similar_to` `5.8%`, 별칭 충돌 `"사흉"=[qiongqi,taowu]`, 상호 언급 미연결 `1`쌍 `gumiho <-> xiwangmu`)
+- `node tests/test.mjs` / `node tests/test-backup.mjs` / `node tests/test-native.mjs`: 전부 `PASS`
+
+

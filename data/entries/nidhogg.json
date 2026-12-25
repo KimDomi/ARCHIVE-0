@@ -28,10 +28,24 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고전 노르드 문헌과 아이슬란드 에다 전승에서 저주와 부패·악의를 품고 꿈틀거리는 대표적인 독룡 계보를 공유함"
+    },
+    {
+      "targetId": "niflheim",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "북유럽 얼음·안개의 지하 세계 니플헤임 깊은 샘에서 세계수의 뿌리를 갉아먹는 용"
+    },
+    {
+      "targetId": "ratatoskr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "이그드라실 꼭대기 독수리와 자신 사이를 오르내리며 험담을 실어 나르는 전령 다람쥐 라타토스크와 짝을 이룸"
     }
   ],
   "relatedIds": [
-    "fafnir"
+    "fafnir",
+    "niflheim",
+    "ratatoskr"
   ],
   "ready": true,
   "red": {

@@ -33,11 +33,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "신성한 방울 악기 시스트럼과 음악·풍요·춤·모성 수호의 상징 및 ‘라의 눈’ 계통을 함께 공유함"
+    },
+    {
+      "targetId": "mafdet",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고왕국 시절 뱀·전갈을 처단하던 고양잇과 여신 마프데트와 후대 고양이 수호 여신 바스테트의 신앙 계통 연결"
     }
   ],
   "relatedIds": [
     "sekhmet",
-    "hathor"
+    "hathor",
+    "mafdet"
   ],
   "ready": true,
   "hidden": true,

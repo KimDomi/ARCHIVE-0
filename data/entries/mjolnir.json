@@ -33,11 +33,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《산문 에다》 서리 거인들을 타도하고 북유럽 세계 질서를 지키는 동일 에다 계보를 공유함"
+    },
+    {
+      "targetId": "tanngrisnir-tanngnjostr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《신 에다》에서 토르가 도축한 두 염소의 뼈와 가죽을 이 망치로 축복해 다시 살려 내는 일화의 매개"
     }
   ],
   "relatedIds": [
     "jormungandr",
-    "ymir"
+    "ymir",
+    "tanngrisnir-tanngnjostr"
   ],
   "ready": true,
   "hidden": true,

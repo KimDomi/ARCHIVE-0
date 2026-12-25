@@ -35,11 +35,25 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "동일 창세 전투에서 테스카틀리포카가 미끼로 내어준 오른발을 시파크틀리가 물어가면서 그 빈자리에 연기의 거울을 달게 된 직결 기원"
+    },
+    {
+      "targetId": "tezcatlipoca",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "창조 신화에서 테스카틀리포카의 발을 물어 뜯으며 물 위로 끌어올려져 천지 창조의 토대로 갈라진 괴수"
+    },
+    {
+      "targetId": "tlaltecuhtli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아즈텍 창조 신화에서 신들에게 찢겨 땅과 하늘이 되었다는 점에서 대지 여신 틀랄테쿠틀리와 이중 형상을 이룸"
     }
   ],
   "relatedIds": [
     "quetzalcoatl",
-    "smoking-mirror"
+    "smoking-mirror",
+    "tezcatlipoca",
+    "tlaltecuhtli"
   ],
   "ready": true,
   "red": {

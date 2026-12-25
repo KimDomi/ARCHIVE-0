@@ -28,8 +28,17 @@
     "spread": "인도·티베트·네팔·일본(다기니텐)",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "churel",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "티베트·인도 화장터와 여성 수행·악귀 신앙권에서 추렐 같은 산욕기 원귀 전승과 문화적 맥락을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "churel"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/dakini.webp",

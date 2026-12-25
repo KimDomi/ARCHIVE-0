@@ -34,10 +34,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "동일 스칸디나비아 산림 민간 전승에서 깊은 숲과 바위산에 살며 인간을 유혹하거나 시험하는 자연 정령 계보를 공유함"
+    },
+    {
+      "targetId": "changeling",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "북유럽 민간 전승에서 요람 속 인간 갓난아기를 훔쳐 가고 제 아이나 나무토막을 두고 가는 바꿔치기 주체"
     }
   ],
   "relatedIds": [
-    "huldra"
+    "huldra",
+    "changeling"
   ],
   "ready": true,
   "red": {

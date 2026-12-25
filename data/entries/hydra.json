@@ -35,11 +35,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "헤시오도스 《신통기》에서 티폰과 에키드나의 자녀로 함께 나열되어 영웅들에게 퇴치당한 그리스 괴수 혈통"
+    },
+    {
+      "targetId": "echidna",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "헤시오도스 《신통기》에서 에키드나와 티폰 사이에서 태어난 다두 수중 괴수"
     }
   ],
   "relatedIds": [
     "typhon",
-    "chimera"
+    "chimera",
+    "echidna"
   ],
   "ready": true,
   "red": {

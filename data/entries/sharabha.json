@@ -34,10 +34,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "힌두 푸라나 신화에서 비슈누파와 시바파의 대결 화신으로 맞선 쌍벽"
+    },
+    {
+      "targetId": "narasimha",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아수라 왕을 찢은 뒤에도 분노가 가라앉지 않은 나라심하를 진정시키기 위해 시바가 변한 팔각 사자-새 괴수"
     }
   ],
   "relatedIds": [
-    "gandaberunda"
+    "gandaberunda",
+    "narasimha"
   ],
   "ready": true,
   "red": {
