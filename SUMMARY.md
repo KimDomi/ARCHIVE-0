@@ -270,3 +270,31 @@
 - 변경 사항 커밋/푸시 및 Cloudflare 배포(`npm run deploy` 또는 Git 자동 배포) 후 실사이트 반영 확인
 - `dist/plate-dims.js` 갱신 흐름: 향후 `npm run media` 실행 시 `PLATE_VERSIONS` 자동 갱신 → `npm run version-assets`로 `app.js`/`index.html` 해시 전파
 
+---
+
+# SUMMARY (추가) — PC 와이드 레이아웃 개편 (옵션 A: 순수 CSS, 1열 읽기 유지)
+
+## 1. 목적
+- 모바일 중심 `960px` 고정폭·상한 3/4열 도감 구조를 `1080px+` PC 화면에 맞게 확장하되, 가독성을 위해 상세·목록은 **1열 중앙 정렬**로 유지(2단 분리 시안은 사용자 피드백으로 철회). 모바일·태블릿(`<1080px`) 및 Android Capacitor 레이아웃·`app.js`/`index.html` DOM 계약은 무변경 보존
+
+## 2. 변경 파일
+- `dist/app.js`:
+  - `getDetailPagerTargets()` 분리로 하단·좌우 이동 대상 로직 통합
+  - `renderDetailSideNavHtml()` 추가 후 레드/블루 상세 `<section class="entry-detail-page">` 하위에 배치 (`title`/`aria-label`로 이전·다음 항목명 표시, 기존 `nav-entry`/`random-prev`/`random-next` 재사용)
+- `dist/style.css` (`@media (min-width: 1080px)` 블록 추가, `.detail-side-nav` 모바일 숨김 포함):
+  - **셸 확장 및 좌표 동기화**: `.app`·`nav[aria-label="주 메뉴"]` `max-width: 1320px`, `header`/`page-pad` 좌우 여백 `32px`, 설정 패널(`.page-pad:has(> .panel)`) `max-width: 780px` 중앙 정렬, `.detail-fab-stack`·`.entry-ghost-stamp`·`.page-gesture-guide` 우측 기준점을 `1320px` 셸에 맞춰 재계산
+  - **도감 그리드 확장**: `GALLERY_PAGE_SIZE = 72`의 약수에 맞춰 기본 **4열**(18행), 모아보기 **6열**(12행)으로 확장
+  - **상세 목록(`hairline-list`)**: 1열 유지
+  - **레드/블루 상세**: 1열 중앙 유지하되 PC 화면 여유 폭만 소폭 상향(레드 도판·본문 `680px`, 블루 본문 `760px`, 블루 도판 `600px`)
+  - **상세 좌우 이동 버튼(`.detail-side-nav`)**: `<1080px` 숨김, `>=1080px`에서 좌우 여백 중앙 `fixed` 정사각형(`48×48px`, `z-index: 32`, 호버 시 테두리·아이콘 넛지 강조), 첫 방문 `.page-gesture-guide`는 겹침 방지를 위해 `top: calc(50% + 56px)`로 하향 이동
+- `dist/index.html`: `node scripts-versions.mjs`로 `app.js?v=...`·`style.css?v=...` 해시 갱신
+
+## 3. 검증 결과
+- `node scripts-versions.mjs`: `Updated asset version hashes in dist/.`
+- `dist/style.css` 중괄호 짝 검사: `brace depth: 0`
+- `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs`: 전부 `PASS`
+
+## 4. 후속 작업
+- 필요 시 `hairline-list` 2열 복귀 또는 도판/본문 최대 폭 미세 조정 후 커밋/푸시·배포
+
+

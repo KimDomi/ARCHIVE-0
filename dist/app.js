@@ -1656,23 +1656,60 @@ function getOrderedReadyEntries(entryId) {
   return filterEntries({ sort: app.sort, hiddenMode }).filter(isEntryAccessible);
 }
 
+function getDetailPagerTargets(entryId, orderedList = null) {
+  if (app.activeTab === 'random') {
+    const canPrev = randomHistoryIndex > 0;
+    const rawPrev = canPrev ? ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]) : null;
+    const prevEntry = isEntryAccessible(rawPrev) ? rawPrev : null;
+    return { isRandom: true, prev: prevEntry, next: null };
+  }
+  const ordered = Array.isArray(orderedList) ? orderedList : getOrderedReadyEntries(entryId);
+  const idx = ordered.findIndex((e) => e.id === entryId);
+  if (idx < 0 || ordered.length < 2) return { isRandom: false, prev: null, next: null, empty: true };
+  return {
+    isRandom: false,
+    prev: idx > 0 ? ordered[idx - 1] : null,
+    next: idx < ordered.length - 1 ? ordered[idx + 1] : null,
+  };
+}
+
+function renderDetailSideNavHtml(entryId, orderedList = null) {
+  const { isRandom, prev, next, empty } = getDetailPagerTargets(entryId, orderedList);
+  if (empty) return '';
+  const isRed = settings.pillMode === 'red';
+  const getLabel = (e) => (isRed ? `LOG / ${getCaseName(e)}` : e.nameKo);
+
+  const prevHtml = prev
+    ? (isRandom
+      ? `<button type="button" class="detail-side-nav is-prev" data-action="random-prev" aria-label="${escapeHtml(`직전 기록: ${getLabel(prev)}`)}" title="${escapeHtml(`직전 기록: ${getLabel(prev)}`)}">${icon('chevron-left')}</button>`
+      : `<button type="button" class="detail-side-nav is-prev" data-action="nav-entry" data-entry-id="${escapeHtml(prev.id)}" aria-label="${escapeHtml(`${isRed ? '이전 기록' : '이전 항목'}: ${getLabel(prev)}`)}" title="${escapeHtml(`${isRed ? '이전 기록' : '이전 항목'}: ${getLabel(prev)}`)}">${icon('chevron-left')}</button>`)
+    : '';
+
+  const nextHtml = isRandom
+    ? `<button type="button" class="detail-side-nav is-next" data-action="random-next" aria-label="다음 무작위 열람" title="다음 무작위 열람">${icon('chevron-right')}</button>`
+    : (next
+      ? `<button type="button" class="detail-side-nav is-next" data-action="nav-entry" data-entry-id="${escapeHtml(next.id)}" aria-label="${escapeHtml(`${isRed ? '다음 기록' : '다음 항목'}: ${getLabel(next)}`)}" title="${escapeHtml(`${isRed ? '다음 기록' : '다음 항목'}: ${getLabel(next)}`)}">${icon('chevron-right')}</button>`
+      : '');
+
+  return prevHtml || nextHtml ? `${prevHtml}${nextHtml}` : '';
+}
+
 function renderDetailPagerHtml(entryId, orderedList = null) {
   const isRed = settings.pillMode === 'red';
   const renderBlueEn = (entry) => (!isRed && entry?.nameEn
     ? `<span class="pn-en">${escapeHtml(entry.nameEn)}</span>`
     : '');
+  const { isRandom, prev, next, empty } = getDetailPagerTargets(entryId, orderedList);
+  if (empty) return '';
 
-  if (app.activeTab === 'random') {
-    const canPrev = randomHistoryIndex > 0;
-    const rawPrev = canPrev ? ENTRY_MAP.get(randomHistory[randomHistoryIndex - 1]) : null;
-    const prevEntry = isEntryAccessible(rawPrev) ? rawPrev : null;
+  if (isRandom) {
     return `
       <div class="detail-footer">
         <nav class="detail-prev-next" aria-label="무작위 이전 및 다음 항목 이동">
-          ${prevEntry
+          ${prev
             ? `<button type="button" class="prev-next-btn prev" data-action="random-prev">
                 <span class="pn-dir">← 직전 기록</span>
-                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prevEntry)}` : prevEntry.nameKo)}${renderBlueEn(prevEntry)}</strong>
+                <strong${isRed ? ' class="pn-tape"' : ''}>${escapeHtml(isRed ? `LOG / ${getCaseName(prev)}` : prev.nameKo)}${renderBlueEn(prev)}</strong>
               </button>`
             : '<div class="prev-next-spacer"></div>'}
           <button type="button" class="prev-next-btn next" data-action="random-next">
@@ -1684,11 +1721,6 @@ function renderDetailPagerHtml(entryId, orderedList = null) {
     `;
   }
 
-  const ordered = Array.isArray(orderedList) ? orderedList : getOrderedReadyEntries(entryId);
-  const idx = ordered.findIndex((e) => e.id === entryId);
-  if (idx < 0 || ordered.length < 2) return '';
-  const prev = idx > 0 ? ordered[idx - 1] : null;
-  const next = idx < ordered.length - 1 ? ordered[idx + 1] : null;
   return `
     <div class="detail-footer">
       <nav class="detail-prev-next" aria-label="이전 및 다음 항목 이동">
@@ -1982,6 +2014,7 @@ function renderDetailView(main) {
             ${renderDetailPagerHtml(entry.id, orderedList)}
           </div>
         </article>
+        ${renderDetailSideNavHtml(entry.id, orderedList)}
         ${pageHintBtnHtml}
       </section>
     `;
@@ -2010,6 +2043,7 @@ function renderDetailView(main) {
           <div id="detail-read-sentinel-slot">${detailReady ? '<div class="read-sentinel" aria-hidden="true"></div>' : ''}</div>
           ${renderDetailPagerHtml(entry.id, orderedList)}
         </article>
+        ${renderDetailSideNavHtml(entry.id, orderedList)}
         ${pageHintBtnHtml}
       </section>
     `;
