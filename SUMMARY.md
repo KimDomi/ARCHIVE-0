@@ -203,3 +203,35 @@
 ## 3. 검증 결과
 - 구 코드북·구 버전·LaTeX 찌꺼기 스캔(`v56.3`, `v55.9`, `v55.4`, `prompts_core_`, `prompts_ref_`, `M1a~d`, `M4a~b`, `M6b`, `C4-mega`, `C6`, `O7`, `$$`): `PROMPTS.md` **0건**, `PROMPTS_REF.md` **0건**
 - Markdown 문서 변경 전용으로 코드·이미지 빌드(`npm run media`) 생략
+
+---
+
+# SUMMARY (추가) — `PROMPTS_REF.md` 정리 및 1차 파일럿 4편 레드 PNG 교체 저장
+
+## 1. 변경 내용
+- `PROMPTS_REF.md`:
+  - 구판 정본 예시 5종(6장) 삭제 (`PROMPTS.md` 내 언급도 제거)
+  - `zhulong` 1차 실패(`nearly bare scalp` → 현대 중년 탈모 증명사진 회귀, `hill ridge` → 언덕 축소) 근본 원인 교정 규칙 1줄 추가
+- `resources/raw/red/*.png` 4장 변환 저장 (`1152×864`, 4:3 PNG):
+  - `tzitzimime.png` (`1,318,648 B`, `M5` CCTV 옥상 돔 해골)
+  - `zhulong.png` (`1,337,740 B`, `M1` 스마트폰 설원·붉은 뱀 몸통·동아시아 인면)
+  - `surtr.png` (`1,516,292 B`, `M5` CCTV 진눈깨비 도로·안개 거인·용암 불꽃)
+  - `audhumla.png` (`1,585,797 B`, `M2 28mm + L4` 플래시 빙하 동굴·뿔 없는 암소·젖 네 줄기·빙벽 속 두상)
+
+## 2. 검증 및 후속 작업
+- `PIL` 포맷·해상도 확인 완료 (`PNG`, `1152×864`, 4/4)
+- 사용자 지시에 따라 `npm run media && npm run build-data && npm run version-assets && npm run check`는 미실행 (사용자 직접 실행 예정)
+
+---
+
+# SUMMARY (추가) — 1순위 1묶음 3장 PNG 저장 완료 (`baihu` 쿼터 소진 보류)
+
+## 1. 저장 완료 (`resources/raw/red/*.png`, `1152×864` 4:3 PNG)
+- `anubis.png` (`1,230,365 B`, `M1+A4+L6` 현대 병원 안치실 문틈·자칼 머리·접시 저울·흰 깃털)
+- `amaterasu.png` (`1,720,334 B`, `M2 35mm+L5` 삼나무 계곡 바위 틈·흰 예복·과노출 공백 얼굴·방사형 빛살)
+- `ra.png` (`1,609,766 B`, `M1+L2+W2` 송전탑·건조 사막·매 머리·붉은 원반·우라에우스·그림자 부재)
+
+## 2. 보류 및 후속 작업
+- `baihu`: `image-generator` 쿼터 소진(`HTTP 429 RESOURCE_EXHAUSTED`, 약 `4h25m` 후 리셋) — 교정 프롬프트(호랑이 해부학 긍정 잠금 + 개/그레이하운드 차단) 확정 완료, 쿼터 회복 후 또는 외부 채팅방 생성 예정
+- 남은 1순위 공개 불일치 8편: `zeus`, `osiris`, `set`, `hecate`, `kali`, `rahu`, `tezcatlipoca`, `rainbow-serpent`
+- 참고: `npm run media && npm run build-data && npm run version-assets && npm run check`는 사용자 직접 실행 예정
