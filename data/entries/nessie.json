@@ -1,0 +1,88 @@
+{
+  "id": "nessie",
+  "no": 384,
+  "nameKo": "네스호 괴물",
+  "nameEn": "Loch Ness Monster",
+  "nameOrig": "Nessie",
+  "aliases": [
+    "네시",
+    "Nessie",
+    "Loch Ness Monster"
+  ],
+  "region": "europe",
+  "regionLabel": "SCOTLAND",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "수생",
+    "괴수",
+    "괴담"
+  ],
+  "summary": "스코틀랜드 하이랜드의 깊고 어두운 호수 네스호에 숨어 살며 긴 목과 작은 머리를 수면 위로 내민다고 전해지는 세계 최다 인지도 수중 미확인 생물.",
+  "culture": [
+    "스코틀랜드 하이랜드 민속 및 현대 크립티드 미스터리"
+  ],
+  "origin": {
+    "firstRecorded": "성 콜룸바 전기(7세기) 수중 괴물 기록 및 1933~1934년 근대 목격 보도·외과의사 사진",
+    "culture": "스코틀랜드 켈피·수중 괴물 전승과 근대 신문 사진·수장룡 이미지의 결합",
+    "spread": "전 세계 대중매체·관광 문화 및 수중 탐사 미스터리",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/nessie.webp",
+    "epigraph": "깊은 검은 호수 위엔 목 하나만 조용히 떠오른다.",
+    "paragraphs": [
+      "새벽 안개 낀 깊은 호숫가에서 찍힌 흑백 원경 사진이다. 잔잔한 물결 한가운데에서 사람 키보다 훨씬 긴 검은 목과 작은 머리가 수면 위로 곧게 솟아오른 채 정지해 있었다.",
+      "탐사선이 음파 탐지기를 내렸을 땐 수심 깊은 바위 틈 아래에서 거대한 반향 신호가 두 차례 잡혔다가, 동심원 물결만 남긴 채 흔적 없이 사라졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/nessie.webp",
+    "caption": "1934년 런던 데일리 메일에 보도된 이른바 〈외과의사 사진(Surgeon's Photograph)〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "네스호 괴물(Loch Ness Monster, 애칭 네시 Nessie)은 스코틀랜드 하이랜드의 담수호 네스호에 서식한다고 전해지는 거대 수중 미확인 생물이다.",
+          "수면 위로 길게 뻗어 나온 뱀 같은 목과 작은 머리, 등 위로 둥글게 솟은 혹으로 흔히 묘사되어 대중에게는 중생대 수장룡(플레시오사우루스)의 생존 개체라는 가설로 널리 알려졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "네스호 일대의 수중 괴물 기록은 6세기 성 콜룸바가 네스강에서 괴물을 물리쳤다는 중세 전기까지 거슬러 올라간다. 현대적 열풍은 1933년 호숫가 도로가 새로 열리면서 시야가 트인 직후 목격 보도가 폭발적으로 쏟아지며 시작되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "가장 유명한 증거였던 1934년 〈외과의사 사진〉은 1994년에 장난감 잠수함 위에 목 모형을 올려 찍은 조작 사진으로 밝혀졌다. 이후 BBC·과학계의 대규모 음파 탐지 수색과 환경 DNA(eDNA) 조사에서도 대형 파충류의 흔적은 확인되지 않았으며, 학계는 대형 장어·철갑상어·물결·부목 등의 오인으로 본다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "조작 사실이 드러난 뒤에도 스코틀랜드의 대표 관광·문화 아이콘으로 남았으며, 빅풋·예티와 함께 현대 미확인 생물학의 상징이자 영화·소설·게임 속 호수 괴물의 표준 실루엣으로 끊임없이 재사용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Loch Ness monster",
+        "url": "https://www.britannica.com/topic/Loch-Ness-monster-legendary-creature"
+      },
+      {
+        "label": "Wikimedia Commons — Loch Ness Monster Surgeon's photograph (1934)",
+        "url": "https://commons.wikimedia.org/wiki/File:Loch_Ness_Monster_Surgeon%27s_photograph.jpg"
+      },
+      {
+        "label": "Wikipedia — Loch Ness Monster",
+        "url": "https://en.wikipedia.org/wiki/Loch_Ness_Monster"
+      }
+    ]
+  }
+}

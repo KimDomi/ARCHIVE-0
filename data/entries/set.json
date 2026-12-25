@@ -33,11 +33,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "매일 밤 태양신 라의 배 선두에서 어둠의 뱀 아펩을 창으로 막아 서던 수호자였으나 후대 아펩과 같은 혼돈·외적 파괴 세력으로 동일시됨"
+    },
+    {
+      "targetId": "horus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "형 오시리스의 복수와 왕권을 두고 조카 호루스와 오랜 투쟁을 벌이며 그의 왼쪽 눈을 훼손한 이집트 중앙 신화의 핵심 대립축"
     }
   ],
   "relatedIds": [
     "osiris",
-    "apep"
+    "apep",
+    "horus"
   ],
   "ready": true,
   "hidden": false,

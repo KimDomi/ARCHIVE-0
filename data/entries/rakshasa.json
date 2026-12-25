@@ -41,12 +41,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《데비 마하트먀》에서 아수라·락샤사(나찰) 무리와 피가 땅에 닿을 때마다 분열하는 악마 락타비자의 피를 전부 마셔 정화하는 서사 공유"
+    },
+    {
+      "targetId": "ravana",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《라마야나》에서 랑카 섬을 지배하며 라마에 맞선 라크샤사(나찰) 종족의 최강 왕"
     }
   ],
   "relatedIds": [
     "vetala",
     "yaksha",
-    "kali"
+    "kali",
+    "ravana"
   ],
   "ready": true,
   "red": {

@@ -1,0 +1,91 @@
+{
+  "id": "jack-o-lantern",
+  "no": 377,
+  "nameKo": "잭 오 랜턴",
+  "nameEn": "Jack-o'-lantern",
+  "nameOrig": "Stingy Jack",
+  "region": "europe",
+  "regionLabel": "IRELAND / EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "유령",
+    "괴담"
+  ],
+  "summary": "악마를 두 번 속여 천국에서도 지옥에서도 쫓겨난 뒤, 속을 파낸 순무에 숯불 하나를 담아 어두운 밤길을 영원히 떠돈다는 아일랜드 민속의 망령.",
+  "culture": [
+    "아일랜드·스코틀랜드 민속 및 북미 할로윈 전통"
+  ],
+  "origin": {
+    "firstRecorded": "18~19세기 아일랜드 구전 ‘구두쇠 잭(Stingy Jack)’ 및 영국 늪지 발광 현상 기록",
+    "culture": "켈트 삼하인(Samhain) 악령 퇴치 등불 및 늪지 도깨비불 민담",
+    "spread": "북미 이주민을 거쳐 호박 등불(할로윈) 문화로 전 세계 확산",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "will-o-the-wisp",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "늪지 위를 떠도는 자연 발광 현상(윌 오 더 위습)을 설명하던 아일랜드 민담 ‘등불 든 잭’에서 직접 유래한 망령·등불 전승"
+    }
+  ],
+  "relatedIds": [
+    "will-o-the-wisp"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/jack-o-lantern.webp",
+    "epigraph": "꺼지지 않는 숯덩이는 순무 속에서 아직도 길을 헤맨다.",
+    "paragraphs": [
+      "비 오는 늪지 입구 순찰로에서 회수한 야간 사진이다. 안개 낀 풀숲 사이 지면 가까이에, 사람 얼굴처럼 깎아 파낸 주름진 순무 한 덩이가 뜬 채 희미한 불빛을 새기고 있었다.",
+      "손을 뻗어 확인하려 했으나 불빛은 몇 걸음씩 같은 거리로 물러났다. 그 밤 이후 순찰로 이정표 바깥엔 눅눅하게 그을린 숯가루가 줄지어 남았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/jack-o-lantern.webp",
+    "caption": "아일랜드 국립민속박물관 소장 전통 할로윈 순무 등불 재현 유물 — 호박 이전의 깎아 파낸 기괴한 순무 얼굴 (CC BY-SA 3.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "잭 오 랜턴(Jack-o'-lantern)은 본래 밤마다 늪지나 황무지 위를 떠도는 등불을 가리키는 아일랜드·영국 민속의 망령 ‘등불 든 잭’에서 출발했다.",
+          "오늘날에는 웃는 호박 등불로 익숙하지만, 초기 아일랜드 전통에서는 속을 파내고 기괴한 얼굴을 깎은 순무나 비트 속에 불씨를 넣은 소름 끼치는 모습으로 제작되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "17세기 영국에서 야간 경비원이나 등불 든 사내를 부르던 말이자 늪지대 도깨비불(윌 오 더 위습)을 가리키는 별칭으로 쓰였다. 19세기 아일랜드 이주민들이 북미로 건너가면서 구하기 쉬운 순무 대신 크고 속을 파내기 쉬운 호박을 쓰기 시작하며 현재의 할로윈 상징으로 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전설 속 ‘구두쇠 잭’은 술값을 내기 싫어 악마를 동전으로 변하게 한 뒤 십자가 옆에 가두어 놓아 주고, 두 번째는 사과나무에 올라간 악마를 십자가 표식으로 묶어 자신의 영혼을 지옥에 데려가지 않겠다는 약속을 받아냈다. 그러나 생전 악행 때문에 사후 천국 문전에서도 거절당했고, 악마가 던져 준 꺼지지 않는 지옥 숯불 하나를 속 판 순무에 담아 영원히 어둠을 헤매게 되었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "할로윈의 대표 아이콘이 된 동시에 《슬리피 할로우》의 목 없는 기사가 던지는 불타는 머리, 《여신전생》 시리즈의 마스코트 ‘잭 랜턴’ 등 공포와 판타지 전반에서 장난기 있으면서도 서늘한 망령으로 폭넓게 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Jack-o'-lantern",
+        "url": "https://www.britannica.com/topic/jack-o-lantern-folklore"
+      },
+      {
+        "label": "Wikimedia Commons — Traditional Irish Halloween Jack-o'-lantern (turnip)",
+        "url": "https://commons.wikimedia.org/wiki/File:Traditional_Irish_halloween_Jack-o%27-lantern.jpg"
+      },
+      {
+        "label": "Wikipedia — Jack-o'-lantern",
+        "url": "https://en.wikipedia.org/wiki/Jack-o%27-lantern"
+      }
+    ]
+  }
+}

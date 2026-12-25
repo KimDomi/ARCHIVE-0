@@ -28,8 +28,17 @@
     "spread": "그리스·로마(파우누스 습합) 및 중세 유럽 악마 도상 형성에 영향",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "pan",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "염소의 뿔·뒷다리와 갈대 피리 도상을 공유하며 디오니소스 산림 행렬 신화권에서 신 본체(판)와 반인반수 종족(사티로스)의 짝을 이룸"
+    }
+  ],
+  "relatedIds": [
+    "pan"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/satyr.webp",

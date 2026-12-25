@@ -1,0 +1,90 @@
+{
+  "id": "seraphim",
+  "no": 372,
+  "nameKo": "세라핌",
+  "nameEn": "Seraphim",
+  "nameOrig": "שְׂרָפִים",
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "신격"
+  ],
+  "summary": "《이사야서》 환상에서 여섯 날개로 얼굴과 발을 가린 채 성전 위를 떠다니며 숯불로 입술을 지졌다는 불타는 천상 존재.",
+  "culture": [
+    "고대 히브리 성서(이사야) 및 유대·기독교 천사학"
+  ],
+  "origin": {
+    "firstRecorded": "히브리 성서 《이사야서》 6장 1~7절(기원전 8세기)",
+    "culture": "고대 유다 성전 환상과 근동 날개 달린 뱀(우라에우스) 도상의 영향",
+    "spread": "유대 신비주의 및 중세 기독교 9계급 천사론 최상위(치천사)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "ophanim",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "유대 신비주의와 중세 기독교 천사 계급 체계에서 오파님(좌천사)과 나란히 신의 보좌를 둘러싼 최상위 이형 천사군으로 묶임"
+    }
+  ],
+  "relatedIds": [
+    "ophanim"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/seraphim.webp",
+    "epigraph": "두 날개로 얼굴을 가리고 두 날개로 발을 감춘다.",
+    "paragraphs": [
+      "폐쇄된 성당 제단 상단에서 화재 경보 직후 찍힌 사진이다. 연기 낀 돔 천장 아래 붉은 불빛에 그을린 여섯 장의 날개가 X자처럼 겹쳐 공중에 정지해 있었고, 가운데 두 날개는 무언가의 얼굴을 가리듯 안쪽으로 접혀 있었다.",
+      "경보기는 3분 만에 꺼졌으나, 제단 대리석 위에는 숯덩이 하나가 식지 않은 채 굴러떨어져 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/seraphim.webp",
+    "caption": "14세기 프랑스 채색 기도서 《장 드 베리의 작은 기도서》(프랑스 국립도서관) — 여섯 장의 붉은 날개를 몸 주위에 교차한 세라핌 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "세라핌(Seraphim, 단수 세라프 Seraph)은 구약 《이사야서》 6장의 성전 환상에 등장하는 최상위 천상 존재다.",
+          "각기 여섯 장의 날개를 지니고 있으며 두 날개로 얼굴을, 두 날개로 발을 가린 채 나머지 두 날개로 날아오르는 붉은 화염빛 형상으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "히브리어 ‘사라프(שָׂרָף)’는 ‘불태우다’라는 동사에서 유래했으며, 성서 다른 대목(민수기·이사야 14장)에서는 불독사나 날개 달린 독사를 가리키기도 했다. 학계는 고대 이집트 왕권을 지키던 날개 달린 코브라(우라에우스) 도상이 레반트 지역을 거쳐 유대 성전 환상 속 불타는 수호 존재로 변용된 것으로 본다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《이사야서》 6장에서 세라핌은 높은 보좌 위에서 “거룩하다, 거룩하다, 거룩하다”를 외쳐 성전 문지방을 흔들고 연기를 채웠다. 이어 그중 하나가 부젓가락으로 제단에서 꺼낸 뜨거운 숯불을 이사야의 입술에 대어 죄를 씻어 주었다고 기록된다. 중세 기독교 천사론에서는 치천사(熾天使)로서 가장 높은 첫 번째 계급에 자리한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "중세 필사본의 강렬한 붉은 6익 이미지 덕분에 오파님과 함께 현대 코스믹 호러 및 판타지에서 낯선 천상 존재의 대표 도상으로 자리 잡았다. 《파이널 판타지 VII》의 세피로스(원어 변주)와 각종 RPG·애니메이션의 최상위 보스·천사 모티프로 자주 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Bible (World English) / Isaiah",
+        "url": "https://en.wikisource.org/wiki/Bible_(World_English)/Isaiah"
+      },
+      {
+        "label": "Wikimedia Commons — Seraphim, Petites Heures de Jean de Berry",
+        "url": "https://commons.wikimedia.org/wiki/File:Seraphim_-_Petites_Heures_de_Jean_de_Berry.jpg"
+      },
+      {
+        "label": "Wikipedia — Seraph",
+        "url": "https://en.wikipedia.org/wiki/Seraph"
+      }
+    ]
+  }
+}

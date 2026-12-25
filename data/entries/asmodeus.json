@@ -1,0 +1,101 @@
+{
+  "id": "asmodeus",
+  "no": 360,
+  "nameKo": "아스모데우스",
+  "nameEn": "Asmodeus",
+  "nameOrig": "אַשְׁמְדַאי",
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "악마"
+  ],
+  "summary": "《토빗기》에서 사라의 일곱 신랑을 첫날밤마다 살해한 악령이자, 탈무드와 중세 마법서에서 황소·인간·숫양의 세 머리와 물새 발을 지닌 악마 왕.",
+  "culture": [
+    "고대 유대 외경·탈무드 및 중세 유럽 악마학"
+  ],
+  "origin": {
+    "firstRecorded": "제2성전기 유대 문헌 《토빗기》(기원전 3~2세기) 및 《솔로몬의 유언》·《탈무드》",
+    "culture": "고대 페르시아(조로아스터교 아에슈마) 영향이 결합된 유대·기독교 악마 전승",
+    "spread": "근동 유대 전승을 거쳐 중세·근대 유럽 마법서(《지옥사전》 등)로 확산",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "solomons-ring",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《솔로몬의 유언》과 《탈무드》(기틴 68a)에서 솔로몬이 신의 이름이 새겨진 반지로 포박·사역한 대표 악령 왕으로 등장함"
+    },
+    {
+      "targetId": "beelzebub",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《지옥사전》 등 중세·근세 유럽 악마학 체계에서 베엘제붑과 나란히 최상위 군주급 악령으로 짝지어짐"
+    }
+  ],
+  "relatedIds": [
+    "solomons-ring",
+    "beelzebub"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/asmodeus.webp",
+    "epigraph": "일곱 번의 신방에서 불씨는 잿더미만 남겼다.",
+    "paragraphs": [
+      "예식장 숙박동 복도 끝 비상구 앞을 찍은 하객의 휴대폰 사진이다. 반쯤 열린 문틈 너머로 황소와 사람, 숫양의 머리를 한데 얹은 형체가 식탁 의자 등받이를 짚은 채 서 있었는데, 발끝은 굽은 물새 발이었다.",
+      "신랑은 그날 밤을 넘기지 못하고 심정지로 발견됐다. 객실 재떨이에서는 타다 만 생선 내장 비린내만 짙게 배어 나왔다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/asmodeus.webp",
+    "caption": "루이 르 브르통 삽화, 콜랭 드 플랑시 《지옥사전(Dictionnaire Infernal)》(1863) 수록 — 황소·인간·숫양의 세 머리와 거위 발을 지닌 아스모데우스 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아스모데우스(Asmodeus, 히브리어 아슈메다이 Ashmedai)는 유대 외경과 《탈무드》, 중세 기독교 악마학에서 질투와 정욕, 혼인의 파탄을 부르는 악령의 왕이다.",
+          "근세 마법서 《레메게톤》과 《지옥사전》에서는 황소·인간·숫양의 세 머리에 뱀의 꼬리, 물새(거위)의 발을 지니고 불을 뿜으며 용을 탄 모습으로 도상화되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "학계는 이 이름을 조로아스터교 경전 아베스타에 등장하는 분노의 악신 ‘아에슈마 다에바(Aēshma-daēva)’에서 유래한 것으로 본다. 바빌론 유수 이후 페르시아와 교류하며 유대 문헌에 유입되는 과정에서, 원래 ‘분노·격정’의 상징이었던 존재가 혼인을 파탄 내고 질투에 사로잡힌 악마 왕의 성격으로 변모했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《토빗기》에서 그는 라구엘의 딸 사라를 사랑한 나머지, 그녀와 결혼한 일곱 신랑을 첫날밤마다 살해했다. 여덟 번째 신랑 토비아스가 천사 라파엘의 가르침대로 티그리스강 물고기의 심장과 간을 숯불 위에 태우자 악취에 쫓겨 이집트 끝으로 도망친 뒤 그곳에서 결박되었다. 이후 《탈무드》와 《솔로몬의 유언》에서는 솔로몬의 반지에 묶여 성전 건축용 돌을 자르는 벌레 ‘샤미르’의 위치를 넘겨준 악마 왕으로 그려진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "1863년 《지옥사전》의 강렬한 3두 목판화 덕분에 현대 판타지와 TRPG 《던전 앤 드래곤》, 게임 《메가텐》·《디지몬》·《헬루바 보스》 등에서는 칠죄종 중 색욕을 상징하는 군주나 지옥의 최상위 지배자로 널리 변주되고 있다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Jewish Encyclopedia — Asmodeus (Ashmedai)",
+        "url": "https://www.jewishencyclopedia.com/articles/2019-asmodeus"
+      },
+      {
+        "label": "Encyclopædia Britannica — Asmodeus",
+        "url": "https://www.britannica.com/topic/Asmodeus"
+      },
+      {
+        "label": "Wikimedia Commons — Asmodaeus, Dictionnaire Infernal (1863)",
+        "url": "https://commons.wikimedia.org/wiki/File:Asmodaeus.png"
+      },
+      {
+        "label": "Wikipedia — Asmodeus",
+        "url": "https://en.wikipedia.org/wiki/Asmodeus"
+      }
+    ]
+  }
+}

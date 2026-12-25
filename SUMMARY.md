@@ -288,6 +288,7 @@
   - **레드/블루 상세**: 1열 중앙 유지하되 PC 화면 여유 폭만 소폭 상향(레드 도판·본문 `680px`, 블루 본문 `760px`, 블루 도판 `600px`)
   - **상세 좌우 이동 버튼(`.detail-side-nav`)**: `<1080px` 숨김, `>=1080px`에서 좌우 여백 중앙 `fixed` 정사각형(`48×48px`, `z-index: 32`, 호버 시 테두리·아이콘 넛지 강조), 첫 방문 `.page-gesture-guide`는 겹침 방지를 위해 `top: calc(50% + 56px)`로 하향 이동
 - `dist/index.html`: `node scripts-versions.mjs`로 `app.js?v=...`·`style.css?v=...` 해시 갱신
+- 추가 보완 (보기 방식 팝오버 라벨 동기화): `dist/app.js`에 `view-label-wide`(`도감 · 4열` / `도감 · 6열`) 추가, `dist/style.css`에 `<540px`(2/3열)·`540–1079px`(3/4열)·`>=1080px`(4/6열) 분기 및 `HANDOFF.md` §3 문구 갱신
 
 ## 3. 검증 결과
 - `node scripts-versions.mjs`: `Updated asset version hashes in dist/.`
@@ -296,5 +297,158 @@
 
 ## 4. 후속 작업
 - 필요 시 `hairline-list` 2열 복귀 또는 도판/본문 최대 폭 미세 조정 후 커밋/푸시·배포
+
+---
+
+# SUMMARY (추가) — 비인간형 올스타 30편 계획 확정 및 1배치 6편 선등록 (`hidden: true`)
+
+## 1. 변경 내용
+- **신규 항목 JSON 6편 추가** (`data/entries/*.json`, `no: 356~361`, 모두 `ready: true, hidden: true`):
+  - `horus` (356, 호루스), `thoth` (357, 토트), `bastet` (358, 바스테트), `hathor` (359, 하토르), `asmodeus` (360, 아스모데우스), `hraesvelgr` (361, 흐레스벨그)
+- **기존 항목 양방향 `relations` / `relatedIds` 동기화 (4편)**:
+  - `set` (+`horus`), `book-of-thoth` (+`thoth`), `sekhmet` (+`bastet`, `hathor`), `solomons-ring` (+`asmodeus`)
+- **블루 도판 수집 (`resources/raw/blue/*`, 5장 확보 / 1장 미수록 사유 기재)**:
+  - `horus.jpg` (Abydos Seti I 신전 부조, CC BY 2.0, `951×1400`)
+  - `thoth.jpg` (Abydos Seti I 신전 부조, CC BY 3.0, `1400×1048`)
+  - `bastet.jpg` (대영박물관 Gayer-Anderson 고양이 청동상, CC BY-SA 2.0, `902×1400`)
+  - `hathor.jpg` (아니의 사자의 서 서쪽의 여인 삽화, Public Domain, `818×1400`)
+  - `asmodeus.png` (《지옥사전》 1863 루이 르 브르통 목판화, Public Domain, `1144×1321`)
+  - `hraesvelgr`: 위키미디어 공용 단독 고전 PD 삽화 부재 확인 → `blue.image: null` + `blue.missingReason` 기재
+- **레드 도판 (`resources/raw/red/*.png`, `1152×864` 4:3 PNG)**:
+  - 실생성 완료 (2장): `hathor.png` (`1,545,414 B`), `thoth.png` (`1,189,968 B`)
+  - 쿼터 초과(`HTTP 429 RESOURCE_EXHAUSTED`, 약 3h10m 후 리셋) 임시 더미 플레이스홀더 (4장, `4,842 B`): `horus.png`, `bastet.png`, `asmodeus.png`, `hraesvelgr.png`
+- **빌드 산출물 갱신**: `scripts-media.mjs`(11장 변환, 1,332 entries), `scripts-build-data.mjs --clean`(349 entries, `v=295f46b7002a`), `scripts-versions.mjs`
+
+## 2. 검증 결과
+- `node --check` 9개 JS/MJS 통과 (오타 수정: `asmodeus.json` `blue.image` `.png` → `.webp`)
+- `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs`: 전부 `PASS`
+- `node scripts-stats.mjs`: `Total 349 | Visible 270 | Hidden 79 | ready=false: 0`, 커뮤니티 출처 `0`, RED 에피그래프 초과 `0`, RED 본문 범위 이탈 `0`, 드론 언급 `0`
+
+## 3. 후속 작업
+- 쿼터 리셋 후(또는 외부 채팅방) 4장(`horus`, `bastet`, `asmodeus`, `hraesvelgr`) 실제 레드 도판 생성·교체 → `npm run media && npm run build-data && npm run version-assets && npm run check`
+- 6편 검수 완료 후 공개 전환(`hidden: false`) 여부 결정
+- 이어서 2배치(`pan`, `hippogriff`, `catoblepas`, `amphisbaena`, `cetus`, `ophanim`) 진행
+
+---
+
+# SUMMARY (추가) — 2배치 6편 선등록 (`hidden: true`, 레드 이미지 생성 생략)
+
+## 1. 변경 내용
+- **신규 항목 JSON 6편 추가** (`data/entries/*.json`, `no: 362~367`, 모두 `ready: true, hidden: true`):
+  - `pan` (362, 판), `hippogriff` (363, 히포그리프), `catoblepas` (364, 카토블레파스), `amphisbaena` (365, 암피스바에나), `cetus` (366, 케투스), `ophanim` (367, 오파님)
+- **기존 항목 양방향 `relations` / `relatedIds` 동기화 (2편)**:
+  - `satyr` (+`pan`), `griffin` (+`hippogriff`)
+- **블루 도판 수집 (`resources/raw/blue/*`, 6/6 확보)**:
+  - `pan.jpg` (로마 대리석 〈판과 다프니스〉, PD, `388×769`)
+  - `hippogriff.jpg` (귀스타브 도레 《광란의 오를란도》 삽화, PD, `1127×1400`)
+  - `catoblepas.jpg` (얀 욘스톤 1657 동판화, PD, `1400×815`)
+  - `amphisbaena.png` (12세기 《애버딘 동물지》 세밀화, PD, `1140×998`)
+  - `cetus.jpg` (코린토스 흑회식 도기화, CC BY-SA 3.0, `1400×1050`)
+  - `ophanim.jpg` (마테우스 메리안 1630 에스겔 환상 동판화, PD, `1045×778`)
+- **레드 도판 (`resources/raw/red/*.png`)**: 사용자 지시에 따라 생성 생략, 빌드·테스트용 임시 다크 플레이스홀더 PNG 6장(`1152×864`, `4,842 B`) 배치
+- **빌드 산출물 갱신**: `scripts-media.mjs`(12장 변환, 1,356 entries), `scripts-build-data.mjs --clean`(355 entries, `v=3a3c577bbf96`), `scripts-versions.mjs`
+
+## 2. 검증 결과
+- `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs`: 전부 `PASS` *(수정: 6편 `blue.image` 확장자 `.jpg`/`.png` → `.webp`)*
+- `node scripts-stats.mjs`: `Total 355 | Visible 270 | Hidden 85 | ready=false: 0`, 커뮤니티 출처 `0`, RED 에피그래프 초과 `0`, RED 본문 범위 이탈 `0`, 드론 언급 `0`
+
+## 3. 후속 작업
+- 외부 채팅방/추후 생성으로 Batch 1 잔여 4장(`horus`, `bastet`, `asmodeus`, `hraesvelgr`) 및 Batch 2 6장 레드 도판 교체
+- 이어서 3배치(`ganesha`, `hanuman`, `narasimha`, `ravana`, `seraphim`, `beelzebub`) 진행
+
+---
+
+# SUMMARY (추가) — 3배치 6편 선등록 (`hidden: true`, `1200×900` 플레이스홀더 적용)
+
+## 1. 변경 내용
+- **규격 문서 정리 (`HANDOFF.md` §2)**: 레드 원본 규격 `1200×900` PNG 통일 및 구 `1200×896` 폐기 표기(기존 파일·호환 유지)
+- **신규 항목 JSON 6편 추가** (`data/entries/*.json`, `no: 368~373`, 모두 `ready: true, hidden: true`):
+  - `ganesha` (368, 가네샤), `hanuman` (369, 하누만), `narasimha` (370, 나라심하), `ravana` (371, 라바나), `seraphim` (372, 세라핌), `beelzebub` (373, 베엘제붑)
+- **기존 항목 양방향 `relations` / `relatedIds` 동기화 (4편)**:
+  - `rakshasa` (+`ravana`), `kumbhakarna` (+`ravana`), `ophanim` (+`seraphim`), `asmodeus` (+`beelzebub`)
+- **블루 도판 수집 (`resources/raw/blue/*`, 6/6 확보)**:
+  - `ganesha.jpg` (1730년경 바솔리 화파 세밀화, PD, `1026×1400`)
+  - `hanuman.jpg` (오디샤 야자엽 필사본, PD, `718×758`)
+  - `narasimha.jpg` (LACMA 《바가바타 푸라나》 M.82.42.8, PD, `1400×875`)
+  - `ravana.jpg` (대영박물관 상아 조각상, CC BY-SA 2.0, `1050×1400`)
+  - `seraphim.jpg` (14세기 《장 드 베리의 작은 기도서》 BnF, PD, `382×450`)
+  - `beelzebub.png` (《지옥사전》 1863 루이 르 브르통 삽화, PD, `701×800`)
+- **레드 도판 (`resources/raw/red/*.png`)**: 생성 생략, **`1200×900`** 임시 다크 플레이스홀더 PNG 6장(`5,151 B`) 배치
+- **빌드 산출물 갱신**: `scripts-media.mjs`(12장 변환, 1,380 entries), `scripts-build-data.mjs --clean`(361 entries, `v=4fbec48a82fc`), `scripts-versions.mjs`
+
+## 2. 검증 결과
+- `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs`: 전부 `PASS` (단번 통과)
+- `node scripts-stats.mjs`: `Total 361 | Visible 270 | Hidden 91 | ready=false: 0`, 커뮤니티 출처 `0`, RED 에피그래프 초과 `0`, RED 본문 범위 이탈 `0`, 드론 언급 `0`
+
+## 3. 후속 작업
+- 이어서 4배치(`moloch`, `yule-cat`, `mari-lwyd`, `jack-o-lantern`, `shuten-doji`, `karakasa`) 진행
+
+---
+
+# SUMMARY (추가) — 4배치 6편 선등록 (`hidden: true`, `1200×900` 플레이스홀더 적용)
+
+## 1. 변경 내용
+- **신규 항목 JSON 6편 추가** (`data/entries/*.json`, `no: 374~379`, 모두 `ready: true, hidden: true`):
+  - `moloch` (374, 몰록), `yule-cat` (375, 율 캣), `mari-lwyd` (376, 마리 루이드), `jack-o-lantern` (377, 잭 오 랜턴), `shuten-doji` (378, 슈텐도지), `karakasa` (379, 카라카사 오바케)
+- **기존 항목 계통 분리 및 양방향 `relations` 동기화 (2편)**:
+  - `oni`: `aliases`에서 `"슈텐도지"`/`"Shuten-dōji"` 제거 후 `origin → shuten-doji` 양방향 연결 (C. 분화된 개체 정리)
+  - `will-o-the-wisp`: `origin → jack-o-lantern` 양방향 연결
+- **블루 도판 수집 (`resources/raw/blue/*`, 5장 확보 / 1장 미수록 사유 기재)**:
+  - `moloch.jpg` (1897 《포스터 성서 삽화집》 동판화, PD, `1251×1400`)
+  - `mari-lwyd.jpg` (웨일스 국립도서관 초기 기록 사진, PD, `947×1311`)
+  - `jack-o-lantern.jpg` (아일랜드 전통 순무 등불 재현 유물, CC BY-SA 3.0, `1000×1287`)
+  - `shuten-doji.jpg` (도리야마 세키엔 《금석백귀습유》 목판화, PD, `400×529`)
+  - `karakasa.jpg` (에도 시대 엔신 회화, PD, `300×434`)
+  - `yule-cat`: 위키미디어 공용 `Yule_Cat_illustration.jpg` 육안 검수 결과 현대 디지털 팬아트 확인 → 삭제 후 `blue.image: null` + `blue.missingReason` 기재
+- **레드 도판 (`resources/raw/red/*.png`)**: 생성 생략, `1200×900` 다크 플레이스홀더 PNG 6장(`5,151 B`) 배치
+- **빌드 산출물 갱신**: `scripts-media.mjs`(11장 변환, 1,402 entries), `scripts-build-data.mjs --clean`(367 entries, `v=e90dfcc3cf1b`), `scripts-versions.mjs`
+
+## 2. 검증 결과
+- `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs`: 전부 `PASS` (단번 통과)
+- `node scripts-stats.mjs`: `Total 367 | Visible 270 | Hidden 97 | ready=false: 0`, 커뮤니티 출처 `0`, RED 에피그래프 초과 `0`, RED 본문 범위 이탈 `0`, 드론 언급 `0`
+
+## 3. 후속 작업
+- 마지막 **5배치**(`noppera-bo`, `bul-gae`, `mothman`, `bigfoot`, `nessie`, `yeti`) 진행 — *`noppera-bo` ↔ 한국 `달걀귀신` 통합(`traditions`) 여부 결정 권장*
+- 누적 미생성 레드 더미 22장(1~4배치)은 추후 일괄 외부 생성·교체
+
+---
+
+# SUMMARY (추가) — 5배치 6편 선등록 및 비인간형 올스타 30편 등록 완료 (`Total 343 → 373`)
+
+## 1. 5배치 변경 내용
+- **신규 항목 JSON 6편 추가** (`data/entries/*.json`, `no: 380~385`, 모두 `ready: true, hidden: true`):
+  - `noppera-bo` (380, **놋페라보·달걀귀신** — `일본`·`한국` `traditions` 2종 및 `aliases` 통합, 다중 문화권 태그)
+  - `bul-gae` (381, 불개)
+  - `mothman` (382, 모스맨)
+  - `bigfoot` (383, 빅풋 — `사스콰치` alias 통합)
+  - `nessie` (384, 네스호 괴물)
+  - `yeti` (385, 예티)
+- **블루 도판 수집 (`resources/raw/blue/*`, 5장 확보 / 1장 미수록 사유 기재)**:
+  - `noppera-bo.jpg` (다케하라 슌센 판화, PD, `420×376`)
+  - `mothman.jpg` (1966 최초 목격자 로저 스카베리 원본 스케치, PD, `787×1400` — 현대 CGI 렌더 `Mothman_Artist's_Impression.png` 삭제 교체)
+  - `bigfoot.png` (1967 패터슨-김린 필름 제352번 프레임, PD, `1400×988`)
+  - `nessie.jpg` (1934 〈외과의사 사진〉, PD, `1400×1240`)
+  - `yeti.png` (1937 히말라야 발자국 기록 사진, PD, `893×448`)
+  - `bul-gae`: 위키미디어 공용 단독 고전 PD 삽화 부재 확인 → `blue.image: null` + `blue.missingReason` 기재
+- **레드 도판 (`resources/raw/red/*.png`)**: 생성 생략, `1200×900` 다크 플레이스홀더 PNG 6장(`5,151 B`) 배치
+- **빌드 산출물 갱신**: `scripts-media.mjs`(11장 변환, 1,424 entries), `scripts-build-data.mjs --clean`(373 entries, `v=de57b219d2b4`), `scripts-versions.mjs`
+
+## 2. 30편 전체 누적 현황 및 검증 결과
+- **편수**: `Total 343 → 373` (**+30편** 모두 `ready: true, hidden: true`, 공개 270 / 숨김 103 / `ready=false: 0`)
+- **블루 도판**: **27/30** 실물 역사·박물관 PD/CC 도판 확보 / **3/30** 정직한 미수록(`hraesvelgr`, `yule-cat`, `bul-gae`)
+- **레드 도판**: 실생성 **2장**(`thoth`, `hathor`) / 임시 더미 **28장**(`1152×864` 10장, `1200×900` 18장)
+- **검증**: `node test.mjs` / `node test-backup.mjs` / `node test-native.mjs` 전부 `PASS`
+- **집계 (`node scripts-stats.mjs`)**: 커뮤니티 출처 `0` / RED 에피그래프 초과 `0` / RED 본문 이탈 `0` / 드론 언급 `0`
+
+## 3. 후속 작업
+- 외부 채팅방/추후 생성으로 임시 더미 레드 도판 **28장** 순차 생성·교체 (`resources/raw/red/*.png`, **`1200×900` 4:3 PNG**)
+- 레드 도판이 채워진 항목부터 검수 후 `hidden: false` 공개 전환
+- 미커밋 변경 사항 검토 후 커밋·푸시 및 배포
+
+
+- 추후 외부 생성으로 Batch 1~3 미생성 레드 도판(16장) 순차 교체 (참고: `pan.jpg`, `seraphim.jpg` 저해상도 교체 여부 선택 가능)
+
+
+
 
 

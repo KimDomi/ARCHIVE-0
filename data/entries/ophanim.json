@@ -1,0 +1,90 @@
+{
+  "id": "ophanim",
+  "no": 367,
+  "nameKo": "오파님",
+  "nameEn": "Ophanim",
+  "nameOrig": "אוֹפַנִּים",
+  "region": "middle-east",
+  "regionLabel": "MIDDLE EAST",
+  "caseType": "entity",
+  "tags": [
+    "중동",
+    "신격"
+  ],
+  "summary": "에스겔서 환상에서 방향을 틀지 않고 사방으로 굴러가며 테두리마다 눈이 가득 박혀 있다고 묘사된 겹친 바퀴 형상의 천상 존재.",
+  "culture": [
+    "고대 히브리 성서(에스겔) 및 유대·기독교 천사학"
+  ],
+  "origin": {
+    "firstRecorded": "히브리 성서 《에스겔서》 1장 15~21절 및 10장 9~13절(기원전 6세기)",
+    "culture": "바빌론 유수기 유대 메르카바(전차) 신비 환상 전통",
+    "spread": "유대 신비주의 및 중세 기독교 9계급 천사론(좌천사)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "seraphim",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "유대 신비주의와 중세 기독교 천사 계급 체계에서 세라핌(치천사)과 나란히 신의 보좌를 둘러싼 최상위 이형 천사군으로 묶임"
+    }
+  ],
+  "relatedIds": [
+    "seraphim"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/ophanim.webp",
+    "epigraph": "꺾이지 않고 모든 방향으로 굴러가는 것은 바퀴만이 아니다.",
+    "paragraphs": [
+      "산악 관측소 옥상 CCTV에 폭우 직전 잡힌 1초짜리 정지 화면이다. 먹구름 아래 허공에 청동빛 쇠테 같은 고리 두 개가 서로 수직으로 겹친 채 천천히 떠 있었고, 둥근 테두리를 따라 수많은 눈꺼풀 무늬가 촘촘히 박혀 있었다.",
+      "그 물체는 방향을 틀지 않고도 수직에서 수평으로 곧장 밀려 사라졌다. 관측소 전력은 그 시각 이후 사흘간 원인을 알 수 없는 잔류 전류를 띄었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ophanim.webp",
+    "caption": "마테우스 메리안 동판화(1630) — 에스겔서 1장의 환상 속 네 생물과 눈 박힌 겹바퀴 오파님 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "오파님(Ophanim, 단수 오판 Ophan)은 구약 《에스겔서》의 전차 환상에 등장하는 천상 존재다.",
+          "황옥빛을 띤 바퀴 안에 또 다른 바퀴가 서로 교차해 맞물린 구조이며, 그 둥근 테두리 전체에 무수한 눈이 가득 박혀 있어 몸체를 돌리지 않고도 사방 어디로나 곧장 나아가는 기괴하고 압도적인 형상으로 기록되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "히브리어 ‘오판(אוֹפַן)’은 문자 그대로 ‘바퀴’를 뜻한다. 에스겔 원문에서는 신의 보좌 전차(메르카바)를 움직이는 살아 있는 바퀴들로 묘사되다가, 《에녹서》와 후기 유대 신비주의 및 중세 기독교 천사론(위 디오니시우스 등)을 거치며 세라핌·케루빔과 나란히 최상위 천사 계급인 ‘좌천사(Thrones)’로 정식 편입되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《에스겔서》 1장과 10장에 따르면 이 바퀴들은 네 얼굴을 지닌 생물(케루빔) 곁에 떠 있으며, 생물들의 영이 바퀴 안에 깃들어 있어 생물이 오르면 함께 떠오르고 멈추면 함께 멈춘다. 또한 ‘갈갈(회오리치는 것)’이라는 별칭으로도 불리며 온 사방을 꿰뚫어 보는 신의 감시와 기동성을 상징한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인간형 날개 천사 이미지와 극명히 대비되는 낯선 형상 덕분에 2020년대 들어 ‘성경에 묘사된 실제 천사(Biblically accurate angel)’ 밈과 코스믹 호러 미술의 상징으로 폭발적인 재조명을 받았다. 《에반게리온》, 《베요네타》, 《울트라킬》 등에서도 경외롭고 이질적인 천상 존재로 널리 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Bible (King James) / Ezekiel",
+        "url": "https://en.wikisource.org/wiki/Bible_(King_James)/Ezekiel"
+      },
+      {
+        "label": "Wikimedia Commons — Ezekiel's Vision (Matthäus Merian, 1630)",
+        "url": "https://commons.wikimedia.org/wiki/File:Ezekiel-Vision-Merkaba.jpg"
+      },
+      {
+        "label": "Wikipedia — Ophanim",
+        "url": "https://en.wikipedia.org/wiki/Ophanim"
+      }
+    ]
+  }
+}

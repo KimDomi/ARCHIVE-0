@@ -1,0 +1,82 @@
+{
+  "id": "mari-lwyd",
+  "no": 376,
+  "nameKo": "마리 루이드",
+  "nameEn": "Mari Lwyd",
+  "nameOrig": "Y Fari Lwyd",
+  "region": "europe",
+  "regionLabel": "WALES",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "언데드",
+    "괴담"
+  ],
+  "summary": "긴 흰 천 아래 장대에 실제 말의 해골을 얹고 리본과 방울을 단 채 한겨울 문밖을 찾아와 노래 문답으로 집 안에 들이기를 요구하는 웨일스 민속 존재.",
+  "culture": [
+    "웨일스 한겨울 민속 전통"
+  ],
+  "origin": {
+    "firstRecorded": "1800년 웨일스 남부 글래모건 기록 및 세인트 페이건스 국립역사박물관 보존 실물(1900년경)",
+    "culture": "웨일스 남부 크리스마스·새해(Hen Galan) 방문 의례",
+    "spread": "웨일스 전역 및 현대 포크 호러·민속 축제",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/mari-lwyd.webp",
+    "epigraph": "문밖의 노랫소리가 멎기 전엔 빗장을 풀지 마라.",
+    "paragraphs": [
+      "연말 밤 시골 마을 현관 앞에 설치된 카메라에 찍힌 정지 화면이다. 하얀 천을 바닥까지 늘어뜨린 긴 장대 끝에 말의 마른 해골이 달려 있었고, 붉은 리본 사이 빈 눈구멍에 유리알이 박혀 있었다.",
+      "대문을 두드리며 번갈아 흥얼거리던 쉰 노랫소리가 끊긴 뒤엔 문 앞에 아무도 없었다. 다만 턱뼈가 부딪치는 딸각거림이 새벽까지 창문 아래를 맴돌았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/mari-lwyd.webp",
+    "caption": "웨일스 국립도서관 소장 초기 기록 사진 — 흰 천과 리본으로 장식한 실제 말 해골을 앞세운 마리 루이드 방문 행렬 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "마리 루이드(Mari Lwyd, 웨일스어 Y Fari Lwyd)는 웨일스 남부에서 크리스마스부터 새해까지 이어지는 겨울철 민속 풍습이자 그 중심이 되는 말 해골 형상이다.",
+          "긴 나무 장대 끝에 실제 말의 두개골을 꽂아 화려한 리본과 방울로 장식하고 눈구멍에 유리알을 끼운 뒤, 아래로 긴 흰 천을 늘어뜨려 운반하는 사람의 몸을 가린 섬뜩하고 기묘한 실루엣을 띤다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 일반적으로 ‘회색 암말(Grey Mare)’로 풀이되나, 일부 민속학자는 기독교 전승과 결부해 ‘성스러운 마리아(Holy Mary)’를 뜻한다고 보기도 했다. 1800년 글래모건 기록이 가장 오래된 문헌이지만, 다수의 연구자는 한겨울 풍요와 새해 행운을 빌던 기독교 이전 토속 의례의 흔적으로 해석한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "일행이 마리 루이드를 앞세워 이웃집이나 선술집 문 앞에 서면 ‘푼코(pwnco)’라 불리는 즉흥 운문 노래 대결을 펼친다. 바깥에서는 들여보내 달라고 노래하고 집주인은 거절하는 구절로 맞서는데, 집 안 사람이 대답할 운문을 더 이상 못 떠올리면 문을 열어 음식과 술을 내어 주어야 하며 그렇게 들여보내면 한 해 행운이 깃든다고 믿었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "현대 웨일스에서는 세인트 페이건스 국립역사박물관의 실물 전시와 더불어 지역 축제로 활발히 복원되고 있다. 동시에 말 해골과 흰 천이라는 이질적인 시각성 덕분에 인터넷 포크 호러와 게임, 일러스트레이션에서 ‘랩 배틀하는 유령 말 해골’이라는 독특한 공포 캐릭터로 유명해졌다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Amgueddfa Cymru — Museum Wales (Mari Lwyd)",
+        "url": "https://museum.wales/"
+      },
+      {
+        "label": "Wikimedia Commons — Mari Lwyd, National Library of Wales",
+        "url": "https://commons.wikimedia.org/wiki/File:Mari_Lwyd_NLW.jpg"
+      },
+      {
+        "label": "Wikipedia — Mari Lwyd",
+        "url": "https://en.wikipedia.org/wiki/Mari_Lwyd"
+      }
+    ]
+  }
+}

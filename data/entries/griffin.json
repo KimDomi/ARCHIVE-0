@@ -42,11 +42,18 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "고대 그리스 문헌(크테시아스·헤로도토스)과 중세 베스티아리에서 동방·인도 변방의 사자형 합성 맹수로 나란히 수록됨"
+    },
+    {
+      "targetId": "hippogriff",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "고전 격언 속 불가능한 결합을 뒤집어 그리핀과 암말 사이에서 태어났다는 《광란의 오를란도》 설정의 직접적 모체"
     }
   ],
   "relatedIds": [
     "chimera",
-    "manticore"
+    "manticore",
+    "hippogriff"
   ],
   "ready": true,
   "red": {

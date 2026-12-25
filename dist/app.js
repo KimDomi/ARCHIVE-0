@@ -2,8 +2,8 @@ import {
   DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=75d24fd2a7cf';
-import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=8f99bf4f467a';
+} from './entries.js?v=3dda4777f6a3';
+import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=31d260862252';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
@@ -2395,11 +2395,11 @@ function renderIndexView(main) {
               ${icon('check')}
             </button>
             <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'grid-default' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'grid-default' ? ' active' : ''}" data-action="set-dict-view" data-view="grid-default">
-              <span><span class="view-label-mobile">도감 · 2열</span><span class="view-label-desktop">도감 · 3열</span></span>
+              <span><span class="view-label-mobile">도감 · 2열</span><span class="view-label-desktop">도감 · 3열</span><span class="view-label-wide">도감 · 4열</span></span>
               ${icon('check')}
             </button>
             <button type="button" role="menuitemradio" aria-checked="${activeViewKey === 'grid-compact' ? 'true' : 'false'}" class="sort-menu-item${activeViewKey === 'grid-compact' ? ' active' : ''}" data-action="set-dict-view" data-view="grid-compact">
-              <span><span class="view-label-mobile">도감 · 3열</span><span class="view-label-desktop">도감 · 4열</span></span>
+              <span><span class="view-label-mobile">도감 · 3열</span><span class="view-label-desktop">도감 · 4열</span><span class="view-label-wide">도감 · 6열</span></span>
               ${icon('check')}
             </button>
             <div class="sort-menu-divider" role="separator"></div>

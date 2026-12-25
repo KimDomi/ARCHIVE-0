@@ -1,0 +1,87 @@
+{
+  "id": "yeti",
+  "no": 385,
+  "nameKo": "예티",
+  "nameEn": "Yeti",
+  "nameOrig": "གཡའ་དྲེད",
+  "aliases": [
+    "설인",
+    "Abominable Snowman",
+    "Yeti"
+  ],
+  "region": "south-asia",
+  "regionLabel": "HIMALAYA / INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "괴수",
+    "괴담"
+  ],
+  "summary": "히말라야 만년설 능선에서 거대한 맨발 자국과 짙은 털을 남긴다고 전해지는 셰르파 민속과 근대 산악 탐험의 미확인 유인원형 존재.",
+  "culture": [
+    "티베트·네팔 히말라야 셰르파 민속 및 근대 산악 원정 기록"
+  ],
+  "origin": {
+    "firstRecorded": "티베트·네팔 구전 및 1921년 에베레스트 정찰 원정대 발자국 보고",
+    "culture": "히말라야 고산 불교·민속 정령 및 고산 대형 곰 오인 전승",
+    "spread": "20세기 유럽 산악 탐험 보도와 전 세계 대중문화",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/yeti.webp",
+    "epigraph": "만년설 능선의 발자국은 늘 사람보다 보폭이 넓다.",
+    "paragraphs": [
+      "고산 원정대가 해발 5천 미터 설선 위에서 남긴 필름 기록이다. 아무도 오른 적 없는 빙하 능선을 따라, 맨발의 엄지발가락이 유독 굵고 긴 거대 발자국 줄이 직선으로 이어져 절벽 끝에 닿아 있었다.",
+      "텐트 뒤쪽에서 밤사이 젖은 가축 사체가 찢긴 채 발견됐고, 흩어진 회갈색 털 뭉치는 어떤 고산 짐승의 모피와도 완전히 일치하지 않았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/yeti.webp",
+    "caption": "1937년 히말라야 원정 중 촬영된 이른바 〈예티 발자국〉 기록 사진 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "예티(Yeti, 별칭 설인·Abominable Snowman)는 네팔과 티베트의 히말라야 고산 지대에 산다고 전해지는 거대한 이족보행 미확인 생물이다.",
+          "설원 위로 곧게 뻗은 30~40센티미터가 넘는 거대 맨발 자국과, 붉은빛이나 회갈색·흰색 털로 덮인 유인원형 체구로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "티베트어 ‘야흐-테(g.ya'-dred, 바위곰)’에서 유래한 것으로 해석된다. 1921년 영국 에베레스트 정찰대가 남긴 ‘메테-캉미(Metoh-kangmi)’ 발자국 보고가 언론 번역 과정에서 ‘혐오스러운 설인(Abominable Snowman)’이라는 강렬한 이름으로 굳어졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "1951년 에릭 십턴이 촬영한 선명한 빙하 발자국 사진으로 세계적인 탐험 붐이 일었으나, 이후 사원에서 보관하던 ‘예티의 두피·손’과 털 표본을 유전자 분석한 결과 대부분 히말라야 불곰이나 티베트 푸른곰, 산양 등의 표본으로 확인되었다. 눈이 녹으며 발자국이 커지고 겹쳐 보이는 자연 현상 역시 주요 원인으로 지목된다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "북미의 빅풋, 호주의 요위와 함께 현대 크립티드 3대장으로 꼽히며, 《몬스터 주식회사》, 《파 크라이 4》, 《메이플스토리》, 에베레스트 모험 영화 등에서 얼음 산맥의 수호자 또는 설원의 괴수로 널리 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Yeti",
+        "url": "https://www.britannica.com/topic/Yeti"
+      },
+      {
+        "label": "Wikimedia Commons — 1937 Yeti footprints photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:1937_yeti_footprints.png"
+      },
+      {
+        "label": "Wikipedia — Yeti",
+        "url": "https://en.wikipedia.org/wiki/Yeti"
+      }
+    ]
+  }
+}

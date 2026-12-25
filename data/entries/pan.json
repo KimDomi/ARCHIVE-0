@@ -1,0 +1,91 @@
+{
+  "id": "pan",
+  "no": 362,
+  "nameKo": "판",
+  "nameEn": "Pan",
+  "nameOrig": "Πάν",
+  "region": "greco-roman",
+  "regionLabel": "GREECE",
+  "caseType": "entity",
+  "tags": [
+    "그리스",
+    "신격",
+    "키메라"
+  ],
+  "summary": "염소의 뿔과 뒷다리·발굽을 지니고 정오의 산과 목초지에서 원인 모를 집단 공황을 일으킨다고 전해지는 고대 그리스 야생과 목축의 신.",
+  "culture": [
+    "고대 그리스·로마 신화"
+  ],
+  "origin": {
+    "firstRecorded": "호메로스 찬가 제19번(〈판에게〉, 기원전 6세기경) 및 아테네·아르카디아 봉헌 부조",
+    "culture": "고대 그리스 아르카디아 목축·야생 신앙",
+    "spread": "그리스 전역 및 로마의 파우누스 신앙, 근대 ‘패닉(panic)’ 어원으로 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "satyr",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "염소의 뿔·뒷다리와 갈대 피리 도상을 공유하며 디오니소스 산림 행렬 신화권에서 신 본체(판)와 반인반수 종족(사티로스)의 짝을 이룸"
+    }
+  ],
+  "relatedIds": [
+    "satyr"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/pan.webp",
+    "epigraph": "정오의 산에서 울린 고함엔 발원이 없었다.",
+    "paragraphs": [
+      "산림 구조대가 한낮 능선에서 대열이 흩어진 등산객들을 수습하며 남긴 무전 녹취다. “누가 숲 뒤에서 한 번 크게 소리친 것 같았는데, 다들 이유도 모르고 산길 밖으로 뛰었다.”",
+      "마지막으로 찍힌 단체 사진 뒤쪽 바위 그늘에 짧은 염소 뿔과 털 덮인 뒷다리가 반쯤 걸쳐 있었고, 갈대 피리 마디 하나가 배낭 곁에 놓여 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/pan.webp",
+    "caption": "고대 로마 대리석 조각 〈판과 다프니스〉(국립 나폴리 고고학 박물관 소장) — 염소의 뿔과 털북숭이 뒷다리를 지닌 판이 다프니스에게 피리를 가르치는 모습 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "판(Pan)은 고대 그리스 신화에서 목동과 가축 떼, 거친 산악과 숲을 관장하는 야생의 신이다.",
+          "염소의 두 뿔과 턱수염, 털북숭이 염소 하반신과 두 갈래 발굽을 지니며, 길이가 다른 갈대 줄기를 묶은 피리(시링크스)를 불고 한낮의 산속에 원인 모를 공포를 퍼뜨리는 존재로 그려진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "고대 그리스어 ‘판(Πάν)’은 본래 ‘먹이는 자·목동’을 뜻하는 인도유럽어 어근에서 유래한 것으로 해석된다. 아르카디아 지방의 험한 산골 목축 신앙에서 출발해 마라톤 전투 때 아테네군 편에서 페르시아군에게 집단 공포를 불어넣었다는 전설 이후 그리스 전역에 숭배가 퍼졌으며, 영어 ‘패닉(panic)’이 바로 이 신의 이름에서 나왔다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "정오에 낮잠을 자다 깨워지면 무섭게 포효해 여행자와 가축 떼를 이유 없이 달아나게 만든다고 전해졌다. 자신을 피해 달아나다 갈대로 변한 님프 시링크스를 꺾어 갈대 피리를 만들었다는 일화가 유명하며, 로마 시대에 들어서는 숲과 들의 신 파우누스와 습합되었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "중세 기독교 도상이 염소 뿔과 발굽을 악마의 표준 외형으로 받아들이는 데 큰 영향을 미쳤으며, 현대에는 기예르모 델 토로의 《판의 미로》, 《피터 팬》, 각종 판타지·호러 문학에서 매혹적이면서도 위협적인 자연의 정령으로 끊임없이 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Theoi Greek Mythology — Pan",
+        "url": "https://www.theoi.com/Georgikos/Pan.html"
+      },
+      {
+        "label": "Wikimedia Commons — Pan and Daphnis marble sculpture",
+        "url": "https://commons.wikimedia.org/wiki/File:PanandDaphnis.jpg"
+      },
+      {
+        "label": "Wikipedia — Pan (god)",
+        "url": "https://en.wikipedia.org/wiki/Pan_(god)"
+      }
+    ]
+  }
+}

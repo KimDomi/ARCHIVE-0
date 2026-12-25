@@ -1,0 +1,135 @@
+{
+  "id": "noppera-bo",
+  "no": 380,
+  "nameKo": "놋페라보·달걀귀신",
+  "nameEn": "Noppera-bō · Dalgyalgwisin",
+  "nameOrig": "のっぺらぼう",
+  "aliases": [
+    "놋페라보",
+    "노페라보",
+    "달걀귀신",
+    "무지나",
+    "Mujina",
+    "Noppera-bo",
+    "의복귀신"
+  ],
+  "region": "east-asia",
+  "regionLabel": "EAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "한국",
+    "유령",
+    "괴담"
+  ],
+  "summary": "뒷모습은 평범한 사람처럼 보이지만 돌아보는 순간 눈·코·입이 전혀 없는 매끈한 살결의 얼굴을 드러내며 공포를 안기는 동아시아의 무안면 괴이.",
+  "culture": [
+    "일본 에도 시대 괴담·라프카디오 헌 《괴담》(무지나)",
+    "한국 민속의 무안면 원혼 ‘달걀귀신’ 전승"
+  ],
+  "origin": {
+    "firstRecorded": "에도 시대 괴담집 및 라프카디오 헌 《괴담(Kwaidan)》(1904, 일본) · 한국 구비 민담(달걀귀신)",
+    "culture": "동아시아 야간 길목 정체성 상실·얼굴 부재 공포 민속",
+    "spread": "일본 전역·한반도 민담 및 현대 동아시아 도시전설",
+    "certainty": "probable"
+  },
+  "traditions": [
+    {
+      "culture": "일본",
+      "names": [
+        "놋페라보",
+        "のっぺらぼう",
+        "무지나(Mujina)"
+      ],
+      "image": "media/blue/noppera-bo.webp",
+      "caption": "다케하라 슌센 판화 — 이목구비 없이 매끈한 얼굴을 한 일본의 놋페라보 도상 (Public Domain)",
+      "appearance": "평범한 기모노 차림이나 고개를 돌리면 눈·코·입이 전혀 없는 매끈하고 창백한 달걀형 얼굴을 드러낸다.",
+      "characteristics": "직접 사람을 해치기보다는 놀라게 해 기절시키는 장난·겁주기 성향이 강하며, 두 번 연속 다른 사람으로 위장해 공포를 배가시키는 서사가 전형적이다.",
+      "folklore": "라프카디오 헌의 《괴담》 〈무지나〉 편에서 밤길의 상인이 우는 여인의 얼굴 없는 모습을 보고 달아났다가 소바 장수에게 하소연하자, 장수마저 “이랬습니까?”라며 얼굴을 훑어 지워 보였다는 이야기로 세계에 널리 알려졌다.",
+      "refs": [
+        {
+          "label": "Wikisource — Kwaidan: Mujina (Lafcadio Hearn)",
+          "url": "https://en.wikisource.org/wiki/Kwaidan:_Stories_and_Studies_of_Strange_Things/Mujina"
+        },
+        {
+          "label": "Wikipedia — Noppera-bō",
+          "url": "https://en.wikipedia.org/wiki/Noppera-b%C5%8D"
+        }
+      ]
+    },
+    {
+      "culture": "한국",
+      "names": [
+        "달걀귀신",
+        "계란귀신",
+        "민낯귀신"
+      ],
+      "appearance": "팔다리가 없거나 소복 차림의 흐릿한 인체 위에 눈·코·입이 완전히 지워진 달걀 모양의 둥글고 매끈한 머리만 얹힌 형상.",
+      "characteristics": "산길이나 빈 골목에서 사람을 뒤따르다 마주치는 순간 얼굴이 없다는 충격으로 혼을 빼놓거나 앓아눕게 만든다고 전해진다.",
+      "folklore": "한국 구전 민속에서는 제사를 지내 줄 자손이나 가족이 없이 죽어 이승에 이름과 얼굴을 남기지 못한 원혼이 달걀처럼 민무늬가 된 모습이라는 해석이 널리 전한다. 한국민속대백과사전은 독립 표제어 대신 달걀 주술·벽사 풍속과의 연관 속에서 기록하고 있다.",
+      "refs": [
+        {
+          "label": "국립민속박물관 — 한국민속대백과사전",
+          "url": "https://folkency.nfm.go.kr/"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/noppera-bo.webp",
+    "epigraph": "돌아본 얼굴에 눈도 코도 입도 남아 있지 않았다.",
+    "paragraphs": [
+      "늦은 밤 좁은 비탈길 맞은편에서 울고 있던 인물이 고개를 돌린 순간, 행인의 플래시 화면에 담겼다. 두 손 사이로 드러난 얼굴은 이목구비 없이 매끄러운 살결만 길게 뻗어 있었다.",
+      "숨을 멎고 도망친 골목 어귀에서 마주친 순찰원조차 “방금 본 게 이랬습니까?”라며 똑같이 매끈한 얼굴을 손으로 훑어 내렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/noppera-bo.webp",
+    "caption": "다케하라 슌센 판화 — 이목구비 없는 매끈한 얼굴의 놋페라보 도상 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "놋페라보(のっぺらぼう)와 한국의 달걀귀신은 눈·코·입이 전혀 없는 매끈한 얼굴로 행인을 공포에 빠뜨리는 동아시아의 대표적 무안면 괴이다.",
+          "뒷모습은 평범한 인간이나 흐릿한 소복 인영과 다를 바 없지만, 가까이 다가가 얼굴을 확인하는 순간 아무런 이목구비도 없는 달걀 같은 피부만 드러낸다는 공통 구조를 지닌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "일본어 ‘놋페라보’는 ‘매끈하고 평평한 모양’을 뜻하는 의태어 ‘놋페리’에서 비롯되었다. 한국의 ‘달걀귀신’은 매끄러운 타원형 윤곽을 달걀에 빗댄 표현으로, 두 전승의 직접적 전파 관계는 단정하기 어려우나 ‘인간 정체성의 핵심인 얼굴의 소실’이라는 보편적 공포를 공유한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "일본에서는 오소리(무지나)·여우·너구리의 둔갑 또는 독립 요괴로 묘사되며, 라프카디오 헌의 《괴담》 〈무지나〉처럼 피해자가 도망쳐 도움을 청한 인물마저 똑같이 얼굴을 지워 보이는 이중 반전 구조가 유명하다. 한국 구전에서는 후손 없이 죽어 제사를 못 받는 외로운 혼백이 얼굴을 잃고 떠돈다는 서사가 널리 알려져 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "간결하면서도 본능적 불쾌감(불쾌한 골짜기)을 자극하는 형상 덕분에 한국 공포 웹툰·방송·영화의 단골 귀신이자, 일본 《센과 치히로의 행방불명》의 가오나시와 현대 도시전설 《슬렌더맨》 같은 무안면 괴이 캐릭터의 문화적 선구로 꾸준히 언급된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Kwaidan: Mujina (Lafcadio Hearn)",
+        "url": "https://en.wikisource.org/wiki/Kwaidan:_Stories_and_Studies_of_Strange_Things/Mujina"
+      },
+      {
+        "label": "Wikimedia Commons — Masasumi Noppera-bo",
+        "url": "https://commons.wikimedia.org/wiki/File:Masasumi_Noppera-bo.jpg"
+      },
+      {
+        "label": "Wikipedia — Noppera-bō",
+        "url": "https://en.wikipedia.org/wiki/Noppera-b%C5%8D"
+      }
+    ]
+  }
+}

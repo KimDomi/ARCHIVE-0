@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "중세 이슬람 설화와 《천일야화》 등에서 진(Djinn)과 악령을 제압하고 구리 항아리에 봉인하는 권능의 매개인 인장 반지"
+    },
+    {
+      "targetId": "asmodeus",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《솔로몬의 유언》과 《탈무드》(기틴 68a)에서 솔로몬이 신의 이름이 새겨진 반지로 포박·사역한 대표 악령 왕으로 등장함"
     }
   ],
   "relatedIds": [
-    "djinn"
+    "djinn",
+    "asmodeus"
   ],
   "ready": true,
   "hidden": true,

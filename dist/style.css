@@ -1049,6 +1049,7 @@ main#main {
 }
 .view-label-mobile { display: inline; }
 .view-label-desktop { display: none; }
+.view-label-wide { display: none; }
 .filter-bar {
   display: flex;
   align-items: center;
@@ -3830,6 +3831,13 @@ html[data-pill="blue"] .colophon {
   }
 
   /* 2. Gallery grids (72 items/page divides evenly by 4 and 6) */
+  .view-label-mobile,
+  .view-label-desktop {
+    display: none;
+  }
+  .view-label-wide {
+    display: inline;
+  }
   .gallery-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;

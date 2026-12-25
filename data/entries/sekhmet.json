@@ -28,10 +28,24 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "고대 이집트 〈인류 파멸의 서〉 등에서 태양신 라의 분노한 ‘라의 눈(Eye of Ra)’ 화신으로서 호루스·우제트 눈 수호·파괴 신화권을 공유함"
+    },
+    {
+      "targetId": "bastet",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "초기 암사자 형상과 ‘라의 눈’ 성격을 공유하며, 사나운 파괴 면모(세크메트)와 온화한 수호 면모(바스테트)가 짝을 이룸"
+    },
+    {
+      "targetId": "hathor",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "〈인류 파멸의 서〉에서 태양신 라의 분노한 화신(‘라의 눈’)으로서 하토르와 전환·결합해 인류 심판 서사를 이룸"
     }
   ],
   "relatedIds": [
-    "eye-of-horus"
+    "eye-of-horus",
+    "bastet",
+    "hathor"
   ],
   "ready": true,
   "red": {

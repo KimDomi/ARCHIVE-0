@@ -26,8 +26,17 @@
     "spread": "인도 전역 및 동남아시아(라마키엔·와양)",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "ravana",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "6개월간 잠드는 거인 전사 쿰바카르나의 형이자 그를 깨워 전장에 내보낸 랑카의 군주"
+    }
+  ],
+  "relatedIds": [
+    "ravana"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/kumbhakarna.webp",

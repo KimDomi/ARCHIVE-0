@@ -22,8 +22,17 @@
     "spread": "영국·독일(이르리히트)·스칸디나비아·북미 전역 민속",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "jack-o-lantern",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "늪지 위 도깨비불 현상을 설명하던 아일랜드 민담 ‘구두쇠 잭’이 잭 오 랜턴 망령·등불 전승으로 직접 파생됨"
+    }
+  ],
+  "relatedIds": [
+    "jack-o-lantern"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

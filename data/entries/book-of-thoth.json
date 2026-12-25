@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "고대 이집트 《사자의 서》와 내세 마법 문헌에서 토트가 부서진 호루스의 눈을 치유·복원하고 신성 문자의 권능을 주관하는 신앙권을 공유함"
+    },
+    {
+      "targetId": "thoth",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "고대 이집트 문자·마법의 신 토트가 직접 집필했다는 전승에서 유래한 전설의 금서 두루마리"
     }
   ],
   "relatedIds": [
-    "eye-of-horus"
+    "eye-of-horus",
+    "thoth"
   ],
   "ready": true,
   "hidden": true,

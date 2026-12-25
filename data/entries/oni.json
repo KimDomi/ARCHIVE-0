@@ -5,10 +5,8 @@
   "nameEn": "Oni",
   "nameOrig": "鬼",
   "aliases": [
-    "슈텐도지",
     "적귀",
-    "청귀",
-    "Shuten-dōji"
+    "청귀"
   ],
   "region": "east-asia",
   "regionLabel": "JAPAN",
@@ -29,8 +27,17 @@
     "spread": "일본 전역의 절분(세쓰분) 의례 및 민담",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "shuten-doji",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "일본 대표 악귀 종족 오니 전승에서 가장 이름 높은 고유명사 두목 격 존재(슈텐도지)가 파생·특화됨"
+    }
+  ],
+  "relatedIds": [
+    "shuten-doji"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/oni.webp",
