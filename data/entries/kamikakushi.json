@@ -37,7 +37,7 @@
     "tengu"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/kamikakushi.webp",
     "epigraph": "대낮의 골목에서 불린 사람은 대답을 남기지 않는다.",

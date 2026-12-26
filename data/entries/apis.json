@@ -38,7 +38,7 @@
     "hathor"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/apis.webp",
     "epigraph": "이마의 흰 삼각형이 보이면 쇠문부터 열어둔다.",

@@ -43,7 +43,7 @@
     "huitzilopochtli"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/tlaloc.webp",
     "epigraph": "비구름은 늘 산꼭대기 돌부터 먼저 적신다.",

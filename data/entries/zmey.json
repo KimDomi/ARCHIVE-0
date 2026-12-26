@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/zmey.webp",
     "epigraph": "불을 뿜는 세 목이 꺾여야 연기가 가신다.",

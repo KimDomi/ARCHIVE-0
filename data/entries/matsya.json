@@ -37,7 +37,7 @@
     "varaha"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/matsya.webp",
     "epigraph": "강물이 불기 전에 뿔에 묶인 줄부터 당겨진다.",

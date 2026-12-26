@@ -24,7 +24,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/moloch.webp",
     "epigraph": "놋쇠의 팔이 달궈지면 북소리가 먼저 커졌다.",

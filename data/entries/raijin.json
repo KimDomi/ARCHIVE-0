@@ -39,7 +39,7 @@
     "fujin"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/raijin.webp",
     "epigraph": "북 고리가 둥글게 돌면 하늘이 먼저 갈라진다.",

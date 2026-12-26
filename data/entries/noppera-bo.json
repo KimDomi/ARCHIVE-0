@@ -78,7 +78,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/noppera-bo.webp",
     "epigraph": "돌아본 얼굴에 눈도 코도 입도 남아 있지 않았다.",

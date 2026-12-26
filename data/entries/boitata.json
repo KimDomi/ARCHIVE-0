@@ -39,7 +39,7 @@
     "curupira"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/boitata.webp",
     "epigraph": "불을 붙인 사람이 돌아가지 못할 때만 나타난다.",

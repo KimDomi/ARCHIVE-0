@@ -55,7 +55,7 @@
     "canopic-jars"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/horus.webp",
     "epigraph": "왕의 눈 하나는 해가 되고, 하나는 달이 된다.",

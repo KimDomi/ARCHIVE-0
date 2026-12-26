@@ -48,7 +48,7 @@
     "varaha"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/narasimha.webp",
     "epigraph": "안에서도 밖에서도, 낮에도 밤에도 죽지 않는다.",

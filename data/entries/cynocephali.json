@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/cynocephali.webp",
     "epigraph": "개가 옷을 입고 두 발로 섰다면 말부터 걸지 마라.",

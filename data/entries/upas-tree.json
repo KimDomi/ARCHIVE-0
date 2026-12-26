@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/upas-tree.webp",
     "epigraph": "그 그늘 아래엔 마른 뼈만 먼저 남는다.",

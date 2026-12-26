@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/sisiutl.webp",
     "epigraph": "양쪽 뱀 머리가 동시에 돌아볼 때 눈을 감지 마라.",

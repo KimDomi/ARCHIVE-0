@@ -34,7 +34,7 @@
     "ravana"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/hanuman.webp",
     "epigraph": "약초를 찾기 힘들면 산봉우리를 통째로 뽑는다.",

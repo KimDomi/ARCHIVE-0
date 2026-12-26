@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/minokawa.webp",
     "epigraph": "쇠날개가 하늘을 덮는 순간 낮이 끊긴다.",

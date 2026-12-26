@@ -48,7 +48,7 @@
     "seraphim"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/cherubim.webp",
     "epigraph": "네 개의 얼굴은 어느 쪽으로도 돌아서지 않는다.",

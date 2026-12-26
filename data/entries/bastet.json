@@ -47,7 +47,7 @@
     "mafdet"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/bastet.webp",
     "epigraph": "방울이 울리면 문턱 안쪽은 잠들지 않는다.",

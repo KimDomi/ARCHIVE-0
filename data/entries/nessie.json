@@ -31,7 +31,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/nessie.webp",
     "epigraph": "깊은 검은 호수 위엔 목 하나만 조용히 떠오른다.",

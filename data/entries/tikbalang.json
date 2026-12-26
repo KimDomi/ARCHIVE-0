@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/tikbalang.webp",
     "epigraph": "같은 나무가 세 번 보이면 겉옷부터 뒤집어 입어라.",

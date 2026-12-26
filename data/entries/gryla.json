@@ -38,7 +38,7 @@
     "yule-cat"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/gryla.webp",
     "epigraph": "자루가 무거워지면 산꼭대기 굴에서 불이 오른다.",

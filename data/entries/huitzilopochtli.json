@@ -52,7 +52,7 @@
     "tlaloc"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/huitzilopochtli.webp",
     "epigraph": "해가 다시 뜨는 대가는 식기 전에 바쳐야 한다.",

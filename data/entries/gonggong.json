@@ -37,7 +37,7 @@
     "xiangliu"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/gonggong.webp",
     "epigraph": "북서쪽 기둥이 꺾이면 물은 늘 동남으로 기운다.",

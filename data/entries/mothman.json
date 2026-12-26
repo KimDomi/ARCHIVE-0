@@ -25,7 +25,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/mothman.webp",
     "epigraph": "붉은 두 눈이 철교 위에 뜨면 쇠줄이 먼저 운다.",

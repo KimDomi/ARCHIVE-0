@@ -33,7 +33,7 @@
     "asmodeus"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/beelzebub.webp",
     "epigraph": "파리가 꼬이는 문턱엔 반드시 먼저 썩은 냄새가 든다.",

@@ -37,7 +37,7 @@
     "shesha"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/kaliya.webp",
     "epigraph": "새가 떨어지는 강굽이엔 검은 똬리가 잠겨 있다.",

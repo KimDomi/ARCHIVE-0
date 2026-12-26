@@ -38,7 +38,7 @@
     "flying-dutchman"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/st-elmos-fire.webp",
     "epigraph": "쇠기둥 끝의 푸른 불은 천둥이 오기 전에 켜진다.",

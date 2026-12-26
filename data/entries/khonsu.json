@@ -37,7 +37,7 @@
     "thoth"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/khonsu.webp",
     "epigraph": "달이 기우는 밤엔 잃어버린 닷새를 세지 마라.",

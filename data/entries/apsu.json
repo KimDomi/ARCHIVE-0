@@ -38,7 +38,7 @@
     "tiamat"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/apsu.webp",
     "epigraph": "잠든 담수 바닥을 깨운 건 늘 시끄러운 것들이다.",

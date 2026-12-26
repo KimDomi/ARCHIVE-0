@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/adze.webp",
     "epigraph": "방 안으로 들어온 불빛은 잡히기 전엔 꺼지지 않는다.",

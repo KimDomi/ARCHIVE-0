@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/sazae-oni.webp",
     "epigraph": "오래 묵은 껍데기 속엔 빈 바다만 들지 않았다.",

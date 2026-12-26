@@ -40,7 +40,7 @@
     "kaliya"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/shesha.webp",
     "epigraph": "세상이 꺼져도 바닥에 남은 똬리는 풀리지 않는다.",

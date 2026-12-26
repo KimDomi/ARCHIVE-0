@@ -40,7 +40,7 @@
     "beelzebub"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/asmodeus.webp",
     "epigraph": "일곱 번의 신방에서 불씨는 잿더미만 남겼다.",

@@ -46,7 +46,7 @@
     "yowie"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/yeti.webp",
     "epigraph": "만년설 능선의 발자국은 늘 사람보다 보폭이 넓다.",

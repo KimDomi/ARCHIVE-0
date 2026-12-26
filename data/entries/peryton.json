@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/peryton.webp",
     "epigraph": "사슴의 그림자가 사람으로 섰다면 돌아서라.",

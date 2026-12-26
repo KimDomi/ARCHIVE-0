@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/isonade.webp",
     "epigraph": "예고 없이 멎는 북서풍 뒤엔 늘 뱃전이 비어 있다.",

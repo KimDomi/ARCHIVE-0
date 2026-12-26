@@ -25,7 +25,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/karakasa.webp",
     "epigraph": "오래 버려진 기름종이 우산은 비 없는 밤에 뛴다.",

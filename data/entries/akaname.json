@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/akaname.webp",
     "epigraph": "비워 둔 욕실 바닥이 젖어 있을 땐 수채구멍부터 봐라.",

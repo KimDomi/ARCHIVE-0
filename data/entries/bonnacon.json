@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/bonnacon.webp",
     "epigraph": "말린 뿔 뒤에 진짜 무기가 숨어 있다.",

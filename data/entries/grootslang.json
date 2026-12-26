@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/grootslang.webp",
     "epigraph": "동굴 바닥이 젖어 있을 땐 불빛을 길게 비추지 마라.",

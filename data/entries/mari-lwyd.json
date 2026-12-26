@@ -25,7 +25,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/mari-lwyd.webp",
     "epigraph": "문밖의 노랫소리가 멎기 전엔 빗장을 풀지 마라.",

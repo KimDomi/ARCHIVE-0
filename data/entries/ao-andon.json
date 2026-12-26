@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ao-andon.webp",
     "epigraph": "백 번째 촛불이 꺼지면 행등 뒤에서 먼저 숨을 쉰다.",

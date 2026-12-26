@@ -37,7 +37,7 @@
     "domovoy"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/kikimora.webp",
     "epigraph": "빈 부엌의 물레 소리가 멈추면 새벽이 꺾인다.",

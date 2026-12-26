@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ittan-momen.webp",
     "epigraph": "바람 없는 밤하늘을 가로지르는 흰 천을 보지 마라.",

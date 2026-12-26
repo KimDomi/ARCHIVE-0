@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/cu-sith.webp",
     "epigraph": "세 번째 짖음이 울리기 전에 문부터 걸어 잠가라.",

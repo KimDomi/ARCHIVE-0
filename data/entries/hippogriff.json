@@ -34,7 +34,7 @@
     "griffin"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/hippogriff.webp",
     "epigraph": "독수리의 앞날개를 단 말은 땅에 머물지 않는다.",

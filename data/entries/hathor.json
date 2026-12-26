@@ -54,7 +54,7 @@
     "apis"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/hathor.webp",
     "epigraph": "해가 기우는 언덕엔 소의 뿔이 먼저 뜬다.",

@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/homunculus.webp",
     "epigraph": "깨진 유리 안엔 식은 연기 대신 손톱 자국이 남는다.",

@@ -3,7 +3,7 @@ import {
   REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
   TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=712f5011cc99';
+} from './entries.js?v=81d8eb45e511';
 import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=93164ddf1280';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';

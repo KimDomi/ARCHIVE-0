@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/jiufeng.webp",
     "epigraph": "아홉 부리가 따로 울면 같은 밤은 두 번 오지 않는다.",

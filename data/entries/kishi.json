@@ -31,7 +31,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/kishi.webp",
     "epigraph": "등을 보이지 않는 손님은 먼저 뒷모습부터 봐야 한다.",

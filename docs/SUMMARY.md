@@ -1505,3 +1505,13 @@
   - `node scripts/scripts-stats.mjs`: `Total: 450 | Visible: 270 | Hidden: 180 | Hold: 0 | ready=false: 0`
   - 메모리 스모크 테스트(`hold: true` 임시 토글): `hold_in_visible: false`, `hold_in_only: false`, `hold_in_hold: true`, `hold_in_all: true` (`PASS_HOLD_SMOKE`)
 - **후속**: 보류로 넘길 ID 목록 지정 시 각 `data/entries/<id>.json`에 `hidden: true`, `hold: true` (+ 선택 `holdReason`) 반영 후 `npm.cmd run build-data` → `npm.cmd run check`.
+
+## 2026-12-27 — `heqet`·`mafdet`·`wepwawet` 수인형 텍스트 정합성 보강
+- **목표**: `red/` 수인형 이미지와 `[레드]`·`[블루]` 본문·요약 간 불일치 해소 (`wepwawet` 직립 수인형↔"네 발" 불일치 수정, `mafdet`·`heqet` 설명 보강).
+- **변경**:
+  - `data/entries/heqet.json`: `summary`에 `또는 개구리 머리 여인` 명시.
+  - `data/entries/mafdet.json`: `[블루]` `개요`에 초기 동물 단독형과 함께 고대 이집트 도상의 고양잇과 머리 여인·여인 머리 짐승형 표현 병기 (Wilkinson, *The Complete Gods and Goddesses of Ancient Egypt*, p. 196 기준).
+  - `data/entries/wepwawet.json`: `[레드]`를 실제 이미지(`아마포 + 나무 지팡이 + 회색 늑대 머리 수인 + 모래 위 맨발 자국`)에 맞게 수정, `[블루]` `개요`에 아시우트·아비도스 부조 등의 직립 수인형 도상 병기.
+  - `dist/` 데이터 재생성 (`scripts-build-data.mjs --clean`, `v=f6ca8352f93a`) 및 `scripts-versions.mjs` 갱신.
+- **검증**: `npm.cmd run check` 전체 `PASS` (3개 테스트 스위트 통과).
+- **후속**: 기존 미커밋 작업(`v58.0`, `보류` 기능)과 함께 커밋·푸시 여부 결정 필요.

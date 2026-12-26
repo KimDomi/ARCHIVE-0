@@ -39,7 +39,7 @@
     "nure-onna"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ushi-oni.webp",
     "epigraph": "해안 바위 뒤엔 물웅덩이가 없는데도 비늘이 젖는다.",

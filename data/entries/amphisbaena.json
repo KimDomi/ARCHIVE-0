@@ -24,7 +24,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/amphisbaena.webp",
     "epigraph": "꼬리를 쫓아가는 뱀에겐 뒷면이 없다.",

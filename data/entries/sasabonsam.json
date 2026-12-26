@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/sasabonsam.webp",
     "epigraph": "밀림에서 고개를 들었을 땐 늘 너무 늦다.",

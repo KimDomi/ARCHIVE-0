@@ -48,7 +48,7 @@
     "khonsu"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/thoth.webp",
     "epigraph": "적히지 않은 심장은 저울에 올라가지 못한다.",

@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/tatzelwurm.webp",
     "epigraph": "바위 틈에서 고양이 울음이 나면 발을 멈춰라.",

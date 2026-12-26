@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/inugami.webp",
     "epigraph": "한 집안에 들인 개 혼은 대를 끊지 않고 남는다.",

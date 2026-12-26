@@ -38,7 +38,7 @@
     "vasuki"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/kurma.webp",
     "epigraph": "산이 가라앉지 않는 건 그 아래 등껍질이 넓어서다.",

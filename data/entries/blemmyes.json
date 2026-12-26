@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/blemmyes.webp",
     "epigraph": "어깨 위에 아무것도 없어도 가슴은 이쪽을 본다.",

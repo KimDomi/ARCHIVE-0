@@ -93,5 +93,7 @@
         "url": "https://en.wikipedia.org/wiki/Korean_dragon"
       }
     ]
-  }
+  },
+  "hidden": true,
+  "hold": true
 }

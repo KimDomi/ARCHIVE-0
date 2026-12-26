@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/dodomeki.webp",
     "epigraph": "남의 엽전을 만진 팔엔 씻어도 지워지지 않는 눈이 남는다.",

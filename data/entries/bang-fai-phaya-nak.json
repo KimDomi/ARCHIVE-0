@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/bang-fai-phaya-nak.webp",
     "epigraph": "강 위를 오르는 붉은 불은 소리를 내지 않는다.",

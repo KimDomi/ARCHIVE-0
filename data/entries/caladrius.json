@@ -27,7 +27,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/caladrius.webp",
     "epigraph": "하얀 새가 등을 돌리면 밤이 길어지지 않는다.",

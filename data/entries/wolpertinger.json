@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/wolpertinger.webp",
     "epigraph": "박제실 유리관에 갇힌 짐승이 눈을 돌렸다.",

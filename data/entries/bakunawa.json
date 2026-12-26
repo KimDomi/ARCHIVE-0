@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/bakunawa.webp",
     "epigraph": "달이 가려지면 냄비부터 두드려 소리를 키워라.",

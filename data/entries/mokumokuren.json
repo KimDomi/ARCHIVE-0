@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/mokumokuren.webp",
     "epigraph": "찢어진 창호지 구멍마다 시선이 비어 있지 않다.",

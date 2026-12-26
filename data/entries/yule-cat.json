@@ -34,7 +34,7 @@
     "gryla"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/yule-cat.webp",
     "epigraph": "새 옷을 받지 못한 문턱엔 겨울 고양이가 앉는다.",

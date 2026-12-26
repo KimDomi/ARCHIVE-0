@@ -25,7 +25,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/cetus.webp",
     "epigraph": "바위벽 아래 묶인 것이 끝날 때까지 파도는 멎지 않는다.",

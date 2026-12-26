@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/nang-tani.webp",
     "epigraph": "오색 천 묶인 바나나 줄기는 보름에 흔들린다.",

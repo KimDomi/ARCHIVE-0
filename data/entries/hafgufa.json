@@ -38,7 +38,7 @@
     "kraken"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/hafgufa.webp",
     "epigraph": "고요한 바다에 뜬 암초는 입을 벌려 고기 떼를 부른다.",

@@ -34,7 +34,7 @@
     "oni"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/shuten-doji.webp",
     "epigraph": "독을 탄 술잔을 비운 뒤에도 두목의 머리는 물었다.",

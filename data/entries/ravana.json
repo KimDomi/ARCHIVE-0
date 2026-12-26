@@ -48,7 +48,7 @@
     "hanuman"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ravana.webp",
     "epigraph": "열 개의 목을 잘라도 하나가 먼저 웃는다.",

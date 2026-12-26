@@ -38,7 +38,7 @@
     "raijin"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/fujin.webp",
     "epigraph": "검은 자루가 풀리기 전에 먼저 지붕이 들린다.",

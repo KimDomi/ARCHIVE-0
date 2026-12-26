@@ -44,7 +44,7 @@
     "matsya"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/varaha.webp",
     "epigraph": "잠긴 땅을 건져 올리는 건 두 개의 엄니다.",

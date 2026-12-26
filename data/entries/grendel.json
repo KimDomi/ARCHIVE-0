@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/grendel.webp",
     "epigraph": "쇠붙이가 통하지 않는 팔은 문틀에 걸려야 멈춘다.",

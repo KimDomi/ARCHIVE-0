@@ -24,7 +24,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ganesha.webp",
     "epigraph": "부러진 상아 하나는 끝내 다시 자라지 않았다.",

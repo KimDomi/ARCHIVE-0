@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/nut.webp",
     "epigraph": "별들이 매달린 건 빈 천장이 아니라 굽은 등허리다.",

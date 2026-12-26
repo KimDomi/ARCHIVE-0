@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/el-silbon.webp",
     "epigraph": "휘파람이 멀게 들릴수록 문고리부터 걸어 잠가라.",

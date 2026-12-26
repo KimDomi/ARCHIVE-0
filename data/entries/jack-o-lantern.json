@@ -34,7 +34,7 @@
     "will-o-the-wisp"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/jack-o-lantern.webp",
     "epigraph": "꺼지지 않는 숯덩이는 순무 속에서 아직도 길을 헤맨다.",

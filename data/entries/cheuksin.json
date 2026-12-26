@@ -31,7 +31,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/cheuksin.webp",
     "epigraph": "문 두드리는 헛기침 없이는 문을 열지 않는다.",

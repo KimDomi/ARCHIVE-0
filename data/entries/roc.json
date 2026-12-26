@@ -94,5 +94,8 @@
         "url": "https://en.wikipedia.org/wiki/Roc_(mythology)"
       }
     ]
-  }
+  },
+  "hidden": true,
+  "hold": true,
+  "aliases": []
 }

@@ -45,7 +45,7 @@
     "feilian"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/chiyou.webp",
     "epigraph": "안개가 짙어지면 쇠 두드리는 소리가 하늘을 가린다.",

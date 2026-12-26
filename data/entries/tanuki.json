@@ -38,7 +38,7 @@
     "kitsune"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/tanuki.webp",
     "epigraph": "달 밝은 밤 배 두드리는 소리는 길을 잃게 만든다.",

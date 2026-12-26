@@ -46,7 +46,7 @@
     "yeti"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/yowie.webp",
     "epigraph": "비 온 뒤 유칼립투스 진흙엔 신발 자국이 하나도 없다.",

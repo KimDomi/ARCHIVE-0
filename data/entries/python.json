@@ -81,5 +81,7 @@
         "url": "https://commons.wikimedia.org/wiki/File:Apollo_dan_Pithon.jpg"
       }
     ]
-  }
+  },
+  "hidden": true,
+  "hold": true
 }

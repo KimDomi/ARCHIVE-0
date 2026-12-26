@@ -34,7 +34,7 @@
     "satyr"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/pan.webp",
     "epigraph": "정오의 산에서 울린 고함엔 발원이 없었다.",

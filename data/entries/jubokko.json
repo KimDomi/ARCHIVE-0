@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/jubokko.webp",
     "epigraph": "옛 격전지의 나무는 수액 대신 붉은 피를 흘린다.",

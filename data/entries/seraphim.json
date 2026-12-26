@@ -40,7 +40,7 @@
     "cherubim"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/seraphim.webp",
     "epigraph": "두 날개로 얼굴을 가리고 두 날개로 발을 감춘다.",

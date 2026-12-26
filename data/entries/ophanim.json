@@ -40,7 +40,7 @@
     "cherubim"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ophanim.webp",
     "epigraph": "꺾이지 않고 모든 방향으로 굴러가는 것은 바퀴만이 아니다.",

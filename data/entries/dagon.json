@@ -38,7 +38,7 @@
     "kulullu"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/dagon.webp",
     "epigraph": "무너진 신전 바닥엔 머리와 두 손목만 남았다.",

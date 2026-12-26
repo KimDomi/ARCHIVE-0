@@ -28,7 +28,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/amaru.webp",
     "epigraph": "산맥의 바위가 갈라질 땐 두 갈래 비늘이 먼저 솟는다.",

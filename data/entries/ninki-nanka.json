@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/ninki-nanka.webp",
     "epigraph": "맹그로브 뿌리 사이에서 번쩍이는 건 햇빛이 아니다.",

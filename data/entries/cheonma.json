@@ -79,5 +79,6 @@
       }
     ]
   },
-  "hidden": true
+  "hidden": true,
+  "hold": true
 }

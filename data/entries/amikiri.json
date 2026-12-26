@@ -30,7 +30,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/amikiri.webp",
     "epigraph": "밤사이 모기장이 갈라졌다면 가위부터 치워라.",

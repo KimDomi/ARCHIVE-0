@@ -40,7 +40,7 @@
     "tiangou"
   ],
   "ready": true,
-  "hidden": true,
+  "hidden": false,
   "red": {
     "image": "media/red/bul-gae.webp",
     "epigraph": "해가 검게 파여 가는 밤엔 어둠의 개가 짖는다.",
