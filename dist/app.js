@@ -3,7 +3,7 @@ import {
   REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
   TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=81d8eb45e511';
+} from './entries.js?v=f96585305c66';
 import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=93164ddf1280';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
@@ -904,16 +904,23 @@ function shouldAnimate() {
 }
 
 let vhsTimer = null;
+let vhsRaf = 0;
 function triggerVhsTransition() {
   if (!shouldAnimate()) return;
   const ov = document.getElementById('vhs-overlay');
   if (!ov) return;
   ov.classList.remove('active');
-  void ov.offsetWidth;
-  ov.classList.add('active');
+  if (vhsRaf) cancelAnimationFrame(vhsRaf);
   clearTimeout(vhsTimer);
-  vhsTimer = setTimeout(() => ov.classList.remove('active'), 200);
+  vhsRaf = requestAnimationFrame(() => {
+    vhsRaf = 0;
+    ov.classList.add('active');
+    vhsTimer = setTimeout(() => ov.classList.remove('active'), 240);
+  });
 }
+
+let pendingDetailEnterDir = null;
+let detailEnterTimer = 0;
 
 // Smooth theme crossfade & segmented FLIP slide
 let themeSwitchTimer = 0;
@@ -2224,6 +2231,15 @@ function renderDetailView(main) {
   trackSurveillanceVisit(entry);
   requestAnimationFrame(() => { updateSurveillanceStrip(); resetSurveillanceIdle(); });
   const showPageHint = shouldShowPageHint(entry.id, orderedList);
+  const enterDir = (shouldAnimate() && !document.hidden) ? pendingDetailEnterDir : null;
+  pendingDetailEnterDir = null;
+  const enterClass = enterDir === 'next'
+    ? ' is-enter-next'
+    : enterDir === 'prev'
+      ? ' is-enter-prev'
+      : enterDir === 'open'
+        ? ' is-enter-open'
+        : '';
   const pageHintBtnHtml = showPageHint
     ? `<div class="page-gesture-guide" aria-hidden="true">
         <span class="pgg-swipe">
@@ -2254,7 +2270,7 @@ function renderDetailView(main) {
     const redImg = entry.red.image;
     const redLoading = redImg && !loadedImageSrcs.has(redImg) ? ' data-img-loading="1"' : '';
     main.innerHTML = `
-      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
+      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}${enterClass}">
         <article>
           <div class="red-hero-wrap${redImg ? '' : ' is-empty'}"${redLoading}>
             ${redImg ? `
@@ -2299,7 +2315,7 @@ function renderDetailView(main) {
     const isMultiBlue = bluePlates.length > 1;
     const blueSwitcherHtml = renderBluePlateSwitcherHtml(entry.id, bluePlates.length, blueIdx);
     main.innerHTML = `
-      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
+      <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}${enterClass}">
         <article class="blue-wrap">
           <div class="blue-header">
             <h1 class="blue-title">${escapeHtml(entry.nameKo)}<span class="blue-orig">[${escapeHtml(getDisplayOrig(entry))}]</span></h1>
@@ -2326,6 +2342,14 @@ function renderDetailView(main) {
         ${pageHintBtnHtml}
       </section>
     `;
+  }
+  if (enterClass) {
+    if (detailEnterTimer) clearTimeout(detailEnterTimer);
+    detailEnterTimer = setTimeout(() => {
+      detailEnterTimer = 0;
+      const pageEl = main.querySelector?.('.entry-detail-page');
+      pageEl?.classList?.remove('is-enter-next', 'is-enter-prev', 'is-enter-open');
+    }, 260);
   }
   if (detailReady) attachReadSentinel();
 }
@@ -2981,7 +3005,7 @@ function drawNextRandomEntry() {
   }
   if (randomHistoryIndex < randomHistory.length - 1) {
     randomHistoryIndex += 1;
-    openEntry(randomHistory[randomHistoryIndex], true, true);
+    openEntry(randomHistory[randomHistoryIndex], settings.pillMode === 'red', true, 'next');
     return;
   }
   queuedRandomNextId = null;
@@ -2989,7 +3013,7 @@ function drawNextRandomEntry() {
   if (!picked) return;
   randomHistory.push(picked.id);
   randomHistoryIndex = randomHistory.length - 1;
-  openEntry(picked.id, true, true);
+  openEntry(picked.id, settings.pillMode === 'red', true, 'next');
 }
 
 function stepPrevRandomEntry() {
@@ -2998,7 +3022,7 @@ function stepPrevRandomEntry() {
     return false;
   }
   randomHistoryIndex -= 1;
-  openEntry(randomHistory[randomHistoryIndex], true, true);
+  openEntry(randomHistory[randomHistoryIndex], settings.pillMode === 'red', true, 'prev');
   return true;
 }
 
@@ -3015,10 +3039,11 @@ function findListEntryCard(entryId) {
   return targetEl?.closest?.('.entry-row, .plate-tile') || targetEl || null;
 }
 
-function openEntry(id, withTransition = false, pushHistory = true) {
+function openEntry(id, withTransition = false, pushHistory = true, enterDir = null) {
   const resolvedId = LEGACY_ENTRY_ID_MAP[id] || id;
   if (!isEntryAccessible(ENTRY_MAP.get(resolvedId))) return;
   const wasInList = !app.activeEntryId && app.activeTab === 'index';
+  const prevId = app.activeEntryId;
   if (wasInList) capturePillScrolls();
   if (!app.activeEntryId && app.activeTab in tabScrollY) {
     tabScrollY[app.activeTab] = window.scrollY || 0;
@@ -3026,6 +3051,7 @@ function openEntry(id, withTransition = false, pushHistory = true) {
   const sourceTop = wasInList ? findListEntryCard(resolvedId)?.getBoundingClientRect?.()?.top : null;
   app.activeEntryId = resolvedId;
   app.currentId = resolvedId;
+  pendingDetailEnterDir = enterDir || (wasInList ? 'open' : (prevId && prevId !== resolvedId ? 'next' : null));
   if (app.activeTab in tabEntryIds) {
     tabEntryIds[app.activeTab] = resolvedId;
     if (wasInList) {
@@ -3701,7 +3727,8 @@ document.addEventListener('click', (event) => {
   } else if (action === 'nav-entry') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     markPageHintSeen();
-    openEntry(actionEl.dataset.entryId, settings.pillMode === 'red');
+    const enterDir = (actionEl.classList?.contains('prev') || actionEl.classList?.contains('is-prev')) ? 'prev' : 'next';
+    openEntry(actionEl.dataset.entryId, settings.pillMode === 'red', true, enterDir);
   } else if (action === 'close-detail') {
     suppressDetailFabReveal(180);
     closeEntryPage();
@@ -4144,31 +4171,118 @@ function navigateEntryRelative(delta) {
   const next = ordered[idx + delta];
   if (!next) return false;
   markPageHintSeen();
-  openEntry(next.id, settings.pillMode === 'red');
+  openEntry(next.id, settings.pillMode === 'red', true, delta > 0 ? 'next' : 'prev');
   return true;
+}
+
+function canNavigateEntryRelative(delta) {
+  if (!app.activeEntryId) return false;
+  if (app.activeTab === 'random') {
+    return delta > 0 ? getRandomFilteredPool().length > 0 : randomHistoryIndex > 0;
+  }
+  const ordered = getOrderedReadyEntries(app.currentId);
+  if (ordered.length < 2) return false;
+  const idx = ordered.findIndex((e) => e.id === app.currentId);
+  if (idx < 0) return false;
+  return Boolean(ordered[idx + delta]);
 }
 
 let swipeStartX = null;
 let swipeStartY = null;
+let swipeAxis = null; // null | 'x' | 'y'
+let swipePageEl = null;
+let swipeArticleEl = null;
+let swipeSettleTimer = 0;
+
+function clearSwipeDragState(settle = false) {
+  const page = swipePageEl;
+  const art = swipeArticleEl;
+  swipeStartX = null;
+  swipeStartY = null;
+  swipeAxis = null;
+  swipePageEl = null;
+  swipeArticleEl = null;
+  if (!page || !art) return;
+  if (swipeSettleTimer) { clearTimeout(swipeSettleTimer); swipeSettleTimer = 0; }
+  page.classList.remove('is-swipe-dragging');
+  if (settle && shouldAnimate()) {
+    page.classList.add('is-swipe-settle');
+    art.style.transform = 'translate3d(0, 0, 0)';
+    art.style.opacity = '1';
+    swipeSettleTimer = setTimeout(() => {
+      swipeSettleTimer = 0;
+      page.classList.remove('is-swipe-settle');
+      art.style.transform = '';
+      art.style.opacity = '';
+    }, 220);
+  } else {
+    page.classList.remove('is-swipe-settle');
+    art.style.transform = '';
+    art.style.opacity = '';
+  }
+}
 
 document.addEventListener('touchstart', (event) => {
   if (isOverlayOpen() || !app.activeEntryId) return;
+  if (event?.touches && event.touches.length !== 1) {
+    clearSwipeDragState(true);
+    return;
+  }
   if (isInteractiveInput(event?.target)) return;
   const touch = event?.changedTouches?.[0] || event?.touches?.[0];
   if (!touch) return;
+  if (swipeSettleTimer) { clearTimeout(swipeSettleTimer); swipeSettleTimer = 0; }
   swipeStartX = touch.clientX;
   swipeStartY = touch.clientY;
+  swipeAxis = null;
+  swipePageEl = mainEl?.querySelector?.('.entry-detail-page') || null;
+  swipeArticleEl = swipePageEl?.querySelector?.(':scope > article') || null;
+  if (swipePageEl && swipeArticleEl) {
+    swipePageEl.classList.remove('is-swipe-settle');
+    swipeArticleEl.style.transform = '';
+    swipeArticleEl.style.opacity = '';
+  }
 }, { passive: true });
 
 document.addEventListener('touchmove', (event) => {
   if (swipeStartX === null || swipeStartY === null) return;
-  if (isOverlayOpen() || !app.activeEntryId) return;
+  if (isOverlayOpen() || !app.activeEntryId) {
+    clearSwipeDragState(false);
+    return;
+  }
   const touch = event?.changedTouches?.[0] || event?.touches?.[0];
   if (!touch) return;
-  const dx = Math.abs(touch.clientX - swipeStartX);
-  const upDelta = swipeStartY - touch.clientY;
-  if (upDelta > 14 && upDelta > dx * 1.2) {
-    revealDetailFabsOnScroll();
+  const rawDx = touch.clientX - swipeStartX;
+  const rawDy = touch.clientY - swipeStartY;
+  const absDx = Math.abs(rawDx);
+  const absDy = Math.abs(rawDy);
+
+  if (!swipeAxis && (absDx > 8 || absDy > 8)) {
+    if (absDy >= absDx * 1.1) {
+      swipeAxis = 'y';
+    } else if (absDx > absDy * 1.2) {
+      swipeAxis = 'x';
+    }
+  }
+
+  if (swipeAxis === 'y') {
+    const upDelta = -rawDy;
+    if (upDelta > 14 && upDelta > absDx * 1.2) {
+      revealDetailFabsOnScroll();
+    }
+    return;
+  }
+
+  if (swipeAxis === 'x' && swipePageEl && swipeArticleEl && shouldAnimate()) {
+    const delta = rawDx < 0 ? 1 : -1;
+    const canGo = canNavigateEntryRelative(delta);
+    const maxOffset = canGo ? 96 : 24;
+    const damp = canGo ? 0.52 : 0.22;
+    const offset = Math.max(-maxOffset, Math.min(maxOffset, rawDx * damp));
+    const opacity = canGo ? Math.max(0.62, 1 - Math.abs(offset) / 260) : Math.max(0.88, 1 - Math.abs(offset) / 220);
+    swipePageEl.classList.add('is-swipe-dragging');
+    swipeArticleEl.style.transform = `translate3d(${offset.toFixed(1)}px, 0, 0)`;
+    swipeArticleEl.style.opacity = opacity.toFixed(3);
   }
 }, { passive: true });
 
@@ -4176,20 +4290,34 @@ document.addEventListener('touchend', (event) => {
   if (swipeStartX === null || swipeStartY === null) return;
   const startX = swipeStartX;
   const startY = swipeStartY;
-  swipeStartX = null;
-  swipeStartY = null;
-  if (isOverlayOpen() || !app.activeEntryId) return;
+  const axis = swipeAxis;
+  if (isOverlayOpen() || !app.activeEntryId) {
+    clearSwipeDragState(false);
+    return;
+  }
   const touch = event?.changedTouches?.[0];
-  if (!touch) return;
+  if (!touch) {
+    clearSwipeDragState(true);
+    return;
+  }
   const dx = touch.clientX - startX;
   const dy = touch.clientY - startY;
-  if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.25) {
-    if (dx < 0) {
-      if (!navigateEntryRelative(1)) showToast('마지막 항목입니다.');
+  if (axis !== 'y' && Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+    const moved = dx < 0 ? navigateEntryRelative(1) : navigateEntryRelative(-1);
+    if (moved) {
+      clearSwipeDragState(false);
     } else {
-      if (!navigateEntryRelative(-1)) showToast('첫 번째 항목입니다.');
+      clearSwipeDragState(true);
+      showToast(dx < 0 ? '마지막 항목입니다.' : '첫 번째 항목입니다.');
     }
+    return;
   }
+  clearSwipeDragState(axis === 'x');
+}, { passive: true });
+
+document.addEventListener('touchcancel', () => {
+  if (swipeStartX === null && !swipePageEl) return;
+  clearSwipeDragState(swipeAxis === 'x');
 }, { passive: true });
 
 let mouseDownX = null;

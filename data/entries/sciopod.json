@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": false,
+  "hidden": true,
   "red": {
     "image": "media/red/sciopod.webp",
     "epigraph": "한낮 사막의 그늘은 때때로 사람의 발바닥이다.",

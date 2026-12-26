@@ -29,7 +29,7 @@
   "relations": [],
   "relatedIds": [],
   "ready": true,
-  "hidden": false,
+  "hidden": true,
   "red": {
     "image": "media/red/aker.webp",
     "epigraph": "등을 맞댄 두 사자 사이로 어제와 내일이 지나간다.",
@@ -78,5 +78,6 @@
         "url": "https://en.wikipedia.org/wiki/Aker_(deity)"
       }
     ]
-  }
+  },
+  "hold": true
 }

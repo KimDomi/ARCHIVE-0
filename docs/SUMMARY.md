@@ -1515,3 +1515,17 @@
   - `dist/` 데이터 재생성 (`scripts-build-data.mjs --clean`, `v=f6ca8352f93a`) 및 `scripts-versions.mjs` 갱신.
 - **검증**: `npm.cmd run check` 전체 `PASS` (3개 테스트 스위트 통과).
 - **후속**: 기존 미커밋 작업(`v58.0`, `보류` 기능)과 함께 커밋·푸시 여부 결정 필요.
+
+## 2026-12-27 — 상세페이지 전환 애니메이션 개선 (옵션 B)
+- **목표**: 모바일에서 `feTurbulence` SVG 노이즈 + `25ms` 급상승(`opacity: 1`) + `void ov.offsetWidth` 강제 리플로우로 인해 깜빡이며 끊기던 상세페이지 전환을 부드럽게 개선하고 터치 스와이프 손가락 추종 추가.
+- **변경**:
+  - `dist/style.css`:
+    - `#vhs-overlay`: `feTurbulence` 및 `steps(1, end)` 제거, 순수 CSS 스캔라인 + 부드러운 `cubic-bezier(0.22, 1, 0.36, 1)` 커브로 교체. 피크 투명도 대폭 완화(`0.34`, `@media (pointer: coarse)` 모바일 `0.22`).
+    - `.entry-detail-page`: `overflow-x: clip`, `> article`에 `touch-action: pan-y pinch-zoom` 추가, 방향성 진입 애니메이션(`.is-enter-next` / `.is-enter-prev` / `.is-enter-open`, 200~220ms) 및 스와이프 드래그·복귀 상태(`.is-swipe-dragging` / `.is-swipe-settle`) 추가.
+  - `dist/app.js`:
+    - `triggerVhsTransition()`: `void ov.offsetWidth` 강제 리플로우 제거 → `requestAnimationFrame`으로 재시작.
+    - `openEntry()` / `renderDetailView()` / `drawNextRandomEntry()` / `stepPrevRandomEntry()` / `nav-entry` / `navigateEntryRelative()`: 방향성 진입 클래스(`open`/`next`/`prev`) 연결 및 260ms 후 자동 제거(`document.hidden` 및 `shouldAnimate()` 가드 포함). 랜덤 이동 시 `blue` 모드에서 VHS 오버레이가 뜨던 불필요한 호출도 `settings.pillMode === 'red'`로 정리.
+    - `touchstart` / `touchmove` / `touchend` / `touchcancel`: 가로/세로 축 잠금(`swipeAxis`) 기반 실시간 `translate3d`+`opacity` 드래그 추종, 경계 러버밴드(`24px`), 임계치 미달/경계 시 부드러운 탄성 복귀.
+  - `dist/index.html`: `scripts/scripts-versions.mjs`로 자산 버전 해시 갱신.
+- **검증**: `node --check` 전 파일 통과, `npm.cmd run check` 테스트 3종 `PASS` (`356 entries`), CSS 중괄호 밸런스(`810/810`) 및 `#vhs-overlay` 내 `feTurbulence`·`void ov.offsetWidth` 제거 확인.
+- **참고/후속**: 정적 `.red-hero-wrap` 그레인(`style.css:3853`)에는 `feTurbulence(numOctaves=3)` + `mix-blend-mode: overlay`가 남아 있음(실기기 스와이프 중 미세 버벅임이 느껴지면 후속 경량화 대상). 실제 모바일 실기기 체감 확인 및 커밋·푸시 대기.

@@ -144,7 +144,7 @@ html[data-animations="off"] #btn-toggle-anim .setting-switch-thumb {
 }
 html[data-pill="red"] .grain-overlay { opacity: 0.45; }
 
-/* 180ms GPU-composited VHS static & tracking transition */
+/* Smooth GPU-composited VHS static & tracking transition (no heavy SVG feTurbulence) */
 #vhs-overlay {
   pointer-events: none;
   position: fixed;
@@ -152,68 +152,64 @@ html[data-pill="red"] .grain-overlay { opacity: 0.45; }
   z-index: 90;
   opacity: 0;
   overflow: hidden;
-  background: rgba(5, 6, 8, 0.22);
+  background: rgba(5, 6, 8, 0.14);
   will-change: opacity;
 }
 #vhs-overlay::before {
   content: "";
   position: absolute;
-  inset: -12px -16px;
-  background-image:
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.1) 0 1px,
-      transparent 1px 2px,
-      rgba(0, 0, 0, 0.28) 2px 3px,
-      transparent 3px 5px
-    ),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.35 1.6' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.92 0 0 0 0 0.95 0 0 0 0 0.93 0.78 0 0 0 -0.27'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 100% 5px, 180px 120px;
+  inset: -8px 0;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.06) 0 1px,
+    transparent 1px 2px,
+    rgba(0, 0, 0, 0.16) 2px 3px,
+    transparent 3px 5px
+  );
+  background-size: 100% 5px;
   will-change: transform;
 }
 #vhs-overlay::after {
   content: "";
   position: absolute;
-  left: -6%;
-  right: -6%;
+  left: -4%;
+  right: -4%;
   top: 0;
-  height: 22%;
+  height: 18%;
   transform: translate3d(0, -120%, 0);
   background: linear-gradient(
     180deg,
     transparent 0%,
-    rgba(220, 38, 38, 0.2) 24%,
-    rgba(225, 232, 228, 0.32) 45%,
-    rgba(255, 255, 255, 0.44) 50%,
-    rgba(96, 165, 250, 0.18) 72%,
+    rgba(220, 38, 38, 0.10) 28%,
+    rgba(225, 232, 228, 0.14) 50%,
+    rgba(96, 165, 250, 0.09) 72%,
     transparent 100%
   );
   will-change: transform;
 }
-#vhs-overlay.active { animation: vhsFade 180ms ease-out forwards; }
-#vhs-overlay.active::before { animation: vhsNoise 180ms steps(1, end) forwards; }
-#vhs-overlay.active::after { animation: vhsBar 180ms linear forwards; }
+#vhs-overlay.active { animation: vhsFade 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+#vhs-overlay.active::before { animation: vhsNoise 220ms ease-out forwards; }
+#vhs-overlay.active::after { animation: vhsBar 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
 @keyframes vhsFade {
   0% { opacity: 0; }
-  14% { opacity: 1; }
-  52% { opacity: 0.92; }
+  32% { opacity: 0.34; }
   100% { opacity: 0; }
 }
 @keyframes vhsNoise {
-  0% { transform: translate3d(0, 0, 0); }
-  18% { transform: translate3d(-9px, 4px, 0); }
-  36% { transform: translate3d(11px, -6px, 0); }
-  54% { transform: translate3d(-7px, -3px, 0); }
-  72% { transform: translate3d(8px, 5px, 0); }
-  90% { transform: translate3d(-4px, 2px, 0); }
-  100% { transform: translate3d(0, 0, 0); }
+  0% { transform: translate3d(0, -3px, 0); }
+  100% { transform: translate3d(0, 3px, 0); }
 }
 @keyframes vhsBar {
   0% { transform: translate3d(0, -120%, 0); }
-  25% { transform: translate3d(-1.5%, 45%, 0); }
-  50% { transform: translate3d(1.5%, 200%, 0); }
-  75% { transform: translate3d(-1%, 360%, 0); }
-  100% { transform: translate3d(0, 520%, 0); }
+  100% { transform: translate3d(0, 560%, 0); }
+}
+@media (pointer: coarse) {
+  #vhs-overlay.active { animation-name: vhsFadeMobile; }
+  @keyframes vhsFadeMobile {
+    0% { opacity: 0; }
+    35% { opacity: 0.22; }
+    100% { opacity: 0; }
+  }
 }
 
 /* Slim Header */
@@ -435,12 +431,44 @@ main#main {
   display: flex;
   flex-direction: column;
   min-height: 0;
+  overflow-x: clip;
 }
 .entry-detail-page > article {
   flex: 1;
   display: flex;
   flex-direction: column;
   min-height: 0;
+  touch-action: pan-y pinch-zoom;
+}
+.entry-detail-page.is-enter-next > article {
+  animation: detailEnterNext 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.entry-detail-page.is-enter-prev > article {
+  animation: detailEnterPrev 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.entry-detail-page.is-enter-open > article {
+  animation: detailEnterOpen 200ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.entry-detail-page.is-swipe-dragging > article {
+  will-change: transform, opacity;
+  animation: none !important;
+  transition: none !important;
+}
+.entry-detail-page.is-swipe-settle > article {
+  animation: none !important;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease !important;
+}
+@keyframes detailEnterNext {
+  from { opacity: 0; transform: translate3d(18px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes detailEnterPrev {
+  from { opacity: 0; transform: translate3d(-18px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes detailEnterOpen {
+  from { opacity: 0; transform: translate3d(0, 10px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
 .read-sentinel { height: 1px; margin-top: 24px; }
 
