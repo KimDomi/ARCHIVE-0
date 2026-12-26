@@ -1,0 +1,85 @@
+{
+  "id": "ittan-momen",
+  "no": 407,
+  "nameKo": "잇탄모멘",
+  "nameEn": "Ittan-momen",
+  "nameOrig": "一反木綿",
+  "aliases": [
+    "일단목면"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "정령",
+    "괴담"
+  ],
+  "summary": "길이 10미터가 넘는 좁고 흰 무명 천 조각이 밤하늘을 팔랑거리며 날아다니다 행인의 목과 얼굴을 휘감아 질식시킨다는 일본 가고시마 민속 요괴.",
+  "culture": [
+    "일본 규슈 가고시마현(오스미 반도) 구전 요괴 민속"
+  ],
+  "origin": {
+    "firstRecorded": "무로마치 시대 도사 미쓰노부 《백귀야행 에마키》 유사 기물 및 20세기 초 가고시마 민속 채록",
+    "culture": "일본 서남부 야간 강풍·비행 천 조각 괴이 민담",
+    "spread": "일본 전역 요괴 도감 및 현대 애니메이션·만화",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/ittan-momen.webp",
+    "epigraph": "바람 없는 밤하늘을 가로지르는 흰 천을 보지 마라.",
+    "paragraphs": [
+      "길가에 쓰러진 행인의 목 둘레엔 거친 직물 마찰 자국이 선명했다. 주변엔 떨어진 빨랫감도 바람 한 점의 흔적도 없었다.",
+      "같은 시각 외곽 골목을 지나간 차량 블랙박스를 천천히 돌려 보면, 가로등 바로 위로 폭 한 뼘, 길이 십 미터쯤 되는 흰 무명 천이 날개 없이 곧게 펴진 채 미끄러져 내려온다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ittan-momen.webp",
+    "caption": "무로마치 시대 도사 미쓰노부 《백귀야행 에마키》 계통 회화 — 펄럭이는 천 형태의 기물 요괴 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "잇탄모멘(一反木綿, 일단목면)은 일본 가고시마현 오스미 반도 일대에서 전해지는 비행형 요괴다.",
+          "이름 그대로 기모노 한 벌을 짓는 ‘1탄(폭 약 30cm, 길이 약 10~12m)’ 크기의 긴 흰 무명 천이 바람 없이도 밤하늘을 펄럭이며 날아다니는 기이한 모습을 띤다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "가고시마 기모츠키 일대에서 구전되던 지역 요괴로, 해 질 녘 집으로 돌아가는 사람의 얼굴이나 목을 칭칭 감아 질식시키거나 공중으로 끌고 올라간다고 알려졌다. 옛 《백귀야행 에마키》 속 팔랑거리는 천 조각 요괴 도상과 후대 시각적으로 결합되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "어두운 논길이나 마을 어귀에서 갑자기 흰 천이 휘감기면 칼이나 쇠붙이로 베어 내야 벗어날 수 있다고 전해졌다. 실제로 목격한 이들이 이를 휘두르던 중 천 조각은 붉은 피 같은 얼룩을 남긴 채 하늘로 사라졌다는 각편도 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "원전의 위협적인 질식 전승과 달리 미즈키 시게루의 만화 《게게게의 키타로》에서 사투리를 쓰는 유쾌한 하늘 탈것으로 묘사되며 전국적 인기 요괴가 되었고, 이후 《요괴워치》·《동방》·각종 게임에서도 자주 인용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "International Research Center for Japanese Studies (Nichibunken) — Yōkai Database",
+        "url": "https://www.nichibun.ac.jp/en/"
+      },
+      {
+        "label": "Wikimedia Commons — Cloth-like monster (Mitsunobu tradition)",
+        "url": "https://commons.wikimedia.org/wiki/File:Mitsunobu_cloth-like_monster.jpg"
+      },
+      {
+        "label": "Wikipedia — Ittan-momen",
+        "url": "https://en.wikipedia.org/wiki/Ittan-momen"
+      }
+    ]
+  }
+}

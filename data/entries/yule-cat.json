@@ -22,8 +22,17 @@
     "spread": "아이슬란드 전역 및 현대 북유럽 겨울 괴담",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "gryla",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "아이슬란드 겨울 민속에서 산악 거인 마녀 그릴라가 기르는 식인 고양이로 전해짐"
+    }
+  ],
+  "relatedIds": [
+    "gryla"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

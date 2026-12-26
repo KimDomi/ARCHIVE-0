@@ -1,0 +1,82 @@
+{
+  "id": "sisiutl",
+  "no": 460,
+  "nameKo": "시시우틀",
+  "nameEn": "Sisiutl",
+  "nameOrig": "Sisiutl",
+  "aliases": [
+    "쌍두 바다 뱀"
+  ],
+  "region": "americas",
+  "regionLabel": "NORTH AMERICA",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "드래곤",
+    "수생",
+    "변신"
+  ],
+  "summary": "가운데에 인간의 얼굴, 양끝에 뿔 달린 두 개의 뱀 머리를 지닌 채 시선만으로 상대를 돌로 굳게 한다는 북미 태평양 북서부 원주민의 쌍두 바다 뱀.",
+  "culture": [
+    "북미 태평양 북서부 콰콰카와크(Kwakwaka'wakw) 원주민 신화"
+  ],
+  "origin": {
+    "firstRecorded": "콰콰카와크족 구전·목조 의례 가면 및 프란츠 보아스 민족지 기록(19세기 말)",
+    "culture": "북미 북서부 해안 부족 수호령·변신·전사 입문 신앙",
+    "spread": "캐나다 브리티시컬럼비아 해안 및 북미 박물관 전시",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/sisiutl.webp",
+    "epigraph": "양쪽 뱀 머리가 동시에 돌아볼 때 눈을 감지 마라.",
+    "paragraphs": [
+      "해안 동굴 수색 대원 한 명이 몸이 뻣뻣하게 굳은 채 구조됐다. 체온은 정상이었으나 양손가락이 펴지지 않았고, 동공이 정면 한 곳만 응시하고 있었다.",
+      "물속 갯바위 너머엔 가운데 사람 얼굴이 박힌 양머리 검은 뱀이 뿔 달린 주둥이 둘을 동시에 바깥으로 벌린 채 헤엄쳐 사라졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/sisiutl.webp",
+    "caption": "콰콰카와크(Kwakwaka'wakw) 원주민의 목조 변신 가면 — 가운데 인간 얼굴 양옆으로 두 마리 뿔 달린 뱀 머리가 대칭으로 뻗은 시시우틀 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "시시우틀(Sisiutl)은 캐나다 브리티시컬럼비아 태평양 북서부 해안에 사는 콰콰카와크(Kwakwaka'wakw)족 전승의 거대한 쌍두 바다 뱀이다.",
+          "몸 한가운데에 뿔 달린 인간의 얼굴이 박혀 있고 양쪽 끝에 두 개의 뿔 달린 뱀 머리와 붉은 혀가 대칭으로 뻗어 있는 독보적인 좌우 대칭 도상으로 알려져 있다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "19세기 말 인류학자 프란츠 보아스의 북서부 해안 민족지 기록과 원주민 목조 변신 가면·토템폴을 통해 세계에 널리 알려졌다. 시시우틀 가면은 의례 중 끈을 당기면 양옆 뱀 머리가 펼쳐지며 인간 얼굴이 드러나는 정교한 장치로 제작되기도 한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에 따르면 시시우틀과 눈을 마주친 보통 사람은 그 자리에서 돌처럼 굳어 죽고, 카누나 연어로 변신해 인간을 속이기도 한다. 반대로 용기와 주술로 시시우틀을 제압해 그 피로 몸을 씻으면 무적의 피부를 얻어 어떤 무기도 뚫지 못하는 위대한 전사가 된다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "강렬한 붉은색·청록색·검은색의 원주민 대칭 조형미 덕분에 현대 미술, 박물관 아이콘, 판타지 게임 속 북미 해안 수호룡으로 폭넓게 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Kwakwaka'wakw Sisiutl transformation mask",
+        "url": "https://commons.wikimedia.org/wiki/File:Sisiutl_mask.jpg"
+      },
+      {
+        "label": "Wikipedia — Sisiutl",
+        "url": "https://en.wikipedia.org/wiki/Sisiutl"
+      }
+    ]
+  }
+}

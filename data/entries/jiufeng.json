@@ -1,0 +1,87 @@
+{
+  "id": "jiufeng",
+  "no": 444,
+  "nameKo": "구봉",
+  "nameEn": "Jiufeng",
+  "nameOrig": "九鳳",
+  "aliases": [
+    "주펑",
+    "구두조",
+    "아홉 머리 새"
+  ],
+  "region": "asia",
+  "regionLabel": "CHINA",
+  "caseType": "entity",
+  "tags": [
+    "중국",
+    "괴조",
+    "괴수"
+  ],
+  "summary": "북극 천궤의 산에 깃들어 아홉 개의 사람 얼굴과 새의 몸통을 지닌 채 초나라의 신성한 숭배 대상에서 흉조 ‘구두조’로 갈라진 《산해경》의 괴조.",
+  "culture": [
+    "중국 《산해경》 〈대황북경〉 및 고대 초(楚)나라 신앙"
+  ],
+  "origin": {
+    "firstRecorded": "《산해경》 〈대황북경〉(‘九首人面鳥身，名曰九鳳’)",
+    "culture": "고대 초나라 봉황·신조 숭배와 후대 중원 문헌의 흉조(귀차) 변형",
+    "spread": "중국 중남부 민속 및 동아시아 괴조 전승",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/jiufeng.webp",
+    "epigraph": "아홉 부리가 따로 울면 같은 밤은 두 번 오지 않는다.",
+    "paragraphs": [
+      "“철탑 위 깃털 덩어리가 바람에 날리는 줄 알았는데, 사람 얼굴을 닮은 아홉 목이 서로 다른 쪽을 돌아보며 꺾여 있었어.” 송신탑 점검반이 교대 직후 뱉은 말이다.",
+      "바닥에서 주운 붉고 푸른 깃털은 실험실 분류표에 없는 구조였고, 그날 밤 짙은 안개 속에서 아홉 갈래 높낮이의 울음이 따로 끊겨 들렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/jiufeng.webp",
+    "caption": "청대(1644~1911) 《산해경》 채색 사본 — 아홉 개의 머리와 화려한 오색 꼬리깃을 펼친 구봉(九鳳) (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "구봉(九鳳, 주펑)은 중국 고대 신화서 《산해경》에 등장하는 아홉 머리의 거대한 새 신격이다.",
+          "‘아홉 개의 머리, 사람의 얼굴, 새의 몸(九首人面鳥身)’으로 기록되며, 고대 초(楚)나라 지역에서는 화려하고 신성한 봉황 계열 영조로 여겨지다 후대에 불길한 밤새 ‘구두조(鬼車)’ 전설과 겹쳐졌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《산해경》 〈대황북경〉은 북극 천궤산에 사는 신으로 구봉을 명시한다. 학계에서는 본래 남방 초나라의 토템 조류 신앙이 반영된 신성한 존재였으나, 진·한 통일 이후 중원 중심 사관에서 아홉 머리라는 기괴함이 부각되며 흉조·괴조로 격하되었다고 분석한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "후대 당·송대 민속에서는 아홉 머리 새가 밤하늘을 날며 한 방울씩 피를 흘리는 흉조 ‘귀차(鬼車)’ 이야기로 변주됐다. 개에게 머리 하나를 물려 아홉 개가 여덟 개가 되거나 열 개에서 아홉 개가 되었다는 전승이 더해졌고, 밤중에 피가 떨어지지 않도록 등불을 끄고 개를 짖게 하는 풍습이 전해졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "봉황과 히드라의 요소가 결합된 독특한 실루엣 덕분에 중국 판타지 게임·웹소설 및 동아시아 신화 기반 RPG에서 아홉 갈래 공격이나 다중 음성을 지닌 상고 신조·보스 괴수로 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource (ZH) — 《山海經》 大荒北經 (九鳳)",
+        "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E5%8C%97%E7%B6%93"
+      },
+      {
+        "label": "Wikimedia Commons — Qing dynasty illustration of Jiufeng (Nine-headed bird)",
+        "url": "https://commons.wikimedia.org/wiki/File:Ph%C3%A9nix_%C3%A0_neuf_t%C3%AAtes.png"
+      },
+      {
+        "label": "Wikipedia — Nine-headed bird",
+        "url": "https://en.wikipedia.org/wiki/Nine-headed_bird"
+      }
+    ]
+  }
+}

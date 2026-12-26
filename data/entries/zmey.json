@@ -1,0 +1,81 @@
+{
+  "id": "zmey",
+  "no": 450,
+  "nameKo": "즈메이",
+  "nameEn": "Zmey",
+  "nameOrig": "Змей Горыныч",
+  "aliases": [
+    "즈메이 고리니치",
+    "Zmey Gorynych"
+  ],
+  "region": "europe",
+  "regionLabel": "SLAVIC",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "드래곤"
+  ],
+  "summary": "세 개 이상의 머리로 불길과 검은 연기를 내뿜으며 동굴과 강을 넘나드는 동슬라브·러시아 서사시(빌리나)의 대표 다두 화염 용.",
+  "culture": [
+    "동슬라브·러시아·우크라이나 민속 서사시(빌리나)"
+  ],
+  "origin": {
+    "firstRecorded": "동슬라브 구전 서사시(빌리나) 〈도브리냐와 즈메이〉 및 19세기 채록집",
+    "culture": "슬라브 용 퇴치 영웅 서사 및 기독교·이교 폭풍 용 도상 융합",
+    "spread": "러시아·우크라이나·발칸 전역 민담·회화·애니메이션",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/zmey.webp",
+    "epigraph": "불을 뿜는 세 목이 꺾여야 연기가 가신다.",
+    "paragraphs": [
+      "산악 터널 화재 조사 보고: 발화 지점 석회벽 세 군데가 서로 다른 높이로 동시에 그을렸다. 기름 냄새 대신 유황과 그을은 비늘 타는 악취가 배었다.",
+      "폭염 속에 찌그러진 관측 탑 녹화본을 확대하면, 불타는 능선 바위 끝에 세 개의 머리를 얹은 붉은 날개 짐승이 꼬리를 말고 버티고 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/zmey.webp",
+    "caption": "이반 빌리빈(Ivan Bilibin) 채색 삽화(1912) — 왕관을 쓴 세 머리와 불꽃 혀를 내민 붉은 용 즈메이 고리니치 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "즈메이(Zmey, 대표명 즈메이 고리니치 Zmey Gorynych)는 러시아와 우크라이나를 비롯한 동슬라브 민담·서사시에 등장하는 거대한 다두(多頭) 용이다.",
+          "흔히 세 개(때로 일곱·아홉·열두 개)의 머리와 거대한 날개, 굽은 꼬리를 지니며 입으로 불길과 독기 어린 연기를 내뿜고 산속 동굴과 강가 경계를 오간다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "슬라브어 ‘즈메이(zmey)’는 원래 ‘뱀’을 뜻한다. 부칭 ‘고리니치’는 ‘산(гора)’ 또는 ‘타오르다(гореть)’와 얽힌 표현으로 해석되며, 19세기 이후 러시아 화가 이반 빌리빈과 빅토르 바스네초프의 회화를 통해 붉고 장엄한 세 머리 용의 도상이 확정됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "서사시 〈도브리냐 니키티치와 즈메이〉에서 즈메이는 공주와 여인을 납치하고 도시를 협박하는 강적으로 등장한다. 한 목을 베어도 다른 머리가 남아 싸움을 이어 가며, 서유럽 용과 달리 교활한 말재주로 영웅과 거짓 협약을 맺거나 배신을 시도하는 지능적인 악역으로 묘사된다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "동유럽 전승을 대표하는 상징 용으로, 현대 러시아 애니메이션 시리즈와 《히어로즈 오브 마이트 앤 매직》, 《위쳐》, 《고질라》의 킹 기도라 디자인 참조 계보 등 세계 대중문화에 두루 영향을 끼쳤다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Ivan Bilibin (1912), Zmey Gorynych",
+        "url": "https://commons.wikimedia.org/wiki/File:Ivan_Bilibin_-_zmey-gorynych-1912.jpg"
+      },
+      {
+        "label": "Wikipedia — Zmei (Slavic folklore)",
+        "url": "https://en.wikipedia.org/wiki/Zmei_(Slavic_folklore)"
+      }
+    ]
+  }
+}

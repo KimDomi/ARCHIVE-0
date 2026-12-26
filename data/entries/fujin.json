@@ -1,0 +1,95 @@
+{
+  "id": "fujin",
+  "no": 400,
+  "nameKo": "후진",
+  "nameEn": "Fūjin",
+  "nameOrig": "風神",
+  "aliases": [
+    "풍신",
+    "가제노카미"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "신격",
+    "악마"
+  ],
+  "summary": "푸른빛 거친 오니 같은 몸으로 거대한 바람 자루를 어깨에 메고 입구를 열 때마다 태풍과 강풍을 쏟아 내는 일본의 바람 신.",
+  "culture": [
+    "일본 신토·불교 도상 및 에도 린파 미술"
+  ],
+  "origin": {
+    "firstRecorded": "산주산겐도 목조 풍신·뇌신상(13세기) 및 다와라야 소타쓰·오가타 고린 병풍화",
+    "culture": "실크로드 그리스 풍신(보레아스)·불교 풍천 도상이 일본 오니 미학과 결합",
+    "spread": "일본 전역 사찰·전통 미술 및 현대 대중문화",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "raijin",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "산주산겐도 조각과 〈풍신뇌신도 병풍〉에서 바람 자루(후진)와 북 고리(라이진)로 항상 대구를 이루는 대표 자연신 쌍"
+    }
+  ],
+  "relatedIds": [
+    "raijin"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/fujin.webp",
+    "epigraph": "검은 자루가 풀리기 전에 먼저 지붕이 들린다.",
+    "paragraphs": [
+      "태풍이 상륙하던 해안 기상대 옥상 카메라다. 비바람에 기울어진 검은 구름 틈 위로, 푸른빛 피부의 거구가 부풀어 오른 흰 천 자루의 양 끝을 목에 걸친 채 웅크리고 있었다.",
+      "자루 어귀가 살짝 벌어지자 옥상 철제 안테나가 단번에 꺾였고, 풍향계가 완전히 멈춘 정지 화면엔 허공의 흰 자락만 남아 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/fujin.webp",
+    "caption": "오가타 고린 작 〈풍신뇌신도 병풍〉 중 풍신(후진), 도쿄 국립박물관 소장 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "후진(風神)은 일본 신화와 불교·민속 미술에서 바람과 태풍을 관장하는 신격이다.",
+          "표범 가죽을 두르고 푸르거나 검푸른 피부에 뿔과 험상궂은 송곳니를 지닌 오니 형상으로, 어깨 위로 부풀어 오른 커다란 바람 자루(풍대)의 양 끝을 손에 쥔 역동적 자세가 정형화되어 있다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "학계에서는 실크로드를 거쳐 건너온 그리스 바람신 보레아스의 날개·바람 망토 도상이 간다라·중앙아시아·중국 불교의 풍천(風天)을 거쳐 일본에서 오니의 얼굴과 결합한 것으로 본다. 13세기 교토 산주산겐도의 목조상과 17세기 다와라야 소타쓰의 국보 병풍화가 결정적 원형을 확립했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "일본 최고 문헌 《고사기》에서 이자나기의 숨결로 태어난 시나쓰히코가 후진의 신토적 원형으로 연결된다. 후진은 천둥신 라이진과 언제나 짝을 지어 사찰 문이나 법당을 지키며, 흉포한 태풍과 강풍을 불러오는 동시에 나쁜 기운과 병마를 쓸어내는 양면적 권능을 지녔다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "다와라야 소타쓰·오가타 고린의 〈풍신뇌신도〉는 일본을 대표하는 상징 미술이 되었으며, 《원피스》·《나루토》·《모탈 컴뱃》·《여신전생》 등 현대 게임과 만화 전반에서 라이진과 나란히 바람의 화신으로 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "The Metropolitan Museum of Art — One of the Twelve Celestial Guardians (Fūten)",
+        "url": "https://www.metmuseum.org/art/collection/search/45608"
+      },
+      {
+        "label": "Wikimedia Commons — Wind God Fujin by Ogata Korin (Tokyo National Museum)",
+        "url": "https://commons.wikimedia.org/wiki/File:Wind-God-Fujin-by-Ogata-Korin.jpg"
+      },
+      {
+        "label": "Wikipedia — Fūjin",
+        "url": "https://en.wikipedia.org/wiki/F%C5%ABjin"
+      }
+    ]
+  }
+}

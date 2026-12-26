@@ -1,0 +1,95 @@
+{
+  "id": "apis",
+  "no": 389,
+  "nameKo": "아피스",
+  "nameEn": "Apis",
+  "nameOrig": "Ḥp",
+  "aliases": [
+    "하피",
+    "세라피스",
+    "Serapis"
+  ],
+  "region": "africa",
+  "regionLabel": "EGYPT",
+  "caseType": "entity",
+  "tags": [
+    "이집트",
+    "신격"
+  ],
+  "summary": "창조신 프타의 살아 있는 현신이자 풍요·왕권의 상징으로 숭배되었고, 뿔 사이에 태양 원반을 인 검은 황소의 모습으로 사후 오시리스와 합일된 고대 이집트의 성우(聖牛).",
+  "culture": [
+    "고대 이집트 멤피스 신앙 및 프톨레마이오스 세라피스 습합 전통"
+  ],
+  "origin": {
+    "firstRecorded": "제1왕조 왕실 기록 및 사카라 세라페움(성우 지하 묘지) 봉헌 비문",
+    "culture": "고대 이집트 멤피스 성우(신성한 황소) 숭배 의례",
+    "spread": "이집트 전역 및 헬레니즘·로마 지중해권(세라피스)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "hathor",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "두 뿔 사이에 태양 원반과 우라에우스를 인 소 도상 및 풍요·사후 재생 신앙 맥락을 공유함"
+    }
+  ],
+  "relatedIds": [
+    "hathor"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/apis.webp",
+    "epigraph": "이마의 흰 삼각형이 보이면 쇠문부터 열어둔다.",
+    "paragraphs": [
+      "지하 가축 검역동 야간 경보 직후 회수한 통로 영상이다. 빈 우리 앞을 가로지르는 육중한 그림자 위로 둥근 원반을 얹은 두 소 뿔이 천장 형광등을 스치며 지나갔다.",
+      "이마 한가운데 선명한 흰 삼각 무늬만 짙은 어둠 속에 비쳤다. 날이 밝자 사육장의 콘크리트 벽은 훼손되지 않았지만, 닫힌 쇠창살 안쪽마다 젖은 진흙 발굽 자국이 한 쌍씩 찍혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/apis.webp",
+    "caption": "루브르 박물관 소장(AF 12545) 청동상 — 두 뿔 사이에 태양 원반과 우라에우스를 인 황소 머리 신 아피스 (CC BY-SA 3.0 fr)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아피스(Apis, 이집트어 하피 Ḥp)는 고대 이집트 멤피스 지역에서 창조신 프타의 살아 있는 현신으로 숭배된 신성한 황소(성우)다.",
+          "몸은 검고 이마에 흰 삼각형 반점, 등에는 독수리 날개 무늬가 새겨진 실물 황소이거나 두 뿔 사이에 태양 원반과 코브라(우라에우스)를 인 황소 머리의 남성으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "그리스어 표기 ‘아피스(Ἆπις)’는 이집트어 ‘하피(Ḥp)’에서 왔다. 초기 왕조부터 힘과 다산, 왕권의 활력을 상징하는 의례에 쓰였고, 헤로도토스 기록처럼 사제들은 특정 무늬를 모두 갖춘 검은 송아지를 전국에서 찾아 멤피스 신전에서 왕처럼 모셨다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "아피스 황소가 죽으면 사제들은 거대한 화강암 석관에 미라로 안치해 사카라의 지하 묘지 ‘세라페움(Serapeum)’에 묻고, 사후에는 오시리스와 합일되어 ‘오시리스-아피스’가 된다고 믿었다. 프톨레마이오스 시대에는 이 신앙이 그리스 신격과 융합되어 지중해 전역의 구원신 ‘세라피스(Serapis)’로 이어졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "사카라 지하에 일렬로 놓인 거대한 화강암 석관군은 오늘날 고대 미스터리 다큐멘터리의 단골 소재가 되었으며, 게임 《여신전생》·《페르소나》·《문명》 등에서 신성한 황소와 대지·풍요의 화신으로 다뤄진다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Apis",
+        "url": "https://www.britannica.com/topic/Apis-Egyptian-god"
+      },
+      {
+        "label": "Wikimedia Commons — Apis bronze statuette, Louvre (AF 12545)",
+        "url": "https://commons.wikimedia.org/wiki/File:Apis-AF_12545-IMG_7838-gradient_(cropped).jpg"
+      },
+      {
+        "label": "Wikipedia — Apis (deity)",
+        "url": "https://en.wikipedia.org/wiki/Apis_(deity)"
+      }
+    ]
+  }
+}

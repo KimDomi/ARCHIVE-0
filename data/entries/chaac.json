@@ -26,8 +26,17 @@
     "spread": "유카탄반도·과테말라·벨리즈·온두라스 마야 문명권",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "tlaloc",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "메소아메리카 전역에서 둥근 눈·송곳니·도끼(번개) 도상과 농경 비·폭풍의 권능을 공유하는 마야·아즈텍 대응 신격"
+    }
+  ],
+  "relatedIds": [
+    "tlaloc"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/chaac.webp",

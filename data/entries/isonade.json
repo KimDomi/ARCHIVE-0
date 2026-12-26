@@ -1,0 +1,82 @@
+{
+  "id": "isonade",
+  "no": 438,
+  "nameKo": "이소나데",
+  "nameEn": "Isonade",
+  "nameOrig": "磯撫",
+  "aliases": [
+    "이소나데",
+    "바늘꼬리 상어"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "수생",
+    "괴수"
+  ],
+  "summary": "소리 없이 배 옆으로 스쳐 다가와 수많은 강철 바늘이 돋친 꼬리지느러미로 선원을 바다에 끌어내려 잡아먹는다는 일본 서해 민속의 거대 상어 괴수.",
+  "culture": [
+    "일본 규슈·나가사키 연안 어민 민속 및 에도 시대 괴담집"
+  ],
+  "origin": {
+    "firstRecorded": "다케하라 슌센 《에혼 햐쿠모노가타리(絵本百物語)》(1841)",
+    "culture": "일본 서부 연안 조난·강풍(북서풍) 공포와 거대 상어 목격담",
+    "spread": "일본 전국 요괴 도감·현대 해양 판타지 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/isonade.webp",
+    "epigraph": "예고 없이 멎는 북서풍 뒤엔 늘 뱃전이 비어 있다.",
+    "paragraphs": [
+      "조난 선박 선원 구조 보고: 생존자 한 명의 등허리와 왼팔에 갈고리로 긁어 당긴 듯한 평행 열상이 길게 나 있었다. 배가 전복된 흔적은 없다.",
+      "뱃전 아래 맑은 물속을 찍은 어군 탐지 기록엔 거대한 상어 같은 지느러미와 미세한 가시가 빽빽한 꼬리 끝이 물결을 가르지 않고 스쳐 지나간다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/isonade.webp",
+    "caption": "다케하라 슌센 《에혼 햐쿠모노가타리》(1841) — 작은 어선 뱃전으로 솟구쳐 올라 꼬리지느러미로 어부를 노리는 이소나데 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "이소나데(磯撫)는 일본 규슈 마쓰라 지방과 서해 연안에 나타난다고 전해지는 거대한 상어형 바다 괴수다.",
+          "몸체는 흔히 상어를 닮고 길이가 수십 미터에 이르며, 무엇보다 수많은 미세한 갈고리 바늘이 돋친 거대한 꼬리지느러미로 해변과 갑판 위 사람을 긁어 끌고 가는 습성이 특징이다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 ‘물가(磯)를 쓰다듬는다(撫)’는 뜻에서 비롯했다. 1841년 출간된 다케하라 슌센의 《에혼 햐쿠모노가타리》에 작은 배 옆으로 꼬리를 세워 다가오는 채색 목판화가 수록되며 널리 알려졌다. 실제 거대 상어나 돌풍, 예측 불가능한 너울 파도 사고를 의인화한 전승으로 풀이된다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "이소나데는 결코 물보라를 일으키지 않고 예고 없는 북서풍과 함께 조용히 다가온다. 선원들이 눈치채지 못할 때 거대한 꼬리로 갑판을 쓰다듬듯 휘둘러 사람을 낚아챈 뒤 바다 밑으로 끌고 간다고 전해지며, 배가 뒤집히지도 않았는데 당직 어부만 사라지는 실종 사건의 원인으로 자주 지목됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "상어와 갈고리 꼬리라는 선명한 이미지 덕분에 《나루토》의 삼미(이소부), 《게게게의 키타로》, 각종 카드 게임과 해양 몬스터 창작물에서 거대 수생 보스로 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Takehara Shunsen (1841), Ehon Hyaku Monogatari: Isonade",
+        "url": "https://commons.wikimedia.org/wiki/File:Ehon_Hyaku_Monogatari_Isonade.jpg"
+      },
+      {
+        "label": "Wikipedia — Isonade",
+        "url": "https://en.wikipedia.org/wiki/Isonade"
+      }
+    ]
+  }
+}

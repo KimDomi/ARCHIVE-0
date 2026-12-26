@@ -27,8 +27,17 @@
     "spread": "하이집트 나일 삼각주 및 이집트 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "nekhbet",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "상·하이집트 통일을 상징하는 파라오의 ‘네브티(두 여인)’ 칭호에서 코브라(와제트)와 독수리(네크베트)로 짝을 이룸"
+    }
+  ],
+  "relatedIds": [
+    "nekhbet"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/wadjet.webp",

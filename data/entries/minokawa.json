@@ -1,0 +1,81 @@
+{
+  "id": "minokawa",
+  "no": 412,
+  "nameKo": "미노카와",
+  "nameEn": "Minokawa",
+  "nameOrig": "Minokawa",
+  "aliases": [
+    "미노카와 새"
+  ],
+  "region": "asia",
+  "regionLabel": "SOUTHEAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "동남아",
+    "괴조",
+    "괴담"
+  ],
+  "summary": "섬 하나만큼 거대하고 강철 같은 깃털과 유리 거울 같은 눈을 지닌 채, 달과 해를 통째로 삼켜 일식·월식을 부른다는 필리핀 바고보 민속의 거조.",
+  "culture": [
+    "필리핀 민다나오 바고보(Bagobo) 원주민 신화"
+  ],
+  "origin": {
+    "firstRecorded": "20세기 초 민다나오 바고보 구전 민족지 채록(로라 왓슨 베네딕트 등)",
+    "culture": "필리핀 남부 원주민 일월식·종말 우주론",
+    "spread": "필리핀 전역 및 현대 동남아 판타지 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/minokawa.webp",
+    "epigraph": "쇠날개가 하늘을 덮는 순간 낮이 끊긴다.",
+    "paragraphs": [
+      "수거물 기록: 열대 산악 숲 바닥에서 부러진 검은 깃끝 1점. 손가락으로 꺾어 봤으나 얇은 강철판처럼 휘지도 부러지지도 않았다.",
+      "일식 중 빛이 사라진 3분 동안 바람이 통째로 멎었고, 구름층 아래를 가로지른 거대한 쇠날개 끝과 거울처럼 차가운 두 눈자리가 광각 필름 상단에 걸렸다."
+    ]
+  },
+  "blue": {
+    "image": null,
+    "missingReason": "위키미디어 공용에 미노카와 단독을 묘사한 검증된 고전·역사 퍼블릭 도메인 삽화가 확인되지 않아 비워 둠.",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "미노카와(Minokawa)는 필리핀 남부 민다나오섬 바고보족 신화에 등장하는 섬 크기의 거대한 용형 괴조다.",
+          "온몸의 깃털이 날카로운 강철 칼날로 이루어져 있으며, 두 눈은 맑은 거울 같고 발톱은 단단한 쇠로 되어 날아오를 때마다 태양빛을 통째로 가린다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "20세기 초 인류학자 로라 왓슨 베네딕트의 민다나오 민족지 기록을 통해 외부에 알려졌다. 바쿠나와와 마찬가지로 일식과 월식이라는 공포스러운 천문 현상을 거대한 포식자의 위협으로 해석한 동남아 원주민 신화다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에 따르면 미노카와는 아득한 바다 건너 하늘 끝 구멍에 살면서 달과 해를 삼킬 기회를 노린다. 이미 한 번 달을 삼키려 할 때 사람들이 징과 북을 두드리고 소리를 질러 달을 토해 내게 했으며, 만약 미노카와가 태양마저 완전히 삼킨다면 지상까지 삼켜 세상이 영원한 어둠 속에 끝장난다고 믿었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "‘강철 깃털·거울 눈·행성급 괴조’라는 독보적 이미지 덕분에 현대 동남아 게임과 TRPG, 판타지 문학에서 하늘의 종말 보스급 신수로 꾸준히 인용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikipedia — Minokawa",
+        "url": "https://en.wikipedia.org/wiki/Minokawa"
+      },
+      {
+        "label": "Internet Archive — Laura Watson Benedict, A Study of Bagobo Ceremonial, Magic and Myth (1916)",
+        "url": "https://archive.org/details/studyofbagoboce00bene"
+      }
+    ]
+  }
+}

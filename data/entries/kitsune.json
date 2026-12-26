@@ -35,11 +35,18 @@
       "type": "origin",
       "confidence": "confirmed",
       "note": "타마모노마에로 둔갑한 금모구미호(키츠네)가 퇴치된 뒤 원한이 응결해 나스노하라의 독석 살생석이 되었다는 직결 유래"
+    },
+    {
+      "targetId": "tanuki",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "일본 민속에서 ‘여우는 일곱 번, 너구리는 여덟 번 둔갑한다’며 나란히 양대 변신 요괴 축을 이루는 짝"
     }
   ],
   "relatedIds": [
     "gumiho",
-    "sessho-seki"
+    "sessho-seki",
+    "tanuki"
   ],
   "ready": true,
   "red": {

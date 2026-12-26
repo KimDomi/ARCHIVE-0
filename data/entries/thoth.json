@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "세트와의 싸움에서 손상된 호루스의 왼쪽 눈(달)을 치유·복원해 주며 우주 질서와 시간을 바로잡은 짝"
+    },
+    {
+      "targetId": "khonsu",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "고대 이집트 달과 시간 계측을 함께 관장하는 신격으로, 신화 속에서 1년 360일 외의 추가 닷새를 걸고 세네트 내기를 벌임"
     }
   ],
   "relatedIds": [
     "book-of-thoth",
-    "horus"
+    "horus",
+    "khonsu"
   ],
   "ready": true,
   "hidden": true,

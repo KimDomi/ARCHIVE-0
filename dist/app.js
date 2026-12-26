@@ -3,8 +3,8 @@ import {
   REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
   TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=51bcb6579ea1';
-import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=1abbc8f9f139';
+} from './entries.js?v=a41362589cbd';
+import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=1dfa7a9a0b3b';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';

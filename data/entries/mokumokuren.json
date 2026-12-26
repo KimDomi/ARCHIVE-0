@@ -1,0 +1,85 @@
+{
+  "id": "mokumokuren",
+  "no": 405,
+  "nameKo": "모쿠모쿠렌",
+  "nameEn": "Mokumokuren",
+  "nameOrig": "目目連",
+  "aliases": [
+    "목목련"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "정령",
+    "괴담"
+  ],
+  "summary": "오래 방치되어 구멍이 숭숭 뚫린 미닫이 창호지 칸마다 무수한 사람 눈이 가득 열려 방 안을 응시한다는 일본의 폐가 요괴.",
+  "culture": [
+    "일본 에도 시대 도리야마 세키엔 《금석백귀습유》(1781) 및 폐가 민속"
+  ],
+  "origin": {
+    "firstRecorded": "도리야마 세키엔 《금석백귀습유》(1781)",
+    "culture": "에도 시대 빈집·황폐한 가옥의 시선 공포를 시각화한 창작 요괴",
+    "spread": "일본 전역 요괴 도감·현대 공포 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/mokumokuren.webp",
+    "epigraph": "찢어진 창호지 구멍마다 시선이 비어 있지 않다.",
+    "paragraphs": [
+      "중개인 매물 메모: 2층 안쪽 방 미닫이 교체 필수. 들어섰을 때 수십 명이 숨을 죽이고 쳐다보는 기분이라 계약자가 그냥 돌아갔다.",
+      "첨부된 내부 점검 컷 첫 장을 확대하면, 찢긴 창호지 네모 칸마다 작고 둥근 검은 눈동자가 일제히 이쪽을 보고 있다. 두 번째 장엔 전부 빈 구멍뿐이다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/mokumokuren.webp",
+    "caption": "도리야마 세키엔 《금석백귀습유》(1781) 수록 — 황폐한 방 미닫이 창호지 칸마다 무수한 눈이 열린 모쿠모쿠렌 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "모쿠모쿠렌(目目連, 목목련)은 일본 에도 시대 요괴 화집에 등장하는 폐가의 시선 요괴다.",
+          "사람이 살지 않고 오래 내버려 두어 구멍이 뚫린 낡은 미닫이문(쇼지) 창호지 칸마다 무수한 사람 눈이 가득 열려 방 안을 일제히 내려다보는 소름 끼치는 모습으로 그려진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "한자 ‘목목련(目目連)’은 ‘눈들이 잇따라 줄지어 있다’는 뜻이다. 도리야마 세키엔이 1781년 《금석백귀습유》에 창작·수록하면서 비롯되었으며, 바둑판 위에 바둑알을 놓는 ‘눈(目)’ 말장난과 폐가의 오싹한 시선 공포가 결합된 이미지로 알려져 있다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "직접 사람을 잡아먹기보다는 빈집이나 허름한 여인숙에 묵은 여행객이 잠자리에 들 때 창호지 구멍에서 자신을 바라보는 수십 쌍의 눈을 발견해 극심한 공포에 빠지게 만든다고 전해진다. 전승에 따라서는 눈을 오래 마주치면 눈알이 빠진다거나, 문에 구멍을 낸 채로 두지 말고 새 종이로 도배해 막으면 사라진다고도 한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "일상 공간(종이 문·벽)이 일제히 눈을 뜬다는 강렬한 밀집·시선 공포 덕분에 《게게게의 키타로》, 《고스트와이어 도쿄》, 《누라리횬의 손자》 등 수많은 요괴·호러 작품에서 빈집을 상징하는 기괴한 괴이로 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "International Research Center for Japanese Studies (Nichibunken) — Yōkai Database",
+        "url": "https://www.nichibun.ac.jp/en/"
+      },
+      {
+        "label": "Wikimedia Commons — Mokumokuren (Toriyama Sekien, 1781)",
+        "url": "https://commons.wikimedia.org/wiki/File:SekienMokumokuren.jpg"
+      },
+      {
+        "label": "Wikipedia — Mokumokuren",
+        "url": "https://en.wikipedia.org/wiki/Mokumokuren"
+      }
+    ]
+  }
+}

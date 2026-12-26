@@ -1,0 +1,82 @@
+{
+  "id": "aker",
+  "no": 457,
+  "nameKo": "아커",
+  "nameEn": "Aker",
+  "nameOrig": "ꜣkr",
+  "aliases": [
+    "아케르",
+    "쌍두 사자 신"
+  ],
+  "region": "africa",
+  "regionLabel": "EGYPT",
+  "caseType": "entity",
+  "tags": [
+    "이집트",
+    "신격",
+    "괴수"
+  ],
+  "summary": "동쪽과 서쪽을 각각 바라보며 등을 맞댄 두 마리 사자의 모습으로 해가 지고 뜨는 지평선 문과 지하세계 입구를 지키는 고대 이집트의 수호 신격.",
+  "culture": [
+    "고대 이집트 피라미드 텍스트 및 《사자의 서》 파피루스"
+  ],
+  "origin": {
+    "firstRecorded": "고왕국 피라미드 텍스트 및 신왕국 《사자의 서》 파피루스",
+    "culture": "고대 이집트 태양 순환(지평선·어제와 내일) 및 저승 입구 수호 신앙",
+    "spread": "이집트 전역 무덤 벽화·파피루스·호부 조각",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/aker.webp",
+    "epigraph": "등을 맞댄 두 사자 사이로 어제와 내일이 지나간다.",
+    "paragraphs": [
+      "발굴지 서쪽 갱도 입구에서 서로 등을 맞댄 거대한 쌍사자 윤곽이 붉은 흙먼지 너머로 잡혔다. 두 머리 다 눈꺼풀 하나 움직이지 않았고 그 사이 둥근 틈으로 낮의 태양빛이 밤중에도 새어 나왔다.",
+      "갱도 폐쇄 권고문은 파기했다. 등 사이를 지나가면 어제 쪽으로 돌아올 수 없다는 건 알지만, 문 앞에서 기다리는 편이 훨씬 조용하다. 오기 없음."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/aker.webp",
+    "caption": "고대 이집트 《사자의 서》 파피루스 — 서로 등을 맞댄 아커(Aker)의 두 사자 위에 우로보로스에 둘러싸인 태양 원반과 어린 호루스가 놓여 있다 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아커(Aker, 이집트어 ꜣkr)는 고대 이집트 신화에서 동서 지평선과 지하세계(두아트)의 입구를 지키는 원초적 대지·수호 신격이다.",
+          "서로 반대 방향인 동쪽(‘내일’)과 서쪽(‘어제’)을 바라보며 등을 맞댄 두 마리 사자의 모습으로 그려지며, 두 등 사이에 둥근 태양 원반이나 상형 문자 ‘아케트(지평선)’가 얹힌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이집트에서 가장 오래된 신격 가운데 하나로 피라미드 텍스트에 이미 이름이 나온다. 초기에는 두 마리 사자 머리가 하나의 몸통 양끝에 달린 모습이었다가, 중왕국·신왕국을 거치며 등을 맞댄 온전한 두 사자 도상으로 정형화됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "매일 해가 질 때 태양신 라의 배를 서쪽 지하세계 입구로 받아들이고, 밤새 혼돈의 뱀 아펩의 공격을 막은 뒤 다음 날 아침 동쪽 출구로 안전하게 내보냈다. 《사자의 서》에서는 두 사자가 각각 ‘어제’와 ‘내일’을 상징하며 시간과 죽음의 경계를 지킨다고 해석한다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "‘등을 맞댄 쌍두 사자 문지기’라는 장엄한 대칭 도상 덕분에 《유희왕》, 이집트 신화 기반 게임·판타지 건축 장식에서 시간·지평선 수호자의 원형으로 꾸준히 쓰인다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Egyptian papyrus: Aker lions supporting solar disc & Ouroboros",
+        "url": "https://commons.wikimedia.org/wiki/File:Harpocrates-or-Horus-the-Child-depicted-within-the-sun-disc-resting-upon-the-Aker-lions-and-surrounded-by-an-Ouroboros-1.jpg"
+      },
+      {
+        "label": "Wikipedia — Aker (deity)",
+        "url": "https://en.wikipedia.org/wiki/Aker_(deity)"
+      }
+    ]
+  }
+}

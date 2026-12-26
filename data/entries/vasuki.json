@@ -1,0 +1,95 @@
+{
+  "id": "vasuki",
+  "no": 455,
+  "nameKo": "바수키",
+  "nameEn": "Vasuki",
+  "nameOrig": "वासुकि",
+  "aliases": [
+    "바수키 나가",
+    "시바의 뱀"
+  ],
+  "region": "asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "드래곤",
+    "수생"
+  ],
+  "summary": "파괴의 신 시바의 목을 감고 있으며, 우유 바다 휘젓기에서 만다라산을 감는 밧줄이 되어 불멸의 감로수를 뽑아 올린 힌두·불교 신화의 나가 왕.",
+  "culture": [
+    "인도 힌두·불교 신화(《마하바라타》·《바가바타 푸라나》·팔부신중)"
+  ],
+  "origin": {
+    "firstRecorded": "《마하바라타》 〈아디 파르바〉 및 《푸라나》·불교 경전",
+    "culture": "인도 지하 나가 왕조 신앙과 시바·우유 바다 휘젓기 서사",
+    "spread": "인도·동남아·동아시아 불교 팔대용왕(화수길 용왕)",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "kurma",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "우유 바다 휘젓기 신화에서 쿠르마가 만다라산을 등껍질로 받치는 동안 바수키가 산을 감은 밧줄이 됨"
+    }
+  ],
+  "relatedIds": [
+    "kurma"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/vasuki.webp",
+    "epigraph": "목을 감은 금빛 비늘은 풀지 않는 편이 낫다.",
+    "paragraphs": [
+      "송전탑 절연 점검반이 보고서를 반송당했다. 바위 언덕 둘레를 감고 올라간 굵은 줄이 낡은 폐전선인 줄 알았는데, 가까이 다가가니 황금빛 비늘이 고르게 이어진 거대한 뱀의 몸통이었다.",
+      "지진이 나기 전날 밤 산봉우리가 둥글게 회전했다는 마을 진술은 미확인으로 지워졌다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/vasuki.webp",
+    "caption": "시바 신상의 목을 휘감고 있는 황금빛 코브라 바수키(Vasuki) 조각 (CC BY-SA 3.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "바수키(Vasuki)는 힌두교와 불교 신화에서 셰샤와 나란히 가장 존경받는 나가(뱀 신)의 왕이다.",
+          "흔히 파괴와 명상의 신 시바의 목을 세 바퀴 감은 거대한 코브라로 묘사되며, 정수리에 보석을 품고 맹독과 불멸을 동시에 다스리는 존재로 알려져 있다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "《마하바라타》에 따르면 현자 카슈야파와 카드루 사이에서 태어났다. 산스크리트어 이름은 동아시아 한역 불경에서 ‘화수길(和修吉)’로 옮겨져 불법을 수호하는 팔대용왕 중 하나가 되었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "‘우유 바다 휘젓기’ 신화에서 신들은 아수라와 힘을 합쳐 바수키의 몸을 만다라산 둘레에 밧줄처럼 감고 양쪽에서 당겨 바다를 휘저었다. 고통을 견디던 바수키가 치명적인 독(할라할라)을 토해 내자 시바가 세상을 구하기 위해 그 독을 대신 삼켰고, 그 뒤로 바수키는 늘 시바의 목에 감겨 있게 됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "‘바다를 저어 세계를 바꾸는 밧줄 뱀’이라는 강렬한 상징 덕분에 《진 여신전생》, 《페이트》, 인도 화석 대형 뱀 이름(바수키 인디쿠스)까지 폭넓게 인용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Vasuki",
+        "url": "https://www.britannica.com/topic/Vasuki"
+      },
+      {
+        "label": "Wikimedia Commons — Shiva statue with Vasuki cobra",
+        "url": "https://commons.wikimedia.org/wiki/File:Shiva_01.JPG"
+      },
+      {
+        "label": "Wikipedia — Vasuki",
+        "url": "https://en.wikipedia.org/wiki/Vasuki"
+      }
+    ]
+  }
+}

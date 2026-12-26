@@ -25,8 +25,17 @@
     "spread": "중앙 멕시코 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "huitzilopochtli",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "우이칠로포치틀리가 탄생 직후 누나와 별의 형제들을 물리칠 때 살아 있는 화염 무기 시우코아틀을 휘두름"
+    }
+  ],
+  "relatedIds": [
+    "huitzilopochtli"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/xiuhcoatl.webp",

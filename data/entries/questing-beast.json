@@ -1,0 +1,86 @@
+{
+  "id": "questing-beast",
+  "no": 446,
+  "nameKo": "퀘스팅 비스트",
+  "nameEn": "Questing Beast",
+  "nameOrig": "Bestia Glatissant",
+  "aliases": [
+    "베스티아 글라티상",
+    "짖는 짐승"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "키메라",
+    "괴수"
+  ],
+  "summary": "뱀의 머리와 목, 표범의 몸, 사자의 엉덩이, 사슴의 발을 지니고 뱃속에서 서른 마리 사냥개가 짖는 듯한 소리를 내며 달린다는 아서왕 전설의 괴수.",
+  "culture": [
+    "중세 프랑스·영국 아서왕 기사 문학(토머스 맬러리 《아서왕의 죽음》)"
+  ],
+  "origin": {
+    "firstRecorded": "13세기 프랑스 산문 《란슬롯-성배》·《트리스탄》 및 토머스 맬러리 《아서왕의 죽음》(1485)",
+    "culture": "중세 유럽 기사도 로맨스·기린(Giraffe) 등 이국 동물 전언의 결합",
+    "spread": "영국·프랑스 아서왕 문학 및 현대 판타지 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/questing-beast.webp",
+    "epigraph": "들개 떼 짖는 소리가 한 배 속에서만 울린다.",
+    "paragraphs": [
+      "야간 수렵 감시반의 녹음 파일엔 개 수십 마리가 동시에 짖는 울음이 선명하다. 그런데 열화상엔 숲속 개울가에 엎드린 단 하나의 체온만 잡혔다.",
+      "물가에 닿은 길쭉한 뱀 목과 표범 무늬 몸통, 갈라진 사슴 발굽이 젖은 풀밭에 찍혀 있었고, 개 발자국은 한 개도 없었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/questing-beast.webp",
+    "caption": "아서왕 전설 삽화(Public Domain) — 개울가에서 물을 마시는 뱀 목·표범 무늬의 퀘스팅 비스트와 아서왕",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "퀘스팅 비스트(Questing Beast, 고대 프랑스어 Bestia Glatissant)는 아서왕 전설에 등장하는 기이한 합성 괴수다.",
+          "뱀의 머리와 목, 표범의 얼룩진 몸통, 사자의 엉덩이, 사슴의 발굽을 지녔으며, 어디서든 뱃속에서 서른 쌍의 사냥개가 짖는 듯한 기이한 울음이 새어 나온다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘퀘스팅(questing)’은 본래 사냥개가 사냥감을 쫓으며 짖는 소리를 뜻하는 중세 영어에서 왔다. 학자들은 유럽인이 중동·아프리카의 기린(얼룩 무늬와 긴 목, 사슴 발굽)에 대한 단편적인 구전을 들으며 환상의 괴수로 재구성했다고 추정하기도 한다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "토머스 맬러리의 《아서왕의 죽음》에서 아서왕은 샘가에서 물을 마시는 이 괴수를 처음 목격하고, 펠리노르 왕과 사라센 기사 팔로미데스가 평생을 바쳐 그 뒤를 쫓는다. 괴수의 울음은 오직 그것이 물을 마실 때만 잠깐 멎는다고 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "T. H. 화이트의 《과거와 미래의 왕》을 비롯해 《위쳐》, 《던전 앤 드래곤》, 《페이트》, 《매직: 더 개더링》 등 현대 판타지 문학·게임에서 ‘끝없는 추적의 상징’으로 자주 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Le Morte d'Arthur (Book I, Ch. XIX)",
+        "url": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_I/Chapter_XIX"
+      },
+      {
+        "label": "Wikimedia Commons — Arthur and the Questing Beast",
+        "url": "https://commons.wikimedia.org/wiki/File:Arthur_and_the_Questing_Beast_(full).jpg"
+      },
+      {
+        "label": "Wikipedia — Questing Beast",
+        "url": "https://en.wikipedia.org/wiki/Questing_Beast"
+      }
+    ]
+  }
+}

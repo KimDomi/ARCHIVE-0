@@ -1,0 +1,86 @@
+{
+  "id": "homunculus",
+  "no": 451,
+  "nameKo": "호문쿨루스",
+  "nameEn": "Homunculus",
+  "nameOrig": "Homunculus",
+  "aliases": [
+    "인조인간",
+    "플라스크의 작은 인간"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "정령",
+    "괴담"
+  ],
+  "summary": "유리 플라스크 속에서 연금술적 발효와 정혈로 배양해 빚어냈다는 르네상스 연금술과 《파우스트》의 초소형 인공 인간.",
+  "culture": [
+    "유럽 르네상스 연금술(파라켈수스) 및 괴테 문학 전승"
+  ],
+  "origin": {
+    "firstRecorded": "1537년 파라켈수스 《사물의 본성에 관하여(De natura rerum)》",
+    "culture": "중세·르네상스 자연철학·인공 생명 창조 사상 및 낭만주의 문학",
+    "spread": "유럽 전역 연금술서·《파우스트》 2부·현대 SF·판타지 전반",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/homunculus.webp",
+    "epigraph": "깨진 유리 안엔 식은 연기 대신 손톱 자국이 남는다.",
+    "paragraphs": [
+      "폐기 예정 화학 실험실 정리 인계서: 열원 없는 원형 플라스크 하나가 사흘째 체온을 유지 중이다. 라벨과 제조일자는 모두 긁혀 있었다.",
+      "밀봉 유리 안엔 손바닥만 한 헐벗은 태아 형상이 무릎을 끌어안은 채 떠 있다. 담당 연구원은 유리 내벽 안쪽에 긁힌 작은 손톱 자국을 보고 즉시 인계를 거부했다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/homunculus.webp",
+    "caption": "19세기 유럽 판화 — 화로 위 유리 플라스크 속에서 몸을 웅크린 인공 인간 호문쿨루스를 바라보는 연금술사 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "호문쿨루스(Homunculus, 라틴어 ‘작은 사람’)는 여성의 모태 없이 연금술 실험실의 유리 용기 안에서 인공적으로 만들어 낸 초소형 인간형 존재다.",
+          "어른 손바닥 안에 들어갈 만큼 작고 유리 플라스크 속에 갇힌 채 숨 쉬는 모습으로 흔히 그려지며, 육체는 연약해도 뛰어난 지혜와 마법적 통찰을 지닌다고 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "16세기 스위스의 의사 겸 연금술사 파라켈수스가 《사물의 본성에 관하여》(1537)에서 말의 분뇨 속에 밀봉한 체액을 40일간 발효시켜 투명한 인체를 빚는 제조법을 적으며 개념이 확립됐다. 이후 괴테가 《파우스트》 2부에서 유리병 속에 갇힌 지적 존재 호문쿨루스를 등장시키며 문학적으로 불멸화했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "연금술사들 사이에서는 호문쿨루스가 완성되면 모든 자연과 영혼의 비밀을 꿰뚫어 볼 수 있다고 믿었으나, 유리 용기 밖으로 나오면 순식간에 녹아 사라지거나 창조주에게 반항한다는 경고가 함께 따라다녔다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《강철의 연금술사》, 《페이트》 시리즈, 《프랑켄슈타인》으로 이어지는 인공 생명 계보와 수많은 게임·소설에서 ‘금지된 창조와 정체성의 비극’을 상징하는 대표 존재로 널리 쓰인다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Homunculus",
+        "url": "https://www.britannica.com/science/homunculus"
+      },
+      {
+        "label": "Wikimedia Commons — Homunculus in a flask (19th c. engraving)",
+        "url": "https://commons.wikimedia.org/wiki/File:Homunculus_Faust.jpg"
+      },
+      {
+        "label": "Wikipedia — Homunculus",
+        "url": "https://en.wikipedia.org/wiki/Homunculus"
+      }
+    ]
+  }
+}

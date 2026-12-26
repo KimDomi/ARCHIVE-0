@@ -1,0 +1,103 @@
+{
+  "id": "yowie",
+  "no": 435,
+  "nameKo": "요위",
+  "nameEn": "Yowie",
+  "nameOrig": "Yowie",
+  "aliases": [
+    "야로마",
+    "Yaroma",
+    "Yahoo"
+  ],
+  "region": "oceania",
+  "regionLabel": "AUSTRALIA",
+  "caseType": "entity",
+  "tags": [
+    "오세아니아",
+    "괴수",
+    "괴담"
+  ],
+  "summary": "호주 그레이트디바이딩산맥과 깊은 유칼립투스 숲에서 목격된다고 전해지는 거대한 털북숭이 직립 미확인 영장류.",
+  "culture": [
+    "호주 원주민 야행성 정령·괴인 구전 및 유럽계 정착민 크립티드 민속"
+  ],
+  "origin": {
+    "firstRecorded": "1875년 선교사 윌리엄 리들리의 카밀라로이족 어휘 채록(‘yoo-wee’) 및 1907년 R. H. 매슈스(Mathews)의 야로마 도판",
+    "culture": "호주 선주민 구전과 19세기~20세기 정착민 미확인 영장류 설화의 혼종",
+    "spread": "호주 동부·남부 전역 및 현대 크립티드 문화",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "bigfoot",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "거대한 직립 털북숭이 체구와 미확인 발자국 목격담을 핵심 모티프로 공유하는 북미·호주 양대 미확인 영장류 전승"
+    },
+    {
+      "targetId": "yeti",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "인적이 드문 산악·밀림에서 보고되는 거대 직립 유인원형 크립티드라는 동일 원형을 히말라야 예티와 공유함"
+    }
+  ],
+  "relatedIds": [
+    "bigfoot",
+    "yeti"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/yowie.webp",
+    "epigraph": "비 온 뒤 유칼립투스 진흙엔 신발 자국이 하나도 없다.",
+    "paragraphs": [
+      "관리사무소 종결 사유: “들개나 유대류 오인.” 꺾인 나무줄기와 35센티미터 맨발 자국 치수는 첨부 표에서 빠졌다.",
+      "동부 산악 캠핑장 인근 야생동물 감지 녹화에 걸린 개체는 붉은 기 도는 짙은 갈색 털의 두 발 짐승이다. 어른 남성보다 훨씬 넓은 어깨와 긴 팔로 좁은 덤불을 헤치고 걸었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/yowie.webp",
+    "caption": "1907년 인류학자 R. H. 매슈스(R. H. Mathews)의 《뉴사우스웨일스 원주민 노트》 제7도판 — 거대한 털북숭이 괴인 야로마(Yaroma)가 사람을 삼키는 모습 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "요위(Yowie)는 호주 대륙의 험준한 숲과 내륙 산맥, 특히 동부 그레이트디바이딩산맥 일대에 서식한다고 전해지는 거대한 직립 미확인 유인원형 존재다.",
+          "흔히 키 2~3.5미터, 짙은 갈색이나 붉은빛 털, 큰 발자국과 강한 악취를 지닌 것으로 묘사되며, 북미의 빅풋·히말라야의 예티와 함께 세계적인 미확인 영장류 전설로 꼽힌다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "학술 연구는 요위를 호주 선주민의 전통 구전과 19세기 유럽 정착민의 상상이 겹쳐진 결과로 구분한다. 선주민 사회에는 야로마(Yaroma)·퀸킨 등 숲의 거대 정령 이야기가 오래전부터 존재했고, 선교사 윌리엄 리들리는 1875년 밤에 배회하는 영혼 ‘유위(yoo-wee)’를 기록했다. 19세기 후반 이후 정착민 언론이 이를 낯선 대륙의 ‘유인원형 괴물’로 재해석하며 현재의 이름이 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "1907년 R. H. 매슈스가 기록한 뉴사우스웨일스 구전 도판 속 야로마는 커다란 나무 굴에서 튀어나와 사람을 통째로 삼키는 거인으로 그려진다. 현대 목격담은 대부분 숲속 캠핑이나 야간 운전 중 포착된 털북숭이 실루엣과 발자국 주장에 집중되어 있으나, 주류 과학계는 캥거루·들개 오인이나 조작으로 판단하며 실존 근거는 없다고 본다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "호주 퀸즐랜드주 킬코이 등지에는 지역 명물로 요위 동상이 세워져 있으며, 호주 민속 연구 논문과 다큐멘터리, 소설·초콜릿 장난감 캐릭터까지 폭넓게 소비된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Australian Folklore (John S. Ryan, 2002) — The Return of the Australian Yowie",
+        "url": "https://rune.une.edu.au/"
+      },
+      {
+        "label": "Wikimedia Commons — R. H. Mathews (1907), Plate 7: A Yaroma",
+        "url": "https://commons.wikimedia.org/wiki/File:Notes_on_the_Aborigines_of_New_South_Wales_-_Plate_7_A_Yaroma_rushed_out_and_swallowed_the_Man.jpg"
+      },
+      {
+        "label": "Wikipedia — Yowie",
+        "url": "https://en.wikipedia.org/wiki/Yowie"
+      }
+    ]
+  }
+}

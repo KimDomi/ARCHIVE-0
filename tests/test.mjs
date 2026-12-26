@@ -181,7 +181,7 @@ assert.equal(ENTRY_MAP.get('ra')?.relations?.find((r) => r.targetId === 'apep')?
 assert.equal(ENTRY_MAP.get('anubis')?.relations?.find((r) => r.targetId === 'ammit')?.type, 'influenced_by');
 assert.equal(ENTRY_MAP.get('pazuzu')?.relations?.find((r) => r.targetId === 'lamashtu')?.type, 'influenced_by');
 assert.equal(ENTRY_MAP.get('roc')?.relations?.find((r) => r.targetId === 'thunderbird')?.type, 'similar_to');
-assert.equal(ENTRY_MAP.get('kraken')?.relatedIds?.length, 0, 'kraken should not be padded with superficial sea/size links');
+assert.deepEqual(ENTRY_MAP.get('kraken')?.relatedIds, ['hafgufa'], 'kraken should only link to its textual predecessor hafgufa');
 
 assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without verified historical illustration must keep blue.image empty');

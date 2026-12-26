@@ -1,0 +1,82 @@
+{
+  "id": "wolpertinger",
+  "no": 447,
+  "nameKo": "볼퍼팅어",
+  "nameEn": "Wolpertinger",
+  "nameOrig": "Wolpertinger",
+  "aliases": [
+    "볼퍼팅거",
+    "볼페르팅거"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "키메라",
+    "정령"
+  ],
+  "summary": "토끼나 다람쥐의 몸에 사슴의 뿔, 꿩의 날개, 오리 발과 날카로운 송곳니를 달고 알프스 숲을 떠돈다는 독일 바이에른 민속의 합성 짐승.",
+  "culture": [
+    "독일 바이에른·알프스 민속 및 박제 유머 문화"
+  ],
+  "origin": {
+    "firstRecorded": "19세기 독일 바이에른 지역 구전 및 1850년대 이후 박제 표본",
+    "culture": "중부 유럽 산악 사냥꾼 농담·기형 박제(타시더미) 전통",
+    "spread": "독일·오스트리아 알프스 관광 박물관 및 현대 판타지 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/wolpertinger.webp",
+    "epigraph": "박제실 유리관에 갇힌 짐승이 눈을 돌렸다.",
+    "paragraphs": [
+      "지역 자연사 전시관 야간 보안 팀장이 철수 메모를 남겼다. “박제 장난감인 줄 알았던 진열장 3번이 아침마다 방향이 반대로 돌아가 있습니다. 먼지 위엔 물갈퀴 자국까지 찍혔고요.”",
+      "유리 안의 작은 토끼 체구엔 사슴 뿔과 꿩 날개, 납작한 오리 부리가 꿰매 붙은 듯 얹혀 있었다. 바늘 땀은 어디에도 없었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/wolpertinger.webp",
+    "caption": "취리히 전시실에 소장된 볼퍼팅어 박제 표본 — 뿔·부리·날개·물갈퀴가 결합된 바이에른 민속 합성 짐승 (CC BY-SA 3.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "볼퍼팅어(Wolpertinger)는 독일 바이에른과 알프스 산악 숲에 서식한다고 전해지는 유쾌하면서도 기괴한 합성 짐승이다.",
+          "주로 토끼나 다람쥐의 작은 몸체에 사슴의 뿔, 꿩이나 닭의 날개, 오리의 물갈퀴 발, 여우나 고양이의 송곳니가 뒤섞인 모습으로 전해진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "19세기 바이에른 유리 공예 마을 볼터딩겐(Wolterdingen)에서 유래했다는 설 등 여러 민간 어원이 있다. 북미의 재칼로프와 비슷하게 지역 사냥꾼과 여관 주인들이 외지인을 놀리거나 기념품으로 여러 동물의 가죽·깃털을 꿰매 만든 기괴한 박제 전통에서 굳어졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "전승에 따르면 볼퍼팅어는 평소 숲속 깊은 곳에 숨어 보름밤에만 모습을 드러내며, 오직 젊은 처녀가 동행하거나 소금을 꼬리에 뿌려야만 잡을 수 있다고 한다. 뮌헨의 독일 사냥·낚시 박물관에는 다양한 조합으로 제작된 볼퍼팅어 박제가 상설 전시되어 있다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "귀여우면서도 언밸런스한 키메라 외형 덕분에 《월드 오브 워크래프트》, 《다크 소울》 패러디, 유럽 판타지 보드게임과 동화에서 숲의 희귀 영물 또는 트릭스터 크리처로 사랑받는다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikimedia Commons — Wolpertinger specimen (Zürich, 2014)",
+        "url": "https://commons.wikimedia.org/wiki/File:Wolpertinger_(2014,_Z%C3%BCrich).jpg"
+      },
+      {
+        "label": "Wikipedia — Wolpertinger",
+        "url": "https://en.wikipedia.org/wiki/Wolpertinger"
+      }
+    ]
+  }
+}

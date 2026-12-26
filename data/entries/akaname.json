@@ -1,0 +1,86 @@
+{
+  "id": "akaname",
+  "no": 439,
+  "nameKo": "아카나메",
+  "nameEn": "Akaname",
+  "nameOrig": "垢嘗",
+  "aliases": [
+    "아카나메",
+    "때 핥기 요괴"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "정령",
+    "괴담"
+  ],
+  "summary": "밤이 되면 청소하지 않은 오래된 욕실과 나무 욕조에 숨어들어 긴 붉은 혀로 물때와 오물을 핥아 먹는다는 일본 에도 시대의 가택 요괴.",
+  "culture": [
+    "일본 에도 시대 가택·위생 교훈 요괴 전승"
+  ],
+  "origin": {
+    "firstRecorded": "도리야마 세키엔 《화도 백귀야행》(1776) 및 우타가와 요시카즈 판화(1848)",
+    "culture": "에도 시대 목조 욕실 위생 경고 및 어린이 훈육 설화",
+    "spread": "일본 전역 민속·만화·애니메이션",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/akaname.webp",
+    "epigraph": "비워 둔 욕실 바닥이 젖어 있을 땐 수채구멍부터 봐라.",
+    "paragraphs": [
+      "공중목욕탕 야간 폐업 후 세정 업체 직원이 수건을 버리고 도망쳤다. “솔질도 안 했는데 묵은 물때가 혀 자국처럼 쭉 밀려 지워졌더라고. 나무통 뒤에 파란 쪼그만 놈이 긴 붉은 혀를 빼고 있었어.”",
+      "다음 날 위생 점검표엔 물때 제거 완료로 적혔고, 수도꼭지 밸브는 밤새 한 번도 열리지 않았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/akaname.webp",
+    "caption": "우타가와 요시카즈(歌川芳員) 우키요에 목판화(1848) — 기둥 뒤에서 쪼그려 앉아 긴 붉은 혀를 내민 아카나메 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아카나메(垢嘗, 직역 ‘때를 핥는 자’)는 오래 청소하지 않아 물때가 낀 욕실과 목욕통에 밤마다 나타난다고 전해지는 일본의 소형 요괴다.",
+          "어린아이 체구에 붉거나 푸른빛 젖은 피부, 갈라진 발톱과 비정상적으로 길고 축축한 붉은 혀를 지닌 모습으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름 그대로 ‘때(垢)’를 ‘핥는다(嘗)’는 뜻이다. 1776년 도리야마 세키엔의 《화도 백귀야행》에 기둥 옆에서 혀를 길게 내민 모습으로 처음 유명해졌으며, 1848년 우타가와 요시카즈 등 에도 화가들이 이를 붉고 푸른 괴이한 형상으로 거듭 판화화했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "사람을 직접 해치지는 않지만 곰팡이와 때, 오물이 쌓인 더러운 욕실을 찾아와 밤새 핥고 다니며 불쾌감을 준다. 에도 시대 부모들은 아이들이 목욕탕 청소를 게을리하지 않도록 “더러우면 밤에 아카나메가 온다”며 위생 습관을 길러 주는 훈육 소재로 삼았다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《게게게의 키타로》, 《요괴워치》, 《모노노케》 등 일본 대중문화 전반에서 긴 혀를 가진 기묘하면서도 어딘가 우스꽝스러운 욕실 요괴로 꾸준히 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Internet Archive (Smithsonian Libraries) — Toriyama Sekien, Gazu Hyakki Yagyō (1776)",
+        "url": "https://archive.org/details/GazuHyakkiyagyo3Tori"
+      },
+      {
+        "label": "Wikimedia Commons — Utagawa Yoshikazu (1848), Akaname",
+        "url": "https://commons.wikimedia.org/wiki/File:Yoshikazu_Akaname.jpg"
+      },
+      {
+        "label": "Wikipedia — Akaname",
+        "url": "https://en.wikipedia.org/wiki/Akaname"
+      }
+    ]
+  }
+}

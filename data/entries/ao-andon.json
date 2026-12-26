@@ -1,0 +1,85 @@
+{
+  "id": "ao-andon",
+  "no": 404,
+  "nameKo": "아오안돈",
+  "nameEn": "Aoandon",
+  "nameOrig": "青行燈",
+  "aliases": [
+    "청행등"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "유령",
+    "괴담"
+  ],
+  "summary": "백 개의 촛불을 켜 두고 괴담을 하나씩 끝낼 때마다 끄는 ‘백물어’ 놀이에서 마지막 등불이 꺼지는 순간 나타난다는 푸른빛의 여인 형상 요괴.",
+  "culture": [
+    "일본 에도 시대 백물어(百物語) 괴담 의례 및 도리야마 세키엔 도감"
+  ],
+  "origin": {
+    "firstRecorded": "도리야마 세키엔 《금석화도속백귀》(1779) 및 에도 시대 백물어 괴담집",
+    "culture": "에도 시대 심야 집단 괴담 의례 ‘백물어’에서 파생된 공포의 의인화",
+    "spread": "일본 전역 괴담 문화 및 현대 도시전설·매체",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/ao-andon.webp",
+    "epigraph": "백 번째 촛불이 꺼지면 행등 뒤에서 먼저 숨을 쉰다.",
+    "paragraphs": [
+      "모임에 참여한 학생 다섯은 전부 아흔아홉 번째 이야기까지만 기억한다. 마지막 백 번째 등잔을 누가 껐는지는 끝내 대답이 엇갈렸다.",
+      "폐교 다다미방 바닥에서 푸른 종이 등잔이 꺼지기 직전, 등틀 뒤 어둠 속으로 긴 검은 머리와 뿔이 솟은 창백한 여인이 굽혀 선 장면만 SD카드 끝에 잘리지 않고 걸렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ao-andon.webp",
+    "caption": "도리야마 세키엔 《금석화도속백귀》(1779) 수록 — 푸른 종이 행등 뒤에 솟아오른 아오안돈 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "아오안돈(青行燈, 청행등)은 일본 에도 시대의 괴담 놀이 ‘백물어(百物語)’가 끝나는 순간 나타난다고 전해지는 초자연 존재다.",
+          "푸른 종이를 바른 행등(안돈)의 어스름한 불빛 속에, 긴 검은 머리칼과 작은 두 뿔·송곳니를 지닌 창백한 여인의 형상으로 솟아오르는 모습으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "이름은 공포 분위기를 돋우려고 등잔에 푸른 종이를 씌웠던 데서 온 ‘푸른 행등(青行燈)’에서 그대로 유래했다. 본래 의례 속에서 ‘괴이를 부르는 장치’였으나 도리야마 세키엔이 《금석화도속백귀》에서 등불 뒤의 기괴한 여인으로 시각화하면서 독립 요괴로 굳어졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "백물어 놀이는 한밤중 촛불 백 개를 켜 놓고 한 사람이 괴담을 끝낼 때마다 불을 하나씩 끄며 어둠을 깊게 만드는 의례다. 백 번째 이야기가 끝나 완전히 어두워지면 바로 그 집단적 공포와 상상력이 한데 뭉쳐 아오안돈의 형상으로 실체화되어 나타나 모두를 덮친다고 전해졌다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "실제 민담보다도 ‘집단 괴담이 현실화되는 메타 괴이’라는 구조 덕분에 현대 공포 만화·라이트노벨·게임 《음양사》·《요괴워치》·《지옥선생 누베》 등에서 괴담 의례의 최종 보스로 자주 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "International Research Center for Japanese Studies (Nichibunken) — Yōkai Database",
+        "url": "https://www.nichibun.ac.jp/en/"
+      },
+      {
+        "label": "Wikimedia Commons — Aoandon (Toriyama Sekien, 1779)",
+        "url": "https://commons.wikimedia.org/wiki/File:SekienAoando.jpg"
+      },
+      {
+        "label": "Wikipedia — Aoandon",
+        "url": "https://en.wikipedia.org/wiki/Aoandon"
+      }
+    ]
+  }
+}

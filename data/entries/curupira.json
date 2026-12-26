@@ -27,8 +27,17 @@
     "spread": "브라질 아마존 및 남미 열대우림 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "boitata",
+      "type": "similar_to",
+      "confidence": "confirmed",
+      "note": "1560년 조제 지 안시에타의 상비센치 서한에 나란히 최초 기록되었으며, 투피-과라니 전승에서 숲과 들판을 해치는 자를 응징하는 생태 수호 모티프를 공유함"
+    }
+  ],
+  "relatedIds": [
+    "boitata"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/curupira.webp",

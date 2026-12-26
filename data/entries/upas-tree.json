@@ -1,0 +1,86 @@
+{
+  "id": "upas-tree",
+  "no": 414,
+  "nameKo": "우파스 나무",
+  "nameEn": "Upas Tree",
+  "nameOrig": "Antiaris toxicaria",
+  "aliases": [
+    "독나무",
+    "안티아리스"
+  ],
+  "region": "asia",
+  "regionLabel": "SOUTHEAST ASIA",
+  "caseType": "entity",
+  "tags": [
+    "동남아",
+    "식생",
+    "괴담"
+  ],
+  "summary": "수액으로 치명적 화살독을 만드는 동남아 실존 수목이었으나, 18세기 유럽 문헌에서 반경 수십 km 안의 모든 생명을 독기로 말라 죽이는 괴목으로 과장된 전설.",
+  "culture": [
+    "인도네시아(자바) 수렵 독약 전통 및 18세기 유럽 박물지 과장 전설"
+  ],
+  "origin": {
+    "firstRecorded": "1783년 유럽 잡지 〈런던 매거진〉 기고문 및 19세기 식물학·문헌 기록",
+    "culture": "실존 독성 수액(안티아린) 채취 금기와 서구 동방 괴담의 결합",
+    "spread": "유럽 문학(푸시킨·바이런) 및 19세기 백과사전",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/upas-tree.webp",
+    "epigraph": "그 그늘 아래엔 마른 뼈만 먼저 남는다.",
+    "paragraphs": [
+      "화산 분지 경계 탐사팀이 접근 두 시간 만에 철수했다. 원인 불명의 기침과 시야 흐림 때문이었으며 방독면 필터엔 유백색 점액이 묻어 있었다.",
+      "회백색 재가 덮인 숲 한가운데 키 높은 나무 한 그루만 잎이 짙게 살아 있고, 그 둘레 수십 미터 안의 풀과 덤불은 모조리 말라 죽어 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/upas-tree.webp",
+    "caption": "1887년 서구 식물학 삽화 — 〈자바의 독나무 우파스(The Poison-Tree, or Upas, of Java)〉 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "우파스 나무(Upas tree, 학명 Antiaris toxicaria)는 자바와 동남아시아 열대림에 자생하는 뽕나무과의 거대한 독성 수목이다.",
+          "하얀 수액에 심장 마비를 일으키는 맹독 ‘안티아린’을 품고 있으며, 18~19세기 유럽에서는 나무 주변 수십 km 안의 새·짐승·인간이 숨결만 맡아도 몰살당한다는 공포의 전설로 퍼져 나갔다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘우파스’는 자바·말레이어에서 ‘독’을 뜻한다. 실제로 현지 사냥꾼들이 수액을 끓여 화살촉과 취관 다트 독으로 썼지만, 1783년 유럽에 퍼진 허구적 기행문이 화산 분지의 유독 가스(CO₂) 지형과 뒤섞이면서 전 세계적 ‘죽음의 나무’ 전설로 부풀었다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "18세기 과장된 기록은 사형수에게 우파스 수액을 구해 오면 사면해 준다고 했으나, 10명 중 9명이 바람 방향이 바뀌어 독기에 질식해 되돌아오지 못했다고 서술했다. 훗날 19세기 식물학자들의 현장 조사로 독기 증발설은 과장으로 밝혀졌지만, 문학 속 치명적 유혹의 상징으로 깊이 남았다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "러시아 시인 푸시킨의 시 〈안차르〉와 19세기 유럽 문학에 강렬한 흔적을 남겼으며, 현대 판타지와 게임에서 ‘다가가기만 해도 생명력을 앗아가는 독목·식인 숲’의 원형 중 하나로 차용된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Upas",
+        "url": "https://www.britannica.com/plant/upas"
+      },
+      {
+        "label": "Wikimedia Commons — Upas Tree 1887 Illustration",
+        "url": "https://commons.wikimedia.org/wiki/File:Upas_Tree_-_Antiaris_toxicaria_-_1887_Illustration.jpg"
+      },
+      {
+        "label": "Wikipedia — Antiaris toxicaria",
+        "url": "https://en.wikipedia.org/wiki/Antiaris_toxicaria"
+      }
+    ]
+  }
+}

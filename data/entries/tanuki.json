@@ -1,0 +1,95 @@
+{
+  "id": "tanuki",
+  "no": 403,
+  "nameKo": "타누키",
+  "nameEn": "Bake-danuki",
+  "nameOrig": "化け狸",
+  "aliases": [
+    "바케다누키",
+    "너구리 요괴"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "변신",
+    "괴담"
+  ],
+  "summary": "키츠네와 나란히 둔갑술의 양대 산맥으로 꼽히며, 나뭇잎을 머리에 얹어 사람이나 주전자로 변하고 배를 두드려 밤길을 홀린다는 일본의 요괴 너구리.",
+  "culture": [
+    "일본 전국 민담·에도 시대 도감(《화도백귀야행》) 및 시가라키 도자기 문화"
+  ],
+  "origin": {
+    "firstRecorded": "《일본서기》(7세기) 및 에도 시대 도리야마 세키엔 《화도백귀야행》(1776)",
+    "culture": "일본 야생 너구리의 변신·둔갑 민속 및 술·해학의 민간 신앙",
+    "spread": "일본 전역(도쿠시마·사도·시가라키 도자기) 및 현대 애니메이션",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "kitsune",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "일본 민속에서 ‘여우는 일곱 번, 너구리는 여덟 번 둔갑한다’며 나란히 양대 변신 요괴 축을 이루는 짝"
+    }
+  ],
+  "relatedIds": [
+    "kitsune"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/tanuki.webp",
+    "epigraph": "달 밝은 밤 배 두드리는 소리는 길을 잃게 만든다.",
+    "paragraphs": [
+      "택배 기사 분실 경위서: “분명 불 켜진 찻집 앞이라 거기다 박스를 놨어요.” 다음 날 회수반이 찾아간 자리는 비에 젖은 낡은 돌등롱과 빈 술병뿐이었다.",
+      "근처 정자 울타리를 찍은 심야 무인 영상엔 두 발로 곧추선 털북숭이 짐승이 둥근 배를 앞으로 내민 채 서 있다. 머리 위엔 젖은 낙엽 한 장이 얹혀 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/tanuki.webp",
+    "caption": "도리야마 세키엔 《화도백귀야행》(1776) 수록 — 달밤 울타리 앞에 두 발로 선 바케다누키 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "타누키(화타누키·바케다누키 化け狸)는 일본 민속에서 둔갑과 장난의 대가로 알려진 너구리 요괴다.",
+          "여우(키츠네)와 나란히 변신 요괴의 쌍벽으로 불리며, 머리에 나뭇잎을 얹고 주문으로 사람이나 주전자·지장보살로 둔갑해 밤길을 가는 행인을 홀린다고 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "실존 동물인 일본너구리에서 유래했다. 《일본서기》 스이코 천황 조에 “너구리가 사람으로 변해 노래했다”는 기록이 실릴 만큼 유서가 깊으며, 에도 시대에는 술과 해학을 좋아하는 상인·서민의 수호 상징인 시가라키(信楽) 도자기 타누키상으로 널리 퍼졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "일본 속담에는 “여우는 일곱 번, 너구리는 여덟 번 둔갑한다”는 말이 있을 만큼 변신 솜씨가 뛰어나다고 전해진다. 시코쿠 도쿠시마의 아와 타누키 전설처럼 거대한 무리를 이루어 인간 사회에 섞여 살거나, 달밤에 배를 북처럼 두드려(하랏쓰즈미) 행인을 미혹하는 일화들이 유명하다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "스튜디오 지브리 애니메이션 《폼포코 너구리 대작전》으로 세계적 인지도를 얻었고, 《슈퍼 마리오》의 너구리 슈트, 《원신》, 《동물의 숲》 등 수많은 작품에서 익살스럽고 능청스러운 변신 캐릭터로 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Tanuki",
+        "url": "https://www.britannica.com/animal/raccoon-dog"
+      },
+      {
+        "label": "Wikimedia Commons — Tanuki (Toriyama Sekien, 1776)",
+        "url": "https://commons.wikimedia.org/wiki/File:SekienTanuki.jpg"
+      },
+      {
+        "label": "Wikipedia — Bake-danuki",
+        "url": "https://en.wikipedia.org/wiki/Bake-danuki"
+      }
+    ]
+  }
+}

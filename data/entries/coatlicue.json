@@ -32,10 +32,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "아즈텍 우주관에서 출산·죽음·서쪽 하늘을 관장하는 대지모신 및 공포 여신 계보를 공유함"
+    },
+    {
+      "targetId": "huitzilopochtli",
+      "type": "origin",
+      "confidence": "confirmed",
+      "note": "아즈텍 신화에서 대지모신 코아틀리쿠에가 깃털 뭉치를 품고 잉태해 완전 무장한 채 태어난 아들이 우이칠로포치틀리"
     }
   ],
   "relatedIds": [
-    "cihuateteo"
+    "cihuateteo",
+    "huitzilopochtli"
   ],
   "ready": true,
   "red": {

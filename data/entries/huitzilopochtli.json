@@ -1,0 +1,109 @@
+{
+  "id": "huitzilopochtli",
+  "no": 462,
+  "nameKo": "우이칠로포치틀리",
+  "nameEn": "Huitzilopochtli",
+  "nameOrig": "Huītzilōpōchtli",
+  "aliases": [
+    "남쪽의 벌새",
+    "비칠로포치틀리"
+  ],
+  "region": "americas",
+  "regionLabel": "AMERICAS",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "신격",
+    "괴조"
+  ],
+  "summary": "벌새 깃털 투구를 쓰고 불의 뱀 시우코아틀을 무기로 휘두르며, 매일 태양이 뜨고 밤의 별들을 물리치기 위해 인간의 심장과 피를 요구했던 아즈텍의 태양·전쟁 주신.",
+  "culture": [
+    "고대 아즈텍(메시카) 테노치티틀란 국가 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《라미레스 고사본(Codex Ramírez)》·《피렌체 고사본》 및 테노치티틀란 템플로 마요르",
+    "culture": "아즈텍(메시카) 남방 태양·전쟁·인신공희 우주 질서 신앙",
+    "spread": "중앙 멕시코 전역 및 근대 메소아메리카 연구",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "coatlicue",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "아즈텍 신화에서 대지모신 코아틀리쿠에가 깃털 뭉치를 품고 잉태해 완전 무장한 채 태어난 아들이 우이칠로포치틀리"
+    },
+    {
+      "targetId": "xiuhcoatl",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "우이칠로포치틀리가 탄생 직후 누나와 별의 형제들을 물리칠 때 살아 있는 화염 무기 시우코아틀을 휘두름"
+    },
+    {
+      "targetId": "tlaloc",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "테노치티틀란 대성전 템플로 마요르 정상에 태양·전쟁신 우이칠로포치틀리와 비의 신 틀랄록의 신전이 쌍으로 세워짐"
+    }
+  ],
+  "relatedIds": [
+    "coatlicue",
+    "xiuhcoatl",
+    "tlaloc"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/huitzilopochtli.webp",
+    "epigraph": "해가 다시 뜨는 대가는 식기 전에 바쳐야 한다.",
+    "paragraphs": [
+      "고산 제단 복원팀의 야간 음향 기록엔 벌새 날갯짓 같은 쉭 소리가 두 시간 넘게 겹쳐 찍혀 있다. 계단 위쪽엔 청록빛 뱀 조각이 검게 그을린 채 식어 있었다.",
+      "새벽 첫빛이 닿기 직전 계단 꼭대기 그늘에 벌새 부리 투구를 쓴 거구의 윤곽이 서 있었고, 젖은 돌 홈 사이로 맑은 빗물이 아닌 미지근한 철분 액체가 흘러내렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/huitzilopochtli.webp",
+    "caption": "16세기 《라미레스 고사본(Codex Ramírez)》 채색 삽화(월드 디지털 라이브러리) — 벌새 투구를 쓰고 불의 뱀 시우코아틀을 든 아즈텍 주신 우이칠로포치틀리 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "우이칠로포치틀리(Huītzilōpōchtli, ‘남쪽의 벌새’ 또는 ‘왼손잡이 벌새’)는 아즈텍 제국의 최고 수호신이자 태양·전쟁·인신공희를 관장하는 주신이다.",
+          "벌새 깃털로 만든 투구와 방패, 그리고 살아 있는 터키석 화염 뱀 시우코아틀을 무기로 쥔 전사의 모습으로 고사본과 부조에 그려진다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "나와틀어 ‘우이칠린(벌새)’과 ‘오포치틀리(왼쪽/남쪽)’의 합성어다. 메시카족이 유랑 끝에 호수 위 선인장에 앉은 독수리를 보고 테노치티틀란을 세울 때 이 신이 직접 길을 인도했다고 전해지며, 대성전 템플로 마요르 꼭대기에는 비의 신 틀랄록과 나란히 그의 신전이 세워졌다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "코아테펙 산에서 어머니 코아틀리쿠에가 떨어진 깃털 뭉치를 품어 잉태했고, 이를 부끄럽게 여긴 누나 코욜샤우키와 400명의 형제(별들)가 어머니를 덮치자 완전 무장한 채 튀어나와 시우코아틀로 그들을 물리쳤다. 아즈텍인은 우이칠로포치틀리가 매일 밤의 별들과 싸워 태양을 되살릴 힘을 얻도록 인간의 심장과 피를 바쳐야 우주가 멸망하지 않는다고 믿었다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "전쟁·태양·벌새·화염뱀이라는 독보적 결합 덕분에 《진 여신전생》, 《페이트》, 《아즈텍》 소재 전략·액션 게임 전반에서 아즈텍 신화의 대표 최고위 전사로 자주 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Huitzilopochtli",
+        "url": "https://www.britannica.com/topic/Huitzilopochtli"
+      },
+      {
+        "label": "Wikimedia Commons — Codex Ramírez / WDL6725: Huitzilopochtli",
+        "url": "https://commons.wikimedia.org/wiki/File:Huitzilopochtli,_the_Principal_Aztec_God_WDL6725.png"
+      },
+      {
+        "label": "Wikipedia — Huītzilōpōchtli",
+        "url": "https://en.wikipedia.org/wiki/Hu%C4%ABtzil%C5%8Dp%C5%8Dchtli"
+      }
+    ]
+  }
+}

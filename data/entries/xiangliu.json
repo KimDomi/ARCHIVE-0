@@ -27,8 +27,17 @@
     "spread": "중국·일본 동아시아 괴이 도감",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "gonggong",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "《산해경》 〈대황북경〉에서 수신 공공의 신하로 등장해 아홉 머리로 대지를 오염시킨 거대 독사"
+    }
+  ],
+  "relatedIds": [
+    "gonggong"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/xiangliu.webp",

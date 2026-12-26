@@ -22,8 +22,17 @@
     "spread": "북대서양 및 근현대 서구 해양 문학",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "hafgufa",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "13세기 《왕의 거울》 속 섬처럼 보이는 초대형 바다 괴수 하프구파 전승이 후대 북유럽 크라켄 전설의 직접 선행 원형이 됨"
+    }
+  ],
+  "relatedIds": [
+    "hafgufa"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/kraken.webp",

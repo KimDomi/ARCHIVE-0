@@ -41,11 +41,18 @@
       "type": "variant_of",
       "confidence": "probable",
       "note": "슬라브(도모보이)와 북유럽(톰테) 농가에서 집안과 가축을 돌보며 대우에 따라 복이나 화를 내리는 가택 수호 소인 요정 분화"
+    },
+    {
+      "targetId": "kikimora",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "동슬라브 가택 신앙에서 난로와 집안을 지키는 남성형 정령 도모보이의 아내이자 짝으로 자주 묶임"
     }
   ],
   "relatedIds": [
     "vodyanoy",
-    "tomte"
+    "tomte",
+    "kikimora"
   ],
   "ready": true,
   "red": {

@@ -39,12 +39,19 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "〈인류 파멸의 서〉 등에서 ‘라의 눈’으로서 사나운 사자 여신 세크메트로 화현했다가 붉은 술에 취해 본래의 온화한 모습으로 돌아옴"
+    },
+    {
+      "targetId": "apis",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "두 뿔 사이에 태양 원반과 우라에우스를 인 소 도상 및 풍요·사후 재생 신앙 맥락을 공유함"
     }
   ],
   "relatedIds": [
     "horus",
     "bastet",
-    "sekhmet"
+    "sekhmet",
+    "apis"
   ],
   "ready": true,
   "hidden": true,

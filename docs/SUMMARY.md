@@ -791,3 +791,176 @@
 - `node tests/test.mjs` / `node tests/test-backup.mjs` / `node tests/test-native.mjs`: 전부 `PASS`
 
 
+
+---
+
+# SUMMARY (추가) — 신규 항목 50편 일괄 추가 완료 (`no: 386~435`, `Total 373 → 423`, 옵션 A)
+
+## 1. 목표
+- `AGENTS.md` §2·`docs/HANDOFF.md` §1/§2/§4 규칙을 엄수해 신규 항목 **50편(`no: 386~435`)**을 **5배치 × 10편**으로 등록
+- 전량 **`ready: true, hidden: true`** + **`1200×900` 다크 더미 PNG**(`RGB (10, 12, 15)`) 배치 (레드 이미지 생성 생략)
+- 블루 도판은 위키미디어 공용 PD/CC 실물·고전 사료만 육안 검수 후 채택하고, 팬아트·현대 조형물은 즉시 삭제 후 `blue.image: null` + `missingReason` 기재
+
+## 2. 배치별 추가 내역 (50편, 전원 `hidden: true`)
+- **1배치 (`no: 386~395`, 10편)**: `cherubim`, `dagon`, `nekhbet`, `apis`, `khonsu`, `gryla`, `tlaloc`, `chiyou`, `gonggong`, `vritra`
+  - 블루 도판: 9장 확보 / 1장 미수록(`gryla`)
+  - 양방향 `relations` 동기화(12건): `ophanim`, `seraphim`, `kulullu`, `wadjet`, `hathor`, `thoth`, `yule-cat`, `chaac`, `yinglong`, `feilian`, `xiangliu`, `asura`
+- **2배치 (`no: 396~405`, 10편)**: `shesha`, `kaliya`, `varaha`, `matsya`, `fujin`, `raijin`, `inugami`, `tanuki`, `ao-andon`, `mokumokuren`
+  - 블루 도판: 10/10 확보
+  - 양방향 `relations` 동기화(2건): `narasimha`(+`varaha`), `kitsune`(+`tanuki`) *(기존 `naga`·`hyakki-yagyo` 4슬롯 포화로 미연결)*
+- **3배치 (`no: 406~415`, 10편)**: `cheuksin`, `ittan-momen`, `jubokko`, `kamikakushi`(`phenomenon`), `bakunawa`, `tikbalang`, `minokawa`, `nang-tani`(`식생`), `upas-tree`(`식생`), `bang-fai-phaya-nak`(`phenomenon`)
+  - 블루 도판: 3장 확보 / 7장 미수록(`cheuksin`, `jubokko`, `kamikakushi`, `bakunawa`, `tikbalang`, `minokawa`, `nang-tani`) — 현대 개인 팬아트 2건(`tikbalang.jpg`, `nang-tani.jpg`) 삭제
+  - 양방향 `relations` 동기화(1건): `tengu`(+`kamikakushi`)
+- **4배치 (`no: 416~425`, 10편)**: `karkinos`, `erymanthian-boar`, `bonnacon`, `caladrius`, `peryton`, `tatzelwurm`, `cu-sith`, `cat-sith`, `kikimora`, `st-elmos-fire`(`phenomenon`)
+  - 블루 도판: 7장 확보 / 3장 미수록(`karkinos`, `peryton`, `cu-sith`)
+  - 양방향 `relations` 동기화(3건): `nemean-lion`(+`erymanthian-boar`), `domovoy`(+`kikimora`), `flying-dutchman`(+`st-elmos-fire`) *(기존 `hydra` 4슬롯 포화)*
+- **5배치 (`no: 426~435`, 10편)**: `grootslang`, `impundulu`, `inkanyamba`, `ninki-nanka`, `adze`, `sasabonsam`, `kishi`, `el-silbon`, `boitata`, `yowie`
+  - 블루 도판: 2장 확보(`inkanyamba`: 호윅 폭포 현장 기록 사진 CC BY-SA 3.0, `yowie`: 1907 R. H. Mathews 야로마 도판 PD) / 8장 미수록(`grootslang`, `impundulu`, `ninki-nanka`, `adze`, `sasabonsam`, `kishi`, `el-silbon`, `boitata`) — 현대 디지털 팬아트·관광 조형물 2건(`boitata.jpg`, `el-silbon.jpg`) 육안 검수 후 삭제
+  - 양방향 `relations` 동기화(3쌍, 전원 `hidden ↔ hidden` `similar_to`): `boitata ↔ curupira`, `yowie ↔ bigfoot`, `yowie ↔ yeti`
+  - 검증 중 교정: `inkanyamba.json` 오타(`結び되어` → `결합되어`), `el-silbon.json` 본문 길이(`212 → 191자`), `boitata.json` 별칭 충돌(`"불의 뱀"` → `"음보이타타"`, 기존 `xiuhcoatl`과 중복 해소)
+
+## 3. 누적 현황 및 최종 검증 결과
+- **편수**: `Total: 373 → 423` (**+50편**, 공개 `270` / 숨김 `153` / `ready=false: 0`)
+- **케이스 유형**: `entity` `372`(pub 266 / hid 106), `phenomenon` `14`(pub 4 / hid 10), `site` `10`, `artifact` `22`, `remnant` `5`
+- **권역 분포**: `asia` `91/50`, `europe` `88/58`, `middle-east` `28/10`, `africa` `33/21`, `americas` `23/12`, `oceania` `7/2`
+- **블루 도판**: **31/50** 실물 역사·현장 PD/CC 도판 확보 / **19/50** 정직한 미수록(`blue.image: null`) / 팬아트·조형물 **4장** 삭제
+- **레드 도판**: 신규 **50장** 전원 `1200×900` 다크 더미 PNG (`resources/raw/red/*.png`, 이전 28장 포함 누적 더미 **78장**)
+- **연관·유사 지표**: `Pairs: 203 → 227` (**+24쌍**, directed `454`), `Orphans: pub 119 / hid 63`, **`Public similar_to: 26/224 (11.6%, cap 15%)`**, 별칭 충돌 신규 `0건`(기존 `"사흉"=[qiongqi,taowu]`만 유지), 상호 언급 미연결 `1건`(기존 `gumiho <-> xiwangmu`)
+- **자동 검증 통과**:
+  - `validate_batch.mjs`: Batch 1~5 전원 `50/50 OK`
+  - `node scripts/scripts-media.mjs`: `converted 12, skipped 782 unchanged raw image(s), wrote 1586 entries to dist/plate-dims.js`
+  - `node scripts/scripts-build-data.mjs --clean`: `423 entries (v=d968c78abcfe)`
+  - `node scripts/scripts-versions.mjs`: `Updated asset version hashes in dist/.`
+  - `node tests/test.mjs` / `test-backup.mjs` / `test-native.mjs`: 전원 `PASS`
+  - `node scripts/scripts-stats.mjs`: 커뮤니티 출처 `0` / RED 에피그래프 `>32자` `0/0` / RED 본문 이탈 `0/0` / `artifact` 드론 언급 `0`
+
+## 4. 후속 작업
+- 미커밋 변경 사항 검토 후 커밋·푸시 및 배포(사용자 요청 시 실행)
+- 누적 레드 더미 도판 **78장**(이전 28장 + 이번 50장) 순차 생성·교체 후 `hidden: false` 공개 전환 검토
+- 참고: `bigfoot ↔ yeti ↔ yowie`, `boitata ↔ curupira`는 현재 전원 `hidden: true` 상태의 `similar_to`이므로 일괄 공개 시 공개 `similar_to` 비중(현재 `11.6%`, 상한 `15%`) 추이 확인 필요
+
+---
+
+# SUMMARY (추가) — 최근 히든 80편(`no: 356~435`) 전수 규칙 감사 및 옵션 B 전면 정비 완료
+
+## 1. 목표
+- 최근 추가된 비공개 항목 **80편(`no: 356~435`)**을 `AGENTS.md`·`docs/HANDOFF.md` 현행 규칙으로 전수 감사해 포착된 하드 위반·품질 편중·출처 부족을 **옵션 B**로 일괄 정비
+- 실생성 레드 도판이 이미 있는 **`thoth`, `hathor` 2편은 도판 정합성 유지를 위해 무수정 보존**
+
+## 2. 변경 내용 (수정 `data/entries/*.json` 66편)
+- **하드 위반 수정 (2편)**
+  - `yowie`: `red.paragraphs` 내 실제 국가 지명(`"호주 동부 산악 캠핑장"`) 제거 → `"동부 산악 캠핑장"`
+  - `el-silbon`: 블랙박스 정지 컷 안에 혼입된 청각 묘사(`"마른 뼈 부딪히는 소리가 또렷했다"`)를 화자 진술(`“...”`)로 분리해 매체 한계 준수
+- **`red` 도입부 공식화 전면 다양화 (더미 64편)**
+  - 기존 `65/80 (81.3%)`가 `[장소/상황] ... 사진이다 / 정지 컷이다 / 프레임이다 / 화면이다`로 반복되던 패턴을 **관제·부검·기상·산림·방역·보험·철거·무전·작업 수칙·역순 물증 목록·당사자 구어 진술(`“...”`, 6 → 18편)** 등으로 분산
+  - `thoth` 1편만 기존 실생성 레드 도판 유지를 위해 원형 보존
+  - 검증 중 길이 초과(`seraphim: 216자`) 즉시 압축 완료 → 전 항목 `120~210자` 통과
+- **`red.epigraph` 2절 조건문 교정 (7편)**
+  - `tlaloc`, `jubokko`, `minokawa`, `bonnacon`, `cat-sith`, `inkanyamba`, `sasabonsam` → 1문장 단문형으로 정리
+- **`blue.refs` 검증된 1·2차 자료 보강 (5편, `wikiOnlyRefs: 14 → 9`)**
+  - `karakasa`: Met Museum `search/76577` 추가
+  - `fujin`: Met Museum `search/45608` 추가
+  - `raijin`: Met Museum `search/59263` 추가
+  - `caladrius`: Aberdeen Bestiary `ms24/f56v` · `bestiary.ca/beasts/beast239.htm` 추가 (`HTTP 200` 확인)
+  - `cat-sith`: Wikisource `More English Fairy Tales: The King o' the Cats` · Internet Archive `moreenglishfairy00jaco` 추가 (`HTTP 200` 확인)
+  - 구전·현대 문학 기반 9편(`nang-tani`, `bang-fai-phaya-nak`, `peryton`, `tatzelwurm`, `grootslang`, `impundulu`, `inkanyamba`, `ninki-nanka`, `adze`)은 직통 무료 1·2차 URL 미확보로 추측 삽입 없이 현 상태 유지
+
+## 3. 전후 지표 및 검증 결과
+- `formulaicOpen`: **`65/80 (81.3%) → 1/80`** (`thoth` 1편만 의도적 보존)
+- `epiTwoClause`: **`7 → 0`**
+- `redPlaceName`: **`2 → 1`** *(잔여 1건 `[373] beelzebub: "파리"`는 곤충 파리 정규식 오탐)*
+- `wikiOnlyRefs`: **`14 → 9`**
+- `static-sense-mismatch` / `space-stripped-exposure` / `exposure` / `schema` / `blueSections` / `badRefs` / `relations`: **전부 `0`**
+- `node scripts/scripts-build-data.mjs --clean`: `423 entries (v=84836622349c)`
+- `node scripts/scripts-versions.mjs`: `Updated asset version hashes in dist/.`
+- `node tests/test.mjs` / `test-backup.mjs` / `test-native.mjs`: 전원 `PASS`
+- `node scripts/scripts-stats.mjs`: `Total: 423 | Visible: 270 | Hidden: 153 | ready=false: 0` | `Community / Auxiliary Refs: 0` | `RED Epigraph > 32: 0/0` | `RED Paragraphs outside 120-210: 0/0` | `Artifacts mentioning 드론: 0` | `Public similar_to: 26/224 (11.6%, cap 15%)` (80편 전원 공개 시뮬레이션 `34/306 = 11.1%`)
+
+## 4. 후속 작업
+- 미커밋 변경 사항 검토 후 커밋·푸시 및 배포(사용자 요청 시)
+- 누적 레드 더미 도판 **78장** 순차 생성·교체 후 `hidden: false` 공개 전환
+
+---
+
+# SUMMARY (추가) — `HANDOFF.md` ‘기록자 오염 변주’ 신설 및 신격 4편 파일럿 적용
+
+## 1. 변경 내용
+- [`docs/HANDOFF.md`](HANDOFF.md) §2: `직접 인용 대사 자연화 원칙` 하단에 **‘기록자 오염 변주 (`신격` 등 일부 한정)’** 규칙 신설 (대괄호 메타·직설 찬양 금지, 건조한 행정/처리 문장 뒤 1인칭 실언·괄호 메모·태연한 은폐 사유 결합, `신격` 전체 10% 안팎 7~10편 이하 제한, 현역 숭배 신격 배려)
+- 파일럿 **4편** `red.paragraphs` 적용 (`hidden: true`, `epigraph` 기존 유지):
+  - `data/entries/dagon.json` (`187자`): 배수구 봉쇄 지시 삭제 사유 실언
+  - `data/entries/tlaloc.json` (`192자`): 보육 시설 야간 울음 신고 미이관 + `"오타 없음. 재검토 불필요."`
+  - `data/entries/pan.json` (`199자`): 음성 파형 청취 후 미복귀자 수색 종료
+  - `data/entries/ophanim.json` (`199자`): 눈꺼풀 개수 금기 뒤 괄호 오염 메모
+
+## 2. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `423 entries (details written: 4, v=a4e47a599c07)`
+- `node scripts/scripts-versions.mjs`: `Updated asset version hashes in dist/.`
+- `node tests/test.mjs` / `test-backup.mjs` / `test-native.mjs`: 전원 `PASS`
+- `node scripts/scripts-stats.mjs`: `Total: 423 | Visible: 270 | Hidden: 153 | ready=false: 0` | `Community / Auxiliary Refs: 0` | `RED Epigraph > 32: 0/0` | `RED Paragraphs outside 120-210: 0/0` | `Artifacts mentioning 드론: 0` | `Public similar_to: 26/224 (11.6%, cap 15%)`
+- `audit_recent_hidden.mjs`: `exposure: 0`, `schema: 0`, `formulaicOpen: 1`(`thoth`만 유지), `epiTwoClause: 0`
+
+---
+
+# SUMMARY (추가) — 고전 도판 우선 27편 추가 완료 (`no: 436~462`, `Total 423 → 450`)
+
+## 1. 목표
+- 단순 동물 수준 후보(`cretan-bull`, `mares-of-diomedes`, `ceryneian-hind`, `beast-of-gevaudan`) 및 도판 빈약 크립티드 5편을 제외하고, **고전·역사 도판 확보 우선 + 비인간형·시각 특이성 중심 27편(`no: 436~462`)**을 3배치 × 9편으로 등록 (`ready: true, hidden: true`, 레드 `1200×900` 다크 더미 PNG)
+
+## 2. 배치별 추가 내역 (27편, 전원 `hidden: true`)
+- **1배치 — 일본·중국 9편 (`436~444`)**: `omukade`, `ushi-oni`, `isonade`, `akaname`, `amikiri`, `dodomeki`, `sazae-oni`, `tiangou`, `jiufeng`
+  - 블루 도판: **9/9** 확보 (에도 목판·세키엔·《백괴도권》·《바케모노즈쿠시》·《산해경》·청대 채색 사본)
+  - 양방향 `relations` 동기화(3쌍): `ushi-oni ↔ nure-onna`, `tiangou → tengu`(`tengu` 슬롯 4/4), `tiangou ↔ bul-gae`(`similar_to`, 둘 다 `hidden`)
+- **2배치 — 유럽·북유럽 9편 (`445~453`)**: `grendel`, `questing-beast`, `wolpertinger`, `blemmyes`, `cynocephali`, `sciopod`, `zmey`, `homunculus`, `hafgufa`
+  - 블루 도판: **8/9** 확보 (`blemmyes` 현대 지도 삭제 후 1493 《뉘른베르크 연대기》 무두인 목판화로 교체, `cynocephali`/`sciopod` 동판본 세트, `zmey` 1912 빌리빈, `wolpertinger` 취리히 박물관 표본) / `hafgufa` 정직한 `null`
+  - 양방향 `relations` 동기화(1쌍): `hafgufa → kraken` (`origin`/`derived_from`) + [`tests/test.mjs`](../tests/test.mjs) L184 단언을 `['hafgufa']` 허용·그 외 금지로 현실화
+- **3배치 — 인도·중동·이집트·아메리카 9편 (`454~462`)**: `kurma`, `vasuki`, `apsu`, `aker`, `nut`, `amaru`, `sisiutl`, `hodag`, `huitzilopochtli`
+  - 블루 도판: **8/9** 확보 (`kurma` 라자 라비 바르마 1910, `apsu` 레야드 1853, `aker`·`nut` 실제 고대 이집트 파피루스/벽화, `huitzilopochtli` 《라미레스 고사본》 WDL, `sisiutl` 박물관 가면, `hodag` 1899 역사 사진) / `amaru` 2007 콜라주 삭제 후 정직한 `null`
+  - **기록자 오염 변주** 적용(2편 추가 → `신격` 누적 **6편**, 7~10편 상한 내): `apsu`, `aker`
+  - 양방향 `relations` 동기화(5쌍): `kurma ↔ vasuki`, `apsu ↔ tiamat`, `huitzilopochtli ↔ coatlicue`/`xiuhcoatl`/`tlaloc`
+
+## 3. 감사 교정 내역
+- `hafgufa.json`: 본문 내 한자 병기 `호(弧)` → `활 모양 그림자`
+- `isonade.json`: 에피그래프 2절 조건문 → 단문 `"예고 없이 멎는 북서풍 뒤엔 늘 뱃전이 비어 있다."`
+- `jiufeng.json`: 도입부 `기록이다` 공식 제거(직접 인용 선행)
+
+## 4. 누적 현황 및 최종 검증 결과
+- **편수**: `Total: 423 → 450` (**+27편**, 공개 `270` / 숨김 `180` / `ready=false: 0`)
+- **블루 도판**: 이번 27편 중 **25/27 (92.6%)** 실물 역사·박물관·사본 PD/CC 확보 (`hafgufa`, `amaru` 2편만 `null`), 오검출 이미지 2건(`blemmyes` 지도, `amaru` 콜라주) 삭제·교체
+- **레드 더미 PNG**: 신규 27장 포함 누적 **105장** (실생성 완료 `thoth`, `hathor` 2장)
+- **연관·유사 지표**: `Pairs: 227 → 236` (**+9쌍**, directed `472`), `Orphans: pub 116 / hid 83`, **`Public similar_to: 26/224 (11.6%, cap 15%)`** (107편 전원 공개 시뮬레이션 `36/324 = 11.1%`), 별칭 충돌 신규 `0건`, 상호 언급 미연결 `1건`(기존 `gumiho <-> xiwangmu`)
+- **자동 검증 통과**:
+  - `validate_batch.mjs`: 27/27 전원 `OK`
+  - `node scripts/scripts-media.mjs`: `converted 17, skipped 829 unchanged raw image(s), wrote 1690 entries to dist/plate-dims.js`
+  - `node scripts/scripts-build-data.mjs --clean`: `450 entries (v=793d4aef2c04)`
+  - `node scripts/scripts-versions.mjs` · `tests/test.mjs` · `test-backup.mjs` · `test-native.mjs`: 전원 `PASS`
+  - `node scripts/scripts-stats.mjs`: 커뮤니티 출처 `0` / RED 에피그래프 `>32자` `0/0` / RED 본문 이탈 `0/0` / `artifact` 드론 `0`
+  - `audit_recent_hidden.mjs` (`no: 356~462`, 107편): `exposure: 0`, `schema: 0`, `blueSections: 0`, `redStrayScript: 0`, `epiTwoClause: 0`, `relations: 0`, `formulaicOpen: 1`(`thoth`만 유지), `redPlaceName: 2`(둘 다 오탐: `beelzebub:"파리"`, `amikiri:"나일론"`)
+  - *참고*: 신규 `wikiOnlyRefs` 14편은 직통 무료 1·2차 URL 미확보 상태로 추측 링크 삽입 없이 유지 (누적 23편)
+
+## 5. 후속 작업
+- 미커밋 변경 사항 검토 후 커밋·푸시 및 배포(사용자 요청 시)
+- 누적 레드 더미 도판 **105장** 순차 생성·교체 후 `hidden: false` 공개 전환 검토
+
+---
+
+# SUMMARY (추가) — 신규 27편(`no: 436~462`) 감사 지적 사항 옵션 B 정비 완료
+
+## 1. 변경 내용 (수정 `data/entries/*.json` 12편)
+- **텍스트·정합성 교정 (3편)**
+  - `hafgufa.json`: `epigraph` 원전 인과 역전·2절 조건문 교정 → `"고요한 바다에 뜬 암초는 입을 벌려 고기 떼를 부른다."`
+  - `kurma.json`: `P1` `"수백 미터"` 중복 제거 → `"수심 깊은 평탄한 해저면 아래, 반경 수백 미터 크기의..."`
+  - `wolpertinger.json`: 취리히 박물관 표본(`blue.image`)과 일치하도록 `"짧은 송곳니"` → `"납작한 오리 부리"`
+- **검증된 1·2차 출처 보강 (9편, `wikiOnlyRefs: 14 → 5`)**
+  - `ushi-oni`, `akaname`, `amikiri`: Internet Archive(Smithsonian) 《화도 백귀야행》(1776) `GazuHyakkiyagyo3Tori`
+  - `dodomeki`: Internet Archive(Smithsonian) 《금석화도속백귀》(1779) `Konjakuzokuhyak1Tori`
+  - `sazae-oni`: Internet Archive(Smithsonian) 《백귀도연대》(1784) `HyakkitsurezureV1Tori`
+  - `blemmyes`: Wikisource 플리니우스 《박물지》 제5권(`HTTP 200`) + Britannica `Blemmyes`
+  - `cynocephali`, `sciopod`: Wikisource 플리니우스 《박물지》 제7권(`HTTP 200`)
+  - `hodag`: Britannica `hodag`
+  - 잔여 5편(`isonade`, `wolpertinger`, `zmey`, `aker`, `sisiutl`)은 직통 무료 1·2차 URL 미확보로 추측 링크 삽입 없이 유지
+
+## 2. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 12, v=047c350b6b87)`
+- `node scripts/scripts-versions.mjs` · `tests/test.mjs` · `test-backup.mjs` · `test-native.mjs`: 전원 `PASS`
+- `node scripts/scripts-stats.mjs`: `Total: 450 | Visible: 270 | Hidden: 180 | ready=false: 0` | `Community / Auxiliary Refs: 0` | `RED Epigraph > 32: 0/0` | `RED Paragraphs outside 120-210: 0/0` | `Artifacts mentioning 드론: 0` | `Public similar_to: 26/224 (11.6%, cap 15%)`
+- `audit_27.mjs`: `FLAGS` **0건**, `OPENINGS` `기타 26 / 메모다 1`, `WIKI ONLY: 5/27` (`isonade`, `wolpertinger`, `zmey`, `aker`, `sisiutl`)

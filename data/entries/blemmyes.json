@@ -1,0 +1,91 @@
+{
+  "id": "blemmyes",
+  "no": 452,
+  "nameKo": "블레미아이",
+  "nameEn": "Blemmyes",
+  "nameOrig": "Βλέμμυες",
+  "aliases": [
+    "아케팔로이",
+    "무두인",
+    "Blemmyae"
+  ],
+  "region": "europe",
+  "regionLabel": "EUROPE · AFRICA",
+  "caseType": "entity",
+  "tags": [
+    "유럽",
+    "아프리카",
+    "괴수"
+  ],
+  "summary": "목과 머리가 전혀 없고 대신 가슴팍 한가운데 눈·코·입이 달려 있다고 고대 그리스·로마 《박물지》와 1493년 《뉘른베르크 연대기》에 기록된 환상 종족.",
+  "culture": [
+    "고대 그리스·로마 박물지, 북아프리카 변방 민족지 및 중세 세계지도"
+  ],
+  "origin": {
+    "firstRecorded": "기원전 5세기 헤로도토스 《역사》·플리니우스 《박물지》 및 1493년 《뉘른베르크 연대기》",
+    "culture": "실존 고대 누비아·동부 사막 유목 부족 ‘블레미에스’에 대한 지중해 변방 신화화",
+    "spread": "유럽 중세 사본·마파 문디·《오셀로》 등 문학",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/blemmyes.webp",
+    "epigraph": "어깨 위에 아무것도 없어도 가슴은 이쪽을 본다.",
+    "paragraphs": [
+      "야간 열화상 경계망에 두 발로 걷는 성인 체격 하나가 걸렸다. 목 위엔 머리가 솟아 있지 않았지만, 쇄골 아래 가슴팍 한가운데 붉은 열점 두 개가 눈처럼 수평으로 깜빡였다.",
+      "근무자는 장난감 마스크 오인으로 넘겼다가, 다음 컷에서 그 가슴 한가운데가 가로로 길게 벌어지는 걸 보고 경보를 울렸다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/blemmyes.webp",
+    "caption": "하르트만 셰델·미하엘 볼게무트 《뉘른베르크 연대기》(1493) 목판화 — 목과 머리 없이 가슴팍에 얼굴이 달린 블레미아이 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "블레미아이(Blemmyes, 별칭 아케팔로이 Acephali ‘머리 없는 자들’)는 목과 머리가 없고 가슴 한가운데 눈·코·입이 달렸다고 전해지는 고대·중세의 전설적 종족이다.",
+          "1493년 《뉘른베르크 연대기》를 비롯한 중세 유럽 목판화에서 어깨 위가 매끈하게 비어 있고 흉부에 표정이 선명히 새겨진 인간형으로 묘사되었다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "본래 이집트 남부와 수단 동부 사막에 실존했던 유목 민족 ‘블레미에스’를 가리키는 이름이었다. 헤로도토스의 《역사》와 플리니우스의 《박물지》가 변방 민족의 얼굴 없는 전설을 전하면서, 실존 부족의 이름과 기괴한 가슴 얼굴 괴이 도상이 중세 유럽에서 하나로 결합됐다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "중세 세계지도와 여행기에는 미지의 남방과 동방 끝자락에 키노케팔로스, 스키아포드와 나란히 블레미아이가 산다고 기록됐다. 윌리엄 셰익스피어의 희곡 《오셀로》에서도 ‘어깨 아래로 머리가 자란 사람들’로 직접 언급되어 르네상스 독자들에게 널리 각인됐다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "단번에 각인되는 ‘흉면(胸面)’ 도상 덕분에 현대 판타지 소설, 중세풍 RPG 몬스터 도감, 인디 공포 게임 등지에서 기이하고 이질적인 이방인 종족으로 꾸준히 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Wikisource — Pliny the Elder, Natural History (Book 5, Blemmyae)",
+        "url": "https://en.wikisource.org/wiki/Natural_History_(Rackham,_Jones,_%26_Eichholz)/Book_5"
+      },
+      {
+        "label": "Encyclopædia Britannica — Blemmyes",
+        "url": "https://www.britannica.com/topic/Blemmyes"
+      },
+      {
+        "label": "Wikimedia Commons — Nuremberg Chronicle (1493), Headless / Blemmyes",
+        "url": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Strange_People_-_Headless_(XIIr).jpg"
+      },
+      {
+        "label": "Wikipedia — Blemmyes (legendary creatures)",
+        "url": "https://en.wikipedia.org/wiki/Headless_men"
+      }
+    ]
+  }
+}

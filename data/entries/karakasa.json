@@ -30,8 +30,8 @@
     "image": "media/red/karakasa.webp",
     "epigraph": "오래 버려진 기름종이 우산은 비 없는 밤에 뛴다.",
     "paragraphs": [
-      "오래된 목조 주택 툇마루에 찍힌 야간 동작 감지 사진이다. 빗소리도 없는 마당 한가운데, 다 해진 낡은 기름종이 우산 하나가 반쯤 접힌 채 혼자 서 있었는데 옆면에 커다란 외눈이 열려 있었다.",
-      "다음 프레임엔 우산이 외다리처럼 튄 자리마다 젖은 흙탕물 자국 하나씩만 남아 있었고, 현관 우산꽂이에 있던 낡은 우산은 그날로 종적을 감췄다."
+      "비도 안 온 밤, 낡은 목조 주택 툇마루 동작 감지 알림이 세 번 울렸다. 집주인은 길고양이로 치고 껐지만, 현관 우산꽂이에 있던 기름종이 우산 하나는 그날로 감쪽같이 없어졌다.",
+      "마당 흙 위엔 한 발로 뛴 듯 젖은 자국만 점점이 이어졌고, 첫 번째 알림 썸네일엔 반쯤 접힌 우산 옆면에 커다란 외눈이 열려 있었다."
     ]
   },
   "blue": {
@@ -65,6 +65,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "The Metropolitan Museum of Art — One-Legged Umbrella Monster (Kasa ippon ashi)",
+        "url": "https://www.metmuseum.org/art/collection/search/76577"
+      },
       {
         "label": "Wikimedia Commons — Kasa-obake painting by Enshin",
         "url": "https://commons.wikimedia.org/wiki/File:Enshin_Kasa-obake.jpg"

@@ -1,0 +1,97 @@
+{
+  "id": "shesha",
+  "no": 396,
+  "nameKo": "셰샤",
+  "nameEn": "Shesha",
+  "nameOrig": "शेष",
+  "aliases": [
+    "아난타",
+    "아난타셰샤",
+    "Ananta",
+    "Adishesha"
+  ],
+  "region": "asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "드래곤",
+    "신격"
+  ],
+  "summary": "천 개의 코브라 머리로 우주와 대지를 떠받치고, 태초의 바다 위에서 비슈누가 똬리를 침대 삼아 잠드는 힌두 신화의 무한한 뱀 왕.",
+  "culture": [
+    "인도 힌두 신화(《마하바라타》·《푸라나》)"
+  ],
+  "origin": {
+    "firstRecorded": "《마하바라타》 〈아디 파르바〉 및 《비슈누 푸라나》·《바가바타 푸라나》",
+    "culture": "고대 인도 우주론·나가(뱀 신) 왕권 및 비슈누 우주 휴식 신앙",
+    "spread": "인도 전역 사원 조각 및 동남아 힌두-불교 건축",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "kaliya",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "인도 푸라나 신화에서 다두 코브라(나가) 계통의 대표 존재로, 우주 유지(셰샤)와 독수 오염(칼리야)의 대비 쌍을 이룸"
+    }
+  ],
+  "relatedIds": [
+    "kaliya"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/shesha.webp",
+    "epigraph": "세상이 꺼져도 바닥에 남은 똬리는 풀리지 않는다.",
+    "paragraphs": [
+      "지하 지열 시추공 내부로 내려보낸 내시경 스틸컷이다. 어두운 수증기 너머 암반 전체를 감싼 황금빛 비늘 고리 위로, 붉은 갈기를 세운 코브라 머리 여러 개가 부채처럼 겹쳐 펼쳐져 있었다.",
+      "계측기는 수평을 잡지 못했고, 시추 줄을 끌어 올리자 드릴 끝에는 금속성 점액과 굵은 비늘 부스러기만 달라붙어 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/shesha.webp",
+    "caption": "인도 고전 채색화 — 다두 코브라 후드를 부채처럼 펼친 아난타 셰샤 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "셰샤(Shesha, 또는 아난타 Ananta·아디셰샤)는 힌두교 우주론에서 모든 나가(신성한 뱀)의 왕이자 우주의 기틀을 떠받치는 거대한 뱀이다.",
+          "수백에서 천 개의 코브라 머리를 부채꼴 후드처럼 펼친 모습으로 묘사되며, 태초의 우유 바다(크시라 사가라) 위에 끝없는 똬리를 틀어 유지신 비슈누의 침대 역할을 맡는다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘셰샤(शेष)’는 ‘남아 있는 것·잔여’를, 별칭 ‘아난타(अनन्त)’는 ‘끝이 없음·무한’을 뜻한다. 한 우주 주기가 끝나 만물이 파괴되어도 홀로 남아 다음 창조의 씨앗을 떠받치는 영속성의 상징이다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《푸라나》에 따르면 셰샤의 무수한 머리는 별과 행성들을 받치고 있으며, 그가 입을 벌려 하품을 하면 지진이 일어난다고 전해진다. 비슈누가 지상에 화신으로 내려올 때 셰샤도 함께 태어난다고 하여, 《라마야나》의 락슈마나와 크리슈나의 형 발라라마가 그의 화신으로 여겨진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "인도 앙코르와트와 힌두 사원의 난간 조각으로 널리 남아 있으며, 현대 게임 《페르소나》·《여신전생》·《스마이트》 등에서도 무한한 다두 사신(蛇神)의 원형으로 빈번히 등장한다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Shesha",
+        "url": "https://www.britannica.com/topic/Shesha"
+      },
+      {
+        "label": "Wikimedia Commons — Ananta Shesha",
+        "url": "https://commons.wikimedia.org/wiki/File:Ananta_Shesha.jpg"
+      },
+      {
+        "label": "Wikipedia — Shesha",
+        "url": "https://en.wikipedia.org/wiki/Shesha"
+      }
+    ]
+  }
+}

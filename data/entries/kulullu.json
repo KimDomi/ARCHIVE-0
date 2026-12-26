@@ -26,8 +26,17 @@
     "spread": "메소포타미아 전역(바빌로니아·아시리아)",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "dagon",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "고대 메소포타미아의 반인반어 수호신 쿨룰루 도상이 후대 블레셋 신 다곤의 물고기 하반신 이미지 형성과 교차됨"
+    }
+  ],
+  "relatedIds": [
+    "dagon"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/kulullu.webp",

@@ -1,0 +1,85 @@
+{
+  "id": "hodag",
+  "no": 461,
+  "nameKo": "호다그",
+  "nameEn": "Hodag",
+  "nameOrig": "Hodag",
+  "aliases": [
+    "호대그"
+  ],
+  "region": "americas",
+  "regionLabel": "NORTH AMERICA",
+  "caseType": "entity",
+  "tags": [
+    "아메리카",
+    "괴수",
+    "괴담"
+  ],
+  "summary": "소 머리와 가시 돋친 공룡 등줄기, 두꺼운 발톱을 지닌 채 벌목지 소나무 숲을 배회하며 썩은 소의 재에서 태어났다고 전해지는 북미 민속 괴수.",
+  "culture": [
+    "북미 위스콘신 벌목꾼 민속(1893년 유진 셰퍼드 일화)"
+  ],
+  "origin": {
+    "firstRecorded": "1893년 유진 셰퍼드(Eugene Shepard) 신문 보도 및 1899년 기록 사진",
+    "culture": "19세기 말 북미 벌목꾼 유머 전승(Fearsome critters) 및 지역 민속 아이콘",
+    "spread": "미국 위스콘신주 라인랜더 지역 상징 및 북미 크립티드 문화",
+    "certainty": "confirmed"
+  },
+  "relations": [],
+  "relatedIds": [],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/hodag.webp",
+    "epigraph": "나무 껍질을 벗길 때 등줄기 가시부터 조심해라.",
+    "paragraphs": [
+      "옛 벌목 캠프 터에서 발견된 빛바랜 단체 인화본엔 쇠 갈고리와 엽총을 든 인부들이 쓰러진 통나무 위의 짐승을 둘러싸고 있다. 황소 머리에 둥근 가시 등뼈가 줄지어 솟은 짐승이다.",
+      "당시 지역지는 연출된 목각 모형이라고 정정 기사를 냈지만, 그 통나무 아래에 찍혔던 깊은 발톱 자국과 뜯긴 쇠사슬 사진은 따로 설명되지 않았다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/hodag.webp",
+    "caption": "1899년 촬영된 역사 기록 사진 — 쓰러진 통나무 위의 호다그(실제로는 목조 모형)를 무장한 남자들이 둘러싼 장면 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "호다그(Hodag)는 미국 위스콘신주 라인랜더 지역 벌목꾼 민속에서 태어난 거칠고 기괴한 전설의 괴수다.",
+          "황소의 머리에 번쩍이는 뿔과 굵은 엄니, 짙은 초록빛 가죽 등줄기를 따라 늘어선 커다란 가시, 짧고 억센 다리와 발톱을 지닌 모습으로 묘사된다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+          "paragraphs": [
+          "1893년 측량사 겸 장난꾼이었던 유진 셰퍼드가 “숲에서 무시무시한 괴수를 발견해 폭약으로 날려 버렸다”는 신문 기사를 내며 시작됐다. 1896년엔 직접 깎은 목조 모형과 와이어 장치로 ‘생포했다’고 꾸며 박람회에 전시하고 1899년 유명한 흑백 사진을 남겼는데, 조작이 들통난 뒤에도 위스콘신 대표 민속 캐릭터로 살아남았다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "벌목꾼들의 구전에 따르면 호다그는 주인에게 평생 혹사당한 늙은 황소를 화장한 재에서 태어났으며, 지독한 악취와 날카로운 발톱으로 사나운 맹수들까지 쫓아낸다. 오직 하얀 불독만을 즐겨 잡아먹는다는 엉뚱한 설정이 덧붙어 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "‘가짜 사진으로 시작해 진짜 지역 신화가 된 괴수’라는 흥미로운 배경 덕분에 오늘날 라인랜더시의 공식 마스코트로 추앙받으며, 크립티드 매체와 《던전 앤 드래곤》 계열 북미 민속 자료에 단골로 수록된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Hodag",
+        "url": "https://www.britannica.com/topic/hodag"
+      },
+      {
+        "label": "Wikimedia Commons — Hodag surrounded by armed men (1899)",
+        "url": "https://commons.wikimedia.org/wiki/File:A_hodag_surrounded_by_a_group_of_armed_men.jpg"
+      },
+      {
+        "label": "Wikipedia — Hodag",
+        "url": "https://en.wikipedia.org/wiki/Hodag"
+      }
+    ]
+  }
+}

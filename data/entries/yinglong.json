@@ -26,8 +26,17 @@
     "spread": "중국·한국·일본 동아시아 용 전승",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "chiyou",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《산해경》 〈대황북경〉에서 황제의 명을 받아 물을 모으며 치우와 탁록 들판에서 맞선 대결 서사"
+    }
+  ],
+  "relatedIds": [
+    "chiyou"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/yinglong.webp",

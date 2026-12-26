@@ -28,10 +28,17 @@
       "type": "influenced_by",
       "confidence": "probable",
       "note": "바다 위 상현 신기루 파타 모르가나가 수평선 너머 유령선 목격 전설의 대표 설명으로 인용됨"
+    },
+    {
+      "targetId": "st-elmos-fire",
+      "type": "influenced_by",
+      "confidence": "probable",
+      "note": "폭풍 해역의 돛대 끝 방전 불꽃은 오래전부터 유령선 플라잉 더치맨 출현을 알리는 대표 해상 징조로 엮여 전해짐"
     }
   ],
   "relatedIds": [
-    "fata-morgana"
+    "fata-morgana",
+    "st-elmos-fire"
   ],
   "ready": true,
   "red": {

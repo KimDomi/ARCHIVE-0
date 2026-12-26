@@ -29,10 +29,17 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "《에누마 엘리시》에서 원초 여신 티아마트가 사령관 킹구의 가슴에 ‘운명의 서판’을 직접 달아 주며 젊은 신들에 맞서 최고 통수권을 부여함"
+    },
+    {
+      "targetId": "apsu",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《에누마 엘리시》에서 염수 여신 티아마트와 담수 원초신 압수가 뒤섞여 최초의 신들을 함께 탄생시킨 배우자 쌍"
     }
   ],
   "relatedIds": [
-    "tablets-of-destiny"
+    "tablets-of-destiny",
+    "apsu"
   ],
   "ready": true,
   "red": {

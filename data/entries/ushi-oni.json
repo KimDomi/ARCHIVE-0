@@ -1,0 +1,96 @@
+{
+  "id": "ushi-oni",
+  "no": 437,
+  "nameKo": "우시오니",
+  "nameEn": "Ushi-oni",
+  "nameOrig": "牛鬼",
+  "aliases": [
+    "규키",
+    "Gyūki"
+  ],
+  "region": "asia",
+  "regionLabel": "JAPAN",
+  "caseType": "entity",
+  "tags": [
+    "일본",
+    "키메라",
+    "수생",
+    "괴담"
+  ],
+  "summary": "소 머리에 거미나 게 같은 거대한 다리를 달고 서일본 해안과 깊은 계곡에 나타나 사람을 덮치고 독기를 뿜는다는 일본의 대표 해안 괴수.",
+  "culture": [
+    "일본 서부 연안·산악 민속 및 에도 시대 요괴 화권"
+  ],
+  "origin": {
+    "firstRecorded": "에도 시대 《바케모노즈쿠시》(c. 1700) 및 도리야마 세키엔 《화도 백귀야행》(1776)",
+    "culture": "서일본 연안 어민의 수변 괴이 신앙 및 사찰 전설(우와지마·다카마쓰 등)",
+    "spread": "일본 전역 만화·특촬·게임 매체",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "nure-onna",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "서일본 해안 전승에서 누레온나와 짝을 지어 행인을 속이고 사냥하는 공범 요괴로 함께 전해짐"
+    }
+  ],
+  "relatedIds": [
+    "nure-onna"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/ushi-oni.webp",
+    "epigraph": "해안 바위 뒤엔 물웅덩이가 없는데도 비늘이 젖는다.",
+    "paragraphs": [
+      "어항 방파제 보수 인부들이 남긴 구술 메모다. “소 머리처럼 뿔 휘어진 대가리가 바위 위에서 내려다보는데, 아래쪽엔 다리가 여덟 개나 달려서 옆으로 기어 다니더라고.”",
+      "아침에 확인한 갯바위엔 사람 손바닥보다 큰 발톱 자국이 일직선으로 패여 있었고, 근처 양식장 그물엔 검은 털이 엉킨 채 찢겨 있었다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/ushi-oni.webp",
+    "caption": "작자 미상 《바케모노즈쿠시》(1700년경, 브리검영대 소장) — 뿔 난 소 머리에 털 덮인 거미 몸통과 발톱 다리를 지닌 우시오니 (CC BY-SA 4.0)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "우시오니(牛鬼, 규키 Gyūki)는 서일본의 험준한 해안 절벽과 깊은 폭포 웅덩이, 산골 계곡에 나타난다고 전해지는 일본의 거대 괴수다.",
+          "지역에 따라 생김새가 조금씩 다르지만, 대표적으로 두 뿔이 솟은 흉포한 소의 머리에 거미나 게처럼 가시·털이 돋은 거대한 다리와 몸통을 결합한 모습이 널리 알려져 있다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "‘소(牛)’와 ‘귀신(鬼)’을 뜻하는 한자 이름이다. 1700년경 화권 《바케모노즈쿠시》에 소 머리와 거미 몸을 한 정교한 채색 도상이 수록되면서 시각적 원형이 확고해졌고, 이후 세키엔의 《화도 백귀야행》과 우와지마 지역 축제(우시오니 마쓰리) 등을 거치며 대표적인 해안 요괴로 정착했다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "규슈와 시코쿠, 주고쿠 지방에서는 해변에 나타난 누레온나가 행인에게 아기를 맡긴 뒤 붙잡아 두면, 바다에서 우시오니가 기어 나와 희생자를 집어삼킨다는 협동 사냥 전승이 유명하다. 또한 그림자를 핥거나 독기를 뿜어 사람을 앓아눕게 만든다는 경고도 전해진다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "《나루토》의 팔미(규키), 《게게게의 키타로》, 《인왕 2》, 《원피스》의 오로세이 도상 등 현대 일본 만화·게임 전반에서 황소 뿔과 거미·문어 다리가 합쳐진 압도적인 키메라 괴수로 자주 변주된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Internet Archive (Smithsonian Libraries) — Toriyama Sekien, Gazu Hyakki Yagyō (1776)",
+        "url": "https://archive.org/details/GazuHyakkiyagyo3Tori"
+      },
+      {
+        "label": "Wikimedia Commons — Bakemono-zukushi scroll (c. 1700), Ushi-oni (BYU)",
+        "url": "https://commons.wikimedia.org/wiki/File:29.Ushioni.jpg"
+      },
+      {
+        "label": "Wikipedia — Ushi-oni",
+        "url": "https://en.wikipedia.org/wiki/Ushi-oni"
+      }
+    ]
+  }
+}

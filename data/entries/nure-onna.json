@@ -26,8 +26,17 @@
     "spread": "일본 규슈·시코쿠·혼슈 연안",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "ushi-oni",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "서일본 해안 전승에서 우시오니와 짝을 지어 행인을 속이고 사냥하는 공범 요괴로 함께 전해짐"
+    }
+  ],
+  "relatedIds": [
+    "ushi-oni"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/nure-onna.webp",

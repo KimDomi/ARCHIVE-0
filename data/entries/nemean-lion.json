@@ -25,8 +25,17 @@
     "spread": "고대 그리스·로마·유럽 전역",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "erymanthian-boar",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "아폴로도로스 《비블리오테케》 속 헤라클레스 12과업에서 에우리스테우스 왕의 명으로 제압된 대표 맹수 쌍"
+    }
+  ],
+  "relatedIds": [
+    "erymanthian-boar"
+  ],
   "ready": true,
   "hidden": true,
   "red": {

@@ -35,11 +35,25 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "에도 시대 도리야마 세키엔 《화도 백귀야행》 등 일본 고전 요괴 도감 체계 속에서 나란히 정형화된 대표 일본 요괴 계보를 공유함"
+    },
+    {
+      "targetId": "kamikakushi",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "일본 산촌 민속에서 갑작스러운 행방불명(카미카쿠시)의 주체로 가장 자주 지목되는 존재가 산속의 텐구"
+    },
+    {
+      "targetId": "tiangou",
+      "type": "derived_from",
+      "confidence": "confirmed",
+      "note": "중국의 한자 명칭과 유성 괴이 관념 ‘천구(天狗)’가 일본에 건너가 산악 요괴 텐구의 이름과 초기 기원이 됨"
     }
   ],
   "relatedIds": [
     "hyakki-yagyo",
-    "rokurokubi"
+    "rokurokubi",
+    "kamikakushi",
+    "tiangou"
   ],
   "ready": true,
   "red": {

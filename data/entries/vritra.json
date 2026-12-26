@@ -1,0 +1,96 @@
+{
+  "id": "vritra",
+  "no": 395,
+  "nameKo": "브리트라",
+  "nameEn": "Vritra",
+  "nameOrig": "वृत्र",
+  "aliases": [
+    "아히",
+    "Vrtra",
+    "Ahi"
+  ],
+  "region": "asia",
+  "regionLabel": "INDIA",
+  "caseType": "entity",
+  "tags": [
+    "인도",
+    "드래곤",
+    "괴수"
+  ],
+  "summary": "세상의 모든 물줄기를 몸으로 틀어막아 가뭄을 일으킨 《리그베다》의 거대한 뱀·용형 아수라. 천둥신 인드라의 벼락에 쓰러지며 강물을 세상에 풀었다.",
+  "culture": [
+    "고대 인도 베다(《리그베다》) 및 푸라나 신화"
+  ],
+  "origin": {
+    "firstRecorded": "《리그베다》 1권 32번 찬가(기원전 1500~1200년경)",
+    "culture": "고대 인도-유럽 카오스캄프(천둥신 대 용) 및 몬순 가뭄 기원 신화",
+    "spread": "인도 전역 베다·서사시 및 비교신화학 원형",
+    "certainty": "confirmed"
+  },
+  "relations": [
+    {
+      "targetId": "asura",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《리그베다》와 후대 푸라나에서 신들(데바)과 맞서 물과 질서를 막는 대표 아수라 용형 적대자로 분류됨"
+    }
+  ],
+  "relatedIds": [
+    "asura"
+  ],
+  "ready": true,
+  "hidden": true,
+  "red": {
+    "image": "media/red/vritra.webp",
+    "epigraph": "강이 마르면 바위 협곡 아래 똬리가 굵어진다.",
+    "paragraphs": [
+      "석 달간 바짝 말랐던 산악 댐 하류가 벼락 한 방 직후 몇 시간 만에 범람했다. 수문 개방 기록은 없다.",
+      "가뭄 때 바닥에서 찍힌 측량 원본을 확대해 보면, 마른 강을 가로지른 바위능선은 돌이 아니었다. 거대한 비늘 몸체를 똬리 틀어 수문을 틀어막은 형상이었고, 범람 직후 흙탕물엔 찢긴 검은 비늘 조각들이 떠올랐다."
+    ]
+  },
+  "blue": {
+    "image": "media/blue/vritra.webp",
+    "caption": "인도 고전 목판·석판 삽화 — 벼락과 활을 든 천둥신 인드라에게 쓰러진 거대한 아수라 브리트라 (Public Domain)",
+    "sections": [
+      {
+        "title": "개요",
+        "paragraphs": [
+          "브리트라(Vritra)는 고대 인도 경전 《리그베다》에서 가뭄과 혼돈을 상징하는 거대한 뱀 또는 용 형상의 아수라다.",
+          "몸으로 산악과 강물을 통째로 가로막아 세상의 물줄기를 가두어 두며, ‘아히(뱀)’라는 별칭으로도 불린다."
+        ]
+      },
+      {
+        "title": "어원과 유래",
+        "paragraphs": [
+          "산스크리트어 ‘브리트라(वृत्र)’는 ‘둘러싸는 것·막는 것·장애물’을 뜻한다. 히타이트의 일루얀카, 그리스의 티폰, 북유럽의 요르문간드와 함께 고대 인도-유럽 신화에 두루 퍼진 ‘천둥신이 거대한 용을 무찌르는 신화(Chaoskampf)’의 가장 오래된 문헌 사례 중 하나다."
+        ]
+      },
+      {
+        "title": "전승",
+        "paragraphs": [
+          "《리그베다》 1권 32번 찬가에 따르면 브리트라가 모든 강물을 가로막자 하늘과 땅이 바짝 말라붙었다. 이때 신들의 왕 인드라가 소마주를 마시고 힘을 키워 대장장이 트바슈트리가 만든 벼락 무기 바즈라(Vajra)를 휘둘러 브리트라의 머리를 쪼갰고, 그 몸이 무너지며 일곱 강물이 바다로 쏟아져 나와 비로소 우주의 질서가 열렸다."
+        ]
+      },
+      {
+        "title": "현대 미디어에서의 변주",
+        "paragraphs": [
+          "고대 베다 신화의 핵심 적대자로서 현대에는 게임 《페이트/그랜드 오더》, 《파이널 판타지 XIV》, 《여신전생》 등에서 물과 가뭄·장애를 지배하는 고대 사룡으로 자주 재해석된다."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "Encyclopædia Britannica — Vritra",
+        "url": "https://www.britannica.com/topic/Vritra"
+      },
+      {
+        "label": "Wikisource — The Hymns of the Rigveda (tr. Griffith) / Book 1",
+        "url": "https://en.wikisource.org/wiki/The_Rig_Veda/Mandala_1/Hymn_32"
+      },
+      {
+        "label": "Wikimedia Commons — Indra kills Vritra",
+        "url": "https://commons.wikimedia.org/wiki/File:Indra_kills_Vrttirasura_(story_from_Rik_Veda,_featured_in_Bhagavatha).jpg"
+      }
+    ]
+  }
+}

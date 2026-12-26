@@ -26,8 +26,17 @@
     "spread": "중국 고대 미술 및 동아시아 문헌",
     "certainty": "confirmed"
   },
-  "relations": [],
-  "relatedIds": [],
+  "relations": [
+    {
+      "targetId": "chiyou",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "탁록 대전에서 치우가 거센 바람과 폭우를 부르기 위해 청해 들인 풍백(비렴)과 우사 신화 조합"
+    }
+  ],
+  "relatedIds": [
+    "chiyou"
+  ],
   "ready": true,
   "red": {
     "image": "media/red/feilian.webp",

@@ -34,11 +34,18 @@
       "type": "influenced_by",
       "confidence": "confirmed",
       "note": "불교 팔부중과 《마하바라타》 우주론에서 나가(용왕)와 나란히 하늘과 땅의 경계 세력을 형성함"
+    },
+    {
+      "targetId": "vritra",
+      "type": "influenced_by",
+      "confidence": "confirmed",
+      "note": "《리그베다》와 후대 푸라나에서 신들(데바)과 맞서 물과 질서를 막는 대표 아수라 용형 적대자로 분류됨"
     }
   ],
   "relatedIds": [
     "rahu",
-    "naga"
+    "naga",
+    "vritra"
   ],
   "ready": true,
   "red": {
