@@ -1529,3 +1529,14 @@
   - `dist/index.html`: `scripts/scripts-versions.mjs`로 자산 버전 해시 갱신.
 - **검증**: `node --check` 전 파일 통과, `npm.cmd run check` 테스트 3종 `PASS` (`356 entries`), CSS 중괄호 밸런스(`810/810`) 및 `#vhs-overlay` 내 `feTurbulence`·`void ov.offsetWidth` 제거 확인.
 - **참고/후속**: 정적 `.red-hero-wrap` 그레인(`style.css:3853`)에는 `feTurbulence(numOctaves=3)` + `mix-blend-mode: overlay`가 남아 있음(실기기 스와이프 중 미세 버벅임이 느껴지면 후속 경량화 대상). 실제 모바일 실기기 체감 확인 및 커밋·푸시 대기.
+
+## 2026-12-27 — VHS 전환 노이즈 복구 + RED 테이프 스냅 튜닝 (옵션 1)
+- **목표**: 직전 옵션 B의 과보정으로 노이즈가 사라지고 슬라이드쇼처럼 변한 문제를 해결하면서, 런타임 `feTurbulence` 없이 모바일 60fps VHS 질감을 복구.
+- **변경**:
+  - `dist/style.css`:
+    - `#vhs-overlay::before`: 사전 생성한 `256×96` 8색 정적 아날로그 스노우 PNG 타일(`6,003` bytes, 인라인 data URL) + 스캔라인 + `steps(3, end)` 미세 수평 지터(`±6px`) 결합.
+    - `#vhs-overlay`: `210ms`, 피크 투명도 PC `0.66` / 모바일(`pointer: coarse`) `0.56` + 붉은/청록 색수차 트래킹 바 복구.
+    - `html[data-pill="red"]`: 진입 슬라이드를 `±6px`(열기 `y: 5px`), `150ms` 짧은 테이프 락 스냅으로 축소. (`blue` 모드는 기존 `±18px`, `220ms` 유지, 터치 스와이프 손가락 추종도 그대로 유지.)
+  - `dist/index.html`: `scripts/scripts-versions.mjs`로 자산 버전 해시 갱신.
+- **검증**: `style.css` 중괄호 밸런스(`828/828`), `npm.cmd run check` 테스트 3종 전부 `PASS` (`354 entries`).
+- **후속**: 모바일 실기기에서 피크 강도(`0.56` / PC `0.66`) 체감 확인 후 필요 시 미세 조정 및 커밋·푸시 대기.
