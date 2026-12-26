@@ -44,7 +44,13 @@
   },
   "blue": {
     "image": "media/blue/makara.webp",
-    "caption": "13세기 인도 코나르크 태양 사원 외벽에 조각된 석조 마카라 두상 부조 — 코끼리 코와 악어 턱·앞발이 융합된 모습 (CC BY-SA 4.0)",
+    "caption": "1820년경 남인도 구아슈 세밀화 — 물의 신 바루나가 탈것(바하나)인 흰 마카라 위에 올라탄 모습 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/makara--2.webp",
+        "caption": "13세기 인도 코나르크 태양 사원 외벽에 조각된 석조 마카라 두상 부조 — 코끼리 코와 악어 턱·앞발이 융합된 모습 (CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -84,6 +90,10 @@
       {
         "label": "Wikimedia Commons — 코나르크 사원 마카라 석조(CC BY-SA 4.0)",
         "url": "https://commons.wikimedia.org/wiki/File:Makara_face_at_Konark_temple_01.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Varuna riding a makara (c. 1820)",
+        "url": "https://commons.wikimedia.org/wiki/File:Varuna_makara.jpg"
       }
     ]
   }

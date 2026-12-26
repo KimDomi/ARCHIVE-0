@@ -989,4 +989,213 @@
   - `wrangler.jsonc` 삭제 (대시보드 빌드 설정 잠금 방지)
   - `package.json` `scripts.deploy`: `wrangler deploy` → `wrangler pages deploy dist --project-name=archive-0`
   - `README.md`: 웹 배포 표기를 `Cloudflare Pages (dist/_headers)`로 통일
-- 본 변경분(`wrangler.jsonc` 삭제, `package.json`, `README.md`, `docs/SUMMARY.md`)은 미커밋 상태 — 다음 커밋·푸시 시 Pages 빌드 로그에서 `wrangler.json` 경고 소멸 확인 예정
+- 본 변경분(`wrangler.jsonc` 삭제, `package.json`, `README.md`, `docs/SUMMARY.md`)은 미커밋 상태 — 다음 커밋·푸시 시 Pages 빌드 로그에서 `wrangler.json` 경고 소멸 확인 예정 *(이후 `1c96cf8` 커밋·푸시 완료, Pages 빌드 로그 `No Wrangler configuration file found. Continuing.` / `Success: Your site was deployed!` 확인)*
+
+---
+
+# SUMMARY (추가) — 블루 도판 보조 삽화(`blue.extraImages`) 및 번호 전환 UI(A안) + 도철 파일럿
+
+## 1. 목표
+- 단일 도판 슬롯을 유지하면서 양식·시대 대비가 큰 소수 대표 항목에만 보조 고전 도판을 추가할 수 있도록 `blue.extraImages` 스키마·미디어 파이프라인·우하단 오버레이 번호 전환 UI(`01`·`02`…)·라이트박스 연동 구현
+- `taotie`(도철) 1편에 명대 호문환 《산해경도》 포효(`狍鴞`) 목판 삽화를 파일럿 수록해 실브라우저 검증
+
+## 2. 변경 파일
+- `scripts/scripts-build-data.mjs`: `blue.extraImages`가 있을 때만 경량 인덱스 `dist/entries.js`에 최소 메타(`rec.be`) 실어 초기 렌더 팝인(CLS) 방지 및 `ENTRIES` 하이드레이션
+- `dist/app.js`:
+  - `activeBluePlateIdx`, `getBluePlates`, `getActiveBluePlateIdx`, `getPlateArValue`, `renderBluePlateSwitcherHtml` 추가
+  - `renderDetailView` / `updateDetailProseInPlace`에서 `.blue-plate-stage` + 형제 `.blue-plate-switcher`(`role="tablist"`, `01`·`02`…) 렌더 (`extraImages` 없는 항목은 무변경)
+  - `select-blue-plate` 클릭 시 스크롤/재렌더 없이 도판·캡션·`--plate-ar`·`width/height`·`data-src`·`data-caption` 제자리 교체
+  - `getEntryDetailPlates()` 및 `prefetchEntryImages()`에 `extraImages` 연동 (라이트박스 `←`/`→` 이동 + 유휴 선로드)
+- `dist/style.css`: `.blue-plate-stage`, `.blue-plate-switcher`(A안 우하단 반투명 모노스페이스 뱃지), `.blue-plate-tab`, `>=1080px` 폭 규칙 동기화
+- `tests/test.mjs`: `blue.extraImages` 계약 검증(대표 `blue.image` 필수, `1~4`장, 중복 금지, `caption >= 5자`, `PLATE_DIMS`·SHA-256 `PLATE_VERSIONS` 일치) 및 `taotie` 파일럿 단언 추가
+- `data/entries/taotie.json` + `resources/raw/blue/taotie--2.jpg` (`92,487 B`, Wikimedia Commons `File:狍鴞.jpg`, Public Domain) → `dist/media/blue/taotie--2.webp` (`834×374`, `47,892 B`, 썸네일 미생성)
+- `docs/HANDOFF.md`: §2 도판 수집 규칙에 `blue.extraImages` 및 `<id>--2.<ext>` 규칙 명시
+- 빌드 산출물 갱신: `dist/plate-dims.js`(`1691` entries), `dist/entries.js`(`v=a6d3389c4164`), `dist/data/entries/taotie.json`, `dist/index.html`
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs`: `converted 1, skipped 846 unchanged raw image(s), wrote 1691 entries to dist/plate-dims.js`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 1, v=a6d3389c4164)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + `test.mjs`/`test-backup.mjs`/`test-native.mjs`): 전원 `PASS`
+- `dist/style.css` 중괄호 짝 검사: `brace depth: 0`
+- 실브라우저 검증 (`http://localhost:8089`, 콘솔/네트워크 에러 `0`):
+  - `#entry/taotie` 블루 모드: `01`(`taotie.webp?v=14b9a4fc`, `1200×800`, `--plate-ar: 1.5000`, 서주 청동 도철문) + `.blue-plate-switcher` 2버튼(중첩 버튼 `0`) 확인
+  - `02` 클릭: 라이트박스 미오픈, `taotie--2.webp?v=0c7244db` (`834×374`, `--plate-ar: 2.2299`, 명 호문환 《산해경도》 포효) 즉시 전환 및 캡션 갱신 확인
+  - 라이트박스 연동: `02`에서 클릭 시 `taotie--2.webp` 확대 → `←` 버튼으로 `taotie.webp` 전환 → `Esc` 종료 정상
+  - `#entry/zeus` 블루 모드: `.blue-plate-switcher` `0개` 확인
+
+## 4. 후속 조치 완료 (옵션 1 고정 프레임 + `01` 삽화 우선 규칙)
+- 전환 시 도판 비율 차이(`1.50` vs `2.23`)로 버튼·본문이 `111px` 튀던 문제를 **멀티 도판 전용 고정 프레임(`.blue-plate-stage.is-multi`) + `object-fit: contain`**(해당 항목 `min(ar)`, 하한 `1.0` 클램프)으로 해결 (`dist/app.js`, `dist/style.css`)
+- **도판 우선순위 규칙 신설** (`docs/HANDOFF.md` §2): `01`(대표 `blue.image`)은 웬만하면 고전 삽화 우선, 유물·조형 사진 등은 `02` 이하 보조 도판으로 배치
+- `taotie` 파일럿 순서 교체: `resources/raw/blue/taotie.jpg` ↔ `taotie--2.jpg` 및 `data/entries/taotie.json` 교체 (`01` 명 호문환 《산해경도》 포효 목판 삽화 `834×374` + 썸네일 `480×215` 재생성 / `02` 서주 청동 정 도철문 `1200×800`)
+- **재검증 결과**:
+  - `node scripts/scripts-media.mjs --clean` (`converted 2, skipped 845, 1691 entries`) · `node scripts/scripts-build-data.mjs --clean` (`v=82796059111b`) · `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`CSS brace depth: 0`)
+  - 실브라우저(`http://localhost:8089/#entry/taotie`, 콘솔/네트워크 에러 `0`): `01`↔`02` 전환 시 `.blue-plate-stage`(`520×346.66px`), `.blue-plate-switcher`(`y: 492.56px`), `개요` 헤딩(`y: 598.16px`) 전부 **`Δx=0px, Δy=0px, Δwidth=0px, Δheight=0px`** 확인
+- **남은 작업**: 미커밋 변경분 검토 후 커밋·푸시 및 배포 / 추가 대표 항목 순차 확장
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 1차 배치 8편 완료
+
+## 1. 목표
+- 1순위(비삽화 → 삽화 승격)·4순위(다문화권 태그) 중복 및 대표 항목 **8편**(`haetae`, 사신 4종 `qinglong`·`baihu`·`zhuque`·`xuanwu`, `griffin`, `sekhmet`, `chimera`)에 검증된 PD/CC 고전 도판을 추가/재배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+
+## 2. 항목별 구성 (누적 멀티 도판 **9편**: 기존 `taotie` + 이번 `8편`)
+- **`haetae` (3장)**: `01` 청대 《고금도서집성》(1726) `獬豸圖` 목판(투명 LA PNG → 미색 한지 `#f3efe4` 합성, `1168×1200`, PD) · `02` 기존 에도 계통 1875 프랑스판 목판(`xiezhi.webp` 재사용, 추가 용량 0) · `03` 경복궁 광화문 해태 석상(`haetae--2.webp`, `900×1200`, CC BY-SA 3.0) + `traditions[1].image` 경로 동기화
+  - *참고*: 조선 시대 해태 민화/고화는 위키미디어 공용에 미확인되어 억지 대체 없이 중국·에도·경복궁 석상 3장으로 정직 구성
+- **`qinglong` / `baihu` / `zhuque` / `xuanwu` (각 2장)**: `01` 기존 고구려 강서대묘 벽화 모사도(`《조선고적도보》`, 1915, PD) · `02` 중국 한대 사신 와당(`瓦當`) 실물 세트(`Wadang-*.jpg`, 각 `1200×900`, CC BY-SA 3.0)
+- **`griffin` (3장)**: `01` 13세기 《로체스터 동물지》(BL Royal 12 F xiii) 세밀화(`1200×494`, PD) · `02` 아케메네스 페르시아 수사(Susa) 다리우스 궁전 유약 벽돌 사자-그리핀 프리즈(`1200×901`, CC BY-SA 2.0) · `03` 기존 그리스 로도스 자갈 모자이크(`1200×798`, CC0)
+  - *육안 검수 제외*: `Decorative motives griffins frieze Louvre Sb3322.jpg`는 장식 테두리 벽돌뿐이라 기각
+- **`sekhmet` (2장)**: `01` 샹폴리옹 《이집트와 누비아의 기념물》(1835–1845) PL. XXXIV 채색 석판화(`1200×998`, CC BY-SA 4.0) · `02` 기존 루브르 검은 섬록암 좌상(`1200×797`, CC0)
+- **`chimera` (2장)**: `01` 루벤스 유화 〈페가수스를 타고 키메라를 찌르는 벨레로폰〉(1635년경, `982×1200`, PD) · `02` 기존 에트루리아 청동 조각 〈아레초의 키메라〉(`1200×867`, CC BY-SA 3.0)
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 13, skipped 843, wrote 1700 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 8, v=b8733c50ecb5)`
+- `node scripts/scripts-versions.mjs`: `entries.js?v=e84def4c1e18`, `plate-dims.js?v=6233a6ba7393`, `app.js?v=e31169c684ed`, `style.css?v=a6cce34fd951` — 디스크 LF SHA-256 완전 일치 확인
+- `npm.cmd run check` (`node --check` 9종 + `test.mjs`/`test-backup.mjs`/`test-native.mjs`): 전원 `PASS`
+- 변환 산출물 육안 검수: `haetae.webp`(미색 한지 합성 선화 선명), `griffin.webp`, `sekhmet.webp`, `chimera.webp`, `qinglong--2.webp` 정상
+- 실브라우저(`http://localhost:8089`, 콘솔/네트워크 에러 `0`): `haetae`(3장)·`griffin`(3장)·`sekhmet`(2장)·`qinglong`(2장) 전환 시 `.blue-plate-stage`·`.blue-plate-switcher` `Δ=0px` 확인 *(단, 동일 탭 해시 이동으로 이전 `plate-dims.js` 모듈이 메모리에 잔존한 상태에서 측정돼 신규 리로드 시 디스크 `plate-dims.js?v=6233a6ba7393` 기준으로 반영됨)*
+
+## 4. 후속 작업
+- 미커밋 변경분 검토 후 커밋·푸시 및 배포
+- 2차 배치 후보(예: `anubis`, `osiris`, `zeus`, `quetzalcoatl`, `taweret`, `centaur`, `cyclops`, `hydra`, `typhon`, `scylla`, `hecate`, `gargoyle`, `yale` 등) 순차 확장
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 2차 배치 8편 완료
+
+## 1. 목표
+- 그리스·이집트 대표 **8편**(`centaur`, `cyclops`, `hydra`, `hecate`, `scylla`, `taweret`, `anubis`, `osiris`)에 검증된 PD/CC 고전 도판 추가/재배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+
+## 2. 항목별 구성 (누적 멀티 도판 **17편**: `taotie` + 1차 8편 + 2차 8편)
+- **`centaur` (2장)**: `01` 아르놀트 뵈클린 〈켄타우로스들의 전투〉(1872–1873, `1200×639`, PD) · `02` 기존 파르테논 남쪽 메토프 대리석 부조(`1200×1200`, CC BY-SA 4.0)
+- **`cyclops` (2장)**: `01` 아르놀트 뵈클린 〈오디세우스와 폴리페모스〉(1896, `1200×525`, PD) · `02` 기존 엘레우시스 원아티카 암포라(`803×1200`, CC BY-SA 2.0)
+- **`hydra` (2장)**: `01` 안토니오 델 폴라이우올로 〈헤라클레스와 히드라〉(1475년경, 우피치, `720×1035`, PD) · `02` 기존 카이레 흑화식 히드리아(`1200×900`, CC BY-SA 3.0) *(육안 검수: 귀스타브 모로 `487×600` 수채화는 저해상도·탁해 기각)*
+- **`hecate` (2장)**: `01` 윌리엄 블레이크 〈헤카테〉(1795년경, 테이트 브리튼, `1200×888`, PD) · `02` 기존 로마 삼면 대리석 부조(`800×1200`, CC BY-SA 3.0)
+- **`scylla` (2장)**: `01` 존 플랙스먼 《오디세이아》 삽화 동판화(`1200×833`, PD) · `02` 기존 루브르 보이오티아 적회식 도기(`1200×996`, PD)
+- **`taweret` (2장)**: `01` 《아니의 사자의 서》 제185·186장 결미 비네트(`626×382`, PD) · `02` 기존 대영박물관 각력암 석상(`500×667`, PD)
+- **`anubis` (2장)**: `01` 기존 《아니의 사자의 서》 심장의 무게 달기(`1200×618`, PD) · `02` 투탕카멘 무덤(KV62) 아누비스 성소·검은 자칼 신상 발굴 기록 사진(1922–1923, `966×1200`, PD)
+- **`osiris` (2장)**: `01` 기존 《아니의 파피루스》 모사도(PD) · `02` 메트로폴리탄 미술관 청동·금박 오시리스 소상(`03.4.11a–d`, `800×1200`, CC0)
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 14, skipped 850, wrote 1708 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 8, v=44f6357a0945)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 실브라우저 신규 문서 로드(`http://localhost:8089/?v=batch2#entry/anubis`, `entries.js?v=b28b3b48eef5` · `plate-dims.js?v=3fac3a4d6de3`, 콘솔/네트워크 에러 `0`):
+  - `anubis` (`--plate-ar: 1.0000`, `212c0e91` → `64375c66`), `hecate` (`1.0000`, `77923875` → `f262f0f8`), `cyclops` (`1.0000`, `e956d708` → `e51976c2`), `scylla` (`1.2048`, `dc25fbe2` → `5e0b6022`) 전원 `Δ=0px` 확인
+
+## 4. 후속 작업
+- 미커밋 변경분 검토 후 커밋·푸시 및 배포
+- 3차 배치 후보: 남은 다문화권(`qilin`, `fenghuang`, `bai-ze`, `baku`, `jinmenju`, `lindworm`) 및 대표 신격/괴수(`zeus`, `quetzalcoatl`, `mictlantecuhtli`, `typhon`, `ladon`, `gargoyle`, `yale`, `kali`, `tiamat`, `xiwangmu`)
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 3차 배치 6편 완료 (`fenghuang`·`jinmenju` 보류)
+
+## 1. 목표
+- 남은 다문화권 핵심군(`qilin`, `bai-ze`, `baku`, `lindworm`) 및 대표 주신(`zeus`, `quetzalcoatl`) **6편**에 검증된 PD/CC 고전 도판 추가/재배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+- `fenghuang`(조선/한국 봉황 고화)·`jinmenju`(명대 《삼재도회》 인면수) 2편은 위키미디어 공용 단독 검증본 미확인으로 억지 대체 없이 보류
+
+## 2. 항목별 구성 (누적 멀티 도판 **23편**: `taotie` + 1차 8편 + 2차 8편 + 3차 6편)
+- **`qilin` (2장)**: `01` 기존 청대 화첩(`407×895`, PD) · `02` 에도 시대 가노 단유(狩野探幽) 〈기린〉(1666, 미색 한지 합성, `1200×704`, CC BY-SA 3.0)
+- **`bai-ze` (3장)**: `01` 청대 《고금도서집성》(1726) `白澤圖`(미색 한지 합성, `960×1200`, PD) · `02` 기존 류큐 구스쿠마 세이호 족자(`bai-ze--2.webp`, `525×1200`, PD, `traditions[0].image` 동기화) · `03` 기존 세키엔 《금석백귀습유》(1781) 하쿠타쿠(`bai-ze-jp.webp` 재사용, 추가 용량 0)
+- **`baku` (2장)**: `01` 청대 《고금도서집성》(1726) `貘圖`(미색 한지 합성, `1077×1200`, PD) · `02` 기존 가쓰시카 호쿠사이 목판화(`baku--2.webp`, `399×593`, PD)
+- **`lindworm` (2장)**: `01` 기존 1477 쉴트베르거 독일권 필사본(PD) · `02` 게르하르트 문테 《노르웨이 민요집》(1933) 〈Lindarormen〉(`844×1200`, PD) *(육안 검수: `A lindworm.jpg` 현대 연필 팬아트, `21`번 표지 페이지 기각)*
+- **`zeus` (2장)**: `01` 기존 1814–1815 페이디아스 신상 복원 동판화(`1011×1200`, PD) · `02` 바티칸 피오-클레멘티노 박물관 〈오트리콜리의 제우스〉 대리석 흉상(`1131×1200`, PD)
+- **`quetzalcoatl` (2장)**: `01` 기존 《코덱스 라우드》 19면(`1200×878`, PD) · `02` 테오티우아칸 ‘깃털 달린 뱀 신전’ 외벽 석조 두상(`1200×900`, CC BY-SA 3.0)
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 8, skipped 862, wrote 1714 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 6, v=011d37675d34)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 변환 산출물 육안 검수: `bai-ze.webp`, `baku.webp`, `qilin--2.webp` 미색 한지 합성 선명
+- 실브라우저 신규 문서 로드(`http://localhost:8089/?v=batch3#entry/bai-ze`, `entries.js?v=c249c59ee5d1` · `plate-dims.js?v=e493ad51ef43`, 콘솔/네트워크 에러 `0`):
+  - `bai-ze` (3장, `--plate-ar: 1.0000`), `zeus` (2장, `1.0000`), `quetzalcoatl` (2장, `1.3333`), `qilin` (2장, `1.0000`) 전원 `Δ=0px` 확인
+
+## 4. 후속 작업
+- 미커밋 변경분(1~3차 배치 누적 **23편**) 검토 후 커밋·푸시 및 배포
+- 4차 배치 후보: `typhon`, `ladon`, `gargoyle`, `yale`, `mictlantecuhtli`, `kali`, `tiamat`, `xiwangmu`, `troll`, `vampire`, `pan` 등
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 4차 배치 7편 완료 (`tiamat` 보류)
+
+## 1. 목표
+- 대표 1순위·2순위 **7편**(`typhon`, `ladon`, `gargoyle`, `yale`, `mictlantecuhtli`, `kali`, `xiwangmu`)에 검증된 PD/CC 고전 도판 추가/재배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+- `tiamat`은 기존 `apsu.webp`가 레야드(1853) 판화를 이미 사용 중이고 별도 확정 티아마트 도판이 없어 중복 방지를 위해 보류
+
+## 2. 항목별 구성 (누적 멀티 도판 **30편**: `taotie` + 1차 8 + 2차 8 + 3차 6 + 4차 7)
+- **`typhon` (2장)**: `01` 타르퀴니아 에트루리아 ‘티폰의 무덤’ 벽화(`485×638`, PD) · `02` 기존 칼키스식 흑회식 히드리아(`1200×990`, PD)
+- **`ladon` (2장)**: `01` 하인리히 알데그레버 동판화(1550, `574×874`, PD) · `02` 기존 로마 테라코타 원반 부조(`1200×1166`, PD) *(크라나흐 유화는 용이 좌하단 구석에 작아 기각)*
+- **`gargoyle` (2장)**: `01` 샤를 메리옹 에칭 〈르 스트리지〉(1853, `929×1200`, PD) · `02` 기존 파리 노트르담 석조 가고일 사진(`889×1200`, CC BY-SA 4.0)
+- **`yale` (2장)**: `01` 12세기 말 《워크솝 동물지》(Morgan M.81, f.039r, `1200×828`, PD) · `02` 기존 1511 케임브리지 세인트존스 칼리지 정문 조각(`1200×795`, PD)
+- **`mictlantecuhtli` (2장)**: `01` 기존 《코덱스 보르기아》 56쪽(`1200×1200`, PD) · `02` 템플로 마요르 대형 토우 조각상(`819×1200`, CC BY-SA 4.0)
+- **`kali` (2장)**: `01` 기존 라자 라비 바르마 석판화(PD) · `02` 10세기 촐라 왕조 청동 칼리 상(첸나이 국립박물관, `1200×1174`, CC BY 2.0)
+- **`xiwangmu` (2장)**: `01` 기존 청대 《고금도서집성》 목판화(`810×1200`, PD) · `02` 후한 쓰촨 화상전 부조(쓰촨 박물관, `1200×900`, CC BY-SA 4.0) *(600×400 저해상도 벽화 사진 기각)*
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 11, skipped 866, wrote 1721 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 7, v=d8d3f582398a)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 실브라우저 신규 문서 로드(`http://localhost:8089/?v=batch4#entry/yale`, `entries.js?v=780b863f98d0` · `plate-dims.js?v=531e70fc7fe8`, 콘솔/네트워크 에러 `0`):
+  - `yale` (`--plate-ar: 1.4493`), `gargoyle` (`1.0000`), `mictlantecuhtli` (`1.0000`), `xiwangmu` (`1.0000`) 전원 `Δ=0px` 확인
+
+## 4. 후속 작업
+- 미커밋 변경분(누적 멀티 도판 **30편**) 검토 후 커밋·푸시 및 배포
+- 추가 확장 시 후보: 3순위(`troll`, `vampire`, `hel`, `norns`), 히든 1순위(`pan`, `ravana`, `apis`, `khonsu`, `cetus`, `wolpertinger`), 잔여 비삽화(`coatlicue`, `rahu`, `vetala`, `yaksha`, `makara`, `pazuzu` 등)
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 5차 배치 8편 완료 (3순위 4 + 히든 1순위 4)
+
+## 1. 목표
+- 공개 3순위(`troll`, `vampire`, `hel`, `norns`) 및 히든 1순위(`pan`, `ravana`, `apis`, `khonsu`) **8편**에 검증된 PD/CC 고전 도판 추가/재배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+
+## 2. 항목별 구성 (누적 멀티 도판 **38편**: `taotie` + 1차 8 + 2차 8 + 3차 6 + 4차 7 + 5차 8)
+- **`troll` (2장)**: `01` 기존 테오도르 키텔센 〈숲의 트롤〉(1906, `839×1200`, PD) · `02` 존 바우어 〈공주와 트롤들〉(1913, `1200×1198`, PD)
+- **`vampire` (2장)**: `01` 기존 로버트 시모어 《공포의 전설》(1826, p.129, `1200×865`, PD) · `02` 르네 드 모렌 〈흡혈귀의 처형〉(1851, `877×1200`, PD — `vampire.png` RGBA 불투명 확인 후 RGB 변환 저장)
+- **`hel` (2장)**: `01` 기존 요하네스 게르츠 〈헬〉(1889, `501×767`, PD) · `02` 에밀 되플러 〈로키의 자식들〉(1905, `1200×893`, PD)
+- **`norns` (2장)**: `01` 기존 요하네스 게르츠 〈노른〉(1889, `478×694`, PD) · `02` 아서 래컴 〈운명의 실을 잣는 노른〉(1912, `562×472`, PD)
+- **`pan` (2장, `hidden: true`)**: `01` 아르놀트 뵈클린 〈갈대숲의 판〉(1857, `869×1200`, PD) · `02` 기존 고대 로마 대리석 조각 〈판과 다프니스〉(`388×769`, PD)
+- **`ravana` (2장, `hidden: true`)**: `01` 18세기 초 인도 라지푸트 세밀화 〈자타유가 라바나를 공격〉(`1200×784`, PD, 10두 20비) · `02` 기존 대영박물관 상아 조각상(`900×1200`, CC BY-SA 2.0) *(단두 라비 바르마판 기각)*
+- **`apis` (2장, `hidden: true`)**: `01` 이집트 제3중간기~말기 목관 발판 채색화(하버드 새클러 미술관, `1200×818`, PD) · `02` 기존 루브르 청동상 AF 12545(`960×1200`, CC BY-SA 3.0 fr) *(1879 오리엔탈리즘 유화 기각)*
+- **`khonsu` (2장, `hidden: true`)**: `01` 메디네트 하부 람세스 3세 장제전(제20왕조) 채색 부조(`480×640`, CC BY-SA 3.0) · `02` 기존 루브르 청동 소상 E 4109(`410×746`, PD) *(멘투 습합 비정형 카르나크 부조 기각; `480×640`은 다소 아담하지만 도상 선명)*
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 12, skipped 873 unchanged raw image(s), wrote 1729 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 8, stale cleaned: 0, v=205359a18823)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 실브라우저 신규 문서 로드(`http://localhost:8089/?v=batch5#entry/pan`, `entries.js?v=6c59154646f3` · `plate-dims.js?v=0348185a5b39`, 개발자 모드 활성 후 히든 4편 포함 전 8편 검사, 콘솔/네트워크 에러 `0`):
+  - `pan` (`--plate-ar: 1.0000`, `7baa6c95`→`b3578286`), `ravana` (`1.0000`, `4fe0a59f`→`8451d3e6`), `apis` (`1.0000`, `883e2fed`→`94774fad`), `khonsu` (`1.0000`, `07bada74`→`7747f196`), `troll` (`1.0000`, `5ba9a1d5`→`4c9ae8fe`), `vampire` (`1.0000`, `a53caad3`→`ab26a548`), `hel` (`1.0000`, `13e056a5`→`5aac365b`), `norns` (`1.0000`, `9358346c`→`9d05c45d`) 전원 `Δ=0px` (`520→520`) 확인
+
+## 4. 후속 작업
+- 미커밋 변경분(파일럿 + 옵션 1 + 1~5차 배치 누적 멀티 도판 **38편**) 검토 후 커밋·푸시 및 배포
+- 추가 확장 시 후보: 잔여 히든 1순위(`cetus`, `wolpertinger`), 잔여 비삽화(`coatlicue`, `rahu`, `vetala`, `yaksha`, `makara`, `pazuzu` 등)
+
+---
+
+# SUMMARY (추가) — 블루 보조 도판(`blue.extraImages`) 6차 배치 7편 완료 (`pazuzu` 보류)
+
+## 1. 목표
+- 잔여 히든 1순위(`cetus`, `wolpertinger`) 및 잔여 비삽화(`coatlicue`, `rahu`, `vetala`, `yaksha`, `makara`, `pazuzu`) **8편** 검토 후 검증된 PD/CC 고전 삽화가 확보된 **7편** 배치 (`01` 삽화 우선 + 고정 프레임 `contain`)
+- `pazuzu`는 `AO 22205`가 이미 `lamashtu.webp`에 사용 중이고 위키미디어 공용에 별도 고전 판화·삽화가 없어 중복·억지 대체 방지를 위해 보류
+
+## 2. 항목별 구성 (누적 멀티 도판 **45편**: `taotie` + 1차 8 + 2차 8 + 3차 6 + 4차 7 + 5차 8 + 6차 7)
+- **`cetus` (2장, `hidden: true`)**: `01` 피에로 디 코시모 〈안드로메다를 구하는 페르세우스〉(1510–1513, 우피치, 액자 없는 Google Art Project 스캔, `1200×683`, PD) · `02` 기존 코린토스 도기화(`1200×900`, CC BY-SA 3.0)
+- **`wolpertinger` (2장, `hidden: true`)**: `01` 《역사의 거울》(하나우, 1836) 초기 도상 삽화(`1200×805`, PD) · `02` 기존 취리히 박제 표본(`1023×1200`, CC BY-SA 3.0)
+- **`coatlicue` (2장)**: `01` 《피렌체 코덱스》 제3권 제1장 fol. 3v (1569) 채색 필사본(`766×1024`, CC0) · `02` 기존 아즈텍 거대 석조상(`746×1200`, CC BY-SA 4.0) *(빨간 영문 주석 도면·현대 합성 이미지 기각)*
+- **`rahu` (2장)**: `01` 1820년경 인도 세밀화 〈유해 교반〉 중 라후 단두 장면(`816×1129`, PD) · `02` 기존 13세기 오디샤 석조 부조(`640×1200`, CC BY-SA 4.0)
+- **`vetala` (2장)**: `01` 어니스트 그리세 삽화, 버턴 《비크람과 뱀파이어》(1870, p.48, `367×604`, PD) · `02` 기존 고아 사르조라 중세 석상(`629×1200`, CC BY-SA 4.0) *(`367×604`로 해상도는 아담하나 나무에 거꾸로 매달린 베탈라 원전 장면 그대로)*
+- **`yaksha` (2장)**: `01` 아바닌드라나트 타고르 〈추방당한 야크샤〉(1905, 《The Studio》 35권, `784×1200`, PD) · `02` 기존 마투라 파르캄 사암 석상(`660×1200`, CC BY 3.0)
+- **`makara` (2장)**: `01` 1820년경 남인도 구아슈 세밀화 〈바루나와 마카라〉(`1200×1198`, PD) · `02` 기존 코나르크 태양 사원 석조 두상(`1200×800`, CC BY-SA 4.0)
+
+## 3. 검증 결과
+- `node scripts/scripts-media.mjs --clean`: `converted 14, skipped 878 unchanged raw image(s), wrote 1736 entries to dist/plate-dims.js (cleaned 0 stale)`
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 7, stale cleaned: 0, v=c4b0b3b31d02)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 실브라우저 신규 문서 로드(`http://localhost:8089/?v=batch6#entry/coatlicue`, `entries.js?v=d5b9d16e0cfd` · `plate-dims.js?v=925be29b03a3`, 콘솔/네트워크 에러 `0`):
+  - `coatlicue` (`--plate-ar: 1.0000`, `2e41e1db`→`9c4ec14e`, `520→520`), `rahu` (`1.0000`, `c165f5f7`→`96a1fcf2`, `520→520`), `vetala` (`1.0000`, `35754ebc`→`6dff8ac4`, `520→520`), `yaksha` (`1.0000`, `b7cc5667`→`8f1cc433`, `520→520`), `makara` (`1.0017`, `162f0066`→`89ab2260`, `519→519`), `cetus` (`1.3333`, `2b673c6e`→`2e537a60`, `390→390`), `wolpertinger` (`1.0000`, `eb0f6479`→`d1ac2425`, `520→520`) 전원 `Δ=0px` 확인
+
+## 4. 보류 목록 및 후속 작업
+- 정직한 보류(총 4편): `fenghuang`(조선 봉황 고화 미확인), `jinmenju`(명 《삼재도회》 스캔 미확인), `tiamat`(`apsu.webp` 레야드 판화 중복 회피), `pazuzu`(`lamashtu.webp` `AO 22205` 중복 회피·별도 고전 삽화 부재)
+- 미커밋 변경분(파일럿 + 옵션 1 + 1~6차 배치 누적 멀티 도판 **45편**) 검토 후 커밋·푸시 및 배포

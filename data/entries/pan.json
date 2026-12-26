@@ -45,7 +45,13 @@
   },
   "blue": {
     "image": "media/blue/pan.webp",
-    "caption": "고대 로마 대리석 조각 〈판과 다프니스〉(국립 나폴리 고고학 박물관 소장) — 염소의 뿔과 털북숭이 뒷다리를 지닌 판이 다프니스에게 피리를 가르치는 모습 (Public Domain)",
+    "caption": "아르놀트 뵈클린 〈갈대숲의 판(Pan im Schilf)〉(1857) 유화 — 뮌헨 노이에 피나코텍 소장, 강가 갈대숲 그늘에서 시링크스 피리를 부는 야생의 신 판 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/pan--2.webp",
+        "caption": "고대 로마 대리석 조각 〈판과 다프니스〉(국립 나폴리 고고학 박물관 소장) — 염소의 뿔과 털북숭이 뒷다리를 지닌 판이 다프니스에게 피리를 가르치는 모습 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -81,6 +87,10 @@
       {
         "label": "Wikimedia Commons — Pan and Daphnis marble sculpture",
         "url": "https://commons.wikimedia.org/wiki/File:PanandDaphnis.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Arnold Böcklin, Pan im Schilf (1857)",
+        "url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Pan_im_Schilf_(1857).jpg"
       },
       {
         "label": "Wikipedia — Pan (god)",

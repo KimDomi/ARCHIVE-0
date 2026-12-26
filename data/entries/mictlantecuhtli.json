@@ -56,6 +56,12 @@
   "blue": {
     "image": "media/blue/mictlantecuhtli.webp",
     "caption": "15세기 채색 사본 《코덱스 보르기아》 56쪽 — 삶과 죽음의 순환을 상징하며 케찰코아틀과 등을 맞댄 해골 신 믹틀란테쿠틀리(좌측) (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/mictlantecuhtli--2.webp",
+        "caption": "멕시코시티 템플로 마요르 ‘독수리 전사의 집’ 발굴 믹틀란테쿠틀리 대형 토우 조각상(높이 176cm, CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

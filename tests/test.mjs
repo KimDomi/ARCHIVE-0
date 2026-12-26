@@ -159,6 +159,18 @@ for (const e of SOURCE_ENTRIES) {
   } else {
     assert.ok(e.blue?.missingReason && e.blue.missingReason.trim().length >= 10, `Missing blue.missingReason on ${e.id}`);
   }
+  if (e.blue?.extraImages !== undefined) {
+    assert.ok(e.blue?.image, `blue.extraImages requires a primary blue.image on ${e.id}`);
+    assert.ok(Array.isArray(e.blue.extraImages) && e.blue.extraImages.length >= 1 && e.blue.extraImages.length <= 4, `blue.extraImages must have 1-4 items on ${e.id}`);
+    const seenBlue = new Set([e.blue.image]);
+    for (const ex of e.blue.extraImages) {
+      assert.ok(ex && typeof ex.image === 'string' && ex.image.startsWith('media/blue/'), `Invalid blue.extraImages item path on ${e.id}`);
+      assert.ok(!seenBlue.has(ex.image), `Duplicate blue image "${ex.image}" on ${e.id}`);
+      seenBlue.add(ex.image);
+      assert.ok(typeof ex.caption === 'string' && ex.caption.trim().length >= 5, `Missing caption for blue.extraImages "${ex.image}" on ${e.id}`);
+      requiredMedia.push(ex.image);
+    }
+  }
   for (const tr of (e.traditions || [])) {
     if (tr.image) requiredMedia.push(tr.image);
   }
@@ -187,6 +199,8 @@ assert.equal(ENTRY_MAP.get('wendigo')?.blue?.image, null, 'wendigo without verif
 assert.equal(ENTRY_MAP.get('eoduksini')?.blue?.image, null, 'eoduksini without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('jiangshi')?.blue?.image, null, 'jiangshi without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary without verified historical illustration must keep blue.image empty');
+assert.equal(ENTRY_MAP.get('taotie')?.blue?.extraImages?.length, 1, 'taotie pilot should expose 1 extra blue archival plate');
+assert.equal(ENTRY_MAP.get('taotie')?.blue?.extraImages?.[0]?.image, 'media/blue/taotie--2.webp', 'taotie extra plate path mismatch');
 
 const modeOf = (id) => (ENTRY_MAP.get(id)?.hidden ? 'only' : 'visible');
 

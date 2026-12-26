@@ -65,7 +65,13 @@
   },
   "blue": {
     "image": "media/blue/sekhmet.webp",
-    "caption": "이집트 제18왕조 아멘호테프 3세 시기 제작된 검은 섬록암 세크메트 여신 좌상(루브르 박물관 소장, CC0)",
+    "caption": "장프랑수아 샹폴리옹 《이집트와 누비아의 기념물》(1835–1845) PL. XXXIV 채색 석판화 — 아부심벨 대신전의 세크메트(좌측)·아문·라 호라크티 (CC BY-SA 4.0)",
+    "extraImages": [
+      {
+        "image": "media/blue/sekhmet--2.webp",
+        "caption": "이집트 제18왕조 아멘호테프 3세 시기 제작된 검은 섬록암 세크메트 여신 좌상(루브르 박물관 소장, CC0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

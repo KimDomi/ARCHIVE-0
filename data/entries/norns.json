@@ -40,6 +40,12 @@
   "blue": {
     "image": "media/blue/norns.webp",
     "caption": "요하네스 게르츠(Johannes Gehrts)의 1889년 판화 〈노른(Die Nornen)〉 — 요람 곁에서 아기의 운명을 잣고 정하는 세 여신 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/norns--2.webp",
+        "caption": "아서 래컴 〈운명의 실을 잣는 노른〉(1912) 펜화 삽화 — 이그드라실 아래 우르드의 샘에 앉아 실을 잣는 세 여신과 뿌리 아래 용 니드호그 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -75,6 +81,10 @@
       {
         "label": "Wikimedia Commons — Die Nornen (1889) by Johannes Gehrts",
         "url": "https://commons.wikimedia.org/wiki/File:Die_Nornen_(1889)_by_Johannes_Gehrts.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Arthur Rackham Norns weaving (1912)",
+        "url": "https://commons.wikimedia.org/wiki/File:Nornsweaving.jpg"
       }
     ]
   }

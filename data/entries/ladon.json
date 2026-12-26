@@ -39,7 +39,13 @@
   },
   "blue": {
     "image": "media/blue/ladon.webp",
-    "caption": "고대 로마 테라코타 원반 부조(뮌헨 고대유물박물관 소장) — 황금 사과나무를 휘감고 헤라클레스와 대치하는 수호룡 라돈 (Public Domain)",
+    "caption": "하인리히 알데그레버 동판화 〈헤라클레스와 용 라돈〉(1550, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/ladon--2.webp",
+        "caption": "고대 로마 테라코타 원반 부조(뮌헨 고대유물박물관 소장) — 황금 사과나무를 휘감고 헤라클레스와 대치하는 수호룡 라돈 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

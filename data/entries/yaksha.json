@@ -43,7 +43,13 @@
   },
   "blue": {
     "image": "media/blue/yaksha.webp",
-    "caption": "기원전 150년경 마투라 파르캄(Parkham) 출토 거대 야크샤 마니바드라(Manibhadra) 사암 석상(마투라 박물관, CC BY 3.0)",
+    "caption": "아바닌드라나트 타고르 〈추방당한 야크샤(The Banished Yaksha)〉(1905, 《The Studio》 35권 수록) 수채화 — 칼리다사 서정시 《메가두타》의 구름에게 전갈을 청하는 야크샤 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/yaksha--2.webp",
+        "caption": "기원전 150년경 마투라 파르캄(Parkham) 출토 거대 야크샤 마니바드라(Manibhadra) 사암 석상(마투라 박물관, CC BY 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -87,6 +93,10 @@
       {
         "label": "Wikimedia Commons — 파르캄 야크샤 마니바드라 석상",
         "url": "https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Abanindranath Tagore, The Banished Yaksha (1905)",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Banished_Yaksha_-_Abanindranath_Tagore.jpg"
       }
     ]
   }

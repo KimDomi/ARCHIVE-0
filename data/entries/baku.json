@@ -40,7 +40,13 @@
   },
   "blue": {
     "image": "media/blue/baku.webp",
-    "caption": "가쓰시카 호쿠사이 목판화 〈바쿠(貘)〉 — 코끼리 코와 맹수 발톱, 소 꼬리를 지닌 식몽수 도상 (Public Domain)",
+    "caption": "청대 《고금도서집성》(1726) 수록 〈맥도(貘圖)〉 목판 도판 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/baku--2.webp",
+        "caption": "가쓰시카 호쿠사이 목판화 〈바쿠(貘)〉 — 코끼리 코와 맹수 발톱, 소 꼬리를 지닌 식몽수 도상 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

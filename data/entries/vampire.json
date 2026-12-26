@@ -45,6 +45,12 @@
   "blue": {
     "image": "media/blue/vampire.webp",
     "caption": "로버트 시모어 《공포의 전설(Legends of Terror!)》(1826, p.129) 〈죽은 자를 깨우지 말라〉 목판화 — 무덤에서 창백한 모습으로 일어서는 고전 흡혈귀 도상 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/vampire--2.webp",
+        "caption": "르네 드 모렌 〈흡혈귀의 처형〉(1851) 판화 — 무덤을 파헤쳐 관 속 시신을 말뚝으로 꿰뚫어 제압하는 민속 퇴치 장면 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

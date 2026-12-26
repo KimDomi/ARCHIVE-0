@@ -55,7 +55,13 @@
   },
   "blue": {
     "image": "media/blue/coatlicue.webp",
-    "caption": "멕시코 국립인류학박물관 소장 아즈텍 코아틀리쿠에 거대 석조상 — 두 방울뱀 머리, 해골 허리띠, 뱀 치마 도상 (CC BY-SA 4.0)",
+    "caption": "《피렌체 코덱스(Florentine Codex)》 제3권 제1장 fol. 3v (1569) 채색 필사본 — 뱀 치마를 두른 코아틀리쿠에와 우이칠로포치틀리의 탄생·코욜샤우키 격퇴 장면 (CC0)",
+    "extraImages": [
+      {
+        "image": "media/blue/coatlicue--2.webp",
+        "caption": "멕시코 국립인류학박물관 소장 아즈텍 코아틀리쿠에 거대 석조상 — 두 방울뱀 머리, 해골 허리띠, 뱀 치마 도상 (CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -91,6 +97,10 @@
       {
         "label": "Wikimedia Commons — Coatlicue statue (MNA Mexico)",
         "url": "https://commons.wikimedia.org/wiki/File:Coatlicue.png"
+      },
+      {
+        "label": "Wikimedia Commons — Florentine Codex Book 3, Birth of Huitzilopochtli (1569)",
+        "url": "https://commons.wikimedia.org/wiki/File:Birth_of_Huitzilopochtli_and_Defeat_of_Coyolxauqui.jpg"
       }
     ]
   },

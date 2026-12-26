@@ -73,6 +73,12 @@
   "blue": {
     "image": "media/blue/anubis.webp",
     "caption": "《아니의 사자의 서》 파피루스 중 〈심장의 무게 달기〉 장면, 대영박물관 소장 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/anubis--2.webp",
+        "caption": "투탕카멘 무덤(KV62) 보고실 입구를 지키던 아누비스 성소와 검은 자칼 신상 — 1922–1923년 발굴 당시 기록 사진 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

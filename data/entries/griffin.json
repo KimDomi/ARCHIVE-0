@@ -66,7 +66,17 @@
   },
   "blue": {
     "image": "media/blue/griffin.webp",
-    "caption": "고대 그리스 로도스 고고학 박물관 소장 그리핀 자갈 모자이크(Rhodes Archaeological Museum) (CC0)",
+    "caption": "13세기 《로체스터 동물지(Rochester Bestiary)》(BL Royal 12 F xiii) 세밀화 〈그리핀과 기사〉 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/griffin--2.webp",
+        "caption": "아케메네스 페르시아 수사(Susa) 다리우스 궁전 아파다나의 유약 벽돌 사자-그리핀 프리즈(기원전 510년경, 루브르 박물관, CC BY-SA 2.0)"
+      },
+      {
+        "image": "media/blue/griffin--3.webp",
+        "caption": "고대 그리스 로도스 고고학 박물관 소장 그리핀 자갈 모자이크(Rhodes Archaeological Museum) (CC0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

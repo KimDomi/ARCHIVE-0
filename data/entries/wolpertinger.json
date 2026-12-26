@@ -40,7 +40,13 @@
   },
   "blue": {
     "image": "media/blue/wolpertinger.webp",
-    "caption": "취리히 전시실에 소장된 볼퍼팅어 박제 표본 — 뿔·부리·날개·물갈퀴가 결합된 바이에른 민속 합성 짐승 (CC BY-SA 3.0)",
+    "caption": "《역사의 거울(Spiegel der Geschichte oder Magazin aller Merkwürdigkeiten)》(하나우, 1836) 삽화 — 뿔 달린 토끼 형상의 초기 볼퍼팅어 도상 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/wolpertinger--2.webp",
+        "caption": "취리히 전시실에 소장된 볼퍼팅어 박제 표본 — 뿔·부리·날개·물갈퀴가 결합된 바이에른 민속 합성 짐승 (CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -72,6 +78,10 @@
       {
         "label": "Wikimedia Commons — Wolpertinger specimen (Zürich, 2014)",
         "url": "https://commons.wikimedia.org/wiki/File:Wolpertinger_(2014,_Z%C3%BCrich).jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Wolpertinger illustration (1836)",
+        "url": "https://commons.wikimedia.org/wiki/File:Wolpertinger_1836.jpg"
       },
       {
         "label": "Wikipedia — Wolpertinger",

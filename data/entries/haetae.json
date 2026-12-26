@@ -62,7 +62,7 @@
         "해치",
         "獬豸"
       ],
-      "image": "media/blue/haetae.webp",
+      "image": "media/blue/haetae--2.webp",
       "caption": "조선 경복궁 광화문 앞 해태 석상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)",
       "appearance": "사자형 몸체에 온몸을 감싼 비늘 문양과 목의 방울 장식이 두드러지며, 조선 후기 석상에서는 외뿔이 퇴화하거나 둥근 갈기로 변용된 형태가 많다.",
       "characteristics": "사헌부 대관의 공정함을 상징하는 동시에, 불의 기운을 눌러 화재와 재앙을 막고 궁궐·도성을 수호하는 영물.",
@@ -92,7 +92,17 @@
   },
   "blue": {
     "image": "media/blue/haetae.webp",
-    "caption": "경복궁 광화문 앞 해태 석상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)",
+    "caption": "청대 《고금도서집성》(1726) 수록 〈해치도(獬豸圖)〉 목판 도판 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/xiezhi.webp",
+        "caption": "일본 에도 시대 《금몽도회》 계통 1875년 프랑스판에 수록된 해치(獬豸) 목판 도판 (Public Domain)"
+      },
+      {
+        "image": "media/blue/haetae--2.webp",
+        "caption": "경복궁 광화문 앞 해태 석상 (사진: 쉰지식인, Wikimedia Commons, CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

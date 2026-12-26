@@ -36,7 +36,13 @@
   },
   "blue": {
     "image": "media/blue/cetus.webp",
-    "caption": "기원전 6세기 고대 코린토스 도기화(베를린 구박물관) — ‘ΚΕΤΟΣ’ 명문과 함께 톱니 이빨의 거대 바다 괴수에 맞서는 페르세우스와 안드로메다 (CC BY-SA 3.0)",
+    "caption": "피에로 디 코시모 〈안드로메다를 구하는 페르세우스〉(1510–1513, 우피치 미술관) — 중앙 해안에서 거대 바다 괴수 케투스와 맞서는 페르세우스와 안드로메다 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/cetus--2.webp",
+        "caption": "기원전 6세기 고대 코린토스 도기화(베를린 구박물관) — ‘ΚΕΤΟΣ’ 명문과 함께 톱니 이빨의 거대 바다 괴수에 맞서는 페르세우스와 안드로메다 (CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -72,6 +78,10 @@
       {
         "label": "Wikimedia Commons — Corinthian Vase: Perseus, Andromeda and Ketos",
         "url": "https://commons.wikimedia.org/wiki/File:Corinthian_Vase_depicting_Perseus,_Andromeda_and_Ketos.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Piero di Cosimo, Perseus freeing Andromeda (1510–1513)",
+        "url": "https://commons.wikimedia.org/wiki/File:Piero_di_Cosimo_-_Liberazione_di_Andromeda_-_Google_Art_Project.jpg"
       },
       {
         "label": "Wikipedia — Cetus (mythology)",

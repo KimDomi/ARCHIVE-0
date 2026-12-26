@@ -53,6 +53,12 @@
   "blue": {
     "image": "media/blue/zhuque.webp",
     "caption": "고구려 강서대묘 남벽 〈주작도〉 모사 도판(《조선고적도보》, 1915, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/zhuque--2.webp",
+        "caption": "중국 한대 주작문 와당(瓦當) 유물 (Wikimedia Commons, CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

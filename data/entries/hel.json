@@ -59,6 +59,12 @@
   "blue": {
     "image": "media/blue/hel.webp",
     "caption": "요하네스 게르츠가 그린 죽음의 여신 〈헬(Hel)〉(1889년 목판 삽화) — 지하 나무뿌리 아래에서 지옥견 가름과 함께 앉은 모습 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/hel--2.webp",
+        "caption": "에밀 되플러 〈로키의 자식들(Lokis Gezücht)〉(1905) 삽화 — 헬을 중심으로 뱀 요르문간드와 늑대 펜리르, 뒤에 앙그르보다가 함께 묘사됨 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -98,6 +104,10 @@
       {
         "label": "위키백과 — 헬",
         "url": "https://ko.wikipedia.org/wiki/%ED%97%AC"
+      },
+      {
+        "label": "Wikimedia Commons — 에밀 되플러 〈로키의 자식들〉(1905)",
+        "url": "https://commons.wikimedia.org/wiki/File:Lokis_Gez%C3%BCcht.jpg"
       }
     ]
   }

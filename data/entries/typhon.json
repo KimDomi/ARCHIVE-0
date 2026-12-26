@@ -65,7 +65,13 @@
   },
   "blue": {
     "image": "media/blue/typhon.webp",
-    "caption": "기원전 540~530년경 제작된 고대 그리스 칼키스식 흑회식 히드리아 도기에 그려진 날개와 뱀 하반신을 지닌 티폰(뮌헨 고대 유물 박물관 596, Public Domain)",
+    "caption": "이탈리아 타르퀴니아 에트루리아 ‘티폰의 무덤(Tomba di Tifone)’ 벽화 — 날개와 뱀 다리를 지닌 티폰 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/typhon--2.webp",
+        "caption": "기원전 540~530년경 제작된 고대 그리스 칼키스식 흑회식 히드리아 도기에 그려진 날개와 뱀 하반신을 지닌 티폰(뮌헨 고대 유물 박물관 596, Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

@@ -73,7 +73,13 @@
   },
   "blue": {
     "image": "media/blue/taweret.webp",
-    "caption": "고대 이집트 각력암(Breccia) 타웨레트 석상 — 대영박물관 소장 (Public Domain)",
+    "caption": "《아니의 사자의 서》 제185·186장 결미 비네트 — 앙크와 보호의 ‘사’ 매듭을 쥔 타웨레트(중앙)와 서쪽 산의 하토르 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/taweret--2.webp",
+        "caption": "고대 이집트 각력암(Breccia) 타웨레트 석상 — 대영박물관 소장 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

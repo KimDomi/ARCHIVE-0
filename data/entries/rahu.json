@@ -58,7 +58,13 @@
   },
   "blue": {
     "image": "media/blue/rahu.webp",
-    "caption": "13세기 인도 오디샤(Orissa) 석조 부조의 라후 상 — 양손에 초승달·그믐달을 쥔 반신(半身) 형상, 대영박물관 소장 (1951.7-20.2, CC BY-SA 4.0)",
+    "caption": "1820년경 인도 세밀화 〈유해 교반(Samudra Manthan)〉 중 라후(스바르바누) 단두 장면 — 비슈누의 수다르샤나 차크라에 목이 베이는 라후 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/rahu--2.webp",
+        "caption": "13세기 인도 오디샤(Orissa) 석조 부조의 라후 상 — 양손에 초승달·그믐달을 쥔 반신(半身) 형상, 대영박물관 소장 (1951.7-20.2, CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -94,6 +100,10 @@
       {
         "label": "Wikimedia Commons — Rahu Relief (British Museum 1951.7-20.2)",
         "url": "https://commons.wikimedia.org/wiki/File:Rahu,_one_of_the_heavenly_bodies_of_the_astrology_of_India.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Svarbhanu (Rahu) beheaded (c. 1820)",
+        "url": "https://commons.wikimedia.org/wiki/File:Svarbhanu_(Rahu)_beheaded.jpg"
       },
       {
         "label": "위키백과 — 라후",

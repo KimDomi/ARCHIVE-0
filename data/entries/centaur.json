@@ -41,7 +41,13 @@
   },
   "blue": {
     "image": "media/blue/centaur.webp",
-    "caption": "아테네 파르테논 신전 남쪽 메토프 대리석 부조(기원전 5세기) — 라피타이족 전사와 격투하는 켄타우로스 (CC BY-SA 4.0)",
+    "caption": "아르놀트 뵈클린 유화 〈켄타우로스들의 전투〉(1872–1873, 바젤 미술관, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/centaur--2.webp",
+        "caption": "아테네 파르테논 신전 남쪽 메토프 대리석 부조(기원전 5세기) — 라피타이족 전사와 격투하는 켄타우로스 (CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

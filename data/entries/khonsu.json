@@ -48,7 +48,13 @@
   },
   "blue": {
     "image": "media/blue/khonsu.webp",
-    "caption": "루브르 박물관 소장(E 4109) 청동 콘수 소상 — 초승달과 보름달 원반을 이고 지팡이를 든 미라형 청년 모습 (Public Domain)",
+    "caption": "메디네트 하부 람세스 3세 장제전(제20왕조) 부조 — 초승달과 보름달 원반을 이은 매 머리의 콘수가 람세스 3세에게 생명·왕권의 상징을 건네는 모습 (CC BY-SA 3.0)",
+    "extraImages": [
+      {
+        "image": "media/blue/khonsu--2.webp",
+        "caption": "루브르 박물관 소장(E 4109) 청동 콘수 소상 — 초승달과 보름달 원반을 이고 지팡이를 든 미라형 청년 모습 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -84,6 +90,10 @@
       {
         "label": "Wikimedia Commons — Khonsu bronze statuette, Louvre (E 4109)",
         "url": "https://commons.wikimedia.org/wiki/File:Khonsu_statuette_bronze_Louvre_E4109-02.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Khonsu relief, Medinet Habu (Ramesses III)",
+        "url": "https://commons.wikimedia.org/wiki/File:Khonsou_Ramses_III.JPG"
       },
       {
         "label": "Wikipedia — Khonsu",

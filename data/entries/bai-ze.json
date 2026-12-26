@@ -37,7 +37,7 @@
         "白澤",
         "바이쩌(Báizé)"
       ],
-      "image": "media/blue/bai-ze.webp",
+      "image": "media/blue/bai-ze--2.webp",
       "caption": "오키나와 류큐 왕국 시절 구스쿠마 세이호 필 〈백택지상(白澤之像)〉 족자 — 중화권 양과 호랑이·사자 결합 도상 계통 (Public Domain)",
       "appearance": "눈처럼 희고 수염이 긴 상서로운 양·사자 또는 백호(白虎)를 닮은 몸체에 뿔이 돋아 있으며 사람의 말을 유창하게 구사하는 모습.",
       "characteristics": "세상 만물과 1만 1,520가지 정령·요괴의 정체 및 퇴치법을 모조리 꿰뚫어 보고, 덕이 높은 성군이 다스릴 때만 모습을 드러내는 지혜의 영수.",
@@ -85,7 +85,17 @@
   },
   "blue": {
     "image": "media/blue/bai-ze.webp",
-    "caption": "구스쿠마 세이호 필 〈백택지상(白澤之像)〉 족자 — 동아시아 백택 벽사 도상 (Public Domain)",
+    "caption": "청대 《고금도서집성》(1726) 수록 〈백택도(白澤圖)〉 목판 도판 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/bai-ze--2.webp",
+        "caption": "오키나와 류큐 왕국 시절 구스쿠마 세이호 필 〈백택지상(白澤之像)〉 족자 — 동아시아 백택 벽사 도상 (Public Domain)"
+      },
+      {
+        "image": "media/blue/bai-ze-jp.webp",
+        "caption": "도리야마 세키엔 《금석백귀습유》(1781) 수록 〈백택(하쿠타쿠)〉 목판화 — 인간 얼굴과 아홉 개의 눈이 특징 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

@@ -44,6 +44,12 @@
   "blue": {
     "image": "media/blue/lindworm.webp",
     "caption": "요하네스 쉴트베르거 여행기 필사본(약 1477년)에 그려진 린트부름과 유니콘 — 날개 없이 길게 뻗은 뱀형 용의 도상 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/lindworm--2.webp",
+        "caption": "게르하르트 문테 삽화 《노르웨이 민요집(Norske folkeviser)》(1933) 〈린드오름(Lindarormen)〉 — 북유럽 바다 뱀형 용 전승 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

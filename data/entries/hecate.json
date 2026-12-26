@@ -52,7 +52,13 @@
   },
   "blue": {
     "image": "media/blue/hecate.webp",
-    "caption": "로마 하드리아누스 시기 제작 삼면(트리플) 헤카테 대리석 부조(프라하 킨스키 궁 소장, NM-H10 4742) — 세 갈래 길을 비추는 횃불과 세 여신상 (CC BY-SA 3.0)",
+    "caption": "윌리엄 블레이크 채색 판화 〈헤카테(에니타르몬의 기쁨의 밤)〉(1795년경, 테이트 브리튼 소장, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/hecate--2.webp",
+        "caption": "로마 하드리아누스 시기 제작 삼면(트리플) 헤카테 대리석 부조(프라하 킨스키 궁 소장, NM-H10 4742) — 세 갈래 길을 비추는 횃불과 세 여신상 (CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

@@ -59,7 +59,13 @@
   },
   "blue": {
     "image": "media/blue/vetala.webp",
-    "caption": "인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)",
+    "caption": "어니스트 그리세 삽화, 리처드 프랜시스 버턴 《비크람과 뱀파이어(Vikram and the Vampire)》(1870, p.48) — 나무에 거꾸로 매달린 베탈라의 머리카락을 움켜쥔 비크라마디티야 왕 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/vetala--2.webp",
+        "caption": "인도 고아(Goa) 사르조라 출토 중세 베탈(Vetal) 석상 — 고아 주립박물관 소장 (CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -91,6 +97,10 @@
       {
         "label": "Wikimedia Commons — Medieval Vetal sculpture from Sarzora, Goa",
         "url": "https://commons.wikimedia.org/wiki/File:Vetal,_epoca_medievale,_da_sarzora,_goa.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Ernest Griset, Vikram and the Vampire (1870, p.48)",
+        "url": "https://commons.wikimedia.org/wiki/File:RF_Burton_Vikram_and_the_Vampire_(1870)_Illustrated_by_Ernest_Griset_page048.png"
       },
       {
         "label": "Project Gutenberg — Vikram and the Vampire (Burton, 1870)",

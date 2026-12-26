@@ -3,8 +3,8 @@ import {
   REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
   TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=a41362589cbd';
-import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=1dfa7a9a0b3b';
+} from './entries.js?v=d5b9d16e0cfd';
+import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=925be29b03a3';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
 import { STORAGE_KEY, createBackupPayload, normalizeState, parseBackupPayload } from './backup.js?v=f7fe9fb95f6d';
@@ -88,11 +88,65 @@ function getImgDimAttrs(src) {
   return Array.isArray(dims) && dims[0] > 0 && dims[1] > 0 ? ` width="${dims[0]}" height="${dims[1]}"` : '';
 }
 
-function getPlateArStyle(src) {
+function getPlateArValue(src) {
   const dims = src ? PLATE_DIMS[src] : null;
   return Array.isArray(dims) && dims[0] > 0 && dims[1] > 0
-    ? ` style="--plate-ar:${(dims[0] / dims[1]).toFixed(4)}"`
+    ? (dims[0] / dims[1]).toFixed(4)
     : '';
+}
+
+function getPlateArStyle(src) {
+  const ar = getPlateArValue(src);
+  return ar ? ` style="--plate-ar:${ar}"` : '';
+}
+
+function getBlueStageArValue(plates) {
+  if (!Array.isArray(plates) || !plates.length) return '';
+  if (plates.length === 1) return getPlateArValue(plates[0].image);
+  let minAr = Infinity;
+  for (const p of plates) {
+    const dims = p?.image ? PLATE_DIMS[p.image] : null;
+    if (Array.isArray(dims) && dims[0] > 0 && dims[1] > 0) {
+      const ar = dims[0] / dims[1];
+      if (ar < minAr) minAr = ar;
+    }
+  }
+  if (!Number.isFinite(minAr)) return '';
+  return Math.max(1.0, minAr).toFixed(4);
+}
+
+function getBlueStageArStyle(plates) {
+  const ar = getBlueStageArValue(plates);
+  return ar ? ` style="--plate-ar:${ar}"` : '';
+}
+
+function getBluePlates(entry) {
+  if (!entry?.blue?.image) return [];
+  const plates = [{ image: entry.blue.image, caption: entry.blue.caption || '' }];
+  if (Array.isArray(entry.blue.extraImages)) {
+    for (const ex of entry.blue.extraImages) {
+      if (ex?.image) plates.push({ image: ex.image, caption: ex.caption || '' });
+    }
+  }
+  return plates;
+}
+
+function getActiveBluePlateIdx(entry) {
+  const plates = getBluePlates(entry);
+  if (!plates.length) return 0;
+  const raw = activeBluePlateIdx.get(entry.id) || 0;
+  return Math.max(0, Math.min(plates.length - 1, raw));
+}
+
+function renderBluePlateSwitcherHtml(entryId, count, activeIdx) {
+  if (count <= 1) return '';
+  const safeId = escapeHtml(entryId);
+  const tabs = Array.from({ length: count }, (_, idx) => {
+    const label = String(idx + 1).padStart(2, '0');
+    const isActive = idx === activeIdx;
+    return `<button type="button" role="tab" class="blue-plate-tab${isActive ? ' is-active' : ''}" data-action="select-blue-plate" data-entry-id="${safeId}" data-idx="${idx}" aria-selected="${isActive ? 'true' : 'false'}" aria-label="도판 ${label} 보기">${label}</button>`;
+  }).join('');
+  return `<div class="blue-plate-switcher" role="tablist" aria-label="블루 도판 전환">${tabs}</div>`;
 }
 
 function markImageLoaded(img) {
@@ -253,6 +307,11 @@ function prefetchEntryImages(entry, orderedList = null) {
     if (!isSaveDataEnabled()) {
       // Preload alternate pill plate for the current entry after hero has started
       preloadImage(mode === 'red' ? entry.blue?.image : entry.red?.image);
+      if (mode === 'blue' && Array.isArray(entry.blue?.extraImages)) {
+        for (const ex of entry.blue.extraImages) {
+          if (ex?.image) preloadImage(ex.image);
+        }
+      }
     }
     if (app.activeTab === 'random') {
       if (randomHistoryIndex > 0) {
@@ -479,6 +538,7 @@ let searchDebounceTimer = 0;
 const tabEntryIds = {
   index: null
 };
+const activeBluePlateIdx = new Map();
 const tabOpenedEntryIds = {
   index: null
 };
@@ -1001,11 +1061,11 @@ function getEntryDetailPlates(entry, mode = settings.pillMode) {
       : [];
   }
   const plates = [];
-  if (entry.blue?.image) {
+  for (const bp of getBluePlates(entry)) {
     plates.push({
       entry,
-      src: entry.blue.image,
-      caption: `${entry.nameKo} — ${entry.blue.caption || ''}`.replace(/\s+—\s*$/, '')
+      src: bp.image,
+      caption: `${entry.nameKo} — ${bp.caption || ''}`.replace(/\s+—\s*$/, '')
     });
   }
   for (const tr of (entry.traditions || [])) {
@@ -2053,21 +2113,60 @@ function patchDetailViewBody(entry, orderedList) {
       : renderDetailPlaceholderHtml(entry.id, detailFailed);
   } else {
     if (detailReady) {
-      if (entry.blue.image) {
+      const bluePlates = getBluePlates(entry);
+      if (bluePlates.length) {
+        const idx = getActiveBluePlateIdx(entry);
+        const activePlate = bluePlates[idx];
         const fig = document.querySelector('.blue-figure');
+        const stage = fig?.querySelector('.blue-plate-stage');
         const zoomBtn = fig?.querySelector('.archival-plate');
         const img = zoomBtn?.querySelector('img');
-        const fullCap = `${entry.nameKo} — ${entry.blue.caption || ''}`;
-        if (zoomBtn) zoomBtn.dataset.caption = fullCap;
-        if (img && entry.blue.caption) img.alt = entry.blue.caption;
-        if (fig && entry.blue.caption) {
-          let capEl = fig.querySelector('.blue-caption');
-          if (!capEl) {
-            capEl = document.createElement('figcaption');
-            capEl.className = 'blue-caption';
-            fig.appendChild(capEl);
+        const fullCap = `${entry.nameKo} — ${activePlate.caption || ''}`.replace(/\s+—\s*$/, '');
+        if (stage) {
+          const isMulti = bluePlates.length > 1;
+          stage.classList.toggle('is-multi', isMulti);
+          const ar = getBlueStageArValue(bluePlates);
+          if (ar) stage.style.setProperty('--plate-ar', ar);
+        }
+        if (zoomBtn) {
+          zoomBtn.dataset.src = activePlate.image;
+          zoomBtn.dataset.caption = fullCap;
+        }
+        if (img) {
+          img.alt = activePlate.caption || entry.nameKo;
+          if (img.dataset.trackSrc !== activePlate.image) {
+            const dims = PLATE_DIMS[activePlate.image];
+            if (Array.isArray(dims) && dims[0] > 0 && dims[1] > 0) {
+              img.width = dims[0];
+              img.height = dims[1];
+            }
+            img.dataset.trackSrc = activePlate.image;
+            delete img.dataset.imgRetried;
+            img.src = getMediaUrl(activePlate.image);
           }
-          capEl.textContent = entry.blue.caption;
+        }
+        if (stage) {
+          const existingSwitcher = stage.querySelector('.blue-plate-switcher');
+          if (bluePlates.length > 1) {
+            const nextHtml = renderBluePlateSwitcherHtml(entry.id, bluePlates.length, idx);
+            if (existingSwitcher) existingSwitcher.outerHTML = nextHtml;
+            else stage.insertAdjacentHTML('beforeend', nextHtml);
+          } else if (existingSwitcher) {
+            existingSwitcher.remove();
+          }
+        }
+        if (fig) {
+          let capEl = fig.querySelector('.blue-caption');
+          if (activePlate.caption) {
+            if (!capEl) {
+              capEl = document.createElement('figcaption');
+              capEl.className = 'blue-caption';
+              fig.appendChild(capEl);
+            }
+            capEl.textContent = activePlate.caption;
+          } else if (capEl) {
+            capEl.remove();
+          }
         }
       } else {
         const slot = document.getElementById('blue-plate-slot');
@@ -2161,9 +2260,15 @@ function renderDetailView(main) {
       </section>
     `;
   } else {
-    const blueCaption = `${entry.nameKo} — ${entry.blue.caption || ''}`;
-    const blueImg = entry.blue.image;
+    const bluePlates = getBluePlates(entry);
+    const blueIdx = getActiveBluePlateIdx(entry);
+    const activeBlue = bluePlates[blueIdx] || null;
+    const blueImg = activeBlue?.image || null;
+    const blueCapText = activeBlue?.caption || '';
+    const blueCaption = `${entry.nameKo} — ${blueCapText}`.replace(/\s+—\s*$/, '');
     const blueLoading = blueImg && !loadedImageSrcs.has(blueImg) ? ' data-img-loading="1"' : '';
+    const isMultiBlue = bluePlates.length > 1;
+    const blueSwitcherHtml = renderBluePlateSwitcherHtml(entry.id, bluePlates.length, blueIdx);
     main.innerHTML = `
       <section class="entry-detail-page${showPageHint ? ' is-page-hint' : ''}">
         <article class="blue-wrap">
@@ -2173,10 +2278,13 @@ function renderDetailView(main) {
           </div>
           ${blueImg ? `
             <figure class="blue-figure">
-              <button type="button" class="archival-plate"${blueLoading}${getPlateArStyle(blueImg)} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
-                <img src="${escapeHtml(getMediaUrl(blueImg))}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(entry.blue.caption || entry.nameKo)}" fetchpriority="high" />
-              </button>
-              ${entry.blue.caption ? `<figcaption class="blue-caption">${escapeHtml(entry.blue.caption)}</figcaption>` : ''}
+              <div class="blue-plate-stage${isMultiBlue ? ' is-multi' : ''}"${getBlueStageArStyle(bluePlates)}>
+                <button type="button" class="archival-plate"${blueLoading} data-action="zoom-plate" data-src="${escapeHtml(blueImg)}" data-caption="${escapeHtml(blueCaption)}">
+                  <img src="${escapeHtml(getMediaUrl(blueImg))}"${getImgDimAttrs(blueImg)} data-track-src="${escapeHtml(blueImg)}" alt="${escapeHtml(blueCapText || entry.nameKo)}" fetchpriority="high" />
+                </button>
+                ${blueSwitcherHtml}
+              </div>
+              ${blueCapText ? `<figcaption class="blue-caption">${escapeHtml(blueCapText)}</figcaption>` : ''}
             </figure>
           ` : `<div id="blue-plate-slot">${detailReady ? renderBlueNoPlateHtml(entry) : ''}</div>`}
           <div id="detail-prose-stack" class="prose-stack">
@@ -3571,6 +3679,65 @@ document.addEventListener('click', (event) => {
   } else if (action === 'scroll-bottom') {
     window.scrollTo({ top: document.documentElement.scrollHeight, behavior: settings.animations ? 'smooth' : 'auto' });
     revealDetailFabsOnScroll();
+  } else if (action === 'select-blue-plate') {
+    event.preventDefault();
+    event.stopPropagation();
+    const id = actionEl.dataset.entryId || app.activeEntryId;
+    const entry = ENTRY_MAP.get(id);
+    const bluePlates = getBluePlates(entry);
+    const idx = Number(actionEl.dataset.idx);
+    if (!entry || !Number.isInteger(idx) || idx < 0 || idx >= bluePlates.length) return;
+    if ((activeBluePlateIdx.get(id) || 0) === idx) return;
+    activeBluePlateIdx.set(id, idx);
+    const plate = bluePlates[idx];
+    const fig = actionEl.closest('.blue-figure');
+    const stage = fig?.querySelector('.blue-plate-stage');
+    const zoomBtn = stage?.querySelector('.archival-plate');
+    const img = zoomBtn?.querySelector('img');
+    const fullCap = `${entry.nameKo} — ${plate.caption || ''}`.replace(/\s+—\s*$/, '');
+    if (stage) {
+      if (bluePlates.length <= 1) {
+        const ar = getPlateArValue(plate.image);
+        if (ar) stage.style.setProperty('--plate-ar', ar);
+      }
+      stage.querySelectorAll('.blue-plate-tab').forEach((tab) => {
+        const isActive = Number(tab.dataset.idx) === idx;
+        tab.classList.toggle('is-active', isActive);
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+    }
+    if (zoomBtn) {
+      zoomBtn.dataset.src = plate.image;
+      zoomBtn.dataset.caption = fullCap;
+      zoomBtn.removeAttribute('data-img-error');
+      if (loadedImageSrcs.has(plate.image)) zoomBtn.removeAttribute('data-img-loading');
+      else zoomBtn.setAttribute('data-img-loading', '1');
+    }
+    if (img) {
+      const dims = PLATE_DIMS[plate.image];
+      if (Array.isArray(dims) && dims[0] > 0 && dims[1] > 0) {
+        img.width = dims[0];
+        img.height = dims[1];
+      }
+      img.alt = plate.caption || entry.nameKo;
+      img.dataset.trackSrc = plate.image;
+      delete img.dataset.imgRetried;
+      img.src = getMediaUrl(plate.image);
+      if (img.complete && img.naturalWidth > 0) markImageLoaded(img);
+    }
+    if (fig) {
+      let capEl = fig.querySelector('.blue-caption');
+      if (plate.caption) {
+        if (!capEl) {
+          capEl = document.createElement('figcaption');
+          capEl.className = 'blue-caption';
+          fig.appendChild(capEl);
+        }
+        capEl.textContent = plate.caption;
+      } else if (capEl) {
+        capEl.remove();
+      }
+    }
   } else if (action === 'zoom-plate') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     openPlateLightbox(actionEl.dataset.src, actionEl.dataset.caption || '', actionEl);

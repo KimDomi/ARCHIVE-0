@@ -59,7 +59,13 @@
   },
   "blue": {
     "image": "media/blue/ravana.webp",
-    "caption": "대영박물관 소장 상아 조각상 — 열 개의 머리와 스무 개의 팔로 무기를 든 랑카의 마왕 라바나 (CC BY-SA 2.0)",
+    "caption": "18세기 초 인도 라지푸트 세밀화 〈시타를 구하려 라바나를 공격하고 전차를 부수는 자타유〉 — 열 개의 머리와 스무 개의 팔로 각종 무기를 휘두르는 라바나 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/ravana--2.webp",
+        "caption": "대영박물관 소장 상아 조각상 — 열 개의 머리와 스무 개의 팔로 무기를 든 랑카의 마왕 라바나 (CC BY-SA 2.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -95,6 +101,10 @@
       {
         "label": "Wikimedia Commons — Ravana ivory sculpture, British Museum",
         "url": "https://commons.wikimedia.org/wiki/File:Ravana_British_Museum.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — Jatayu Attacks Ravana (early 18th century)",
+        "url": "https://commons.wikimedia.org/wiki/File:Jatayu_Attacks_Ravana_to_Save_Sita_and_Shatters_his_Chariot_-_early_18th-century.jpg"
       },
       {
         "label": "Wikipedia — Ravana",

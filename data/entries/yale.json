@@ -40,7 +40,13 @@
   },
   "blue": {
     "image": "media/blue/yale.webp",
-    "caption": "1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)",
+    "caption": "12세기 말 《워크솝 동물지(Worksop Bestiary)》(Morgan Library MS M.81, f.039r) 세밀화 — 긴 회전뿔과 엄니를 지닌 예일(Eale) (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/yale--2.webp",
+        "caption": "1511년 영국 케임브리지 세인트존스 칼리지 정문 조각 — 보퍼트 가문 문장 양옆을 지키는 황금 점박이 회전뿔 환수 예일(Yale) 한 쌍 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

@@ -57,7 +57,13 @@
   },
   "blue": {
     "image": "media/blue/taotie.webp",
-    "caption": "서주(西周) 시대 청동 정(鼎)에 새겨진 도철문(饕餮紋), 뤄양 박물관 소장 (CC0 1.0)",
+    "caption": "명(明) 호문환(胡文煥) 《산해경도(山海經圖)》에 수록된 포효(狍鴞) 목판 삽화 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/taotie--2.webp",
+        "caption": "서주(西周) 시대 청동 정(鼎)에 새겨진 도철문(饕餮紋), 뤄양 박물관 소장 (CC0 1.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

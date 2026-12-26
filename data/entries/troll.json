@@ -58,6 +58,12 @@
   "blue": {
     "image": "media/blue/troll.webp",
     "caption": "테오도르 키텔센 〈숲의 트롤(Skogtroll)〉(1906) 수채·목탄화 — 노르웨이 국립미술건축디자인박물관 소장 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/troll--2.webp",
+        "caption": "존 바우어 〈공주와 트롤들〉(1913) 삽화 — 스웨덴 민담집 《난쟁이와 트롤 사이에서》 수록, 긴 코와 거친 털옷을 입은 북유럽 숲 트롤 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
@@ -93,6 +99,10 @@
       {
         "label": "Wikimedia Commons — 테오도르 키텔센 〈숲의 트롤〉(1906)",
         "url": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+      },
+      {
+        "label": "Wikimedia Commons — 존 바우어 〈공주와 트롤들〉(1913)",
+        "url": "https://commons.wikimedia.org/wiki/File:John_Bauer_-_The_Princess_and_the_Trolls_-_Google_Art_Project.jpg"
       }
     ]
   }

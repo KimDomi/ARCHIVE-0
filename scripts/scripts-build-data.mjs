@@ -72,6 +72,9 @@ function toCompactIndexRecord(e) {
   if (e.red?.image !== stdRed) rec.ri = e.red?.image ?? null;
   if (e.blue?.image === null || e.blue?.image === undefined) rec.bi = null;
   else if (e.blue.image !== stdBlue) rec.bi = e.blue.image;
+  if (e.blue?.image && Array.isArray(e.blue.extraImages) && e.blue.extraImages.length) {
+    rec.be = e.blue.extraImages.map((x) => ({ image: x.image, caption: x.caption || '' }));
+  }
   if (!e.ready) rec.ready = false;
   if (e.hidden) rec.hidden = true;
   if (Array.isArray(e.aliases) && e.aliases.length) rec.aliases = e.aliases;
@@ -173,6 +176,7 @@ export const ENTRIES = RAW_INDEX.map((r) => {
     relatedIds: [],
     detailLoaded: false
   };
+  if (Array.isArray(r.be) && r.be.length) entry.blue.extraImages = r.be;
   if (r.hidden) entry.hidden = true;
   if (r.aliases) entry.aliases = r.aliases;
   return entry;

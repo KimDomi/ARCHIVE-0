@@ -48,7 +48,13 @@
   },
   "blue": {
     "image": "media/blue/scylla.webp",
-    "caption": "기원전 5세기 보이오티아 적회식 도기에 그려진 스킬라(Louvre CA1341) — 루브르 박물관 소장 (Public Domain)",
+    "caption": "존 플랙스먼 《오디세이아》 삽화 동판화 〈오디세우스의 동료 여섯을 삼키는 스킬라〉(19세기 초, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/scylla--2.webp",
+        "caption": "기원전 5세기 보이오티아 적회식 도기에 그려진 스킬라(Louvre CA1341) — 루브르 박물관 소장 (Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

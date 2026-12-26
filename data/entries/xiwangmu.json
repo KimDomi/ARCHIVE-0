@@ -59,6 +59,12 @@
   "blue": {
     "image": "media/blue/xiwangmu.webp",
     "caption": "청대 《고금도서집성》 신이전 〈서왕모도〉(《삼재도회》 기반) 목판화 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/xiwangmu--2.webp",
+        "caption": "후한 시대 쓰촨 출토 화상전 부조 — 용·호랑이·구미호·삼족오·두꺼비에 둘러싸인 서왕모(쓰촨 박물관 소장, CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

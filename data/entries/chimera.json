@@ -70,7 +70,13 @@
   },
   "blue": {
     "image": "media/blue/chimera.webp",
-    "caption": "에트루리아 청동 조각 〈아레초의 키메라(Chimera d'Arezzo)〉(기원전 400년경) — 피렌체 국립고고학박물관 소장 (CC BY-SA 3.0)",
+    "caption": "페테르 파울 루벤스 유화 〈페가수스를 타고 키메라를 찌르는 벨레로폰〉(1635년경, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/chimera--2.webp",
+        "caption": "에트루리아 청동 조각 〈아레초의 키메라(Chimera d'Arezzo)〉(기원전 400년경) — 피렌체 국립고고학박물관 소장 (CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

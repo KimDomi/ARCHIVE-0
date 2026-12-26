@@ -40,7 +40,13 @@
   },
   "blue": {
     "image": "media/blue/gargoyle.webp",
-    "caption": "프랑스 파리 노트르담 대성당 외벽에 설치된 중세 고딕 석조 가고일(빗물받이 괴수 조각, CC BY-SA 4.0)",
+    "caption": "샤를 메리옹 에칭 〈르 스트리지(Le Stryge)〉(1853, 파리 노트르담 대성당 키메라/가고일, Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/gargoyle--2.webp",
+        "caption": "프랑스 파리 노트르담 대성당 외벽에 설치된 중세 고딕 석조 가고일(빗물받이 괴수 조각, CC BY-SA 4.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

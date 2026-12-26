@@ -46,6 +46,12 @@
   "blue": {
     "image": "media/blue/kali.webp",
     "caption": "인도 근대 거장 라자 라비 바르마의 석판화 〈여신 칼리(Kali)〉(19세기 말) — 해골 목걸이와 잘린 머리·시바 위에 선 모습 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/kali--2.webp",
+        "caption": "남인도 촐라 왕조 청동 칼리 상(10세기, 첸나이 국립박물관 소장, CC BY 2.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

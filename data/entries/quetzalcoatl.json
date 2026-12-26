@@ -66,6 +66,12 @@
   "blue": {
     "image": "media/blue/quetzalcoatl.webp",
     "caption": "15세기 스페인 정복 이전 그림문서 《코덱스 라우드》(Codex Laud) 19면 — 왼쪽의 깃털 달린 뱀 케찰코아틀과 오른쪽의 바람 신 에헤카틀이 함께 그려져 있다 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/quetzalcoatl--2.webp",
+        "caption": "테오티우아칸 ‘깃털 달린 뱀 신전’ 외벽의 케찰코아틀 석조 두상 조각(기원후 2–3세기, CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

@@ -53,6 +53,12 @@
   "blue": {
     "image": "media/blue/qilin.webp",
     "caption": "18~19세기 청대 화첩 〈공자가 사냥터에서 기린을 알아보다〉 — 비늘과 뿔을 지닌 동아시아 고전 기린 도상 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/qilin--2.webp",
+        "caption": "일본 에도 시대 화가 가노 단유(狩野探幽) 작 〈기린(麒麟)〉 채색 수묵화(1666, CC BY-SA 3.0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

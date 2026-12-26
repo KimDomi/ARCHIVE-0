@@ -67,6 +67,12 @@
   "blue": {
     "image": "media/blue/osiris.webp",
     "caption": "대영박물관 소장 《아니의 파피루스》(기원전 1250년경) 모사도 — 미라 붕대를 감고 녹색 피부·도리깨를 쥔 채 옥좌에 앉은 오시리스 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/osiris--2.webp",
+        "caption": "이집트 제3중간기 아문 신전 천문학자 이베브 봉헌 청동·금박 오시리스 소상(메트로폴리탄 미술관 03.4.11a–d, CC0)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",

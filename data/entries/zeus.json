@@ -67,6 +67,12 @@
   "blue": {
     "image": "media/blue/zeus.webp",
     "caption": "카트르메르 드 캥시 《올림피아의 유피테르》(1814–1815) 채색 동판화 — 페이디아스의 제우스 신상 복원도 (Public Domain)",
+    "extraImages": [
+      {
+        "image": "media/blue/zeus--2.webp",
+        "caption": "오트리콜리의 제우스 대리석 흉상(로마 시대 복제, 바티칸 피오-클레멘티노 박물관 Inv. 257, Public Domain)"
+      }
+    ],
     "sections": [
       {
         "title": "개요",
