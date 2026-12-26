@@ -57,7 +57,7 @@
       {
         "title": "어원과 유래",
         "paragraphs": [
-          "명칭 ‘너클라비’는 오크니 방언 ‘나키(Knucker·바다 괴물 또는 악마)’의 파생어로 ‘바다의 악마’라는 뜻이다. 학자들은 고대 켈트족의 수생 괴물 ‘켈피’ 전승과 바이킹 정착민들의 노르드 바다 정령 신화가 오크니 제도의 가혹한 환경 속에서 결합해, 가축 전염병과 가뭄, 바다 소금바람 피해를 일으키는 역병의 악마로 탄생했다고 해석한다."
+          "명칭 ‘너클라비’는 월터 트레일 데니슨이 채록한 오크니 방언 ‘크노겔비(knoggelvi, 바다의 악마)’에서 유래했으며, 고대 노르드어 수생 영령 ‘니크르(nykr)’ 및 고대 영어 ‘니코르(nicor → 서식스 방언 knucker)’와 같은 어원을 공유한다. 학자들은 고대 켈트족의 수생 괴물 ‘켈피’ 전승과 바이킹 정착민들의 노르드 바다 정령 신화가 오크니 제도의 가혹한 환경 속에서 결합해, 가축 전염병과 가뭄, 바다 소금바람 피해를 일으키는 역병의 악마로 탄생했다고 해석한다."
         ]
       },
       {
@@ -74,6 +74,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Internet Archive — George Douglas, Scottish Fairy and Folk Tales",
+        "url": "https://archive.org/details/scottishfairyfol00doug"
+      },
       {
         "label": "Wikipedia — Nuckelavee",
         "url": "https://en.wikipedia.org/wiki/Nuckelavee"

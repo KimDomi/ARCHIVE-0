@@ -21,7 +21,7 @@
     "일본 민속"
   ],
   "origin": {
-    "firstRecorded": "에도 시대 항해 기담 및 우타가와 구니요시 《도카이도 오십삼대》(1845)",
+    "firstRecorded": "에도 시대 항해 기담 및 우타가와 구니요시 《도카이도 오십삼대(東海道五十三対)》(1845–1846)",
     "culture": "일본 연안 어민 항해 금기·익사자 원혼 민속",
     "spread": "일본 연안 전역",
     "certainty": "confirmed"
@@ -39,7 +39,7 @@
   },
   "blue": {
     "image": "media/blue/umibozu.webp",
-    "caption": "우타가와 구니요시 《도카이도 오십삼대》(1845) 〈구와나 — 뱃사람 도쿠소와 바다 괴물(우미보즈)〉 우키요에 (Public Domain)",
+    "caption": "우타가와 구니요시 《도카이도 오십삼대(東海道五十三対)》(1845–1846) 〈구와나 — 뱃사람 도쿠조의 이야기(우미보즈)〉 우키요에 (Public Domain)",
     "sections": [
       {
         "title": "개요",
@@ -68,6 +68,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Museum of Fine Arts, Boston — Kuniyoshi, Kuwana: The Story of the Sailor Tokuzō (217693)",
+        "url": "https://collections.mfa.org/objects/217693"
+      },
       {
         "label": "Wikipedia — Umibōzu",
         "url": "https://en.wikipedia.org/wiki/Umib%C5%8Dzu"

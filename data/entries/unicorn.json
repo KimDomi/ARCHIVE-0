@@ -86,6 +86,18 @@
     ],
     "refs": [
       {
+        "label": "Encyclopaedia Britannica — Unicorn",
+        "url": "https://www.britannica.com/topic/unicorn"
+      },
+      {
+        "label": "The Medieval Bestiary — Unicorn",
+        "url": "https://bestiary.ca/beasts/beast140.htm"
+      },
+      {
+        "label": "The Met Publications — The Unicorn Tapestries",
+        "url": "https://www.metmuseum.org/met-publications/the-unicorn-tapestries"
+      },
+      {
         "label": "Wikipedia — Unicorn",
         "url": "https://en.wikipedia.org/wiki/Unicorn"
       },

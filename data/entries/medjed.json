@@ -17,7 +17,7 @@
     "고대 이집트 제3중간기 《사자의 서》 제17장 비네트(네시타네베티슈 파피루스)"
   ],
   "origin": {
-    "firstRecorded": "기원전 10~11세기경 《그린필드 파피루스》(대영박물관 EA 10554) 제76면 및 보드메르 파피루스",
+    "firstRecorded": "기원전 11~10세기경 《그린필드 파피루스》(대영박물관 EA 10554) 제76면 및 보드메르 파피루스",
     "culture": "고대 이집트 장례 문헌 속 오시리스의 집을 수호하는 미지의 적인 수호신·격파자 도상",
     "spread": "테베 왕실·사제 계층 장례 파피루스 삽화 및 현대 서브컬처 부활",
     "certainty": "confirmed"
@@ -73,6 +73,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "MDPI Arts (2025) — Visuality of the Invisible: The Image of Medjed",
+        "url": "https://www.mdpi.com/2076-0752/14/4/87"
+      },
       {
         "label": "Wikipedia — Medjed",
         "url": "https://en.wikipedia.org/wiki/Medjed"

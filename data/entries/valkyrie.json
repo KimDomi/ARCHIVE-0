@@ -69,6 +69,14 @@
     ],
     "refs": [
       {
+        "label": "Store norske leksikon — valkyrjer",
+        "url": "https://snl.no/valkyrjer"
+      },
+      {
+        "label": "Wikisource — The Prose Edda (Gylfaginning)",
+        "url": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+      },
+      {
         "label": "Wikipedia — Valkyrie",
         "url": "https://en.wikipedia.org/wiki/Valkyrie"
       },

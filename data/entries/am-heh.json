@@ -23,7 +23,7 @@
     "고대 이집트 명계·장례 문헌"
   ],
   "origin": {
-    "firstRecorded": "신왕국 시대 《사자의 서》 제175장 및 왕들의 계곡 호렘헤브 무덤(KV57) 벽화",
+    "firstRecorded": "신왕국 시대 《사자의 서》 등 명계·장례 문헌 및 왕들의 계곡 호렘헤브 무덤(KV57) 벽화",
     "culture": "고대 이집트 명계(두아트) 심판·처벌 신앙",
     "spread": "이집트 테베·왕들의 계곡 장례 문헌 및 파피루스",
     "certainty": "confirmed"
@@ -62,7 +62,7 @@
       {
         "title": "어원과 유래",
         "paragraphs": [
-          "고대 이집트어 ‘암-헤흐(ꜥm-ḥḥ)’는 ‘수백만을 삼키는 자’ 또는 ‘영원을 집어삼키는 자’라는 뜻이다. 신왕국 시대의 《사자의 서》 제175장과 《관문의 서》 등 장례 문헌에서 망자가 명계를 통과할 때 반드시 주문을 외워 피해야 하는 공포의 포식자로 등장한다."
+          "고대 이집트어 ‘암-헤흐(ꜥm-ḥḥ)’는 ‘수백만을 삼키는 자’ 또는 ‘영원을 집어삼키는 자’라는 뜻이다. 신왕국 시대의 《사자의 서》와 《관문의 서》 등 장례 문헌 전통 속에서 망자가 명계의 불의 호수를 지날 때 피해야 하는 공포의 포식자로 언급되며, 인육과 악인의 영혼을 삼키는 속성 때문에 아미트(Ammit)나 개코원숭이 신 바비(Babi)와도 연결된다."
         ]
       },
       {
@@ -79,6 +79,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Ancient Egypt Online — Am-heh",
+        "url": "https://ancientegyptonline.co.uk/amheh/"
+      },
       {
         "label": "Wikimedia Commons — Tomb of Horemheb (KV57), Am-heh",
         "url": "https://commons.wikimedia.org/wiki/File:La_Tombe_de_Horemheb_cropped.jpg"

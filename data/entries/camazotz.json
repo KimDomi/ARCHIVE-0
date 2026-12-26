@@ -47,7 +47,7 @@
       {
         "title": "어원과 유래",
         "paragraphs": [
-          "이름은 키체 마야어로 ‘죽음·파멸’을 뜻하는 ‘카메(kame)’와 ‘박쥐’를 뜻하는 ‘소츠(sotz')’가 합쳐져 ‘죽음의 박쥐(Death Bat)’를 의미한다. 실제로 중남미 서식 대형 육식성 창코박쥐(*Chrotopterus auritus*) 또는 흡혈박쥐에서 모티프를 얻은 것으로 보이며, 오아하카 지역의 사포텍 문명과 코판 마야 유적에서 동굴과 야간 희생의 신으로 오랫동안 숭배됐다."
+          "이름은 키체 마야어로 ‘죽음·파멸’을 뜻하는 ‘카메(kame)’와 ‘박쥐’를 뜻하는 ‘소츠(sotz')’가 합쳐져 ‘죽음의 박쥐(Death Bat)’를 의미한다. 실제로 중남미 서식 대형 육식성 창코박쥐(Chrotopterus auritus) 또는 흡혈박쥐에서 모티프를 얻은 것으로 보이며, 오아하카 지역의 사포텍 문명과 코판 마야 유적에서 동굴과 야간 희생의 신으로 오랫동안 숭배됐다."
         ]
       },
       {
@@ -64,6 +64,10 @@
       }
     ],
     "refs": [
+      {
+        "label": "Encyclopaedia Britannica — Popol Vuh",
+        "url": "https://www.britannica.com/topic/Popol-Vuh"
+      },
       {
         "label": "Wikipedia — Popol Vuh",
         "url": "https://en.wikipedia.org/wiki/Popol_Vuh"

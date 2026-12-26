@@ -18,7 +18,7 @@
     "일본 민속"
   ],
   "origin": {
-    "firstRecorded": "에도 시대 문헌·도감 (도리야마 세키엔 1781 등)",
+    "firstRecorded": "에도 시대 문헌·도감 (도리야마 세키엔 1776 등)",
     "culture": "일본 수변·물의 신 신앙 및 익사 경계 민속",
     "spread": "일본 열도 전역",
     "certainty": "confirmed"
@@ -44,7 +44,7 @@
   },
   "blue": {
     "image": "media/blue/kappa.webp",
-    "caption": "도리야마 세키엔 《금석화도속백귀》(1781) 삽화 〈가와타로(河太郎)〉 (Public Domain)",
+    "caption": "도리야마 세키엔 《화도 백귀야행》(1776) 삽화 〈가와타로(河太郎)〉 (Public Domain)",
     "sections": [
       {
         "title": "개요",

@@ -39,7 +39,7 @@
       "targetId": "canopic-jars",
       "type": "influenced_by",
       "confidence": "confirmed",
-      "note": "호루스의 네 아들 중 케베세누에프가 지키는 카노푸스 단지를 외부에서 함께 수호하는 여신"
+      "note": "호루스의 네 아들 중 케베흐세누에프가 지키는 카노푸스 단지를 외부에서 함께 수호하는 여신"
     }
   ],
   "relatedIds": [
@@ -86,6 +86,14 @@
       }
     ],
     "refs": [
+      {
+        "label": "Encyclopaedia Britannica — Selket",
+        "url": "https://www.britannica.com/topic/Selket"
+      },
+      {
+        "label": "UCL Digital Egypt — Healing Titles (Serqet)",
+        "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/med/healingtitles.html"
+      },
       {
         "label": "Wikipedia — Serket",
         "url": "https://en.wikipedia.org/wiki/Serket"

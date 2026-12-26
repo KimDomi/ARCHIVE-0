@@ -73,6 +73,18 @@
     ],
     "refs": [
       {
+        "label": "Store norske leksikon — mare",
+        "url": "https://snl.no/mare"
+      },
+      {
+        "label": "Wikisource — Heimskringla (Ynglinga saga)",
+        "url": "https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga"
+      },
+      {
+        "label": "Detroit Institute of Arts — Henry Fuseli, The Nightmare (1781)",
+        "url": "https://dia.org/collection/nightmare/45573"
+      },
+      {
         "label": "Wikipedia — Mare (folklore)",
         "url": "https://en.wikipedia.org/wiki/Mare_(folklore)"
       },

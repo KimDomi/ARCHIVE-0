@@ -1199,3 +1199,274 @@
 ## 4. 보류 목록 및 후속 작업
 - 정직한 보류(총 4편): `fenghuang`(조선 봉황 고화 미확인), `jinmenju`(명 《삼재도회》 스캔 미확인), `tiamat`(`apsu.webp` 레야드 판화 중복 회피), `pazuzu`(`lamashtu.webp` `AO 22205` 중복 회피·별도 고전 삽화 부재)
 - 미커밋 변경분(파일럿 + 옵션 1 + 1~6차 배치 누적 멀티 도판 **45편**) 검토 후 커밋·푸시 및 배포
+
+---
+
+# SUMMARY (추가) — 블루 페이지 팩트 감사: 확정 오류 9편(배치 0) + 옵션 C 1차 배치 10편
+
+## 1. 목표
+- 전체 450편 구조·정규식 스캔 + 웹 교차검증으로 포착된 **확정 팩트·표기 오류 9편(배치 0)** 즉시 수정
+- 공개 `wiki_only` 140편 대상 **옵션 C(블루 본문 전 문단 팩트 검증 + 실존 1·2차 출처 보강)** 착수 — 1차 배치 **10편**(한국 1 · 중국 2 · 동아시아 4 · 동남아 3) 완료 (`140 → 131` 감소)
+
+## 2. 배치 0 — 확정 팩트·표기 오류 수정 (9편)
+- **`kappa`** (공개): 캡션 `《금석화도속백귀》(1781)`·`origin.firstRecorded` `1781` → **`《화도 백귀야행》(1776)`** (전편 음 수록)
+- **`basho-no-sei`** (공개): `《금석화도속백귀(今昔百鬼拾遺)》(1781)` → **`《금석백귀습유(今昔百鬼拾遺)》(1781)`** (3곳)
+- **`jinmenju`** (공개): `《금석화도속백귀(今昔百鬼拾遺)》(1781)` → **`《금석백귀습유(今昔百鬼拾遺)》(1781)`** (4곳)
+- **`waqwaq`** (공개): `《금석화도속백귀》` → **`《금석백귀습유》`**
+- **`sazae-oni`** (히든): `《백귀도연대(百器徒然袋)》(1784)` → **`《백기도연대(百器徒然袋)》(1784)`** (3곳)
+- **`gumiho`** (공개): `《명정행위록》` → **`《명행정의록(明行正義錄)》`** + ASCII 따옴표 `'...'` → `‘...’`
+- **`jeoseung-saja`** (히든): 오인 웹툰 `《아홉수 우리들》`·미확인 `《차사강림》` 제거 → 검증된 `드라마 《도깨비》, 영화·웹툰 《신과함께》` 유지
+- **`medjed`** (공개): `기원전 10~11세기경` → **`기원전 11~10세기경`**
+- **`nurikabe`** (공개): `blue.caption`에 **`(Public Domain)`** 명시
+
+## 3. 옵션 C 1차 배치 — 블루 본문 팩트 검증 + 1·2차 출처 보강 (10편, 9편 승격 / 1편 보류)
+- **`samjogo`**: 본문 검증 완료 + 한국민속대백과사전(`folkency.nfm.go.kr/topic/detail/5550`, HTTP 200) 추가
+- **`niutou-mamian`**: 본문 보정(**동진 《오코장구경》** 우두아방 + **당 《대불정수능엄경》 권8** 우두옥졸·마면나찰) + `zh.wikisource.org` 《佛學大辭典》 〈阿傍〉(HTTP 200) 추가
+- **`xiwangmu`**: 《山海經·西山經》 원문 대조 확인 + `zh.wikisource.org` 및 Britannica `Xiwangmu` 추가
+- **`bai-ze`**: 《抱朴子內篇·登涉》·〈極言〉 원문 대조 확인 + `ctext.org` 2건(HTTP 200) 추가
+- **`baku`**: 본문 보정(`《이아》`=흰 표범, `백거이 〈맥병찬〉`·`《본초강목》`=쇠·구리 먹음) + `zh.wikisource.org` 《全唐文》 卷677 〈貘屏贊〉(HTTP 200) 추가
+- **`basho-no-sei`**: 본문 검증 완료 + 일본 국립국회도서관 디지털 컬렉션 《今昔百鬼拾遺》(1781, `dl.ndl.go.jp/pid/11497771`, HTTP 200) 추가
+- **`jinmenju`**: 본문 검증 완료 + `dl.ndl.go.jp/pid/11497771`(HTTP 200) 추가
+- **`krasue`**: 본문 검증 완료(`Dead by Daylight` `The Krasue` 실제 수록 확인) + Internet Archive Skeat 《Malay Magic》(1900)(HTTP 200) 추가
+- **`suvannamaccha`**: 본문 검증 완료 + Britannica `Ramakien` 및 Journal of the Siam Society(1982) PDF(HTTP 200) 추가
+- **`phra-mae-thorani`**: 본문 검증 완료(*Pathamasambodhi*·*bhumisparsha-mudra*·*Dharaṇī* 확인), 단 외부 기관 URL 자동 검증(`thailandfoundation.or.th`)이 `403` 차단되어 추측 링크 미삽입 상태로 정직 보류
+
+## 4. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 9, stale cleaned: 0, v=2aee6f732994)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check` (`node --check` 9종 + 단위 테스트 3종): 전원 `PASS`
+- 공개 `wiki_only` 잔여 집계: **`140 → 131`편** (`JAPAN` 19 · `INDIA` 18 · `EGYPT` 15 · `GREECE` 13 · `MIDDLE EAST` 12 · `EUROPE` 12 · `NORDIC` 10 등)
+
+## 5. 후속 작업
+- 미커밋 변경분(배치 0 9편 + 옵션 C 1차 배치 9편, 총 16개 JSON) 검토
+- 다음 배치: `JAPAN` 19편 (또는 `INDIA` 18편) 순차 진행
+
+---
+
+# SUMMARY (추가) — 옵션 C 2A 배치 완료 (`JAPAN` 전반 10편, `wiki_only 131 → 121`)
+
+## 1. 본문 팩트 보정 및 버그 수정 (2편)
+- **`hyakki-yagyo`**:
+  - **출전 혼동 수정**: `《우지슈이모노가타리》`에 실린 것으로 잘못 적힌 **존승다라니(尊勝陀羅尼)** 일화를 **`《곤자쿠모노가타리슈》 권14 제42화(후지와라노 쓰네유키)`**로 교정하고, **`《우지슈이모노가타리》 권1 제17화`**의 실제 일화(부동명왕 진언 수행승)와 정확히 분리
+  - **만화 제목 오타 수정**: 이마 이치코 《백귀야행》 → **`《백귀야행초》`**
+- **`nue`**: 본문 내 생(生) 마크다운 별표 `(*Zoothera dauma*)` → `(Zoothera dauma)` 정리
+
+## 2. 1·2차 출처 보강 (`HTTP 200` / 리다이렉트 검증 완료, 10/10 승격)
+- **`futakuchi-onna`**: 국문학연구자료관(NIJL) 《絵本百物語》(1841, `kokusho.nijl.ac.jp/biblio/100453614`)
+- **`hitotsume-kozo`**: 도쿄도립도서관 디지털 아카이브·NIJL 《夭怪着到牒》(1788)
+- **`hyakki-yagyo` · `jorogumo` · `kamaitachi` · `kodama` · `nurarihyon`**: 일본 국립국회도서관(NDL) 이미지뱅크 鳥山石燕 요괴 화집(`ndl.go.jp/imagebank/theme/sekienyokai`)
+- **`kitsune`**: 메트로폴리탄 미술관(`metmuseum.org/.../54323`) + 스미소니언 국립아시아미술관(`asia-archive.si.edu/object/S2004.3.318/`)
+- **`nekomata`**: `ja.wikisource.org` 《徒然草》(제89단 네코마타)
+- **`nue`**: 일본 국립공문서관 《平家物語》 전시(`archives.go.jp/.../11.html`) + LACMA `M.84.31.229`(`collections.lacma.org/object/88847`) + `ja.wikisource.org` 《平家物語》
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 10, stale cleaned: 0, v=469a2eb46cee)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`131 → 121`편** (다음: `JAPAN` 후반 9편 `nure-onna`, `ohaguro-bettari`, `rokurokubi`, `tengu`, `tsuchigumo`, `ubume`, `umibozu`, `wanyuudo`, `yuki-onna`)
+
+---
+
+# SUMMARY (추가) — 옵션 C 2B 배치 완료 (`JAPAN` 후반 9편, **`JAPAN` 19/19 완료**, `wiki_only 121 → 112`)
+
+## 1. 본문 팩트 보정 (2편)
+- **`ubume`**: 《고콘 햐쿠모노가타리 효반》(1686) `をばれう(오바레우)` 오역 교정 — `“태어나라”` → **`“업어 달라(をばれう, 오바레우)”`** (원전 주석 `負はりよう`)
+- **`umibozu`**: 우타가와 구니요시 화집·작품명 정밀화 — `《도카이도 오십삼대》(1845)`/`도쿠소` → **`《도카이도 오십삼대(東海道五十三対)》(1845–1846)`** / **`도쿠조(Tokuzō)`**
+
+## 2. 1·2차 출처 보강 (9/9 승격)
+- **`nure-onna` · `yuki-onna`**: 후쿠오카시 박물관 소장 《百怪図巻》(1737, `jmapps.ne.jp/fukuokacity/det.html?data_id=99380`) + (`yuki-onna`) `en.wikisource.org` Lafcadio Hearn *Kwaidan* (1904): *Yuki-Onna*
+- **`ohaguro-bettari`**: NIJL 《絵本百物語》(1841, `kokusho.nijl.ac.jp/biblio/100453614`)
+- **`rokurokubi`**: `en.wikisource.org` *Kwaidan* (1904): *Rokuro-Kubi* + NDL 이미지뱅크 鳥山石燕 《画図百鬼夜行》 계열
+- **`tengu` · `ubume` · `wanyuudo`**: NDL 이미지뱅크 鳥山石燕 《画図百鬼夜行》 계열(`ndl.go.jp/imagebank/theme/sekienyokai`)
+- **`tsuchigumo`**: LACMA 우타가와 구니요시 〈쓰치구모〉(1843, `collections.lacma.org/object/134778`)
+- **`umibozu`**: 보스턴 미술관(MFA Boston) 구니요시 〈구와나 — 뱃사람 도쿠조〉(`collections.mfa.org/objects/217693`)
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 9, stale cleaned: 0, v=dec4de1c5554)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`121 → 112`편** (**`JAPAN` 0편 잔여**, 다음: `INDIA` 18편 전반/후반 9편씩)
+
+---
+
+# SUMMARY (추가) — 옵션 C 3A 배치 완료 (`INDIA` 전반 9편, `wiki_only 112 → 106`)
+
+## 1. 본문 팩트 보정 (2편)
+- **`kamadhenu`**: **10배 오역 수정!** `33억 신들` (2곳) → **`33종(후대 민속 해석의 ‘3억 3천만’ 신 — 산스크리트어 ‘코티 koṭi’)`**
+- **`gandaberunda`**: 종파 관점 균형 보정 — 비슈누파 승리 서사에 시바파 해석(`두 신격이 분노를 거두고 물러남`) 병기
+
+## 2. 1·2차 출처 보강 (6/9 승격, 3/9 정직 보류)
+- **`airavata`**: LACMA 〈Indra and Indrani Riding Airavata〉(`collections.lacma.org/object/63718`)
+- **`asura`**: Britannica `Churning of the Ocean (Devas & Asuras)`
+- **`dakini`**: LACMA 〈Dakini on a Gray Dog〉(`M.88.59.2`, `collections.lacma.org/object/59956`)
+- **`hayagriva`**: Britannica `Hayagriva`
+- **`kali`**: Britannica `Kali`
+- **`kinnara`**: LACMA 〈Architectural Panel with a Flying Celestial (Kinnara)〉(`collections.lacma.org/object/59779`)
+- **정직 보류(3편)**: `gandaberunda`, `kalpavriksha`, `kamadhenu` — 본문 팩트 감사는 완료했으나 안정적인 직통 기관 URL 미확정으로 추측 링크 미삽입
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 8, stale cleaned: 0, v=9417fb1cb063)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`112 → 106`편** (다음: `INDIA` 후반 9편 + 보류 3편 URL 보강 검토)
+
+---
+
+# SUMMARY (추가) — 옵션 C 3B 배치 완료 (`INDIA` 후반 9편, `wiki_only 106 → 99` 두 자릿수 진입)
+
+## 1. 본문 감사 결과
+- 9편 전 문단 대조 완료 — 명백한 팩트 오류 **0건** (`yaksha`의 *Mahabharata* 학 형상 야크샤=다르마 신, `mahishasura` 9일 격전, `kirtimukha` *Skanda Purana*, `kumbhakarna` *Indrasana*→*Nidrasana* 모두 사실 일치)
+
+## 2. 1·2차 출처 보강 (7/9 승격, 2/9 정직 보류)
+- **`kirtimukha`**: 메트로폴리탄 미술관(`metmuseum.org/art/collection/search/39489`)
+- **`mahishasura`**: 디트로이트 미술관 `69.428`(`dia.org/collection/goddess-devi-fights-buffalo-demon-mahisha/3522`)
+- **`makara`**: 메트로폴리탄 미술관(`metmuseum.org/art/collection/search/38904`)
+- **`navagunjara`**: 메트로폴리탄 미술관(`metmuseum.org/art/collection/search/73296`)
+- **`preta`**: Britannica `Preta`(`britannica.com/topic/preta`)
+- **`yaksha`**: Britannica `South Asian arts (Parkham Yaksha)`
+- **`yali`**: LACMA `97087`(`collections.lacma.org/object/97087`)
+- **정직 보류 (2편)**: `kumbhakarna`, `sharabha` — 직통 기관 URL 미확정으로 추측 링크 미삽입
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 7, stale cleaned: 0, v=bc2babfb6282)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`106 → 99`편** (`ASIA`는 `INDIA` 5 + `SOUTHEAST ASIA` 1만 보류 잔존; 다음 권역: **`GREECE` 13편**)
+
+---
+
+# SUMMARY (추가) — 옵션 C 4차 배치 완료 (`GREECE` **13/13 전량 완료**, `wiki_only 99 → 86`)
+
+## 1. 본문 감사 및 보정
+- **`argus-panoptes`**: `어원과 유래` 섹션이 `개요` 내용과 중복되던 것을 **`Πανόπτης`(‘모두 보는 자’, `πᾶν`+`ὄπτης`) 어원 및 헤시오도스·아폴로도로스 출전 설명**으로 교체 보정
+- 나머지 12편 전 문단 팩트 확인 완료 (`hecatoncheires` 바위 300개, `echidna` 아르고스 처치, `graeae` 헤시오도스·아폴로도로스 3자매, `ladon` 계보 2종, `minotaur` 마드리드 스페인 국립고고학박물관 `Painter of London E 4`, `stymphalian-birds` BM B163 투석기 등 모두 일치)
+
+## 2. 1·2차 출처 보강 (`HTTP 200`/리다이렉트 확인, 13/13 `theoi.com` 승격)
+- `arachne`, `argus-panoptes`, `chimera`, `echidna`, `geryon`, `graeae`, `hecatoncheires`, `ladon`, `lamia`, `minotaur`, `pegasus`, `python`, `stymphalian-birds` **13편 전원**에 검증된 Theoi Greek Mythology 직통 링크 추가
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 13, stale cleaned: 0, v=939bd13ca8fc)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`99 → 86`편** (`GREECE` **`0`편** 잔여! 다음: `EGYPT` 15편 또는 `NORDIC` 12편)
+
+---
+
+# SUMMARY (추가) — 옵션 C 5차 배치 완료 (`NORDIC` **12/12 전량 완료**, `wiki_only 86 → 74`)
+
+## 1. 본문 감사 결과
+- 12편 전 문단 대조 완료 — 명백한 팩트 오류 **0건** (`draugr` 사가 3편, `eikthyrnir` 흐베르겔미르·AM 738 4to, `gullinbursti` 시어법, `lindworm` 람순드 암각·클라겐푸르트, `mara` 윙글링가 사가 13장, `tomte` 올라우스 마그누스 1555, `stallo` 사미족 민속 등 모두 일치)
+
+## 2. 1·2차 출처 보강 (`HTTP 200` 확인, 12/12 승격)
+- **Store norske leksikon (`snl.no`)**: `draugr` (`draug`), `huldra` (`hulder`), `lindworm` (`linnorm`), `mara` (`mare`), `norns` (`norner`), `stallo` (`stallo`), `tomte` (`nisse`), `troll` (`troll`), `valkyrie` (`valkyrjer`)
+- **English Wikisource (`en.wikisource.org`)**: `eikthyrnir` · `norns` · `skoll-hati` · `valkyrie` (*Prose Edda: Gylfaginning*), `gullinbursti` (*Prose Edda: Skáldskaparmál*), `mara` (*Heimskringla: Ynglinga Saga*)
+- **Detroit Institute of Arts (`dia.org`)**: `mara` (Henry Fuseli, *The Nightmare*, 1781)
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 12, stale cleaned: 0, v=fb59b6ff36c2)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS`
+- 공개 `wiki_only` 잔여: **`86 → 74`편** (`JAPAN`·`GREECE`·`NORDIC` **`0`편**! 누적 **66편** 승격)
+- 남은 큰 권역: `MIDDLE EAST`계(19) · `EUROPE`계(17+`SLAVIC` 1) · `EGYPT`(15+`WEST AFRICA` 1) · `AMERICAS`(14) · `OCEANIA`(1) + `ASIA` 보류 6
+
+---
+
+# SUMMARY (추가) — 옵션 C 6차 배치 완료 (`AFRICA` **16/16 전량 완료**, `wiki_only 74 → 58`)
+
+## 1. 본문 감사 및 보정 (3편)
+- **`am-heh`**: 미검증 출처 표기 수정 — `《사자의 서》 제175장`(실제로는 아툼·오시리스 종말론 문답) 제거 → `신왕국 시대 《사자의 서》 등 명계·장례 문헌 및 왕들의 계곡 호렘헤브 무덤(KV57) 벽화`로 정비, `아미트`·`바비` 연계 추가
+- **`maahes`**: 최초 문헌 시기(`중왕국~신왕국`) 및 어원 정밀 보정 — 원어(`Mꜣ-ḥsꜣ`) 어원(`‘사나운 사자’` / `‘앞을 내다보는 자’`)과 마아트 언어유희(`‘그녀 곁에 진실이 있는 자’`), 별칭(`‘주홍빛 주인’`) 구분
+- **`serket`**: 파일 내 표기 통일 — `relations[1].note`의 `케베세누에프` → `케베흐세누에프`
+
+## 2. 1·2차 출처 보강 (16/16 승격 — 리다이렉트·Met Open Access API·HTTP 상태 검증 완료)
+- **Encyclopaedia Britannica (`britannica.com`)**: `ba-bird`, `khnum`, `nommo` (`Dogon`), `sekhmet`, `serket` (`Selket`), `set` (`Seth-Egyptian-god`), `sobek` (`Sebek`)
+- **The Met Museum (`metmuseum.org`, API 메타데이터 확인)**: `ba-bird` (`66.99.143`), `mehen` (`23.2.83`), `nommo` (`1979.541.1`), `sekhmet` (`15.8.3`), `tutu` (`30.8.71`)
+- **박물관·정부 기관**: `heqet` (Cleveland Museum of Art `1976.5`), `set` (Musée du Louvre `E 3374`), `serpopard` (Egyptian Ministry of Tourism & Antiquities `Narmer Palette`)
+- **학술·대학 아카이브**: `mafdet` (UCL Digital Egypt `bd149.html`), `mehen` (UCL Digital Egypt `gameboard.html`), `serket` (UCL Digital Egypt `healingtitles.html`), `medjed` (MDPI *Arts* 2025, 14(4), 87)
+- **이집트학 보조 출처 (`ancientegyptonline.co.uk`)**: `am-heh`, `heqet`, `maahes`, `set-animal` *(참고: `brit_ba → /topic/tipo` 오연결, `met 555110` Bastet/Sakhmet 혼동 등 사전 차단)*
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 16, stale cleaned: 0, search-body: updated, index: updated, v=dbb1c643d9e5)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`270 entries, 28 unified tags, media dims, filters, settings, backup, native`)
+- 공개 `wiki_only` 잔여: **`74 → 58`편** (**`JAPAN`·`GREECE`·`NORDIC`·`AFRICA` 전량 `0`편!** 누적 **82편** 승격)
+- 남은 권역: `MIDDLE EAST`계(19) · `EUROPE`계(18) · `AMERICAS`(14) · `OCEANIA`(1) + `ASIA` 보류 6
+
+---
+
+# SUMMARY (추가) — 옵션 C 7차 배치 완료 (`EUROPE` **18/18 전량 완료**, `wiki_only 58 → 40` · 누적 **100편** 승격!)
+
+## 1. 본문 감사 및 보정
+- **`nuckelavee`**: 어원 정밀 보정 — 기존 `오크니 방언 ‘나키(Knucker)’` → 월터 트레일 데니슨 채록 **`‘크노겔비(knoggelvi, 바다의 악마)’`** 및 고대 노르드어 **`nykr`** / 고대 영어 **`nicor`(→ `knucker`)** 공유 어원으로 정비
+- 나머지 17편 전 문단 대조 완료 — 명백한 팩트 오류 **0건** (`black-shuck` 1577 벙게이·블리스버그, `green-man` 1939 레이디 래글런 *Folklore*, `perchta` `beraht`/`Schiachpercht`, `tarasque` 오나쿠스+리바이어던·유네스코 등재, `yale` 플리니우스 8권·세인트존스 칼리지 1511 등 모두 일치; `gargoyle` *Le Stryge* 캡션에 이미 `키메라/가고일` 구분 표기됨)
+
+## 2. 1·2차 출처 보강 (18/18 승격 — 리다이렉트·HTTP·Met API 검증 완료)
+- **Encyclopaedia Britannica**: `krampus`, `black-shuck` (`Barghest`), `cockatrice`, `gargoyle`, `melusine`, `phoenix`, `unicorn`, `tarasque` (`La-Tarasque`), `leshy`
+- **The Medieval Bestiary (`bestiary.ca`, 전원 `HTTP 200`)**: `cockatrice` (`beast265`), `phoenix` (`beast149`), `salamander` (`beast276`), `unicorn` (`beast140`), `yale` (`beast142`)
+- **Theoi Greek Mythology**: `yale` (`Eale.html`, `HTTP 200`)
+- **박물관·도서관·국제기구·학술**: `tarasque` (UNESCO `ich.unesco.org`), `wyvern` (웨일스 국립도서관 `Peniarth MS 28`), `green-man` (Lady Raglan 1939 *Folklore* DOI + `Historic UK`), `unicorn` (Met Publications *The Unicorn Tapestries*), `salamander` (Met `51.139.1`)
+- **1차 문헌 원전 (`Wikisource` · `Internet Archive`, 전원 `HTTP 200`)**: `black-shuck` (Fleming 1577), `dullahan` (Croker + *Folk-Lore Journal* 1883), `koschei` (*The Red Fairy Book*), `nuckelavee` (Douglas *Scottish Fairy and Folk Tales*), `perchta` (*Curious Myths of the Middle Ages*), `selkie` (Child Ballad #113)
+- *(사전 차단: `morgan_m81` `fol. 10v` 불일치, `brit_unicorn`/`brit_heraldry`/`best_yale` 1차 `404` 제외)*
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 18, stale cleaned: 0, search-body: updated, index: updated, v=bc5f01519af7)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`270 entries, 28 unified tags, media dims, filters, settings, backup, native`)
+- 공개 `wiki_only` 잔여: **`58 → 40`편** (**`JAPAN`·`GREECE`·`NORDIC`·`AFRICA`·`EUROPE` 전량 `0`편!** 누적 **100편** 승격)
+- 남은 권역: `MIDDLE EAST`계(19) · `AMERICAS`(14) · `OCEANIA`(1) + `ASIA` 보류 6
+
+---
+
+# SUMMARY (추가) — 옵션 C 8차 배치 완료 (`MIDDLE EAST` **19/19 전량 완료**, `wiki_only 40 → 21` · 누적 **119편** 승격!)
+
+## 1. 본문 감사 및 보정 (2편)
+- **`karkadann`**: 오타 수정 — `“둘째 채로 낚아채여”` → **`“통째로 낚아채여”`**
+- **`humbaba`**: 외래어 표기 정리 — `“훔바바/프음바바”` → **`“훔바바/훈바바”`**
+- *(확인: `buraq`의 “노새보다 작고 당나귀보다 큰”은 실제 체격 관계상 정상(`노새 > 당나귀`), 나머지 17편 전 문단 팩트 일치)*
+
+## 2. 1·2차 출처 보강 (19/19 승격 — 리다이렉트·HTTP·Met API 검증 완료)
+- **Encyclopaedia Britannica**: `buraq`, `djinn` (`jinni`), `ghoul`, `humbaba` (`Huwawa`), `ifrit`, `lilith` (`Lilith-Jewish-folklore`)
+- **Encyclopaedia Iranica**: `azhdaha`, `div`
+- **The Met Museum (`collectionapi` 메타 검증)**: `buraq` (`1992.17`), `humbaba` (`1974.347.3a, b`), `karkadann` (`34.109`), `mushussu` (`1985.45` · `57.27.11`), `waqwaq` (`41.165.11`)
+- **박물관·대학·백과**: `tiamat` (ORACC 펜실베이니아대 AMGG `tiamat`), `girtablilu` (Penn Museum 우르 황소 수금 `video/966`, `200`), `nasnas` · `karkadann` (Walters Art Museum `W.659`), `anzu` (`Ninurta`), `kulullu` (`the-mesopotamian-pantheon`), `ugallu` (`ugallu--the-house-god`), `shedim` · `ziz` (Jewish Encyclopedia, 전원 `200`)
+- *(사전 차단: `brit_tiamat` → `feast-religion` 비전용 페이지 및 `whe_mush` `404` 제외)*
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 19, stale cleaned: 0, search-body: updated, index: updated, v=53a3b0f9a25e)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`270 entries, 28 unified tags, media dims, filters, settings, backup, native`)
+- 공개 `wiki_only` 잔여: **`40 → 21`편** (**`JAPAN`·`GREECE`·`NORDIC`·`AFRICA`·`EUROPE`·`MIDDLE EAST` 전량 `0`편!**)
+- 남은 권역: **`AMERICAS`(14) + `OCEANIA`(1)** = 15편, **`ASIA` URL 보류 6편**
+
+---
+
+# SUMMARY (추가) — 옵션 C 9차 배치 완료 (`AMERICAS` 14 + `OCEANIA` 1 **전량 완료**, `wiki_only 21 → 6` · 누적 **134편** 승격!)
+
+## 1. 본문 감사 및 보정 (2편)
+- **`piasa`**: **핵심 팩트 교정!** 자크 마르케트 신부(1673)의 원본 암각화 기록(날개 **없는** 일리니족 수중·지하 괴수 `payiihsaki`)과 존 러셀(1836) 기사 〈The Bird That Devours Men〉·맥애덤스(1887) 판화의 **19세기 날개 달린 식인 괴조 각색**을 `summary`·`origin.firstRecorded`·본문 1~3단에서 명확히 분리
+- **`camazotz`**: JSON 본문 잔여 마크다운 별표 정리 — `(*Chrotopterus auritus*)` → **`(Chrotopterus auritus)`**
+- *(나머지 13편 전 문단 대조 완료 — 명백한 팩트 오류 **0건**)*
+
+## 2. 1·2차 출처 보강 (15/15 승격 — 리다이렉트·HTTP·Met API 검증 완료)
+- **Encyclopaedia Britannica**: `chaac`, `mictlantecuhtli`, `piasa` (`Piasa-bird`), `camazotz` (`Popol-Vuh`), `tezcatlipoca`
+- **The Met Museum (`collectionapi` 메타 검증)**: `cihuateteo` (`307634` · `00.5.30`), `tlaltecuhtli` (`307636` · `00.5.36`)
+- **박물관·정부·대학·학술 기관**: `coatlicue` (Smarthistory), `mictlantecuhtli` (INAH *Arqueología*), `xiuhcoatl` (INAH *Ventana*), `piasa` (Illinois State Museum), `horned-serpent` (Tennessee Division of Archaeology, `200`), `mishipeshu` · `sedna` (The Canadian Encyclopedia, 전원 `200`), `rainbow-serpent` (National Gallery of Victoria `work/2642`, `200`)
+- **World History Encyclopedia**: `xolotl`, `cipactli` (`timeline/Tlaltecuhtli`)
+
+## 3. 검증 결과
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 15, stale cleaned: 0, search-body: updated, index: updated, v=40b73d073b85)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`270 entries, 28 unified tags, media dims, filters, settings, backup, native`)
+- 공개 `wiki_only` 잔여: **`21 → 6`편** (**전 세계 권역 신규 감사 100% 완료!**)
+- 잔여 보류 `6편` (`ASIA` 본문 감사 완료, 직통 기관 URL만 미확정): `gandaberunda`, `kalpavriksha`, `kamadhenu`, `kumbhakarna`, `sharabha`, `phra-mae-thorani`
+
+## 4. 후속 선택
+- `ASIA` URL 보류 6편 재탐색 시도 여부 및 현재 미커밋 변경분(`7010025` 위 누적) 커밋·푸시 결정
+
+---
+
+# SUMMARY (추가) — 옵션 C **전량 완료** (`ASIA` 보류 6편 해소, 공개 `wiki_only 140 → 0`!)
+
+## 1. 최종 6편 1·2차 출처 보강 (6/6 승격 — 리다이렉트·HTTP·Met API 검증 완료)
+- **`gandaberunda`**: Wisdom Library — `Gandabherunda` (`HTTP 200`)
+- **`kalpavriksha`**: Encyclopaedia Britannica — `Kurma` + `Churning of the Ocean of Milk`
+- **`kamadhenu`**: Encyclopaedia Britannica — `Churning of the Ocean of Milk` (Surabhi/Kamadhenu)
+- **`kumbhakarna`**: The Met Museum (`454357`, `2002.504`, ca. 1605) + LACMA (`33525`, `HTTP 200`)
+- **`sharabha`**: Wisdom Library — `Sharabha` (`HTTP 200`) + Wikisource — *Sushruta Samhita* Vol. 1 (`HTTP 200`)
+- **`phra-mae-thorani`**: The Siam Society — *Journal of the Siam Society* Vol. 97 (`HTTP 200`)
+
+## 2. 검증 결과 및 옵션 C 누적 총계
+- `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 6, stale cleaned: 0, search-body: unchanged, index: updated, v=12fa0589b714)`
+- `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전원 `PASS` (`270 entries, 28 unified tags, media dims, filters, settings, backup, native`)
+- 공개 `wiki_only`: **`140 → 0`편** (**100% 해소!**)
+- 배치별 진행: Batch 0 (초기 확정 팩트/메타 9건 수정) + 1차 동아시아·동남아(10) + 2A/2B `JAPAN`(19) + 3A/3B `INDIA`(18) + 4차 `GREECE`(13) + 5차 `NORDIC`(12) + 6차 `AFRICA`(16) + 7차 `EUROPE`(18) + 8차 `MIDDLE EAST`(19) + 9차 `AMERICAS`·`OCEANIA`(15) + 최종 `ASIA` 보류 해소(6)
+- 커밋 상태: 미커밋(`7010025` 위 누적 작업분, 사용자 승인 후 커밋·푸시 대기)
