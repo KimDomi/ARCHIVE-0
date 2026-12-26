@@ -1,12 +1,12 @@
 # ARCHIVE 0 — 프롬프트 레퍼런스 (`PROMPTS_REF.md`)
 
-> version: `v57.0` · **온디맨드 병행 로드용** · 상시 정본: [`PROMPTS.md`](PROMPTS.md)
+> version: `v58.0` · **온디맨드 병행 로드용** · 상시 정본: [`PROMPTS.md`](PROMPTS.md) · *v58.0: 520장 실측 검수(`18`개×`5`장) 기반 합성·CG·스티커·해부학 결함 차단 규칙(#5 보강, #6~#8 신설, 3장 B 보강) 추가.*
 
 특수 유형(석상·산악 환상종·비실존 환상종·유색 신수·초대형 컷아웃·고위 악마·사룡류), 키메라·특수 해부학 개체, 비개체 1단계 추출, 대량 배치 분산, 정본 예시 확인이 필요할 때 `PROMPTS.md`와 함께 조회합니다. **아래 3장 B의 핵심 해부학 잠금 구문은 중원경(`D1`·`D1-indoor`·대형 `S2`)에서도 절대 축약하지 않습니다.**
 
 ---
 
-## 1장 · 유형별 실패 함정 5대 차단 규칙
+## 1장 · 유형별 실패 함정 8대 차단 규칙
 
 1. **석상·동상 생동화 정지 조각상 회귀 & 공중 VFX 차단 (`gargoyle`, `talos` 등)**
    - ① 빈 석조 받침대(젖은 석회 가루·떨어진 도구 흔적)와 ② 받침대를 떠난 물리적 이탈(허공 부상·벽면 기어내림)을 한 프레임에 동시 포착.
@@ -24,7 +24,17 @@
    - 안개/모래폭풍(`W2`/`W3`): `dimmed naturally into surrounding overcast/dust luminance by distance and airborne haze, zero bright edge lighting or spotlight separation`
    - 공중 비행 초대형(`S1`): 맑은 하늘 단독 부유 금지 → `partially obscured behind a drifting veil of foreground mist crossing across one wing`
    - 무안개(`W0`)·야간 초대형(`S1`): `20~28%` 원거리 + `completely unlit flat dark backlit silhouette matching the cold dark tree shadow tone, strictly zero front-lit fur/skin texture, zero warm hair color, zero bright white bone highlights, zero visible eye or snout detail, zero crisp close-up animal sharpness`
+   - **구름 출현 `D1-mega` & 천체형 인체 실루엣(`fujin`, `raijin`, `nut` 등 · v58.0)**: `rising partly out of storm clouds`만 쓰면 밝은 구름 앞에 3D 캐릭터가 스티커처럼 뜬다. ① 몸체 **50%+를 앞단 비구름 베일 뒤로 물리적 차폐**(`obscured behind thick drifting foreground storm-cloud veils crossing across its chest, arms, and face`), ② `near-black overcast sky with almost zero bright silver cloud highlights`로 구름 배경 휘도 하한 억제, ③ 정면 대칭 팔 들기·원형 장식 노출 금지. `nut` 같은 천체·밤하늘 인체형에는 `unlit flat dark silhouette` 단독 사용 금지 → **어두운 성운·성간 먼지 띠·구름 틈의 깨진 확산 윤곽**(`broken diffuse dark dust-cloud rift barely suggesting...`)으로만 암시.
    - 야간 `D1`: `zero backlit halo and dull matte darkness matching the [ground]` / 불 꺼진 실내 `D1-indoor`: `dim cold slate-gray shadow keeping its face, cloth, and fur heavily muted into the gloom`.
+6. **기하 단색 도형어 · 공중 분사 VFX 차단 (`aker`, `nut`, `bonnacon` · v58.0)**
+   - `flat round disk`·`sun disk`·`pale circle` 등 기하 원형 도형어 금지(MS Paint 단색 스티커 렌더링 실측 `5/5`). 대기 산란·먼지/구름 투과 확산광(`faint diffused amber twilight glow bleeding naturally through drifting ochre dust`)으로만 묘사.
+   - 공중 `spray arc`·`orange-red stream` 등 비실존 입자 궤적 묘사 금지(물감 브러시 CG 실측 `4/5`) → 연기·잔불·그을린 지면 사후 흔적 우선.
+7. **실내 무접지 부유체 3D 컷아웃 차단 (`cherubim`, `seraphim` · v58.0)**
+   - `L6` 폐쇄 실내에서 천장·아치 정중앙 허공 단독 부유 금지(3D 게임 보스 PNG 합성 실측 `5/5`). ① 기둥·천장 보 모서리 뒤 **부분 차폐**(`partially tucked behind an overhead concrete beam or column shadow`), ② `bronze-toned`/`golden` 등 밝은 금속·고채도 채색어 배제 → `charcoal-grey shadowed tones matching the surrounding wall darkness`로 노출 동기화.
+8. **드론 부감 주간 노출 회귀 · 황혼 과노출 · 매끈한 점토 조각상 차단 (`vritra`, `peryton`, `kurma` · v58.0)**
+   - 하늘이 안 보이는 `M9+A8` 부감은 `pitch-dark pre-dawn underexposed aerial exposure, dim low-contrast wet terrain` 강제 + 정돈된 S자/W자 대칭 코일 금지(`irregular asymmetrical broken mud-caked coils half-buried in silt rubble`).
+   - `L3` 황혼에서 `pale grey horizon glow`·`crisp dark shadow` 금지(대낮 영화 스틸컷화 실측 `5/5`) → `severely underexposed dusk, dim diffuse low-contrast shadow`.
+   - 매끈한 무광 유색 피부(`slate-blue matte skin`) + 옅은 해무는 회색 3D 점토 조각상으로 회귀(`kurma` 실측 `4/5`) → `wet weathered dark skin folds partially broken by churning sea foam and dark spray` + `O1`/`O2` 비대칭 사선 우선.
 
 ---
 
@@ -87,6 +97,9 @@
 - **초복합 원색 콜라주 차단**: `heavily muted desaturated tones` (안개 시 `partially veiled in thick fog`).
 - **변신 분출형 (`mahishasura` 등)**: `intact lowered black water buffalo head with sweeping horns remaining in front while an archaic giant human upper torso ruptures vertically out of the split muscular nape directly behind the buffalo's horns, strictly keeping the buffalo's own head intact, no centaur body, no human legs straddling the ribs`.
 - **다상반신 동일 횡축·단일 골반·부채꼴 6팔 (`geryon` 등)**: `all three distinct complete archaic human torsos fused side by side in the exact same flat horizontal plane branching like a wide trident from one single shared narrow waist and pelvis with strictly two heavy legs total (zero legs behind), fanned outward in a wide V-shape with clear dark air gaps between the three upper chests—each torso with its own head and two clearly separated arms so all six arms remain readable`.
+- **다완(4팔+)·다두 비대칭 겹침 잠금 (`varaha`, `ravana`, `jiufeng`, `hanuman`, `gonggong` · v58.0)**: `O6`/`P5` 정면 대칭, `all arms distinctly readable on both sides`(3D 캐릭터 시트 A-포즈 유발 실측 `5/5`), `fan`/`separate direction`(해바라기 부채꼴 일러스트 유발 실측 `5/5`), 영웅적 바위 들기 정면 중앙 포즈 금지 → **`O1`/`O2`/`O4` 비대칭 사선 + 깊이별 불규칙 겹침**(`unevenly clustered tangled necks overlapping irregularly at different depths, several heads half-obscured behind thick mist and background structure`) + 전경 차폐·암부 40% 침식 강제.
+- **결손 흉면 액자화 차단 (`blemmyes` · v58.0)**: `flat upper collarbones terminate cleanly straight across` + 벌린 자켓 조합 금지(네모난 종이 가면 코스프레 실측 `5/5`) → `rounded organic sloping bare shoulder-top with smooth continuous skin seamlessly curving downward` + 반측면 사선(`O4`) + 저조도 40% 암부 침식.
+- **인간형 외다리 긍정형 해부학 잠금 (`sciopod` 등 · v58.0)**: `zero second leg` 등 구체적 부정어 삭제(오히려 2다리 prior 자극 실측 `4/5` 실패) → `pelvis seamlessly tapering downward into strictly one lone thick central pillar leg rising straight upward from the midline` 긍정형 단일 다리 구조 + 비대칭 1줄 발자국.
 - **인간형 외다리·신체 결손 & 몽둥이 오인 차단 (`dokkaebi`, `ippondatara`, `saci` 등)**: ① 촬영 순간 외다리가 미목격(사후 흔적만 존재) 시 임의 합체 금지, ② 몽둥이·막대를 지팡이처럼 수직으로 짚지 않음(`gripping a rough plain wooden club held angled well off the ground, strictly never planted vertically like a walking cane or crutch`), ③ 외다리 필수 시 어둠 침식·비인간적 비율로 이물성 구분.
 - **사족 기반 외다리 (`kui` 등)**: 원경 `D1` `compact heavy-rumped [color/species] with smooth forechest tilted upward and zero forelegs, weight shifted back onto strictly one thick muscular hind leg angled forward beneath the torso (zero second hind leg)` / `D2` `smooth unbroken cylindrical underbelly with zero amputated leg stumps, ...` + 경사 단차 후경사 버팀(`crouched low in a tense backward-tilted stance on a sloped [rock ledge / embankment] balancing squarely over its single planted hoof`) 또는 물보라 반은폐.
 - **다족 5·6·8족 전후 분할 (`lamassu`, `tarasque`, `sleipnir`, `sharabha`)**: `three front, two rear` / `two front, two middle, two rear` / `four forelegs + four hindlegs`. `sharabha` 도약 시 `striding` 금지 → `four distinct clawed forelegs splayed widely apart reaching forward and four distinct clawed hindlegs splayed apart trailing behind`.

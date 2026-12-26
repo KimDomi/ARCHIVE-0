@@ -1,6 +1,6 @@
 # ARCHIVE 0 — 이미지 생성 프롬프트 코어 (`PROMPTS.md`)
 
-> version: `v57.0` · **상시 로드용(채팅방 매 턴 첨부)** · 짝 문서: [`PROMPTS_REF.md`](PROMPTS_REF.md) (특수 함정 · 개체 전용 규칙 · 해부학 사전 · 비개체 추출 템플릿 · 배치 분산 — 해당 시 병행 로드) · WebP/썸네일/블루 도판 규격은 [`HANDOFF.md`](HANDOFF.md) 2절 참조.
+> version: `v58.0` · **상시 로드용(채팅방 매 턴 첨부)** · 짝 문서: [`PROMPTS_REF.md`](PROMPTS_REF.md) (특수 함정 · 개체 전용 규칙 · 해부학 사전 · 비개체 추출 템플릿 · 배치 분산 — 해당 시 병행 로드) · WebP/썸네일/블루 도판 규격은 [`HANDOFF.md`](HANDOFF.md) 2절 참조.
 
 `[블루]`(고전 삽화·전승·위키)와 `[레드]`(현대 사건 스토리)를 바탕으로, 아날로그·코스믹 호러 파운드 풋티지 원본(`4:3`, `1200×900` PNG)을 생성하기 위한 **순수 프롬프트 운영 규칙 & 직교 코드북**입니다.
 
@@ -55,21 +55,21 @@
 - **일반 N장**: `M`·`L`·`W`·`S`·외형 스펙 고정, ① 3×3 배치(상·중단 6칸 교차), ② `A` 차폐 깊이/높이, ③ `O1~O6`(동일 방향 연속 금지), ④ `C1~C3`(실내 `C2-slit` 좌/우 교대)만 변주.
 - **고정 CCTV(`M5`)**: 개방 축(선미·부두·도로·직선 복도)은 `A2`(정축 완만 하향, 임의 사선 틀기 금지). 지하실·창고·폐쇄 실내는 **`A3`(상단 3.5m · 35~40° 급부감)** 필수.
 - **무인 드론(`M9`+`A8`)**: 지상 촬영은 **수직에 가까운 버드 아이 뷰(70~90°, 수평선·하늘 0%)** + `C1`/`C3` + `P4`/`P6`/`P7`. (공중 비행류 `S1`·사룡류 `S1` 세부는 `PROMPTS_REF.md` 2장 참조.)
-- **특수 개체 연출(`고위 악마·군주급`, `S1`, `도깨비불`, `결손/몽둥이`)**: 작업 시 `PROMPTS_REF.md` 1~3장 필수 조회.
+- **특수 개체 연출(`고위 악마·군주급`, `S1`, `구름 D1-mega`, `실내 부유체`, `다완·다두`, `도깨비불`, `결손/흉면/외다리`, `원반·분사 VFX`)**: 작업 시 `PROMPTS_REF.md` 1~3장 필수 조회.
 
 ---
 
 ## Step 3 · Pre-flight 8항목 (위반 시 생성 금지)
 
-1. **슬롯 분리 & 배경 절제**: 각 슬롯은 자기 역할 문구만 1회 기입. 무광 폐쇄 실내는 **`L6`** 필수(`LED`/`lamp`/`ceiling`/`interior light` 부정문 포함 전면 금지 + `D1-indoor`). 배경 고유 단서 2~3개만 유지(야간 `rapid dark falloff letting secondary background structures fade naturally into deep underexposed shadow` / 주간·안개·실내 `plain unadorned ordinary surroundings softened by distance haze or flat low-contrast shadow without busy architectural clutter`). 무인공광 야생 야간은 `ambient night sky spill` 금지 + `unflattering awkward snapshot framing, clumsy off-kilter horizon, zero scenic landscape composition`. 호환: `A8`에서 `O2`/`O3` 금지, `D2b`는 `A1-panic`+`L4`+`P3` 전용.
+1. **슬롯 분리 & 배경 절제**: 각 슬롯은 자기 역할 문구만 1회 기입. 무광 폐쇄 실내는 **`L6`** 필수(`LED`/`lamp`/`ceiling`/`interior light` 부정문 포함 전면 금지 + `D1-indoor`). 배경 고유 단서 2~3개만 유지(야간 `rapid dark falloff letting secondary background structures fade naturally into deep underexposed shadow` / 주간·안개·실내 `plain unadorned ordinary surroundings softened by distance haze or flat low-contrast shadow without busy architectural clutter`). 무인공광 야생 야간은 `ambient night sky spill` 금지 + `unflattering awkward snapshot framing, clumsy off-kilter horizon, zero scenic landscape composition`. 호환: `A8`에서 `O2`/`O3` 금지, `D2b`는 `A1-panic`+`L4`+`P3` 전용. `L3` 황혼·`M9+A8` 부감에서는 `horizon glow`·`crisp dark shadow`·밝은 구름 하이라이트 금지(`PROMPTS_REF.md` 1장 #5·#8).
 2. **단어 수 · 3단 깊이 · 체급**: 기본 **110~175w** / 예외 최대 **220w**(사룡류·복합 키메라·`D1-split`·`L6+C2-slit`·`D1-mega`). 야외 `D1`/`D1-split`/대형 `S2` 빈 지면 완충 `6~10m`, 실내 `D1-indoor` `10~14m`. `D1-mega`는 지상 카메라(`A6`) 전용(드론·항공 금지, 허공 `immense`/`massive`/`colossal`/`giant`/`enormous` 금지). 개체보다 큰 지형(해안 암벽·바위섬)을 `reef`로 축약 금지.
 3. **광원 반응 · 소품 · 목격자**: 야간 플래시(`L4`) 안구 개체는 비발광 `eyeshine` 필수. `M8`·`D1` 원경 바닥 손전등 생략. 비접촉 목격자·방관자 기본 생략(포함 시 등간격·동일 복장 도열 금지, 가장자리 1~2명 부분 크롭만).
 4. **절대 금지 5종**:
    - ① 빛 기둥(`beam/cone/shaft of light`) → `flat on-axis illumination on surfaces with rapid dark falloff and zero visible light beam in the air`
    - ② 자체 발광 안광(`glowing eyes`·네온 헤일로)
    - ③ SF/판타지·과장어(`creature`, `monster`, `demon`, `yokai`, `dragon`, `horror`, `no CGI`, `epic`, `cinematic`, `heroic`, `dramatic spotlight` — 부정문 포함 금지)
-   - ④ `3m` 미만/`30%` 초과 초근접, 정면 대칭 포스터, 미인식·포식 서사의 `P5`, 하단 중앙 히어로 소품, 바닥 손전등, 도열 목격자, `M5+A2` 사선 틀기
-   - ⑤ 후처리 효과 사전 삽입(노이즈·그레인·IR/열화상/흑백 필터·VHS·타임스탬프·드론 HUD·`lightning glow`·저속 셔터 블러)
+   - ④ `3m` 미만/`30%` 초과 초근접, 정면 대칭 포스터(`all arms readable on both sides`·`fan`·`separate direction` 포함), 미인식·포식 서사의 `P5`, 하단 중앙 히어로 소품, 바닥 손전등, 도열 목격자, `M5+A2` 사선 틀기
+   - ⑤ 후처리 효과 및 2D 도형·VFX 사전 삽입(노이즈·그레인·IR/열화상/흑백 필터·VHS·타임스탬프·드론 HUD·`lightning glow`·저속 셔터 블러·`flat round disk`·`sun disk`·`spray arc`)
 5. **실물 비율 · 코스튬 차단**: `warrior`→`weathered archaic human figure`, `armor/pauldrons`→`coarse ragged undyed hemp cloth`, `battle-axe`→`crude plain rusted iron or bronze-age axe`, `cloth cap`→`loose soggy frayed medieval cloth/linen rag cap, strictly zero modern knit beanie`. (결손·몽둥이 오인 차단 및 5대 함정은 `PROMPTS_REF.md`.)
 6. **특수 해부학 잠금**: `PROMPTS_REF.md` 3장 A·B 원형 무손실 준수.
 7. **비율**: `aspect_ratio="4:3"` 고정.

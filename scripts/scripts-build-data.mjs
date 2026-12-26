@@ -77,6 +77,7 @@ function toCompactIndexRecord(e) {
   }
   if (!e.ready) rec.ready = false;
   if (e.hidden) rec.hidden = true;
+  if (e.hold) rec.hold = true;
   if (Array.isArray(e.aliases) && e.aliases.length) rec.aliases = e.aliases;
   return rec;
 }
@@ -94,6 +95,7 @@ function toDetailRecord(e) {
   if (Array.isArray(e.traditions) && e.traditions.length) {
     detail.traditions = e.traditions;
   }
+  if (e.holdReason) detail.holdReason = String(e.holdReason);
   return detail;
 }
 
@@ -178,12 +180,14 @@ export const ENTRIES = RAW_INDEX.map((r) => {
   };
   if (Array.isArray(r.be) && r.be.length) entry.blue.extraImages = r.be;
   if (r.hidden) entry.hidden = true;
+  if (r.hold) entry.hold = true;
   if (r.aliases) entry.aliases = r.aliases;
   return entry;
 });
 
-export const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);
-export const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden);
+export const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden && !e.hold);
+export const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden && !e.hold);
+export const HOLD_ENTRIES = ENTRIES.filter((e) => e.hold);
 export const ENTRY_MAP = new Map(ENTRIES.map((e) => [e.id, e]));
 export const VALID_ENTRY_IDS = new Set(READY_ENTRIES.map((e) => e.id));
 export const ALL_ENTRY_IDS = new Set(ENTRIES.map((e) => e.id));
@@ -437,8 +441,9 @@ export function filterEntries({ region = 'all', culture = 'all', tag = 'all', ta
   const regionCultures = region !== 'all' ? (REGION_CULTURES[region] || null) : null;
   const scored = [];
   for (const e of ENTRIES) {
-    if (hiddenMode === 'visible' && e.hidden) continue;
-    if (hiddenMode === 'only' && !e.hidden) continue;
+    if (hiddenMode === 'visible' && (e.hidden || e.hold)) continue;
+    if (hiddenMode === 'only' && (!e.hidden || e.hold)) continue;
+    if (hiddenMode === 'hold' && !e.hold) continue;
     const entryTags = e.tags || [];
     const regionOk = region === 'all'
       || e.region === region

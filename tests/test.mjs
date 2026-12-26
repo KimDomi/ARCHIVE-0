@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 import { loadSourceEntries, computeSourceDataVersion } from '../data/load-entries.mjs';
 import {
-  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, HOLD_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   CULTURE_TAGS, TYPE_TAGS, TRAIT_TAGS, UNIFIED_TAGS, REGIONS, REGION_CULTURES,
   CASE_TYPES, VALID_CASE_TYPE_IDS, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
@@ -16,7 +16,7 @@ import { applySettingsToDocument, normalizeSettings } from '../dist/settings.js'
 
 const SOURCE_ENTRIES = loadSourceEntries();
 const SOURCE_MAP = new Map(SOURCE_ENTRIES.map((e) => [e.id, e]));
-const SOURCE_READY = SOURCE_ENTRIES.filter((e) => e.ready && !e.hidden);
+const SOURCE_READY = SOURCE_ENTRIES.filter((e) => e.ready && !e.hidden && !e.hold);
 
 assert.ok(DATA_VERSION && typeof DATA_VERSION === 'string', 'Expected non-empty DATA_VERSION');
 assert.equal(
@@ -202,7 +202,7 @@ assert.equal(ENTRY_MAP.get('bloody-mary')?.blue?.image, null, 'bloody-mary witho
 assert.equal(ENTRY_MAP.get('taotie')?.blue?.extraImages?.length, 1, 'taotie pilot should expose 1 extra blue archival plate');
 assert.equal(ENTRY_MAP.get('taotie')?.blue?.extraImages?.[0]?.image, 'media/blue/taotie--2.webp', 'taotie extra plate path mismatch');
 
-const modeOf = (id) => (ENTRY_MAP.get(id)?.hidden ? 'only' : 'visible');
+const modeOf = (id) => (ENTRY_MAP.get(id)?.hold ? 'hold' : (ENTRY_MAP.get(id)?.hidden ? 'only' : 'visible'));
 
 assert.ok(filterEntries({ query: '구미호', hiddenMode: 'all' }).some((e) => e.id === 'gumiho'));
 assert.ok(filterEntries({ query: '구미호', scope: 'title', hiddenMode: 'all' }).some((e) => e.id === 'gumiho'));
@@ -282,15 +282,21 @@ const fimbulwinterEntry = ENTRY_MAP.get('fimbulwinter');
 assert.ok(fimbulwinterEntry.relations.some((r) => r.targetId === 'niflheim' && r.type === 'influenced_by'), 'fimbulwinter should reference niflheim');
 
 assert.equal(
-  READY_ENTRIES.length + HIDDEN_ENTRIES.length,
+  READY_ENTRIES.length + HIDDEN_ENTRIES.length + HOLD_ENTRIES.length,
   ENTRIES.length,
-  'READY_ENTRIES + HIDDEN_ENTRIES must equal ENTRIES'
+  'READY_ENTRIES + HIDDEN_ENTRIES + HOLD_ENTRIES must equal ENTRIES'
 );
 for (const e of ENTRIES) {
-  const isHidden = Boolean(e.hidden);
-  assert.equal(VALID_ENTRY_IDS.has(e.id), !isHidden, `VALID_ENTRY_IDS mismatch on ${e.id}`);
-  assert.equal(filterEntries({}).some((x) => x.id === e.id), !isHidden, `Visible filterEntries mismatch on ${e.id}`);
-  assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), isHidden, `Hidden filterEntries mismatch on ${e.id}`);
+  const isHold = Boolean(e.hold);
+  const isHiddenOnly = Boolean(e.hidden) && !isHold;
+  const isVisible = !isHiddenOnly && !isHold;
+  if (isHold) {
+    assert.equal(Boolean(e.hidden), true, `Hold entry ${e.id} must also keep hidden: true as safety guard`);
+  }
+  assert.equal(VALID_ENTRY_IDS.has(e.id), isVisible, `VALID_ENTRY_IDS mismatch on ${e.id}`);
+  assert.equal(filterEntries({}).some((x) => x.id === e.id), isVisible, `Visible filterEntries mismatch on ${e.id}`);
+  assert.equal(filterEntries({ hiddenMode: 'only' }).some((x) => x.id === e.id), isHiddenOnly, `Hidden filterEntries mismatch on ${e.id}`);
+  assert.equal(filterEntries({ hiddenMode: 'hold' }).some((x) => x.id === e.id), isHold, `Hold filterEntries mismatch on ${e.id}`);
 }
 assert.equal(ENTRY_MAP.get('changgwi')?.blue?.image, null, 'changgwi without verified historical illustration must keep blue.image empty');
 assert.equal(ENTRY_MAP.get('churel')?.blue?.image, null, 'churel without verified historical illustration must keep blue.image empty');

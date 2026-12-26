@@ -5,19 +5,21 @@ import {
 } from '../data/schema.mjs';
 
 const ENTRIES = loadSourceEntries();
-const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden);
-const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden);
+const READY_ENTRIES = ENTRIES.filter((e) => e.ready && !e.hidden && !e.hold);
+const HIDDEN_ENTRIES = ENTRIES.filter((e) => e.hidden && !e.hold);
+const HOLD_ENTRIES = ENTRIES.filter((e) => e.hold);
 
 const readyFalse = ENTRIES.filter((e) => !e.ready);
 console.log('=== ARCHIVE 0 LIVE STATS ===');
-console.log(`Total: ${ENTRIES.length} | Visible(ready && !hidden): ${READY_ENTRIES.length} | Hidden: ${HIDDEN_ENTRIES.length} | ready=false: ${readyFalse.length}`);
+console.log(`Total: ${ENTRIES.length} | Visible(ready && !hidden && !hold): ${READY_ENTRIES.length} | Hidden: ${HIDDEN_ENTRIES.length} | Hold: ${HOLD_ENTRIES.length} | ready=false: ${readyFalse.length}`);
 console.log(`Tags: ${UNIFIED_TAGS.length} (culture ${CULTURE_TAGS.length} + type ${TYPE_TAGS.length} + trait ${TRAIT_TAGS.length}) | Regions: ${REGIONS.length} | Case types: ${CASE_TYPES.length}`);
 
 console.log('\n[Case Types]');
 for (const c of CASE_TYPES) {
   const pub = READY_ENTRIES.filter((e) => e.caseType === c.id).length;
   const hid = HIDDEN_ENTRIES.filter((e) => e.caseType === c.id).length;
-  console.log(`  ${c.id.padEnd(11)} pub ${String(pub).padStart(3)} / hid ${String(hid).padStart(2)} (total ${pub + hid})`);
+  const hld = HOLD_ENTRIES.filter((e) => e.caseType === c.id).length;
+  console.log(`  ${c.id.padEnd(11)} pub ${String(pub).padStart(3)} / hid ${String(hid).padStart(2)} / hold ${String(hld).padStart(2)} (total ${pub + hid + hld})`);
 }
 
 console.log('\n[Regions]');
@@ -25,7 +27,8 @@ for (const r of REGIONS) {
   if (r.id === 'all') continue;
   const pub = READY_ENTRIES.filter((e) => e.region === r.id).length;
   const hid = HIDDEN_ENTRIES.filter((e) => e.region === r.id).length;
-  console.log(`  ${r.id.padEnd(15)} ${r.label.padEnd(6)} pub ${String(pub).padStart(3)} / hid ${String(hid).padStart(2)}`);
+  const hld = HOLD_ENTRIES.filter((e) => e.region === r.id).length;
+  console.log(`  ${r.id.padEnd(15)} ${r.label.padEnd(6)} pub ${String(pub).padStart(3)} / hid ${String(hid).padStart(2)} / hold ${String(hld).padStart(2)}`);
 }
 
 const tagFreq = new Map();
@@ -65,7 +68,11 @@ const hidParaOut = HIDDEN_ENTRIES.filter((e) => {
   const len = (e.red?.paragraphs || []).join('').length;
   return len < 120 || len > 210;
 });
-console.log(`[RED Paragraphs outside 120-210 chars] pub ${pubParaOut.length} / hid ${hidParaOut.length}`);
+const hldParaOut = HOLD_ENTRIES.filter((e) => {
+  const len = (e.red?.paragraphs || []).join('').length;
+  return len < 120 || len > 210;
+});
+console.log(`[RED Paragraphs outside 120-210 chars] pub ${pubParaOut.length} / hid ${hidParaOut.length} / hold ${hldParaOut.length}`);
 
 const artifactDrone = ENTRIES.filter((e) => e.caseType === 'artifact' && /드론|drone/i.test(`${e.red?.epigraph || ''} ${(e.red?.paragraphs || []).join(' ')}`));
 console.log(`[Artifacts mentioning 드론] ${artifactDrone.length}: ${artifactDrone.map((e) => `${e.id}${e.hidden ? '(hidden)' : ''}`).join(', ') || 'none'}`);
@@ -74,6 +81,7 @@ console.log(`[Artifacts mentioning 드론] ${artifactDrone.length}: ${artifactDr
 const entryMap = new Map(ENTRIES.map((e) => [e.id, e]));
 const orphanPub = READY_ENTRIES.filter((e) => (e.relations || []).length === 0).length;
 const orphanHid = HIDDEN_ENTRIES.filter((e) => (e.relations || []).length === 0).length;
+const orphanHld = HOLD_ENTRIES.filter((e) => (e.relations || []).length === 0).length;
 const relTypes = {};
 let totalDirected = 0;
 let pubDirected = 0;
@@ -82,7 +90,8 @@ for (const e of ENTRIES) {
   for (const r of (e.relations || [])) {
     totalDirected += 1;
     relTypes[r.type] = (relTypes[r.type] || 0) + 1;
-    if (!e.hidden && !entryMap.get(r.targetId)?.hidden) {
+    const t = entryMap.get(r.targetId);
+    if (!e.hidden && !e.hold && t && !t.hidden && !t.hold) {
       pubDirected += 1;
       if (r.type === 'similar_to') pubSimilar += 1;
     }
@@ -90,7 +99,7 @@ for (const e of ENTRIES) {
 }
 const simPct = ((pubSimilar / Math.max(1, pubDirected)) * 100).toFixed(1);
 console.log(`\n[Relations & Similarity Audit (advisory)]`);
-console.log(`  Pairs: ${totalDirected / 2} (directed ${totalDirected}) | Orphans(0 rels): pub ${orphanPub} / hid ${orphanHid}`);
+console.log(`  Pairs: ${totalDirected / 2} (directed ${totalDirected}) | Orphans(0 rels): pub ${orphanPub} / hid ${orphanHid} / hold ${orphanHld}`);
 console.log(`  Types: ${Object.entries(relTypes).map(([k, v]) => `${k}:${v}`).join('  ')}`);
 console.log(`  Public similar_to: ${pubSimilar}/${pubDirected} (${simPct}%, cap 15%)`);
 

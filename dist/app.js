@@ -1,9 +1,9 @@
 import {
-  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
+  DATA_VERSION, ENTRIES, READY_ENTRIES, HIDDEN_ENTRIES, HOLD_ENTRIES, ENTRY_MAP, VALID_ENTRY_IDS, ALL_ENTRY_IDS, LEGACY_ENTRY_ID_MAP,
   REGIONS, REGION_CULTURES, CULTURE_DISPLAY_LABELS, LEGACY_REGION_MAP,
   TYPE_TAGS, TRAIT_TAGS, CASE_TYPES, RELATION_TYPES, CERTAINTY_LEVELS, filterEntries,
   mergeEntryDetail, setBodySearchIndex, hasBodySearchIndex
-} from './entries.js?v=390d6a8fe2a0';
+} from './entries.js?v=712f5011cc99';
 import { PLATE_DIMS, PLATE_VERSIONS } from './plate-dims.js?v=925be29b03a3';
 import { icon } from './icons.js?v=297f950fa0d3';
 import { applySettingsToDocument, loadSettings, saveSettings } from './settings.js?v=1fffd5f04005';
@@ -477,34 +477,60 @@ function saveDevMode(on) {
     else localStorage.removeItem(DEV_MODE_KEY);
   } catch {}
 }
+function isNonPublicEntry(entry) {
+  return Boolean(entry && (entry.hidden || entry.hold));
+}
+function getEntryVisibilityGroup(entry) {
+  if (entry?.hold) return 'hold';
+  if (entry?.hidden) return 'hidden';
+  return 'visible';
+}
+function getNonPublicBadgeLabel(entry) {
+  if (entry?.hold) return '보류';
+  if (entry?.hidden) return '숨김';
+  return '';
+}
+function getSourcePoolForStatus(readStatus) {
+  if (devMode && readStatus === 'hold') return HOLD_ENTRIES;
+  if (devMode && readStatus === 'hidden') return HIDDEN_ENTRIES;
+  return READY_ENTRIES;
+}
+function getHiddenModeForStatus(readStatus) {
+  if (devMode && readStatus === 'hold') return 'hold';
+  if (devMode && readStatus === 'hidden') return 'only';
+  return 'visible';
+}
+function isDevOnlyStatus(status) {
+  return status === 'hidden' || status === 'hold';
+}
 function isEntryAccessible(entry) {
-  return Boolean(entry && entry.ready && (!entry.hidden || devMode));
+  return Boolean(entry && entry.ready && (!isNonPublicEntry(entry) || devMode));
 }
 function setDevMode(next) {
   devMode = Boolean(next);
   saveDevMode(devMode);
   if (!devMode) {
-    if (app.readStatus === 'hidden') app.readStatus = 'all';
-    if (randomFilter.readStatus === 'hidden') {
+    if (isDevOnlyStatus(app.readStatus)) app.readStatus = 'all';
+    if (isDevOnlyStatus(randomFilter.readStatus)) {
       randomFilter.readStatus = 'all';
       saveRandomFilter();
     }
     const cur = ENTRY_MAP.get(app.activeEntryId);
-    if (cur?.hidden) {
+    if (isNonPublicEntry(cur)) {
       app.activeEntryId = null;
       if (app.activeTab === 'random') app.activeTab = 'index';
     }
-    if (tabEntryIds.index && ENTRY_MAP.get(tabEntryIds.index)?.hidden) {
+    if (tabEntryIds.index && isNonPublicEntry(ENTRY_MAP.get(tabEntryIds.index))) {
       tabEntryIds.index = null;
     }
-    if (tabOpenedEntryIds.index && ENTRY_MAP.get(tabOpenedEntryIds.index)?.hidden) {
+    if (tabOpenedEntryIds.index && isNonPublicEntry(ENTRY_MAP.get(tabOpenedEntryIds.index))) {
       tabOpenedEntryIds.index = null;
       tabOpenedEntryContext.index = null;
     }
-    randomHistory = randomHistory.filter((id) => !ENTRY_MAP.get(id)?.hidden);
+    randomHistory = randomHistory.filter((id) => !isNonPublicEntry(ENTRY_MAP.get(id)));
     randomHistoryIndex = Math.min(randomHistoryIndex, randomHistory.length - 1);
     queuedRandomNextId = null;
-    if (ENTRY_MAP.get(app.currentId)?.hidden) {
+    if (isNonPublicEntry(ENTRY_MAP.get(app.currentId))) {
       app.currentId = READY_ENTRIES[0]?.id || 'zeus';
     }
   }
@@ -555,7 +581,7 @@ const savedPillScrolls = {
 };
 
 const RANDOM_FILTER_KEY = 'archive0-random-filter-v1';
-const VALID_RANDOM_STATUSES = new Set(['all', 'unread', 'read', 'bookmarked', 'hidden']);
+const VALID_RANDOM_STATUSES = new Set(['all', 'unread', 'read', 'bookmarked', 'hidden', 'hold']);
 
 const VALID_FILTER_TAGS = new Set([...TYPE_TAGS, ...TRAIT_TAGS]);
 
@@ -612,7 +638,7 @@ function matchesRegionAndCulture(entry, regionId, culture) {
 
 function normalizeRandomFilter(raw) {
   const status = VALID_RANDOM_STATUSES.has(raw?.readStatus) ? raw.readStatus : 'all';
-  const readStatus = status === 'hidden' && !devMode ? 'all' : status;
+  const readStatus = isDevOnlyStatus(status) && !devMode ? 'all' : status;
   const oldRegion = typeof raw?.region === 'string' ? raw.region : '';
   const mappedRegion = LEGACY_REGION_MAP[oldRegion] || oldRegion;
   const region = mappedRegion && REGIONS.some((r) => r.id === mappedRegion) ? mappedRegion : 'all';
@@ -1298,7 +1324,8 @@ function openResetReadModal() {
 }
 
 function matchesReadStatusFilter(entry, readStatus) {
-  if (readStatus === 'hidden') return Boolean(entry.hidden);
+  if (readStatus === 'hold') return Boolean(entry.hold);
+  if (readStatus === 'hidden') return Boolean(entry.hidden && !entry.hold);
   if (readStatus === 'unread') return !userState.readIds.includes(entry.id);
   if (readStatus === 'read') return userState.readIds.includes(entry.id);
   if (readStatus === 'bookmarked') return userState.bookmarks.includes(entry.id);
@@ -1306,7 +1333,7 @@ function matchesReadStatusFilter(entry, readStatus) {
 }
 
 function getRandomFilteredLists() {
-  const source = devMode && randomFilter.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+  const source = getSourcePoolForStatus(randomFilter.readStatus);
   const baseList = source.filter((e) => {
     if (!matchesRegionAndCulture(e, randomFilter.region, randomFilter.culture)) return false;
     if (randomFilter.caseType !== 'all' && e.caseType !== randomFilter.caseType) return false;
@@ -1335,7 +1362,7 @@ function getDictionaryFilteredLists() {
       }
     });
   }
-  const hiddenMode = devMode && app.readStatus === 'hidden' ? 'only' : 'visible';
+  const hiddenMode = getHiddenModeForStatus(app.readStatus);
   const baseList = filterEntries({
     region: app.region,
     culture: app.culture,
@@ -1366,7 +1393,7 @@ function buildFilterModalSlots(mode) {
   const isRandom = mode === 'random';
   const state = isRandom ? randomFilter : app;
   const { list } = isRandom ? getRandomFilteredLists() : getDictionaryFilteredLists();
-  const source = devMode && state.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+  const source = getSourcePoolForStatus(state.readStatus);
   const activeRegions = REGIONS.filter((r) => r.id !== 'all' && source.some((e) => matchesRegionAndCulture(e, r.id, 'all')));
   const subCultures = state.region !== 'all' ? getRegionSubCultures(state.region, source) : [];
   const caseTypes = CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id));
@@ -1377,6 +1404,7 @@ function buildFilterModalSlots(mode) {
   ];
   if (devMode) {
     statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
+    statuses.push({ id: 'hold', label: `보류 (${HOLD_ENTRIES.length})` });
   }
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => source.some((e) => (e.tags || []).includes(t)));
   const selectedTags = state.tags || [];
@@ -1840,8 +1868,9 @@ function flashGhostStamp(entry) {
 
 function getOrderedReadyEntries(entryId) {
   const target = ENTRY_MAP.get(entryId);
-  const hiddenMode = devMode && target?.hidden ? 'only' : 'visible';
-  const filtered = getDictionaryFilteredLists().list.filter((e) => isEntryAccessible(e) && Boolean(e.hidden) === Boolean(target?.hidden));
+  const targetGroup = devMode ? getEntryVisibilityGroup(target) : 'visible';
+  const hiddenMode = targetGroup === 'hold' ? 'hold' : (targetGroup === 'hidden' ? 'only' : 'visible');
+  const filtered = getDictionaryFilteredLists().list.filter((e) => isEntryAccessible(e) && getEntryVisibilityGroup(e) === targetGroup);
   if (filtered.some((e) => e.id === entryId)) return filtered;
   return filterEntries({ sort: app.sort, hiddenMode }).filter(isEntryAccessible);
 }
@@ -2367,7 +2396,7 @@ function renderTopPaginationHtml(page, totalPages) {
 }
 
 function renderDictionaryResultsHtml(list) {
-  const totalCount = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES.length : READY_ENTRIES.length;
+  const totalCount = getSourcePoolForStatus(app.readStatus).length;
   const hasFilter = hasAnyIndexResettable();
   const buildSummaryBarHtml = (pagerHtml = '') => {
     const rightParts = [];
@@ -2400,12 +2429,13 @@ function renderDictionaryResultsHtml(list) {
     app.galleryPage = page;
     const pageItems = accessible.slice(start, end);
     const cards = pageItems.map((e) => {
+      const badge = getNonPublicBadgeLabel(e);
       if (mode === 'red') {
         const sub = getRedPlateSubLabel(e);
-        return { id: e.id, mode: 'red', name: getCaseName(e), tag: e.hidden ? `${sub ? `${sub} · ` : ''}숨김` : sub, src: e.red?.image ? getThumbSrc(e, 'red') : null };
+        return { id: e.id, mode: 'red', name: getCaseName(e), tag: badge ? `${sub ? `${sub} · ` : ''}${badge}` : sub, src: e.red?.image ? getThumbSrc(e, 'red') : null };
       }
       const sub = getDisplayOrig(e);
-      return { id: e.id, mode: 'blue', name: e.nameKo, tag: e.hidden ? `${sub ? `${sub} · ` : ''}숨김` : sub, src: e.blue?.image ? getThumbSrc(e, 'blue') : null };
+      return { id: e.id, mode: 'blue', name: e.nameKo, tag: badge ? `${sub ? `${sub} · ` : ''}${badge}` : sub, src: e.blue?.image ? getThumbSrc(e, 'blue') : null };
     });
     return `
       ${buildSummaryBarHtml(renderTopPaginationHtml(page, totalPages))}
@@ -2467,7 +2497,7 @@ function renderDictionaryResultsHtml(list) {
                 <div>
                   <span class="entry-row-title">${escapeHtml(e.nameKo)}</span>
                   <span class="entry-row-orig">${escapeHtml(getDisplayOrig(e))}</span>
-                  ${e.hidden ? '<span class="entry-row-arrow">숨김</span>' : (e.ready ? '' : '<span class="entry-row-arrow">예정</span>')}
+                  ${getNonPublicBadgeLabel(e) ? `<span class="entry-row-arrow">${getNonPublicBadgeLabel(e)}</span>` : (e.ready ? '' : '<span class="entry-row-arrow">예정</span>')}
                 </div>
                 ${rowSummary ? `<p class="entry-row-summary">${escapeHtml(rowSummary)}</p>` : ''}
               </div>
@@ -2488,6 +2518,7 @@ function renderIndexFilterBarInnerHtml() {
   ];
   if (devMode) {
     chips.push(`<button type="button" class="chip-btn ${app.readStatus === 'hidden' ? 'active' : ''}" data-action="set-index-status" data-status="hidden" aria-pressed="${app.readStatus === 'hidden' ? 'true' : 'false'}">숨김 (${HIDDEN_ENTRIES.length})</button>`);
+    chips.push(`<button type="button" class="chip-btn ${app.readStatus === 'hold' ? 'active' : ''}" data-action="set-index-status" data-status="hold" aria-pressed="${app.readStatus === 'hold' ? 'true' : 'false'}">보류 (${HOLD_ENTRIES.length})</button>`);
   }
   if (app.readStatus === 'unread' || app.readStatus === 'read') {
     chips.push(`<button type="button" class="chip-btn active" data-action="set-index-status" data-status="all">${app.readStatus === 'unread' ? '미열람' : '열람 완료'} ✕</button>`);
@@ -2580,7 +2611,7 @@ function syncSortAndViewControls() {
 
 function renderIndexFilterRailInnerHtml(precomputedList = null) {
   const { list } = precomputedList ? { list: precomputedList } : getDictionaryFilteredLists();
-  const source = devMode && app.readStatus === 'hidden' ? HIDDEN_ENTRIES : READY_ENTRIES;
+  const source = getSourcePoolForStatus(app.readStatus);
   const activeRegions = REGIONS.filter((r) => r.id !== 'all' && source.some((e) => matchesRegionAndCulture(e, r.id, 'all')));
   const subCultures = app.region !== 'all' ? getRegionSubCultures(app.region, source) : [];
   const caseTypes = CASE_TYPES.filter((c) => source.some((e) => e.caseType === c.id));
@@ -2591,6 +2622,7 @@ function renderIndexFilterRailInnerHtml(precomputedList = null) {
   ];
   if (devMode) {
     statuses.push({ id: 'hidden', label: `숨김 (${HIDDEN_ENTRIES.length})` });
+    statuses.push({ id: 'hold', label: `보류 (${HOLD_ENTRIES.length})` });
   }
   const usedTags = [...TYPE_TAGS, ...TRAIT_TAGS].filter((t) => source.some((e) => (e.tags || []).includes(t)));
   const selectedTags = app.tags || [];
@@ -2837,7 +2869,7 @@ function renderSettingsView(main) {
         </p>
         ${devMode ? `
           <div class="setting-row" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
-            <span class="setting-label">개발자 모드 활성 (숨김 ${HIDDEN_ENTRIES.length}편 열람 가능)</span>
+            <span class="setting-label">개발자 모드 활성 (숨김 ${HIDDEN_ENTRIES.length}편 · 보류 ${HOLD_ENTRIES.length}편 열람 가능)</span>
             <button type="button" class="setting-action-btn" data-action="disable-dev-mode">끄기</button>
           </div>
         ` : ''}
@@ -3637,7 +3669,7 @@ document.addEventListener('click', (event) => {
   } else if (action === 'filter-by-tag') {
     if (isOverlayOpen() || Date.now() < suppressBackgroundClickUntil) return;
     const tag = actionEl.dataset.tag || 'all';
-    const fromHidden = devMode && ENTRY_MAP.get(app.currentId)?.hidden;
+    const fromGroup = devMode ? getEntryVisibilityGroup(ENTRY_MAP.get(app.currentId)) : 'visible';
     const mappedRegion = tag && tag !== 'all' ? CULTURE_TO_REGION.get(tag) : null;
     app.query = '';
     app.searchScope = 'all';
@@ -3651,7 +3683,7 @@ document.addEventListener('click', (event) => {
       app.tags = tag && tag !== 'all' ? [tag] : [];
     }
     app.caseType = 'all';
-    app.readStatus = fromHidden ? 'hidden' : 'all';
+    app.readStatus = fromGroup === 'hold' ? 'hold' : (fromGroup === 'hidden' ? 'hidden' : 'all');
     app.galleryPage = 1;
     clearTimeout(searchDebounceTimer);
     searchDebounceTimer = 0;
@@ -3798,13 +3830,13 @@ document.addEventListener('click', (event) => {
     openIndexFilterModal();
   } else if (action === 'set-index-status') {
     const rawStatus = actionEl.dataset.status || 'all';
-    if (rawStatus === 'hidden' && !devMode) return;
+    if (isDevOnlyStatus(rawStatus) && !devMode) return;
     const nextStatus = rawStatus !== 'all' && app.readStatus === rawStatus ? 'all' : rawStatus;
-    const prevWasHidden = app.readStatus === 'hidden';
-    const nextIsHidden = nextStatus === 'hidden';
+    const prevPoolKey = isDevOnlyStatus(app.readStatus) ? app.readStatus : 'visible';
+    const nextPoolKey = isDevOnlyStatus(nextStatus) ? nextStatus : 'visible';
     app.readStatus = nextStatus;
-    if (prevWasHidden !== nextIsHidden) {
-      const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
+    if (prevPoolKey !== nextPoolKey) {
+      const pool = getSourcePoolForStatus(nextStatus);
       if (app.region !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, app.region, 'all'))) {
         app.region = 'all';
         app.culture = 'all';
@@ -3896,13 +3928,13 @@ document.addEventListener('click', (event) => {
     openRandomFilterModal();
   } else if (action === 'set-random-status') {
     const rawStatus = actionEl.dataset.status || 'all';
-    if (rawStatus === 'hidden' && !devMode) return;
+    if (isDevOnlyStatus(rawStatus) && !devMode) return;
     const nextStatus = rawStatus !== 'all' && randomFilter.readStatus === rawStatus ? 'all' : rawStatus;
-    const prevWasHidden = randomFilter.readStatus === 'hidden';
-    const nextIsHidden = nextStatus === 'hidden';
+    const prevPoolKey = isDevOnlyStatus(randomFilter.readStatus) ? randomFilter.readStatus : 'visible';
+    const nextPoolKey = isDevOnlyStatus(nextStatus) ? nextStatus : 'visible';
     randomFilter.readStatus = nextStatus;
-    if (prevWasHidden !== nextIsHidden) {
-      const pool = nextIsHidden ? HIDDEN_ENTRIES : READY_ENTRIES;
+    if (prevPoolKey !== nextPoolKey) {
+      const pool = getSourcePoolForStatus(nextStatus);
       if (randomFilter.region !== 'all' && !pool.some((e) => matchesRegionAndCulture(e, randomFilter.region, 'all'))) {
         randomFilter.region = 'all';
         randomFilter.culture = 'all';
@@ -3979,7 +4011,7 @@ document.addEventListener('click', (event) => {
       clearTimeout(devTapTimer);
       setDevMode(!devMode);
       render(tabScrollY.settings || 0);
-      showToast(devMode ? `개발자 모드 활성 (숨김 ${HIDDEN_ENTRIES.length}편 필터 추가)` : '개발자 모드 해제');
+      showToast(devMode ? `개발자 모드 활성 (숨김 ${HIDDEN_ENTRIES.length}편 · 보류 ${HOLD_ENTRIES.length}편 필터 추가)` : '개발자 모드 해제');
     }
   } else if (action === 'disable-dev-mode') {
     devTapCount = 0;

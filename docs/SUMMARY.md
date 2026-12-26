@@ -1470,3 +1470,38 @@
 - 공개 `wiki_only`: **`140 → 0`편** (**100% 해소!**)
 - 배치별 진행: Batch 0 (초기 확정 팩트/메타 9건 수정) + 1차 동아시아·동남아(10) + 2A/2B `JAPAN`(19) + 3A/3B `INDIA`(18) + 4차 `GREECE`(13) + 5차 `NORDIC`(12) + 6차 `AFRICA`(16) + 7차 `EUROPE`(18) + 8차 `MIDDLE EAST`(19) + 9차 `AMERICAS`·`OCEANIA`(15) + 최종 `ASIA` 보류 해소(6)
 - 커밋 상태: 미커밋(`7010025` 위 누적 작업분, 사용자 승인 후 커밋·푸시 대기)
+
+
+---
+
+# SUMMARY (추가) — `PROMPTS.md` / `PROMPTS_REF.md` `v58.0` 개정 및 `v57.0` 백업
+
+- **일시**: 2026-12-26
+- **목표**: 520장 수동 생성본 실측 시각 검수(`103`개 `_1` 개요 + `18`개×`5`장=`90`장 컨택트 시트)에서 확인된 `5/5`·`4/5` 구조 결함을 기반으로 `v57.0` 백업 후 `v58.0` 패치 적용.
+- **백업**: `docs/backups/v57.0/` (`PROMPTS.md`, `PROMPTS_REF.md` SHA-256 원본 일치 검증 완료).
+  - `PROMPTS.md`: `C959266251C34317FFD6A7AAD07B7C13BEF5A96C2F3E6027CB166ED581F...`
+  - `PROMPTS_REF.md`: `AFD3759E955DE1292CC040D97631183B8AF0F4BF2CD9CF526C623028CF3...`
+- **변경**:
+  - `docs/PROMPTS.md` (`165줄` 유지, `+5/-5`): 버전 `v58.0` 갱신, Step 2/Step 3 포인터 및 `horizon glow`·`crisp dark shadow`·`all arms readable on both sides`·`flat round disk`·`sun disk`·`spray arc` 금지 연결.
+  - `docs/PROMPTS_REF.md` (`123 → 135줄`, `+15/-2`): `1장 8대 차단 규칙`으로 확장(#5 구름 `D1-mega`·천체 인체 실루엣 보강, #6 기하 원반·공중 분사 VFX 차단, #7 실내 무접지 부유체 노출 동기화, #8 `M9+A8` 부감 야간 강제·황혼 과노출·점토 조각상 차단), `3장 B` 보강(다완·다두 비대칭 겹침, 결손 흉면 액자화 금지, 인간형 외다리 긍정형 단일 다리 잠금).
+- **후속**: 사용자 요청 시 결함 `13`개 항목(`aker`, `nut`, `fujin`, `raijin`, `cherubim`, `seraphim`, `varaha`, `jiufeng`, `blemmyes`, `sciopod`, `vritra`, `peryton`, `hanuman`) + 미생성 `ophanim`의 `v58.0` 프롬프트 재작성 진행. 커밋·푸시 대기.
+
+
+---
+
+# SUMMARY (추가) — `보류` (`hold`) 상태 추가 (옵션 A)
+
+- **일시**: 2026-12-27
+- **목표**: `공개` (`ready && !hidden && !hold`) / `숨김` (`hidden && !hold`, 활성 대기열) 외에, 삭제하기 아까운 항목을 따로 빼두는 **`보류` (`hold: true` + `hidden: true` 안전장치, 선택 `holdReason`)** 상태 추가.
+- **변경 파일**:
+  - `scripts/scripts-build-data.mjs`: `rec.hold`·`detail.holdReason` 전달, `READY_ENTRIES`·`HIDDEN_ENTRIES`·`HOLD_ENTRIES` 3갈래 분리, `filterEntries({ hiddenMode: 'hold' })` 추가.
+  - `dist/app.js`: `HOLD_ENTRIES` import, `isNonPublicEntry`/`getEntryVisibilityGroup`/`getNonPublicBadgeLabel`/`getSourcePoolForStatus`/`getHiddenModeForStatus`/`isDevOnlyStatus` 헬퍼 추가. 일반 유저 비노출 유지, `devMode`에 **`보류 (N)`** 필터 칩·카드/행 배지(`보류`)·랜덤 필터·개발자 모드 안내/토스트 반영, `setDevMode(false)` 정리 로직 포함.
+  - `scripts/scripts-stats.mjs`: `Hold: N` 집계 및 케이스 유형·권역·문단 길이·고아 항목 행에 `hold` 열 추가.
+  - `tests/test.mjs`: `READY + HIDDEN + HOLD === ENTRIES` 배타 분할, `hold → hidden: true` 안전장치, `hiddenMode: 'hold'` 검증 추가.
+  - `dist/entries.js` · `dist/index.html`: `build-data` 및 `version-assets` 재생성.
+- **검증 결과**:
+  - `node scripts/scripts-build-data.mjs --clean`: `450 entries (details written: 0, stale cleaned: 0, search-body: unchanged, index: updated, v=12fa0589b714)`
+  - `node scripts/scripts-versions.mjs` · `npm.cmd run check`: 전량 `PASS` (`test`, `test-backup`, `test-native`)
+  - `node scripts/scripts-stats.mjs`: `Total: 450 | Visible: 270 | Hidden: 180 | Hold: 0 | ready=false: 0`
+  - 메모리 스모크 테스트(`hold: true` 임시 토글): `hold_in_visible: false`, `hold_in_only: false`, `hold_in_hold: true`, `hold_in_all: true` (`PASS_HOLD_SMOKE`)
+- **후속**: 보류로 넘길 ID 목록 지정 시 각 `data/entries/<id>.json`에 `hidden: true`, `hold: true` (+ 선택 `holdReason`) 반영 후 `npm.cmd run build-data` → `npm.cmd run check`.
