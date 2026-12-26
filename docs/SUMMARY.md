@@ -1540,3 +1540,13 @@
   - `dist/index.html`: `scripts/scripts-versions.mjs`로 자산 버전 해시 갱신.
 - **검증**: `style.css` 중괄호 밸런스(`828/828`), `npm.cmd run check` 테스트 3종 전부 `PASS` (`354 entries`).
 - **후속**: 모바일 실기기에서 피크 강도(`0.56` / PC `0.66`) 체감 확인 후 필요 시 미세 조정 및 커밋·푸시 대기.
+
+## 2026-12-27 — 상세페이지 레드/블루 스크롤 위치 분리 저장 (옵션 A)
+- **목표**: 상세페이지에서 `red`↔`blue` 전환 시 `window.scrollY` 하나를 공유해 반대 모드 스크롤 위치까지 바뀌어 버리던 불편 해소.
+- **변경**:
+  - `dist/app.js`: `detailPillScroll = { entryId: null, red: 0, blue: 0 }` 추가.
+    - `switchPill(mode)`: 상세페이지(`app.activeEntryId`)에선 떠나기 전 모드의 `scrollY`를 저장하고, 진입할 모드의 저장된 `scrollY`로 `render(restoreY)` 호출. (목록 `anchor` 복원 로직은 그대로 유지.)
+    - `openEntry()`(다른 항목 전환 시) 및 `closeEntryPage()`(목록 복귀 시)에서 `detailPillScroll` 초기화.
+  - `dist/index.html`: `scripts/scripts-versions.mjs`로 자산 버전 해시 갱신.
+- **검증**: `node --check` 및 `npm.cmd run check` 테스트 3종 전부 `PASS` (`354 entries`).
+- **후속**: 커밋·푸시는 사용자 요청 시 진행.

@@ -3049,6 +3049,11 @@ function openEntry(id, withTransition = false, pushHistory = true, enterDir = nu
     tabScrollY[app.activeTab] = window.scrollY || 0;
   }
   const sourceTop = wasInList ? findListEntryCard(resolvedId)?.getBoundingClientRect?.()?.top : null;
+  if (prevId !== resolvedId) {
+    detailPillScroll.entryId = resolvedId;
+    detailPillScroll.red = 0;
+    detailPillScroll.blue = 0;
+  }
   app.activeEntryId = resolvedId;
   app.currentId = resolvedId;
   pendingDetailEnterDir = enterDir || (wasInList ? 'open' : (prevId && prevId !== resolvedId ? 'next' : null));
@@ -3188,6 +3193,9 @@ function closeEntryPage(fromPopState = false) {
     ? null
     : (app.activeTab in tabOpenedEntryContext ? tabOpenedEntryContext[app.activeTab] : null);
   app.activeEntryId = null;
+  detailPillScroll.entryId = null;
+  detailPillScroll.red = 0;
+  detailPillScroll.blue = 0;
   if (app.activeTab in tabEntryIds) {
     tabEntryIds[app.activeTab] = null;
     tabOpenedEntryIds[app.activeTab] = null;
@@ -3289,12 +3297,26 @@ function captureVisibleListAnchor() {
   return best;
 }
 
+const detailPillScroll = { entryId: null, red: 0, blue: 0 };
+
 function switchPill(mode) {
   if (settings.pillMode === mode) return;
   markModeHintSeen();
+  const prevMode = settings.pillMode;
   const keepY = window.scrollY || 0;
-  const inIndex = !app.activeEntryId && app.activeTab === 'index';
+  const inDetail = Boolean(app.activeEntryId);
+  const inIndex = !inDetail && app.activeTab === 'index';
   const anchor = inIndex && keepY > 2 ? captureVisibleListAnchor() : null;
+  let restoreY = keepY;
+  if (inDetail) {
+    if (detailPillScroll.entryId !== app.activeEntryId) {
+      detailPillScroll.entryId = app.activeEntryId;
+      detailPillScroll.red = 0;
+      detailPillScroll.blue = 0;
+    }
+    detailPillScroll[prevMode] = keepY;
+    restoreY = detailPillScroll[mode] || 0;
+  }
   settings = saveSettings({ ...settings, pillMode: mode });
   applySettingsToDocument(settings);
   if (anchor) {
@@ -3303,7 +3325,7 @@ function switchPill(mode) {
       window.scrollTo?.({ top: keepY, behavior: 'instant' });
     }
   } else {
-    render(keepY);
+    render(inDetail ? restoreY : keepY);
   }
   triggerVhsTransition();
 }
