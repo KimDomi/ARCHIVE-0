@@ -964,3 +964,29 @@
 - `node scripts/scripts-versions.mjs` · `tests/test.mjs` · `test-backup.mjs` · `test-native.mjs`: 전원 `PASS`
 - `node scripts/scripts-stats.mjs`: `Total: 450 | Visible: 270 | Hidden: 180 | ready=false: 0` | `Community / Auxiliary Refs: 0` | `RED Epigraph > 32: 0/0` | `RED Paragraphs outside 120-210: 0/0` | `Artifacts mentioning 드론: 0` | `Public similar_to: 26/224 (11.6%, cap 15%)`
 - `audit_27.mjs`: `FLAGS` **0건**, `OPENINGS` `기타 26 / 메모다 1`, `WIKI ONLY: 5/27` (`isonade`, `wolpertinger`, `zmey`, `aker`, `sisiutl`)
+
+---
+
+# SUMMARY (추가) — Cloudflare Pages 배포 중단 원인 진단 및 복구 검증
+
+## 1. 증상 및 목표
+- 로컬에서는 반영된 UI 수정(블루끼 제거 `--r-elev-2: #0e100e`, 직각 모서리 `border-radius: 0`)이 실사이트(`https://archive-0.pages.dev/`)에 반영되지 않음(시크릿 창 동일)
+- 실사이트 응답·Git 이력·Pages 빌드 로그를 대조해 근본 원인을 규명하고 복구 후 라이브 응답을 재검증
+
+## 2. 원인 규명 및 조치
+- **근본 원인**: 커밋 `3f24f76` (`2026-12-26 01:03`)에서 `scripts-versions.mjs`가 `scripts/scripts-versions.mjs`로 이동했으나, Cloudflare Pages의 **Build command**가 구 경로(`node scripts-versions.mjs`)로 고정돼 `MODULE_NOT_FOUND`로 **`3f24f76`~`c98b1b5` 8연속 빌드 실패** 발생
+- 그 결과 Git 자동배포 트리거 자체는 정상이었으나(`c98b1b5` 커밋 `17:31:25` → 빌드 시작 `17:31:35`), 마지막 성공 배포본인 **`2db6a51`** (`style.css?v=3816ee91d09d`, `app.js?v=2ffb88be0050`, `ETag: "649eaa8e0dc02d56434b11f365e73361"`)가 계속 서빙됨
+- **조치**: 사용자가 Cloudflare Pages Build command를 `npm run version-assets`로 변경 후 재배포 (로컬 코드·설정 변경 없음)
+
+## 3. 라이브 재검증 결과 (`2026-12-26 08:53:51 GMT`)
+- `HTTP/1.1 200 OK`, `Cache-Control: public, max-age=0, must-revalidate`
+- `ETag`: `"649eaa8e0dc02d56434b11f365e73361"` → **`"e81d3cf917d587277feeb185ec8c8e42"`**
+- `style.css`: `3816ee91d09d` → **`0bdcfd78c7cb`** (`HEAD` 일치; `--r-elev-2: #0e100e;` 및 `border-radius: 0;` 라이브 본문 확인)
+- `app.js`: `2ffb88be0050` → **`5d9c86c2c609`** (`HEAD` 일치)
+
+## 4. 후속 조치 완료 (옵션 A — Pages 단일화)
+- Cloudflare Pages 빌드 로그의 비치명 `wrangler.jsonc` 스킵 경고 제거 및 수동 배포 대상 불일치 해소:
+  - `wrangler.jsonc` 삭제 (대시보드 빌드 설정 잠금 방지)
+  - `package.json` `scripts.deploy`: `wrangler deploy` → `wrangler pages deploy dist --project-name=archive-0`
+  - `README.md`: 웹 배포 표기를 `Cloudflare Pages (dist/_headers)`로 통일
+- 본 변경분(`wrangler.jsonc` 삭제, `package.json`, `README.md`, `docs/SUMMARY.md`)은 미커밋 상태 — 다음 커밋·푸시 시 Pages 빌드 로그에서 `wrangler.json` 경고 소멸 확인 예정

@@ -10,7 +10,7 @@
 ## 기술 스택
 
 - **프런트엔드**: 무번들러 Vanilla ESM (`HTML` / `CSS` / `JavaScript`)
-- **웹 배포**: Cloudflare Workers Static Assets (`wrangler.jsonc`, `dist/_headers`)
+- **웹 배포**: Cloudflare Pages (`dist/_headers`)
 - **모바일 래퍼**: Capacitor Android (`capacitor.config.json`)
 - **미디어 파이프라인**: Node.js + Python 3 (`Pillow`) 기반 WebP 및 썸네일·메타 생성
 
